@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 38</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 38</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="517"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c2angv"><!-- p2p2q38 -->
+        <head xml:id="dbzsth-c2angv-Hd1e101">Quaestio 38</head>
+        <head xml:id="dbzsth-c2angv-Hd1e103" type="question-title">De contentione</head>
+        <p xml:id="dbzsth-c2angv-d1e106">
+          <lb ed="#D" n="82"/>QUAESTIO XXXUIII.
+          <lb ed="#D" n="83"/>De Contentione.
+        </p>
+        <p xml:id="dbzsth-c2angv-d1e113">
+          <lb ed="#D" n="84"/>Deinde considerandum est de contentione.
+        </p>
+        <div xml:id="dbzsth-c2angv-Dd1e118">
+          <head xml:id="dbzsth-c2angv-Hd1e120">Articulus 1</head>
+          <head xml:id="dbzsth-c2angv-Hd1e122" type="question-title">Utrum contentio sit peccatum mortale</head>
+          <p xml:id="dbzsth-c2angv-d1e125">
+            <lb ed="#D" n="85"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="86"/>Vtrum contentio sit peccatum mortale?
+          </p>
+          <div xml:id="dbzsth-c2angv-Dd1e132">
+            <head xml:id="dbzsth-c2angv-Hd1e134">Summa textus</head>
+            <p xml:id="dbzsth-c2angv-d1e136">
+              <lb ed="#D" n="87"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2angv-d1e141">
+              <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Si contentio accipiatur,
+              se<lb ed="#D" n="89" break="no"/>cundum quod importat impugnationem
+              ve<lb ed="#D" n="90" break="no"/>ritatis &amp; inordinatum modum, sic est
+              pecca<lb ed="#D" n="91" break="no"/>tum mortale.
+            </p>
+            <p xml:id="dbzsth-c2angv-d1e153">
+              <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Si contentio accipiatur,
+              <lb ed="#D" n="93"/>vt est impugnatio falsitatis cum debito modo acrimoniae, sic
+              <lb ed="#D" n="94"/>contentio est laudabilis.
+            </p>
+            <p xml:id="dbzsth-c2angv-d1e163">
+              <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Si autem accipiatur contentio,
+              secun<lb ed="#D" n="96" break="no"/>dum quod importat impugnationem falsitatis cum
+              inordi<lb ed="#D" n="97" break="no"/>nato modo, sic potest esse peccatum veniale, nisi tanta
+              inor<lb ed="#D" n="98" break="no"/>dinatio fiat in contendendo, quod ex hoc generetur
+              scanda<lb ed="#D" n="99" break="no"/>lum alioram.
+              <pb ed="#D" n="518"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>518 F. Dominici Bafies.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c2angv-Dd1e185">
+            <head xml:id="dbzsth-c2angv-Hd1e187">Commentarium</head>
+            <p xml:id="dbzsth-c2angv-d1e189">
+              <lb ed="#D" n="2"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c2angv-d1e194">
+              <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="initial"/> Hic articulus valde obseruandus est ab
+              scho<lb ed="#D" n="4" break="no"/>lasticis Theologis, vt disputationes suas
+              exer<lb ed="#D" n="5" break="no"/>ceant ad gloriam Dei in manifestatione veritatis.
+            </p>
+            <p xml:id="dbzsth-c2angv-d1e204">
+              <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Aduertit etiam Caietanus, quod intentio
+              tri<lb ed="#D" n="7" break="no"/>pliciter potest ferri ad veritatem impugnandam,
+              <lb ed="#D" n="8"/>scilicet materialiter, formaliter, &amp; virtualiter.
+              Ma<lb ed="#D" n="9" break="no"/>terialiter quidem tantum, vt cum aliquis impugnat
+              <lb ed="#D" n="10"/>veritatem, sed non vt eam impugnet, sed exercitij
+              <lb ed="#D" n="11"/>aut examinationis gratia; &amp; hoc non pertinet ad
+              <lb ed="#D" n="12"/>contentionem, cuius est veritatem supprimere.
+              For<lb ed="#D" n="13" break="no"/>maliter vero, cum aliquis cognoscit aliquam
+              veri<lb ed="#D" n="14" break="no"/>tatem, &amp; ad hoc tendit, vt cam impugnet.
+              Virtua<lb ed="#D" n="15" break="no"/>liter vero cum aliquis sic contra aliqua proposita
+              <lb ed="#D" n="16"/>intendit procedere, vt non sit sibi curae, an vera
+              <lb ed="#D" n="17"/>sint, vel falsa, quae impugnare proponit. Et haec
+              in<lb ed="#D" n="18" break="no"/>tentio tantae efficaciae est, vt etiam ad ipsam
+              verita<lb ed="#D" n="19" break="no"/>tem impugnandam se extendat: atque adeo ex his
+              <lb ed="#D" n="20"/>duobus modis contentio tendit ad veritatem
+              im<lb ed="#D" n="21" break="no"/>pugnandam, &amp; habet veram rationem
+              contentio<lb ed="#D" n="22" break="no"/>nis &amp; peccati mortalis. Et est hic sermo de veritate
+              <lb ed="#D" n="23"/>non solum fidei &amp; morum; sed etiam de veritate
+              <lb ed="#D" n="24"/>spectante ad perfectionem intellectus, vt sunt
+              veri<lb ed="#D" n="25" break="no"/>tates vniuersales, &amp; de veritate in singulari
+              spectan<lb ed="#D" n="26" break="no"/>re ad bonum vel malum proximi. Si quis enim
+              con<lb ed="#D" n="27" break="no"/>tenderet, quod festuca non est in terra, non peccat
+              <lb ed="#D" n="28"/>mortaliter propter imperfectionem materiae,
+              quo<lb ed="#D" n="29" break="no"/>niam nihil refert, an sic vel aliter se res habeat: sicut
+              <lb ed="#D" n="30"/>nec mendacium in huiusmodi esset perniciosum
+              <lb ed="#D" n="31"/>propter imperfectionem materiae.
+            </p>
+            <p xml:id="dbzsth-c2angv-d1e264">
+              <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Videtur tamen mihi, quod virtualem
+              intentio<lb ed="#D" n="33" break="no"/>nem impugnandi veritatem non satis explicauerit
+              <lb ed="#D" n="34"/>Caietanus Nam haereticus, qui impugnat veritatem
+              <lb ed="#D" n="35"/>fidei, aestimans esse falsitatem ex ignorantia
+              culpa<lb ed="#D" n="36" break="no"/>bili, non intendit proposita impugnare, siue vera
+              <lb ed="#D" n="37"/>siue falsa sint, &amp; nihilominus virtualiter intendit
+              <lb ed="#D" n="38"/>impugnare veritatem, ergo dicendum est, quod
+              <lb ed="#D" n="39"/>coutentio, quae est peccatum mortale etiam
+              inue<lb ed="#D" n="40" break="no"/>nitur, quando quis impugnat veritatem, quam
+              cul<lb ed="#D" n="41" break="no"/>pabiliter aestimat esse falsitatem. Verum est tamen,
+              <lb ed="#D" n="42"/>quod huiusmodi contentio non est tam formalis,
+              <lb ed="#D" n="43"/>sicut in praedictis duobus casibus.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c2angv-Dd1e297">
+          <head xml:id="dbzsth-c2angv-Hd1e299">Articulus 2</head>
+          <head xml:id="dbzsth-c2angv-Hd1e301" type="question-title">Utrum contentio sit filia inanis gloriae</head>
+          <p xml:id="dbzsth-c2angv-d1e304">
+            <lb ed="#D" n="44"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="45"/>Vtrum contentio sit filia inanis gloria?
+          </p>
+          <div xml:id="dbzsth-c2angv-Dd1e311">
+            <head xml:id="dbzsth-c2angv-Hd1e313">Summa textus</head>
+            <p xml:id="dbzsth-c2angv-d1e315">
+              <lb ed="#D" n="46"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2angv-d1e320">
+              <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Et ratio est eadem atque
+              ar<lb ed="#D" n="48" break="no"/>ticuli secun b praecedentis quaestionis.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

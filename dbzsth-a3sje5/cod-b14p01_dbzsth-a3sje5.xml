@@ -1,0 +1,875 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 60</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 60</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="564"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a3sje5"><!-- p1q60 -->
+        <head xml:id="dbzsth-a3sje5-Hd1e101">Quaestio 60</head>
+        <head xml:id="dbzsth-a3sje5-Hd1e103" type="question-title">De dilectione angelorum</head>
+        <p xml:id="dbzsth-a3sje5-d1e106">
+          <lb ed="#D" n="29"/>QVAESTIO LX.
+          <lb ed="#D" n="30"/>De dilectione Angelorum.
+        </p>
+        <div xml:id="dbzsth-a3sje5-Dd1e113">
+          <head xml:id="dbzsth-a3sje5-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a3sje5-Hd1e117" type="question-title">Utrum in angelo sit amor seu dilectio naturalis</head>
+          <p xml:id="dbzsth-a3sje5-d1e120">
+            <lb ed="#D" n="31"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="32"/>Vtrum in angelo sit amor seu dilectio naturalis.
+          </p>
+          <div xml:id="dbzsth-a3sje5-Dd1e127">
+            <head xml:id="dbzsth-a3sje5-Hd1e129">Summa textus</head>
+            <p xml:id="dbzsth-a3sje5-d1e131">
+              <lb ed="#D" n="33"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e136">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3sje5-Dd1e143">
+            <head xml:id="dbzsth-a3sje5-Hd1e145">Commentarium</head>
+            <p xml:id="dbzsth-a3sje5-d1e147">
+              <lb ed="#D" n="35"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e152">
+              <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo notandum est, quod naturale
+              <lb ed="#D" n="37"/>dupliciter potest sumi, primo vt distinguitur
+              <lb ed="#D" n="38"/>contra supernaturale, pro eo scilicet quod
+              perti<lb ed="#D" n="39" break="no"/>net ad naturae ordinem, secundo vt distinguitur
+              <lb ed="#D" n="40"/>contra liberum, pro eo scilicet, quod est
+              necessa<lb ed="#D" n="41" break="no"/>rium ex determinatione ipsius naturae.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e169">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Secundo nota, quod amor naturalis etiam
+              po<lb ed="#D" n="43" break="no"/>test dupliciter sumi, vno modo pro inclinatione
+              <lb ed="#D" n="44"/>naturali, quae non est actus elicitus ab aliqua
+              po<lb ed="#D" n="45" break="no"/>tentia, sed est pondus &amp; propensio insita naturae,
+              <lb ed="#D" n="46"/>qualis est in lapide ad centrum. Alio modo sumitur
+              <lb ed="#D" n="47"/>pro actu elicito ab aliqua potentia, quo naturaliter
+              <lb ed="#D" n="48"/>consequitur suum bonum. Conclusio articuli
+              ve<lb ed="#D" n="49" break="no"/>rificatur quidem de amore naturali in priori
+              sen<lb ed="#D" n="50" break="no"/>su, sed potissimum est intelligenda in sensu
+              poste<lb ed="#D" n="51" break="no"/>riore. Ratio est, quoniam amor naturalis, vt desi.
+              <lb ed="#D" n="52"/>gnat propensionem &amp; pondus naturae, communis
+              <lb ed="#D" n="53"/>est cunctis rebus etiam inanimatis &amp;
+              insensibili<lb ed="#D" n="54" break="no"/>bus, ac proinde non debuit accommodari
+              specia<cb ed="#D" n="b"/><lb ed="#D" n="55" break="no"/>liter angelo. Vnde in conclusione D. Tho,
+              potissi<lb ed="#D" n="56" break="no"/>mum loquitur de amore elicito, qui est proprius
+              <lb ed="#D" n="57"/>naturae cognoscitiuae praesertim intellectuali in qua
+              <lb ed="#D" n="58"/>maxime viget vis cognoscitiua. Quoniam iste amor
+              <lb ed="#D" n="59"/>elicitus non sequitur proxime formam naturalem,
+              <lb ed="#D" n="60"/>sed formam apprehensam. Dixi proxime, quia certa
+              <lb ed="#D" n="61"/>res est, quod mediate &amp; tanquam a prima radice amor
+              <lb ed="#D" n="62"/>naturalis elicitus sequitur naturalem formam &amp;
+              <lb ed="#D" n="63"/>naturae propensionem. Ex quo sequitur, quod si in
+              <lb ed="#D" n="64"/>angelo reperitur amor naturalis elicitus, vt
+              con<lb ed="#D" n="65" break="no"/>tendit Diuus Thomas in hoc artic. reperitur etiam
+              <lb ed="#D" n="66"/>in ipso amor naturalis, qui est pondus &amp;
+              propen<lb ed="#D" n="67" break="no"/>sio naturae. Vnde conclusio articuli de vtroque
+              <lb ed="#D" n="68"/>amore naturali verificatur, sed potissimum de
+              amo<lb ed="#D" n="69" break="no"/>re elicito.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e234">
+              <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Nota tertio, quod amor naturalis elicitus
+              dupli<lb ed="#D" n="71" break="no"/>citer potest esse naturalis &amp; necessarius, vno
+              mo<lb ed="#D" n="72" break="no"/>do quoad specificationem tantum ita quod
+              volun<lb ed="#D" n="73" break="no"/>tas possit cessare si velit ab actuali amore alicuius
+              <lb ed="#D" n="74"/>obiecti, non tamen possit habere actum
+              contra<lb ed="#D" n="75" break="no"/>rium, scilicet odium talis obiecti. Alio modo potest
+              <lb ed="#D" n="76"/>esse naturalis &amp; necessarius quoad exercitium, ita
+              <lb ed="#D" n="77"/>quod voluntas non possit cessare ab actuali amore.
+              <lb ed="#D" n="78"/>Sed rogat quis, an sicut reperitur amor naturalis &amp;
+              <lb ed="#D" n="79"/>necessarius quoad specificationem tantum, ita
+              e<lb ed="#D" n="80" break="no"/>tiam reperiatur amor naturalis necessarius quoad
+              <lb ed="#D" n="81"/>exercitium tantum, qui sit liber quoad
+              specificatio<lb ed="#D" n="82" break="no"/>nem:
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e267">
+              Respondetur negatiue. Ratio est duplex.
+              Al<lb ed="#D" n="83" break="no"/>tera quia necessitas quoad exercitium inuoluit secum
+              <lb ed="#D" n="84"/>necessitatem quoad specificationem: qui enim non
+              <lb ed="#D" n="85"/>potest cessare ab actuali amore alicuius obiecti,
+              <lb ed="#D" n="86"/>multo minus poterit illud odio habere. Altera ratio
+              <lb ed="#D" n="87"/>est a priori, quoniam necessitas voluntatis quoad
+              <lb ed="#D" n="88"/>exercitium non prouenit ex aliqua causa extrinsece
+              <lb ed="#D" n="89"/>determinante &amp; necessitante voluntatem ad opus,
+              <lb ed="#D" n="90"/>sed prouenit ex intrinseca voluntatis inclinatione.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e287">
+              <lb ed="#D" n="91"/>Quocirca necessitas exercitij circa aliquod
+              obie<lb ed="#D" n="92" break="no"/>ctum praesupponit necessariam inclinationem
+              vo<lb ed="#D" n="93" break="no"/>luntatis ad illud obiectum, &amp; ex consequenti
+              prae<lb ed="#D" n="94" break="no"/>supponit necessitatem quoad specificationem:
+              ne<lb ed="#D" n="95" break="no"/>cessitas enim specificationis consistit in inclinatione
+              <lb ed="#D" n="96"/>naturali &amp; necessaria voluntatis. Hoc supposito
+              <lb ed="#D" n="97"/>posset in praesenti dubitari, an conclusio articuli sit
+              <lb ed="#D" n="98"/>intelligenda de amore naturali &amp; necessario quoad
+              <lb ed="#D" n="99"/>specificationem tantum, an etiam quoad
+              exerci<lb ed="#D" n="100" break="no"/>tium? sed de hac re commodius disputabitur art. 3.
+              <lb ed="#D" n="101"/>sequenti. Nunc satis fuerit dicere cum Caiet. hic
+              <lb ed="#D" n="102"/>quod si expendatur vis rationis D. Thom. tantum
+              <lb ed="#D" n="103"/>conuincit ad constituendam necessitatem
+              specifica<lb ed="#D" n="104" break="no"/>tionis. Ratio autem literae articuli ad hoc de
+              duci<lb ed="#D" n="105" break="no"/>tur. Commune est omni naturae vt habeat aliquam
+              <lb ed="#D" n="106"/>naturalem inclinationem, ergo &amp; hoc ipsum
+              con<lb ed="#D" n="107" break="no"/>uenit intellectuali naturae, sed in quacunque
+              natu<lb ed="#D" n="108" break="no"/>ra reperitur inclinatio naturalis iuxta modum
+              ip<lb ed="#D" n="109" break="no"/>sius, ergo in natura intellectuali inclinatio naturalis
+              <lb ed="#D" n="110"/>est per voluntatem, quia proprius modus
+              intelle<lb ed="#D" n="111" break="no"/>ctualis naturae est, vt per voluntatem quae sequitur
+              <lb ed="#D" n="112"/>formam apprehensam inclinetur. Totus hic
+              discur<lb ed="#D" n="113" break="no"/>sus est manifestus, sola prima consequentia eget
+              <lb ed="#D" n="114"/>probatione. quam sic probat D. Thom. Prius
+              sem<lb ed="#D" n="115" break="no"/>per saluatur in posteriori, sed natura est prior
+              intel<lb ed="#D" n="116" break="no"/>lectu, quia natura designat essentiam rei, ergo in
+              <lb ed="#D" n="117"/>habentibus intellectum saluatur ratio naturae &amp;
+              in<lb ed="#D" n="118" break="no"/>clinatio consequens naturam. Caietanus obscure
+              <lb ed="#D" n="119"/>procedit in examinanda ista veritate.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e352">
+              <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Sed arguitur primo contra istam rationem.
+              <lb ed="#D" n="121"/>Nam ex ista ratione tantum intelligitur in
+              ange<lb ed="#D" n="122" break="no"/>lo reperiri inclinationem, quae est naturae pondus,
+              <lb ed="#D" n="123"/>ergo non colligitur conclusio articuli, quae
+              proce<lb ed="#D" n="124" break="no"/>dit de amore elicito, vt dixi. Probatur antecedens.
+              <pb ed="#D" n="565"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>Ex illa ratione tantum concluditur, quod in
+              an<lb ed="#D" n="2" break="no"/>gelo reperitur inclinatio illa, quae consequitur
+              na<lb ed="#D" n="3" break="no"/>turam vt natura est, haec autem inclinatio non est
+              <lb ed="#D" n="4"/>actus elicitus, sed naturae pondus vt constat ergo.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e379">
+              <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Ex eo quod in natura
+              intel<lb ed="#D" n="6" break="no"/>lectuali reperitur communis ratio naturae, non
+              col<lb ed="#D" n="7" break="no"/>ligitur, quod natura intellectualis prout
+              intelle<lb ed="#D" n="8" break="no"/>ctualis est secundum gradum intellectualitatis, quem
+              <lb ed="#D" n="9"/>addit supra naturam, habeat aliquam
+              inchnatio<lb ed="#D" n="10" break="no"/>nem naturalem, ergo non bene colligit D. Thom.
+              <lb ed="#D" n="11"/>quod in angelo secundum propriam angeli naturam
+              <lb ed="#D" n="12"/>reperiatur amor naturalis. Antecedens probatur.
+              <lb ed="#D" n="13"/>Ex eo quod in homine reperiatur intrinsece
+              natu<lb ed="#D" n="14" break="no"/>ra superior animalis potest quidem colligi, quod
+              <lb ed="#D" n="15"/>reperitur etiam sensibile, quae est propria passio
+              a<lb ed="#D" n="16" break="no"/>nimalis, at non potest dici, quod sensibile
+              conue<lb ed="#D" n="17" break="no"/>niat homini prout est rationalis, sed tantum prout
+              <lb ed="#D" n="18"/>est animal, ergo ita est dicendum in praesenti.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e413">
+              <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Natura quam dicit D. Thom.
+              <lb ed="#D" n="20"/>reperiri in habentibus intellectum, vel sumitur pro
+              <lb ed="#D" n="21"/>quidditate essentiali, vt distinguitur contra
+              poten<lb ed="#D" n="22" break="no"/>tias, vel sumitur largius, vt etiam conuenit ipsis
+              po<lb ed="#D" n="23" break="no"/>tentijs, ita, quod potentia sit quaedam natura: sed
+              <lb ed="#D" n="24"/>vtrumque est falsum, ergo. Probatur minor. Nam
+              <lb ed="#D" n="25"/>si accipiatur prout conuenit potentijs, sequitur
+              <lb ed="#D" n="26"/>manifeste, quod in Angelo nulla sit potentia
+              libe<lb ed="#D" n="27" break="no"/>ra. Patet sequela. Quia voluntas iuxta hanc
+              acce<lb ed="#D" n="28" break="no"/>ptionem est quaedam natura, ergo non est libera:
+              <lb ed="#D" n="29"/>natura enim distinguitur contra liberum. Si vero
+              <lb ed="#D" n="30"/>sumatur natura pro quidditate essentiali, etiam
+              se<lb ed="#D" n="31" break="no"/>quitur, quod nulla reperiatur libertas in potentiis
+              <lb ed="#D" n="32"/>angelicis. Patet, quoniam naturalitas quae
+              reperi<lb ed="#D" n="33" break="no"/>tur in essentia, necessario deriuatur ad potentias,
+              <lb ed="#D" n="34"/>ergo omnes potentiae sunt naturales.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e451">
+              <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur
+              negan<lb ed="#D" n="36" break="no"/>do antecedens. Ad probationem dicitut, quod
+              in<lb ed="#D" n="37" break="no"/>clinatio naturalis non est eadem, nec eodem modo
+              <lb ed="#D" n="38"/>se habet in qualibet natura sed est diuersa iuxta
+              di<lb ed="#D" n="39" break="no"/>uersum modum naturae particularis: &amp; ita
+              inclina<lb ed="#D" n="40" break="no"/>tio naturalis intellectualis naturae non est sola
+              pro<lb ed="#D" n="41" break="no"/>pensio &amp; pondus, sed actus elicitus a voluntate.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e471">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondet
+              domi<lb ed="#D" n="43" break="no"/>nus Caieta. quod natura non se habet ad
+              quiddita<lb ed="#D" n="44" break="no"/>tes particulares hominis, vel angeli sicut animal se
+              <lb ed="#D" n="45"/>habet ad species particulares hominem, equum
+              <lb ed="#D" n="46"/>&amp;c. Etenim animal importat gradum distinctum
+              <lb ed="#D" n="47"/>ratione a differentijs specificis, &amp; ita facit
+              metaphy<lb ed="#D" n="48" break="no"/>sicam compositionem cum illis. Caeterum natura
+              <lb ed="#D" n="49"/>ad particulares quidditates licet importet
+              ratio<lb ed="#D" n="50" break="no"/>nem communem, non tamen importat gradum
+              di<lb ed="#D" n="51" break="no"/>stinctum, led habet se sicut ens ad particularia
+              en<lb ed="#D" n="52" break="no"/>tia hominem, equum &amp;c. Etenim ens importat
+              <lb ed="#D" n="53"/>quidem rationem communem &amp; transcendentem,
+              <lb ed="#D" n="54"/>non tamen aliquem gradum distinctum a rebus
+              par<lb ed="#D" n="55" break="no"/>ticularibus: &amp; ita nullam facit compositionem cum
+              <lb ed="#D" n="56"/>liqua re, sed idem est dicta homo &amp; ens homo.
+              <lb ed="#D" n="57"/>Quo supposito dicit Caiet. quod ratio nature
+              &amp;ra<lb ed="#D" n="58" break="no"/>tio entis sunt imbibitae in quacunque ratione, &amp; in
+              <lb ed="#D" n="59"/>quocunque gradu particulari entis. Itaque in
+              na<lb ed="#D" n="60" break="no"/>tura intellectuali quatenus intellectuali imbibitur
+              <lb ed="#D" n="61"/>&amp; penetratur ipsa ratio naturae sicut &amp; ratio entis.
+              <lb ed="#D" n="62"/>Ex quo infertur, quod inclinatio naturalis, quae
+              <lb ed="#D" n="63"/>conuenit angelo quatenus est natura quaedam,
+              con<lb ed="#D" n="64" break="no"/>uenit etiam illi prout est intellectualis.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e524">
+              <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Sed arguitur contra hanc solutionem. Si ratio
+              <lb ed="#D" n="66"/>naturae intrinsece imbibitur in gradu naturae
+              intel<lb ed="#D" n="67" break="no"/>lectualis vt sic, sequitur, quod natura intellectualis
+              <lb ed="#D" n="68"/>vt sic determinata sit ad vnum &amp; non libera.
+              Con<lb ed="#D" n="69" break="no"/>sequens est falsum, ergo. Probatur sequela.
+              Om<lb ed="#D" n="70" break="no"/>nis natura inquantum natura determinatur ad vnum,
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>ergo si natura intellectualis est natura, vt intelle.
+              <lb ed="#D" n="72"/>ctualis est, determinatur ad vnum.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e547">
+              <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Si ratio naturae ita se habet
+              <lb ed="#D" n="74"/>ad voluntatem sicut ratio entis, sequitur, quod
+              si<lb ed="#D" n="75" break="no"/>cut voluntas inquantum voluntas est ens, ita etiam
+              <lb ed="#D" n="76"/>inquantum voluntas sit natura, consequens est
+              fal<lb ed="#D" n="77" break="no"/>sum, ergo. Sequela apparet euidens. Minor
+              pro<lb ed="#D" n="78" break="no"/>batur. Voluntas vt voluntas est potentia libera,
+              <lb ed="#D" n="79"/>ergo non est natura vt sic. Probatur consequentia.
+              <lb ed="#D" n="80"/>Quoniam liberum vt fic distinguitur a naturali,
+              <lb ed="#D" n="81"/>etenim naturale est determinatum ad vnum,
+              libe<lb ed="#D" n="82" break="no"/>rum autem est indifferens ad opposita.
+              Confirma<lb ed="#D" n="83" break="no"/>tur. Nam sequitur, quod operatio libera vt sic sit
+              <lb ed="#D" n="84"/>naturalis: hoc autem est manifesta repugnantia,
+              er<lb ed="#D" n="85" break="no"/>go. Probatur sequela. Operatio libera procedit a
+              <lb ed="#D" n="86"/>voluntate vt est natura quaedam, ergo est naturalis.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e581">
+              <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Ad haec argumenta posset primum responderi,
+              <lb ed="#D" n="88"/>quod natura bifariam sumitur, primo vt idem sit
+              <lb ed="#D" n="89"/>quod essentia &amp; quidditas rei: &amp; si haec modo
+              su<lb ed="#D" n="90" break="no"/>matur concedendum est, quod natura
+              intellectua<lb ed="#D" n="91" break="no"/>lis sic est natura quaedam, &amp; similiter quod
+              volan<lb ed="#D" n="92" break="no"/>tas etiam vt libera potentia, est natura. Et natura
+              <lb ed="#D" n="93"/>sic sumpta nullo modo libertati opponitur, imo
+              <lb ed="#D" n="94"/>haec est natura &amp; essentia voluntatis, vr sit
+              poten<lb ed="#D" n="95" break="no"/>tia libera. Alio modo sumitur pro eo quod est
+              de<lb ed="#D" n="96" break="no"/>terminatum ad vnum &amp; in esse &amp; in operari: &amp; in
+              <lb ed="#D" n="97"/>hoc sensu habet difficultatem praesens dubitano
+              <lb ed="#D" n="98"/>an ratio naturae fit intrinsece clausa &amp; imbibita in
+              <lb ed="#D" n="99"/>quocunque particulari gradu rerum. Et Dominus
+              <lb ed="#D" n="100"/>Caietanus videtur respondere affirmatiue. Et iuxta
+              <lb ed="#D" n="101"/>eius mentem, argumenta facta sic videntur
+              dissol<lb ed="#D" n="102" break="no"/>uenda: quod natura in hoc sensu importat quidem
+              <lb ed="#D" n="103"/>aliquid determinatum ad vnum, sed non necessario
+              <lb ed="#D" n="104"/>requirit, quod sit totaliter determinatum ad vnum,
+              <lb ed="#D" n="105"/>sed potest contingere, quod aliqua natura sit
+              tota<lb ed="#D" n="106" break="no"/>liter determinata, vt reperitur in natura bruti, &amp;
+              <lb ed="#D" n="107"/>potest etiam aliqua natura esse partim determinata
+              <lb ed="#D" n="108"/>&amp; partim indifferens, &amp; eiusmodi est intellectualis
+              <lb ed="#D" n="109"/>natura. Igitur natura intellectualis &amp; similiter
+              vo<lb ed="#D" n="110" break="no"/>luntas, vt voluntas, hoc posteriore modo sunt
+              essen<lb ed="#D" n="111" break="no"/>tialiter natura, non tamen vt in plurimum solent
+              <lb ed="#D" n="112"/>appellari naturae, praesertim voluntas vt voluntas
+              <lb ed="#D" n="113"/>est, quia regulariter natura secundum
+              vsitaro<lb ed="#D" n="114" break="no"/>rem modum importat determinationem ad
+              <lb ed="#D" n="115"/>vnum.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e647">
+              <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Pro huius explicatione nota, quod libertas non
+              <lb ed="#D" n="117"/>importat omnimodam indifferentiam ad
+              vtrum<lb ed="#D" n="118" break="no"/>que oppositorum. Quoniam libertas est quaedam
+              <lb ed="#D" n="119"/>actualitas &amp; perfectio, at si solam importaret
+              indif<lb ed="#D" n="120" break="no"/>ferentiam, pura potentialitas esset &amp; non
+              perfe<lb ed="#D" n="121" break="no"/>ctio Et hoc patet manifeste in electione, in qua
+              <lb ed="#D" n="122"/>maxime explicatur voluntatis libertas: electio
+              <lb ed="#D" n="123"/>etiam formaliter includit determinationem ad
+              bo<lb ed="#D" n="124" break="no"/>num, nam non est nisi boni &amp; conuenientis:
+              super<lb ed="#D" n="125" break="no"/>posita tamen bonitate &amp; conuenientia ad finem
+              <lb ed="#D" n="126"/>saluatur indifferentia ad particularia bona. Igitur
+              <lb ed="#D" n="127"/>libertas formaliter loquendo intrinsece claudit
+              de<lb ed="#D" n="128" break="no"/>terminationem ad bonum adiuncta indifferentia
+              <lb ed="#D" n="129"/>circa bona particularia. Ex quo sequitur, quod in
+              <lb ed="#D" n="130"/>conceptu formali libertatis includitur ratio nature.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e683">
+              <lb ed="#D" n="131"/><milestone ed="#D" unit="p" rend="indent"/> Sed est argumentum, D. Thom, supra q. a 1. art.
+              <lb ed="#D" n="132"/>2. ad3. distinguit voluntatem vt natura est a
+              semet<lb ed="#D" n="133" break="no"/>ipsa prout est libera potentia, &amp; dicit, quod
+              ali<lb ed="#D" n="134" break="no"/>quis actus procedit a voluntate vt natura, &amp;
+              ali<lb ed="#D" n="135" break="no"/>quis procedit ab ipsa prout potentia libera est. Et
+              <lb ed="#D" n="136"/>hoc ipsum insinuat D. Thom. art 2. huius
+              quaestio<lb ed="#D" n="137" break="no"/>nis, &amp; placet ista distinctio multis grauissimis
+              auto<lb ed="#D" n="138" break="no"/>ribus: at si voluntas in quantum potentia libera, est
+              <lb ed="#D" n="139"/>formaliter natura vt diximus cum domino
+              Caieta<lb ed="#D" n="140" break="no"/>no, non potest habere locum ista distinctio ergo.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e709">
+              <pb ed="#D" n="566"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondetur primo, quod natura &amp;
+              in<lb ed="#D" n="2" break="no"/>clinatio naturalis quae reperitur in libera voluntate,
+              <lb ed="#D" n="3"/>potest considerari seorsum &amp; secundum se ipsam
+              <lb ed="#D" n="4"/>praecise: &amp; hoc modo considerata denominat
+              vo<lb ed="#D" n="5" break="no"/>Iuntatem naturam. Potest etiam considerari prout
+              <lb ed="#D" n="6"/>habet adiunctam indifferentiam ad oppositum
+              <lb ed="#D" n="7"/>vtrumque, &amp; isto modo considerata voluntatem
+              <lb ed="#D" n="8"/>denominat liberam potentiam. Secundo
+              respon<lb ed="#D" n="9" break="no"/>detur &amp; melius, in voluntate reperiri geminam
+              in<lb ed="#D" n="10" break="no"/>clinationem naturalem. Alteram pure naturalem
+              <lb ed="#D" n="11"/>&amp; omnino determinatam ad vnum ex quo sequitur
+              <lb ed="#D" n="12"/>quaedam operatio pure naturalis &amp; determinata
+              <lb ed="#D" n="13"/>saltem quoad specificationem. Et in omni
+              volun<lb ed="#D" n="14" break="no"/>tate siue rationali, siue intellectuali reperitur haec
+              <lb ed="#D" n="15"/>naturalis operatio respectu vltimi finis, quoniam
+              li<lb ed="#D" n="16" break="no"/>bertas non est circa finem, sed circa media per se
+              <lb ed="#D" n="17"/>loquedo, &amp; huiusmodi operatio procedit a
+              volun<lb ed="#D" n="18" break="no"/>tate vt natura est. Aliam inclinationem naturalem
+              <lb ed="#D" n="19"/>habet voluntas, quae non est totaliter naturalis &amp;
+              <lb ed="#D" n="20"/>determinata, sed adiunctam habens indifferentiam,
+              <lb ed="#D" n="21"/>&amp; haec inclinatio voluntatis ad rationem
+              commu<lb ed="#D" n="22" break="no"/>nem boni taliter est determinata, quod compatitur
+              <lb ed="#D" n="23"/>secum indifferentiam voluntatis circa particularia
+              <lb ed="#D" n="24"/>bona, ita vt possit velle vtrumque oppositorum,
+              <lb ed="#D" n="25"/>Hanc inclinationem habet voluntas circa media,
+              <lb ed="#D" n="26"/>praesertim illa, quae non habent necessariam
+              con<lb ed="#D" n="27" break="no"/>nexionem cum vltimo fine: &amp; voluntas considerata
+              <lb ed="#D" n="28"/>sub hac inclinatione appellatur potentia libera, &amp;
+              <lb ed="#D" n="29"/>operatio quae oritur ex ista inclinatione voluntatis
+              <lb ed="#D" n="30"/>dicitur procedere a voluntate non vt natura, sed vt
+              <lb ed="#D" n="31"/>libera potentia est.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e784">
+              <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Ex hoc sequitur, quod libertas voluntatis &amp;
+              <lb ed="#D" n="33"/>praesupponit naturam tanquam proximum
+              funda<lb ed="#D" n="34" break="no"/>mentum sui, &amp; formaliter etiam in ratione sua
+              in<lb ed="#D" n="35" break="no"/>cludit naturam: sed tamen natura quam
+              praesup<lb ed="#D" n="36" break="no"/>ponit, &amp; in qua fundatur, est pura natura
+              omnimo<lb ed="#D" n="37" break="no"/>dam habens determinationem ad vnum, est etiam
+              <lb ed="#D" n="38"/>inclinatio voluntatis ad vltimum finem. At natura
+              <lb ed="#D" n="39"/>quam includit formaliter libertas, non est pure
+              na<lb ed="#D" n="40" break="no"/>tura sed habens adiunctam indifferentiam. Ex hac
+              <lb ed="#D" n="41"/>doctrina intelligitur D. Thom. art. seq. &amp;
+              dissol<lb ed="#D" n="42" break="no"/>uuntur clarissime argumenta facta contra
+              solutio<lb ed="#D" n="43" break="no"/>nem ad secundum arg. quaestionis.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e814">
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum principale
+              responde<lb ed="#D" n="45" break="no"/>tur, quod natura vtroque modo ibi exposito
+              sumi<lb ed="#D" n="46" break="no"/>tur, &amp; in vtraque acceptione permittit libertatem
+              <lb ed="#D" n="47"/>in natura intellectuali, vt constat ex dictis.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3sje5-Dd1e828">
+          <head xml:id="dbzsth-a3sje5-Hd1e830">Articulus 2</head>
+          <head xml:id="dbzsth-a3sje5-Hd1e832" type="question-title">Utrum in angelo sit dilectio electiva</head>
+          <p xml:id="dbzsth-a3sje5-d1e835">
+            <lb ed="#D" n="48"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="49"/>Vtrum in Angelo sit dilectio electiua?
+          </p>
+          <div xml:id="dbzsth-a3sje5-Dd1e842">
+            <head xml:id="dbzsth-a3sje5-Hd1e844">Summa textus</head>
+            <p xml:id="dbzsth-a3sje5-d1e846">
+              <lb ed="#D" n="50"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e851">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. In Angelo reperitur vtraque dilectio &amp;
+              <lb ed="#D" n="52"/>naturalis &amp; electiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3sje5-Dd1e860">
+            <head xml:id="dbzsth-a3sje5-Hd1e862">Commentarium</head>
+            <p xml:id="dbzsth-a3sje5-d1e864">
+              <lb ed="#D" n="53"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a3sje5-Dd1e869">
+              <head xml:id="dbzsth-a3sje5-Hd1e871">Dubium 1</head>
+              <head xml:id="dbzsth-a3sje5-Hd1e873" type="question-title">An conclusio sit vera</head>
+              <p xml:id="dbzsth-a3sje5-d1e876">
+                <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo dubium est de conclusione,
+                pro<lb ed="#D" n="55" break="no"/>batur falsa. In angelo nulla est dilectio libera,
+                <lb ed="#D" n="56"/>ergo nec electiua. Probatur antecedens. Omnis
+                <lb ed="#D" n="57"/>libertas, vt autor est Diuus Thomas infra q. 8 art.
+                <lb ed="#D" n="58"/>1. fundatur in indifferentia intellectus: sed
+                intelle<lb ed="#D" n="59" break="no"/>ctus Angelicus nullam habet indifferentiam in su is
+                <lb ed="#D" n="60"/>iudicijs, ergo nec voluntas angelica habet
+                liberta<lb ed="#D" n="61" break="no"/>tem. Minor asseritur aD. Tho. hic, &amp; patet, quia
+                <lb ed="#D" n="62"/>intellectus angelicus simplici intuitu penetrat
+                om<lb ed="#D" n="63" break="no"/>nia, quae sunt in obiecto sibi proposito, ergo
+                sem<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>per iudicat eodem modo de obiecto proposito
+                si<lb ed="#D" n="65" break="no"/>bi, atque adeo non habet indifferentiam,
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e907">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Pro resolutione nota, quod in aliqua re duo
+                <lb ed="#D" n="67"/>possunt ab intellectu considerari, alterum an sit vera
+                <lb ed="#D" n="68"/>vel falsa, alterum an sit conueniens, vel repugnans
+                <lb ed="#D" n="69"/>fini intento. Primum pertinet ad intellectum &amp;
+                iu<lb ed="#D" n="70" break="no"/>dicium speculatiuum, secundum vero ad
+                intelle<lb ed="#D" n="71" break="no"/>ctum &amp; iudicium practicum.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e924">
+                <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Secundo est notandum, quod veritas rei ita est
+                <lb ed="#D" n="73"/>determinata, vt non possint duo opposita esse vera
+                <lb ed="#D" n="74"/>simul: at conuenientia ad finem non habet
+                simi<lb ed="#D" n="75" break="no"/>lem determinationem, sed frequenter contingit,
+                <lb ed="#D" n="76"/>quod vtrumque oppositorum sit conueniens ad
+                <lb ed="#D" n="77"/>eundem finem propter diuersos respectus. Ex hoc
+                <lb ed="#D" n="78"/>sequitur, quod intellectus angelicus, qui non
+                po<lb ed="#D" n="79" break="no"/>test decipi circa veritatem rei sibi propositae, eo
+                <lb ed="#D" n="80"/>quod penetrat simplici intuitu quidquid est in illa,
+                <lb ed="#D" n="81"/>habet plenam determinationem circa iudicium de
+                <lb ed="#D" n="82"/>veritate aut falsitate rei: non autem habet
+                omni<lb ed="#D" n="83" break="no"/>modam determinationem circa iudicium de
+                con<lb ed="#D" n="84" break="no"/>uenientia rei ad finem, eo quod ipsa conuenientia
+                <lb ed="#D" n="85"/>non est totaliter determinata a parte rei. Et quoniam
+                <lb ed="#D" n="86"/>voluntas angelica non dirigitur in suis actionibus a
+                <lb ed="#D" n="87"/>iudicio speculatiuo, quod sit de veritate rei sed a
+                <lb ed="#D" n="88"/>iudicio practico de rei conuenientia ad finem:
+                idcir<lb ed="#D" n="89" break="no"/>co non habet plenam determinationem ad vnum, sed
+                <lb ed="#D" n="90"/>libertatem radicatam in indifferentia iudicij practici.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e970">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumentum igitur respondetur, quod
+                in<lb ed="#D" n="92" break="no"/>tellectus speculatiuus angeli est plene
+                determina<lb ed="#D" n="93" break="no"/>tus in suis iudicijs, non autem practicus intellectus,
+                <lb ed="#D" n="94"/>in cuius indifferentia radicatur libertas.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3sje5-Dd1e986">
+          <head xml:id="dbzsth-a3sje5-Hd1e988">Articulus 3</head>
+          <head xml:id="dbzsth-a3sje5-Hd1e990" type="question-title">Utrum angelus diligat se ipsum naturali dilectione</head>
+          <p xml:id="dbzsth-a3sje5-d1e993">
+            <lb ed="#D" n="95"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="96"/>Vtrum Angelus diligat se ipsum
+            <lb ed="#D" n="97"/>naturali dilectione.
+          </p>
+          <div xml:id="dbzsth-a3sje5-Dd1e1002">
+            <head xml:id="dbzsth-a3sje5-Hd1e1004">Summa textus</head>
+            <p xml:id="dbzsth-a3sje5-d1e1006">
+              <lb ed="#D" n="98"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e1011">
+              <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Angelus seipsum diligit naturali
+              dile<lb ed="#D" n="100" break="no"/>ctione &amp; electiua.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3sje5-Dd1e1021">
+          <head xml:id="dbzsth-a3sje5-Hd1e1023">Articulus 4</head>
+          <head xml:id="dbzsth-a3sje5-Hd1e1025" type="question-title">Utrum unus angelus naturali dilectione alium diligat sicut se ipsum</head>
+          <p xml:id="dbzsth-a3sje5-d1e1028">
+            <lb ed="#D" n="101"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="102"/>Vtrum vnus Angelus naturali dilectione alium
+            <lb ed="#D" n="103"/>diligat sicut se ipsum?
+          </p>
+          <div xml:id="dbzsth-a3sje5-Dd1e1037">
+            <head xml:id="dbzsth-a3sje5-Hd1e1039">Summa textus</head>
+            <p xml:id="dbzsth-a3sje5-d1e1041">
+              <lb ed="#D" n="104"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e1046">
+              <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est. Vnus Angelus naturali
+              dile<lb ed="#D" n="106" break="no"/>ctione alium diligit, quatenus conuenit cum ipse in
+              <lb ed="#D" n="107"/>natura.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e1056">
+              <lb ed="#D" n="108"/>Secunda conclusio quae habetur ad tertium. Haec
+              natura<lb ed="#D" n="109" break="no"/>lis dilectio non potest remoueri a daemonibus quamuis vnus
+              <lb ed="#D" n="110"/>ex damnatis possit odio habere alium, quatenus habent
+              di<lb ed="#D" n="111" break="no"/>uersitatem inter sese secundum gratiam, iustitiam, &amp; alias
+              <lb ed="#D" n="112"/>particulares rationes.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3sje5-Dd1e1071">
+          <head xml:id="dbzsth-a3sje5-Hd1e1073">Articulus 5</head>
+          <head xml:id="dbzsth-a3sje5-Hd1e1075" type="question-title">Utrum angelus naturali dilectione diligat Deum</head>
+          <p xml:id="dbzsth-a3sje5-d1e1078">
+            <lb ed="#D" n="113"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="114"/>Vtrum Angelus naturali dilectione
+            <lb ed="#D" n="115"/>diligat Deum?
+          </p>
+          <div xml:id="dbzsth-a3sje5-Dd1e1087">
+            <head xml:id="dbzsth-a3sje5-Hd1e1089">Summa textus</head>
+            <p xml:id="dbzsth-a3sje5-d1e1091">
+              <lb ed="#D" n="116"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e1096">
+              <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Onclusio est affirmatiua.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e1102">
+              <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio, quae habetur in solutione ad
+              <pb ed="#D" n="567"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>animum. Nullus angelus potest odio habere Deum, prout
+              <lb ed="#D" n="2"/>est bonum commune naturae: potest autem quatenus
+              consi<lb ed="#D" n="3" break="no"/>derat Deum secundum particulares rationes, &amp; prout est
+              <lb ed="#D" n="4"/>causa aliquorum effectuum, quos detestatur ipse Angelus;
+              <lb ed="#D" n="5"/>&amp; ita daemones odio habent Deum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3sje5-Dd1e1124">
+            <head xml:id="dbzsth-a3sje5-Hd1e1126">Commentarium</head>
+            <p xml:id="dbzsth-a3sje5-d1e1128">
+              <lb ed="#D" n="6"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e1133">
+              <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="initial"/> Notandum est in hoc articulo, quod sicut in
+              <lb ed="#D" n="8"/>angelo reperitur duplex amor, amicitiae &amp;
+              <lb ed="#D" n="9"/>concupiscentiae, vt exponit D. Tho. art. 3. ita
+              opor<lb ed="#D" n="10" break="no"/>tet distinguere diuersa obiecta voluntatis angelicae.
+              <lb ed="#D" n="11"/>Tria igitur obiecta sunt, ad quae terminatur amor
+              <lb ed="#D" n="12"/>amicitiae in angelis, scilicet, ipsemet angelus, Deus
+              <lb ed="#D" n="13"/>&amp; caeteri angelt, &amp; vt in plurimum possumus etiam
+              <lb ed="#D" n="14"/>connumerare hominem inter haec obiecta, quatenus
+              <lb ed="#D" n="15"/>secundum animam rationalem attingit gradum
+              in<lb ed="#D" n="16" break="no"/>tellectualis naturae. Caetera autem bona
+              particula<lb ed="#D" n="17" break="no"/>ria quaecunque illa sint, pertinere possunt ad
+              amo<lb ed="#D" n="18" break="no"/>rem concupiscentiae voluntatis angelicae, non
+              au<lb ed="#D" n="19" break="no"/>tem ad amorem amicitiae. Et de his bonis quaeritur
+              <lb ed="#D" n="20"/>an dilectione naturali diligantur ab angelo?
+            </p>
+            <p xml:id="dbzsth-a3sje5-d1e1167">
+              <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Dicendum est cum Diuo Thom. artic. 3. quod
+              <lb ed="#D" n="22"/>si fuerint bona connaturalia ipsi Angelo, &amp; quae
+              <lb ed="#D" n="23"/>maxime spectant ad eius perfectionem, vt viuere,
+              <lb ed="#D" n="24"/>intelligere, naturali amore concupiscentiae
+              dili<lb ed="#D" n="25" break="no"/>guntur. Caetera autem bona particularia amantur
+              <lb ed="#D" n="26"/>dilectione electiua. Itaque proportionabiliter in
+              <lb ed="#D" n="27"/>amore bonorum particularium, loquendum est in
+              <lb ed="#D" n="28"/>angelis, sicut 1. 2. quaestio. 10. artic. I. dici solet in
+              <lb ed="#D" n="29"/>hominibus. Legatur D. Thom. ibi &amp; quaest. 22. de
+              <lb ed="#D" n="30"/>veritate art. 5. &amp; 6. Et in praesentia de amore
+              con<lb ed="#D" n="31" break="no"/>cupiscentiae nullum aliud verbum addendum est,
+              <lb ed="#D" n="32"/>quoniam concupiscentiae amor regulatur per
+              amo<lb ed="#D" n="33" break="no"/>rem amicitiae Id tamen aduertendum est, quod
+              li<lb ed="#D" n="34" break="no"/>cet Deus per se primo pertineat ad amorem
+              amici<lb ed="#D" n="35" break="no"/>tiae angelicae, secundario tamen pertinet ad
+              amo<lb ed="#D" n="36" break="no"/>rem concupiscentiae, quatenus ex illo angelus
+              po<lb ed="#D" n="37" break="no"/>test participare suam foelicitatem formalem, &amp;
+              ce<lb ed="#D" n="38" break="no"/>tera bona particularia; sicuti etiam &amp; a nobis
+              <lb ed="#D" n="39"/>amatur Deus, non solum amore amicitiae per
+              cha<lb ed="#D" n="40" break="no"/>ritatem, sed amore concupiscentiae per spem.
+            </p>
+            <div xml:id="dbzsth-a3sje5-Dd1e1214">
+              <head xml:id="dbzsth-a3sje5-Hd1e1216">Dubium 1</head>
+              <head xml:id="dbzsth-a3sje5-Hd1e1218" type="question-title">Utrum dilectio naturalis angeli sit naturalis non solum quoad specificationem, sed etiam quoad exercitium</head>
+              <p xml:id="dbzsth-a3sje5-d1e1221">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Dubitatur ergo, Vtrum dilectio naturalis
+                an<lb ed="#D" n="42" break="no"/>geli circa illa tria bona recensita sit naturalis, non
+                <lb ed="#D" n="43"/>solum quoad specificationem, sed etiam quoad
+                <lb ed="#D" n="44"/>exercitium? Vniuersi Theologi graues fatentur
+                il<lb ed="#D" n="45" break="no"/>lum esse naturalem &amp; necessarium, quoad
+                specifi<lb ed="#D" n="46" break="no"/>cationem. Docent autem quidam doctissimi inter
+                <lb ed="#D" n="47"/>quos est Ferrar. 3. cont. gent. cap. 109. quod nullus
+                <lb ed="#D" n="48"/>amor est naturalis &amp; necessarius in angelo, quoad
+                <lb ed="#D" n="49"/>exercitium, nec etiam amor sui ipsius Quae
+                senten<lb ed="#D" n="50" break="no"/>tia quibusdam videtur probabilis. Quoniam ratio
+                <lb ed="#D" n="51"/>Diui Thomae, qua in articulo primo huius
+                quae<lb ed="#D" n="52" break="no"/>stionis probat, in angelo reperiri naturalem
+                amo<lb ed="#D" n="53" break="no"/>rem, tantum conuincit de natutalitate
+                specificatio<lb ed="#D" n="54" break="no"/>nis, vt ibi Dominus Caietanus aduertit. Praeterea
+                <lb ed="#D" n="55"/>omnia argumenta quae induci solent, pro
+                contra<lb ed="#D" n="56" break="no"/>ria sententia, habent apparentem solutionem. Sed
+                <lb ed="#D" n="57"/>nihilominus opposita sententia est multo
+                probabi<lb ed="#D" n="58" break="no"/>lior &amp; communior.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1264">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1270">
+                <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Dilectio qua angelus seipsum diligit, est
+                neces<lb ed="#D" n="61" break="no"/>saria, quoad exercitium. Probatur primo.
+                Cogni<lb ed="#D" n="62" break="no"/>tio qua angelus seipsum cognoscit, est necessaria
+                <lb ed="#D" n="63"/>quoad exercitium, vt supra dictum est, quaest. 58.
+                <lb ed="#D" n="64"/>ergo &amp; dilectio, qua se ipsum diligit, quoniam
+                a<lb ed="#D" n="65" break="no"/>ctus voluntatis debet esse proportionatus
+                cogni<lb ed="#D" n="66" break="no"/>tioni, per quam regulatur. Huic argumento
+                res<cb ed="#D" n="b"/><lb ed="#D" n="67" break="no"/>pondet Ferrar. quod cognitio speculatiua, qua
+                an<lb ed="#D" n="68" break="no"/>gelus se ipsum cognoscit, necessaria est quoad
+                exer<lb ed="#D" n="69" break="no"/>citium: secus autem est de cognitione practica sui,
+                <lb ed="#D" n="70"/>qua iudicat se ipsum esse diligendum &amp; amandum.
+                <lb ed="#D" n="71"/>Sed adhuc contra istam solutionem arguitur Non
+                <lb ed="#D" n="72"/>minorem proportionem habet &amp;
+                connaturalita<lb ed="#D" n="73" break="no"/>tem cum intellectu angeli cognitio practica sui
+                <lb ed="#D" n="74"/>quam cognitio speculatiua, ergo tam necessaria est
+                <lb ed="#D" n="75"/>atque speculatiua cognitio quoniam tota necessitas
+                <lb ed="#D" n="76"/>in connaturalitate fundatur.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1313">
+                Et confirmatur. Hoc
+                <lb ed="#D" n="77"/>ipso quod angelus cognoscit totam sui
+                perfectio<lb ed="#D" n="78" break="no"/>nem, naturaliter videtur resultare iudicium, quo
+                <lb ed="#D" n="79"/>iudicat amandam esse illam tantam perfectionem
+                <lb ed="#D" n="80"/>a sua voluntate propria, cui illa perfectio est
+                con<lb ed="#D" n="81" break="no"/>naturalis, &amp; omnino proportionata, ergo practica
+                <lb ed="#D" n="82"/>cognitio sui necessaria est in angelo quoad
+                exerci<lb ed="#D" n="83" break="no"/>tium.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1331">
+                Secundo probatur ista conclusio. Voluntas
+                <lb ed="#D" n="84"/>angeli non potest cessare totaliter ab omni
+                opera<lb ed="#D" n="85" break="no"/>tione, eo quod est potentia vitalis, sicut dictum est
+                <lb ed="#D" n="86"/>superius de intellectu, &amp; expresse dicit Diuus Tho.
+                <lb ed="#D" n="87"/>secundo contra gentes, cap. 97. &amp; in q. 16. de
+                ma<lb ed="#D" n="88" break="no"/>lo, artic. 2. ad sextum. Sed omnis operatio
+                volun<lb ed="#D" n="89" break="no"/>tatis angelicae fundatur in amore proprio ipsius
+                an<lb ed="#D" n="90" break="no"/>geli, quoniam amicabilia quae sunt ad alterum veniunt
+                <lb ed="#D" n="91"/>ex amicabilibus, quae sunt ad nos.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1351">
+                Tertio probatur.
+                <lb ed="#D" n="92"/>Operatio voluntatis angeli, qua se ipsum diligit, est
+                <lb ed="#D" n="93"/>omnino proportionata ipsi voluntati, &amp; non est
+                <lb ed="#D" n="94"/>impeditiua aleerius cuiuspiam operationis, nullum
+                <lb ed="#D" n="95"/>fastidium generat, imo quam plurimum delectat,
+                <lb ed="#D" n="96"/>ergo nulla est ratio, propter quam Angelus ab
+                <lb ed="#D" n="97"/>illa cesset.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1367">
+                Confirmatur. Voluntas non potest
+                ces<lb ed="#D" n="98" break="no"/>sare ab aliqua operatione semel habita nisi vel
+                for<lb ed="#D" n="99" break="no"/>maliter, siue virtualiter repraesentetur illi in
+                ra<lb ed="#D" n="100" break="no"/>tione boni &amp; conuenientis illa cessatio: sed nulla
+                <lb ed="#D" n="101"/>ratio conuenientiae potest repraesentari voluntati
+                <lb ed="#D" n="102"/>circa cessationem a proprio amore, ergo. Minor
+                <lb ed="#D" n="103"/>constat ex argumento praecedenti.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1383">
+                <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="105"/>Amor, quo voluntas angelica Deum amat,
+                pro<lb ed="#D" n="106" break="no"/>ut est bonum vniuersale naturae, non solum est
+                na<lb ed="#D" n="107" break="no"/>turalis &amp; necessarius quoad specificationem: sed
+                e<lb ed="#D" n="108" break="no"/>tiam quoad exercitium. In prima parte
+                conclusio<lb ed="#D" n="109" break="no"/>nis conueniunt omnes fere Theologi in 2. dist. 3.
+                <lb ed="#D" n="110"/>&amp; 4. &amp; in 3. dist. 27. Imo fere omnes consentiunt
+                <lb ed="#D" n="111"/>D. Tho. in arti. 5. huius quaestionis angelum
+                natu<lb ed="#D" n="112" break="no"/>raliter Deum magis quam se ipsum diligere. A qua
+                <lb ed="#D" n="113"/>sententia non recedit Scotus quamuis non probet
+                <lb ed="#D" n="114"/>rationem D. Thomae, nec illud exemplum allatum
+                <lb ed="#D" n="115"/>aD. Thom. de inclinatione partis naturalis ad
+                bo<lb ed="#D" n="116" break="no"/>num totius. De qua re disserit dominus Caretanus
+                <lb ed="#D" n="117"/>hic, &amp; disputatur copiosius tanquam in proprio
+                lo<lb ed="#D" n="118" break="no"/>co 2. 2. q. 26. artic. 3. Oppositum huius docuit
+                Ga<lb ed="#D" n="119" break="no"/>briel in3. dist. 29. q. vnica. Sed sententia eius est
+                <lb ed="#D" n="120"/>improbabilis. Et fundamentum, cui potest inniti, est
+                <lb ed="#D" n="121"/>illa vulgaris propositio. Amicabilia quae sunt &amp;c.
+                <lb ed="#D" n="122"/>quae propositio explicatur optime aD. Thoma ad
+                <lb ed="#D" n="123"/>primum hic, quod est intelligenda de bonis
+                parti<lb ed="#D" n="124" break="no"/>cularibus. Nam in bono vniuersali, a quo pendet
+                e<lb ed="#D" n="125" break="no"/>tiam proprium bonum amantis, e contra res se
+                ha<lb ed="#D" n="126" break="no"/>bet, quoniam ab amore illius boni vniuersalis
+                pen<lb ed="#D" n="127" break="no"/>det amor cuiuscunque boni particularis etiam.
+                <lb ed="#D" n="128"/>Quidam Theologi dicunt ad explicandum, quod
+                <lb ed="#D" n="129"/>voluntas magis quidem diligit bonum diuinum
+                <lb ed="#D" n="130"/>quam proprium, prius autem diligit bonum
+                pro<lb ed="#D" n="131" break="no"/>prium quam diuinum. Incipit enim ad
+                imper<lb ed="#D" n="132" break="no"/>fectiori. Haec expositio mihi non probatur.
+                Quo<lb ed="#D" n="133" break="no"/>niam amor boni diuini vniuersalis est amor finis:
+                <lb ed="#D" n="134"/>amor vero proprius est amor medij, bonum enim
+                <pb ed="#D" n="568"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>particulare etiam proprium amatur vt medium ad
+                <lb ed="#D" n="2"/>bonum vniuersale diuinum, alias esset inordinatus
+                <lb ed="#D" n="3"/>amor, amor autem finis prior est simpliciter saltem
+                <lb ed="#D" n="4"/>prioritate naturae quam amor medij, ergo,
+                Secun<lb ed="#D" n="5" break="no"/>da pars conclusionis non est tam certa sicut
+                prae<lb ed="#D" n="6" break="no"/>cedens: est tamen valde probabilis tanta
+                probabi<lb ed="#D" n="7" break="no"/>litate, quantam habet praecedens conclusio de amore
+                <lb ed="#D" n="8"/>proprio. Probatur. Amor proprius fundatur in
+                a<lb ed="#D" n="9" break="no"/>more diuini boni vniuersalis, ad ipsumque
+                redu<lb ed="#D" n="10" break="no"/>citur, alias enim esset inordinatus, ergo si proprius
+                <lb ed="#D" n="11"/>amor in angelo est naturalis &amp; necessarius quoad
+                <lb ed="#D" n="12"/>exercitium, etiam amor diuini boni vniuersalis erit
+                <lb ed="#D" n="13"/>hoc modo necessarius.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1486">
+                Confirmatur. Angelus
+                ma<lb ed="#D" n="14" break="no"/>iorem habet inclinationem naturalem ad
+                aman<lb ed="#D" n="15" break="no"/>dum diuinum bonum, quam proprium: ergo non
+                <lb ed="#D" n="16"/>minus necessitatur ad amorem diuini boni quam
+                <lb ed="#D" n="17"/>boni proprij. Probatur consequentia quoniam
+                ne<lb ed="#D" n="18" break="no"/>cessitas oritur ex inclinatione naturali voluntatis.
+                <lb ed="#D" n="19"/>Sed rogat quis, vtrum amor quo angelus diligit
+                <lb ed="#D" n="20"/>Deum sit idem numero adus cum amore, quo se
+                <lb ed="#D" n="21"/>ipsum diligit?
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1507">
+                Respondetur, quod licet posset
+                vt<lb ed="#D" n="22" break="no"/>cunque sustineri, quod sunt diuersi actus tamen
+                <lb ed="#D" n="23"/>probabilissimum est, quod est vnus atque idem.
+                <lb ed="#D" n="24"/>Probatur. Eadem cognitione numero, qua angelus
+                <lb ed="#D" n="25"/>cognoscit suam essentiam, cognoscit &amp; Deum
+                au<lb ed="#D" n="26" break="no"/>torem naturae, vt supra quaest. 56. dictum est, ergo
+                <lb ed="#D" n="27"/>eodem amore diligit Deum. Antecedens recipitur
+                <lb ed="#D" n="28"/>ab omnibus &amp; consequentia probatur ex
+                propor<lb ed="#D" n="29" break="no"/>tione quam habet operatio voluntatis ad
+                opera<lb ed="#D" n="30" break="no"/>tionem intellectus.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1529">
+                Secundo probatur. Angelus
+                <lb ed="#D" n="31"/>vnica cognitione fertur in principium &amp; in
+                conclu<lb ed="#D" n="32" break="no"/>sionem, ergo &amp; vnico amore fertur in finem &amp; in
+                <lb ed="#D" n="33"/>medium: quoniam finis ita se habet in practicis
+                si<lb ed="#D" n="34" break="no"/>cut principium in speculatiuis. Denique tertio
+                <lb ed="#D" n="35"/>probatur. Nostra voluntas quae imperfectior est,
+                <lb ed="#D" n="36"/>vnico actu potest amare bonum proprium &amp;
+                bo<lb ed="#D" n="37" break="no"/>num diuinum, medium &amp; finem, ergo id ipsum a
+                <lb ed="#D" n="38"/>fortiori reperitur in voluntate angeli.
+                <lb ed="#D" n="39"/>TERTIA ET VLTIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1551">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Amor quo vnus angelus diligit alium, est neces.
+                <lb ed="#D" n="41"/>sarius &amp; naturalis quoad specificationem, non
+                au<lb ed="#D" n="42" break="no"/>tem quoad exercitium. Prima pars conclusionis est
+                <lb ed="#D" n="43"/>sententia Diui Thom. artic. A. praecedenti, quae
+                sa<lb ed="#D" n="44" break="no"/>tis probatur aD. Thom. &amp; est communis
+                senten<lb ed="#D" n="45" break="no"/>tia apud omnes Theologos. Secunda pars
+                conclu<lb ed="#D" n="46" break="no"/>sionis probatur primo. Cognitio qua vnus
+                ange<lb ed="#D" n="47" break="no"/>lus alium cognoscit, non est necessaria quoad
+                exer<lb ed="#D" n="48" break="no"/>citium: potest enim vnus angelus cessare a
+                cogni<lb ed="#D" n="49" break="no"/>tione actuali cuiuscunque alterius angeli, ergo &amp;
+                <lb ed="#D" n="50"/>amor quo vnus angelus diligit alium non est
+                ne<lb ed="#D" n="51" break="no"/>cessarius quoad exercitium. Probatur
+                consequen<lb ed="#D" n="52" break="no"/>tia. Quoniam actus voluntatis regulatur per actum
+                <lb ed="#D" n="53"/>intellectus, ergo impossibile est, quod actus volun.
+                <lb ed="#D" n="54"/>tatis circa aliquod obiectum sit necessarius quo ad
+                <lb ed="#D" n="55"/>exercitium, si actus intellectus circa idem
+                obie<lb ed="#D" n="56" break="no"/>cum non fit necessarius quo ad exercitium.
+                Prae<lb ed="#D" n="57" break="no"/>terea probatur secundo. Quoniam bonitas quae est
+                <lb ed="#D" n="58"/>in vno angelo, non habet, quod possit totaliter
+                ne<lb ed="#D" n="59" break="no"/>cessitare ad amorem sui voluntatem alterius
+                ange<lb ed="#D" n="60" break="no"/>li, ergo. Probatur antecedens. Quoniam illa
+                bo<lb ed="#D" n="61" break="no"/>nitas nec est totalis bonitas sicut bonitas diuina,
+                <lb ed="#D" n="62"/>nec habet omnimodam coniunctionem cum
+                vo<lb ed="#D" n="63" break="no"/>luntate alterius angeli, sicut habet propria essentia
+                <lb ed="#D" n="64"/>vnius angeli cum suamet voluntate, ergo non habet
+                <lb ed="#D" n="65"/>vnde totaliter necessitetur.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1611">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Ex hoc sequitur, quod cum D. Thom. arti.
+                pre<lb ed="#D" n="67" break="no"/>cedenti ad vltimum dicit, quod amor naturalis
+                <lb ed="#D" n="68"/>quo vnus angelus alium diligit, non potest
+                remo<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>ueri ctiam a daemonibus, non debet intelligi de
+                <lb ed="#D" n="70"/>amore actuali: quoniam vt constat ex dictis, potest
+                <lb ed="#D" n="71"/>angelus siue bonus siue malus cessare ab omni
+                a<lb ed="#D" n="72" break="no"/>ctuali amore alterius angeli. Vnde sensus D. Tho.
+                <lb ed="#D" n="73"/>est, quod non potest remoueri etiam a
+                daemoni<lb ed="#D" n="74" break="no"/>bus illa inclinatio naturalis, quam habet vnus
+                an<lb ed="#D" n="75" break="no"/>gelus ad amandum alium angelum, ita vt possit
+                il<lb ed="#D" n="76" break="no"/>lum odio habere, quatenus conuenit cum ipso in
+                <lb ed="#D" n="77"/>natura: nam secundum alias particularitates potest
+                <lb ed="#D" n="78"/>vnus angelus alium quemlibet odio habere.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a3sje5-Dd1e1646">
+              <head xml:id="dbzsth-a3sje5-Hd1e1648">Dubium 2</head>
+              <head xml:id="dbzsth-a3sje5-Hd1e1650" type="question-title">Utrum unus angelus inclinetur magis naturaliter ad amandum alium angelum excellentissimum quam angelum sibi propinquiorem in natura intellectuali</head>
+              <p xml:id="dbzsth-a3sje5-d1e1653">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Sed est aliud breue dubium, Vtrum vnus
+                ange<lb ed="#D" n="80" break="no"/>lus inclinetur magis naturaliter ad amandum alium
+                <lb ed="#D" n="81"/>angelum excellentissimum, quam ad amandum
+                an<lb ed="#D" n="82" break="no"/>gelum sibi propinquiorem in natura intellectuali? vt
+                <lb ed="#D" n="83"/>verbi gratia. vtrum angelus infimi ordinis magis
+                <lb ed="#D" n="84"/>inclinetur ad amandum angelum supremae
+                hierar<lb ed="#D" n="85" break="no"/>chiae, quam ad diligendum alios angelos eiusdem
+                <lb ed="#D" n="86"/>hierarchiae?
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1674">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Pro resolutione supponendum est ex communi
+                <lb ed="#D" n="88"/>sententia Theologorum, quod vnus amor potest esse
+                <lb ed="#D" n="89"/>maior altero tripliciter, primo obiectiue, secundo
+                <lb ed="#D" n="90"/>appretiatiue, tertio intensiue. Hoc supposito sit
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1686">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1693">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Vnus angelus magis obiectiue inclinatur ad
+                <lb ed="#D" n="93"/>amandum angelum perfectiorem, quam angelum
+                <lb ed="#D" n="94"/>minus perfectum sibi coniunctum &amp; similiorem.
+                <lb ed="#D" n="95"/>Probatur. Inclinatur ad hoc quod velit maius
+                bo<lb ed="#D" n="96" break="no"/>num angelo perfectiori quam minus perfecto
+                <lb ed="#D" n="97"/>etiam sibi similiori &amp; coniunctiori: sed in hoc
+                <lb ed="#D" n="98"/>consistit esse maiorem amorem obiectiue, quod
+                <lb ed="#D" n="99"/>desideretur alicui maius bonum, ergo. Probatur
+                <lb ed="#D" n="100"/>maior. Angelus quo perfectior est, eo magis est
+                <lb ed="#D" n="101"/>capax maioris boni naturalis, ergo rectitudo
+                amo<lb ed="#D" n="102" break="no"/>ris naturalis expostulat, vt illi ametur maius
+                bo<lb ed="#D" n="103" break="no"/>num.
+              </p>
+              <p xml:id="dbzsth-a3sje5-d1e1723">
+                <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO
+                <lb ed="#D" n="105"/>Probabilis. Vnus angelus naturaliter inclinatur
+                <lb ed="#D" n="106"/>ad magis amandum appreciatiue &amp; intensiue alium
+                <lb ed="#D" n="107"/>angelum sibi coniunctiorem &amp; similiorem, quam
+                <lb ed="#D" n="108"/>angelum magis perfectum. Probatur conclusio.
+                <lb ed="#D" n="109"/>Tota inclinatio naturalis, qua vnus angelus
+                inclina<lb ed="#D" n="110" break="no"/>tur ad alium amandum, fundatur in conuenientia &amp;
+                <lb ed="#D" n="111"/>similitudine naturali, quam angeli habent inter
+                <lb ed="#D" n="112"/>sese, vt D. Thom. exponit in art. 4. ergo
+                natura<lb ed="#D" n="113" break="no"/>liter vnus angelus magis diligit angelum sibi
+                pro<lb ed="#D" n="114" break="no"/>pinquiorem &amp; similiorem, quam alium
+                quemcun<lb ed="#D" n="115" break="no"/>que etiam magis perfectum: sed vt probauimus
+                <lb ed="#D" n="116"/>conclusione praecedenti, non diligit magis
+                obiecti<lb ed="#D" n="117" break="no"/>ue, ergo appretiatiue &amp; intensiue. Et confirmatur.
+                <lb ed="#D" n="118"/>Vnus angelus naturali dilectione diligit alium
+                si<lb ed="#D" n="119" break="no"/>cut se ipsum, idest, ad modum quo se seipsum diligit
+                <lb ed="#D" n="120"/>proportionabiliter, vt D. Thom. exponit art.
+                prae<lb ed="#D" n="121" break="no"/>cedenti ad secundum, sed vnus angelus obiectiue
+                <lb ed="#D" n="122"/>magis diligit alium quam seipsum, quia vult illi
+                <lb ed="#D" n="123"/>maius bonum, diligit autem se ipsum maiore
+                dile<lb ed="#D" n="124" break="no"/>dione appretiatiue &amp; intensiue, ergo eodem modo
+                <lb ed="#D" n="125"/>proportionabiliter se habet in amore, quo diligit
+                <lb ed="#D" n="126"/>angelos sibi coniunctiores, etiam si sint minus
+                per<lb ed="#D" n="127" break="no"/>fecti.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 100</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 100</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="493"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2qe50"><!-- p1q100 -->
+        <head xml:id="dbzsth-b2qe50-Hd1e101">Quaestio 100</head>
+        <head xml:id="dbzsth-b2qe50-Hd1e103" type="question-title">De conditione prolis generandae quantum ad iustitiam</head>
+        <p xml:id="dbzsth-b2qe50-d1e106">
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="60"/>QVAESTIO C.
+          <lb ed="#D" n="61"/>De conditione prolis generandae
+          <lb ed="#D" n="62"/>quantum ad iustitiam.
+        </p>
+        <div xml:id="dbzsth-b2qe50-Dd1e117">
+          <head xml:id="dbzsth-b2qe50-Hd1e119">Expositio quaestionis</head>
+          <p xml:id="dbzsth-b2qe50-d1e121">
+            <lb ed="#D" n="63"/>Expositio Quaestionis.
+          </p>
+          <p xml:id="dbzsth-b2qe50-d1e126">
+            <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est primo, quod haec doctrina D.
+            <lb ed="#D" n="65"/>Thom. est communis Doctoribus
+            Schola<lb ed="#D" n="66" break="no"/>sticis in dist. 20. eam tenet Richardus arti. 2. q. 3.
+            <lb ed="#D" n="67"/>&amp; AEgid. art. 2. quaest. 4. &amp; Gabr. quaest. vnica art.
+            <lb ed="#D" n="68"/>2. &amp; alij, quamuis quod illi pueri nascerentur non
+            <lb ed="#D" n="69"/>solum in iustitia originali, sed etiam in gratia
+            gra<lb ed="#D" n="70" break="no"/>tum faciente, quod docet D. Thom. arti. 1. ad
+            se<lb ed="#D" n="71" break="no"/>cundum, non teneant illi authores. Sed in hoc
+            con<lb ed="#D" n="72" break="no"/>ueniunt cum D. Thom. illiauthores, qui
+            opinan<lb ed="#D" n="73" break="no"/>tur, quod primi parentes creati sunt non solum in
+            <lb ed="#D" n="74"/>iustitia originali, sed etiam in gratia gratum
+            facien<lb ed="#D" n="75" break="no"/>te, de quibus diximus quaest. 95. art. 1.
+          </p>
+          <p xml:id="dbzsth-b2qe50-d1e156">
+            <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Secundo lnotandum quod Durandus in illa
+            <lb ed="#D" n="77"/>dist. 20, quaest. 5. quamuis in conclusione teneat
+            <lb ed="#D" n="78"/>cum D. Thom, impugnat tamen rationem eius
+            <lb ed="#D" n="79"/>nolens admitteres quod iustitia originalis
+            trans<lb ed="#D" n="80" break="no"/>funderetur in posteros per generationem:
+            propte<lb ed="#D" n="81" break="no"/>rea quod est donum supernaturale Dei. Et idem
+            <lb ed="#D" n="82"/>habet etiam Gab. in illo arti. 2. Sed haec
+            difficul<lb ed="#D" n="83" break="no"/>tas facile potest componi ex doctrina D. Thom:
+            <lb ed="#D" n="84"/>&amp; Caietan. in arti. 1. ad secundum. Ex qua
+            habe<lb ed="#D" n="85" break="no"/>tur, quod iustitia originalis non transfunderetur
+            <lb ed="#D" n="86"/>virtute seminali; sed sicut anima esset immediate a
+            <lb ed="#D" n="87"/>Deo, ita etiam esset iustitia originalis: Caeterum
+            si<lb ed="#D" n="88" break="no"/>cut homo attingeret vnionem animae cum
+            corpo<lb ed="#D" n="89" break="no"/>re, ita etiam attingeret vnionem animae habentis
+            <lb ed="#D" n="90"/>iustitiam originalem ex dono Dei concesso toti
+            na<lb ed="#D" n="91" break="no"/>turae suae. Et hoc tantum intendit ratio D. Thom.
+            <lb ed="#D" n="92"/>Dubium vero posset disputari in praesenti. An si
+            <lb ed="#D" n="93"/>tantum Eua peccasset, vel aliquis filiorum Adae
+            po<lb ed="#D" n="94" break="no"/>steri eorum nascerentur cum iustitia originali? Sed
+            <lb ed="#D" n="95"/>ista quaestio habet proprium locum in D. Thom. 1.
+            <lb ed="#D" n="96"/>2. q. 91. art. 5.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

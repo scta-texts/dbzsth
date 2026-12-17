@@ -1,0 +1,1485 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 90</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 90</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="437"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2i4oo"><!-- p1q90 -->
+        <head xml:id="dbzsth-b2i4oo-Hd1e101">Quaestio 90</head>
+        <head xml:id="dbzsth-b2i4oo-Hd1e103" type="question-title">De prima hominis productione quantum ad animam</head>
+        <p xml:id="dbzsth-b2i4oo-d1e106">
+          <pb ed="#D" n="437"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>QVAESTIO XC.
+          <lb ed="#D" n="2"/>DE PRIMA HOMINIS
+          <lb ed="#D" n="3"/>PRODVCTIONE QVANTVM AD ANIMAM.
+        </p>
+        <p xml:id="dbzsth-b2i4oo-d1e119">
+          <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="centred"/> Deinde considerandum de primam hominis productione.
+        </p>
+        <div xml:id="dbzsth-b2i4oo-Dd1e125">
+          <head xml:id="dbzsth-b2i4oo-Hd1e127">Articulus 1</head>
+          <head xml:id="dbzsth-b2i4oo-Hd1e129" type="question-title">Utrum anima sit facta vel sit de substantia Dei</head>
+          <p xml:id="dbzsth-b2i4oo-d1e132">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="5"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="6"/>Vtrum anima sit facta vel sit de substantia Dei?
+          </p>
+          <div xml:id="dbzsth-b2i4oo-Dd1e141">
+            <head xml:id="dbzsth-b2i4oo-Hd1e143">Summa textus</head>
+            <p xml:id="dbzsth-b2i4oo-d1e145">
+              <lb ed="#D" n="7"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2i4oo-d1e150">
+              <lb ed="#D" n="8"/>Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2i4oo-Dd1e156">
+            <head xml:id="dbzsth-b2i4oo-Hd1e158">Commentarium</head>
+            <p xml:id="dbzsth-b2i4oo-d1e160">
+              <lb ed="#D" n="9"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2i4oo-Dd1e165">
+              <head xml:id="dbzsth-b2i4oo-Hd1e167">Dubium 1</head>
+              <head xml:id="dbzsth-b2i4oo-Hd1e169" type="question-title">Qua certitudine tenenda sit conclusio D. Thomae</head>
+              <p xml:id="dbzsth-b2i4oo-d1e172">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur in hoc art. Qua certitudine
+                tenen<lb ed="#D" n="11" break="no"/>da sit conclusio D. Th. Et videtur quod non
+                <lb ed="#D" n="12"/>sit de fide. Primo ex illo Gen. 1. formauit Deus
+                ho<lb ed="#D" n="13" break="no"/>minem de limo terrae, &amp; inspirauit in faciem eius
+                <lb ed="#D" n="14"/>spiraculum vitae, &amp; factus est homo in animam
+                vi<lb ed="#D" n="15" break="no"/>uentem. Hoc spiraculum fuit anima, ergo
+                inspira<lb ed="#D" n="16" break="no"/>uit animam, ergo anima est spiritus, vel flatus Dei
+                <lb ed="#D" n="17"/>sed spiritus Dei non est nisi de Deo, ergo. Probatur
+                <lb ed="#D" n="18"/>consequentia. Quia ille qui spirat, aliquid de se
+                e<lb ed="#D" n="19" break="no"/>mittit, ergo anima quae spirata est a Deo, est
+                sub<lb ed="#D" n="20" break="no"/>stantia ipsius Dei. Confirmatur. Nam Io. 20.
+                dici<lb ed="#D" n="21" break="no"/>tur insufflauit in eos Dominus: Accipite Spiritum
+                <lb ed="#D" n="22"/>sanctum, &amp;c. Nihil autem aliud est spiritus quem
+                <lb ed="#D" n="23"/>insufflauit, nisi spiritus procedens de substantia
+                Pa<lb ed="#D" n="24" break="no"/>tris &amp; Filij. Vnde dicit ibi glo. August. quod in hoc
+                <lb ed="#D" n="25"/>ostendit ex se procedere Spiritum sanctum, ergo si
+                <lb ed="#D" n="26"/>Deus inspirauit, siue (vt Augustinus lib. 7. de Gen. ad
+                <lb ed="#D" n="27"/>lit. cap. 1. legit) insufflauit in faciem hominis
+                spi<lb ed="#D" n="28" break="no"/>raculum vitae, i. animam rationalem, ipsa anima,
+                <lb ed="#D" n="29"/>siue ille flatus, quem inspirauit, in faciem hominis,
+                <lb ed="#D" n="30"/>fuit de substantia Dei.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e221">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Nam Eccle. vlt. dicitur.
+                <lb ed="#D" n="32"/>Donec reuertatur puluis in terram suam vnde erat,
+                <lb ed="#D" n="33"/>&amp; spiritus redeat ad Deum, qui dedit illum, ergo
+                <lb ed="#D" n="34"/>sicut homo quantum ad carnem est de terra &amp; in
+                <lb ed="#D" n="35"/>terram redit, ita quantum ad spiritum redit ad Dei
+                <lb ed="#D" n="36"/>substantiam, qui dedit illam. Confirmatur ex illis
+                <lb ed="#D" n="37"/>verbis, Actorum 17, vbi cum dixisset Paulus, quod
+                <lb ed="#D" n="38"/>Deus dat omnibus vitam &amp; inspirationem, &amp; quod
+                <lb ed="#D" n="39"/>in ipso mouemur &amp; viuimus, &amp; sumus, subdit:
+                Si<lb ed="#D" n="40" break="no"/>cut &amp; quidam vestrorum poetarum dixerunt.
+                Ip<lb ed="#D" n="41" break="no"/>sius enim &amp; genus sumus, ergo si secundum animam,
+                <lb ed="#D" n="42"/>sumus genus Del, illa est de substantia Dei.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e251">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Nam omnes creaturae &amp; sunt,
+                <lb ed="#D" n="44"/>&amp; sunt bonae per participationem diuinae essentiae,
+                <lb ed="#D" n="45"/>vt ait D. Diony. c. a. de diuinis nominibus &amp;
+                com<lb ed="#D" n="46" break="no"/>muniter docent Theologi, ergo multo magis id
+                <lb ed="#D" n="47"/>conueniet animae rationali, ac per consequens ipsa
+                <lb ed="#D" n="48"/>erit de substantia Dei.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e269">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="initial"/> Pro decisione huius dubij notandum est, quod
+                <lb ed="#D" n="50"/>hunc errorem quem D. Thom. hic damnat
+                se<lb ed="#D" n="51" break="no"/>quuti fuerunt olim Pythagorici, vt refert Cice. lib.
+                <lb ed="#D" n="52"/>2de nat. Deor. quos ipse redarguit hoc argumento:
+                <lb ed="#D" n="53"/>Quoniam sequeretur ex illorum sententia, quod
+                <lb ed="#D" n="54"/>Deus aliquando tristaretur, &amp; esset miser,
+                quando<lb ed="#D" n="55" break="no"/>quidem ista conueniunt animae, quae est de illius
+                <lb ed="#D" n="56"/>substantia, consequens est absurdum, &amp; nefas, ergo.
+                <lb ed="#D" n="57"/>Eundem errorem tribuit philosophis stoicis D. E.
+                <lb ed="#D" n="58"/>piphanius lib. 1. aduersus haeres. c. 5. &amp; D. Hicrony.
+                <cb ed="#D" n="c"/>
+                <lb ed="#D" n="59"/>lin epistola ad Marcellinum, quae inter epist. Hiero.
+                <lb ed="#D" n="60"/>est 82. &amp; inter epistolas Aug. est 27. Quem errorem
+                <lb ed="#D" n="61"/>postea sequutos esse Manichaeos docet Augustinus lib. de
+                <lb ed="#D" n="62"/>haeres. cap. 46. &amp; in 1. lib. retrae. c. 15. &amp; eundem
+                er<lb ed="#D" n="63" break="no"/>rorem tribuit Gnosticis in eodem lib. de haeres. c6.
+                <lb ed="#D" n="64"/>&amp; Priscillianistis c. 79. &amp; in lib. de mendacio ad
+                <lb ed="#D" n="65"/>Consentium c. 4. Postea vero surrexit in Ecclesia
+                <lb ed="#D" n="66"/>impium dogma Almarici, ipsum Deum esse
+                essen<lb ed="#D" n="67" break="no"/>tiam omnium creaturarum, qui error damnatus est
+                <lb ed="#D" n="68"/>a conc. Lateranensi, sub Inno.;. quod refertur in
+                ca<lb ed="#D" n="69" break="no"/>pite Damnamus. de sum. Trin. &amp;c. Aduersus quos
+                <lb ed="#D" n="70"/>errores disputat compiose D. Aug. in epist. 28. ad D.
+                <lb ed="#D" n="71"/>Hieronymum &amp; in epist. 157. ad Optatum, &amp; lib.
+                <lb ed="#D" n="72"/>7. super Genes. ad literam a ca. 1. &amp; deinceps. Vide
+                <lb ed="#D" n="73"/>etiam Alfonsum de Castro li. 2 aduersus haeres.
+                ver<lb ed="#D" n="74" break="no"/>bo. Anima haeres. 3. Er Ioan. Arborae um li. 1.
+                Theo<lb ed="#D" n="75" break="no"/>sophiae cap. S. Illud autem aduertendum est, quod
+                <lb ed="#D" n="76"/>cum Castro tecensuerit vniuersos, qui istam
+                haere<lb ed="#D" n="77" break="no"/>sim tenent, non recensuit Lactantium, qui in 2. lib.
+                <lb ed="#D" n="78"/>diuin. instit. c. 13. videtur esse eiusdem erroris
+                Dicit<lb ed="#D" n="79" break="no"/>n. quod spirauit Deus homini animam de vitali
+                <lb ed="#D" n="80"/>fonte spiritus sui, qui est perennis. Propter quae
+                <lb ed="#D" n="81"/>verba iste error computatur inter errores Lactantij,
+                <lb ed="#D" n="82"/>&amp; Ioannes Ludouicus Viues in Annota. super D.
+                <lb ed="#D" n="83"/>August. lib. 13, de ciuit. cap. 24. in fine, propter
+                ea<lb ed="#D" n="84" break="no"/>dem verba tribuit istum errorem Lactantio;
+                quam<lb ed="#D" n="85" break="no"/>uis profecto (si auctorem catholicum &amp; de
+                reli<lb ed="#D" n="86" break="no"/>gione Christiana bene meritum pic interpretari
+                <lb ed="#D" n="87"/>velimus) ex illius verbis non ita aperte colligitur.
+                <lb ed="#D" n="88"/>Praecipue cum in libro de opificio Dei. c. 19.
+                videa<lb ed="#D" n="89" break="no"/>tur Lactantius recte &amp; catholice loqui de origine
+                <lb ed="#D" n="90"/>&amp; productione animae rationalis. Sit
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e366">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="centred"/> CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e372">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Contra praedictos errores. Haereticum &amp;
+                sacri<lb ed="#D" n="93" break="no"/>legum dogma est, asserere animam esse de
+                substan<lb ed="#D" n="94" break="no"/>tia Dei, aut partem substantiae eius. Hanc
+                conclu<lb ed="#D" n="95" break="no"/>sionem expressis &amp; disertis verbis tenet D. Aug. lib.
+                <lb ed="#D" n="96"/>7. de Genesi ad literam C. 1. vbi sic inquit: Animae
+                <lb ed="#D" n="97"/>naturam vel in deterius commutari posse, quis
+                am<lb ed="#D" n="98" break="no"/>bigit? Ac per hoc sacrilega opinio est eam, &amp;
+                <lb ed="#D" n="99"/>Deum credere vnius esse substantiae. Quid enim
+                <lb ed="#D" n="100"/>hoc modo aliud quam &amp; ille commutabilis
+                credi<lb ed="#D" n="101" break="no"/>tur? Credendum itaque est &amp; intelligendum,
+                ne<lb ed="#D" n="102" break="no"/>que vllo modo dubitandum, quod recta fides habet,
+                <lb ed="#D" n="103"/>animam sic esse a Deo tanquam rem, quam fecerit,
+                <lb ed="#D" n="104"/>non tanquam de natura cuius est ipse, siue genuerit,
+                <lb ed="#D" n="105"/>siue quoquo modo protulerit. Fandem
+                conclusio<lb ed="#D" n="106" break="no"/>nem tenet in locis super. citatis, &amp; in omnibus alijs
+                <lb ed="#D" n="107"/>in quibus de hac re loquitur. Et est desinitio
+                expres<lb ed="#D" n="108" break="no"/>sa. Ecclesiae apud Leonem I. in epistola 91. vel
+                se<lb ed="#D" n="109" break="no"/>cundum alios codices 93. ad Astoricensem
+                Episco<lb ed="#D" n="110" break="no"/>pum capit. 5. &amp; in Concilio primo Braccarensi
+                <lb ed="#D" n="111"/>cap. 5. &amp; in Concilio Toletano primo in
+                confessio<lb ed="#D" n="112" break="no"/>ne fidei. Vbi sic dicitur. Si quis dixerit animam
+                hu<lb ed="#D" n="113" break="no"/>manam Dei portionem esse, vel Dei substantiam,
+                <lb ed="#D" n="114"/>anathema sit. Quare non opus est vt in ea
+                corro<lb ed="#D" n="115" break="no"/>boranda plures rationes adducamus, cam res tam
+                <pb ed="#D" n="438"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>aperta sit, &amp; facile omnes isti errores confutari
+                pos<lb ed="#D" n="2" break="no"/>sint ex supra dictis quaestio. 45. &amp; 46. In quibus
+                o<lb ed="#D" n="3" break="no"/>stensum est secundum fidem vniuersa esse creata a
+                <lb ed="#D" n="4"/>Deo, &amp; in tempore. D. Thom. ctiam in 2. contra
+                <lb ed="#D" n="5"/>gen. cap. 85. adhibet plures egregias rationes pro
+                <lb ed="#D" n="6"/>hac veritate Catholica, &amp; contra istos errores vide
+                <lb ed="#D" n="7"/>etiam quae diximus super. quaest. 5. articulo 8.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e447">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta in principio facta respondetur.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e453">
+                <lb ed="#D" n="9"/>Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="10"/>propter illum locum praecipue mouebantur
+                Here<lb ed="#D" n="11" break="no"/>siarchae citati ad asserendum animam esse de
+                sub<lb ed="#D" n="12" break="no"/>stantia Dei.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e464">
+                Caeterum D. August. lib. 7. de Genes.
+                <lb ed="#D" n="13"/>ad literam vbi supra, duplicem explicationem ei
+                <lb ed="#D" n="14"/>adhibet, &amp; vtramque D. Tho. breuissime, in
+                solu<lb ed="#D" n="15" break="no"/>tione ad primum complexus est. Prima solutio est,
+                <lb ed="#D" n="16"/>quod ex illo loco potius oppositum huius haeresis
+                <lb ed="#D" n="17"/>sequitur. Vt enim verbis D. Augustin. vtar, cum
+                <lb ed="#D" n="18"/>homo sufflat, anima vtique ipsa subiacentem sibi
+                <lb ed="#D" n="19"/>naturam corporis mouet, &amp; de illa non de seipsa
+                <lb ed="#D" n="20"/>flarum facit. Secunda solutio est, quod ibi
+                inspira<lb ed="#D" n="21" break="no"/>tre spiraculum vitae, siue flatum facere, siue
+                insuf<lb ed="#D" n="22" break="no"/>Hare, nihil aliud est, quam animam ex nihilo
+                pro<lb ed="#D" n="23" break="no"/>ducere. Nomine enim flatus in Scriptura saepe
+                a<lb ed="#D" n="24" break="no"/>nima accipitur. Vnde Esa. 57. dicitur. Non enim
+                <lb ed="#D" n="25"/>in sempiternum litigabo, neque vsque ad
+                ifinem<lb ed="#D" n="26" break="no"/>irascar, quia spiritus a facie mea egredietur, &amp;
+                fla<lb ed="#D" n="27" break="no"/>tus ego faciam. Vbi legit D. Augusti, Spiritus enim
+                <lb ed="#D" n="28"/>a me procedet, &amp; flatum omnem ego feci. Vbi
+                no<lb ed="#D" n="29" break="no"/>mine flatus dicit intelligi animam. Quod &amp; ex ipso
+                <lb ed="#D" n="30"/>contextu probat. Sequitur enim. Propter
+                iniqui<lb ed="#D" n="31" break="no"/>tatem auaritiae eius iratus sum, &amp; percussi eum.
+                <lb ed="#D" n="32"/>Quid ergo dicit flatum nisi animam, quae propter
+                <lb ed="#D" n="33"/>peccatum percussa &amp; contristata est? Quid igitur
+                <lb ed="#D" n="34"/>est, omnem flatum ego feci, nisi omnem animam
+                <lb ed="#D" n="35"/>ego feci? Haec Diuus Augustinus. Quem locum
+                li<lb ed="#D" n="36" break="no"/>cet multi Sanctorum non de animae rationalis
+                pro<lb ed="#D" n="37" break="no"/>ductione, sed de missione Spiritus sancti
+                intelli<lb ed="#D" n="38" break="no"/>gant; alij tamen viri pijssimi &amp; doctissimi praeter
+                <lb ed="#D" n="39"/>D. August. de spiritu creato rationali, quem Deus
+                <lb ed="#D" n="40"/>creando infundit &amp; inspirat, intelligunt, iuxta
+                il<lb ed="#D" n="41" break="no"/>llud Zachar. 12. Hac dicit Dominus extendens
+                cae<lb ed="#D" n="42" break="no"/>lum, &amp; fundans terram, &amp; fingens spiritum
+                homi<lb ed="#D" n="43" break="no"/>nis in co, &amp; Iob32. Spiritus Dei fecit me, &amp;
+                spira<lb ed="#D" n="44" break="no"/>culum omnipotentis viuificauit me. Sensus ergo
+                <lb ed="#D" n="45"/>prophetae est, quod cum Dominus dixit, se velle
+                <lb ed="#D" n="46"/>misereri peccatis populi sui, vt credibile fiat,
+                sub<lb ed="#D" n="47" break="no"/>dit, quia spiritus a me procedet, &amp; flatum omnem
+                <lb ed="#D" n="48"/>ego feci, hoc est, cum anima opus manuum
+                mea<lb ed="#D" n="49" break="no"/>rum sit, noli mirari si paratus sum ei misericordiam
+                <lb ed="#D" n="50"/>&amp; indulgentiam impendere, quantumcunque eius
+                <lb ed="#D" n="51"/>peccata &amp; scelera sint grauia, quae me ad
+                iracun<lb ed="#D" n="52" break="no"/>diam prouocabant. Eodem modo explicat hunc
+                <lb ed="#D" n="53"/>locum ipse D. Augu. Psal. 103. in illa verba. Qui
+                <lb ed="#D" n="54"/>ponis nubem ascensum tuum, qui ambulas super
+                <lb ed="#D" n="55"/>pennas ventorum, vbi nomine ventorum animas
+                <lb ed="#D" n="56"/>intelligit, ira vt sit sensus, qui ambulas super
+                pen<lb ed="#D" n="57" break="no"/>nas ventorum, i. super virtutes animarum. Haec
+                <lb ed="#D" n="58"/>nunc satis sint de intelligentia illius loci Genc. 2.
+                <lb ed="#D" n="59"/>Naminferius plura dicemus super q. 91. art. 4. ad
+                <lb ed="#D" n="60"/>3. Ad confirmat.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e572">
+                Respondetur, quod in loco Ioan.
+                <lb ed="#D" n="61"/>20. insufflatio illa nullo modo potest accipi nisi pro
+                <lb ed="#D" n="62"/>donatione Spiritus sancti, vt patet ex ipso contextu
+                <lb ed="#D" n="63"/>literae, &amp; explicatione omnium sanctorum. Secus
+                <lb ed="#D" n="64"/>vero est in illo loco Gen. 2. vt patet ex dictis. Quare
+                <lb ed="#D" n="65"/>dispar est vtriusque loci ratio.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e585">
+                At vero (vt oportet).
+                <lb ed="#D" n="66"/>aduertit D. August. lib. 10. de Gen. ad lit. C. 5.
+                ne<lb ed="#D" n="67" break="no"/>que etiam flatus ille ex corpore Domini, substantia
+                <lb ed="#D" n="68"/>erat Spiritus sancti, quando sufllauit, &amp; ait,
+                Acci<lb ed="#D" n="69" break="no"/>pite Spiritum sanctum, sed vtique significatum
+                <lb ed="#D" n="70"/>est, sic etiam ab ipso procedere Spiritum sanctum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>quomodo ab cius corpore flatus ille processit
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e603">
+                <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="73"/>nihil minus colligitur ex illo loco, quam quod
+                a<lb ed="#D" n="74" break="no"/>nima sit de essentia &amp; substantia Dei, sed tantum
+                <lb ed="#D" n="75"/>ibi significatur, quod anima datur a Deo, quia ab
+                <lb ed="#D" n="76"/>ipso creatur, vt amplius explicabitur in sequenti
+                <lb ed="#D" n="77"/>artic. Ad confirmat. facile posset responderi, aut
+                <lb ed="#D" n="78"/>secundum expositionem Caietani in illo loco,
+                <lb ed="#D" n="79"/>quod dicimur esse genus Dei, propterea quod ab
+                <lb ed="#D" n="80"/>ipso accipimus vitam &amp; inspirationem, aut
+                secun<lb ed="#D" n="81" break="no"/>dum intelligentiam D. Chrys. homil, 38. vbi dicit
+                <lb ed="#D" n="82"/>nos vocari genus Dei, hoc est, familiares &amp;
+                prozi<lb ed="#D" n="83" break="no"/>mos, &amp; quasi proxime habitantes &amp; vicinos.
+                Pa<lb ed="#D" n="84" break="no"/>niaguados de Dios. Refert enim hunc locum ad illud
+                <lb ed="#D" n="85"/>quod proxime praecesserat. Cum non longe sit ab
+                <lb ed="#D" n="86"/>vnoquoque nostrum. Alij vero existimant &amp; non
+                <lb ed="#D" n="87"/>incongrue D. Paulum loquutum fuisse in altion
+                <lb ed="#D" n="88"/>sensu, quod anima intellectiua per gratiam, &amp;
+                <lb ed="#D" n="89"/>charitatem participat diuinam naturam &amp; genus
+                <lb ed="#D" n="90"/>Dei, secundum illud 2. Pet. 1. Vt per hoc
+                efficia<lb ed="#D" n="91" break="no"/>mini consortes diuinae naturae. Quam
+                intelligen<lb ed="#D" n="92" break="no"/>tiam habet in illo loco glossa interlinearis, &amp; D.
+                <lb ed="#D" n="93"/>Grego. lib. 20. mor. C. 17. sed potissima solutio est,
+                <lb ed="#D" n="94"/>quam adhibet D. Thom. q. 1. de velit. artic. 4 ad
+                <lb ed="#D" n="95"/>vltimum &amp; in 2. sent. dist. 17. q. 1. art. 1. ad
+                secun<lb ed="#D" n="96" break="no"/>dum quod dicimur genus Dei secundum animam,
+                <lb ed="#D" n="97"/>propterea quod ab ipso Deo participamus
+                ani<lb ed="#D" n="98" break="no"/>mam incorpoream, &amp; intellectiuam, sicut ipse
+                <lb ed="#D" n="99"/>Deus est etiam incorporeus &amp; intelleciuus.
+                Acci<lb ed="#D" n="100" break="no"/>pit autem genus largo modo secundum quod
+                om<lb ed="#D" n="101" break="no"/>nia incorporalia vel intellectualia dicuntur esse
+                <lb ed="#D" n="102"/>eiusdem generis. Quomodo Aristot. saepe solet
+                di<lb ed="#D" n="103" break="no"/>cere, quod omnia materialia sunt eiusdem generis,
+                <lb ed="#D" n="104"/>i. conueniunt in materia quae est eiusdem rationis.
+                <lb ed="#D" n="105"/>Hanc solutionem sequitur Lyran. &amp; Gabriel in
+                <lb ed="#D" n="106"/>illa d. 17. q. vnica art. 1. &amp; subdit, quod in eo loco
+                <lb ed="#D" n="107"/>genus non accipitur proprie, sed secundum
+                quan<lb ed="#D" n="108" break="no"/>dam analogiam, quae reperitur inter Deum &amp;
+                crea<lb ed="#D" n="109" break="no"/>turas. Sed Michael de Pelacios in illa dist. 17.
+                dis<lb ed="#D" n="110" break="no"/>putatione 1. in fi. ridet istud genus analogicum, &amp;
+                <lb ed="#D" n="111"/>istam explicationem. Et quamuis nullum nominet
+                <lb ed="#D" n="112"/>auctorem, tamen non solum ridet Gabrielem, sed
+                <lb ed="#D" n="113"/>etiam tacite D. Tho. cuius est illa explicatio.
+                Mo<lb ed="#D" n="114" break="no"/>destius tamen &amp; securius egisset, si non risisset, ne
+                <lb ed="#D" n="115"/>forte quis illi obijciat id quod est apud D. August.
+                <lb ed="#D" n="116"/>lib. 1. contra Academicos cap. 5. Nihil est foedius
+                <lb ed="#D" n="117"/>risu irrisione dignissimo.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e706">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod creaturae non
+                <lb ed="#D" n="119"/>dicuntur diuinam entitatem, aut bonitatem
+                parti<lb ed="#D" n="120" break="no"/>cipare, quasi partem essentiae suae habeant, sed quia
+                <lb ed="#D" n="121"/>similitudine diuinae bonitatis per quandam
+                analo<lb ed="#D" n="122" break="no"/>giam in suo esse constituuntur, secundum quam
+                <lb ed="#D" n="123"/>non perfecte imitantur diuinam naturam, sed ex
+                <lb ed="#D" n="124"/>parte solutio est D. Thom. in 2. vbi supra ad o.
+                ar<lb ed="#D" n="125" break="no"/>gum. de quo vide cundem Diu. Thom. super. q. °
+                <lb ed="#D" n="126"/>artic. 4.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2i4oo-Dd1e733">
+          <head xml:id="dbzsth-b2i4oo-Hd1e735">Articulus 2</head>
+          <head xml:id="dbzsth-b2i4oo-Hd1e737" type="question-title">Utrum anima sit producta in esse per creationem</head>
+          <p xml:id="dbzsth-b2i4oo-d1e740">
+            <lb ed="#D" n="127"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="128"/>Vtrum anima sit producta in esse per creationm?
+          </p>
+          <div xml:id="dbzsth-b2i4oo-Dd1e747">
+            <head xml:id="dbzsth-b2i4oo-Hd1e749">Summa textus</head>
+            <p xml:id="dbzsth-b2i4oo-d1e751">
+              <lb ed="#D" n="129"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2i4oo-d1e756">
+              <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="centred"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2i4oo-Dd1e763">
+            <head xml:id="dbzsth-b2i4oo-Hd1e765">Commentarium</head>
+            <p xml:id="dbzsth-b2i4oo-d1e767">
+              <lb ed="#D" n="131"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2i4oo-Dd1e772">
+              <head xml:id="dbzsth-b2i4oo-Hd1e774">Dubium 1</head>
+              <head xml:id="dbzsth-b2i4oo-Hd1e776" type="question-title">An secundum fidem tenendum sit quod anima rationalis producitur a solo Deo per creationem ex nihilo</head>
+              <p xml:id="dbzsth-b2i4oo-d1e779">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="initial"/> Dubium graue &amp; difficile est in hoc articul
+                <lb ed="#D" n="133"/>An secundum fidem tenendum sit, quod a
+                <pb ed="#D" n="439"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>ma rationalis producitur a solo Deo per
+                creatio<lb ed="#D" n="2" break="no"/>nem ex nihilo?
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e796">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo pro parte negatiua ex illo
+                Ge<lb ed="#D" n="4" break="no"/>nes. 46. Istae sunt animae quae ingressae sunt
+                Aegy<lb ed="#D" n="5" break="no"/>ptum &amp; egressae sunt de femore Iacob, &amp;c.
+                Simi<lb ed="#D" n="6" break="no"/>lia verba habentur Leuitic. 2. ergo per
+                generatio<lb ed="#D" n="7" break="no"/>nem productae sunt. Patet consequentia: nam ex
+                <lb ed="#D" n="8"/>femore egredi anima non potest, nisi per
+                genera<lb ed="#D" n="9" break="no"/>tionem, hoc argumento vtitur Diu. Augustin.
+                <lb ed="#D" n="10"/>epistola 157.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e817">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur ex eo quod habetur ad Hebr.
+                <lb ed="#D" n="12"/>7. quod Leui decimatus est in lumbis Abrahae,
+                <lb ed="#D" n="13"/>Christus autem non est decimatus. Hoc autem
+                in<lb ed="#D" n="14" break="no"/>telligi non potest secundum corpus: nam vt constat
+                <lb ed="#D" n="15"/>ex Psalm. 121. &amp; Actorum 2. Christus etiam
+                secun<lb ed="#D" n="16" break="no"/>dum corpus fuit in lumbis Abrahae, &amp; Dauid, ergo
+                <lb ed="#D" n="17"/>debet intelligi secundum animam, &amp; ex
+                conse<lb ed="#D" n="18" break="no"/>quenti anima Christi non est producta per
+                semina<lb ed="#D" n="19" break="no"/>lem generationem; animae vero aliorum hominum
+                <lb ed="#D" n="20"/>productae sunt per generationem. Hoc argumento
+                <lb ed="#D" n="21"/>vsus est D. August. lib. 10. super Genes. ad lit.
+                ca<lb ed="#D" n="22" break="no"/>pit. 19. &amp; 20.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e848">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Nam si anima rationalis
+                pro<lb ed="#D" n="24" break="no"/>ducitur a solo Deo per creationem, tunc insurgit
+                <lb ed="#D" n="25"/>maxima difficultas, quo pacto anima paruuli in
+                <lb ed="#D" n="26"/>conceptione contrahit peccatum originale, cum
+                <lb ed="#D" n="27"/>non fiat ex massa peccatrice? At vero certum est
+                se<lb ed="#D" n="28" break="no"/>cundum fidem catholicam, quod anima rationalis
+                <lb ed="#D" n="29"/>ex vnione ad corpus in ipsa conceptione contrahit
+                <lb ed="#D" n="30"/>tale peccatum originis, ergo potius dicendum est,
+                <lb ed="#D" n="31"/>quod producitur per generationem, vt sic veritas
+                <lb ed="#D" n="32"/>catholicae fidei de transfusione peccati originalis,
+                <lb ed="#D" n="33"/>facile constare possit. Quod argumentum ita
+                diffi<lb ed="#D" n="34" break="no"/>cile putat D. August. in epist. 157. ad Optatum. vt
+                <lb ed="#D" n="35"/>ingenue fateatur se nescire illius solutionem.
+                Eo<lb ed="#D" n="36" break="no"/>dem argumento vtitur, &amp; ipsum amplificat lib. 10.
+                <lb ed="#D" n="37"/>de Gene. C. II.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e884">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur Genesa. habetur quod die
+                se<lb ed="#D" n="39" break="no"/>ptimo requieuit Deus ab omni opere quod
+                patra<lb ed="#D" n="40" break="no"/>rat, ergo nihil producitur deinceps a solo Deo per
+                <lb ed="#D" n="41"/>creationem, &amp; ex consequenti anima rationalis
+                <lb ed="#D" n="42"/>producitur per generationem. Confirmatur ex illis
+                <lb ed="#D" n="43"/>verbis Ecclesias. 18. Qui viuit in aeternum creauit
+                <lb ed="#D" n="44"/>omnia simul, ergo post illam generalem omnium
+                <lb ed="#D" n="45"/>rerum creationem factam in principio, nihil aliud
+                <lb ed="#D" n="46"/>creatura Deo, sed omnia in suis seminalibus
+                ratio<lb ed="#D" n="47" break="no"/>nibus sunt iam tunc producta, alias enim non
+                om<lb ed="#D" n="48" break="no"/>nia simul creasset Deus. Hloc argumento vtitur D.
+                <lb ed="#D" n="49"/>Aug. lib. 10. super Gen. ad lit. cap. 3. &amp; c. 4. putatque
+                <lb ed="#D" n="50"/>ipsum ita esse difficile, vt dicat, De nihilo fieri
+                ali<lb ed="#D" n="51" break="no"/>quid, consummatis operibus, quibus creauit Deus
+                <lb ed="#D" n="52"/>omnia simul, violentum est, velle monstrare,
+                <lb ed="#D" n="53"/>&amp; vtrum perspicuis documentis obtineri possit
+                <lb ed="#D" n="54"/>ignoro.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e924">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quinto ex illo Psalmaos. Auferes
+                spi<lb ed="#D" n="56" break="no"/>ritum eorum, &amp; deficient, &amp; in puluerem suum
+                <lb ed="#D" n="57"/>reuertentur. Emitte spiritum tuum, &amp; creabuntur,
+                <lb ed="#D" n="58"/>&amp; renouabis faciem terrae. Vbi propterea spiritum
+                <lb ed="#D" n="59"/>eorum animam dicit, quod cum homines ex
+                homi<lb ed="#D" n="60" break="no"/>nibus acceperint, qui cum mortui fuerint, non eis
+                <lb ed="#D" n="61"/>poterit ab hominibus reddi, vt resurgant, sed Deus
+                <lb ed="#D" n="62"/>eum reddet, qui resuscitat mortuos, ac propter
+                <lb ed="#D" n="63"/>hoc spiritum Dei postea appellat. Hoc argumento
+                <lb ed="#D" n="64"/>vtitur D. August. eodem lib. c. 8.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e949">
+                <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur sexto. Nam ex opposita sententia
+                se<lb ed="#D" n="66" break="no"/>queretur quod Deus quando creat animas,
+                coo<lb ed="#D" n="67" break="no"/>peraretur generationibus fornicarijs, &amp;
+                adulteri<lb ed="#D" n="68" break="no"/>nis; consequens autem est impium: quoniam vt ait
+                <lb ed="#D" n="69"/>Chrys. homil. 44. imperfecti. Nescit miseratio Dei,
+                <lb ed="#D" n="70"/>patrocinium dare criminibus, ergo. Sequela autem
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>probatur. Quoniam si Deus creat animas, ipse
+                pro<lb ed="#D" n="72" break="no"/>ducit id quod praecipuum est in illa generatione.
+                <lb ed="#D" n="73"/>Hoc argumentum versat D. Hieronymus in epist.
+                <lb ed="#D" n="74"/>61. &amp; in lib. 3. Apologiae contra Ruffinum C. 8.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e976">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Haec sunt argumenta, quibus antiqui sancti
+                Pa<lb ed="#D" n="76" break="no"/>tres Ecclesiae ita existimabant hanc quaestionem
+                <lb ed="#D" n="77"/>esse difficilem, vt de illa dixerit D. Greg. lib. 7,
+                epi<lb ed="#D" n="78" break="no"/>stolarum, episto. 53. ad Secundinum. Quaenftio de
+                <lb ed="#D" n="79"/>origine animae inter sanctos Patres, non parua
+                <lb ed="#D" n="80"/>versata est, sed vtrum ipsa ab Adam descenderit,
+                <lb ed="#D" n="81"/>au certe singulis detur, incertum remansit,
+                cam<lb ed="#D" n="82" break="no"/>que in hac vita insolubilem fassi sunt esse
+                quaestio<lb ed="#D" n="83" break="no"/>nem. Grauis enim est quaestio, nec valet ab
+                homi<lb ed="#D" n="84" break="no"/>ne comprehendi. Quia si de Adam substantia
+                ani<lb ed="#D" n="85" break="no"/>ma cum carne nascitur; cur non etiam cum
+                car<lb ed="#D" n="86" break="no"/>ne moritur? Si vero cum carne non nascitur: cur in
+                <lb ed="#D" n="87"/>ea carne quae de Adam prolata est, obligata
+                pecca<lb ed="#D" n="88" break="no"/>tis tenetur? Deinde D. Aug. vbicunque de hac re
+                <lb ed="#D" n="89"/>loquutus est, semper videtur dubius, vt est videre
+                <lb ed="#D" n="90"/>in epistola 7. ad Marcellinum &amp; in epistola 28. ad
+                <lb ed="#D" n="91"/>Hierony, &amp; in epist. 99. ad Euodium &amp; in episto.
+                <lb ed="#D" n="92"/>157. ad Optatum, &amp; in alijs plurimis locis:
+                ma<lb ed="#D" n="93" break="no"/>xime vero super Genes. ad liter. lib. 7. per totum &amp;
+                <lb ed="#D" n="94"/>lib. 10. vbi per 26. capita tractat hanc quaestionem.
+                <lb ed="#D" n="95"/>De qua etiam fuit dubius Ruffinus, sicut refert D.
+                <lb ed="#D" n="96"/>Hiero. lib. 2. cont. Ruffin. D. etiam Cyprianus in
+                <lb ed="#D" n="97"/>prologo ante sermonem de Natiuitate Christi
+                du<lb ed="#D" n="98" break="no"/>bius est de hac re. Denique ista quaestio dubia fuit
+                <lb ed="#D" n="99"/>apud magnam partem Orientalium, vt refert D.
+                <lb ed="#D" n="100"/>Hiero. in epist. 61. ad Pammachium de crrorib.
+                Ioan<lb ed="#D" n="101" break="no"/>nis Hierosolymitani. Caeterum argumenta
+                propo<lb ed="#D" n="102" break="no"/>sita, quae patres antiquos ita vexabant, petita sunt
+                <lb ed="#D" n="103"/>ex sacra Scriptura, &amp; ex fidei, &amp; Theologiae
+                prin<lb ed="#D" n="104" break="no"/>cipijs.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1045">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="initial"/> Ut vt tam grauis quaestio omnibus numeris
+                <lb ed="#D" n="106"/>absoluta maneat, non abs re erit si aliqua
+                c<lb ed="#D" n="107" break="no"/>tiam argumenta ex Philosophia deducta, hic etiam
+                <lb ed="#D" n="108"/>adducamus.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1058">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur septimo. Inter omnes formas
+                corpo<lb ed="#D" n="110" break="no"/>ra perficientes, anima humana est perfectissima,
+                er<lb ed="#D" n="111" break="no"/>go operatio formae imperfectioris ei neganda non
+                <lb ed="#D" n="112"/>est. At animae irrationalium habent virtutem
+                ge<lb ed="#D" n="113" break="no"/>nerandi sibi simile, ergo multo magis id conuenit
+                <lb ed="#D" n="114"/>animae rationali. Confirmatur. Maior est
+                conue<lb ed="#D" n="115" break="no"/>nientia hominis ad hominem, quam bruti ad
+                bru<lb ed="#D" n="116" break="no"/>tum, &amp; perfectior est vis generatiua in homine,
+                <lb ed="#D" n="117"/>quam in bruto, ergo si brutum producit brutum,
+                <lb ed="#D" n="118"/>&amp; quantum ad corpus ministrando materiam, &amp;
+                <lb ed="#D" n="119"/>quantum ad formam educendo ipsam de potentia
+                <lb ed="#D" n="120"/>materiae, etiam hoc homini conueniet.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1088">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur Octauo. Homo generans hominem
+                <lb ed="#D" n="122"/>habet sufficiens principium, &amp; simile animae
+                ratio<lb ed="#D" n="123" break="no"/>nali producendae, ergo attingit generando
+                homi<lb ed="#D" n="124" break="no"/>nem, ipsius productionem. Antecedens probatur.
+                <lb ed="#D" n="125"/>Nam homo generans hominem habet animam
+                ra<lb ed="#D" n="126" break="no"/>tionalem; quae est eiusdem speciei cum anima
+                pro<lb ed="#D" n="127" break="no"/>ducenda. Consequentia probatur. Nam ideo equus
+                <lb ed="#D" n="128"/>generans equum, &amp; ignis producens ignem,
+                attin<lb ed="#D" n="129" break="no"/>gunt productionem formae equi &amp; ignis, quia
+                ha<lb ed="#D" n="130" break="no"/>bent principia similia illis &amp; eiusdem speciei.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1113">
+                <lb ed="#D" n="131"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur nono: Illud tantum creatur, quod
+                nul<lb ed="#D" n="132" break="no"/>lo praesupposito subiecto producitur, at anima
+                ra<lb ed="#D" n="133" break="no"/>tionalis non producitur nullo praesupposito
+                subie<lb ed="#D" n="134" break="no"/>sto, ergo non creatur. Consequentia est euidens, &amp;
+                <lb ed="#D" n="135"/>antecedens patet ex definitione creationis. Minor
+                <lb ed="#D" n="136"/>autem probatur. Producitur in materia, ipsa in suo
+                <lb ed="#D" n="137"/>genere concurrente, suscipit enim in se subiectiue
+                <lb ed="#D" n="138"/>animam rationalem quod est materiam concurrere
+                <lb ed="#D" n="139"/>in suo genere causandi: etenim genus causandi
+                ma<lb ed="#D" n="140" break="no"/>teriae est esse subiectum formae, ergo.
+                <pb ed="#D" n="440"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Arguitur decimo &amp; confirmatur praecedens
+                ar<lb ed="#D" n="2" break="no"/>gumentum. Ex vi productionis, qua Deus
+                produ<lb ed="#D" n="3" break="no"/>cit animam rationalem, non potest illam
+                produce<lb ed="#D" n="4" break="no"/>re nisi in materia, ergo non creatur anima
+                rationa<lb ed="#D" n="5" break="no"/>lis. Consequentia patet ex praecedenti
+                argumen<lb ed="#D" n="6" break="no"/>to. Antecedens autem probatur. Nam esset
+                maxi<lb ed="#D" n="7" break="no"/>mum miraculum, si ex vi illius modi productionis,
+                <lb ed="#D" n="8"/>qua Deus concurrit cum homine generante,
+                ani<lb ed="#D" n="9" break="no"/>ma rationalis produceretur extra materiam, ergo.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1162">
+                <lb ed="#D" n="10"/>Confirmatur. Nam Deus cum miraculo posset etiam
+                <lb ed="#D" n="11"/>animam equi producere extra materiam &amp;
+                nihilomi<lb ed="#D" n="12" break="no"/>nus ipsa generaretur, quia ex natura sua dependet in
+                <lb ed="#D" n="13"/>sui productione a materia, ergo si anima rationalis
+                <lb ed="#D" n="14"/>non potest produci etiam per actionem Dei, sine
+                <lb ed="#D" n="15"/>miraculo extra materiam, dependet in sui
+                productio<lb ed="#D" n="16" break="no"/>ne a materia, ac per consequens non creatur. Alia
+                <lb ed="#D" n="17"/>argumenta pro hac parte fieri poterant, vt
+                proba<lb ed="#D" n="18" break="no"/>remus semen hominis in virtute animae rationalis
+                <lb ed="#D" n="19"/>attingere productionem ipsius, ac ex consequenti
+                <lb ed="#D" n="20"/>ipsam non creari, sed generari. Caeterum proprius
+                <lb ed="#D" n="21"/>locus eorum est infra q. 118. arti. 2. plura tamen
+                ar<lb ed="#D" n="22" break="no"/>gumenta &amp; optima habes apud D. Tho. in 2. d. 18.
+                <lb ed="#D" n="23"/>q2. art 1. &amp; 2.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1195">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> In huius dubij solutione sciendum est, quod vt
+                <lb ed="#D" n="25"/>refert D. August. in lib. de veilit, credendi cap.
+                <lb ed="#D" n="26"/>4. fuit quidam Eutretius, qui asserebat, quod
+                ani<lb ed="#D" n="27" break="no"/>ma rationalis pronducitur ex athomis, &amp; in athomos
+                <lb ed="#D" n="28"/>resoluitur post mortem. Sed iste error adeo est
+                con<lb ed="#D" n="29" break="no"/>tra lumen naturae vt indignus sit aliqua
+                confutatio<lb ed="#D" n="30" break="no"/>ne: maxime vero cum iam q. 75. art. 6. probatum
+                <lb ed="#D" n="31"/>sit, quod anima rationalis secundum fidem, &amp;
+                se<lb ed="#D" n="32" break="no"/>cundum lumen naturae est immortalis, &amp; manet
+                <lb ed="#D" n="33"/>subsistens post mortem. Tertullianus autem, vt est
+                <lb ed="#D" n="34"/>autor D. Augusti. in illa episto. 137. &amp; in lib de
+                hae<lb ed="#D" n="35" break="no"/>resibus c. 86. &amp; lib. 10. de Gen. ad lit. c. 25. asserebat,
+                <lb ed="#D" n="36"/>quod anima rationalis producitur per
+                generatio<lb ed="#D" n="37" break="no"/>nem extraductione, non autem per creationem ex
+                <lb ed="#D" n="38"/>nihilo. Et eundem errorem tribuit Luciserianis
+                <lb ed="#D" n="39"/>idem Aug. lib eod. de haeres. c. 87. Nihilominus
+                <lb ed="#D" n="40"/>tamen contra has haereses, sequentes conclusiones
+                <lb ed="#D" n="41"/>asseramus.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1238">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1245">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Asserere, quod anima rationalis propagatur ex
+                <lb ed="#D" n="44"/>materia per generationem in hoc sensu, quod
+                pen<lb ed="#D" n="45" break="no"/>deat etiam ab ipsa materia in esse &amp; conseruari,
+                <lb ed="#D" n="46"/>est haeresis manifesta. Hanc conclusionem docet
+                <lb ed="#D" n="47"/>D. Tho. infra q. 118. art. 2. Et probatur ratione.
+                Se<lb ed="#D" n="48" break="no"/>cundum fidem catholicam anima rationalis est
+                im<lb ed="#D" n="49" break="no"/>mortalis, &amp; manet corrupto corpore, vt ostensum
+                <lb ed="#D" n="50"/>est in q. 79. art. 6. ergo secundum eandem fidem
+                <lb ed="#D" n="51"/>non propagatur ex materia in illo sensu. Probatur
+                <lb ed="#D" n="52"/>consequentia. Quoniam anima, quae in illo sensu
+                <lb ed="#D" n="53"/>propagatur ex materia non potest manere
+                destru<lb ed="#D" n="54" break="no"/>cto corpore.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1275">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="56"/>Certissime tenendum est, quod anima
+                ratio<lb ed="#D" n="57" break="no"/>nalis non fit per generationem, sed per creationem
+                <lb ed="#D" n="58"/>ex nihilo. Hanc conclusionem tenent communiter
+                <lb ed="#D" n="59"/>omnes Sancti. In primis D. Clemens libro 8. de
+                <lb ed="#D" n="60"/>constit. Apostolicis c. 16 docet exn ente
+                Aposto<lb ed="#D" n="61" break="no"/>lorum, quod in productione hominis, corpus fit ex
+                <lb ed="#D" n="62"/>elementis, anima vero creatura Deo ex nihilo.
+                Di<lb ed="#D" n="63" break="no"/>uus Hicronvmus lib. 2. contra Ruffinum, &amp; in 2.
+                <lb ed="#D" n="64"/>lib. contra Luciferianos expresse docet animam
+                <lb ed="#D" n="65"/>creari ex nihilo, &amp; idem docet Diuus Chrysosto.
+                <lb ed="#D" n="66"/>mus homil. 13. super Genes. &amp; D. Damascenus
+                li<cb ed="#D" n="b"/><lb ed="#D" n="67" break="no"/>bro2. de fide Orthod. cap enim Idem ex profert,
+                <lb ed="#D" n="68"/>docet Gregorius Nysenus libro 2. suae Philosophiae
+                <lb ed="#D" n="69"/>capite 6. vbi disputat contra Apollinarium
+                Episco<lb ed="#D" n="70" break="no"/>pum qui asserebat animas fieri per generationem
+                <lb ed="#D" n="71"/>D. Augustinus quamuis in diuersis locis iam citatis
+                <lb ed="#D" n="72"/>sit dubius de hac re, tamen in libro de haeresi, cap.
+                <lb ed="#D" n="73"/>81. &amp; So. refert contrariam sententiam tanquam
+                <lb ed="#D" n="74"/>erroneam. Et lib. 7 super Genes. ad literam per
+                plu<lb ed="#D" n="75" break="no"/>ra capita contendit probare elegantissimis
+                rationi<lb ed="#D" n="76" break="no"/>bus animam ex nulla materiam produci posse, &amp; in
+                <lb ed="#D" n="77"/>lib. de Ecclesi. dog. cap. 14. docet expresse animam
+                <lb ed="#D" n="78"/>esse a Deo per creationem, &amp; infundi in corpus, Et
+                <lb ed="#D" n="79"/>in lib. de spiritu &amp; anima (si tamen ille liber est D.
+                <lb ed="#D" n="80"/>August.) cap. a1. id clarissimis verbis docet, &amp;
+                o<lb ed="#D" n="81" break="no"/>ptimis rationibus probat.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1338">
+                Praeterea: Communis
+                <lb ed="#D" n="82"/>sententia omnium Doctorum Scholasticorumina.
+                <lb ed="#D" n="83"/>distinct. 17. &amp; 18. tenet animam creari a Deo, &amp; D.
+                <lb ed="#D" n="84"/>Thom. in z. cont. gent. a cap. 86, tractat diffuse &amp;
+                <lb ed="#D" n="85"/>definit hanc eandem veritatem. Ista conclusio po.
+                <lb ed="#D" n="86"/>test probari. Primo, diuersis locis Scripturae, qua
+                <lb ed="#D" n="87"/>adducunt D. Aug. &amp; D. Hieronymus in locis
+                mo<lb ed="#D" n="88" break="no"/>do citatis. In primis Genes. 2. Formauit Deus de
+                <lb ed="#D" n="89"/>terra hominem, &amp; inspirauit in faciem cius
+                spira<lb ed="#D" n="90" break="no"/>culum vitae, &amp; factus est homo in animam
+                viuen<lb ed="#D" n="91" break="no"/>tem. In quo loco secundum veram
+                interpretatio<lb ed="#D" n="92" break="no"/>nem Sanctorum, quos adducemus quaestione
+                se<lb ed="#D" n="93" break="no"/>quenti art. a. ad tertium, sermo est de productione
+                <lb ed="#D" n="94"/>animae rationalis ab ipso Deo.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1369">
+                Praeterea, Eccles enim
+                <lb ed="#D" n="95"/>Reuertatur puluis ad terram vnde erat, &amp; spiritus
+                <lb ed="#D" n="96"/>redeat ad Deum, qui dedit illum. Praeterea t.
+                Ma<lb ed="#D" n="97" break="no"/>chabaeorum y dicitur. Neque enim spiritum &amp;
+                ani<lb ed="#D" n="98" break="no"/>mam donaui vobis, sed Deus.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1380">
+                Item in Psalm. 22.
+                <lb ed="#D" n="99"/>dicitur. Qui finxit sigillatim corda eorum. Vbi
+                no<lb ed="#D" n="100" break="no"/>mine cordium sancti communiter intelligunt ipsas
+                <lb ed="#D" n="101"/>animas. Et Zachariae 12. dicitur. Qui finxit spiritum
+                <lb ed="#D" n="102"/>hominis in ipso.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1391">
+                Secundo probatur conclusio,
+                Quo<lb ed="#D" n="103" break="no"/>niam illa est communis sententia omnium
+                sancto<lb ed="#D" n="104" break="no"/>rum, quos iam citauimus, est etiam omnium
+                Do<lb ed="#D" n="105" break="no"/>ctorum scholasticorum. Praeterea. Quoniam sicut
+                <lb ed="#D" n="106"/>refert Augustinus Eugubinus lib. 9° de perenni
+                <lb ed="#D" n="107"/>Philosophia per multa capita potissime cap. 12. &amp;
+                <lb ed="#D" n="108"/>30. plurima sunt antiquorum Philosophorum
+                testi<lb ed="#D" n="109" break="no"/>monia asserentium, animam rationalem creari a
+                <lb ed="#D" n="110"/>Deo, &amp; cum sit immortalis ad ipsum redire post
+                <lb ed="#D" n="111"/>mortem.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1414">
+                Tertio probatur ratione. Quoniam si
+                se<lb ed="#D" n="112" break="no"/>mel admittatur, animam rationalem fieri per
+                gene<lb ed="#D" n="113" break="no"/>rationem, facile posset suaderi illam esse
+                corrupti<lb ed="#D" n="114" break="no"/>bilem, &amp; mortalem. Nam secundum veram
+                phi<lb ed="#D" n="115" break="no"/>losophiam, &amp; doctrinam Aristotelis; omne quod
+                <lb ed="#D" n="116"/>est generabile est etiam &amp; corruptibile, ergo certo
+                <lb ed="#D" n="117"/>tenendum est eam non generari. Denique ratio D.
+                <lb ed="#D" n="118"/>Thom. in hoc articulo hanc conclusionem
+                con<lb ed="#D" n="119" break="no"/>uincit.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1434">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Et miror quod D. Aug, tam solicite nitatur
+                sol<lb ed="#D" n="121" break="no"/>uere loca Sacrae scripturae adducta in I. argu.
+                Et<lb ed="#D" n="122" break="no"/>enim ad primum locum ex Genes. capite 20.
+                res<lb ed="#D" n="123" break="no"/>pondet D. Aug. lib. 7. de Genes. ad litteram a
+                prin<lb ed="#D" n="124" break="no"/>cipio vsque ad cap. y. quod ex illis verbis
+                tan<lb ed="#D" n="125" break="no"/>tum colligitur; Deum insufflando animam, quae
+                <lb ed="#D" n="126"/>est spiraculum vitae, primo homini a principio
+                de<lb ed="#D" n="127" break="no"/>disse. Vtrum autem insufflauerit ex eo, quod
+                omni<lb ed="#D" n="128" break="no"/>no non erat, id est, ex nihilo, an aliquare, quae iam
+                <lb ed="#D" n="129"/>ab illo facta spiritualiter erat, sed anima nondum
+                <lb ed="#D" n="130"/>erat; illa verba aperte non indicant. Atque ita per
+                <lb ed="#D" n="131"/>totum illum lib. 7. D. August. diligentissime
+                inue<lb ed="#D" n="132" break="no"/>stigat, vtrum anima sit producta ex nihilo: &amp;
+                tan<lb ed="#D" n="133" break="no"/>dem in fine libri concludit, se nescire huius rei
+                veri<lb ed="#D" n="134" break="no"/>tatem. Quam solutionem vbicunque de hac re
+                lo<lb ed="#D" n="135" break="no"/>quitur assignat.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1472">
+                Ad secundum locum ex Eccle.
+                <lb ed="#D" n="136"/>12. Respondet Diu. Augustin. in episto. 197. 8
+                <pb ed="#D" n="441"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Iib. 10. super Genes. ad litteram c. 9. quod ex hoc
+                <lb ed="#D" n="2"/>loco conuincitur de anima primi hominis, quod
+                <lb ed="#D" n="3"/>sit facta a Deo ex nihilo, de animabus vero aliorum
+                <lb ed="#D" n="4"/>hominum dicit, non conuincere. Et adducit
+                exem<lb ed="#D" n="5" break="no"/>plum Etenim tantum primum corpus productum
+                <lb ed="#D" n="6"/>est ex terra, &amp; tamen ratione illius omnia corpora
+                <lb ed="#D" n="7"/>dicuntur esse e terra: ita quia prima anima est
+                pro<lb ed="#D" n="8" break="no"/>ducta a Deo, caeterae ratione illius dicuntur esse a
+                <lb ed="#D" n="9"/>Deo.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1501">
+                Ad tertium stestimonium ex 2. Machab. 7.
+                <lb ed="#D" n="10"/>dicit D. August. lib. de origine animae capit. 14.
+                <lb ed="#D" n="11"/>Non conuincere, quoniam similiter dicimus, quod
+                <lb ed="#D" n="12"/>Deus donauit nobis linguam, &amp; manum &amp;c.
+                Con<lb ed="#D" n="13" break="no"/>stat autem linguam &amp; manum non fieri per
+                crea<lb ed="#D" n="14" break="no"/>tionem. Ad alia duo testimonia ex Psalm. 32. &amp;
+                <lb ed="#D" n="15"/>Zacha. 12. dicit etiam vbi supra, non conuincere.
+                <lb ed="#D" n="16"/>Nam similiter etiam dicitur de Deo in Psalm. 93.
+                <lb ed="#D" n="17"/>Qui finxit oculum, &amp; c. Constat autem oculum non
+                <lb ed="#D" n="18"/>fieri per creationem. Et in lib. 10. de Gen, c. 6.
+                di<lb ed="#D" n="19" break="no"/>cit, quod si nomine cordium in illo Psal. 32. animas
+                <lb ed="#D" n="20"/>voluerimus intelligere, non obstat quo minus
+                di<lb ed="#D" n="21" break="no"/>cere possimus antmam non fieri ex nihilo. Siue
+                e<lb ed="#D" n="22" break="no"/>nim Deus ex vna illa quam conflauit in faciem
+                <lb ed="#D" n="23"/>primi hominis, ipse vtique singulas fingit, sicut
+                <lb ed="#D" n="24"/>etiam corpora: siue singulas fingat &amp; mittat, id est,
+                <lb ed="#D" n="25"/>in eis ipsis, quibus miserit, eas fingat; commodius
+                <lb ed="#D" n="26"/>tamen putat illum locum intelligi, non de
+                creatio<lb ed="#D" n="27" break="no"/>ne animae in esse naturali, sed in esse gratiae, per
+                <lb ed="#D" n="28"/>quam animae nostrae ad imaginem Dei
+                reforman<lb ed="#D" n="29" break="no"/>tur, iuxta illa Apostoli ad Ephes. 2. Gratia enim
+                sa<lb ed="#D" n="30" break="no"/>lui facti estis per fidem, &amp; hoc non ex vobis, sed
+                <lb ed="#D" n="31"/>donum Dei est, &amp;c. Non enim per hanc gratiam
+                <lb ed="#D" n="32"/>fidei, corpora nostra creata; id est, facta possumus
+                <lb ed="#D" n="33"/>intelligere, sed sicut in Psal. fo. dictum est: Cor
+                <lb ed="#D" n="34"/>mundum crea in me Deus. Similiter explicat
+                lo<lb ed="#D" n="35" break="no"/>cum illum Zachar 12. Sed quia nostris temporibus
+                <lb ed="#D" n="36"/>Scholasticorum opera &amp; maxime D. Tho. magis
+                <lb ed="#D" n="37"/>explicata sunt quae ad fidem Catholicam artinent,
+                <lb ed="#D" n="38"/>quam tempore D. August. non obstantibus
+                prae<lb ed="#D" n="39" break="no"/>dictis. Sit.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1569">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1575">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Existimo esse erroneum in fide asserere, quod
+                <lb ed="#D" n="42"/>anima rationalis producatur per generationem.
+                <lb ed="#D" n="43"/>Probatur primo ex locis Sanctorum, &amp; doctorum
+                <lb ed="#D" n="44"/>communi consensu, quos iam citauimus, quibus
+                <lb ed="#D" n="45"/>oportet addere Magistrum sententiarum in illa
+                di<lb ed="#D" n="46" break="no"/>stinct. 18. capite vltimo, vbi dicit, quod Diuus
+                Hie<lb ed="#D" n="47" break="no"/>ronymrus condemnat vinculo anathematis illos,
+                <lb ed="#D" n="48"/>qui dicunt animam rationalem produci per
+                gene<lb ed="#D" n="49" break="no"/>rationem. Secundo, Quoniam loca Sacrae
+                scriptu<lb ed="#D" n="50" break="no"/>re citata in secunda conclusione non possunt
+                com<lb ed="#D" n="51" break="no"/>mode aliter explicari. Tertio: Quoniam, sicut
+                coe<lb ed="#D" n="52" break="no"/>pimus argumentari in secunda conclusione, per
+                o<lb ed="#D" n="53" break="no"/>ptimam consequentiam colligitur ex illa
+                senten<lb ed="#D" n="54" break="no"/>tia animam rationalem esse corruptibilem &amp;
+                peri<lb ed="#D" n="55" break="no"/>re cum corpore, ergo illam asserere est erroneum.
+                <lb ed="#D" n="56"/>Probatur consequentia. Quoniam secundum
+                ve<lb ed="#D" n="57" break="no"/>ram Theologiam illa propositio, ex qua per bonam
+                <lb ed="#D" n="58"/>consequentiam sequitur haeresis, est erronea in
+                fi<lb ed="#D" n="59" break="no"/>de, veg. asserere, quod Christus non est risibilis,
+                <lb ed="#D" n="60"/>est erroneum, quoniam, ibi per bonam
+                consequen<lb ed="#D" n="61" break="no"/>tiam sequitur, quod Christus non sit homo, quod
+                <lb ed="#D" n="62"/>est haeresis. De quo vide, quae diximus supra q. 1.
+                <lb ed="#D" n="63"/>articu. 2. dub. 2. ad5. &amp; latius in 2. 2. quaest. 11.
+                <lb ed="#D" n="64"/>artic. 2.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1632">
+                <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta in principio facta
+                responde<lb ed="#D" n="66" break="no"/>tur.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1640">
+                Ad primum argumentum respondetur
+                <lb ed="#D" n="67"/>cum D. Thom. infra quaest. 118. art. 2. ad primum,
+                <lb ed="#D" n="68"/>quod illa verba funt accipienda per Synecdochem,
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>lvt sumatur pars pro toto. De quo ctiam supra
+                di<lb ed="#D" n="70" break="no"/>ximus q 75. articulo 4. Haec solutio est D.
+                Grego<lb ed="#D" n="71" break="no"/>rij lib. 5. moralium cap. 9. &amp; homil 25. super
+                Euan<lb ed="#D" n="72" break="no"/>gelia. Est etiam expressa D. August. in illa episto.
+                <lb ed="#D" n="73"/>157. ad Optatum. Solet enim esse consuetudo
+                Sa<lb ed="#D" n="74" break="no"/>crae scripturae accipere animas pro hominibus.
+                <lb ed="#D" n="75"/>Quemadmodum Genes. 12. dicitur quod detulit
+                <lb ed="#D" n="76"/>Abraham omnes animas, quas fecerat in Aram.
+                <lb ed="#D" n="77"/>&amp;c. 14. dixit rex Sodomorum ad Abraham, Da
+                <lb ed="#D" n="78"/>mihi animas, caetera tolle tibi: vbi lectio
+                septuagin<lb ed="#D" n="79" break="no"/>ta interpretum habet: Da mihi homines.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1673">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod quantum ad
+                <lb ed="#D" n="81"/>animas attinet, nulla earum fuit in lumbis Abrahae,
+                <lb ed="#D" n="82"/>cum certum sit illas non produci per
+                generatio<lb ed="#D" n="83" break="no"/>nem, in qua re nullum est discirmen inter animam
+                <lb ed="#D" n="84"/>Christi, &amp; caeteras animas. Quantum vero attinet
+                <lb ed="#D" n="85"/>ad corpora est maximum discrimen, quod corpus
+                <lb ed="#D" n="86"/>Christi fuit in lumbis Abrahae secundum
+                corpulen<lb ed="#D" n="87" break="no"/>tam substantiam, non autem seminalem
+                propaga<lb ed="#D" n="88" break="no"/>tionem. Corpora vero Leui &amp; aliorum, qui
+                descen<lb ed="#D" n="89" break="no"/>dunt ab Abraham, fuerunt in illo secundum
+                semi<lb ed="#D" n="90" break="no"/>nalem propagationem, &amp; propter hoc discrimen
+                <lb ed="#D" n="91"/>dicit Apostolus, quod Leui decimatus est, Christus
+                <lb ed="#D" n="92"/>autem non est decimatus. Hanc solutionem
+                insi<lb ed="#D" n="93" break="no"/>nuat D. Aug. lib. 10. super Genes. ad lit. C. 20. Sed
+                <lb ed="#D" n="94"/>D. Th. illam explicat in 3. par. q. 32. art. 8.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1709">
+                <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur. Non
+                <lb ed="#D" n="96"/>esse praesentis loci explicare exacte quo pacto
+                ani<lb ed="#D" n="97" break="no"/>ma rationalis incurrat peccatum originale per
+                v<lb ed="#D" n="98" break="no"/>nionem ad corpus, sed D. Tho. illud explicat inI.
+                <lb ed="#D" n="99"/>2. q. 83. ar. 1. in folutionibus ad tertium, quartum
+                <lb ed="#D" n="100"/>&amp; quintum. Ex cuius doctrina colligitur, quod
+                a<lb ed="#D" n="101" break="no"/>nima rationalis non incurrit peccatum originale
+                <lb ed="#D" n="102"/>ex ea parte, qua creatura Deo, sed ex illa parte qua
+                <lb ed="#D" n="103"/>vnitur corpori per seminalem propagatio nem, &amp;
+                <lb ed="#D" n="104"/>efficitur pars naturae humanae, quae fuit in primo
+                <lb ed="#D" n="105"/>parente quando peccauit, &amp; in illo vitiata est.
+                Cae<lb ed="#D" n="106" break="no"/>terum quo pacto hoc peccatum originale possit
+                <lb ed="#D" n="107"/>deriuari a carne in animam, &amp; ab anima in carnem
+                <lb ed="#D" n="108"/>(quod vtrumque suo modo verum est) explicat
+                e<lb ed="#D" n="109" break="no"/>gregie Fer. 3. con. gen. c. 127.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1745">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur facile cum D. Tho.
+                <lb ed="#D" n="111"/>in illa quae 118. art. 3. ad r. &amp; 2. quod Deus tunc
+                dici<lb ed="#D" n="112" break="no"/>tur requieuisse a creatione mundi &amp; omnium
+                spe<lb ed="#D" n="113" break="no"/>cierum quae in ipso sunt. Caeterum non dicitur
+                re<lb ed="#D" n="114" break="no"/>quieuisse a creatione indiuiduorum, maxime vero
+                <lb ed="#D" n="115"/>animarum. In quo sensu verificatur illud Ioan. s.
+                Pa<lb ed="#D" n="116" break="no"/>ter meus vsque modo operatur, &amp; ego operor.
+                <lb ed="#D" n="117"/>Quamuis istum locum aliter explicet Diuus Augu,
+                <lb ed="#D" n="118"/>in lib a. super Genes. ad liter. cap. 12. Ad
+                confi<lb ed="#D" n="119" break="no"/>mationem iam satis responsum est supra, in tractatu
+                <lb ed="#D" n="120"/>de opere sex dierum, vbi adduximus varias
+                explica<lb ed="#D" n="121" break="no"/>tiones illius loci, inter quas notanda est explicatio.
+                <lb ed="#D" n="122"/>Ruperti lib. secundo super Genesim cap. 18. vbi
+                ex<lb ed="#D" n="123" break="no"/>ponit illum locum de creatione rem in ipso Verbo
+                <lb ed="#D" n="124"/>ab aeterno, in quo simul sunt omnes creaturɇ,
+                an<lb ed="#D" n="125" break="no"/>tequam producantur in tempore. In cuius
+                con<lb ed="#D" n="126" break="no"/>firmationem adducit illud Genes. 2. Requieuit
+                <lb ed="#D" n="127"/>Deus ab omni opere, quod creauit, ut faceret,
+                yi<lb ed="#D" n="128" break="no"/>delicet, quod creauit ab aeterno in seipso, vt
+                face<lb ed="#D" n="129" break="no"/>ret in tempore. Respondetur secundo ex D. ThO.
+                <lb ed="#D" n="130"/>in quaest. 3. de potentia artic. 10. ad rz. quod animae
+                <lb ed="#D" n="131"/>quae modo creantur, licet sint nouae creaturae
+                se<lb ed="#D" n="132" break="no"/>cundum numerum, tamen sunt antiquae secundum
+                <lb ed="#D" n="133"/>speciem suam. Praecesserunt eninf in operibus fex
+                <lb ed="#D" n="134"/>dierum in suo simili secundum speciem, id est
+                ani<lb ed="#D" n="135" break="no"/>mabus primorum parentum.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1805">
+                <lb ed="#D" n="136"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum argumentum respondet D. Aug.
+                <lb ed="#D" n="137"/>in loco in argumento citato, quod dicit Psalmista
+                <lb ed="#D" n="138"/>eorum spiritum, cum moriuntur, quia in eis erat
+                <pb ed="#D" n="442"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>&amp; exijt ab eis, non autem quia eum homines ab
+                <lb ed="#D" n="2"/>hominibus acceperint, Dei autem dicit eundem
+                <lb ed="#D" n="3"/>spiritum esse cum resurgunt, quia ab ipso ex nihilo
+                <lb ed="#D" n="4"/>creatur, &amp; ab ipso iterum in resurrectione
+                reddi<lb ed="#D" n="5" break="no"/>tur. Secundo respondet, quod ille locus melius
+                in<lb ed="#D" n="6" break="no"/>telligitur de gratia Dei, qua interius renouamur,
+                <lb ed="#D" n="7"/>quam de animarum in esse naturali productione.
+                <lb ed="#D" n="8"/>Omnium enim superborum, secundum terrenum
+                ho<lb ed="#D" n="9" break="no"/>minem viuentium, &amp; de sua vanitate
+                praesumen<lb ed="#D" n="10" break="no"/>tium, quodammodo aufertur spiritus proprius,
+                <lb ed="#D" n="11"/>cum exuunt se veterem hominem, &amp; infirmantur
+                <lb ed="#D" n="12"/>vt perficiantur expulsa superbia, dicentes Domino
+                <lb ed="#D" n="13"/>per humilem confessionem, memento quia
+                pul<lb ed="#D" n="14" break="no"/>uis sumus: quibus dictum erat; Quid superbis terra
+                <lb ed="#D" n="15"/>&amp; cinis? Per oculum quippe fidei contuentes Dei
+                <lb ed="#D" n="16"/>iustitiam, &amp; nolentes constituere suam,
+                semet<lb ed="#D" n="17" break="no"/>ipsos despiciunt, sicut Iob dicit, &amp;
+                distabes<lb ed="#D" n="18" break="no"/>cunt, &amp; aestimant se terram &amp; cinerem, hoc enim
+                <lb ed="#D" n="19"/>est &amp; in puluerem suum conuertentur. Accepto
+                <lb ed="#D" n="20"/>autem spiritu Dei, dicunt, Viuo ego, iam non
+                <lb ed="#D" n="21"/>ego, viuit autem in me Christus, &amp; sic innouatur
+                <lb ed="#D" n="22"/>facies terrae per noui testamenti gratiam
+                numero<lb ed="#D" n="23" break="no"/>sitate Sanctorum.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1870">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum multa respondet D. Hieronym. in
+                <lb ed="#D" n="25"/>illa epist. 61. c. 6. &amp; in lib. 3. Apologiae contra
+                Ru<lb ed="#D" n="26" break="no"/>finum c. 8. sed D. Thom. facile respondet infra
+                <lb ed="#D" n="27"/>quaest. 118. artic. 2. ad quintum, quod in
+                genera<lb ed="#D" n="28" break="no"/>tione, quae fit per adulterium, duo possunt
+                conside<lb ed="#D" n="29" break="no"/>rari. Alterum est id quod est naturale in ipsa, vt est
+                <lb ed="#D" n="30"/>susceptio seminis, formatio prolis &amp;cae. &amp; ad hoc
+                <lb ed="#D" n="31"/>Deus concurrit, cum sit aliquod ens &amp; bonum.
+                <lb ed="#D" n="32"/>Alterum est ipsa deordinatio, quae reperitur in illa
+                <lb ed="#D" n="33"/>operatione contra rationem, &amp; contra legem Dei,
+                <lb ed="#D" n="34"/>&amp; ad hoc nullo pacto concurrit Deus. Sicut ipse
+                <lb ed="#D" n="35"/>D. Tho. statuit generalem doctrinam in 1. 2, quaest.
+                <lb ed="#D" n="36"/>74. artic. I. &amp; 2. quod in operatione peccati, Deus
+                <lb ed="#D" n="37"/>concurrit ad ipsum actum positiuum, non autem
+                <lb ed="#D" n="38"/>concurrit ad deordinationem &amp; deformitatem.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1906">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Ad septimum negatur consequentia. Non
+                e<lb ed="#D" n="40" break="no"/>nim est necesse omnem operationem naturae
+                im<lb ed="#D" n="41" break="no"/>perfectioris conuenire naturae perfectiori. Etenim
+                <lb ed="#D" n="42"/>angelus perfectior est quocunque viuente
+                corpo<lb ed="#D" n="43" break="no"/>rali, &amp; tamen ei non conuenit operatio vegetatiua,
+                <lb ed="#D" n="44"/>aut sensitiua, neque nutritur, nec generat sibi
+                simi<lb ed="#D" n="45" break="no"/>le, nec sentit, cuius rationem vide in D. Thom. in
+                <lb ed="#D" n="46"/>artic. sequenti. Neque hoc arguit imperfectionem
+                <lb ed="#D" n="47"/>in angelo, &amp; anima rationali hominis, sed magis
+                <lb ed="#D" n="48"/>perfectionem, quia propter suam eminentiam &amp;
+                <lb ed="#D" n="49"/>dignitatem non possunt produci a creatura, sed a
+                <lb ed="#D" n="50"/>solo Deo.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1936">
+                Ad confirmationem negatur etiam
+                con<lb ed="#D" n="51" break="no"/>sequentia. Ratio disparitatis est, quia licet vis
+                ge<lb ed="#D" n="52" break="no"/>neratiua in homine sit perfectior quam in omni
+                <lb ed="#D" n="53"/>alio animali irrationali, tamen quia anima
+                homi<lb ed="#D" n="54" break="no"/>nis est spiritualis &amp; intellectualis, non potest
+                attin<lb ed="#D" n="55" break="no"/>gere eius productionem, licet bene attingat eius
+                <lb ed="#D" n="56"/>introductionem in materia, disponendo eam
+                dis<lb ed="#D" n="57" break="no"/>positionibus sibi maxime conuenientibus.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1954">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Ad octauum concesso antecedente negatur
+                <lb ed="#D" n="59"/>consequentia. Ad probationem dicitur, quod non
+                <lb ed="#D" n="60"/>solum propter hoc quod equus &amp; ignis habent
+                <lb ed="#D" n="61"/>principia similia formis producendis, illas
+                produ<lb ed="#D" n="62" break="no"/>cunt, sed etiam quia tales formae sunt ex natura sua
+                <lb ed="#D" n="63"/>generabiles. At vero anima rationalis ex sua
+                <lb ed="#D" n="64"/>ratione est ingenerabilis, atque licet homo
+                gene<lb ed="#D" n="65" break="no"/>rans habeat animam rationalem, quae est similis
+                a<lb ed="#D" n="66" break="no"/>nimae hominis generandi, non potest eius
+                produ<lb ed="#D" n="67" break="no"/>ctionem attingere, quia repugnat id ex parte
+                ter<lb ed="#D" n="68" break="no"/>mini.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e1981">
+                <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Ad nonum respondetur, quod vt refert
+                Caie<lb ed="#D" n="70" break="no"/>tanus in isto articulo, propter hoc argumentum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>(Scotus in quarto, &amp; alij recentiores putantes se
+                di<lb ed="#D" n="72" break="no"/>stinctius cautiusque loqui, distinxerunt, quod
+                crea<lb ed="#D" n="73" break="no"/>tio potest dupliciter sumi. Vno modo pro factione
+                <lb ed="#D" n="74"/>rei nulla omnino materia supposita, &amp; sic inquiunt.
+                <lb ed="#D" n="75"/>quod sumitur proprie creatio. Alio modo pro
+                fa<lb ed="#D" n="76" break="no"/>ctione rei in aliquo subiecto praeiacente non
+                ta<lb ed="#D" n="77" break="no"/>men de cuius potentia educatur. Caeterum licet haec
+                <lb ed="#D" n="78"/>distinctio nihil falsitatis includat, nihilominus
+                ta<lb ed="#D" n="79" break="no"/>men ipsa non est necessaria, &amp; eam optime
+                impu<lb ed="#D" n="80" break="no"/>gnat Caietanus. Etenim ad rationem creationis
+                <lb ed="#D" n="81"/>impertinens est, quod aliqua forma producatur in
+                <lb ed="#D" n="82"/>materia, si illa materia nihil causalitatis habet
+                su<lb ed="#D" n="83" break="no"/>pra talem formam: quia cum dicitur creari, esse
+                <lb ed="#D" n="84"/>produci nullo praesupposito subiecto
+                intelligen<lb ed="#D" n="85" break="no"/>dum est, non praesupposito concurrente ad
+                produ<lb ed="#D" n="86" break="no"/>ctionem. Ex quo patet ad argumentum.
+                Conce<lb ed="#D" n="87" break="no"/>ditur enim maior, ad modum explicatum, &amp;
+                ne<lb ed="#D" n="88" break="no"/>gatur minor. Ad cuius probationem dicitur, quod
+                <lb ed="#D" n="89"/>licet anima rationalis non producatur nisi in
+                ma<lb ed="#D" n="90" break="no"/>teria, non tamen illa concurrit ad eius
+                productio<lb ed="#D" n="91" break="no"/>nem. Neque vero genus causandi materiae est, esse
+                <lb ed="#D" n="92"/>tantum subiectum formae, sed praeter hoc
+                requiri<lb ed="#D" n="93" break="no"/>tur, quod materia habeat aliquam causalitatem,
+                <lb ed="#D" n="94"/>quod non contingit in anima rationali.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2043">
+                <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="indent"/> Ad decimum argumentum negatur
+                antece<lb ed="#D" n="96" break="no"/>dens. Ad probationem concedo, quod esset
+                mira<lb ed="#D" n="97" break="no"/>culum, si Deus produceret animam extra corpus,
+                <lb ed="#D" n="98"/>non quia educit eam ex potentia materiae; sed quia
+                <lb ed="#D" n="99"/>disposita materia per agens naturale, necessarium
+                <lb ed="#D" n="100"/>est, quod introducatur forma, siue illa adueniat ab
+                <lb ed="#D" n="101"/>extrinseco, siue educatur de potentia materiae. Ad
+                <lb ed="#D" n="102"/>confirmationem conceditur, quod etiam posset
+                <lb ed="#D" n="103"/>Deus producere animam equi extra materiam, sed
+                <lb ed="#D" n="104"/>tunc esset maxima differentia inter illam animam,
+                <lb ed="#D" n="105"/>&amp; rationalem, quod in prima essent duo miracula.
+                <lb ed="#D" n="106"/>Alterum, quod produceretur extra materiam;
+                al<lb ed="#D" n="107" break="no"/>terum, quod conseruaretur extra illam. At vero in
+                <lb ed="#D" n="108"/>secunda tantum esset vnum miraculum scilicet
+                produ<lb ed="#D" n="109" break="no"/>ctio extra materiam, producta tamen sine nouo
+                <lb ed="#D" n="110"/>miraculo subsisteret extra illam. Ex quo fit manife.
+                <lb ed="#D" n="111"/>stum, quod anima equi &amp; aliorum animalium
+                de<lb ed="#D" n="112" break="no"/>pendent in fieri &amp; in conseruari a materia, secus
+                <lb ed="#D" n="113"/>vero anima rationalis.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2089">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Circa secundam conclusionem esset disputanda
+                <lb ed="#D" n="115"/>quaestio, an anima rationalis educatur de potentia
+                <lb ed="#D" n="116"/>materiae, &amp; quomodo haec duo possint stare simul,
+                <lb ed="#D" n="117"/>quod anima rationalis non educatur de potentiam
+                <lb ed="#D" n="118"/>materiae &amp; quod homo proprie generat hominem
+                <lb ed="#D" n="119"/>compositum ex anima, &amp; corpore? Sed istae
+                quae<lb ed="#D" n="120" break="no"/>stiones iam sunt peruiae, &amp; faciles apud
+                Philoso<lb ed="#D" n="121" break="no"/>phos. Eas satis explicat Magister Soto. 1. Physicor.
+                <lb ed="#D" n="122"/>quaest. 7. &amp; Sonc, 8. Metaphysic quaest. 14. Sed
+                po<lb ed="#D" n="123" break="no"/>tissimum legendus est. Ferrar. 2. contra gentes
+                cap<lb ed="#D" n="124" break="no"/>68. &amp; 89. Caiet, etiam in hoc articulo circa
+                solu<lb ed="#D" n="125" break="no"/>tionem ad secundum, explicat breuiter, quid sit
+                a<lb ed="#D" n="126" break="no"/>nimam educi. vel non educi de potentia materia,
+                <lb ed="#D" n="127"/>&amp; postea in quaestione. 118. articul. 2. ad quartum
+                <lb ed="#D" n="128"/>explicat optime, quo pacto homo proprie generet
+                <lb ed="#D" n="129"/>hominem, quamuis eius anima non educatur de
+                <lb ed="#D" n="130"/>potentia materiae. De qua re etiam nos diximus
+                ali<lb ed="#D" n="131" break="no"/>qua supra quaest. 76. art. 1. &amp; quaestio praecipua,
+                quo<lb ed="#D" n="132" break="no"/>modo anima rationalis non educatur de potentia
+                <lb ed="#D" n="133"/>materiae, satis patet ex dictis dubio praecedenti.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2i4oo-Dd1e2139">
+          <head xml:id="dbzsth-b2i4oo-Hd1e2141">Articulus 3</head>
+          <head xml:id="dbzsth-b2i4oo-Hd1e2143" type="question-title">Utrum anima rationalis sit producta a Deo immediate</head>
+          <p xml:id="dbzsth-b2i4oo-d1e2146">
+            <pb ed="#D" n="443"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="2"/>Vgrum anima rationalis sit producta a Dea
+            <lb ed="#D" n="3"/>immediate.
+          </p>
+          <div xml:id="dbzsth-b2i4oo-Dd1e2159">
+            <head xml:id="dbzsth-b2i4oo-Hd1e2161">Summa textus</head>
+            <p xml:id="dbzsth-b2i4oo-d1e2163">
+              <lb ed="#D" n="4"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2i4oo-d1e2168">
+              <lb ed="#D" n="5"/>Conclasio est affirmatiua,
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2i4oo-Dd1e2174">
+            <head xml:id="dbzsth-b2i4oo-Hd1e2176">Commentarium</head>
+            <p xml:id="dbzsth-b2i4oo-d1e2178">
+              <lb ed="#D" n="6"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2i4oo-d1e2183">
+              <lb ed="#D" n="7"/>Circa hunc articulum aduerte, quod aliqui
+              <lb ed="#D" n="8"/>philosophi existimauerunt, quod animarum
+              <lb ed="#D" n="9"/>productio fir mediante intelligentia, ita quod Deus
+              <lb ed="#D" n="10"/>produxit primam intelligentiam, &amp; illa secundam,
+              <lb ed="#D" n="11"/>&amp; sic deinceps, ac vltima tandem intelligentia
+              pro<lb ed="#D" n="12" break="no"/>ducit animam rationalem. Hanc sententiam tenuit
+              <lb ed="#D" n="13"/>Auicen. dib. 4. Metaph. cap. 9. &amp; aliqui alij
+              philo<lb ed="#D" n="14" break="no"/>sophi, quos citauimus supra quaest. 45. art. 5. &amp;
+              prae<lb ed="#D" n="15" break="no"/>cipua horum ratio erat. Quia a causa inuariabili.
+              <lb ed="#D" n="16"/>&amp; eodem modo se habente non possunt emanare
+              <lb ed="#D" n="17"/>diuersi effectus, vt iam ipse Aristotel. concedit in
+              <lb ed="#D" n="18"/>2. de generatione: sed Deus est omnino
+              inuariabi<lb ed="#D" n="19" break="no"/>lis &amp; eodem modo semper se habens ergo ipse
+              im<lb ed="#D" n="20" break="no"/>mediate non potest producere nisi vnum effectum;
+              <lb ed="#D" n="21"/>diuersitas autem effectuum ex diuersis causis
+              ori<lb ed="#D" n="22" break="no"/>tur, ergo Deus immediate produxit primam
+              intel<lb ed="#D" n="23" break="no"/>ligentiam, ac mediante illa secundam, &amp;c.
+            </p>
+            <p xml:id="dbzsth-b2i4oo-d1e2222">
+              Caete<lb ed="#D" n="24" break="no"/>rum in hoc errore philosophorum impugnando.
+              <lb ed="#D" n="25"/>non est in praesenti immorandum. Iam enim de eo
+              <lb ed="#D" n="26"/>egimus supra quaest. 45. &amp; etiam in Commentarijs
+              <lb ed="#D" n="27"/>nostris super libros de generatione Aristot. de quo
+              <lb ed="#D" n="28"/>etiam vide, M. Soto lib. 2. Physic. quaest. 4. Praeter
+              <lb ed="#D" n="29"/>hunc errorem fuerunt etiam alij haereticorum
+              er<lb ed="#D" n="30" break="no"/>rores in hac parte. Nam (vt refert D. Augu. &amp;
+              im<lb ed="#D" n="31" break="no"/>pugnat lib. de haeres. c. 59.) Seleuciani asserebant
+              <lb ed="#D" n="32"/>non Deum, sed angelos esse creatores animarum.
+              <lb ed="#D" n="33"/>Et Epiphanius lib. 2. aduersus haeres. c. 28. dicit
+              <lb ed="#D" n="34"/>fuisse haeresim Chernitianorum, quod angeli sunt
+              <lb ed="#D" n="35"/>creatores omnium rerum, &amp; postea cap. 39.
+              affir<lb ed="#D" n="36" break="no"/>mat eandem fuisse haeresim Sethianorum. Sed
+              con<lb ed="#D" n="37" break="no"/>tra omnes istos errores conuincit ratio D. Thom.
+              <lb ed="#D" n="38"/>in hoc articulo, &amp; ca, quae diffusius habita sunt vbi
+              <lb ed="#D" n="39"/>supra q. 45. articulo;. vbi ostensum est, quod de
+              <lb ed="#D" n="40"/>facto solus Deus secundum fidem creat ex nihilo.
+            </p>
+            <p xml:id="dbzsth-b2i4oo-d1e2261">
+              <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est secundo, quod sicut refert
+              Six<lb ed="#D" n="42" break="no"/>tus Senensis lib. 5. Bibliot, annot. 17. &amp; 95. Philo.
+              <lb ed="#D" n="43"/>Alexandrinus in lib. de opificio sex dierum, &amp; in
+              <lb ed="#D" n="44"/>lib. de profugis, opinatus est, quod in productione
+              <lb ed="#D" n="45"/>primi hominis Deus produxit animam rationalem
+              <lb ed="#D" n="46"/>caeterum animam sensitiuam non produxit Deus,
+              <lb ed="#D" n="47"/>sed angeli. Contra quam doctrinam agit D. Chrys.
+              <lb ed="#D" n="48"/>Homi. 8. super Genes. &amp; Theodoretus q. 19. super
+              <lb ed="#D" n="49"/>Gene. Et falsitas eius patet ex supra dictis q. 76. ar.
+              <lb ed="#D" n="50"/>3. &amp; 4. &amp; in lib. de generatione cap. 4. in quibus
+              lo<lb ed="#D" n="51" break="no"/>cis ostendimus quod in homine non sunt duae
+              ani<lb ed="#D" n="52" break="no"/>mae sensitiua &amp; rationalis, imo neque plures formae
+              <lb ed="#D" n="53"/>substantiales.
+            </p>
+            <p xml:id="dbzsth-b2i4oo-d1e2294">
+              <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Tertio notandum, quod conclusio Di. Tho.
+              <lb ed="#D" n="55"/>in hoc articulo est D. August, in multis locis
+              suo<lb ed="#D" n="56" break="no"/>rum operum, praecipue vero legendus est in 9. lib.
+              <lb ed="#D" n="57"/>super Gene. ad literam cap. 15. &amp; deinceps, &amp; lib.
+              <lb ed="#D" n="58"/>10. cap. j. &amp; 10. de ciuit. capit. 14. &amp; 3. de Trin. c.
+              <lb ed="#D" n="59"/>9. &amp; deinceps. In quibus locis, optimis rationibus,
+              <lb ed="#D" n="60"/>similitudinibus, exemplis, &amp; varijs locis sacrae
+              scri<lb ed="#D" n="61" break="no"/>pturae conclusionem D. Tho. demonstrant.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2i4oo-Dd1e2317">
+          <head xml:id="dbzsth-b2i4oo-Hd1e2319">Articulus 4</head>
+          <head xml:id="dbzsth-b2i4oo-Hd1e2321" type="question-title">Utrum anima fuerit producta ante corpus</head>
+          <p xml:id="dbzsth-b2i4oo-d1e2324">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="62"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="63"/>Vtium anima fuerit producta ante corpus?
+          </p>
+          <div xml:id="dbzsth-b2i4oo-Dd1e2333">
+            <head xml:id="dbzsth-b2i4oo-Hd1e2335">Summa textus</head>
+            <p xml:id="dbzsth-b2i4oo-d1e2337">
+              <lb ed="#D" n="64"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2i4oo-d1e2342">
+              <lb ed="#D" n="65"/>Conclusio est negatiua:
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2i4oo-Dd1e2348">
+            <head xml:id="dbzsth-b2i4oo-Hd1e2350">Commentarium</head>
+            <p xml:id="dbzsth-b2i4oo-d1e2352">
+              <lb ed="#D" n="66"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2i4oo-Dd1e2357">
+              <head xml:id="dbzsth-b2i4oo-Hd1e2359">Dubium 1</head>
+              <head xml:id="dbzsth-b2i4oo-Hd1e2361" type="question-title">An conclusio D. Thomae sit vera et qua certitudine sit tenenda</head>
+              <p xml:id="dbzsth-b2i4oo-d1e2364">
+                <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="indent"/> Inhoc articulo est dubium de conclusione D.
+                <lb ed="#D" n="68"/>Thom. An sit vera, &amp; qua certitudine sit
+                tenen<lb ed="#D" n="69" break="no"/>da? Et videtur quod non sit vera Primo. Quoniam
+                <lb ed="#D" n="70"/>Sapientiae 8. dicitur; Sortitus sum animam
+                bo<lb ed="#D" n="71" break="no"/>nam, &amp; cum essem magis bonus, veni ad corpus
+                in<lb ed="#D" n="72" break="no"/>coinquinatum, ergo ex his verbis constare videtur,
+                <lb ed="#D" n="73"/>quod multo ante fuerit illa anima, &amp; postea venit
+                <lb ed="#D" n="74"/>ad corpus. Quod argumentum refert D. Aug. li. 10.
+                <lb ed="#D" n="75"/>super Gen. ad lit. c. 7. &amp; postea ipsum amplificat &amp;
+                <lb ed="#D" n="76"/>soluit. c. 17. &amp; 18.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2389">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Nam angelus &amp; anima
+                ra<lb ed="#D" n="78" break="no"/>tionalis creata sunt simul, sed angelus creatus fuit
+                <lb ed="#D" n="79"/>antequam formatum est corpus hominis, ergo
+                ani<lb ed="#D" n="80" break="no"/>ma rationalis producta est ante corpus.
+                Consequen<lb ed="#D" n="81" break="no"/>tia patet, &amp; maior probatur primo, Ex eo quod
+                <lb ed="#D" n="82"/>Deus simul omnia creauit saltem secundum
+                omni<lb ed="#D" n="83" break="no"/>um opinionem in rationibus seminalibus Nihil enim
+                <lb ed="#D" n="84"/>postea fecit, quod non aliquo modo praecesserit in
+                <lb ed="#D" n="85"/>primis operibus, vt dicit D. Thom. supra quaesti.
+                <lb ed="#D" n="86"/>62. art. 2. &amp; quaest. 74. artic. etiam secundo, ergo
+                <lb ed="#D" n="87"/>anima simul creata est cum angelo.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2416">
+                At vero anima
+                <lb ed="#D" n="88"/>rationalis, non poterat creari in rationibus
+                semina<lb ed="#D" n="89" break="no"/>libus, nisi produceretur aliqua anima, in cuius
+                ra<lb ed="#D" n="90" break="no"/>tione caeterae includerentur, ergo saltem aliqua
+                ani<lb ed="#D" n="91" break="no"/>ma. v. gr. anima Adae creata fuit ante corpus.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2428">
+                Se<lb ed="#D" n="92" break="no"/>cundo probatur eadem maior ex illo Iob. 40. vbi
+                <lb ed="#D" n="93"/>dicitur. Ecce Behemoth, quem feci tecum, foenum
+                <lb ed="#D" n="94"/>quasi Bos comedet. Vbi per Behemoth omnes
+                san<lb ed="#D" n="95" break="no"/>cti intelligunt diabolum:
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2439">
+                At vero diabolus inter
+                an<lb ed="#D" n="96" break="no"/>gelos simul factus creditur in principio, quo Deus
+                <lb ed="#D" n="97"/>creauit coelum &amp;terram, ergo anima rationalis
+                pro<lb ed="#D" n="98" break="no"/>ducta est simul cum angelo, siquidem simul cum
+                <lb ed="#D" n="99"/>Behemoth est creata, ac per consequens ante
+                cor<lb ed="#D" n="100" break="no"/>pus. Etenim angeli primo die producti sunt,
+                cor<lb ed="#D" n="101" break="no"/>pus autem hominis formatum est sexto die
+                quan<lb ed="#D" n="102" break="no"/>do &amp; bruta animalia producta sunt, vt patet Genes.
+                <lb ed="#D" n="103"/>2.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2459">
+                Et confirmatur ex illo Ioannis primo, vbi dicitur,
+                <lb ed="#D" n="104"/>quod verbum diuinum illuminat omnem
+                homi<lb ed="#D" n="105" break="no"/>nem venientem in hunc mundum, ergo insinuatur
+                <lb ed="#D" n="106"/>quod anima prius tempore sit, quam veniat in hunc
+                <lb ed="#D" n="107"/>mundum.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2470">
+                <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Secundum regulam Arist.
+                <lb ed="#D" n="109"/>lib. 1. de caelo cap. vltimo, illud quod incipit in
+                tem<lb ed="#D" n="110" break="no"/>pore, finitur etiam in tempore, sed anima rationalis
+                <lb ed="#D" n="111"/>non finitur, sed est immortalis secundum fidem
+                ca<lb ed="#D" n="112" break="no"/>tholicam, ergo neque incepit in tempore, &amp; ex
+                con<lb ed="#D" n="113" break="no"/>sequenti fuit multom ante infusionem corporis.
+                Con<lb ed="#D" n="114" break="no"/>firmatur. Substantia animae rationalis tempore non
+                <lb ed="#D" n="115"/>mensuratur, quia vt dicitur in libro de causis, est
+                su<lb ed="#D" n="116" break="no"/>pra tempus. Nec iterum mensuratur aeternitate,
+                <lb ed="#D" n="117"/>quia hoc solius Dei est. In libro etiam de causis
+                di<lb ed="#D" n="118" break="no"/>citur, quod anima est infra aeternitatem, ergo
+                men<lb ed="#D" n="119" break="no"/>suratur aeuo sicut &amp; angeli. Et ita eadem est
+                mensu<lb ed="#D" n="120" break="no"/>ra durationis angeli &amp; animae, ergo angeli &amp;
+                ho<lb ed="#D" n="121" break="no"/>mines sunt simul creati. Alias enim daretur prius &amp;
+                <lb ed="#D" n="122"/>posterius in aeuo, quod est impossibile. Quod autem
+                <lb ed="#D" n="123"/>hoc sequatur patet. Nam si angeli ante animas
+                es<lb ed="#D" n="124" break="no"/>sent creati, vel vna anima post aliam crearetur, cum
+                <pb ed="#D" n="444"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>aeuum sit mensura eorum, in eis esset prius &amp;
+                po<lb ed="#D" n="2" break="no"/>sterius. Vide alia argumenta apud Diu. Thom. 2.
+                <lb ed="#D" n="3"/>contra gentes cap. 83. &amp; 84. &amp; quaestio. 3. de
+                po<lb ed="#D" n="4" break="no"/>tentia artic. 10. vbi copiosissime hanc quaestionem
+                <lb ed="#D" n="5"/>versat.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2526">
+                <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Propter hoc vltimum argumentum Platonici
+                <lb ed="#D" n="7"/>asseruerunt animas esse creatas ab aeterno, &amp; postea
+                <lb ed="#D" n="8"/>infundi in corpora. Quem errorem tribuit Platoni
+                <lb ed="#D" n="9"/>Di. August. lib. 12. de Trini. cap. 15. &amp; postea lib.
+                <lb ed="#D" n="10"/>10. de ciuit. cap. 31. tribuit alijs Platonicis. Pro quo
+                <lb ed="#D" n="11"/>sciendum, quod vt refertex D. Bonauen. in 2.
+                di<lb ed="#D" n="12" break="no"/>stinct. 18. quaest. 5. Gabr. in eod. 2 sen. distin. 17.
+                <lb ed="#D" n="13"/>quaestio. 1. art. 3. dubio 1. Plato posuit quod animae
+                <lb ed="#D" n="14"/>simul creatae fuerunt in stellis, &amp; post, formalis
+                cor<lb ed="#D" n="15" break="no"/>poribus sibi idoneis, ad haec corpora
+                viuificanda<lb ed="#D" n="16" break="no"/>descendunt, per firmamentum &amp; alios orbes
+                pla<lb ed="#D" n="17" break="no"/>netarum. Post corporum vero corruptionem ad
+                <lb ed="#D" n="18"/>easdem stellas reuertuntur, ac suo loco &amp; tempore
+                <lb ed="#D" n="19"/>iterum descendunt. Et cum descendunt,
+                obliuis<lb ed="#D" n="20" break="no"/>cuntur prius cognitorum, &amp; cum ascendunt
+                simili<lb ed="#D" n="21" break="no"/>ter obliuiscuntur eorum, quae in corpore passae sunt,
+                <lb ed="#D" n="22"/>vel gesserunt. Hanc positionem approbare
+                conten<lb ed="#D" n="23" break="no"/>dit Macrobius explanans sententiam Scipionis in
+                <lb ed="#D" n="24"/>commentarijs super somnium Scipionis a Cicerone
+                <lb ed="#D" n="25"/>conscriptum. Cuius sententiae meminit D. Thom.
+                <lb ed="#D" n="26"/>in quaestio z. de potentia art ro in 15. argumento.
+                <lb ed="#D" n="27"/>Quam etiam tangit Boet. 3. de consolatione medi.
+                <lb ed="#D" n="28"/>9. vbi ait.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2579">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Tu causis animas paribus vitasque minores
+                <lb ed="#D" n="30"/>Prouehis, &amp; leuibus sublimes curribus aptans.
+                <lb ed="#D" n="31"/>Caelum terramque seris,
+                <lb ed="#D" n="32"/>Quas lege benigna ad te conuersas.
+                <lb ed="#D" n="33"/>Reduci facis igne reuerti.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2594">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Sed haec positio, vt optime inquit Di.
+                Bona<lb ed="#D" n="35" break="no"/>uen. plus est somnium, quam dictum autenticum.
+                <lb ed="#D" n="36"/>Quare non oportet in eius impugnatione hic
+                <lb ed="#D" n="37"/>diutius immorari, praecipue cum D. Augustin. in
+                <lb ed="#D" n="38"/>locis citatis id abunde satis praestet &amp; ex dicendis
+                <lb ed="#D" n="39"/>falsitas eius euidenter constare possit.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2611">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Secunda positio in hac parte est Manichaeo.
+                <lb ed="#D" n="41"/>rum, quod animae simul fuerunt creatae in caelo
+                <lb ed="#D" n="42"/>cum angelis, vt puta, quia sunt eiusdem naturae, &amp;
+                <lb ed="#D" n="43"/>postmodum ad suggestionem tenebrarum
+                peccaue<lb ed="#D" n="44" break="no"/>runt, &amp; merito illius peccati, in corpora sunt
+                detru<lb ed="#D" n="45" break="no"/>sae tanquam in carceres, vt ibi purgentur atque
+                <lb ed="#D" n="46"/>cum purgatae fuerint, ad caelestem patriam iterum
+                <lb ed="#D" n="47"/>reuocentur. Hunc impijssimum errorem tribuit
+                <lb ed="#D" n="48"/>Manichaeis D. Aug. li. de haeres. ad, Quod vult
+                <lb ed="#D" n="49"/>Deum.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2636">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Tertius error huius affinis fuit Origenis libro
+                <lb ed="#D" n="51"/>1. de princip. capite. ». &amp; S. quem D. Thom, refert
+                <lb ed="#D" n="52"/>in principio huius articuli, qui existimauit non
+                so<lb ed="#D" n="53" break="no"/>lum animam primi hominis, sed animas omnium
+                <lb ed="#D" n="54"/>hominum ante corpora simul cum angelis creatas.
+                <lb ed="#D" n="55"/>Quod ipsum etiam affirmat de anima Christi, vt
+                <lb ed="#D" n="56"/>refert Diu. Thom. in 3 parte q. 6. artic. 3. &amp; in
+                <lb ed="#D" n="57"/>comment. super epist. Pauli ad Hebraeo. lect. 4.
+                <lb ed="#D" n="58"/>quae quia vehementius adhaesit Deo diligendo
+                iu<lb ed="#D" n="59" break="no"/>stitiam meruit, vt assumeretur a Verbo. Quam
+                sen<lb ed="#D" n="60" break="no"/>tentiam tenet ctiam in libez de Periarch. cap. 2. 3. &amp;
+                <lb ed="#D" n="61"/>6. vbi hoc specialiter tenet de anima Christi, &amp;
+                pro<lb ed="#D" n="62" break="no"/>bat ex illo psalm 44. Dilexisti iustitiam &amp; odisti
+                <lb ed="#D" n="63"/>iniquitatem, propterea vnxit te Deus, Deus tuus
+                <lb ed="#D" n="64"/>oleo laetitiae prae consortibus tuis. Sed de anima
+                <lb ed="#D" n="65"/>Christi non est praesentis loci disputare, sed in 3.
+                <lb ed="#D" n="66"/>parte vbi supra, vide ctiam D. Thom. ad Hebraeos.
+                <lb ed="#D" n="67"/>vbi supra, in quo loco exponit illam auctoritatem
+                <lb ed="#D" n="68"/>osalmi. Iste error Origenis saepissime solet
+                impu<lb ed="#D" n="69" break="no"/>mnari, de quo latissime supra quaestion. 65 articu. 2.
+                <lb ed="#D" n="70"/>lisputatum est a nobis. Hoc ergo errore
+                praeter<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>misso Dubitatio etiam fuit apud sanctos patres de
+                <lb ed="#D" n="72"/>anima primi hominis. Licet enim de animabus
+                alio<lb ed="#D" n="73" break="no"/>rum hominum concedant simul cum corporibus
+                <lb ed="#D" n="74"/>creari, id tamen de anima primi hominis affirmare
+                <lb ed="#D" n="75"/>non audent. Nam D. Augustin. in lib. 7. super
+                <lb ed="#D" n="76"/>Genesi. cap. 24. &amp; lib. 10. capit. 2. &amp; sequentibus
+                <lb ed="#D" n="77"/>videtur affirmare, quod illa anima fuit producta
+                <lb ed="#D" n="78"/>ante productionem corporis, &amp; D. Hieronymus in
+                <lb ed="#D" n="79"/>illa Epistola or. ad Pammachium, &amp; in libro 2.
+                A<lb ed="#D" n="80" break="no"/>pologix contra Rufinum eodem modo videtur
+                <lb ed="#D" n="81"/>asserere; quamuis Diuus Tho. excusat Augusti.
+                <lb ed="#D" n="82"/>quod non sit loquutus asserendo, sed potius
+                reci<lb ed="#D" n="83" break="no"/>tando. De omnibus etiam animabus, videtur
+                quos<lb ed="#D" n="84" break="no"/>dam auctores, etiam sanctos, asseruisse, quod sunt
+                <lb ed="#D" n="85"/>productae ante corpora. Ita videtur asserere Diuus
+                <lb ed="#D" n="86"/>Gregorius Nysenus libro 2. suae philosophiae capit.
+                <lb ed="#D" n="87"/>6. &amp; Phylaster. libro contra haereses capit. 99. &amp;
+                <lb ed="#D" n="88"/>alij quos refert Sixtus Senensis lib. 5. Bibliothecae
+                <lb ed="#D" n="89"/>sanctae annotatione 208. In huius rei
+                expositio<lb ed="#D" n="90" break="no"/>nem sit
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2730">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="centred"/> CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2736">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Sententia illorum qui affirmant animas
+                produ<lb ed="#D" n="93" break="no"/>ci ante corpora non solum est temeraria, sed etiam
+                <lb ed="#D" n="94"/>est erronea in fide, haec conclusio potest probari
+                pri<lb ed="#D" n="95" break="no"/>mo ex locis sacrae scripturae &amp; conciliorum
+                addu<lb ed="#D" n="96" break="no"/>ctis supra quaestione 65, contra Origenem. Deinde
+                <lb ed="#D" n="97"/>probatur hac ratione. Certum est secundum fidem,
+                <lb ed="#D" n="98"/>quod anima rationalis 'ex sua natura est forma
+                <lb ed="#D" n="99"/>corporis, vt supra ostensum est quaestione 76.
+                arti<lb ed="#D" n="100" break="no"/>culo primo. Sed doctrina est Aristotel. 12.
+                Meta<lb ed="#D" n="101" break="no"/>physicae textu io. &amp; 17. &amp; euidens est in
+                Philoso<lb ed="#D" n="102" break="no"/>phia naturali quod propria forma alicuius materiae
+                <lb ed="#D" n="103"/>non est antequam fit ipsa materia disposita, ergo
+                er<lb ed="#D" n="104" break="no"/>ror est asserere quod anima sit producta antequam
+                <lb ed="#D" n="105"/>sit corpus dispositum. Probatur consequentia,
+                quo<lb ed="#D" n="106" break="no"/>niam vt saepe diximus praecipue articulo praecedeti,
+                <lb ed="#D" n="107"/>ex vna propositione de fide &amp; altera nota lumine
+                <lb ed="#D" n="108"/>naturali, colligitur conclusio tam certa, vt
+                opposi<lb ed="#D" n="109" break="no"/>ta sit error in fide vide Ferrar. secundo contra
+                gen<lb ed="#D" n="110" break="no"/>tes capit. 85. in fine, vbi explicat, quo pacto
+                intelli<lb ed="#D" n="111" break="no"/>gendum sit, quod sententia contraria huic
+                conclu<lb ed="#D" n="112" break="no"/>sioni sit erronea, &amp; in quo gradu sit contra fidem.
+                <lb ed="#D" n="113"/>Vide etiam Diuum Augustinum libro. 7 de
+                Ge<lb ed="#D" n="114" break="no"/>nes. capit. 25 &amp; 26. Ex hac conclusione
+                colligen<lb ed="#D" n="115" break="no"/>dum est primo, idem esse iudicium de anima primi
+                <lb ed="#D" n="116"/>nominis &amp; aliorum hominum, &amp; quod sicut
+                isto<lb ed="#D" n="117" break="no"/>rum animae simul cum corporibus producuntur, ita
+                <lb ed="#D" n="118"/>etiam anima primi hominis simul cum corpore
+                <lb ed="#D" n="119"/>creata est. Colligendum est secundo, quod
+                quan<lb ed="#D" n="120" break="no"/>do Diu. Augustin. &amp; alij sancti patres affirmant
+                ani<lb ed="#D" n="121" break="no"/>mas praecipue Adae animam, esse creatas ante
+                cor<lb ed="#D" n="122" break="no"/>pora, illud non affirmant ex propria sententia, &amp; id
+                <lb ed="#D" n="123"/>tanquam certum asserendo, sed illud affirmant
+                <lb ed="#D" n="124"/>disputando veritatem, quae illorumtempore
+                late<lb ed="#D" n="125" break="no"/>bat, inquirentes. Sic explicat Diuus Thomas in isto
+                <lb ed="#D" n="126"/>articulo Diuum Augustinum. Et quod ista
+                explica<lb ed="#D" n="127" break="no"/>tio legitima sit, euidenter patebit legenti ipsum in
+                <lb ed="#D" n="128"/>locis citatis, &amp; praecipue in lib. 7. vbi, capit. 14. sic
+                <lb ed="#D" n="129"/>inquit, Credatur ergo si nulla Sacrarum scripturarum
+                <lb ed="#D" n="130"/>auctoritas, seu veritatis ratio contradicit, hominem
+                <lb ed="#D" n="131"/>ita factum sexto die, vt corporis quidem humani
+                <lb ed="#D" n="132"/>ratio causalis, in elementis mundi, anima vero iam
+                <lb ed="#D" n="133"/>ipsa crearetur, sicut primitus conditus est dies, &amp;
+                <lb ed="#D" n="134"/>creata lateret in operibus Dei, donec eam suo
+                tem<lb ed="#D" n="135" break="no"/>pore sufflando, hoc est inspirando formato ex limo
+                <lb ed="#D" n="136"/>corpore insereret.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2837">
+                <lb ed="#D" n="137"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta in principio facta respondetur.
+                <lb ed="#D" n="138"/>Al primum argumentum. Prima explicatio
+                <pb ed="#D" n="445"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>est quam habet D. August. libro ro. super Genesi.
+                <lb ed="#D" n="2"/>ad lit. capit. 7. &amp; 17. &amp; 18. quod iste locus
+                intelli<lb ed="#D" n="3" break="no"/>gendus est de Christo qui cum esset optimus apud
+                <lb ed="#D" n="4"/>patrem, postea venit in corpus purissimum, quod
+                <lb ed="#D" n="5"/>sibi adaptatum est a spiritu sancto per
+                incarnatio<lb ed="#D" n="6" break="no"/>1nem, secundum illud ad Hebraeos 10. Corpus
+                au<lb ed="#D" n="7" break="no"/>tem aptasti mihi, tunc dixi ecce venio. Secundo
+                <lb ed="#D" n="8"/>respondetur, quod explicatio communis &amp;
+                lite<lb ed="#D" n="9" break="no"/>ralis huius loci est, quod Salomon loquutus est de
+                <lb ed="#D" n="10"/>seipso, confert autem statum in quo erat magis
+                pro<lb ed="#D" n="11" break="no"/>uectus in aetate &amp; virtute, ad statum temporis
+                prae<lb ed="#D" n="12" break="no"/>cedentis, &amp; affirmat, quod processu temporis
+                quan<lb ed="#D" n="13" break="no"/>to anima erat melior, tanto &amp; magis corpus
+                fa<lb ed="#D" n="14" break="no"/>ctum est purum &amp; magis liberum a
+                coinquinatio<lb ed="#D" n="15" break="no"/>nibus saeculi. Hanc explicationem adhibent
+                Lyra<lb ed="#D" n="16" break="no"/>nus &amp; Dionysius Carthusianus &amp; Olchot. super lib.
+                <lb ed="#D" n="17"/>sapientiae lectione 116, secundum quam
+                expositio<lb ed="#D" n="18" break="no"/>nem nullam habet vim argumentum, de hoc
+                dixi<lb ed="#D" n="19" break="no"/>mus quaest. 05.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2891">
+                <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum, negatur antecedens.
+                <lb ed="#D" n="21"/>Ad primam eius probationem patet ex dictis
+                su<lb ed="#D" n="22" break="no"/>pra in tractatu de opere sex dierum, &amp; in artic. 2.
+                <lb ed="#D" n="23"/>hunus quaestionis ad quartum cum sua
+                confirma<lb ed="#D" n="24" break="no"/>tione. Ad secundam vero respondetur, quod D.
+                <lb ed="#D" n="25"/>Tho. in illo loco assignat duplicem expositionem
+                <lb ed="#D" n="26"/>illius loci. Prima est, vt sit sensus. Behemot, quem
+                <lb ed="#D" n="27"/>feci tecum id est quem feci, sicut &amp; te, ad
+                excluden<lb ed="#D" n="28" break="no"/>dum errorem Manichaeorum, qui considerantes
+                <lb ed="#D" n="29"/>malitiam diaboli, existimauerunt eum non esse Dei
+                <lb ed="#D" n="30"/>boni, sed mali Dei creaturam. Quam expositionem
+                <lb ed="#D" n="31"/>etiam assignauimus huic loco supra quaest. 61. art. 3.
+                <lb ed="#D" n="32"/>ad secundam confirmationem argumenti primi.
+                A<lb ed="#D" n="33" break="no"/>lia expositio est, vt sit sensus, quem feci tecum, id
+                <lb ed="#D" n="34"/>est, similitudinem tecum habentem quantum ad
+                <lb ed="#D" n="35"/>naturam intellectualem. Illud enim verbum tecum;
+                <lb ed="#D" n="36"/>non dicit associationem quantum ad simultatem
+                <lb ed="#D" n="37"/>creationis, ita quod anima Iob simul tempore
+                crea<lb ed="#D" n="38" break="no"/>ta sit cum Behemoth, sed dicit conformitatem
+                ra<lb ed="#D" n="39" break="no"/>tionis, quasi diceret, feci recum id est, tibi
+                simi<lb ed="#D" n="40" break="no"/>lem.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2940">
+                Itaque in cuncta creatura (vt verbis D.
+                Gre<lb ed="#D" n="41" break="no"/>gorij vtar) homo &amp; angelus simul conditus
+                di<lb ed="#D" n="42" break="no"/>citur, quia ab omni creatura irrationabili distinctus
+                <lb ed="#D" n="43"/>processit. Quia ergo in cuncta conditione rerum,
+                <lb ed="#D" n="44"/>nullum rationale, nisi angelus &amp; homo est,
+                quic<lb ed="#D" n="45" break="no"/>quid ratione vti non potest, cum homine factum
+                <lb ed="#D" n="46"/>non est. Hanc secundam expositionem sequitur
+                <lb ed="#D" n="47"/>Gab. in illa d. 17. q 2 ar. 3. versus finem. Vtramque
+                <lb ed="#D" n="48"/>tamen assignat D. Greg. lib. 22. mor. c. 10. Ad
+                pri<lb ed="#D" n="49" break="no"/>mam confirmationem, vide quae supra diximus q.
+                <lb ed="#D" n="50"/>23. art.;. dub, 3. ad primum. Et modo vltra ibi
+                di<lb ed="#D" n="51" break="no"/>cta respondetur, quod homo dicitur venire in hunc
+                <lb ed="#D" n="52"/>modum, vel quando per natiuitatem egreditur de
+                <lb ed="#D" n="53"/>vtero matris, secundum illud Ioan. 16. cum autem
+                <lb ed="#D" n="54"/>peperit puerum iam non meminit pressurae, propter
+                <lb ed="#D" n="55"/>gaudium, quia natus est homo in mundum. Vel
+                di<lb ed="#D" n="56" break="no"/>citurvenire in mundum, quando venit ad vsum
+                ra<lb ed="#D" n="57" break="no"/>tionis, vt cum habet iam statum hominis. Vel sicut
+                <lb ed="#D" n="58"/>Caietanus exponit &amp; est D. Tho. super illum
+                lo<lb ed="#D" n="59" break="no"/>cum lectione;. Deus dicitur illuminare omnem
+                <lb ed="#D" n="60"/>hominem venientem in hunc rundum, quoniamm
+                <lb ed="#D" n="61"/>illa illuminatio fit homini non secundum corpus,
+                <lb ed="#D" n="62"/>sed secundum animam intellectiuam, quae est a Deo
+                <lb ed="#D" n="63"/>per creationem, &amp; quasi ab extrinseco quando
+                gene<lb ed="#D" n="64" break="no"/>ratur homo, in co sensu quo ab Aristotele dictum est
+                <lb ed="#D" n="65"/>quod intellectus venit a foris.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e2997">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur, quod
+                <lb ed="#D" n="67"/>cum Aristotele sentiat. 12. Met. text. 17. quod anima
+                ra<lb ed="#D" n="68" break="no"/>tionalis, nunquam est antequam vniatur corpori
+                <lb ed="#D" n="69"/>cuius est forma, &amp; aliunde sentiat eandem animam
+                <lb ed="#D" n="70"/>ationalem esse incorruptibilem, vt ostensum est
+                su<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>er qua stionem 75. art. 6. oportet dicere, quod in
+                <lb ed="#D" n="72"/>rimo libro de caelo loquutus est de rebus, quae in
+                <lb ed="#D" n="73"/>ipiunt esse per generationem &amp; transmutationem,
+                <lb ed="#D" n="74"/>le quibas certum est, quod sicut incipiunt esse in
+                <lb ed="#D" n="75"/>empore, ita &amp; corrumpuntur in tempore. Quam
+                <lb ed="#D" n="76"/>olutionem explicat Ferr. 2. cont. gent. C. 15. &amp; 81.
+              </p>
+              <p xml:id="dbzsth-b2i4oo-d1e3026">
+                <lb ed="#D" n="77"/>Ad confirmationem respondetur, quod anima
+                <lb ed="#D" n="78"/>mensuratur tempore secundum esse quo vnitur
+                <lb ed="#D" n="79"/>corpori, quamuis prout consideratur vt substantia
+                <lb ed="#D" n="80"/>quaedam spiritualis mensuretur aeuo. Non tamen
+                <lb ed="#D" n="81"/>portet, quod tunc inceperit euo mensurari,
+                quan<lb ed="#D" n="82" break="no"/>do &amp; angeli. Et licet aeuum non habeat prius &amp;
+                po<lb ed="#D" n="83" break="no"/>Rerius quantum ad ea, quae mensurat; nihil tamen
+                <lb ed="#D" n="84"/>prohibet quin vnum altero prius participet aeuum,
+                <lb ed="#D" n="85"/>solutio est notanda, quam D. Tho. assignat q. 3. de
+                <lb ed="#D" n="86"/>potentia art. 10. ad 8. &amp; 9.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

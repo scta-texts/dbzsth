@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 112</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 112</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="540"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b31co0"><!-- p1q112 -->
+        <head xml:id="dbzsth-b31co0-Hd1e101">Quaestio 112</head>
+        <head xml:id="dbzsth-b31co0-Hd1e103" type="question-title">De missione angelorum</head>
+        <p xml:id="dbzsth-b31co0-d1e106">
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="66"/>QVAESTIO CXII.
+          <lb ed="#D" n="67"/>De Missione angelorum.
+        </p>
+        <p xml:id="dbzsth-b31co0-d1e115">
+          <lb ed="#D" n="68"/>Deinde considerandum est de missione
+          Ange<lb ed="#D" n="69" break="no"/>lorum.
+        </p>
+        <div xml:id="dbzsth-b31co0-Dd1e122">
+          <head xml:id="dbzsth-b31co0-Hd1e124">Expositio quaestionis</head>
+          <p xml:id="dbzsth-b31co0-d1e126">
+            <lb ed="#D" n="70"/>Expositio quaestionis.
+          </p>
+          <p xml:id="dbzsth-b31co0-d1e131">
+            <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Nota primum in hac quaestione esse
+            fideiveri<lb ed="#D" n="72" break="no"/>tatem, Angelos mitti ad nos a Deo. Constat.
+            <lb ed="#D" n="73"/>n. ex innumeris locis Scripturae sacrae. Etiam
+            vide<lb ed="#D" n="74" break="no"/>tur pertinere ad fidem quod vnus angelus mittat
+            a<lb ed="#D" n="75" break="no"/>lium, vt aduertit Gabriel in 2. distin. 12. quaest.
+            v<lb ed="#D" n="76" break="no"/>nica dubio 4. Quoniam in sacris literis praesertim
+            <lb ed="#D" n="77"/>in Apocista veritas insinuatur. Sed aduertendum
+            <lb ed="#D" n="78"/>est, quod quamuis vnus angelus sit superior altero
+            <lb ed="#D" n="79"/>dignitate naturae, quia tamen omnes eleuati sunt
+            <lb ed="#D" n="80"/>ad beatificam dignitatem: non est admittendum
+            <lb ed="#D" n="81"/>quod in angelis beatis vnus propria autoritate
+            mit<lb ed="#D" n="82" break="no"/>tat alium, sed autoritate Dei principalis
+            mitten<lb ed="#D" n="83" break="no"/>tis: in daemonibus autem potest angelus qui est
+            <lb ed="#D" n="84"/>superior in natura, propria autoritate mittere
+            ali<lb ed="#D" n="85" break="no"/>quem inferiorem ad aliquem locum.
+          </p>
+          <p xml:id="dbzsth-b31co0-d1e167">
+            Secundo
+            <lb ed="#D" n="86"/>notandum quod quamuis sit probabilis sententia
+            <lb ed="#D" n="87"/>quam refert Diu. Thom. in art. 2. &amp; quam
+            sequi<lb ed="#D" n="88" break="no"/>tur Scot. &amp; Gabr. Duran. &amp; alij in 2. distinct. 20.
+            <lb ed="#D" n="89"/>Nempe quod angeli supremae hierarchiae qui sunt
+            <lb ed="#D" n="90"/>Deo assistentes aliquando etsi raro mittantur ad
+            <lb ed="#D" n="91"/>nos (quod praesertim habet probabilitatem in
+            an<lb ed="#D" n="92" break="no"/>gelo qui missus est beatae Virgini ad enuntiandum.
+            <lb ed="#D" n="93"/>Incarnationis mysterium vt sentit Diu. Bernar. in
+            <lb ed="#D" n="94"/>quodam euangelio supermissus est: &amp; etiam in
+            an<lb ed="#D" n="95" break="no"/>gelo qui Christum in horto orautem instante eius
+            <lb ed="#D" n="96"/>passione confortauit) est enim vero simile satis
+            <lb ed="#D" n="97"/>quod istud officium confortandi Christum
+            posi<lb ed="#D" n="98" break="no"/>tum in agone passionis sit commissum vni ex
+            supre<lb ed="#D" n="99" break="no"/>mis spiritibus qui familiarius admittuntur ad
+            con<lb ed="#D" n="100" break="no"/>silia diuina. Sed nihilominus opposita sententia
+            <lb ed="#D" n="101"/>quam prosequitur D. Tho. in art. 2. sequutus
+            <lb ed="#D" n="102"/>D. Dionysium cap. 8. &amp; 9. &amp; 10. caelestis
+            hierar<lb ed="#D" n="103" break="no"/>chiae &amp; D. Gregor. homi. 34. super euangelia &amp;
+            <lb ed="#D" n="104"/>lib. 2. moral. c. 2. &amp; lib. 17, cap. 7. est
+            probabi<lb ed="#D" n="105" break="no"/>lior, quae satis probatur &amp; confirmatur ratione D.
+            <lb ed="#D" n="106"/>Thom. in litera. Sed cum veritate huius
+            senten<lb ed="#D" n="107" break="no"/>tiae bene stant duo, Alterum est quod Christo
+            Do<lb ed="#D" n="108" break="no"/>mino accedenti ad patris dexteram missi sunt etiam
+            <lb ed="#D" n="109"/>spiritus supremae hierarchiae vt illi exhiberent
+            fa<lb ed="#D" n="110" break="no"/>mulatum, de omnibus enim angelis verificatur id
+            <lb ed="#D" n="111"/>quod Pau. dicit ad Heb, 2. Quod pater mittens
+            fi<lb ed="#D" n="112" break="no"/>lium suum in mundum dixit: Adorent eum omnes
+            <lb ed="#D" n="113"/>angeli eius. Haec vero missio siue in primo, siue in
+            se<lb ed="#D" n="114" break="no"/>cundo casu, non est missio de qua hic loquitur D.
+            <lb ed="#D" n="115"/>Tho. etenim D. Tho. &amp; Dionvsius &amp; Gregor de illa
+            <lb ed="#D" n="116"/>tantum missione loquuntur, qua mittuntur angeli
+            <lb ed="#D" n="117"/>ad exequenda aliqua ministeria ad salutem hominum,
+            <lb ed="#D" n="118"/>quod non contingit in illa duplici missione de qua
+            <lb ed="#D" n="119"/>nos loquimur: vtraque enim destinabatur tantum
+            <lb ed="#D" n="120"/>ad hoc quod angeli supremi, qui Deo assistunt in
+            <lb ed="#D" n="121"/>puritate suae diuinae naturae: assisterent etiam eidem
+            <lb ed="#D" n="122"/>intranti mundum vestito natura humana, &amp;
+            in<lb ed="#D" n="123" break="no"/>tranti etiam regna caelestia. Alterum etiam stat
+            <lb ed="#D" n="124"/>benc cum sententia D. Thomae videlicet, quod
+            su<lb ed="#D" n="125" break="no"/>premi angeli non exeant ad extra ad aliqua
+            mini<lb ed="#D" n="126" break="no"/>steria gerenda: tamen suam virtutem communicant
+            <lb ed="#D" n="127"/>angelis inferioribus vt vice ipsorum exequantur
+            a<lb ed="#D" n="128" break="no"/>liquot officia excellentissima, &amp; ministeria circa
+            <pb ed="#D" n="541"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>nos, quod D. Thom. docet articulo 2. ad
+            secun<lb ed="#D" n="2" break="no"/>dum, &amp; in z. contra gent. capitulo 80. tuxta
+            expli<lb ed="#D" n="3" break="no"/>¡cationem Ferrar, ibidem. Et ita quandoque
+            ange<lb ed="#D" n="4" break="no"/>lus inferior appellatur proprio nomine superioris
+            <lb ed="#D" n="5"/>angeli cuius virtute operatur: sicut dicit D. Tho, in
+            <lb ed="#D" n="6"/>solutione ad 2. Aduertendum est enim cum
+            Abu<lb ed="#D" n="7" break="no"/>lens. lib. Iudiceum capit. 13. quaestio. 35. quod
+            e<lb ed="#D" n="8" break="no"/>tiam insinuatur aD. Hieronymo Dan. 8. Quod
+            no<lb ed="#D" n="9" break="no"/>mina angelorum non sunt omnino determinata:
+            <lb ed="#D" n="10"/>nam angeli appellantur more humano ijs
+            nomini<lb ed="#D" n="11" break="no"/>bus quae congruunt ministerijs &amp; officijs quae apud
+            <lb ed="#D" n="12"/>nos exequuntur.
+          </p>
+          <p xml:id="dbzsth-b31co0-d1e293">
+            Vnde contingit quod diuersi
+            ange<lb ed="#D" n="13" break="no"/>li, eodem quando quae nomine appellentur propter
+            <lb ed="#D" n="14"/>similitudinem ministerij in quo conueniunt: &amp; ita
+            <lb ed="#D" n="15"/>credendum est quod ille angelus qui Ezech. 20.
+            ap<lb ed="#D" n="16" break="no"/>pellatur Gabriel, non erat idem cum illo qui
+            annun<lb ed="#D" n="17" break="no"/>ciauit virgini incarnationis mysterium: sed
+            appella<lb ed="#D" n="18" break="no"/>tur eodem nomine quoniam ministerium ad quod
+            <lb ed="#D" n="19"/>mittebarur erat manifestatiuum diuine potentiae,
+            si<lb ed="#D" n="20" break="no"/>cut mysterium incarnationis, Gabriel enim idem
+            pol<lb ed="#D" n="21" break="no"/>let quod fortitudo Dei. Et similiter eidem angelo
+            <lb ed="#D" n="22"/>accommodantur diuersa nomina propter varia
+            mi<lb ed="#D" n="23" break="no"/>nisteria quae exequitur, &amp; angelus inferior
+            appella<lb ed="#D" n="24" break="no"/>tur quandoque nomine angeli supremi, ex co quod
+            <lb ed="#D" n="25"/>operatur ministerium aliquod virtute participata a
+            <lb ed="#D" n="26"/>supremo angelo: &amp; hoc contigit in illo angelo qui
+            <lb ed="#D" n="27"/>Isaiae o. appellatur Seraphim, qui tamen erat
+            an<lb ed="#D" n="28" break="no"/>gelus infimae hierarchiae &amp; inferioris ordinis.
+            Ea<lb ed="#D" n="29" break="no"/>dem ratione angelus qui deputatus est custodiae
+            pa<lb ed="#D" n="30" break="no"/>radisi appellatur Cherubim: etenim tam humile
+            mi<lb ed="#D" n="31" break="no"/>nisterium cuiusmodi est seruare paradisum
+            terre<lb ed="#D" n="32" break="no"/>num, non debuit committi angelo supremae
+            hie<lb ed="#D" n="33" break="no"/>rarchiae: sed ille angelus appellatur Cherubim ex
+            <lb ed="#D" n="34"/>ministerio assumpto, quoniam paradisus fuit
+            occlu<lb ed="#D" n="35" break="no"/>sus homini, eo quod extendit manum ad fructum
+            <lb ed="#D" n="36"/>arboris scientia; Cherubim enim denotat scientiae
+            <lb ed="#D" n="37"/>plenitudinem. Similiter supremus angelus
+            eo<lb ed="#D" n="38" break="no"/>rum, qui peccauerunt, appellatur Cherubim
+            quam<lb ed="#D" n="39" break="no"/>uis esset supremus Seraphinus iuxta probabilem
+            <lb ed="#D" n="40"/>sententiam Gregorii eo quod peccauit ex inflatione &amp;
+            <lb ed="#D" n="41"/>superbia: scientiae autem proprium est inflare.
+          </p>
+          <p xml:id="dbzsth-b31co0-d1e359">
+            <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="initial"/> Ex his potest dissolui quaestio satis agitata inter
+            <lb ed="#D" n="43"/>Theologos. An Michael princeps caelestis,
+            per<lb ed="#D" n="44" break="no"/>tineat ad supremum ordinem angelorum, an
+            po<lb ed="#D" n="45" break="no"/>tius ad secundum ordinem infimae hierarc. Multi
+            <lb ed="#D" n="46"/>Patres, quorum testimonia gefert Lipomanus in
+            fe<lb ed="#D" n="47" break="no"/>sto S. Michaelis videntur insinuare, illum
+            pertine<lb ed="#D" n="48" break="no"/>re ad ordinem Seraphinorum, imo esse supremum
+            <lb ed="#D" n="49"/>illius ordinis inter angelos beatos. Quod ex eo
+            ve<lb ed="#D" n="50" break="no"/>rosimiliter probatur quod Apocal. 12. Michaeli
+            <lb ed="#D" n="51"/>fuit commissum inire praelium cum dracone,
+            tan<lb ed="#D" n="52" break="no"/>quam duci militiae caelestis, quod ministerium
+            su<lb ed="#D" n="53" break="no"/>premo duntaxat angelo congruebat.
+          </p>
+          <p xml:id="dbzsth-b31co0-d1e389">
+            Caeterum D.
+            <lb ed="#D" n="54"/>Tho. in hac q. art 2. ad 3. &amp; multis alijs viris
+            gra<lb ed="#D" n="55" break="no"/>uissimis placuit, constituere Michaelem in secundo
+            <lb ed="#D" n="56"/>ordine tertiae hierarchiae, qui est ordo
+            archangelo<lb ed="#D" n="57" break="no"/>rum: quia mitti ad exteriora officia, saltem
+            regu<lb ed="#D" n="58" break="no"/>lariter, non competit angelis supremae hierarchiae,
+            <lb ed="#D" n="59"/>at Michael constitutus fuit princeps sypagogae, vt
+            <lb ed="#D" n="60"/>colligitur Daniel ro. &amp; modo praesidet ecclesiae
+            <lb ed="#D" n="61"/>Christianae, &amp; proinde regulariter, &amp; frequenter
+            <lb ed="#D" n="62"/>exercet circa nos ministeria quam plurima, &amp; ex
+            <lb ed="#D" n="63"/>consequenti non est angelorum supremus. Haec
+            du<lb ed="#D" n="64" break="no"/>bitatio sic potest dissolui probabiliter. Quod ille
+            an<lb ed="#D" n="65" break="no"/>gelus qui in ecclesia triumphanti fuit primarius
+            <lb ed="#D" n="66"/>dux caelestis militiae hostis Dei, fuit supremus
+            om<lb ed="#D" n="67" break="no"/>nium Seraphinus, vt suadet verosimiliter ratio
+            assi<lb ed="#D" n="68" break="no"/>gnata: at princeps militiae ecclesiae militantis est,
+            ar<lb ed="#D" n="69" break="no"/>changelus vnus ex supremis secundi ordinis tertiae
+            <lb ed="#D" n="70"/>hierarchiae: accommodatur vero idem nomen
+            vtri<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>que scilicet Michael: quoniam vterque agit
+            cau<lb ed="#D" n="72" break="no"/>sam honoris diuini, eleuans auxilium Dei
+            aduer<lb ed="#D" n="73" break="no"/>sus illos, qui volunt exaltare nomen saum supra
+            <lb ed="#D" n="74"/>nomen diuinum: cui ministerio optime consonat
+            <lb ed="#D" n="75"/>interpretatio illius vocis Michael: qui idem pollet
+            <lb ed="#D" n="76"/>atque. Quis sicut Deus?
+          </p>
+          <p xml:id="dbzsth-b31co0-d1e443">
+            Praeterea non inepte dici
+            <lb ed="#D" n="77"/>potest quod ille archangelus qui est supremus dux
+            <lb ed="#D" n="78"/>in ecclesia militante aliquam particularem
+            virtu<lb ed="#D" n="79" break="no"/>tem participat a supremo Seraphino primario
+            du<lb ed="#D" n="80" break="no"/>ce ecclesiae triumphantis ad exercendum proprium
+            <lb ed="#D" n="81"/>ministerium in sua militia: &amp; ita nomen quod
+            <lb ed="#D" n="82"/>primo fuit accommodatum supremo Scraphino
+            <lb ed="#D" n="83"/>tribuitur secundario huic archangelo. Et cum
+            ec<lb ed="#D" n="84" break="no"/>clesia celebrat festum Michaelis sub illo vnico
+            no<lb ed="#D" n="85" break="no"/>mine, festum agit vtrique angelo, primo quidem
+            <lb ed="#D" n="86"/>supremo Seraphino: &amp; secundario archangelo.
+            <lb ed="#D" n="87"/>Et ecclesia in illius Diei solemnitate multa fortassis
+            <lb ed="#D" n="88"/>attribuit archangelo, quae potius conueniunt
+            Sera<lb ed="#D" n="89" break="no"/>phino: eo quod archangelus est quasi substitutus in
+            <lb ed="#D" n="90"/>ecclesia militante illius supremi Seraphini,
+            est<lb ed="#D" n="91" break="no"/>que quasi dux sub duce. De angelo Raphaele qui
+            <lb ed="#D" n="92"/>missus est ad Tobiam sanandum mihi est res
+            cer<lb ed="#D" n="93" break="no"/>tissima illum non fuisse ex suprema hierarchia,
+            <lb ed="#D" n="94"/>quin potius existimo illum pertinere ad infimum
+            <lb ed="#D" n="95"/>ordinem tertiae hierarchiae. Quod quidem sic
+            pro<lb ed="#D" n="96" break="no"/>batur: Angeli qui deputantur ad custodiam
+            ho<lb ed="#D" n="97" break="no"/>minum particularium, pertinent ad infimum
+            ordi<lb ed="#D" n="98" break="no"/>nem tertiae hierarchiae, vt dicemus quaestione
+            se<lb ed="#D" n="99" break="no"/>quenti: sed Raphael erat deputatus custodiae illius
+            <lb ed="#D" n="100"/>hominis particularis, scilicet Tobiae. Probatur
+            mi<lb ed="#D" n="101" break="no"/>nor. Nam vt ipse Raphael dixit Tobiae postea, ille
+            <lb ed="#D" n="102"/>offerebat orationes Tobiae apud Deum: hoc vero
+            <lb ed="#D" n="103"/>officium pertinet ad angelum custodem: ergo. Sed
+            <lb ed="#D" n="104"/>contra hoc est, quod ipse Raphael dixit Tobiae 7.
+            <lb ed="#D" n="105"/>Ego sum vnus ex septem angelis qui astant apud
+            <lb ed="#D" n="106"/>Deum, at angeli assistentes, ad primam spectant
+            <lb ed="#D" n="107"/>hierarchiam.
+          </p>
+          <p xml:id="dbzsth-b31co0-d1e513">
+            Respondetur primo. Quod illud
+            no<lb ed="#D" n="108" break="no"/>men, septem, vt aduertit Dionysius
+            Charthusia<lb ed="#D" n="109" break="no"/>nus ibi, non denotat numerum determinatum, sed
+            <lb ed="#D" n="110"/>importat vniuersitatem omnium caelestium
+            spiri<lb ed="#D" n="111" break="no"/>tuum; familiare est enim scripturae vt numerus
+            se<lb ed="#D" n="112" break="no"/>ptenarius importet vniuersitatem omnium rerum,
+            <lb ed="#D" n="113"/>aut saltem magnam multitudinem in numero in
+            <lb ed="#D" n="114"/>determinato.
+          </p>
+          <p xml:id="dbzsth-b31co0-d1e531">
+            Itaque ponitur numerus
+            deter<lb ed="#D" n="115" break="no"/>minatus pro indeterminato; Vnde sensus est, Ego
+            <lb ed="#D" n="116"/>sum vnus ex spiritibus caelestibus, qui praesto sum
+            <lb ed="#D" n="117"/>ad obsequendum Deo praecipienti: etenim astare
+            <lb ed="#D" n="118"/>ibi non sumitur in stricta acceptione qua
+            accipi<lb ed="#D" n="119" break="no"/>tur aD. Tho. in hac quaest. &amp; praecedentibus prout
+            <lb ed="#D" n="120"/>competit duntaxat supremis spiritibus, sed
+            su<lb ed="#D" n="121" break="no"/>mitur in ampliore acceptione pro eo quod est esse
+            <lb ed="#D" n="122"/>separatum ad ministrandum Deo siue hoc siue illo
+            <lb ed="#D" n="123"/>modo. Secundo respondetur. Quod inter
+            ange<lb ed="#D" n="124" break="no"/>los infimi ordinis tertiae hierarchiae sunt septem
+            <lb ed="#D" n="125"/>praecipui quibus committuntur grauiora ministeria
+            <lb ed="#D" n="126"/>ex ijs quae exercentur ab angelis illius ordinis, &amp;
+            <lb ed="#D" n="127"/>vnus ex his septem est Raphael qui interpretantur
+            <lb ed="#D" n="128"/>medicina Dei.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

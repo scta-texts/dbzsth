@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 26</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 26</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="315"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2nrw6"><!-- p1q26 -->
+        <head xml:id="dbzsth-a2nrw6-Hd1e101">Quaestio 26</head>
+        <head xml:id="dbzsth-a2nrw6-Hd1e103" type="question-title">De divina beatitudine</head>
+        <p xml:id="dbzsth-a2nrw6-d1e106">
+          <lb ed="#D" n="118"/>QVAESTIO XXVI.
+          <lb ed="#D" n="119"/>De diuina beatitudine.
+        </p>
+        <div xml:id="dbzsth-a2nrw6-Dd1e113">
+          <head xml:id="dbzsth-a2nrw6-Hd1e115">Commentarium</head>
+          <p xml:id="dbzsth-a2nrw6-d1e117">
+            <lb ed="#D" n="120"/>COMMENTARIVM.
+          </p>
+          <p xml:id="dbzsth-a2nrw6-d1e122">
+            <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="initial"/> Circa totam hanc quaestionem quae clarissima
+            <lb ed="#D" n="122"/>est apud Sanctum Thomam nota quod licet quaelibet
+            <pb ed="#D" n="316"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>res naturalis suo modo assequatur vltimum finem,
+            <lb ed="#D" n="2"/>per hoc quod assimilatur Deo quantum potest,
+            <lb ed="#D" n="3"/>tamen nulli rei competit beatitudo nisi naturae
+            <lb ed="#D" n="4"/>intellectuali &amp; rationali quoniam beatitudo
+            im<lb ed="#D" n="5" break="no"/>portat non qualemcunque assequutionem vltimi
+            <lb ed="#D" n="6"/>finis, sed assequutionem perfectam quae haberi
+            <lb ed="#D" n="7"/>nequit nisi per intellectum &amp; voluntatem,
+            <lb ed="#D" n="8"/>quia Deus fruitur summo bono se videlicet
+            <lb ed="#D" n="9"/>ipso &amp; illud cognoscit quidditatiue &amp;
+            compre<lb ed="#D" n="10" break="no"/>hensiue &amp; ideo beatitudo maxime competit ipsi
+            <lb ed="#D" n="11"/>Deo.
+            <lb ed="#D" n="12"/>Ex quo sequitur quod non est de ratione
+            beati<lb ed="#D" n="13" break="no"/>tudinis, quod sit praemium virtutis aut studiosarum
+            <lb ed="#D" n="14"/>operationum, aut quod sit finis respectu beati.
+            <lb ed="#D" n="15"/>Nam licet in ordine ad nos beatitudo habeat
+            ra<lb ed="#D" n="16" break="no"/>tionem vltimi finis, &amp; rationem mercedis &amp;
+            ma<lb ed="#D" n="17" break="no"/>ximi praemij, tamen in ordine ad Deum ista non
+            <lb ed="#D" n="18"/>habent locum, quoniam Deus per suam naturam
+            <lb ed="#D" n="19"/>est summe beatus, nec eius actio potest ordinari ad
+            <lb ed="#D" n="20"/>aliquid tanquam ad finem cum ipse sit omnium
+            <lb ed="#D" n="21"/>rerum vltimus finis. Et ideo longe praestat
+            beatitu<lb ed="#D" n="22" break="no"/>do, quae habetur per ipsam naturam, cuiusmodi est
+            <lb ed="#D" n="23"/>beatitudo Dei, beatitudini, quae habetur per
+            gra<lb ed="#D" n="24" break="no"/>tiam, vel tanquam praemium iustitiae, quoniam
+            na<lb ed="#D" n="25" break="no"/>turalis beatitudo est omnino propria ei, qui
+            natu<lb ed="#D" n="26" break="no"/>raliter est beatus, beatitudo vero, quae habetur per
+            <lb ed="#D" n="27"/>gratiam, vel ex iustitia, non est omnino propria,
+            <lb ed="#D" n="28"/>sed expectatur a praemiante superiore, atque adeo
+            <lb ed="#D" n="29"/>ille, qui hac beatitudine beatus est, debet habere
+            <lb ed="#D" n="30"/>superiorem a quo recipiat illam.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

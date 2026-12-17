@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 16</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 16</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="305"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c1poz6"><!-- p2p2q16 -->
+        <head xml:id="dbzsth-c1poz6-Hd1e101">Quaestio 16</head>
+        <head xml:id="dbzsth-c1poz6-Hd1e103" type="question-title">De praeceptis fidei, scientiae et intellectus</head>
+        <p xml:id="dbzsth-c1poz6-d1e106">
+          <lb ed="#D" n="75"/>QUAESTIO XVI.
+          <lb ed="#D" n="76"/>De praeceptis fidei, scientiae,
+          <lb ed="#D" n="77"/>&amp; intellectus.
+        </p>
+        <p xml:id="dbzsth-c1poz6-d1e115">
+          <lb ed="#D" n="78"/>Deinde considerandum est de praeceptis
+          per<lb ed="#D" n="79" break="no"/>tinentibus ad praedicta.
+        </p>
+        <div xml:id="dbzsth-c1poz6-Dd1e122">
+          <head xml:id="dbzsth-c1poz6-Hd1e124">Articulus 1</head>
+          <head xml:id="dbzsth-c1poz6-Hd1e126" type="question-title">Utrum in veteri lege debuerint dari praecepta credendi</head>
+          <p xml:id="dbzsth-c1poz6-d1e129">
+            <lb ed="#D" n="80"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="81"/>Vtrum in veteri lege debuerint dari pracepra
+            <lb ed="#D" n="82"/>credendi?
+          </p>
+          <div xml:id="dbzsth-c1poz6-Dd1e138">
+            <head xml:id="dbzsth-c1poz6-Hd1e140">Summa textus</head>
+            <p xml:id="dbzsth-c1poz6-d1e142">
+              <lb ed="#D" n="83"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1poz6-d1e147">
+              <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. In lege nullum est datum
+              prae<lb ed="#D" n="85" break="no"/>ceptum de fide vnius Dei.
+            </p>
+            <p xml:id="dbzsth-c1poz6-d1e155">
+              <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Secanda conclusio. Supposita fide vnius Dei
+              <lb ed="#D" n="87"/>possunt dari alia pracepta.
+              <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. In lege veteri non sunt data talia
+              <lb ed="#D" n="89"/>pracepta.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1poz6-Dd1e169">
+            <head xml:id="dbzsth-c1poz6-Hd1e171">Commentarium</head>
+            <p xml:id="dbzsth-c1poz6-d1e173">
+              <lb ed="#D" n="90"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c1poz6-Dd1e178">
+              <head xml:id="dbzsth-c1poz6-Hd1e180">Dubium 1</head>
+              <head xml:id="dbzsth-c1poz6-Hd1e182" type="question-title">Quare D. Thomas non vertat in quaestionem utrum in lege nova debuerint dari praecepta de fide</head>
+              <p xml:id="dbzsth-c1poz6-d1e185">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="initial"/> Quaeritur primo circa hunc articulum, quare
+                <lb ed="#D" n="92"/>Diuus Thomas non vertat in quaestionem
+                v<lb ed="#D" n="93" break="no"/>trum in lege noua debuerint dari praecepta de fide,
+                <lb ed="#D" n="94"/>sed tantum in lege veteri. Respondetur, nullam
+                <lb ed="#D" n="95"/>esse difficultatem circa praecepta fidei in lege noua,
+                <lb ed="#D" n="96"/>quia omnia illa sunt explicata per Christum &amp;
+                ec<lb ed="#D" n="97" break="no"/>clesiam suam.
+              </p>
+              <p xml:id="dbzsth-c1poz6-d1e204">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Secundo respondetur, quod ex ratione
+                pro<lb ed="#D" n="99" break="no"/>pter quam in lege veteri non debuerunt dari talia
+                <lb ed="#D" n="100"/>praecepta, colligitur in lege gratiae fuisse danda
+                ex<lb ed="#D" n="101" break="no"/>plicite haec praecepta. Quia lex Euangelica
+                impli<lb ed="#D" n="102" break="no"/>cite continebatur in lege veteri: &amp; propterea
+                dici<lb ed="#D" n="103" break="no"/>tur lex nostra lex fidei. Quae doctrina est Diui
+                Au<lb ed="#D" n="104" break="no"/>gust. tracta. 83. super Ioan. explicantis illud; Hoc
+                <lb ed="#D" n="105"/>est praeceptum meum, vt diligatis vos inuicem.
+                <lb ed="#D" n="106"/>Vbi ait; Plurima sunt nobis de fide mandata.
+                <lb ed="#D" n="107"/>Haec autem mandata in lege veteri non erant
+                po<lb ed="#D" n="108" break="no"/>pulo exponenda, sicut dicit Diu. Thom. in
+                ar<lb ed="#D" n="109" break="no"/>ticulo.
+              </p>
+              <p xml:id="dbzsth-c1poz6-d1e234">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Secundo quaeritur, an re vera sit praeceptum de
+                <lb ed="#D" n="111"/>fide vnius Dei quia ex ratione Diui Thomae
+                <lb ed="#D" n="112"/>videtur pars negatiua vera. Quoniam omne
+                prae<lb ed="#D" n="113" break="no"/>ceptum praesupponit subiectionem ad
+                praecipien<lb ed="#D" n="114" break="no"/>tem, prima autem subiectio, hominis est per fidem
+                <lb ed="#D" n="115"/>vnius Dei, ergo non est praeceptum de fide vnius
+                <lb ed="#D" n="116"/>Dei,
+              </p>
+              <p xml:id="dbzsth-c1poz6-d1e254">
+                <pb ed="#D" n="306"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Sed in oppositum est primo. Quia credere
+                v<lb ed="#D" n="2" break="no"/>num Deum est medium necessarium ad salutem, &amp;
+                <lb ed="#D" n="3"/>est actus liberi arbitrij, ergo est praeceptum de illo.
+                <lb ed="#D" n="4"/>Patet consequentia. Quia est haec regula vniuersalis
+                <lb ed="#D" n="5"/>Theologorum ad probandum esse praeceptum de
+                <lb ed="#D" n="6"/>aliquo actu virtutis.
+              </p>
+              <p xml:id="dbzsth-c1poz6-d1e275">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Si quis negaret esse vnum
+                <lb ed="#D" n="8"/>Deum peccaret mortaliter contra fidem vnius Dei,
+                <lb ed="#D" n="9"/>ergo contra praeceptum de fide vnius Dei. Nec
+                va<lb ed="#D" n="10" break="no"/>let dicere, qubd est praeceptum negatiuum de
+                op<lb ed="#D" n="11" break="no"/>posito vitio, scilicet, non negabis esse vnum Deum.
+                <lb ed="#D" n="12"/>Primo quia praecepta negatiua reducuntur ad
+                affir<lb ed="#D" n="13" break="no"/>matiua. Item quia non solum peccabit mortaliter
+                <lb ed="#D" n="14"/>negando esse vnum Deum, sed etiam non
+                confi<lb ed="#D" n="15" break="no"/>tendo seu credendo esse vnum Deum.
+              </p>
+              <p xml:id="dbzsth-c1poz6-d1e298">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Et confirmatur argumentum principale ex illo
+                <lb ed="#D" n="17"/>ad Hebr. 11. Accedentem ad Deum oportet
+                cre<lb ed="#D" n="18" break="no"/>dere quia est, id quod in omni lege necessarium
+                <lb ed="#D" n="19"/>fuit secundum mentem Apostoli.
+              </p>
+              <p xml:id="dbzsth-c1poz6-d1e310">
+                <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Ad hanc difficultatem posset aliquis prima
+                fa<lb ed="#D" n="21" break="no"/>cie respondere quod esse Deum &amp; esse vnum Deum
+                <lb ed="#D" n="22"/>non cadit per se sub fide, quoniam demonstrabile
+                <lb ed="#D" n="23"/>esset per naturam: &amp; quod obligatio assentiendi
+                <lb ed="#D" n="24"/>esse vnum Deum est naturalis obligatio, &amp; idco
+                <lb ed="#D" n="25"/>non esse per se praeceptum de fide vnius Dei. Nec
+                <lb ed="#D" n="26"/>obstat, quod fides destruatur per dissensum vnius
+                <lb ed="#D" n="27"/>Dei, quia Deum esse est praeambulum ad fidem
+                ne<lb ed="#D" n="28" break="no"/>cessarium; quamuis non per se cadat sub fide.
+              </p>
+              <p xml:id="dbzsth-c1poz6-d1e333">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Sed nos dicimus, quicquid sit de veritate huius
+                <lb ed="#D" n="30"/>responsionis, quod non est in rem praesentem. Nam
+                <lb ed="#D" n="31"/>pari ratione sequeretur, non esse danda praecepta
+                <lb ed="#D" n="32"/>decalogi de cultu vnius Dei, quia illa naturalia sunt.
+                <lb ed="#D" n="33"/>Respondetur ergo ad difficultatem, vniuersos
+                ho<lb ed="#D" n="34" break="no"/>mines in omni statu siue naturae, siue legis scriptae,
+                <lb ed="#D" n="35"/>siue gratiae obligatos esse semper ad fidem
+                superna<lb ed="#D" n="36" break="no"/>turalem vnius Dei non solum necessitate medij ad
+                <lb ed="#D" n="37"/>finem, sed etiam necessitate praecepti. Itaque non
+                <lb ed="#D" n="38"/>sufficit ad salutem scire esse vnum Deum per
+                de<lb ed="#D" n="39" break="no"/>monstrationem naturalem: sed opus est assentire
+                <lb ed="#D" n="40"/>huic veritati maiori certitudine, quam sit in
+                de<lb ed="#D" n="41" break="no"/>monstratione, scilicet, certitudine fidei. De qua re
+                <lb ed="#D" n="42"/>diximus quaest. 2. Et ratio est. Quia si credere esse
+                <lb ed="#D" n="43"/>vnum Deum est praeambulum necessarium &amp;
+                ve<lb ed="#D" n="44" break="no"/>luti fundamentum aliorum credendorum, necesse
+                <lb ed="#D" n="45"/>est. vt non minore certitudine credatur &amp; teneatur
+                <lb ed="#D" n="46"/>esse vnum Deum, quam esse trinum &amp; vnum &amp;
+                reli<lb ed="#D" n="47" break="no"/>qua credenda. Et argumenta a nobis proposita
+                pro<lb ed="#D" n="48" break="no"/>bant hoc ipsum euidenter. Quid igitur vult sentire
+                <lb ed="#D" n="49"/>Diuus Thomas in prima conclusione?
+                Responde<lb ed="#D" n="50" break="no"/>tur, quod non negat Diuus Thomas, esse
+                praece<lb ed="#D" n="51" break="no"/>ptum &amp; fuisse semper de fide vnius Dei, sed negat
+                <lb ed="#D" n="52"/>datum fuisse in lege veteri.
+              </p>
+              <p xml:id="dbzsth-c1poz6-d1e389">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Pro cuius explicatione notandum est, esse
+                quae<lb ed="#D" n="54" break="no"/>dam praecepta supernaturalia, quae communia sunt
+                <lb ed="#D" n="55"/>in omni statu cuiuslibet legis naturae, vt scriptae, vel
+                <lb ed="#D" n="56"/>gratiae, vt credere Deum iustificatorem esse,
+                spe<lb ed="#D" n="57" break="no"/>randum esse in illo, diligendum esse super omnia,
+                <lb ed="#D" n="58"/>poenitendum esse de peccatis; quae praecepta in
+                sta<lb ed="#D" n="59" break="no"/>tu legis naturae etiam obligabant homines, non
+                <lb ed="#D" n="60"/>quia lex naturalis illa praecepta promulgaret, sed
+                <lb ed="#D" n="61"/>quia ex diuina reuelatione intime reuelata fuere
+                <lb ed="#D" n="62"/>protoparenti &amp; alijs etiam patribus, per quorum
+                <lb ed="#D" n="63"/>traditionem alij tenebantur his praeceptis. Dicimus
+                <lb ed="#D" n="64"/>ergo, quod de eiusmodi praeceptis effici potest
+                ve<lb ed="#D" n="65" break="no"/>rum, non esse data in lege veteri specialiter:
+                quam<lb ed="#D" n="66" break="no"/>uis fuerint obseruanda in omni lege, quatenus in
+                <lb ed="#D" n="67"/>omni lege participabatur lex gratiae per remissionem
+                <lb ed="#D" n="68"/>peccatorum per fidem in Christum saltem
+                impli<lb ed="#D" n="69" break="no"/>citam, quae continebatur in fide explicita Dei
+                iusti<lb ed="#D" n="70" break="no"/>ficatoris, &amp; infra q. 44. art. 1. videbitur, quomodo
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>illud praeceptum maximum de charitate non sit
+                ex<lb ed="#D" n="72" break="no"/>presse datum in decalogo neque in veteri lege.
+                Ni<lb ed="#D" n="73" break="no"/>hilominus specialiter verum habet hoc quod
+                dici<lb ed="#D" n="74" break="no"/>mus in praecepto fidei. Nam cum actus fidei sit
+                pri<lb ed="#D" n="75" break="no"/>mus motus mentis in Deum, caetera quae postea
+                se<lb ed="#D" n="76" break="no"/>quuntur, opus habent aliqua explicatione. Et ita
+                <lb ed="#D" n="77"/>inueniemus in Prophetis &amp; in lege veteri explicata
+                <lb ed="#D" n="78"/>praecepta de charitate, de spe, quamuis non ita
+                ex<lb ed="#D" n="79" break="no"/>presse sicut in lege gratiae. De fide autem vnius Dei
+                <lb ed="#D" n="80"/>liustificatoris non inueniemus praeceptum
+                explica<lb ed="#D" n="81" break="no"/>tum. Quia illud semper praesupponebatur in
+                popu<lb ed="#D" n="82" break="no"/>lo fideli: quamuis aliqua specialior a, quae ad fidem
+                <lb ed="#D" n="83"/>pertinebant, explicata sint, vt Diuus Thomas ad
+                <lb ed="#D" n="84"/>quintum docet. Et per hanc doctrinam responderi
+                <lb ed="#D" n="85"/>potest ad argumenta, quae fieri possunt contra
+                ter<lb ed="#D" n="86" break="no"/>tiam conclusionem, vt quod homines in veteri
+                le<lb ed="#D" n="87" break="no"/>ge tenebantur credere aliqua specialia, vt Deum
+                <lb ed="#D" n="88"/>esse iustificatorem &amp; remuneratorem;
+                Responde<lb ed="#D" n="89" break="no"/>tur enim hanc obligationem non esse ex lege veteri
+                <lb ed="#D" n="90"/>sed ex lege gratiae, quae participabatur in omni
+                <lb ed="#D" n="91"/>statu.
+              </p>
+              <p xml:id="dbzsth-c1poz6-d1e480">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Sed quod maiorem difficultatem affert in hac
+                <lb ed="#D" n="93"/>parte, non est tantum conclusio Diui Thomae
+                <lb ed="#D" n="94"/>quam eius ratio. Contra quam est argumentum.
+                <lb ed="#D" n="95"/>Nam si verum est, quod lex non imponitur nisi
+                sub<lb ed="#D" n="96" break="no"/>ditis, &amp; quod prima subiectio hominis ad Deum
+                <lb ed="#D" n="97"/>est per fidem, ergo qui nunquam recepit fidem,
+                <lb ed="#D" n="98"/>non potest obligari praecepto ad credendum. Patet
+                <lb ed="#D" n="99"/>consequentia. Quia ille non est subditus.
+              </p>
+              <p xml:id="dbzsth-c1poz6-d1e501">
+                Respon<lb ed="#D" n="100" break="no"/>detur tamen, quod loquitur Diuus Thomas in hoc
+                <lb ed="#D" n="101"/>articulo de subiectione ad Deum non tantum vt
+                <lb ed="#D" n="102"/>autorem naturae, sed etiam vt ad saluatorem per
+                <lb ed="#D" n="103"/>gratiam siue autorem gratiae. Et hoc modo prima
+                <lb ed="#D" n="104"/>subiectio hominis ad Deum in hoc genere gratiae
+                <lb ed="#D" n="105"/>est per fidem, per quam captiuat intellectum in
+                ob<lb ed="#D" n="106" break="no"/>sequium vnius Dei iustificatoris &amp; saluatoris. Et
+                <lb ed="#D" n="107"/>tunc non est opus ponere praeceptum, vt credat
+                es<lb ed="#D" n="108" break="no"/>se talem Deum. Quia ex natura rei sequitur, quod
+                <lb ed="#D" n="109"/>teneatur credere homo, qui cognoscit Deum vt
+                <lb ed="#D" n="110"/>autorem naturae, vel saltem habuit sufficientem
+                <lb ed="#D" n="111"/>promulgationem, vt cognosceret, si vellet
+                cognos<lb ed="#D" n="112" break="no"/>cere: &amp; ita non credens peccabit infidelitatis
+                pec<lb ed="#D" n="113" break="no"/>catum contra praeceptum, quod ex natura rei
+                <lb ed="#D" n="114"/>sequebatur ex cognitione Dei saluatoris &amp;
+                au<lb ed="#D" n="115" break="no"/>toris gratiae. Et non solum peccabit contra
+                ra<lb ed="#D" n="116" break="no"/>tionem naturalem, quae dictat sequendam esse
+                do<lb ed="#D" n="117" break="no"/>ctrinam probabiliorem circa cultum Dei &amp;
+                no<lb ed="#D" n="118" break="no"/>stram salutem (de qua re dictum est supra) sed
+                <lb ed="#D" n="119"/>etiam contra praceptum supernaturale. Vnde ad
+                <lb ed="#D" n="120"/>argumentum respondetur, quod probat non esse
+                <lb ed="#D" n="121"/>opus, vt specialiter imponatur praeceptum de fide
+                <lb ed="#D" n="122"/>vnius Dei, sed quod detur hominibus notitia, quod
+                <lb ed="#D" n="123"/>ipse est talis Deus, &amp; hoc ipso tenentur homines
+                <lb ed="#D" n="124"/>credere.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1poz6-Dd1e562">
+          <head xml:id="dbzsth-c1poz6-Hd1e564">Articulus 2</head>
+          <head xml:id="dbzsth-c1poz6-Hd1e566" type="question-title">Utrum in veteri lege convenienter tradantur praecepta pertinentia ad scientiam et intellectum</head>
+          <p xml:id="dbzsth-c1poz6-d1e569">
+            <lb ed="#D" n="125"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="126"/>Vtrum in veteri lege conuenienter tradantur praecepts
+            <lb ed="#D" n="127"/>pertinentia ad scientiam &amp; intellectum?
+          </p>
+          <div xml:id="dbzsth-c1poz6-Dd1e578">
+            <head xml:id="dbzsth-c1poz6-Hd1e580">Summa textus</head>
+            <p xml:id="dbzsth-c1poz6-d1e582">
+              <lb ed="#D" n="128"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1poz6-d1e587">
+              <lb ed="#D" n="129"/><milestone ed="#D" unit="p" rend="indent"/> In veteri lege, pracepta ad scientiam &amp; ad intellectum
+              <lb ed="#D" n="130"/>pertinentia conuenienter traduntur.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

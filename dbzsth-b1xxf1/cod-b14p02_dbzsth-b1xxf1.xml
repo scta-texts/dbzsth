@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 72</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 72</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="83"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b1xxf1"><!-- p1q72 -->
+        <head xml:id="dbzsth-b1xxf1-Hd1e101">Quaestio 72</head>
+        <head xml:id="dbzsth-b1xxf1-Hd1e103" type="question-title">De opere sextae diei</head>
+        <p xml:id="dbzsth-b1xxf1-d1e106">
+          <lb ed="#D" n="10"/>QVAESTIO LXXII.
+          <lb ed="#D" n="11"/>De opere sextae dici.
+        </p>
+        <div xml:id="dbzsth-b1xxf1-Dd1e113">
+          <head xml:id="dbzsth-b1xxf1-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-b1xxf1-Hd1e117" type="question-title">Utrum opus sextae diei convenienter describatur</head>
+          <p xml:id="dbzsth-b1xxf1-d1e120">
+            <lb ed="#D" n="12"/>ARTICVLVS VNICVS.
+            <lb ed="#D" n="13"/>Vnam opus sexta dist conuenienter
+            <lb ed="#D" n="14"/>de oibatur?
+          </p>
+          <div xml:id="dbzsth-b1xxf1-Dd1e129">
+            <head xml:id="dbzsth-b1xxf1-Hd1e131">Summa textus</head>
+            <p xml:id="dbzsth-b1xxf1-d1e133">
+              <lb ed="#D" n="15"/>SV MMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b1xxf1-d1e138">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="initial"/> Anima conclusio est affirmatiua, quam
+              pro<lb ed="#D" n="17" break="no"/>bat tum autoritate Scripturae, tum quia
+              que<lb ed="#D" n="18" break="no"/>admodum die quinta ornatur corpus
+              me<lb ed="#D" n="19" break="no"/>dium quod distinctum est in secunda die: ita
+              <lb ed="#D" n="20"/>congruit, vt sexto die omaretur vltimum corpus, videlicet
+              <lb ed="#D" n="21"/>terra per productionem animalium, quod quidem cospus
+              <lb ed="#D" n="22"/>tertia die distinctum est.
+            </p>
+            <p xml:id="dbzsth-b1xxf1-d1e157">
+              <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Differentia est inter Augustinum
+              <lb ed="#D" n="24"/>&amp; alios sanctos doctores, in hoc quod &amp;ugustinus arbitratur
+              <lb ed="#D" n="25"/>animalia producta fuisse in virtate. Alij vero sancti
+              di<lb ed="#D" n="26" break="no"/>cunt, quod actu producta sunt. De qua conclusione sufficiant
+              <lb ed="#D" n="27"/>quae dicta sunt in principio quaestionis praecedentis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b1xxf1-Dd1e172">
+            <head xml:id="dbzsth-b1xxf1-Hd1e174">Commentarium</head>
+            <p xml:id="dbzsth-b1xxf1-d1e176">
+              <lb ed="#D" n="28"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b1xxf1-Dd1e181">
+              <head xml:id="dbzsth-b1xxf1-Hd1e183">Dubium 1</head>
+              <head xml:id="dbzsth-b1xxf1-Hd1e185" type="question-title">An prima conclusio sit vera</head>
+              <p xml:id="dbzsth-b1xxf1-d1e188">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur circa primam conclusionem:
+                argui<lb ed="#D" n="30" break="no"/>tur enim primo contra illam. De homine non
+                <lb ed="#D" n="31"/>dicitur quod creatur vel producitur in genere suo,
+                <lb ed="#D" n="32"/>ergo nec de alijs animalibus id debuit dici.
+                Confir<lb ed="#D" n="33" break="no"/>matur, quoniam in animalibus est semen sicut in
+                ar<lb ed="#D" n="34" break="no"/>boribus, sed in opere tertiae diei dicitur, quod
+                arbo<lb ed="#D" n="35" break="no"/>res faciant semen iuxta genus suum: ergo idipsum
+                <lb ed="#D" n="36"/>etiam debet dici de animalibus.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e209">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Secundo, animalia generantur per
+                commixtio<lb ed="#D" n="38" break="no"/>nem maris &amp; soeminae sicut homines: sed propter
+                <lb ed="#D" n="39"/>hanc rationem in productione humanae naturae fit
+                <lb ed="#D" n="40"/>mentio maris &amp; foeminae cum dicitur, Masculum
+                <lb ed="#D" n="41"/>&amp; foeminam fecit eos, ergo idipsum debuit
+                affirma<lb ed="#D" n="42" break="no"/>ri de caeteris animalibus.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e226">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Mulus produciour ab alijs animalibus
+                <lb ed="#D" n="44"/>distinctae speciei, ergo non recte dicitur quod haec
+                <lb ed="#D" n="45"/>animalia producantur in genere &amp; specie sua.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e237">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Deus prius dixit, Producat terra
+                ani<lb ed="#D" n="47" break="no"/>mam viuentem in genere suo, iumenta &amp; reptilia,
+                <lb ed="#D" n="48"/>&amp; bestias terrae. Vbi prius fit mentio iumentorum
+                <lb ed="#D" n="49"/>quam bestiarum: at vero postea prius dicuntur
+                pro<lb ed="#D" n="50" break="no"/>ductae bestiae quam iumenta, cam dicitur; Et fecit
+                <lb ed="#D" n="51"/>Deus bestias terrae iumenta &amp; omne reprile,
+                er<lb ed="#D" n="52" break="no"/>go &amp;c.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e256">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Quinto. Ad ornatum terrae non solum
+                atti<lb ed="#D" n="54" break="no"/>mnent animalia, sed etiam arbores &amp; mineralia
+                se<lb ed="#D" n="55" break="no"/>cundumspeciales virtutes, quas habent praeter
+                qua<lb ed="#D" n="56" break="no"/>litates primas at vero de huiusmodi nulla fit mentio
+                <lb ed="#D" n="57"/>in opere sextae diei, ergo non sufficienter describitur
+                <lb ed="#D" n="58"/>huius dici opus. Maior probatur quia collatio
+                par<lb ed="#D" n="59" break="no"/>ticularium virtutum pertinet ad opus ornatus,
+                si<lb ed="#D" n="60" break="no"/>cut supra dictum est, &amp; propeerca virtutis specialis
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="61"/>collatio, quam habent terrae nascentia, debet
+                perti<lb ed="#D" n="62" break="no"/>nere ad ornatum terrae, sicut virtutes particulares,
+                <lb ed="#D" n="63"/>quas habent stellae, pertinent ad quartum diem.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e286">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur sexto argumento quarto Diui
+                Tho<lb ed="#D" n="65" break="no"/>mae. Animalia terrestria magis similia sunt homini
+                <lb ed="#D" n="66"/>quam aues &amp; pisces, cum igitur aues &amp; pisces
+                di<lb ed="#D" n="67" break="no"/>cantur benedici a Deo multo magis debuerunt
+                be<lb ed="#D" n="68" break="no"/>nedici caetera animalia. Alia optima argumenta
+                ha<lb ed="#D" n="69" break="no"/>bentur apud Diuum Thomam in 2. sentent. d. 15. q.
+                <lb ed="#D" n="70"/>2. artic. vltimo.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e305">
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Pro explicatione conclusionis desumptae ex
+                ip<lb ed="#D" n="72" break="no"/>sa sacra scriptura aduerte, quod Diuus Thomas
+                le<lb ed="#D" n="73" break="no"/>git, iumenta pecora, quadrupedia &amp; bestias terrae,
+                <lb ed="#D" n="74"/>quia vsus est antiqua translatione latina, qua vsi
+                <lb ed="#D" n="75"/>sunt Augustinus, Iunilius, Beda &amp; alij, quod etiam
+                <lb ed="#D" n="76"/>habent Septuaginta interpretes. Et in illis
+                generi<lb ed="#D" n="77" break="no"/>bus omnium animantium terrestrium species
+                com<lb ed="#D" n="78" break="no"/>memorantur, vt optime deducit D. Thom. in hoc
+                <lb ed="#D" n="79"/>artic. ad secundum, &amp; Augustinus vbi supra. Qua
+                <lb ed="#D" n="80"/>lectione supposita procedendum est in hoc
+                ar<lb ed="#D" n="81" break="no"/>ticulo.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e332">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta igitur proposita respondetur.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e338">
+                <lb ed="#D" n="83"/>Ad primum quidem benc respondet Diuus
+                <lb ed="#D" n="84"/>Thom. hic ad tertium. Sed alias duas solutiones
+                as<lb ed="#D" n="85" break="no"/>signat D. Aug. lib. 3. de Genesi ad literam. cap. 12.
+                <lb ed="#D" n="86"/>Prima est, quod secundum genus suum, est vbi
+                se<lb ed="#D" n="87" break="no"/>minum vis &amp; similitudo intelligitur succedentium
+                <lb ed="#D" n="88"/>decedentibus, quia nihil eorum ita creatum est, vt
+                <lb ed="#D" n="89"/>semel existeret, vel permansurum esset, vel nullo
+                <lb ed="#D" n="90"/>suecendente decessurum. Cum igitur hominem
+                <lb ed="#D" n="91"/>Deus non fecerit vt mor er etur, si praeceptum seruare
+                <lb ed="#D" n="92"/>voluisset, propterea non est dictum de homine
+                se<lb ed="#D" n="93" break="no"/>cundum genus suum. Altera eiusdem solutio est,
+                <lb ed="#D" n="94"/>quod, secundum genus suum, idem significet, quod
+                <lb ed="#D" n="95"/>generatim: at vero homo tantum factus est vnus, de
+                <lb ed="#D" n="96"/>quo etiam ipsa foemina facta est, non multa genera
+                <lb ed="#D" n="97"/>hominum, sicut multa genera &amp; indiuidua
+                her<lb ed="#D" n="98" break="no"/>barum, lignorum, piscium volatilium, pecorum:
+                <lb ed="#D" n="99"/>ergo ideo de caeteris dicitur, Secundum genus
+                <lb ed="#D" n="100"/>suum, idest generatim vt inter se similia atque ad
+                <lb ed="#D" n="101"/>vnam origenem seminis pertinentia distinguerentur
+                <lb ed="#D" n="102"/>a caeteris Hactenus Augustinus. Ad
+                confirmatio<lb ed="#D" n="103" break="no"/>nem respondet ipsemet ibidem, quod quia illud
+                se<lb ed="#D" n="104" break="no"/>mel dixerat de plantis, noluit repetere in
+                animali<lb ed="#D" n="105" break="no"/>bus, sicut, inquit, de plantis dicitur in antiqua
+                trans<lb ed="#D" n="106" break="no"/>latione, Germinet &amp;c. non solum secundum genus,
+                <lb ed="#D" n="107"/>sed &amp; secundum similitudinem: &amp; tamen similitudo
+                <lb ed="#D" n="108"/>non reperitur in animalibus, non solum quia
+                inclu<lb ed="#D" n="109" break="no"/>ditur in hoc quod est esse secundum genus, sed
+                <lb ed="#D" n="110"/>etiam quia id explicauerat in plantis, &amp;
+                subintelli<lb ed="#D" n="111" break="no"/>gi voluit in alijs, cui simile habetur in solutione
+                <lb ed="#D" n="112"/>apud Sanctum Thomam de benedictione horum animalium.
+                <lb ed="#D" n="113"/>Aliam solutionem ibidem insinuat D. Aug. quod ideo
+                <lb ed="#D" n="114"/>non meminerit seminis in animalibus, quia est
+                ob<lb ed="#D" n="115" break="no"/>seruatum ita quaedam nasci ex aquis vel terra vt sexus
+                <lb ed="#D" n="116"/>eis nullus sit, &amp; ideo semen eorum non sit in eis,
+                <lb ed="#D" n="117"/>sedin elementis, ex quibus oriuntur, In arboribus
+                <lb ed="#D" n="118"/>"vero dictum est ex Basilio quod omnes habent
+                se<lb ed="#D" n="119" break="no"/>men vel aliquid seminis.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e422">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum Caietanus ait, id dici de specie
+                <lb ed="#D" n="121"/>humana, non de caeteris, quia in sola specie
+                huma<lb ed="#D" n="122" break="no"/>na instituit Deus commixtionem maris &amp; foeminae
+                <lb ed="#D" n="123"/>per modum coniugij, in hoc enim praestat homo
+                <lb ed="#D" n="124"/>caeteris animalibus, quod in reliquis mas &amp;
+                foemi<lb ed="#D" n="125" break="no"/>na coniunguntur ex appetitu sensitiuo, in specie
+                ve<lb ed="#D" n="126" break="no"/>ro humana ex appetitu rationali. Propterea enim
+                <lb ed="#D" n="127"/>postquam dixit, Ad imaginem Dei factum esse
+                ho<lb ed="#D" n="128" break="no"/>minem, statim subdit masculum &amp; foeminam &amp;c.
+                <lb ed="#D" n="129"/>vt insinuaret vsum maris &amp; foeminae in specie
+                hu<lb ed="#D" n="130" break="no"/>mana debere esse secundum id quod sumus ad
+                ima<pb ed="#D" n="84"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>gmem Dei, id est, secundum rectae rationis vsum,
+                <lb ed="#D" n="2"/>quod est per modum coniugij, &amp; non secundum
+                <lb ed="#D" n="3"/>appetitum sensitiuum, vt coeunt caetera animalia.
+                <lb ed="#D" n="4"/>Secundum Originem dici potest, quod omnia quae
+                <lb ed="#D" n="5"/>a Deo creata sut, coniuncta &amp; compaginata
+                di<lb ed="#D" n="6" break="no"/>cuntur, vt caelum &amp; terra, Sol &amp; Luna, herbae &amp;
+                li<lb ed="#D" n="7" break="no"/>gnum pomiferum, reptile animae viuentis,
+                volati<lb ed="#D" n="8" break="no"/>le, bestiae, iumenta: ita etiam vt ostenderet, quoniam
+                <lb ed="#D" n="9"/>&amp; homo Dei opus est, &amp; pon sine harmonia, vel
+                <lb ed="#D" n="10"/>competenti coniunctione prolatus est, idcirco
+                prae<lb ed="#D" n="11" break="no"/>ueniens ait, Masculum &amp; foeminam, quod non
+                <lb ed="#D" n="12"/>oportuit addere in ceteris animantibus, quia snnul
+                <lb ed="#D" n="13"/>cum alijs producebantur. Poterat haec solutio
+                Ori<lb ed="#D" n="14" break="no"/>ge. pati calumniam, in luce, nisi diceremus vt supra
+                <lb ed="#D" n="15"/>docuimus lucem prima die factam non fuisse solius
+                <lb ed="#D" n="16"/>solis, sed &amp; lunae communicatam.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e486">
+                <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondet Rupertequod illa
+                anima<lb ed="#D" n="18" break="no"/>lia pertinent ad adulteria naturae, quae prius
+                adin<lb ed="#D" n="19" break="no"/>uenit Ana filius Sebeon filij Esau de quo Gen 56. hic
+                <lb ed="#D" n="20"/>autem solum refertur quod est secundum naturam.
+                <lb ed="#D" n="21"/>Vel dicendum, quod vt docet Aristoteles 6. metaphy. In
+                <lb ed="#D" n="22"/>animalibus illis quae cum sint diuersarum
+                specie<lb ed="#D" n="23" break="no"/>rum possunt adinuicem generare, est quaedam
+                con<lb ed="#D" n="24" break="no"/>uenientia essentialis, quae non reperitur in caeteris
+                <lb ed="#D" n="25"/>animalibus. Vnde cum mulus sit filius asinae debet
+                <lb ed="#D" n="26"/>ab illa generari in similitudine naturae, non solum
+                <lb ed="#D" n="27"/>in natura generica omnibus communi, alias vermes
+                <lb ed="#D" n="28"/>essent filij hominis, sed in quadam natura magis
+                <lb ed="#D" n="29"/>particulari, &amp; praedicato quodam essentiali illis
+                ma<lb ed="#D" n="30" break="no"/>gis proprio: &amp; hoc sufficit vt dicatur, secundum
+                ge<lb ed="#D" n="31" break="no"/>nus suum. Respondetur secundo, quod
+                explicatio<lb ed="#D" n="32" break="no"/>nes illae, quas adhibuimus ex Augustino in
+                solutio<lb ed="#D" n="33" break="no"/>ne ad primum, sufficienter soluunt, quomodo hi
+                <lb ed="#D" n="34"/>partus adulterini sint secundum genus animalium
+                <lb ed="#D" n="35"/>procreantium, quia procedunt generatim, &amp;
+                gene<lb ed="#D" n="36" break="no"/>ratur aliquod animal succedens decedenti.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e533">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod id factum est
+                <lb ed="#D" n="38"/>vt insinuetur omnia haec animalia simul a Deo
+                pro<lb ed="#D" n="39" break="no"/>ducta esse, quia enim quae simul facta sunt simul
+                re<lb ed="#D" n="40" break="no"/>ferri nequeunt, modo prius, modo posterius
+                nar<lb ed="#D" n="41" break="no"/>rantur, vt intelligamus ibi nullum fuisse
+                successio<lb ed="#D" n="42" break="no"/>nis ordinem. Ita iunilius, Beda, &amp; glossa ordinaria.
+                <lb ed="#D" n="43"/>Est exemplum, nam prius dicitur, Creauit Deus
+                <lb ed="#D" n="44"/>caelum &amp; terram: vbi caelum priori loco ponitur,
+                <lb ed="#D" n="45"/>&amp; tamen Psalm. 101. prius ponitur terra. Initio
+                <lb ed="#D" n="46"/>tu Domine terram sundasti, &amp; opera manuum
+                <lb ed="#D" n="47"/>tuarum sunt caeli, &amp; Prouerb. 3. prius ponitur
+                <lb ed="#D" n="48"/>creatio terrae, Similiter Genes. 2. Vbi nos
+                dici<lb ed="#D" n="49" break="no"/>mus: In die qua fecit Dominus Deus caelum, &amp;
+                ter<lb ed="#D" n="50" break="no"/>ram, habetur in Hebraeo: In die qua fecit Dominus
+                <lb ed="#D" n="51"/>terram &amp; caelum, vbi prius ponitur terra, vt
+                insi<lb ed="#D" n="52" break="no"/>nuetur haec simul creata esse, nec inter ipsa fuisse
+                <lb ed="#D" n="53"/>ordinem durationis. Ita ergo hic vt significetur,
+                in<lb ed="#D" n="54" break="no"/>uertitur ordo prius positus. Imo a. Esdr. 6. bestiae,
+                <lb ed="#D" n="55"/>quae hic positae fuerant primo &amp; vltimo loco
+                po<lb ed="#D" n="56" break="no"/>nuntur in medio, dum dicitur: Sexto autem die
+                im<lb ed="#D" n="57" break="no"/>perasti terrae, vt crearet coram te iumenta &amp;
+                be<lb ed="#D" n="58" break="no"/>stias, &amp; reptilia: non quod prae postera narratio sit,
+                <lb ed="#D" n="59"/>quam Hierony. Ezech. 30. in Moyse, in alijs libris
+                <lb ed="#D" n="60"/>historicis non admittit, sed quia semper seruatur
+                <lb ed="#D" n="61"/>idem ordo creationis, sine priora posteriori loco,
+                si<lb ed="#D" n="62" break="no"/>ue contra ponantur, quia simul omnia creata sunt.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e593">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum, vide quae diximus supra q. 69. art
+                <lb ed="#D" n="64"/>2. dub. 1. ad tertium. Neque vero oportet omnia
+                <lb ed="#D" n="65"/>opera eiusdem diei sigillatim numerare, vt ex
+                supe<lb ed="#D" n="66" break="no"/>rioribus patet: neque enim narrantur mineralia, &amp;
+                <lb ed="#D" n="67"/>metheora &amp;c. vt dictum est.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e607">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum praeter solutiones D. Tho. aliqui
+                <lb ed="#D" n="69"/>dicunt, quod propter serpentem, qui postea inter
+                <lb ed="#D" n="70"/>animantia terrestria maledictus fuit a domino, non
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>benedicuntur haec animalia, neque hoc mirum
+                vi<lb ed="#D" n="72" break="no"/>deri debet cum videamus in Apocalyp. c. 7. non
+                <lb ed="#D" n="73"/>numerari inter beatos tribum Dan, nec tribus um
+                <lb ed="#D" n="74"/>E phraim propter Antichristum maledictum, qui
+                <lb ed="#D" n="75"/>erit de illa tribu, &amp; Ieroboam Regem Israel, qui
+                <lb ed="#D" n="76"/>ir duxit vitulos qui fuit de ista, Forte posset dici,
+                <lb ed="#D" n="77"/>quod quia opus sextae diei non expletur vsque ad
+                <lb ed="#D" n="78"/>hominem conditum, &amp; ibi refertur diuina
+                benedi<lb ed="#D" n="79" break="no"/>ctio illa, ea parte, qua potest competere brutis
+                ani<lb ed="#D" n="80" break="no"/>malibus, scilicet, quo ad illud Crescite &amp;
+                multipli<lb ed="#D" n="81" break="no"/>camini' &amp;c refertur etiam ad ea, caetera vero. Et
+                do<lb ed="#D" n="82" break="no"/>minamini. tantum ad homines. Haec explicatio
+                vi<lb ed="#D" n="83" break="no"/>detur esse Chrysost. in illo loco: &amp; est simile. Nam
+                <lb ed="#D" n="84"/>die secundo non dicitur: Vidit Deus quod esset
+                <lb ed="#D" n="85"/>bonum &amp;c. quando tantum fit firmamentum aut
+                <lb ed="#D" n="86"/>diuiduntur aquae, sed quando aquae congregatae
+                <lb ed="#D" n="87"/>sunt, quod vltimate pertinet ad opus distinctionis
+                <lb ed="#D" n="88"/>aquarum tunc dicitur, quod esset bonum, &amp;c.
+                Si<lb ed="#D" n="89" break="no"/>militer hic quando omnia animalia producta sunt
+                <lb ed="#D" n="90"/>&amp; ornatus terrae completus tunc benedicuntur
+                ani<lb ed="#D" n="91" break="no"/>malia. De hoc exemplo, vide D. Thom infra q7a
+                <lb ed="#D" n="92"/>artic. 3. ad tertium.
+              </p>
+              <p xml:id="dbzsth-b1xxf1-d1e667">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Ad septimum vide solutionem, quam nos
+                ibi<lb ed="#D" n="94" break="no"/>dem assignauimus.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

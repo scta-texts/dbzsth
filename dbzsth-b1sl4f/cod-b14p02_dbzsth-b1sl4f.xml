@@ -1,0 +1,965 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 68</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 68</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="54"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b1sl4f"><!-- p1q68 -->
+        <head xml:id="dbzsth-b1sl4f-Hd1e101">Quaestio 68</head>
+        <head xml:id="dbzsth-b1sl4f-Hd1e103" type="question-title">De opere secundae diei</head>
+        <p xml:id="dbzsth-b1sl4f-d1e106">
+          <lb ed="#D" n="121"/>QVAESTIO LXVIII.
+          <lb ed="#D" n="122"/>De opere secundae dici.
+        </p>
+        <p xml:id="dbzsth-b1sl4f-d1e113">
+          <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est de opere
+          secun<lb ed="#D" n="124" break="no"/>de diei.
+        </p>
+        <div xml:id="dbzsth-b1sl4f-Dd1e121">
+          <head xml:id="dbzsth-b1sl4f-Hd1e123">Articulus 1</head>
+          <head xml:id="dbzsth-b1sl4f-Hd1e125" type="question-title">Utrum firmamentum sit factum secunda die</head>
+          <p xml:id="dbzsth-b1sl4f-d1e128">
+            <lb ed="#D" n="125"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="126"/>Vtrum firmamentum sit factum secunda dic:
+          </p>
+          <div xml:id="dbzsth-b1sl4f-Dd1e135">
+            <head xml:id="dbzsth-b1sl4f-Hd1e137">Summa textus</head>
+            <p xml:id="dbzsth-b1sl4f-d1e139">
+              <lb ed="#D" n="127"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e144">
+              <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Si firmamentum sit
+              ant<lb ed="#D" n="129" break="no"/>positam ex elementis, vt volait
+              Empela<lb ed="#D" n="130" break="no"/>dles, bene potuit fieri secunda die,
+              Proba<lb ed="#D" n="131" break="no"/>tur, nam licet ad opus creationis pertineat
+              <lb ed="#D" n="132"/>producere ipsam elementorum substantiam
+              <pb ed="#D" n="55"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>tamen ad opus diflinttionis, &amp; ornatus pertinet formare
+              a<lb ed="#D" n="2" break="no"/>liqua ex praeexistentibus elementis, sed ita secundum hanc
+              <lb ed="#D" n="3"/>sententiam firmamentum formabatur ex praeexistentibas
+              <lb ed="#D" n="4"/>quatuor elementis, ergo.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e171">
+              <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Secundum sententiam platonis
+              te<lb ed="#D" n="6" break="no"/>nentis firmamentum esse elementum simplex ignis, &amp;
+              se<lb ed="#D" n="7" break="no"/>cundum sententiam Mristot. tenentis firmamentum
+              habe<lb ed="#D" n="8" break="no"/>re materiam quae non possit subesse alteri formae, non potest
+              <lb ed="#D" n="9"/>dici quod eius substantia fuit producta secunda die.
+              Proba<lb ed="#D" n="10" break="no"/>ture Nam productio substantiae simplicis elementorum vel
+              <lb ed="#D" n="11"/>quintae essentiae pertinet ad opus creationis.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e190">
+              <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Tenendo has opiniones Platonis &amp;
+              A<lb ed="#D" n="13" break="no"/>ristot. de natura firmamenti, dicendum est, quod productio
+              <lb ed="#D" n="14"/>eius secunda die significat aliquam formationem eius, sicut
+              <lb ed="#D" n="15"/>dictum est de lamine solis.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e203">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio. Si per istos dies solum significetur ordo
+              <lb ed="#D" n="17"/>naturae, vt vult Aug. bene potest dici, quod secunda die
+              <lb ed="#D" n="18"/>factum est firmamentum secundum suam substantiam.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e213">
+              <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Quinta conclusio: Tenendo sententiam, quam approbat
+              <lb ed="#D" n="20"/>August. 2. super Genes, ad literam cap. 4. quod per
+              firma<lb ed="#D" n="21" break="no"/>mentum intelligitur illa pars aeris, in qua condensantur
+              <lb ed="#D" n="22"/>nubes, bene potest dici quod sit factum secunda die.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e225">
+              <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Sexta conclusio ad primum. Per caelum factum in
+              prin<lb ed="#D" n="24" break="no"/>cipio temporis &amp; per firmamentum factum secunda die
+              di<lb ed="#D" n="25" break="no"/>uersa corpora designantur, quae autem sint haec explicat late
+              <lb ed="#D" n="26"/>D. Thom, ex sententijs Patrum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b1sl4f-Dd1e238">
+            <head xml:id="dbzsth-b1sl4f-Hd1e240">Commentarium</head>
+            <p xml:id="dbzsth-b1sl4f-d1e242">
+              <lb ed="#D" n="27"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b1sl4f-Dd1e247">
+              <head xml:id="dbzsth-b1sl4f-Hd1e249">Dubium 1</head>
+              <head xml:id="dbzsth-b1sl4f-Hd1e251" type="question-title">An firmamentum sit factum secunda die</head>
+              <p xml:id="dbzsth-b1sl4f-d1e254">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur circa hunc articulum. An
+                firma<lb ed="#D" n="29" break="no"/>mentum sit factum secunda die? Videtur
+                <lb ed="#D" n="30"/>quod non, quoniam sol factus est primo die vt,
+                pa<lb ed="#D" n="31" break="no"/>tet quaestione praecedenti: sed sol erat in
+                firmamen<lb ed="#D" n="32" break="no"/>to, vt patet Genesis 1. ergo iam tunc erat
+                firmamen<lb ed="#D" n="33" break="no"/>tum.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e271">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio tota difficultas consistit in
+                expli<lb ed="#D" n="35" break="no"/>cando quid significetur nomine firmamenti, nam
+                <lb ed="#D" n="36"/>hoc supposito facile erit intelligere quando vel
+                quo<lb ed="#D" n="37" break="no"/>modo sit productum. Et vt a nominis
+                ethymologia<lb ed="#D" n="38" break="no"/>incipiamus sciendum est, quod Ruper. super istum
+                <lb ed="#D" n="39"/>locum constituit discrimen inter caelum &amp;
+                firma<lb ed="#D" n="40" break="no"/>mentum; quod caelum absolutum nomen est;
+                Et<lb ed="#D" n="41" break="no"/>enim si dixeris caelum, cuius sit caelum, non opus est
+                <lb ed="#D" n="42"/>quaerere; sicut cum dicitur terra vel tmare, non
+                ne<lb ed="#D" n="43" break="no"/>cesse habes quaerere, cuius terra vel cuius mare.
+                Fir<lb ed="#D" n="44" break="no"/>mamentum vero ad aliquid dicitur &amp; relatiuum
+                <lb ed="#D" n="45"/>nomen est, omne namque firmamentum alicuius
+                fir<lb ed="#D" n="46" break="no"/>mamentum est, &amp; cum dicitur hoc firmamentum,
+                <lb ed="#D" n="47"/>oportet subaudiri, diuisionis aquarum, quia
+                videli<lb ed="#D" n="48" break="no"/>cet ad hoc illud Deus fecit, vt diuideret aquas ab
+                <lb ed="#D" n="49"/>aquis. Haec ille. Secundum quam sententiam
+                opor<lb ed="#D" n="50" break="no"/>tet scire cui substantiae in particulari dedit Deus
+                <lb ed="#D" n="51"/>hoc munus, vt diuideret aquas ab aquis, nam hoc
+                <lb ed="#D" n="52"/>exposito facile patebit quidnam sit firmamentum.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e316">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc Abul. Lyra, &amp; Burgen. in hoc loco
+                di<lb ed="#D" n="54" break="no"/>cunt, quod nomine firmamenti facti secunda die
+                <lb ed="#D" n="55"/>intelligitur octaua sphaera cum reliquis septem
+                in<lb ed="#D" n="56" break="no"/>ferioribus. Sed hanc sententiam reprobat Amb. lib.
+                <lb ed="#D" n="57"/>2. Examer. cap. 4. dicens, Caelum esse nomen
+                com<lb ed="#D" n="58" break="no"/>mune, firmamentum autem nomen speciale. Vnde
+                <lb ed="#D" n="59"/>in hymno, prophetico dicitur; Benedictus es
+                Domi<lb ed="#D" n="60" break="no"/>ne in firmamento caeli. Sed quam veritatem hoc
+                <lb ed="#D" n="61"/>habeat infra dicetur. Secundo. Quia caelestis
+                ma<lb ed="#D" n="62" break="no"/>china condita est in principio temporis, &amp; distincta
+                <lb ed="#D" n="63"/>in prima die, ergo non pertinet ad opus secundae
+                <lb ed="#D" n="64"/>diei facere eorum substantiam, nisi secundum
+                ali<lb ed="#D" n="65" break="no"/>quam accidentalem qualitatem. Alij vero vt ex
+                <lb ed="#D" n="66"/>Chrysostomo refert D. Thom. hic ad primum, &amp;
+                <lb ed="#D" n="67"/>refert etiam Basil. hom. Examer. putant
+                firmamen<lb ed="#D" n="68" break="no"/>tum esse idem quod caelum productum in
+                princi<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>pio temporis, &amp; quod secunda dic refertur ve
+                <lb ed="#D" n="70"/>amplius explicetur quod prius sub quadam
+                genera<lb ed="#D" n="71" break="no"/>litate dictum fuerat esse creatum. Sed hanc
+                senten<lb ed="#D" n="72" break="no"/>tiam reprobat idem Basilius ibidem, quia &amp; nomen
+                <lb ed="#D" n="73"/>distinctum &amp; officium diuersum vtrique
+                assigna<lb ed="#D" n="74" break="no"/>tur. Neque enim illius est diuiderae aquas ab aquis,
+                <lb ed="#D" n="75"/>quod munus huic adscribitur. Et secundo. Quia sic
+                <lb ed="#D" n="76"/>non distinguerentur opera creationis &amp;
+                distinctio<lb ed="#D" n="77" break="no"/>nis, nec cuilibet diei suum proprium opus &amp;
+                mate<lb ed="#D" n="78" break="no"/>ria accommodaretur. Alij docent, quod
+                firmamen<lb ed="#D" n="79" break="no"/>tum est quoddam corpus conditum ex aqua, &amp; sic
+                <lb ed="#D" n="80"/>bene potuit formari secunda die secundum
+                sub<lb ed="#D" n="81" break="no"/>stantiam. Hanc sententiam docuere super istum
+                lo<lb ed="#D" n="82" break="no"/>cum Genes. Gennadius, Theodoretus, Hypolitus,
+                <lb ed="#D" n="83"/>Acacius, Seuerianus. Sed haec sententia reijcitur ex
+                <lb ed="#D" n="84"/>principijs Aristotelis. Nam in machina ista
+                superio<lb ed="#D" n="85" break="no"/>ri non ponimus praeter ignem &amp; aerem nisi corpus
+                <lb ed="#D" n="86"/>caeleste, quod est quinta essentia &amp; non de natura
+                <lb ed="#D" n="87"/>elementorum, vt supra dictum est. Ex hoc etiam
+                <lb ed="#D" n="88"/>principio reijcitur sententia Hugonis de Sancto
+                <lb ed="#D" n="89"/>Victo. 1. de sacramentis capit. 17. &amp; 18. quod hoc
+                <lb ed="#D" n="90"/>caelum factum est ex materia prius creata, &amp;
+                sub<lb ed="#D" n="91" break="no"/>iungit se ignorare quidnam sit; reprobatur,
+                in<lb ed="#D" n="92" break="no"/>quam, simili argumento.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e408">
+                Nam si factum est ex
+                prae<lb ed="#D" n="93" break="no"/>existenti materia, certe factum est vel ex elementari
+                <lb ed="#D" n="94"/>vel caelesti; si primum, ergo in superiori parte
+                prae<lb ed="#D" n="95" break="no"/>ter caelestia, &amp; elementaria corpora debemus aliud
+                <lb ed="#D" n="96"/>assignare; Si ex caelesti ergo factum fuit in principio
+                <lb ed="#D" n="97"/>temporis, nam eius materia non potuit subesse
+                al<lb ed="#D" n="98" break="no"/>teri formae. Iunilius vero, Beda, Strabo, glossa
+                Or<lb ed="#D" n="99" break="no"/>dinaria, Damascen. lib. 2. de fide capit. 6. &amp; alij
+                pu<lb ed="#D" n="100" break="no"/>tant hoc firmamentum esse caelum sydereum, de
+                <lb ed="#D" n="101"/>quo postea dicitur; Posuit Deus ea, (scilicet)
+                lumi<lb ed="#D" n="102" break="no"/>naria in firmamento. Haec autem sententia
+                secun<lb ed="#D" n="103" break="no"/>dum Diu. Thomam hic, non debet intelligi, quod
+                <lb ed="#D" n="104"/>secunda die facta fuerit substantia illius caeli, cum
+                <lb ed="#D" n="105"/>haec pertineat ad creationem, &amp; per consequens
+                <lb ed="#D" n="106"/>fuerit producta in principio temporis, sed quod
+                <lb ed="#D" n="107"/>tunc facta fuerit aliqua formatio eius. Nam in
+                scri<lb ed="#D" n="108" break="no"/>ptura saepe dicitur aliquid fieri, quando aliter
+                for<lb ed="#D" n="109" break="no"/>matur vel disponitur, vt Deutero. 21. secundum
+                li<lb ed="#D" n="110" break="no"/>teram Heb. de muliere capta in bello dicitur; Faciet
+                <lb ed="#D" n="111"/>vngues suos, idest, disponet vel concidet. Et in
+                Le<lb ed="#D" n="112" break="no"/>uit. saepe dicitur; Faciat vitulum vnum pro peccato,
+                <lb ed="#D" n="113"/>idest, immolet vel offerat. Nabuchodonosor apud
+                <lb ed="#D" n="114"/>Dan. dixit se fecisse vel aedificasse Babilonem, quia
+                <lb ed="#D" n="115"/>fortificauit vel ampliauit eam. Nam vt patet Genes.
+                <lb ed="#D" n="116"/>HI. Nembroth &amp; alij parum post diluuium eam
+                ae<lb ed="#D" n="117" break="no"/>dificarunt. Similiter Isa. 63. dicitur; Ego creo caelos
+                <lb ed="#D" n="118"/>nouos, &amp;c. quia, scilicet, post diem iudicij nouum
+                <lb ed="#D" n="119"/>statum habebunt. Et Iosue. 5. dicitur; Eac tibi
+                cul<lb ed="#D" n="120" break="no"/>tros lapideos, vbi facere, secundum Caietanum, &amp;
+                <lb ed="#D" n="121"/>alios non significat de nouo producere, sed factos
+                <lb ed="#D" n="122"/>perficere. Ita hic dicitur fieri firmamentum, quia
+                a<lb ed="#D" n="123" break="no"/>liqua qualitas vel formatio de nouo illi tributa est,
+                <lb ed="#D" n="124"/>licet nos ignoremus, quaenam sit illa.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e480">
+                Caeterum haec
+                <lb ed="#D" n="125"/>sententia licet probabilissima sit, mihi tamen
+                om<lb ed="#D" n="126" break="no"/>nino non satisfacit. Nam in textu patet clare quod
+                <lb ed="#D" n="127"/>in secunda die factum est firmamentum, vt diuidat
+                <lb ed="#D" n="128"/>aquas ab aquis: ergo hanc conditionem oportet,
+                <lb ed="#D" n="129"/>quod sortiatur secunda die. Si vero firmamentum
+                <lb ed="#D" n="130"/>sit caelum sydereum, hanc de nouo qualitatem non
+                <lb ed="#D" n="131"/>sortitur, ergo. Probatur minor: nam quidquid
+                in<lb ed="#D" n="132" break="no"/>telligas per aquas superiores, siue superiores caelos,
+                <lb ed="#D" n="133"/>siue angelos, iam antea a principio suae conditionis
+                <lb ed="#D" n="134"/>illas diuidebat hoc caelum, quia eius situs &amp; locus
+                <lb ed="#D" n="135"/>non est immutatus, ergo.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e506">
+                <lb ed="#D" n="136"/><milestone ed="#D" unit="p" rend="indent"/> Alijvt Caietanus hic &amp; psal. 18. ibi. Caeli
+                enar<lb ed="#D" n="137" break="no"/>rant gloriam Dei, &amp; psal. 103. ibi: Extendens
+                cae<lb ed="#D" n="138" break="no"/>lum sicut, pellem, aliter procedit. Ait enim quod
+                <pb ed="#D" n="56"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>caeli in principio creati sunt secundum suam
+                sub<lb ed="#D" n="2" break="no"/>stantiam, at vero ssecundo die extensi sunt ad
+                ter<lb ed="#D" n="3" break="no"/>minos &amp; figuras, quas habent, quia in principio
+                <lb ed="#D" n="4"/>inquit, ca li creati sunt inuoluti sicut liber, &amp; ideo
+                <lb ed="#D" n="5"/>ait quod sicut tertio die elementum aquae
+                describi<lb ed="#D" n="6" break="no"/>tur per modum congregationis &amp;c. ita opus
+                secun<lb ed="#D" n="7" break="no"/>dae diei, fuit caelos quantos quantitate interminata
+                <lb ed="#D" n="8"/>extendere ad figuram &amp; terminum, quem modo
+                <lb ed="#D" n="9"/>habent per solam extensionem, sicut extenduntur
+                <lb ed="#D" n="10"/>cortinae: vnde dicitur Psalm. 103. Extendens ca lum
+                <lb ed="#D" n="11"/>sicut pellem, vel sicut cortinam. Et praeterea quia
+                <lb ed="#D" n="12"/>in die iudicij mundus debet reduci ad figuram &amp;
+                <lb ed="#D" n="13"/>statum quem habuit a principio secundum se, nam
+                <lb ed="#D" n="14"/>ista dispositio, quam modo habet, est propter
+                vicis<lb ed="#D" n="15" break="no"/>situdines &amp; habitationem mortalium, quae tunc
+                <lb ed="#D" n="16"/>debet cessare; sed tunc caeli recedent sicut liber
+                in<lb ed="#D" n="17" break="no"/>uolutus, vt dicitur Apocalyp. 6. &amp; Isai. 34. ergo &amp;
+                <lb ed="#D" n="18"/>in principio codem modo fuerunt conditi.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e559">
+                Caete<lb ed="#D" n="19" break="no"/>rum haec sententia quoad corpora caelestia, nullo
+                <lb ed="#D" n="20"/>modo videtur quibusdam posse sustineri. Primo,
+                <lb ed="#D" n="21"/>quia caeli sunt omnino immobiles motu augmenti
+                <lb ed="#D" n="22"/>aut decrementi &amp; extensionis ex natura sua, cum
+                <lb ed="#D" n="23"/>sint ex natura incorruptibiles, ergo. Patet
+                conse<lb ed="#D" n="24" break="no"/>quentia, quia vt sape citatur ex Augustino, in
+                pri<lb ed="#D" n="25" break="no"/>ma rerum conditione tantum debemus
+                considera<lb ed="#D" n="26" break="no"/>re, quid rerum natura poscat. Secundo, Deus
+                crea<lb ed="#D" n="27" break="no"/>uit res a principio secundum dispositionem suae
+                na<lb ed="#D" n="28" break="no"/>ture debitam, licet postea aliquid immutauerit
+                pro<lb ed="#D" n="29" break="no"/>pter habitationem hominum, quomodo
+                discoope<lb ed="#D" n="30" break="no"/>ruit terram: sed figura &amp; conditio naturalis
+                caelo<lb ed="#D" n="31" break="no"/>rum est, vt sint circulares propter idoneitatem ad
+                <lb ed="#D" n="32"/>motum, vt supra dictum est: ergo in hac
+                dispositio<lb ed="#D" n="33" break="no"/>ne debuit cos Deus creare, &amp; non complicatos.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e594">
+                <lb ed="#D" n="34"/>Praeterea, nam secundum hanc sententiam debemus
+                <lb ed="#D" n="35"/>asserere, caelos, ignem, aerem productos a Deo
+                ex<lb ed="#D" n="36" break="no"/>tra suum locum naturalem, quod repugnat primae
+                <lb ed="#D" n="37"/>institutioni rerum, in qua naturalis dispositio
+                re<lb ed="#D" n="38" break="no"/>rum debet obseruari. Probatur sequela, nam
+                natu<lb ed="#D" n="39" break="no"/>ralis locus caeli est quem modo habet, &amp; similiter
+                <lb ed="#D" n="40"/>naturalis locus ignis &amp;c. Et tamen si cali essent
+                in<lb ed="#D" n="41" break="no"/>uoluti, non haberent eundem locum secundum
+                ex<lb ed="#D" n="42" break="no"/>tensionem. Similiter ignis non posset habere
+                lo<lb ed="#D" n="43" break="no"/>cum, quem modo habet, sed occuparet locum
+                <lb ed="#D" n="44"/>quem modo occupant caeli &amp; aer, &amp;c. alias locus,
+                <lb ed="#D" n="45"/>quem modo occupant caeli esset vacuus, ergo.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e623">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Dicendum ergo alijs videtur, quod per
+                firma<lb ed="#D" n="47" break="no"/>mentum intelligatur aer. Hanc sententiam non
+                ex<lb ed="#D" n="48" break="no"/>cludunt Chrysost, &amp; Augustinus, vt videre est apud
+                <lb ed="#D" n="49"/>Aloysium. Tenentque eam Rupertus &amp;
+                Euche<lb ed="#D" n="50" break="no"/>rius, vt idem autor ibidem affert. Idem docent
+                <lb ed="#D" n="51"/>Caietanus, Eugubi. &amp; Basil. homilia;. Examer. &amp;
+                <lb ed="#D" n="52"/>alij, Imo vt dicit D. Thom. in corpore articuli,
+                <lb ed="#D" n="53"/>eam maxime probat Augustinus. 2. de Genes. ad
+                <lb ed="#D" n="54"/>literam capi. 4. Et quod haec sententia vera sit,
+                Pro<lb ed="#D" n="55" break="no"/>batur, supponendo in primis ex Augustino in
+                im<lb ed="#D" n="56" break="no"/>perfecto de Genes: ad literam, quod per
+                firmamen<lb ed="#D" n="57" break="no"/>tum intelligitur machina aetherea &amp; superior.
+                Pro<lb ed="#D" n="58" break="no"/>bat hoc, nam luminaria &amp; stellae, quae sunt in
+                di<lb ed="#D" n="59" break="no"/>stinctis orbibus, dicuntur posita in firmamento, vt
+                <lb ed="#D" n="60"/>patet Genes. 1. Sed ista omnia sydera &amp; luminaria
+                <lb ed="#D" n="61"/>sunt in diuersis corporibus collocata, vt patet
+                e<lb ed="#D" n="62" break="no"/>tiam de planetis, ergo omnes caelestes orbes, vbi
+                <lb ed="#D" n="63"/>haec collocantur, debent vocari firmamentum.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e667">
+                I<lb ed="#D" n="64" break="no"/>tem quod aer vocetur firmamentum, patet. Nam
+                <lb ed="#D" n="65"/>vbi nos dicimus; Producant aquae volatile super
+                <lb ed="#D" n="66"/>terram sub firmamento caeli, alia litera &amp;
+                feptua<lb ed="#D" n="67" break="no"/>ginta dicunt: In firmamento caeli, &amp; in Hebr.
+                <lb ed="#D" n="68"/>dicitur: Super facies firmamenti. Constat
+                au<lb ed="#D" n="69" break="no"/>tem aues volare in aere, ergo firmamentum
+                <lb ed="#D" n="70"/>vocatur aer. Et ratio huius est, nam licet
+                secun<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>dom Basilium &amp; Ambros. firmamentum dicatur
+                <lb ed="#D" n="72"/>ab Scriptura, id quod viribus roboreque praestat,
+                <lb ed="#D" n="73"/>vt est illud Psala7. Dominus firmamentum meum.
+                <lb ed="#D" n="74"/>&amp; illud. Psal. 74. Ego confirmaui columnas eius: &amp;
+                <lb ed="#D" n="75"/>Verbo Domini caeli firmati sunt. Et rursus: Qui
+                fir<lb ed="#D" n="76" break="no"/>mauit terram super aquas, &amp; Isai. Dominus qui
+                fe<lb ed="#D" n="77" break="no"/>cit caelum, &amp; fixit illud, &amp; firmauit terram: tamen
+                <lb ed="#D" n="78"/>etiam accommodatur aeri, vt inquit Rupertus, quia
+                <lb ed="#D" n="79"/>satis est quod habeat firmitatem ad diuidendas
+                a<lb ed="#D" n="80" break="no"/>quas ab aquis, vt infra dicetur. Et idem Basilius
+                <lb ed="#D" n="81"/>docet, quod etiam aer condensatus vocatur a
+                Scri<lb ed="#D" n="82" break="no"/>ptura firmamentum. Vnde citat illud: Qui
+                toni<lb ed="#D" n="83" break="no"/>trum firmat. Et Prouerb. 8. dicitur, Quando
+                aethe<lb ed="#D" n="84" break="no"/>ra firmabat sursum: Quod de acre &amp; igne dicitur,
+                <lb ed="#D" n="85"/>Vt omnium ibi creatio referatur, vbi in Hebraeo
+                <lb ed="#D" n="86"/>pro, aethera, ponitur nomen Secharim, Idest,
+                nu<lb ed="#D" n="87" break="no"/>bes. Nomen etiam Hebr. quod noster interpres
+                ver<lb ed="#D" n="88" break="no"/>tit firmamentum, scilicet, Rakiah, huic minime
+                re<lb ed="#D" n="89" break="no"/>fragatur. Nam significat extensionem siue
+                expan<lb ed="#D" n="90" break="no"/>sionem, quod vt postea dicemus maxime conuenit
+                <lb ed="#D" n="91"/>aeui. Secundo supponendum quod ctiam aer solet
+                <lb ed="#D" n="92"/>vocari caelum. Hoc docent passim Sancti Patres,
+                <lb ed="#D" n="93"/>Basil. August. Amb. Afferuntque innumera
+                exem<lb ed="#D" n="94" break="no"/>pla, vt ex psal. 8. Volucres caeli &amp; pisces maris: Qui
+                <lb ed="#D" n="95"/>operit caelum nubibus. Et ex Genesi, Cataractae
+                <lb ed="#D" n="96"/>caeli apertae sunt, Ex Deut. 28. Sicut caelum quod
+                su<lb ed="#D" n="97" break="no"/>pra te est aeneum. Et Hiere. 8. Miluus in caelo
+                co<lb ed="#D" n="98" break="no"/>gnouit tempus suum. Ex Euangelio Luc. 2.
+                Hypo<lb ed="#D" n="99" break="no"/>critae qui faciem caeli dijudicare nostis &amp;c. vbi de
+                <lb ed="#D" n="100"/>aere sereno vel nubiloso loquitur. Et illud 3. Reg.
+                <lb ed="#D" n="101"/>17. Clausum est caelum temporibus Heliae. &amp;
+                Deu<lb ed="#D" n="102" break="no"/>ter. 33. Benedicitur Ioseph de rore caeli &amp;c. His
+                <lb ed="#D" n="103"/>suppositis etiam si firmamentum vocetur a Deo
+                cae<lb ed="#D" n="104" break="no"/>lum, cum vtrumque nomen aeri conueniat,
+                proba<lb ed="#D" n="105" break="no"/>tur haec sententia, f. quod de illo possit intelligi
+                con<lb ed="#D" n="106" break="no"/>grue quod dicitur: Secunda die factum esse
+                firma<lb ed="#D" n="107" break="no"/>mentum. Primo, nam alias non congrue
+                correspon<lb ed="#D" n="108" break="no"/>derent dies distinctionis diebus ornatus, nam
+                quar<lb ed="#D" n="109" break="no"/>to die ornatur caelum, quinto tota machina inferior
+                <lb ed="#D" n="110"/>aeris &amp; aquae &amp;c. ergo, vt similiter correspondeant
+                <lb ed="#D" n="111"/>primi dies distinctionis, primo die debet distingui
+                <lb ed="#D" n="112"/>ca lum, secundo aer &amp; aqua. Hoc autem saluamus
+                <lb ed="#D" n="113"/>intelligendo aerem nomine firmamenti, ergo.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e779">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur ex Augustino Eugubino,
+                <lb ed="#D" n="115"/>quia alias non oportuisset cum caelis aquas
+                connu<lb ed="#D" n="116" break="no"/>merare, cum nulla sit vicinitas inter ea nec
+                dicere<lb ed="#D" n="117" break="no"/>tur firmamentum diuidere aquas ab aquis, sed alia
+                <lb ed="#D" n="118"/>elementa prius diceretur diuidere a caelo, cum
+                in<lb ed="#D" n="119" break="no"/>ter illud &amp; aquas medient ignis &amp; aer. Tertio, ex
+                <lb ed="#D" n="120"/>codem: Quoniam secundum hanc explicationem
+                <lb ed="#D" n="121"/>connumeratur in principio Genesis quidquid
+                sen<lb ed="#D" n="122" break="no"/>titur de tota machina mundiali, scilicet, caelum,
+                <lb ed="#D" n="123"/>terra, aqua, aer, non vero ignis, quia in sua sphera
+                <lb ed="#D" n="124"/>non sentitur. Et tandem, quia secundum hanc
+                ex<lb ed="#D" n="125" break="no"/>plicationem datur aliquid quod secundo die
+                acce<lb ed="#D" n="126" break="no"/>perit virtutem diuidendi aquas ab aquis, vt statim
+                <lb ed="#D" n="127"/>dicemus, quod tamen alias non saluatur ita benc
+                <lb ed="#D" n="128"/>accipiendo istos terminos in proprietate &amp; rigore
+                <lb ed="#D" n="129"/>sermonis, quoniam illud dicitur proprie &amp; in
+                rigo<lb ed="#D" n="130" break="no"/>re diuidere aliquid ab aliquo, quod per se primo
+                <lb ed="#D" n="131"/>ponit distinctionem inter ea: vnde quod non est
+                <lb ed="#D" n="132"/>immediatum vtrique diuisorum, non ita dicetur
+                <lb ed="#D" n="133"/>distinguere. V. quod. linea media huius paginae non
+                di<lb ed="#D" n="134" break="no"/>cetur in rigore neque per se primo diuidere lineam
+                <lb ed="#D" n="135"/>primam ab vltima eiusdem paginae, sed secunda
+                <lb ed="#D" n="136"/>diuidit per se primo primam a tertia &amp;c. Deus
+                au<lb ed="#D" n="137" break="no"/>tem aliquid fecit in secundo die, cui specialiter &amp;
+                <lb ed="#D" n="138"/>proprie dedit hoc munus, quod est diuidere aquas,
+                <lb ed="#D" n="139"/>ab aquis, illud autem non potest competere alicui
+                <lb ed="#D" n="140"/>aut omnibus simul caelis, quos ponunt astrologi,
+                <pb ed="#D" n="57"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>nam illi non immediate diuidunt aquas ab aquis,
+                <lb ed="#D" n="2"/>sed ab aere vel igne. Ergot hoc munus datum a
+                <lb ed="#D" n="3"/>Deo ipsi firmamento in proprietate &amp; rigore
+                salue<lb ed="#D" n="4" break="no"/>tur, oportet illud intelligere nomine firmamenti,
+                <lb ed="#D" n="5"/>cui perfe primo competit hoc munus. Debent enim
+                <lb ed="#D" n="6"/>verba scripturae accipi in rigore &amp; proprietate,
+                quan<lb ed="#D" n="7" break="no"/>do commode possunt ita intelligi. Sed aer est cui
+                <lb ed="#D" n="8"/>per se primo conuenit sic diuidere aquas, nam habet
+                <lb ed="#D" n="9"/>supra se aquas pluuiales, &amp; est locus immediate
+                con<lb ed="#D" n="10" break="no"/>tinens aquas inferiores, ergo. Sed quia aer
+                secun<lb ed="#D" n="11" break="no"/>dum suam substantiam productus est in principio
+                <lb ed="#D" n="12"/>temporis, oportet explicare quidnam factum sit
+                er<lb ed="#D" n="13" break="no"/>ga eum secundo dic, vt tunc dicatur productum vel
+                <lb ed="#D" n="14"/>factum firmamentum. Hoc autem bene explicatur
+                <lb ed="#D" n="15"/>ipso nomine firmamenti, nam aer secundum se
+                an<lb ed="#D" n="16" break="no"/>tea forte rarior &amp; subtilior erat, neque ira firmatus
+                <lb ed="#D" n="17"/>&amp; condensatus, vt supra se imbres, grandines &amp; alia
+                <lb ed="#D" n="18"/>huiusmodi posset sustinere.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e884">
+                At vero secundo die
+                <lb ed="#D" n="19"/>hanc firmitatem accepit, vt pluuias quae eleuantur
+                <lb ed="#D" n="20"/>ex vaporibus terrae super se posset sustinere: &amp; ideo
+                <lb ed="#D" n="21"/>secundum hanc qualitatem bene dicitur factus
+                se<lb ed="#D" n="22" break="no"/>cundo die. Hanc firmitatem bene explicauit Psal.
+                <lb ed="#D" n="23"/>105. dicens secundum Hlebr. Extendens coelos
+                (sci<lb ed="#D" n="24" break="no"/>licet aereos) vt cortinam contignans intaquis
+                sola<lb ed="#D" n="25" break="no"/>ria sua, vbi agens de hoc opere secundae diei
+                signifi<lb ed="#D" n="26" break="no"/>cat, quod Deus caelum aereum sic contignat &amp;
+                so<lb ed="#D" n="27" break="no"/>lidae veluti iungendo trabes, vt aquae supra illud
+                <lb ed="#D" n="28"/>contineri valeant.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e908">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumentum, ergo a principio responcletur,
+                <lb ed="#D" n="30"/>quod eum firmamentum significet totam
+                machi<lb ed="#D" n="31" break="no"/>nam celestem &amp; aeream, nihil inconuenit prima die
+                <lb ed="#D" n="32"/>esse factam illam partem firmamenti, vbi sydera
+                <lb ed="#D" n="33"/>collocantur, &amp; secundo die fieri illam quae aquas
+                <lb ed="#D" n="34"/>diuidit.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e925">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumentum vero Caierani respondetur,
+                <lb ed="#D" n="36"/>quod illa locutio, Extendens caelum sicut pellem
+                <lb ed="#D" n="37"/>&amp;c. nihil aliud significat, quam expansionem aeris
+                <lb ed="#D" n="38"/>cum soliditate, vt posset aquas sustinere, non quod
+                <lb ed="#D" n="39"/>tunc freret expansio illa, sed quod illi extensioni
+                da<lb ed="#D" n="40" break="no"/>ta sit soliditas illa &amp; firmitas ad talem effectum.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e942">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Ad aliud vero respondetur, ex Andrea
+                Episco<lb ed="#D" n="42" break="no"/>po Caesariense super Apocalypsim, quod per illam
+                <lb ed="#D" n="43"/>complicationem significatur hyperbolice moestitia
+                <lb ed="#D" n="44"/>caelestium virtutum. Vide de hoc Sixtum Senen. li.
+                <lb ed="#D" n="45"/>2. suae Bibliothecae titul. Inuolutus liber. Ita
+                philo<lb ed="#D" n="46" break="no"/>sophantur qui contendunt caelorum
+                incorruptibi<lb ed="#D" n="47" break="no"/>lium multitudinem. At vero qui non ponunt
+                plu<lb ed="#D" n="48" break="no"/>ralitatem orbium caelestium visibilium, nec
+                incor<lb ed="#D" n="49" break="no"/>ruptibilitatem, verificant Scripturam dicentes
+                fir<lb ed="#D" n="50" break="no"/>mamentum esse caelum supra quod sunt aquae. Res
+                <lb ed="#D" n="51"/>est explicatu difficilis, nec ausim sententiam
+                praeci<lb ed="#D" n="52" break="no"/>pitare. Sed dummodo veritas Scripturae seruetur;
+                <lb ed="#D" n="53"/>vnusquisque in suo sensu abundet.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b1sl4f-Dd1e978">
+          <head xml:id="dbzsth-b1sl4f-Hd1e980">Articulus 2</head>
+          <head xml:id="dbzsth-b1sl4f-Hd1e982" type="question-title">An aquae sint supra firmamentum</head>
+          <p xml:id="dbzsth-b1sl4f-d1e985">
+            <lb ed="#D" n="54"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="55"/>An aquae sint supra firmamentum?
+          </p>
+          <div xml:id="dbzsth-b1sl4f-Dd1e992">
+            <head xml:id="dbzsth-b1sl4f-Hd1e994">Summa textus</head>
+            <p xml:id="dbzsth-b1sl4f-d1e996">
+              <lb ed="#D" n="56"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e1001">
+              <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="initial"/> Anma conclusio. Minime dubitamus aquas ibi esse
+              <lb ed="#D" n="58"/>Probatur ex Gen. 1. Diuisit aquas, quae erant super
+              <lb ed="#D" n="59"/>firmamentum &amp;c.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e1011">
+              <lb ed="#D" n="60"/>Secunda conclusio. Illae aquae non sunt spirituales
+              sub<lb ed="#D" n="61" break="no"/>flantiae, vt putabat ori. hom. 1. in Gen. ex co quod psal.
+              <lb ed="#D" n="62"/>18. Illae aquae dicuntur laudare Deum. Probatur
+              autorita<lb ed="#D" n="63" break="no"/>te Basilij in hom. 1. Examer. &amp; quia etiam grando &amp;
+              <lb ed="#D" n="64"/>nix dicuntur ibi laudare Deum, quae tamen non sunt
+              spiri<lb ed="#D" n="65" break="no"/>tuales substantiae.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e1027">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. &amp;quae illae sunt corporales, vel eiaidem
+              <lb ed="#D" n="67"/>rationis cum elementaribus, si firmamentum sit de natura
+              <lb ed="#D" n="68"/>quatuor. elementorum, vel si firmamentum significet
+              cae<lb ed="#D" n="69" break="no"/>lum sy dereum, aquae illae significabunt caelum aqueum,
+              <lb ed="#D" n="70"/>quod est supra sydereum, quod vocatur aqueum propter sui
+              <lb ed="#D" n="71"/>diaphaneitatem, vel significabunt materiam informem
+              cor<lb ed="#D" n="72" break="no"/>porum. Et sic verificabitur quod firmamentum diuidit
+              ma<lb ed="#D" n="73" break="no"/>teriam inferiorem a superiori: vel si nomine firmamenti
+              in<lb ed="#D" n="74" break="no"/>telligatur aer, aquae Stantes supra firmamentum sunt aquae
+              <lb ed="#D" n="75"/>pluiales.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e1055">
+              <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio Dicere (vt quidam voluerunt) quod
+              <lb ed="#D" n="77"/>aquae vaporaliter resolutae eleuentur supra caelum Sydereum,
+              <lb ed="#D" n="78"/>est omnino impossibile. Hanc probat D. Tho, quatuor
+              ratio<lb ed="#D" n="79" break="no"/>nibus, qua clare patent in litera.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b1sl4f-Dd1e1068">
+            <head xml:id="dbzsth-b1sl4f-Hd1e1070">Commentarium</head>
+            <p xml:id="dbzsth-b1sl4f-d1e1072">
+              <lb ed="#D" n="80"/>COMMENTARLVM.
+            </p>
+            <div xml:id="dbzsth-b1sl4f-Dd1e1077">
+              <head xml:id="dbzsth-b1sl4f-Hd1e1079">Dubium 1</head>
+              <head xml:id="dbzsth-b1sl4f-Hd1e1081" type="question-title">Utrum aquae elementales sint supra firmamentum</head>
+              <p xml:id="dbzsth-b1sl4f-d1e1084">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur, Vtrum aquae elementales sint supra
+                <lb ed="#D" n="82"/>firmamentum. Videtur quod non, quia aque
+                <lb ed="#D" n="83"/>elementales suapte natura sunt corruptibiles a
+                ra<lb ed="#D" n="84" break="no"/>dijs solis, &amp; aliorum astrorum, ergo corrumpentur
+                <lb ed="#D" n="85"/>aliquando, &amp; sic supra caelum dabitur corruptio &amp;
+                <lb ed="#D" n="86"/>generatio.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e1101">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio sciendum est, quod vt aduertit D.
+                <lb ed="#D" n="88"/>Thom. Origen. putauit aquas quae super caelos
+                <lb ed="#D" n="89"/>sunt esse angelos bonos, &amp; aquas inferiores
+                ange<lb ed="#D" n="90" break="no"/>los malos. Ita refert Epiphanius in epistola ad
+                Ioan<lb ed="#D" n="91" break="no"/>nem Hierosolymitanum, &amp; D. Hieronymus in
+                e<lb ed="#D" n="92" break="no"/>pistola ad Pammachium. Idem habet Autor
+                com<lb ed="#D" n="93" break="no"/>mentariorum sub nomine Hieronymi Psalm. 103.
+                <lb ed="#D" n="94"/>Sed Diuus Augustin. de Ciuita. C. 34. &amp; D. Basil.
+                <lb ed="#D" n="95"/>hom. 3. Examer. reijciunt illam. Eamque vt
+                erro<lb ed="#D" n="96" break="no"/>neam damnant Epiphanius &amp; Hieronymus. Aug.
+                <lb ed="#D" n="97"/>etiam lib. 3. confess. c. 32. explicans illud: Fiat
+                fir<lb ed="#D" n="98" break="no"/>mamentum, ait: Firmamentum factum esse inter
+                <lb ed="#D" n="99"/>aquas spirituales superiores &amp; corporeas
+                inferio<lb ed="#D" n="100" break="no"/>res, quod etiam habet gl. interlinearis super hunc
+                <lb ed="#D" n="101"/>locum. Sed ipse hanc sententiam retractat. 2.
+                Re<lb ed="#D" n="102" break="no"/>tract. capit. 6. Et probatur ita esse reijciendam
+                v<lb ed="#D" n="103" break="no"/>tramque sententiam. Primo, quia de istis aquis
+                di<lb ed="#D" n="104" break="no"/>citur Psal. 103. Extendens caelum sicut pellem, qui
+                <lb ed="#D" n="105"/>tegis aquis superiora eius, siue vt alia litera habet:
+                <lb ed="#D" n="106"/>Qui contignas in aquis solaria tua: at vero aquis
+                <lb ed="#D" n="107"/>spiritualibus non operiuntur nec contignantur
+                cae<lb ed="#D" n="108" break="no"/>li, ergo. Secundo. Nam firmamentum non diuidit
+                <lb ed="#D" n="109"/>angelos ab aquis inferioribus, sed celum empyreum
+                <lb ed="#D" n="110"/>in quo creati sunt, ergo dandae sunt aliae aquae
+                supe<lb ed="#D" n="111" break="no"/>riores, quas firmamentum diuidat. Tertio, arguit
+                <lb ed="#D" n="112"/>Rupert. super istum locum contra eandem
+                senten<lb ed="#D" n="113" break="no"/>tiam, Quoniam si nomine aquarum superiorum
+                in<lb ed="#D" n="114" break="no"/>telliguntur angeli, non apparet quomodo vel in
+                <lb ed="#D" n="115"/>quo istae quae diuisae sint ab his, quae sunt sub
+                firma<lb ed="#D" n="116" break="no"/>mento, nam aquae inferiores sunt elementales, de
+                <lb ed="#D" n="117"/>quibus dicitur: Congregentur aquae quae sunt sub
+                <lb ed="#D" n="118"/>firmamento in locum vnum. Quomodo ergo, ab
+                i<lb ed="#D" n="119" break="no"/>stis aquis angeli diuisi sunt? Nam essentia ex natura
+                <lb ed="#D" n="120"/>sua distinguitur etiam si non esset firmamentum,
+                lo<lb ed="#D" n="121" break="no"/>co vero non distinguuntur per firmamentum, vt
+                di<lb ed="#D" n="122" break="no"/>ctum est. Ab alijs autem angelis inferioribus diuisi
+                <lb ed="#D" n="123"/>referuntur in diuisione lucis &amp; tenebrarum, ergo.
+                <lb ed="#D" n="124"/>Haec Rupertus: Ipseque Ruper. cum Basilio &amp;
+                Am<lb ed="#D" n="125" break="no"/>brosio respondet Origeni, quod ille locus: Aquae
+                <lb ed="#D" n="126"/>quae super caelos sunt laudent nomen Domini, non
+                <lb ed="#D" n="127"/>potest significare angelos, nam de his praedictum
+                <lb ed="#D" n="128"/>est: Laudate eum omnes angeli eius, sed ipse aquae
+                <lb ed="#D" n="129"/>dicuntur laudare, quia nos ad laudem excitant:
+                <lb ed="#D" n="130"/>nam codem modo subditur de rebus inanimatis,
+                <lb ed="#D" n="131"/>grandine, niue, &amp;caet. quod laudent nomen
+                Do<lb ed="#D" n="132" break="no"/>mini.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e1204">
+                <lb ed="#D" n="133"/><milestone ed="#D" unit="p" rend="indent"/> Irliorum sententia est, quod nomine aquarum
+                <pb ed="#D" n="58"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>superiorum intelligitur primum mobile, quod
+                di<lb ed="#D" n="2" break="no"/>citur aqua propter diaphancitatem. Ita habent
+                <lb ed="#D" n="3"/>communiter Doctores, Lyra, Caieta. Abul. Burge.
+                <lb ed="#D" n="4"/>Catherinus. Et tunc inquiunt analogice vtitur
+                scri<lb ed="#D" n="5" break="no"/>ptura nomine aquarum, dum codem nomine
+                ap<lb ed="#D" n="6" break="no"/>pellat superiores &amp; inferiores. Nec est (inquiunt.)
+                <lb ed="#D" n="7"/>inconueniens idem nomen in codem contextu
+                su<lb ed="#D" n="8" break="no"/>mi analogice, nam prima die, &amp; claritas siue lumen
+                <lb ed="#D" n="9"/>solis, &amp; tempus ipsius lucis appellatur lux, dum
+                di<lb ed="#D" n="10" break="no"/>citur: Appellauitque lucem diem. Sed haec
+                senten<lb ed="#D" n="11" break="no"/>tia non potest omnino placere. Primo, quoniam si
+                <lb ed="#D" n="12"/>firmamentum, quod dicitur, factum secundo die,
+                in<lb ed="#D" n="13" break="no"/>telligatur octaua sphaera, solum potest fieri
+                secun<lb ed="#D" n="14" break="no"/>dum aliquam qualitatem accidentalem, vt
+                diuide<lb ed="#D" n="15" break="no"/>ret aquas &amp;c. vt dicitur in textu, nam quoad
+                sub<lb ed="#D" n="16" break="no"/>stantiam fuit creatum in principio temporis: at non
+                <lb ed="#D" n="17"/>potest dari aliqua qualitas secundum quam octaua
+                <lb ed="#D" n="18"/>sphaera diuidat primum mobile a corporibus
+                infe<lb ed="#D" n="19" break="no"/>rioribus, nam quoad locum, quoad essentiam, &amp;
+                <lb ed="#D" n="20"/>quoad caetera omnia, per se diuisa erant haec
+                cor<lb ed="#D" n="21" break="no"/>pora, ergo. Secundo, quia nullus vnquam
+                philoso<lb ed="#D" n="22" break="no"/>phorum primum mobile appellauit aquam. Tertio,
+                <lb ed="#D" n="23"/>quia reliqui orbes non minus merentur nomen
+                a<lb ed="#D" n="24" break="no"/>quarum secundum plurimas partes, eum etiam sint
+                <lb ed="#D" n="25"/>diaphani vt primum mobile. Imo si sunt aliqui
+                cae<lb ed="#D" n="26" break="no"/>li omnino diaphani, in quibus non sint stellae aut
+                <lb ed="#D" n="27"/>planetae, merebuntur omnino idem nomen: ergo
+                <lb ed="#D" n="28"/>dicendum etiam esset nomine aquarum
+                superio<lb ed="#D" n="29" break="no"/>rum intelligendos esse ctiam reliquos orbes &amp; non
+                <lb ed="#D" n="30"/>solum primum mobile. Quarto, quia primo die
+                ab<lb ed="#D" n="31" break="no"/>soluta est distinctio caelorum, ergo materia &amp; opus
+                <lb ed="#D" n="32"/>secundae diei debet esse distinctio aeris, &amp; non
+                di<lb ed="#D" n="33" break="no"/>stinctio caeli.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e1287">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Tertia sententia est Baedae in libro de natura
+                <lb ed="#D" n="35"/>rerum, quod illae aquae, quae dicuntur esse supra
+                <lb ed="#D" n="36"/>caelos, sunt quidem caelis spiritualibus humiliores
+                <lb ed="#D" n="37"/>sed tamen omni creatura corporali superiores ad
+                <lb ed="#D" n="38"/>diluuij inundationem, vel ad ignem sydereum
+                tem<lb ed="#D" n="39" break="no"/>perandum. Huic sententiae consentit Eucherius,
+                <lb ed="#D" n="40"/>qui cas non locorum sedibus, sed dignitate naturae
+                <lb ed="#D" n="41"/>supra calos esse collocatas affirmat. Et quod
+                lo<lb ed="#D" n="42" break="no"/>quantur de aquis proprie &amp; non analogice, patet
+                <lb ed="#D" n="43"/>ex eo quod admittunt illas seruatas esse ad
+                inunda<lb ed="#D" n="44" break="no"/>tionem diluuij, vel ad ignem sydereum
+                temperan<lb ed="#D" n="45" break="no"/>dum. Nihilominus haec sententia falsa videtur
+                mul<lb ed="#D" n="46" break="no"/>tis: nam illae aquae si sunt pure clementales, non
+                <lb ed="#D" n="47"/>sunt superiores caelo nec caeteris elementis: nam aer
+                <lb ed="#D" n="48"/>&amp; ignis, vt didicimus ex philosophia, &amp; ex situ
+                pro<lb ed="#D" n="49" break="no"/>prietatibusque elementorum, &amp; motu eorundem,
+                <lb ed="#D" n="50"/>sunt aqua nobiliores; ca lum autem omnibus his
+                <lb ed="#D" n="51"/>praestat. Si autem non sunt pure elementales,
+                con<lb ed="#D" n="52" break="no"/>stat alia mixta esse nobiliora, vt hominem, &amp;c. Si
+                <lb ed="#D" n="53"/>autem sint alterius nature ab aquis quas experimur
+                <lb ed="#D" n="54"/>non seruatae essent ad inundationem diluuii, nec
+                <lb ed="#D" n="55"/>vero de eis fecisset mentionem Moyses, qui de
+                ca<lb ed="#D" n="56" break="no"/>teris insensibilibus omnino reticuit, vt de igne,
+                <lb ed="#D" n="57"/>&amp;c.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e1343">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Quarta sententia est Ludouici Viuis super
+                vn<lb ed="#D" n="59" break="no"/>decimum de ciuita. D. Augustini capi. 34. quam
+                <lb ed="#D" n="60"/>prius fuerant sequuti Sancti Patres, Chrysost.
+                Ba<lb ed="#D" n="61" break="no"/>sil. Ambr. Hippolytus, Scuerianus, Theodoretus,
+                <lb ed="#D" n="62"/>&amp; alij vetustiores: quod supra caelos sunt verae
+                a<lb ed="#D" n="63" break="no"/>quae elementales seruatae ad temperandum ignem
+                <lb ed="#D" n="64"/>sydereum, &amp; vim sphaerae igneae, ne terram
+                combu<lb ed="#D" n="65" break="no"/>reret. Hi autem diuisi sunt, Qui enim putant
+                ce<lb ed="#D" n="66" break="no"/>lum sydereum factum esse ex aqua secunda die,
+                as<lb ed="#D" n="67" break="no"/>serunt quod cum totum istud spatium a primo
+                mo<lb ed="#D" n="68" break="no"/>bili vsque ad terras occuparet aqua: Deus in medio
+                <lb ed="#D" n="69"/>fixit firmamentum relinquens aquas in superiori
+                <lb ed="#D" n="70"/>parte, &amp; quod sic non fuit necesse, vt aquae caelos
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>tiam conditos penctrarent. Alij autem, vt Ludou
+                <lb ed="#D" n="72"/>cus, dicunt ctiam post conditos caelos aquas
+                illot<lb ed="#D" n="73" break="no"/>penetrasse, quia hoc non opus naturae, sed
+                omni<lb ed="#D" n="74" break="no"/>potentiae Dei est. Et probat hoc, quoniam cum
+                e<lb ed="#D" n="75" break="no"/>lementaita se habeant quod ignis continet totum
+                <lb ed="#D" n="76"/>lacrem, aer totam aquams aqua cuiam deberet cont
+                <lb ed="#D" n="77"/>Itinere totam terram; vt autem reseruaretur aliquid
+                <lb ed="#D" n="78"/>discoopertum habitationi hominum, ea moles a
+                <lb ed="#D" n="79"/>quarum quae deberet paitem discoopertam terrae
+                <lb ed="#D" n="80"/>tegere, eleuata (inquit) fuit supra caelos.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e1399">
+                Caeterum
+                <lb ed="#D" n="81"/>haec sententia- impugnatur. In primis quod aquae
+                <lb ed="#D" n="82"/>non sint seruatae ad calorem sydereum
+                temperan<lb ed="#D" n="83" break="no"/>dum, aut vim sphera igneɇ, patet ex philosophia,
+                <lb ed="#D" n="84"/>vbi didicimus, coelos esse inalterabiles qualitatibus
+                <lb ed="#D" n="85"/>extraneis, stantem aqua influeret in caelum aut
+                ve<lb ed="#D" n="86" break="no"/>tro in ignem, cum prius deberet agere in corpus
+                im<lb ed="#D" n="87" break="no"/>mediarnis, &amp; proximius, iam turc caelum
+                alterare<lb ed="#D" n="88" break="no"/>tur peregrinis impressionibus.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e1419">
+                Item, quia licet
+                se<lb ed="#D" n="89" break="no"/>cundum philosophiam ignis sit actiuus magis
+                <lb ed="#D" n="90"/>quam aer, tamen ira natura dispositum est vt aer
+                <lb ed="#D" n="91"/>magis resistat, non ergorad temperandum illius
+                ca<lb ed="#D" n="92" break="no"/>lorem oportuit aquas supponi, quia vt mundus in
+                <lb ed="#D" n="93"/>conditione quam modo habet conseruaretur,
+                suf<lb ed="#D" n="94" break="no"/>ficiebat resistentia aeris.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e1435">
+                Et confirmatur. Quoniam
+                <lb ed="#D" n="95"/>si aquae illae temperant calorem ignis, ergo ignis in
+                <lb ed="#D" n="96"/>sua propria sphera non habet calorem sibi debitum
+                <lb ed="#D" n="97"/>in summo, &amp; iterum cum post diem iudicij nulla sit
+                <lb ed="#D" n="98"/>actio aut passio, &amp; sic ignis nihil orbis possit
+                com<lb ed="#D" n="99" break="no"/>burere, etiam si retineant totam vim sui caloris;
+                se<lb ed="#D" n="100" break="no"/>quitur quod tunc aquae illae debeant de caelo
+                des<lb ed="#D" n="101" break="no"/>cendere, quod incorruptibilitas caeli defendet, vel
+                <lb ed="#D" n="102"/>quod ibi debeant corrumpi, quod non est
+                conso<lb ed="#D" n="103" break="no"/>num. Nec vero debemus attendere, quid in hoc
+                <lb ed="#D" n="104"/>omnipotentia creantis potuerit, sed quid poscat
+                <lb ed="#D" n="105"/>essentia creaturae, nam vt saepe repetimus ex
+                Augu<lb ed="#D" n="106" break="no"/>stino, in prima rerum conditione non deberemus
+                <lb ed="#D" n="107"/>admittere miracula, quoniam haec ponuntur ad
+                <lb ed="#D" n="108"/>confirmationem fidei, quae ibi non erat necessaria.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e1468">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="initial"/> Omissis ergo alijs varijs sententijs, iuxta
+                vlti<lb ed="#D" n="110" break="no"/>mam sententiam, quam articulo primo
+                expli<lb ed="#D" n="111" break="no"/>cuimus, ad hanc difficultatem dici potest, quod
+                <lb ed="#D" n="112"/>cum per firmamentum intelligatur aer potens
+                a<lb ed="#D" n="113" break="no"/>quas vel vapores a terra eleuatas continere, aquae
+                <lb ed="#D" n="114"/>quae supra caelos collocantur, sunt aquae pluuiales
+                <lb ed="#D" n="115"/>vel vapores ascendentes a terra in supremam
+                par<lb ed="#D" n="116" break="no"/>tem aeris, qui ibi condensantur in nubes &amp; in
+                plu<lb ed="#D" n="117" break="no"/>uias. Haec expositio est Durandi in 2. distin. 14. q..
+                <lb ed="#D" n="118"/>&amp; Eugubini, &amp; glossae interlinearis super istum
+                lo<lb ed="#D" n="119" break="no"/>cum. Et probatur ex eo quod sic intellectus locus
+                <lb ed="#D" n="120"/>scripturae minores parit difficultates, &amp; magis
+                con<lb ed="#D" n="121" break="no"/>sonat alijs testimonijs eius. Probatur hoc: primo,
+                <lb ed="#D" n="122"/>nam sicut dicitur aquas esse supra caelos, &amp; quod
+                <lb ed="#D" n="123"/>regit aquis superiora caeli, ita dicitur: Qui operit
+                cae<lb ed="#D" n="124" break="no"/>lum nubibus, sed non operit nubibus aliud caelum,
+                <lb ed="#D" n="125"/>quam aereum, nec enim nubes ascendunt, supra
+                <lb ed="#D" n="126"/>caelum sydereum, ergo eodem modo dicendum est
+                <lb ed="#D" n="127"/>quod posuit aquas supra caelum aereum. Secundo,
+                <lb ed="#D" n="128"/>quoniam Genes. 7. dicitur, quod catharactae caeli
+                <lb ed="#D" n="129"/>apertae sunt, &amp; facta est pluuia super terram, vbi
+                <lb ed="#D" n="130"/>catharactas caeli &amp; nimbos pro eodem accipit, ita
+                <lb ed="#D" n="131"/>quod secundum sit exaggeratio prioris. Ecce ergo
+                <lb ed="#D" n="132"/>quomodo non vocatur caelum sydereum, superior
+                <lb ed="#D" n="133"/>pars aeris, nam in diluuio ab aere dimanauit
+                plu<lb ed="#D" n="134" break="no"/>uia.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e1529">
+                Confirmatur hoc, quia sic explicatur illud psal.
+                <lb ed="#D" n="135"/>17. Posuit tenebras latibulum suum, Tenebrofas
+                a<lb ed="#D" n="136" break="no"/>quas in nubibus aeris: vbi aquas superiores
+                com<lb ed="#D" n="137" break="no"/>memorat, quas ne credas esse substantias caelestes,
+                <lb ed="#D" n="138"/>ait, esse densas ac crassas nubes. Tandem hoc
+                pro<lb ed="#D" n="139" break="no"/>batur, nam alias non fieret mentio generationis
+                <lb ed="#D" n="140"/>pluuiarum ac caeterorum metheororum, nec in
+                <pb ed="#D" n="59"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>opere distinct ionis aer distingueretur a caeteris
+                par<lb ed="#D" n="2" break="no"/>tibus vniuersi. Nec enim dicendum est cum
+                qui<lb ed="#D" n="3" break="no"/>busdam Iudaeis, quos refert Abulens. cap. 22.. Num.
+                <lb ed="#D" n="4"/>quaest. 10. Haec creata fuisse vespere diei sexti ad
+                <lb ed="#D" n="5"/>Solis occasum incipiente iam Sabbato.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e1560">
+                <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Ex his sequitur, quod sicut non semper nubes
+                <lb ed="#D" n="7"/>sunt supra caelos, ita nec semper aquae ibi sunt, sed
+                <lb ed="#D" n="8"/>semper sunt suo tempore, quando tales vapores
+                e<lb ed="#D" n="9" break="no"/>leuantur &amp; condensantur ibi. Ad argumentum
+                ve<lb ed="#D" n="10" break="no"/>ro a principio positum patet ex dictis.
+              </p>
+              <p xml:id="dbzsth-b1sl4f-d1e1574">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad primum in D. Thom.
+                no<lb ed="#D" n="12" break="no"/>tandum, quod illam solutionem quam D. Thom.
+                <lb ed="#D" n="13"/>reijcit ex sententia Diui Augustini, quod scilicet,
+                <lb ed="#D" n="14"/>diuina omnipotentia supra naturam aquarum illas
+                <lb ed="#D" n="15"/>contineat supra caelos admittit D. Ambros.
+                Iuni<lb ed="#D" n="16" break="no"/>lius, &amp; Encherius, sed aliis placet cum Augustino
+                <lb ed="#D" n="17"/>docere in illis operibus non fuisse miraculum.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b1sl4f-Dd1e1596">
+          <head xml:id="dbzsth-b1sl4f-Hd1e1598">Articulus 3</head>
+          <head xml:id="dbzsth-b1sl4f-Hd1e1600" type="question-title">Utrum firmamentum dividat aquas ab aquis</head>
+          <p xml:id="dbzsth-b1sl4f-d1e1603">
+            <lb ed="#D" n="18"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="19"/>Vtrum firmamentum diuidat aquas ab aquis?
+          </p>
+          <div xml:id="dbzsth-b1sl4f-Dd1e1610">
+            <head xml:id="dbzsth-b1sl4f-Hd1e1612">Summa textus</head>
+            <p xml:id="dbzsth-b1sl4f-d1e1614">
+              <lb ed="#D" n="20"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e1619">
+              <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio. Conuenienter dicitur, quod firmamentum
+              <lb ed="#D" n="22"/>diuidat aquas ab aquis. Nam si per firmamentum.
+              <lb ed="#D" n="23"/>intelligitur caelum Sdereum, illud diuidit corpora
+              <lb ed="#D" n="24"/>diaphana superiora a diaphanis inferioribus, quae omnia
+              <lb ed="#D" n="25"/>nomine aquarum designantur: Si vero nomine firmamenti
+              <lb ed="#D" n="26"/>significatur aer nebulosas; ille distinguit superiorem aeris
+              <lb ed="#D" n="27"/>partem, in qua generantur pluuiae &amp; huiusmodi
+              impres<lb ed="#D" n="28" break="no"/>siones a parte inferiori aeris, quae aquae connectitur, &amp; sub
+              <lb ed="#D" n="29"/>nomine aquarum intelligitur.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b1sl4f-Dd1e1643">
+            <head xml:id="dbzsth-b1sl4f-Hd1e1645">Commentarium</head>
+            <p xml:id="dbzsth-b1sl4f-d1e1647">
+              <lb ed="#D" n="30"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e1652">
+              <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo. Praeter ea, quae in superioribus
+              <lb ed="#D" n="32"/>notata sunt iuxta quae videtur, quod magis sit
+              <lb ed="#D" n="33"/>amplectenda secunda explicatio vel probatio
+              con<lb ed="#D" n="34" break="no"/>clusionis D. Thom. hic posita, praeter haec (inquam)
+              <lb ed="#D" n="35"/>occurrit alius modus explicandi, quomodo
+              firma<lb ed="#D" n="36" break="no"/>mentum diuidat aquas ab aquis, si nomine
+              firma<lb ed="#D" n="37" break="no"/>menti intelligatur caelum sydereum. Nam dicitur
+              <lb ed="#D" n="38"/>diuidere non solum secundum situm aquas ab
+              a<lb ed="#D" n="39" break="no"/>quis, sed etiam secundum conditiones. Quatenus
+              <lb ed="#D" n="40"/>enim octaua sphaera mouetur motu raptus, quod
+              <lb ed="#D" n="41"/>non habent aquae inferiores, dicitur firmamentum
+              <lb ed="#D" n="42"/>diuidere ab aquis inferioribus comprehendendo sub
+              <lb ed="#D" n="43"/>firmamento caetera corpora coelestia &amp; ignem
+              at<lb ed="#D" n="44" break="no"/>que aerem quae ctiam circulariter mouentur motu
+              <lb ed="#D" n="45"/>raptus. Quatenus vero eadem octaua sphaera
+              prae<lb ed="#D" n="46" break="no"/>ter motum raptus habet motum proprium,
+              distin<lb ed="#D" n="47" break="no"/>guitur ab aquis superioribus, id est, primo mobili,
+              <lb ed="#D" n="48"/>quod solum vnico motu mouetur. Ita explicat
+              <lb ed="#D" n="49"/>Caiet. super istum locum, &amp; Burgen. in additione
+              <lb ed="#D" n="50"/>ad primum caput Genes. &amp; affert pro seD. Bonau.
+              <lb ed="#D" n="51"/>in 2. dist. 13.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b1sl4f-Dd1e1703">
+          <head xml:id="dbzsth-b1sl4f-Hd1e1705">Articulus 4</head>
+          <head xml:id="dbzsth-b1sl4f-Hd1e1707" type="question-title">Utrum sit unum caelum tantum</head>
+          <p xml:id="dbzsth-b1sl4f-d1e1710">
+            <lb ed="#D" n="52"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="53"/>Vtrum sit vnum caelum tantum?
+          </p>
+          <div xml:id="dbzsth-b1sl4f-Dd1e1717">
+            <head xml:id="dbzsth-b1sl4f-Hd1e1719">Summa textus</head>
+            <p xml:id="dbzsth-b1sl4f-d1e1721">
+              <lb ed="#D" n="54"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e1726">
+              <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Diuersitas sententiarum inter
+              Chy<lb ed="#D" n="56" break="no"/>sost. dicentem esse tantum vnum caelum, &amp; Basilium
+              <lb ed="#D" n="57"/>ponentem plures: tantum est diuersitas secundum
+              <lb ed="#D" n="58"/>Vocem. Nam Chusostomus vnum coelum nominat totum
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="59"/>corpus, quod est supra terram, &amp; aquam,
+              <lb ed="#D" n="60"/>posuit plures coelos, quia in isto corpore sunt multae distincti
+              <lb ed="#D" n="61"/>nes.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e1747">
+              <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclasio. Sumendo coelum proprie &amp;
+              nats<lb ed="#D" n="63" break="no"/>raliterpro corpore sublimi incorruptibili per naturam, &amp;
+              <lb ed="#D" n="64"/>luminoso actu vel potentia, sic tres sunt coeli, primum
+              tota<lb ed="#D" n="65" break="no"/>liter lucidum, scilicet, empyreum, secundum totaliter
+              dia<lb ed="#D" n="66" break="no"/>phanum quod Vocatur aqueum; tertium, partim
+              diapha<lb ed="#D" n="67" break="no"/>num, &amp; partim lucidum actu, quod vocatur sydereum.
+              <lb ed="#D" n="68"/>Sed hoc diuiditur in octo sphaeras, scilicet, sphaeram
+              stella<lb ed="#D" n="69" break="no"/>rum fixarum, &amp; septem sphaeras planetarum.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e1768">
+              <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Sumendo coelum participatiue pre
+              cor<lb ed="#D" n="71" break="no"/>pore habente aliquam qualitatem coeli, scilicet,
+              sublimi<lb ed="#D" n="72" break="no"/>tatem, vel luminositatem actu, vel potentia, sic secundum
+              <lb ed="#D" n="73"/>Damascenum. 2. fidei orthod. cap. 7. sunt tres coeli,
+              aereum<lb ed="#D" n="74" break="no"/>fdereum, &amp; aliud superius. Sed quia Rabanus in Genes.
+              <lb ed="#D" n="75"/>cap. I. distinguit coelum aereum in quatuor, scilicet,
+              roe<lb ed="#D" n="76" break="no"/>lum igneum, olympium, aethereum, &amp; aereum, ideo
+              secun<lb ed="#D" n="77" break="no"/>dum eum sunt septem coeli corporei.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e1790">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio. Sumendo coeluns metaphorice sic
+              <lb ed="#D" n="79"/>multa vocantur coelum, vt sancta Trinitas merces gloriae,
+              <lb ed="#D" n="80"/>&amp; triplex genus visionis, corporalis, imaginarie, &amp;
+              in<lb ed="#D" n="81" break="no"/>tellectualis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b1sl4f-Dd1e1803">
+            <head xml:id="dbzsth-b1sl4f-Hd1e1805">Commentarium</head>
+            <p xml:id="dbzsth-b1sl4f-d1e1807">
+              <lb ed="#D" n="82"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e1812">
+              <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="initial"/> Quaestio huius articuli potius ad Astrologos,
+              <lb ed="#D" n="84"/>quam ad Theologos pertinet, estque de illis,
+              <lb ed="#D" n="85"/>de quibus Augustinus lib. 2. de peccato origin.
+              con<lb ed="#D" n="86" break="no"/>tra Pelag. cap. 23. asserit posse sine nota erroris sic,
+              <lb ed="#D" n="87"/>vel aliter definiri. Nihilominus D. Tho. noluit cam
+              <lb ed="#D" n="88"/>intactam relinquere, vt varias Sanctorum Patrum
+              <lb ed="#D" n="89"/>sententias &amp; explicaret, &amp; conciliaret. Vt ergo
+              <lb ed="#D" n="90"/>quid Sancti, quidque alij de numero coelorum
+              sen<lb ed="#D" n="91" break="no"/>tiant explicemus, sciendum est, quod non solum
+              <lb ed="#D" n="92"/>Chrysost. homilia 4. Genes. sed &amp; alij Philosophi,
+              <lb ed="#D" n="93"/>quos refert Basil. homil. 1. Examer. propter
+              secun<lb ed="#D" n="94" break="no"/>dum argumentum D. Thom. mouentur ad
+              sentien<lb ed="#D" n="95" break="no"/>dum vnum tantum coelum esse. Alij vero
+              Philoso<lb ed="#D" n="96" break="no"/>phi, vt idem Basilius ibidem refert, fuerunt in
+              alte<lb ed="#D" n="97" break="no"/>ro extremo, nam infinitos coelos ponebant. Forte
+              <lb ed="#D" n="98"/>refert Epicureum, quem Diogen. Laertius libr. 10.
+              <lb ed="#D" n="99"/>de vita Philosophorum ait sensisse fuisse infinitos
+              <lb ed="#D" n="100"/>mundos, &amp; per consequens infinitos caelos. Alij
+              <lb ed="#D" n="101"/>vero tantum duos coelos admittunt. Ita docent
+              <lb ed="#D" n="102"/>Acacius Genes. 1. &amp; D. Clemens Romanus post
+              <lb ed="#D" n="103"/>Petrum Pontifex I I. &amp; II I. recognitionum. Vbi
+              <lb ed="#D" n="104"/>ait tantum esse duos caelos, vnum superius ambiens
+              <lb ed="#D" n="105"/>visibile firmamentum, quod est perpetuum, &amp;
+              <lb ed="#D" n="106"/>aeternum: alterum visibile inferius, quod in eo
+              con<lb ed="#D" n="107" break="no"/>summatio saeculi resoluetur: cui omnino videtur
+              <lb ed="#D" n="108"/>consentire Iustinus Philosophus &amp; martyr, in lib.
+              <lb ed="#D" n="109"/>quaestionum ad gentes. Alij autem vt Ambrosius 2.
+              <lb ed="#D" n="110"/>Examer. c. 4. plures admittunt coelos. Quot autem
+              <lb ed="#D" n="111"/>illi sint, non explicant. Quidam haeretici Basilidiani,
+              <lb ed="#D" n="112"/>vt refert D. Augustinus lib. de haeresibus, haeresi 4.
+              <lb ed="#D" n="113"/>ponebant ter centum sexagintaquinque coelos.
+              <lb ed="#D" n="114"/>Quidam Theologus nostri temporis Carthusianus
+              <lb ed="#D" n="115"/>in expositione Symboli ait esse certum secundum
+              <lb ed="#D" n="116"/>fidem esse tres coelos: quia Paulus dixit raptum se
+              <lb ed="#D" n="117"/>vsque ad tertium caelum. Sed fallitur non aduertens
+              <lb ed="#D" n="118"/>legitimam expositionem illius loci non esse de caelo
+              <lb ed="#D" n="119"/>corporali; sed de caelo metaphorico, scilicet, de
+              vi<lb ed="#D" n="120" break="no"/>sione intellectuali. Vide S. Thomam super illum
+              <lb ed="#D" n="121"/>locum, &amp; August. lib. 12. super Genes. cap. 29. &amp; 34.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e1900">
+              <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Astrologi quidem qui supponunt caelum esse
+              <lb ed="#D" n="123"/>incorruptibile necesse habent multiplicare caelos
+              <lb ed="#D" n="124"/>secundum numerum pla netarum septem, &amp; octauum
+              <lb ed="#D" n="125"/>stellarum. Cum enim astra moueantur, si per se
+              mo<lb ed="#D" n="126" break="no"/>lucrentur, rumperent caelum, nisi mouerentur ad
+              <pb ed="#D" n="60"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>motum caeli. Rursus cum sint differentes
+              mo<lb ed="#D" n="2" break="no"/>tus planetarum inter se distincti, ctiem a
+              mo<lb ed="#D" n="3" break="no"/>tu stellarum fixarum, oportet octo orbes
+              distin<lb ed="#D" n="4" break="no"/>guere. Sed quia quidam A strologi obseruarunt
+              mo<lb ed="#D" n="5" break="no"/>tum octauae sphera ab Occidente in Orientem, &amp;
+              <lb ed="#D" n="6"/>alium motum trepidationis, per quem poli
+              mouen<lb ed="#D" n="7" break="no"/>tur, statuerunt alios duos caelos supra cae lum
+              stella<lb ed="#D" n="8" break="no"/>tum. Supra quos si empyreum ponas, erunt omnes
+              <lb ed="#D" n="9"/>vndecim: non numeratis ecentricis &amp; deferentibus
+              <lb ed="#D" n="10"/>eos, &amp; epiciclis, sic enim multo plures sunt. At
+              ve<lb ed="#D" n="11" break="no"/>ro qui opinantur caelum esse diuisibile, non
+              multi<lb ed="#D" n="12" break="no"/>plicant caelos propter varios motus stellarum &amp;
+              <lb ed="#D" n="13"/>astrorum. Sed aiunt astra moueri taliter per caelum,
+              <lb ed="#D" n="14"/>quod non mouetur, licet diuidatur, vt aer per
+              mo<lb ed="#D" n="15" break="no"/>tum auium.
+            </p>
+            <p xml:id="dbzsth-b1sl4f-d1e1951">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Alia quaestio potest ventilari circa hunc
+              arti<lb ed="#D" n="17" break="no"/>culum. An omnes caeli proprie dicti distinguantur
+              <lb ed="#D" n="18"/>specie. Athanasius quidem q. 5. ad Antiochum putat
+              <lb ed="#D" n="19"/>omnes esse eiusdem speciei, sicut omnes homines
+              <lb ed="#D" n="20"/>sunt eiusdem naturae. Sed Sonzin. 12. Metaphy.
+              <lb ed="#D" n="21"/>quaest. 10. sequutus Capreolum in 2. defendit bene
+              <lb ed="#D" n="22"/>opinionem D. Thom. quod sunt distinctae speciei,
+              <lb ed="#D" n="23"/>quae opinio sequitur clare ex his, quae diximus
+              su<lb ed="#D" n="24" break="no"/>pra, materias caelorum omnium esse diuersas, ideo
+              <lb ed="#D" n="25"/>supersedendum duxi ab hac disputatione.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

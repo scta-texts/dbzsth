@@ -1,0 +1,1134 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 103</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 103</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="497"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2rt4e"><!-- p1q103 -->
+        <head xml:id="dbzsth-b2rt4e-Hd1e101">Quaestio 103</head>
+        <head xml:id="dbzsth-b2rt4e-Hd1e103" type="question-title">De gubernatione rerum in communi</head>
+        <p xml:id="dbzsth-b2rt4e-d1e106">
+          <pb ed="#D" n="497"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>QVAESTIO CIII.
+          <lb ed="#D" n="2"/>DE GVBERNATIONE
+          <lb ed="#D" n="3"/>TERVM IN COMMVNI.
+        </p>
+        <p xml:id="dbzsth-b2rt4e-d1e119">
+          <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> JOSTQVAM praemissum est de creatione rerum, &amp; distinctione earum,
+          <lb ed="#D" n="5"/>restat nunc tertio considerandum de rerum gubernatione. Et primo in
+          <lb ed="#D" n="6"/>Ve communi. Secundo in speciali de effectibus gubernationis,
+        </p>
+        <div xml:id="dbzsth-b2rt4e-Dd1e129">
+          <head xml:id="dbzsth-b2rt4e-Hd1e131">Articulus 1</head>
+          <head xml:id="dbzsth-b2rt4e-Hd1e133" type="question-title">Utrum mundus gubernetur ab aliquo</head>
+          <p xml:id="dbzsth-b2rt4e-d1e136">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="7"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="8"/>Vtrum mundus gubernetur ab aliquo?
+          </p>
+          <div xml:id="dbzsth-b2rt4e-Dd1e145">
+            <head xml:id="dbzsth-b2rt4e-Hd1e147">Summa textus</head>
+            <p xml:id="dbzsth-b2rt4e-d1e149">
+              <lb ed="#D" n="9"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e154">
+              <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="initial"/> Anima conclusio. Ad diuinam
+              prouiden<lb ed="#D" n="11" break="no"/>tiam pertinet, vt sicut produxit res in esse,
+              <lb ed="#D" n="12"/>ita etiam eas ad finem perducat, quod est
+              <lb ed="#D" n="13"/>gubernare.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e166">
+              <lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="indent"/> Secunda in solutione ad primum.
+              Cer<lb ed="#D" n="15" break="no"/>tus cursus naturalium rerum cognitione
+              ca<lb ed="#D" n="16" break="no"/>rentium, manifeste declarat mundum gubernari ratione
+              <lb ed="#D" n="17"/>aliqua.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e178">
+              <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Te tia conclufio ad tertium. Necessiraz naturalis
+              crea<lb ed="#D" n="19" break="no"/>turarum demonstrat diuinae prouidenttae gubernationem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2rt4e-Dd1e187">
+            <head xml:id="dbzsth-b2rt4e-Hd1e189">Commentarium</head>
+            <p xml:id="dbzsth-b2rt4e-d1e191">
+              <lb ed="#D" n="20"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e196">
+              <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="initial"/> De hac materia disputant Scholastici in 1. Sent.!
+              <lb ed="#D" n="22"/>d. 39. vbi Magister de diuina prouidentia
+              <lb ed="#D" n="23"/>mentionem facit. De qua D. Tho. supra egit in q.
+              <lb ed="#D" n="24"/>22. Hic autem specialem de gubernatione
+              quaestio<lb ed="#D" n="25" break="no"/>nem instituit. Videtur autem operaepretium
+              aduer<lb ed="#D" n="26" break="no"/>tere egregium ordinem quem seruat D Tho
+            </p>
+            <div xml:id="dbzsth-b2rt4e-Dd1e213">
+              <head xml:id="dbzsth-b2rt4e-Hd1e215">Dubium 1</head>
+              <head xml:id="dbzsth-b2rt4e-Hd1e217" type="question-title">Quare D. Thomas in hunc locum postremum reiecerit de rerum gubernatione tractatum</head>
+              <p xml:id="dbzsth-b2rt4e-d1e220">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur itaque primo, quare D. Th. in hunc
+                <lb ed="#D" n="28"/>locum postremum reiecerit de rerum
+                guber<lb ed="#D" n="29" break="no"/>natione tractatum? Et ratio dubitandi est quoniam
+                <lb ed="#D" n="30"/>eiusmodi consideratio pertinere videtur ad
+                mate<lb ed="#D" n="31" break="no"/>riam de diuina prouidentia. Siquidem gubernatio
+                <lb ed="#D" n="32"/>effectus diuinae prouidentiae est.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e237">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Pro intelligentia huius dubitationis notandum
+                <lb ed="#D" n="34"/>est primo ex Dur. in 1. sen. d. 29. q;. &amp; ex D. Tho.
+                <lb ed="#D" n="35"/>ibidem q 2. art. 1 &amp; de veri. q. 5 art. 1. ad 9. quod
+                <lb ed="#D" n="36"/>sex actus secundum nostrum modum intelligendi
+                <lb ed="#D" n="37"/>solent in Deo distingui secundum respectum ad
+                <lb ed="#D" n="38"/>creaturas, videt cet, ars vel scientia practica,
+                dispo<lb ed="#D" n="39" break="no"/>sitio, prouidentia, creatio, distinctio, &amp; gubernatio.
+                <lb ed="#D" n="40"/>Quod si quis alios actus recenseat, s
+                praedestinatio<lb ed="#D" n="41" break="no"/>nem, &amp; conseruationem; aduertat quod
+                praedesti<lb ed="#D" n="42" break="no"/>natio ad prouidentiam reducitur sicut minus
+                com<lb ed="#D" n="43" break="no"/>mune ad magis commune. Conseruatio vero ad
+                <lb ed="#D" n="44"/>creationem reducitur, quoniam Deus cadem actio.
+                <lb ed="#D" n="45"/>ne, qua res produxit ex nihilo, conseruat ne in
+                nihi<lb ed="#D" n="46" break="no"/>Ium reducantur. Nec creatio differt a conseruatione
+                <lb ed="#D" n="47"/>rerum, nisi in eo quod dicit nouitatem essendi. Ex
+                <lb ed="#D" n="48"/>praedictis ergo sex actibus tres priores ab aeterno
+                <lb ed="#D" n="49"/>Deo competere intelligimus, tres vero posteriores
+                <lb ed="#D" n="50"/>ex tempore verificantur de Deo. Sunt n. veluti
+                exequu<lb ed="#D" n="51" break="no"/>tiones illorum trium, quos priori loco designauimus.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e282">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod in rebus creatis duplex
+                <lb ed="#D" n="53"/>ordo inuenitur. Alter quidem ad principium a quo
+                <lb ed="#D" n="54"/>processerunt, alter vero ad, finem ad quem
+                desti<lb ed="#D" n="55" break="no"/>natae sunte Ad priorem ordinem duo pertinere
+                in<lb ed="#D" n="56" break="no"/>telligimus. Primum est vt vnaquaeque res consti
+                <cb ed="#D" n="c"/>
+                <lb ed="#D" n="57"/>Ituatut in suo esse specifico &amp; substantiali.
+                Secun<lb ed="#D" n="58" break="no"/>dum est quod vnaquaeque res collocetur in suo
+                gra<lb ed="#D" n="59" break="no"/>da &amp; situ secundum debitam proportionem
+                par<lb ed="#D" n="60" break="no"/>tium, tam inter se quam respectu totius vniuersi.
+                <lb ed="#D" n="61"/>Ad posteriorem vero ordinem attinet, quod res
+                <lb ed="#D" n="62"/>per media necessaria efficaciter dirigantur ad finis
+                <lb ed="#D" n="63"/>consequutionem, &amp; illa repellat quae huiusmodi
+                <lb ed="#D" n="64"/>assequutionis impeditina sunt. Vide D. Thom. q.
+                <lb ed="#D" n="65"/>5. de verit. artic. 1. ad 9.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e319">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Ex dictis sequitur, quod ars &amp; dispositio diuina
+                <lb ed="#D" n="67"/>respiciunt creaturas secundum priorem ordinem.
+                <lb ed="#D" n="68"/>Prouidentia vero refertur ad easdem creaturas,
+                <lb ed="#D" n="69"/>iuxta posteriorem ordinem. Ratio huius
+                differen<lb ed="#D" n="70" break="no"/>tiae est, quia prouidentia diuina est aeterna ratio
+                or<lb ed="#D" n="71" break="no"/>dinis mediorum ad finem. At vero ars importat
+                co<lb ed="#D" n="72" break="no"/>gnitionem practicam de re in tempore
+                artificiose<lb ed="#D" n="73" break="no"/>producenda, dispositio autem significat rationem
+                <lb ed="#D" n="74"/>ordinis rerum inter sese &amp; in toto vniuerso
+                secun<lb ed="#D" n="75" break="no"/>dum diuersos suae dignitatis gradus, v. g. quod terra
+                <lb ed="#D" n="76"/>sit infima &amp; super illam sit aqua &amp; super aquam aer
+                <lb ed="#D" n="77"/>&amp;c. Praedictis tribus diuinis attributis quae
+                intelli<lb ed="#D" n="78" break="no"/>mus ab aeterno Deo competere correspondent alia
+                <lb ed="#D" n="79"/>tria quasi illorum exequutiones temporales. Arti
+                <lb ed="#D" n="80"/>quidem respondet creatio, quae est productio rei ex
+                <lb ed="#D" n="81"/>nihilo in esse substantiali. Dispositioni vero
+                respon<lb ed="#D" n="82" break="no"/>det rerum distinctio, quae est actualis collocatio
+                <lb ed="#D" n="83"/>creaturarum in diuersis gradibus &amp; sitibus
+                vniuer<lb ed="#D" n="84" break="no"/>si. Gubernatio denique respondet prourdentiae,
+                <lb ed="#D" n="85"/>quia gubernare nihil est aliud quam res per debita
+                <lb ed="#D" n="86"/>media in proprios fines perducere, &amp; hoc est
+                exe<lb ed="#D" n="87" break="no"/>cutio diuinae prouidentiae.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e370">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="initial"/> Respondetur ergo ex dictis, quod D. Th.
+                scien<lb ed="#D" n="89" break="no"/>tifico &amp; optimo ordine processit, nam primo
+                <lb ed="#D" n="90"/>dixit de arte diuina, quae est scientia Dei practica
+                <lb ed="#D" n="91"/>respiciens ideas rerum supra in q 14. &amp; 15. Deinde in
+                <lb ed="#D" n="92"/>q. 22 egit de diuina prouidentia, in cuius primo
+                <lb ed="#D" n="93"/>art. mentionem nullam de dispositione fecit. Neque
+                <lb ed="#D" n="94"/>In. oportebat specialem de dispositione tractatum
+                <lb ed="#D" n="95"/>sedere, quoniam de dispositione non est specialis
+                <lb ed="#D" n="96"/>difficultas praeter illas quae circa scientiam, &amp;
+                pro<lb ed="#D" n="97" break="no"/>quidentiam Dei, &amp; rerum distinctionem emergunt.
+                <lb ed="#D" n="98"/>Deinceps vero aggreditur disputatione de alijs
+                tri<lb ed="#D" n="99" break="no"/>bus temporalibus attributis, quae tribus aeternis
+                cor<lb ed="#D" n="100" break="no"/>respondere diximus. Etenim de creatione coepit
+                dis<lb ed="#D" n="101" break="no"/>serere a q. aa. vsque ad 49. in communi: sed in speciali
+                <lb ed="#D" n="102"/>a q. ro. de creatione angelorum, &amp; a q. 6r. de
+                crea<lb ed="#D" n="103" break="no"/>tione corporalis creaturae, &amp; distinctione rerum
+                <lb ed="#D" n="104"/>creaturarum &amp; conditionibus ipsarum vsque ad q.
+                <lb ed="#D" n="105"/>1162 Iam vero ab hac q 103 vsque in finem huius
+                <lb ed="#D" n="106"/>primae partis de serum gubernatione tractatum
+                in<lb ed="#D" n="107" break="no"/>stituit, &amp; perficit. Haec quae diximus satis aperta, &amp;
+                <lb ed="#D" n="108"/>rationi consona videntur, sed nihil est tam bene
+                di<lb ed="#D" n="109" break="no"/>ctum, quin male narrando possit deprauari. Quare
+                <lb ed="#D" n="110"/>necesse est vt obiectionibus quae in oppositum
+                <lb ed="#D" n="111"/>obijci possunt satisfaciamus.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e426">
+                <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo contra factam distinctionem
+                <pb ed="#D" n="498"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>attributorum diuini intellectus. Et probo
+                disposi<lb ed="#D" n="2" break="no"/>tionem non distingui a prouidentia, &amp; rerum
+                distin<lb ed="#D" n="3" break="no"/>ctionem non differre a gubernatione: Dispositio
+                <lb ed="#D" n="4"/>est ratio ordinis rerum ad finem, sed haec cadem
+                <lb ed="#D" n="5"/>est diffinitio diuinae prouidentiae, ergo sunt idem.
+                <lb ed="#D" n="6"/>Maior probatur ex D. Tho. super. q. 22. art. 5. Vbi
+                <lb ed="#D" n="7"/>ait, quod dispositio potest dici tam ratio ordinis
+                re<lb ed="#D" n="8" break="no"/>rum ad finem quam ratio ordinis partium in toto.
+                <lb ed="#D" n="9"/>Deinde probatur ratione. Debitus ordo quem
+                ha<lb ed="#D" n="10" break="no"/>bebant partes in toto attenditur per
+                commensura<lb ed="#D" n="11" break="no"/>tionem ad finem partium &amp; totius: isla n. est
+                con<lb ed="#D" n="12" break="no"/>grua dispositio partium in toto, quae bene
+                propor<lb ed="#D" n="13" break="no"/>tionatur &amp; commensuratur intento fini, ergo
+                dis<lb ed="#D" n="14" break="no"/>positio diuina quae respicit ordinem partium in
+                to<lb ed="#D" n="15" break="no"/>to, attendit etiam per se ordinem ad finem: Simile
+                <lb ed="#D" n="16"/>argumentum potest fieri ad probandum quod
+                di<lb ed="#D" n="17" break="no"/>stinctio rerum non distinguatur a gubernatione,
+                et<lb ed="#D" n="18" break="no"/>enim distinctio rerum nihil aliud, est quam
+                colloca<lb ed="#D" n="19" break="no"/>tio illarum in eo situ &amp; loco, prout expedit ad bonum
+                <lb ed="#D" n="20"/>vniuersi. Quidam ex modernis Theologis
+                praedi<lb ed="#D" n="21" break="no"/>cto argumento conuicti opinantur diuinam
+                dispo<lb ed="#D" n="22" break="no"/>sitionem non esse distinctum attributum a
+                proui<lb ed="#D" n="23" break="no"/>dentia, sed aiunt dispositionem esse inchoationem
+                <lb ed="#D" n="24"/>prouidentiae. Haec sententia contrariatur D. Tho.
+                <lb ed="#D" n="25"/>vbi super. &amp; Durand. &amp; alijs. Et profecto rerum
+                di<lb ed="#D" n="26" break="no"/>stinctio manifestum est, quod ratione distinguitur
+                <lb ed="#D" n="27"/>a gubernatione, sicut D. Thom. docet in
+                introdu<lb ed="#D" n="28" break="no"/>ctione huius quaestionis, Et probatur. Quoniam
+                a<lb ed="#D" n="29" break="no"/>liter concipimus res constitutas in proprio situ &amp;
+                <lb ed="#D" n="30"/>loco, &amp; aliter quatenus operaneur; &amp; mouentur ad
+                <lb ed="#D" n="31"/>finem. Priore quidem modo dicuntur distingui a
+                <lb ed="#D" n="32"/>Deo Quae distinctio est effectus dispositionis,
+                aeter<lb ed="#D" n="33" break="no"/>nae. Secundo vero modo dicuntur gubernari a
+                <lb ed="#D" n="34"/>Deo, quae gubernatio est effectus prouidentiae Ac
+                <lb ed="#D" n="35"/>proinde etiam prouidentia &amp; dispositio ratione
+                di<lb ed="#D" n="36" break="no"/>stinguuntur. Ferr. in lib. 3. cont. gent. cap. 64.
+                sol<lb ed="#D" n="37" break="no"/>uit praedictum argumentum distinguens
+                rerumoor<lb ed="#D" n="38" break="no"/>dinem ad finem. Potest enim talis ordo dupliciter
+                <lb ed="#D" n="39"/>considerari vno modos ex parte rei ordinatae
+                qua<lb ed="#D" n="40" break="no"/>tenus illa talem habet dispositionem, vt per ea
+                pro<lb ed="#D" n="41" break="no"/>portionetur &amp; commensuretur fini. Altero modo
+                <lb ed="#D" n="42"/>potest considerari ex parte applicationis rei ad
+                as<lb ed="#D" n="43" break="no"/>sequutionem finis: Sunt exempla huius
+                distinctio<lb ed="#D" n="44" break="no"/>nis. Talia medicamenta praeparantur a
+                pharma<lb ed="#D" n="45" break="no"/>copola vt sint apta ad comparandam salutem, &amp;
+                <lb ed="#D" n="46"/>sic habetur exemplum prioris. Cum autem
+                medi<lb ed="#D" n="47" break="no"/>cus vtitur illis medicamentis applicans infirmo,
+                <lb ed="#D" n="48"/>est exemplum secundi. Dicit enim Ferr. quod ad
+                <lb ed="#D" n="49"/>dispositionem quidem pertinet ordo ille prior ad
+                <lb ed="#D" n="50"/>finem ex parte rei ordinatae: ad prouidentiam vero
+                <lb ed="#D" n="51"/>pertinet posterior ille ordo ad finem ex parte
+                ap<lb ed="#D" n="52" break="no"/>plicationis rei ad consequutionem finis. Atque
+                <lb ed="#D" n="53"/>ita explicatur D. Tho. Cum enim super. quaest. 22.
+                di<lb ed="#D" n="54" break="no"/>cit, dispositionem esse rationem ordinis rerum ad
+                <lb ed="#D" n="55"/>finem, intelligendus est de ordine ex parte rei
+                or<lb ed="#D" n="56" break="no"/>dinatae.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e557">
+                Caeterum D. Tho. in illa quaest. 5. de
+                ve<lb ed="#D" n="57" break="no"/>rit. ad nonum ait, prouidentiam esse quodammodo
+                <lb ed="#D" n="58"/>causam dispositionis, propterea quod prouidentia
+                <lb ed="#D" n="59"/>per se respicit finem tanquam regulam cui
+                com<lb ed="#D" n="60" break="no"/>mensuratur ordo partium in toto, qui ordo
+                perti<lb ed="#D" n="61" break="no"/>net ad dispositionem. Et ideo D. Thom. solet
+                fre<lb ed="#D" n="62" break="no"/>quenter actus proprios dispositionis attribuere
+                <lb ed="#D" n="63"/>prouidentiae. Quae doctrina verissima est, &amp; iuxta
+                <lb ed="#D" n="64"/>illam philosophari, debemus de prouidentia &amp;
+                dis<lb ed="#D" n="65" break="no"/>positione, sicut de arte architectonice respectu
+                infe<lb ed="#D" n="66" break="no"/>rioris. v. g de arte equestri respectu artis
+                frenifa<lb ed="#D" n="67" break="no"/>ctiuae. Ars enim superior respicit finem, inferior vero
+                <lb ed="#D" n="68"/>proportionem materiae facit ad finem. Atque ita
+                a<lb ed="#D" n="69" break="no"/>ctio inferioris artis regulatur ab actione superioris.
+                <lb ed="#D" n="70"/>Ad hunc modum proportionabiliter dicendum est
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>de prouidentia &amp; dispositione diuina, sublatis
+                ta<lb ed="#D" n="72" break="no"/>men imperfectionibus, quae inueniuntur in
+                huma<lb ed="#D" n="73" break="no"/>nis actibus. Non enim in diuinis attributis est causa
+                <lb ed="#D" n="74"/>&amp; effectus, sed solum nostro modo intelligendi
+                v<lb ed="#D" n="75" break="no"/>num attributum est ratio alterius, sicut
+                immutabi<lb ed="#D" n="76" break="no"/>litas ratio aeternitatis. Sic igitur prouidentia est
+                ra<lb ed="#D" n="77" break="no"/>tio dispositionis eo modo quo explicuimus, scilicet,
+                <lb ed="#D" n="78"/>quatenus prouidentia immediatius respicit fmnem
+                <lb ed="#D" n="79"/>quam dispositio. Et per hanc doctrinam patet
+                solu<lb ed="#D" n="80" break="no"/>tio ad argumentum factum. Obseruandum est
+                ta<lb ed="#D" n="81" break="no"/>men non esse inconueniens, quod in eodem opere
+                <lb ed="#D" n="82"/>Dei inueniatur simul effectus prouidentiae &amp;
+                dis<lb ed="#D" n="83" break="no"/>positionis &amp; diuinae artis, diuersis tamen
+                rationi<lb ed="#D" n="84" break="no"/>bus consideratis secundum nostrum modum
+                intel<lb ed="#D" n="85" break="no"/>ligendi Quemadmodum in opere creationis
+                pos<lb ed="#D" n="86" break="no"/>sumus considerare effectum diuinae artis, quatenus
+                <lb ed="#D" n="87"/>res assimilantur menti diuini artificis, possumus!
+                <lb ed="#D" n="88"/>etiam considerare rerum distinctionem, qui est
+                ef<lb ed="#D" n="89" break="no"/>fectus dispositionis. Vbi etiam attendi potest opus
+                <lb ed="#D" n="90"/>prouidentiae, hoc est, directio rerum in finem.
+                Pro<lb ed="#D" n="91" break="no"/>uenit enim ex diuina prouidentia quod tot res &amp;
+                <lb ed="#D" n="92"/>tales producantur prout conuenit ad finem ad quem
+                <lb ed="#D" n="93"/>diriguntur.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e642">Haec doctrina plane colligitur ex D.
+                <lb ed="#D" n="94"/>Thom. in haec artic. ada. &amp; 5. Vbi loquens de
+                crea<lb ed="#D" n="95" break="no"/>turis necessarijs quae natura sua determinatae sunt,
+                <lb ed="#D" n="96"/>inquit, quod harum rerum directio ex eo pertinet
+                <lb ed="#D" n="97"/>ad prouidentiam &amp; gubernationem: quia naturalis
+                <lb ed="#D" n="98"/>illarum inclinatio in proprios fines est quaedam
+                im<lb ed="#D" n="99" break="no"/>pressio Dei gubernantis &amp; dirigentis res in finem.
+                <lb ed="#D" n="100"/>Si igitur impressio huius naturalis inclinationis
+                se<lb ed="#D" n="101" break="no"/>candum Diu. Thom. pertinet ad prouidentiam,
+                st<lb ed="#D" n="102" break="no"/>quidem est impressio Dei gubernantis, &amp; rursus
+                <lb ed="#D" n="103"/>pertinet etiam ad creationem, (quia creatio non
+                so<lb ed="#D" n="104" break="no"/>lum attingit esse rerum ex nihilo, sed etiam simul
+                <lb ed="#D" n="105"/>omnes proprietates, &amp; inclinationes consequentes
+                <lb ed="#D" n="106"/>substantiam rerum) optime colligitur quod
+                pro<lb ed="#D" n="107" break="no"/>uidentia interuenit in opere creationis. Et
+                confir<lb ed="#D" n="108" break="no"/>matur. Quoniam alias vix poterimus explicare
+                <lb ed="#D" n="109"/>quomodo rerum necessariarum directio in suos
+                fi<lb ed="#D" n="110" break="no"/>nes, &amp; illorum assequutio ad prouidentiam Dei
+                per<lb ed="#D" n="111" break="no"/>tinet, cum huiusmodi res nulli contingentiae
+                subijcian<lb ed="#D" n="112" break="no"/>tur, nam quamuis D. Tho.. Cent. vbi supra, arbitratus
+                <lb ed="#D" n="113"/>fuerit quod prouidentia diuina non versabatut nisi
+                <lb ed="#D" n="114"/>circa res illas, quae alicui contingentiae sunt
+                obno<lb ed="#D" n="115" break="no"/>xiae, &amp; idcirco aliter processerit quam in hoc
+                articu<lb ed="#D" n="116" break="no"/>lo, tame multo doctius &amp; verius in hoc articulo &amp;
+                <lb ed="#D" n="117"/>supra q22. asserit, quod prouidentia &amp;
+                guberna<lb ed="#D" n="118" break="no"/>tio versantur circa res omnes, etiamsi naturali
+                in<lb ed="#D" n="119" break="no"/>clinatione absque vlla contingentia in proprios fi.
+                <lb ed="#D" n="120"/>nes dirigantur, illosque assequantur.. Hinc est quod
+                <lb ed="#D" n="121"/>cum inter antiquos Philosophos duae sententiae
+                sa<lb ed="#D" n="122" break="no"/>tis contrariae versarentur. Altera, quod omnia ex
+                <lb ed="#D" n="123"/>necessitate prouenirent, altera quod omnia a casu
+                <lb ed="#D" n="124"/>&amp; fortuito contingebant: D. Thom. posteriorem
+                <lb ed="#D" n="125"/>solum sententiam retulit &amp; reiecit, quoniam casus
+                <lb ed="#D" n="126"/>&amp; fortuna, rerum omnium excluderet prouidentiam.
+                <lb ed="#D" n="127"/>At vero necessitas naturalis in effectibus &amp; motibus
+                <lb ed="#D" n="128"/>rerum vniuersi diuinam prouidentiam non excludit,
+                <lb ed="#D" n="129"/>quoniam Deus libere omnia creauit atque gubernat.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b2rt4e-Dd1e724">
+              <head xml:id="dbzsth-b2rt4e-Hd1e726">Dubium 2</head>
+              <head xml:id="dbzsth-b2rt4e-Hd1e728" type="question-title">An verum sit quod in rebus naturalibus fit semper vel ut in plurimum id quod melius est</head>
+              <p xml:id="dbzsth-b2rt4e-d1e731">
+                <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo circa primam rationem
+                <lb ed="#D" n="131"/>conclusionis articuli, vbi D. Tho.
+                praesuppo<lb ed="#D" n="132" break="no"/>nit tanquam certissimum, quod in rebus
+                naturali<lb ed="#D" n="133" break="no"/>bus fit semper, vel vt in plurimum id quod melius
+                <lb ed="#D" n="134"/>est. Dubitatur inquam de veritate huius assumpti.
+                <lb ed="#D" n="135"/>Et ratio dubitandi est vnica. Arguitur sic. Naturale
+                <lb ed="#D" n="136"/>est homini viuere secundum rationem &amp; virtutem
+                <lb ed="#D" n="137"/>sed viuere secundum rationem &amp; virtutem non
+                in<lb ed="#D" n="138" break="no"/>uenitur in pluribus sed in paucissimis hominibus,
+                <lb ed="#D" n="139"/>ergo illa maxima in optima creatura rerum
+                natu<lb ed="#D" n="140" break="no"/>ralium deficit.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e758">
+                <pb ed="#D" n="499"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Hoc argumentum insignem tangit
+                difficulta<lb ed="#D" n="2" break="no"/>tem, vtrum homo conditus in puris naturalibus
+                <lb ed="#D" n="3"/>operaretur secundum rationem vt in plurimum, &amp;
+                <lb ed="#D" n="4"/>in pluribus indiuiduis. Etenim modo de facto
+                vi<lb ed="#D" n="5" break="no"/>detur facilis solutio, si dicamus quod propter
+                infir<lb ed="#D" n="6" break="no"/>mitatem naturae quae ex originali peccato prouenit
+                <lb ed="#D" n="7"/>deficiunt homines vt in plurimum in
+                operationi<lb ed="#D" n="8" break="no"/>bus suis a rectitudine rationis. Veruntamen
+                diffi<lb ed="#D" n="9" break="no"/>cultas illa de homine in puris naturalibus creato
+                <lb ed="#D" n="10"/>examinabitur a nobis in prima relectione de
+                gra<lb ed="#D" n="11" break="no"/>tia.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e790">
+                Caeterum quod ad praesens attinet facile
+                possu<lb ed="#D" n="12" break="no"/>mus respondere, quod illa propositio quam prae.
+                <lb ed="#D" n="13"/>supponit D. Thom. intelligenda est cum quadam
+                <lb ed="#D" n="14"/>restrictione, scilicet, de rebus naturalibus prout
+                <lb ed="#D" n="15"/>distinguuntur ab habentibus liberum arbitrium.
+                <lb ed="#D" n="16"/>Quapropter D. Thom. intelligens priorem
+                ratio<lb ed="#D" n="17" break="no"/>nem hon esse vniuersalem, adiecit secundam, quam
+                <lb ed="#D" n="18"/>etiam repetit art. 5. Obseruandum tamen est, quod
+                <lb ed="#D" n="19"/>in hoc ipso quod homines peccant &amp; deficiunt a
+                <lb ed="#D" n="20"/>recta ratione, colligitur Deum hominum esse
+                gu<lb ed="#D" n="21" break="no"/>bernatorem per modum quendam practicum,
+                <lb ed="#D" n="22"/>quemadmodum ille qui leges fert in republica
+                di<lb ed="#D" n="23" break="no"/>citur illam gubernare etiamsi homines contra
+                le<lb ed="#D" n="24" break="no"/>ges faciant, ergo eo ipso quod homines contra
+                le<lb ed="#D" n="25" break="no"/>ges Dei peccant ostenditur Deus humanarum
+                re<lb ed="#D" n="26" break="no"/>rum gubernator. Quod si adhuc instet, quare ipse
+                <lb ed="#D" n="27"/>Deus permittat homines vt in plurimum ab vltimo
+                <lb ed="#D" n="28"/>fine aberrare? Ad hoc multiplex ratio solet
+                assigna<lb ed="#D" n="29" break="no"/>ri. Prima quidem ex parte liberi arbitrij, praesertim
+                <lb ed="#D" n="30"/>infirmi. Deinde quoniam omnis nostra cognitio
+                <lb ed="#D" n="31"/>ortum habet a sensu, quem statim appetitus
+                sensi<lb ed="#D" n="32" break="no"/>tiuus sequitur, cum autem aduenit ad vsum
+                ratio<lb ed="#D" n="33" break="no"/>nis, durum est assueta relinquere.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e841">
+                Item perpetua
+                <lb ed="#D" n="34"/>pugna carnis &amp; spiritus in causa est vt varius sit
+                e<lb ed="#D" n="35" break="no"/>uentus belli. Atque ita contingit homines
+                saepenu<lb ed="#D" n="36" break="no"/>mero deficere a recta ratione. Sed profecto omnes
+                <lb ed="#D" n="37"/>istae rationes infirmae sunt. Optima ergo ratio ea est
+                <lb ed="#D" n="38"/>quam docet Regius Propheta Psal. 11. vbi cum
+                di<lb ed="#D" n="39" break="no"/>xisset, Saluum me fac Deus quoniam defecit
+                san<lb ed="#D" n="40" break="no"/>ctus, narrassetque hominum vitia; adiecit, In
+                cir<lb ed="#D" n="41" break="no"/>cuitu impij ambulant, secundum altitudinem tuam
+                <lb ed="#D" n="42"/>multiplicasti filios hominum. Ac si diceret, Plurimi
+                <lb ed="#D" n="43"/>sunt impij, quibus vndique &amp; cireundamur &amp;
+                im<lb ed="#D" n="44" break="no"/>petimur. Sed tu secundum profunditatem consilij
+                <lb ed="#D" n="45"/>tui multiplicasti filios hominum, etiamsi
+                praescie<lb ed="#D" n="46" break="no"/>bas tales esse futuros. De qua re latius dictum est
+                <lb ed="#D" n="47"/>supra q. 53.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2rt4e-Dd1e878">
+          <head xml:id="dbzsth-b2rt4e-Hd1e880">Articulus 2</head>
+          <head xml:id="dbzsth-b2rt4e-Hd1e882" type="question-title">Utrum finis gubernationis mundi sit aliquid extra mundum</head>
+          <p xml:id="dbzsth-b2rt4e-d1e885">
+            <lb ed="#D" n="48"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="49"/>Vtrum finis gubernationis mundi sit aliquid
+            <lb ed="#D" n="50"/>extra mundum?
+          </p>
+          <div xml:id="dbzsth-b2rt4e-Dd1e894">
+            <head xml:id="dbzsth-b2rt4e-Hd1e896">Summa textus</head>
+            <p xml:id="dbzsth-b2rt4e-d1e898">
+              <lb ed="#D" n="51"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e903">
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est affirmatiua, videlicet. Bonum
+              <lb ed="#D" n="53"/>quod est finis totius vniuersi, oportet quod sit
+              extrin<lb ed="#D" n="54" break="no"/>secum a toto vniuerso. Ratio est. Quia principium
+              <lb ed="#D" n="55"/>vniuersi est extra vniuersum, ergo finis vniuersi debet esse
+              <lb ed="#D" n="56"/>extra vniuersum. Consequentia probatur. Quia finis
+              corre<lb ed="#D" n="57" break="no"/>spondet principio.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e920">
+              <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Secunda ad tertium. Ordo ipsius vniuersi, finis quidem
+              <lb ed="#D" n="59"/>est vniuersi in ipso existens: sed hoc bonum non est vltimas
+              <lb ed="#D" n="60"/>finis, ordinatur enim ad bonum extrinsecum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2rt4e-Dd1e931">
+            <head xml:id="dbzsth-b2rt4e-Hd1e933">Commentarium</head>
+            <p xml:id="dbzsth-b2rt4e-d1e935">
+              <lb ed="#D" n="61"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2rt4e-Dd1e940">
+              <head xml:id="dbzsth-b2rt4e-Hd1e942">Dubium 1</head>
+              <head xml:id="dbzsth-b2rt4e-Hd1e944" type="question-title">An prima conclusio sit vera</head>
+              <p xml:id="dbzsth-b2rt4e-d1e947">
+                <lb ed="#D" n="62"/>Dubitatur, An sit vera conclusio prima?
+                Ar<lb ed="#D" n="63" break="no"/>guitur primo pro parte negatiua. Illa
+                con<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>clusio non potest verificari de fine immediato,
+                ne<lb ed="#D" n="65" break="no"/>que de fine mediato &amp; vltimo, ergo non est vera.
+                <lb ed="#D" n="66"/>Probatur antecedens. Quia finis immediatus
+                vni<lb ed="#D" n="67" break="no"/>uersi est bonum in ipso existens, vt docet D. Tho.
+                <lb ed="#D" n="68"/>in solutione ad tertium. Rursus si intelligatur de
+                <lb ed="#D" n="69"/>fine mediato &amp; vltimo rerum omnium, sequitur
+                <lb ed="#D" n="70"/>pari ratione, quod finis cuiuslibet rei particularis,
+                <lb ed="#D" n="71"/>esset bonum diuinum separatum, siquidem vltimus
+                <lb ed="#D" n="72"/>finis cuiuslibet rei est ipse Deus. At vero Diuus
+                <lb ed="#D" n="73"/>Thomas intendit differentiam ostendere inter
+                to<lb ed="#D" n="74" break="no"/>tum vniuersum, &amp; res particulares, quoniam ex
+                v<lb ed="#D" n="75" break="no"/>niuersitate ipsius vniuersi infertur, vniuersale
+                bo<lb ed="#D" n="76" break="no"/>num esse finem eius, scilicet, bonum diuinum.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e983">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Finis &amp; bonum idem sunt, sed
+                bo<lb ed="#D" n="78" break="no"/>num vniuersi est intra ipsum, ergo &amp; finis. Tertio
+                <lb ed="#D" n="79"/>contra rationem conclusionis. Principium totius
+                <lb ed="#D" n="80"/>vniuersi est ipse Deus; sed ipse Deus non potest per
+                <lb ed="#D" n="81"/>suam actionem referri &amp; ordinari ad finem, ergo
+                <lb ed="#D" n="82"/>consequentia quam facit D. Th. quae fundatur in
+                <lb ed="#D" n="83"/>hoc, quod finis debet correspondere principio, non
+                <lb ed="#D" n="84"/>est bona. Confirmatur. Quia etiamsi finis debeat
+                <lb ed="#D" n="85"/>correspondere principio, non tamen necessario
+                <lb ed="#D" n="86"/>colligirurt quod haec correspondentia &amp;
+                conue<lb ed="#D" n="87" break="no"/>nientia sit in hoc, quod si principium est extrinse
+                <lb ed="#D" n="88"/>cum, finis etiam debeat esse extrinsecus.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e1013">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="initial"/> Pro solutione notandum est, quod gubernatio
+                <lb ed="#D" n="90"/>dupliciter potest accipi. Vno modo vt est actio
+                <lb ed="#D" n="91"/>diuina. Altero modo vt est ratio quaedam recepta
+                <lb ed="#D" n="92"/>in rebus gubernatis. Si quidem primo modo
+                con<lb ed="#D" n="93" break="no"/>sideretur, certum est quod proprie loquendo non
+                <lb ed="#D" n="94"/>habet finem ad cuius assequutionem ordinetur
+                di<lb ed="#D" n="95" break="no"/>uina actio. Neque enim proprie loquendo Deus
+                <lb ed="#D" n="96"/>est finis respectu suiipsius, vt supra diximus q. 5.
+                <lb ed="#D" n="97"/>art. 4. Propterea quod ea quae sunt ad finem,
+                im<lb ed="#D" n="98" break="no"/>perfectionem important. Ratio itaque finis in
+                sum<lb ed="#D" n="99" break="no"/>mo bono non potest intelligi sine aliqua relatione
+                <lb ed="#D" n="100"/>rationis ad ea quae finalizat, vel finalizare potest:
+                <lb ed="#D" n="101"/>Si autem gubernatio consideretur vt est quaedam
+                <lb ed="#D" n="102"/>passio recepta in rebus gubernatis, vere gubernatio
+                <lb ed="#D" n="103"/>mundi habet finem tam intrinsecum quam
+                extrin<lb ed="#D" n="104" break="no"/>secum. Intrinsecus finis est de quae loquitur S. Th.
+                <lb ed="#D" n="105"/>in solutione ad tertium, ipse ordo vniuersi,
+                secun<lb ed="#D" n="106" break="no"/>dum quod omnes partes constituuntur &amp;
+                mouen<lb ed="#D" n="107" break="no"/>tur ad bonum totius vniuersi. Extrinsecus autem
+                <lb ed="#D" n="108"/>finis est de quo loquitur prima conclusio, ad quem
+                <lb ed="#D" n="109"/>totum vniuersum immediate destinatur tanquam
+                <lb ed="#D" n="110"/>ad summum &amp; vltimum bonum. Notandum est
+                se<lb ed="#D" n="111" break="no"/>cundo ex Aristotele 2. Physico. text. 24. &amp; lib 2. de
+                <lb ed="#D" n="112"/>Anima text. 35. &amp; ex D. Tho. supra quaest. 26. art.
+                <lb ed="#D" n="113"/>ad secundum. Quod finis est duplex, videlicet,
+                <lb ed="#D" n="114"/>finis cuius gratia, &amp; finis quo, siue alijs verbis, finis
+                <lb ed="#D" n="115"/>qui principaliter intenditur vt res quaedam, &amp; finis
+                <lb ed="#D" n="116"/>quo videlicet assequimur finem, cuius gratia
+                ope<lb ed="#D" n="117" break="no"/>ramur. v. g. sanitas est finis qui, &amp; cuius gratia
+                su<lb ed="#D" n="118" break="no"/>mitur medicina, calor autem si defectu illius quis
+                <lb ed="#D" n="119"/>infirmatur, erit finis quo.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e1085">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="121"/>conclusio D. Tho. intelligitur de immediato
+                <lb ed="#D" n="122"/>fine, cuius gratia aliquid fit. Atque hoc modo solus
+                <lb ed="#D" n="123"/>Deus est finis vniuersi: Caeterum ordo qui est
+                in<lb ed="#D" n="124" break="no"/>trinsecus ipsi vniuerso, erit finis quo ipsum
+                vniuer<lb ed="#D" n="125" break="no"/>sum attingit ad manifestandam gloriam Dei,
+                qua<lb ed="#D" n="126" break="no"/>tenus per illum ordinem maxime assimilatur
+                diui<lb ed="#D" n="127" break="no"/>nae bonitati. Et per hoc sufficienter colligitur
+                diffe<lb ed="#D" n="128" break="no"/>rentia inter totum vniuersum, &amp; singulas partes,
+                <lb ed="#D" n="129"/>quoniam singulae partes non habent pro
+                immedia<lb ed="#D" n="130" break="no"/>to fine ipsum Deum, sed ordinem &amp; concordiam
+                <lb ed="#D" n="131"/>vniuersi habent pro fine cuius gratia acquirunt
+                <lb ed="#D" n="132"/>suas perfectiones, vel mouentur, vel operantur.
+                Il<lb ed="#D" n="133" break="no"/>lud autem quod respectu partium habet rationem
+                <pb ed="#D" n="500"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>finis cuius gratid, consideratur respectu vniuersi
+                <lb ed="#D" n="2"/>velut finis quo. Ac proinde finis immediatus
+                respe<lb ed="#D" n="3" break="no"/>Au totius vniuersi, cuius gratia vniuersum est ita
+                <lb ed="#D" n="4"/>constitutum &amp; ordinatum, erit extrinsecus in hoc
+                <lb ed="#D" n="5"/>sensu, quod neque est pars vniuersi, neque totum
+                <lb ed="#D" n="6"/>vniuersum, neque aliqua forma ipsius vnfuersi,
+                <lb ed="#D" n="7"/>quamuis sit intime in omnibus rebus, sicut in
+                supe<lb ed="#D" n="8" break="no"/>rioribus dictum est q. 4. de existentia Dei in rebus.
+                <lb ed="#D" n="9"/>Et per hoc patet ad primum argumentum.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e1143">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod bonum
+                vni<lb ed="#D" n="11" break="no"/>uersi ad quod totum vniuersum ordinatur est extra
+                <lb ed="#D" n="12"/>ipsum; est enim summum bonum &amp; diuina bonitas.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e1153">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur optimam esse
+                conse<lb ed="#D" n="14" break="no"/>quentiam quam D. Thom. facit. Neque enim
+                o<lb ed="#D" n="15" break="no"/>portet quod Deus realiter referatur ad vniuersum,
+                <lb ed="#D" n="16"/>vel ad partes eius vt realiter sit principium totius
+                <lb ed="#D" n="17"/>vniuersi, sed sufficit, quod vniuer sum realiter
+                pro<lb ed="#D" n="18" break="no"/>cedat ab ipso, &amp; ad ipsum realiter referatur. Ad
+                <lb ed="#D" n="19"/>confirmationem respondetur, quod necessaria
+                pro<lb ed="#D" n="20" break="no"/>portio inter principium, &amp; finem haec est, quod
+                <lb ed="#D" n="21"/>principium &amp; finis debent adaequari quantum ad
+                <lb ed="#D" n="22"/>vniuersalitatem causandi. Quoniam omne agens
+                <lb ed="#D" n="23"/>intendit assimilare sibi effestum. Vnde si fuerit
+                a<lb ed="#D" n="24" break="no"/>gens particulare habebit rationem finis respectu
+                <lb ed="#D" n="25"/>effectus particularis, si autem fuerit vniuersale
+                <lb ed="#D" n="26"/>principium totius vniuersi, tunc habebit rationem
+                <lb ed="#D" n="27"/>finis respectu totius vniuersi, Atque hoc pacto,
+                <lb ed="#D" n="28"/>quoniam Deus solus est vniuersale principium
+                to<lb ed="#D" n="29" break="no"/>tius vniuersi, necessario colligitur quod sit finis
+                im<lb ed="#D" n="30" break="no"/>mediatus, cuius gratia est vniuersum.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2rt4e-Dd1e1199">
+          <head xml:id="dbzsth-b2rt4e-Hd1e1201">Articulus 3</head>
+          <head xml:id="dbzsth-b2rt4e-Hd1e1203" type="question-title">Utrum mundus gubernetur ab uno</head>
+          <p xml:id="dbzsth-b2rt4e-d1e1206">
+            <lb ed="#D" n="31"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="32"/>Vtrum mundus gubernetur ab vnom?
+          </p>
+          <div xml:id="dbzsth-b2rt4e-Dd1e1213">
+            <head xml:id="dbzsth-b2rt4e-Hd1e1215">Summa textus</head>
+            <p xml:id="dbzsth-b2rt4e-d1e1217">
+              <lb ed="#D" n="33"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1222">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio eius desumitur ex
+              <lb ed="#D" n="35"/>conclusione articuli praecedentis. Nam si necesse est,
+              <lb ed="#D" n="36"/>quod finis gubernationis mundi sit summum
+              bo<lb ed="#D" n="37" break="no"/>num, &amp; ipse Deus, plane colligitur, quod gubernatio
+              <lb ed="#D" n="38"/>mundi debet esse optima, ac proinde ab vno, quia vnitas
+              <lb ed="#D" n="39"/>pertinet ad rationem bonitatis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2rt4e-Dd1e1240">
+            <head xml:id="dbzsth-b2rt4e-Hd1e1242">Commentarium</head>
+            <p xml:id="dbzsth-b2rt4e-d1e1244">
+              <lb ed="#D" n="40"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1249">
+              <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="initial"/> De materia huius artic. videatur Aristo. lib. 4.
+              <lb ed="#D" n="42"/>Polit. c. 4 &amp; lib. 4. Ethic. c. 19. vbi docet
+              op<lb ed="#D" n="43" break="no"/>timam gubernationem esse regni, quod per vnum
+              <lb ed="#D" n="44"/>principem bonum gubernatur.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1261">
+              <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Nota hic conclusionem intelligendam esse,
+              <lb ed="#D" n="46"/>quantum est ex parte bonitatis gubernationis. Si
+              <lb ed="#D" n="47"/>enim ille vnus gubernator fuerit prudens, &amp;
+              bo<lb ed="#D" n="48" break="no"/>nus, melior erit gubernatio illius quam plurium
+              e<lb ed="#D" n="49" break="no"/>tiam bonorum. Et ratio est, quoniam difficile est
+              <lb ed="#D" n="50"/>plures illos conuenire in singularibus actionibus
+              <lb ed="#D" n="51"/>erga rempublicam. Atque ita respublica diuidetur
+              <lb ed="#D" n="52"/>in contraria iudicia, &amp; desolabitur. Quapropter
+              <lb ed="#D" n="53"/>omnis gubernatio inquantum fuerit possibile,
+              de<lb ed="#D" n="54" break="no"/>bet ad vnitatem gubernatoris reduci.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1286">
+              Caeterum ex
+              <lb ed="#D" n="55"/>particularibus circunstantijs contingere potest,
+              <lb ed="#D" n="56"/>quod aristocratia quae est gubernatio per plures
+              <lb ed="#D" n="57"/>optimates, sit conuenientior v. g. si in electione
+              v<lb ed="#D" n="58" break="no"/>nius gubernatoris difficile, nec sine magnis
+              pertur<lb ed="#D" n="59" break="no"/>bationibus respublica non possit conuenire, vel
+              a<lb ed="#D" n="60" break="no"/>lijs de causis grauissimis propter quas necesse est
+              <lb ed="#D" n="61"/>rempublicam a pluribus optimatibus gubernari.
+              <lb ed="#D" n="62"/>Olim profecto respublica per senatores &amp; consules
+              <lb ed="#D" n="63"/>gubernari incepit, Sed tandem imperatores
+              crea<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>rit, vt cius gubernatio ad vnitatem redacta firmior,
+              <lb ed="#D" n="65"/>&amp; perseuerantior esset. Obseruandum est tamen,
+              <lb ed="#D" n="66"/>quod quamuis in humana republica optimum sit
+              <lb ed="#D" n="67"/>vnum esse principem &amp; gubernatorem: tamen
+              ne<lb ed="#D" n="68" break="no"/>cesse est, vt ille vnus gubernator plures eligat
+              con<lb ed="#D" n="69" break="no"/>siliarios, vt verificetur quod dicitur Prouer. capit.
+              <lb ed="#D" n="70"/>11. Vbi non est gubernator, populus corruet: salus
+              <lb ed="#D" n="71"/>autem vbi multa consilia. Ecce vbi defectum vnius
+              <lb ed="#D" n="72"/>gubernatoris ruinae populi causam esse dicit, at
+              ve<lb ed="#D" n="73" break="no"/>ro ad salutem reipublicae consiliarios plures
+              expe<lb ed="#D" n="74" break="no"/>dire asserit. Quapropter quamuis Christus
+              Domi<lb ed="#D" n="75" break="no"/>nus vnicum supra totam Ecclesiam vicarium suum
+              <lb ed="#D" n="76"/>constituerit; tamen vicarius ille consilia quaerit, &amp;
+              <lb ed="#D" n="77"/>Concilia ex Apostolica traditione congregat.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1341">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad secundum, Di. Thom.
+              <lb ed="#D" n="79"/>applicat illud quod dicitur Ecclesiastici. 35. Contra
+              <lb ed="#D" n="80"/>malum bonum est, &amp; contra mortem vita: sic &amp;
+              <lb ed="#D" n="81"/>contra virum iustum, peccator. Et sic intuere in
+              <lb ed="#D" n="82"/>omnia opera altissimi duo contra duo, &amp; vnum
+              <lb ed="#D" n="83"/>contra vnum. Et nihilominus verificatur quod
+              di<lb ed="#D" n="84" break="no"/>citur Prouerb 16. Vniuersa propter semetipsum
+              o<lb ed="#D" n="85" break="no"/>peratus est Dominus, impium quoque in diem
+              ma<lb ed="#D" n="86" break="no"/>lum. Vbi aduerte non solum contrarietatem
+              re<lb ed="#D" n="87" break="no"/>rum naturalium pertinere ad diuinam
+              prouiden<lb ed="#D" n="88" break="no"/>tiam, sed etiam contrarietatem, virtutem, &amp; vitium
+              <lb ed="#D" n="89"/>inter pium &amp; impium, quatenus Deus permittit
+              <lb ed="#D" n="90"/>mala moralia fieri, vt illorum occasione virtus
+              super<lb ed="#D" n="91" break="no"/>emineat, &amp; diuina misericordia &amp; iustitia magis
+              <lb ed="#D" n="92"/>elucescat &amp; apertias ostendatur.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2rt4e-Dd1e1379">
+          <head xml:id="dbzsth-b2rt4e-Hd1e1381">Articulus 4</head>
+          <head xml:id="dbzsth-b2rt4e-Hd1e1383" type="question-title">Utrum effectus gubernationis sit unus tantum et non plures</head>
+          <p xml:id="dbzsth-b2rt4e-d1e1386">
+            <lb ed="#D" n="93"/>ARTICVLVS QVARTVS
+            <lb ed="#D" n="94"/>Vtrum effectus gubernationis sit onus
+            tan<lb ed="#D" n="95" break="no"/>tum &amp; non plures.
+          </p>
+          <div xml:id="dbzsth-b2rt4e-Dd1e1395">
+            <head xml:id="dbzsth-b2rt4e-Hd1e1397">Summa textus</head>
+            <p xml:id="dbzsth-b2rt4e-d1e1399">
+              <lb ed="#D" n="96"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1404">
+              <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclasio. Effectus gubernationis ex parte finis
+              <lb ed="#D" n="98"/>est vnus tantum, scilicet assimilari summo bono.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1412">
+              <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Effectus gubernationis ex parte
+              <lb ed="#D" n="100"/>eorum quibus creatura ad assimilationem Dei perducitur,
+              <lb ed="#D" n="101"/>sunt duo, scilicet, conseruatio rerum in bono, &amp; motio
+              ca<lb ed="#D" n="102" break="no"/>rum ad bonum.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1424">
+              <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Effectus gubernationis in particulari
+              <lb ed="#D" n="104"/>sunt innumerabiles nobis. Rationes harum conclusionum
+              sa<lb ed="#D" n="105" break="no"/>tis apertae sunt in articulo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2rt4e-Dd1e1435">
+            <head xml:id="dbzsth-b2rt4e-Hd1e1437">Commentarium</head>
+            <p xml:id="dbzsth-b2rt4e-d1e1439">
+              <lb ed="#D" n="106"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1444">
+              <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="initial"/> Obseruat hic Caiet. quod quia gubernatio
+              super<lb ed="#D" n="108" break="no"/>ponit res iam factas, ideo primus effectus
+              gu<lb ed="#D" n="109" break="no"/>bernationis ponitur conseruatio, &amp; non creatio.
+              Se<lb ed="#D" n="110" break="no"/>cundus autem effectus ponitur motio ad bonum,
+              <lb ed="#D" n="111"/>quae praesupponit conseruationem. Quod autem
+              <lb ed="#D" n="112"/>D. Thom nomine boni vtatur toties in discursu
+              <lb ed="#D" n="113"/>articuli, &amp; in hac materia de gubernatione, causa
+              <lb ed="#D" n="114"/>est, quia proprie loquendo, non est vera guberna:
+              <lb ed="#D" n="115"/>tio, quae non intendit ad bonum.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2rt4e-Dd1e1469">
+          <head xml:id="dbzsth-b2rt4e-Hd1e1471">Articulus 5</head>
+          <head xml:id="dbzsth-b2rt4e-Hd1e1473" type="question-title">Utrum omnia divinae gubernationi subdantur</head>
+          <p xml:id="dbzsth-b2rt4e-d1e1476">
+            <lb ed="#D" n="116"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="117"/>Ftrum omnia diuinae gubernationi subdantur.
+          </p>
+          <div xml:id="dbzsth-b2rt4e-Dd1e1483">
+            <head xml:id="dbzsth-b2rt4e-Hd1e1485">Summa textus</head>
+            <p xml:id="dbzsth-b2rt4e-d1e1487">
+              <lb ed="#D" n="118"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1492">
+              <lb ed="#D" n="119"/>Conclusio est affirmatiua, quamprobat D. Thom
+              <lb ed="#D" n="120"/>ex duplici ratione. Prima desumitur ex ratione
+              cau<lb ed="#D" n="121" break="no"/>sae efficientis &amp; vniuersalis totius entis. Secund
+              <pb ed="#D" n="501"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>desumitur ex parte finis diuinae gubernationis, est enim
+              ip<lb ed="#D" n="2" break="no"/>sa bonitas diuina.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2rt4e-Dd1e1511">
+            <head xml:id="dbzsth-b2rt4e-Hd1e1513">Commentarium</head>
+            <p xml:id="dbzsth-b2rt4e-d1e1515">
+              <lb ed="#D" n="3"/>COM MENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1520">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Solutiones ad argumenta sunt maxime
+              obser<lb ed="#D" n="5" break="no"/>uandae. In hoc artic. Nihil speciale occurrit
+              no<lb ed="#D" n="6" break="no"/>tandum praeter ea, quae supra dicta funt q. 22.
+              ar<lb ed="#D" n="7" break="no"/>tic. 2. Omnia enim quae diuinae prouidentiae
+              sub<lb ed="#D" n="8" break="no"/>duntur, necesse est a Deo gubernari.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2rt4e-Dd1e1536">
+          <head xml:id="dbzsth-b2rt4e-Hd1e1538">Articulus 6</head>
+          <head xml:id="dbzsth-b2rt4e-Hd1e1540" type="question-title">Utrum omnia immediate gubernentur a Deo</head>
+          <p xml:id="dbzsth-b2rt4e-d1e1543">
+            <lb ed="#D" n="9"/>ARTICVLVS SEXTVS.
+            <lb ed="#D" n="10"/>Vtrum omnia immediate gubernentur a Deo?
+          </p>
+          <div xml:id="dbzsth-b2rt4e-Dd1e1550">
+            <head xml:id="dbzsth-b2rt4e-Hd1e1552">Summa textus</head>
+            <p xml:id="dbzsth-b2rt4e-d1e1554">
+              <lb ed="#D" n="11"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1559">
+              <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio si gubernatio consideretur ex parte
+              ra<lb ed="#D" n="13" break="no"/>tionis diuinae, quae est ipsa prouidentia, omnia
+              guber<lb ed="#D" n="14" break="no"/>nantur immediate a Deo.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1569">
+              <lb ed="#D" n="15"/>Secunda conclusio. Quantum ad exequut ionem gub
+              er<lb ed="#D" n="16" break="no"/>nationis Deus gubernat quaedam mediantibus alijs.
+              Frram<lb ed="#D" n="17" break="no"/>que conclusionem eleganti discursu probat Di. Thom. ut
+              <lb ed="#D" n="18"/>patet in litera. Neque enim videtur necessaria explicatio
+              <lb ed="#D" n="19"/>Caietani circa talem discursum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2rt4e-Dd1e1583">
+            <head xml:id="dbzsth-b2rt4e-Hd1e1585">Commentarium</head>
+            <p xml:id="dbzsth-b2rt4e-d1e1587">
+              <lb ed="#D" n="20"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2rt4e-Dd1e1592">
+              <head xml:id="dbzsth-b2rt4e-Hd1e1594">Dubium 1</head>
+              <head xml:id="dbzsth-b2rt4e-Hd1e1596" type="question-title">An loquatur D. Thomas de immediatione virtutis vel suppositi vel utriusque</head>
+              <p xml:id="dbzsth-b2rt4e-d1e1599">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur breuiter circa vtranque
+                conclusio<lb ed="#D" n="22" break="no"/>nem, an loquatur D. Thom. de
+                immediatio<lb ed="#D" n="23" break="no"/>ne virtutis vel suppositi, vel vtriusque, &amp;idem
+                quae<lb ed="#D" n="24" break="no"/>ritur de mediatione aliarum causarum quantum ad
+                <lb ed="#D" n="25"/>exequtionem gubernationis.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e1613">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur enim sic. Si est sermo de
+                immediatio<lb ed="#D" n="27" break="no"/>ne suppositi videtur falsa prima conclusio, quia
+                <lb ed="#D" n="28"/>Deus non immediate quantum ad rationem
+                gu<lb ed="#D" n="29" break="no"/>bernationis omnia gubernat, siquidem respectu
+                <lb ed="#D" n="30"/>humanorum actuum humana ratio mediat. Si vero
+                <lb ed="#D" n="31"/>sit sermo de immediatione virtutis falsa videtur
+                se<lb ed="#D" n="32" break="no"/>cunda conclusio, quod Deus quantum ad
+                execu<lb ed="#D" n="33" break="no"/>tionem mediate gubernet, imo quidquid creatura
+                <lb ed="#D" n="34"/>exequitur, media diuina virtute exequitur, &amp; non
+                <lb ed="#D" n="35"/>e conuerso, vt docet D. Tho. lib. 3. contra gen. cap.
+                <lb ed="#D" n="36"/>4. Quod si quis dicat diuersimode loqui. D.
+                Tho<lb ed="#D" n="37" break="no"/>in vna conclusione &amp; altera, sequitur quod
+                diffe<lb ed="#D" n="38" break="no"/>rentia quae fundatur in distinctione posita in
+                prin<lb ed="#D" n="39" break="no"/>cipio artic. sit nulla, cum non sit circa idem nisi
+                tan<lb ed="#D" n="40" break="no"/>tum secundum vocem.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e1649">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Secundo Deus immediate immediatione
+                vir<lb ed="#D" n="42" break="no"/>tutis, &amp; suppositi operatur vbique quotiescunque
+                <lb ed="#D" n="43"/>fit aliquid, ergo secunda conclusio falsa est.
+                Ante<lb ed="#D" n="44" break="no"/>cedens sufficienter a nobis est probatum supra
+                que<lb ed="#D" n="45" break="no"/>stione 8. articu. 1. dubio vnico, maxime ad quintum
+                <lb ed="#D" n="46"/>argumentum.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e1667">
+                <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="initial"/> Caietanus in hoc loco respondet, quod D. Th.
+                <lb ed="#D" n="48"/>de neutra mediatione formaliter loquitur,
+                <lb ed="#D" n="49"/>sed loquitur de mediatione propria vnicuique,
+                vi<lb ed="#D" n="50" break="no"/>delicet rationi &amp; executioni, quamuis prior
+                con<lb ed="#D" n="51" break="no"/>clusio verificetur de immediatione virtutis,
+                secun<lb ed="#D" n="52" break="no"/>da vero de mediatione suppositi. Notat autem ad
+                <lb ed="#D" n="53"/>huius euidentiam, quod inter rationem
+                guberna<lb ed="#D" n="54" break="no"/>tricem &amp; res gubernatas, dupliciter contingit
+                es<lb ed="#D" n="55" break="no"/>se aliquam rationem mediam. Vno modo mediat
+                <lb ed="#D" n="56"/>ratio vt supplens notitiam &amp; regulationem
+                ratio<lb ed="#D" n="57" break="no"/>nis principalis. v. gratia. cum principalis dedit
+                regu<lb ed="#D" n="58" break="no"/>las in vniuersali; &amp; curam aliorum reliquit
+                secun<lb ed="#D" n="59" break="no"/>dam particularia occurrentia. Altero modo
+                con<lb ed="#D" n="60" break="no"/>currit aliqua ratio solum vt ministrationis
+                princi<lb ed="#D" n="61" break="no"/>palis. v. g. quando ratio principalis omnia agenda,
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="62"/>&amp; quoad omnia discussa tradit. Est autem
+                differen<lb ed="#D" n="63" break="no"/>tia inter hos duos modos, quod in priori modo
+                me<lb ed="#D" n="64" break="no"/>diat ratio vt ratio est, quia mediat vt coniungens
+                <lb ed="#D" n="65"/>notitiam, &amp; regulationem vniuersalem
+                particu<lb ed="#D" n="66" break="no"/>lari. In secundo vero modo mediat ratio vt
+                <lb ed="#D" n="67"/>minister, rationalis tamen. In priore etiam modo
+                <lb ed="#D" n="68"/>ratio principalis non se extendit ad vltimam
+                im<lb ed="#D" n="69" break="no"/>mediate, quia illorum regulam &amp; notitiam per
+                <lb ed="#D" n="70"/>seipsam non habet in particulari, sed mediante
+                par<lb ed="#D" n="71" break="no"/>ticulari ratione. In secundo vero modo principalis
+                <lb ed="#D" n="72"/>ratio immediate se extendit ad vltima, quae sunt
+                <lb ed="#D" n="73"/>particularia. Quoniam igitur in omnibus
+                secun<lb ed="#D" n="74" break="no"/>dum propria procedendum est, ideolde ratione
+                lo<lb ed="#D" n="75" break="no"/>quens D. Tho. de tali mediatione intellexit. Sed
+                <lb ed="#D" n="76"/>quia talis mediatio coincidit cum mediatione
+                virtu<lb ed="#D" n="77" break="no"/>tis, idcirco gratia materiae prima conclusio
+                intelli<lb ed="#D" n="78" break="no"/>gitur de immediatione virtutis. Deus enim omnia
+                <lb ed="#D" n="79"/>immediate dicitur gubernare quantum ad
+                ratio<lb ed="#D" n="80" break="no"/>nem gubernationis, quia nulla alia ratio mediat vt
+                <lb ed="#D" n="81"/>determinat in particulari aliquid, quod ipse Deus
+                <lb ed="#D" n="82"/>non cognouerit vel determinauerit in particulari,
+                <lb ed="#D" n="83"/>quamuis mediet ministerialiter eadem ratiocinando,
+                <lb ed="#D" n="84"/>ad quae diuina ratio attingit. Ad hunc etiam
+                mo<lb ed="#D" n="85" break="no"/>dum distinguit Caietanus de medio executore,
+                <lb ed="#D" n="86"/>constat enim (inquit) quod inter executorem,
+                <lb ed="#D" n="87"/>vt sic, &amp; effectum contingit dupliciter medium
+                <lb ed="#D" n="88"/>executorium poni. Vno modo ad supplendam
+                po<lb ed="#D" n="89" break="no"/>tentiam executiuam prioris principij. Altero modo
+                <lb ed="#D" n="90"/>solum ad ministrandum priori principio, Prior
+                <lb ed="#D" n="91"/>quidem modus per accidens se habet ad rationem
+                <lb ed="#D" n="92"/>executoris, quia non conuenit ei, nisi propter
+                im<lb ed="#D" n="93" break="no"/>potentiam quae accidit executori. Alter vero
+                mo<lb ed="#D" n="94" break="no"/>dus conuenit executori inquantum executor est,
+                <lb ed="#D" n="95"/>quoniam executio ex natura sua importat
+                mini<lb ed="#D" n="96" break="no"/>sterium quoddam. Quapropter cum de
+                mediatio<lb ed="#D" n="97" break="no"/>ne vel immediatione executionis fit sermo,
+                intel<lb ed="#D" n="98" break="no"/>ligitur proprie loquendo de medio executorio,
+                <lb ed="#D" n="99"/>non quidem supplente, sed ministrante. Ac
+                pro<lb ed="#D" n="100" break="no"/>inde secunda conclusio intelligenda est de
+                media<lb ed="#D" n="101" break="no"/>tione suppositi, eo quod est medium vt ministrans
+                <lb ed="#D" n="102"/>&amp; medium vt suppositum, &amp; non vt virtus. Sic
+                er<lb ed="#D" n="103" break="no"/>go verificatur responsio Caietani, quod D. Thom.
+                <lb ed="#D" n="104"/>loquitur de mediatione, &amp; immediatione propria
+                <lb ed="#D" n="105"/>singulis.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e1801">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="initial"/> Nobis tamen haec doctrina Caietani quamuis
+                <lb ed="#D" n="107"/>aliqua vera &amp; subtilia contineat, non per
+                om<lb ed="#D" n="108" break="no"/>nia placet. Fundatur enim Caiet. in hoc, quod
+                pu<lb ed="#D" n="109" break="no"/>tat esse inconueniens, quod Deus concurrat ad
+                <lb ed="#D" n="110"/>omnem executionem gubernationis immediate,
+                <lb ed="#D" n="111"/>non solum immediatione virtutis, sed etiam
+                imme<lb ed="#D" n="112" break="no"/>diatione suppositi. Quae sententia Caietani
+                dere<lb ed="#D" n="113" break="no"/>licta est a nobis supra quaestione 8. art. 1. Nunc
+                igi<lb ed="#D" n="114" break="no"/>tur suppositis illis quae illic definiuimus facile
+                res<lb ed="#D" n="115" break="no"/>pondemus, quod dictio immediate in praesenti
+                ra<lb ed="#D" n="116" break="no"/>ticulo accipitur exclusiue, ita vt excludat mediam
+                <lb ed="#D" n="117"/>causam, &amp; fic verificatur prior conclusio. Deus enim
+                <lb ed="#D" n="118"/>non vtitur aliqua media causa vt aeterna ratione
+                <lb ed="#D" n="119"/>sua disponat facienda. Cum autem in secunda
+                con<lb ed="#D" n="120" break="no"/>clusione dicitur, quod quantum ad executionem
+                <lb ed="#D" n="121"/>gubernationis Deus gubernat quaedam
+                median<lb ed="#D" n="122" break="no"/>tibus alijs, drctio illa, mediantibus, non
+                exclu<lb ed="#D" n="123" break="no"/>dit, quod Deus immediate immediatione
+                vir<lb ed="#D" n="124" break="no"/>tutis, &amp; suppositi exequatur ca ipsa quae
+                medianti<lb ed="#D" n="125" break="no"/>bus alijs fiunt, si tamen loquamur de concursu
+                im<lb ed="#D" n="126" break="no"/>mediato immediatione virtutis &amp; suppositi, non
+                ex<lb ed="#D" n="127" break="no"/>clusiue, sed vt idem valet vt intime. Sic enim Deus
+                <lb ed="#D" n="128"/>intimius adest operando &amp; exequendo omnem
+                ef<lb ed="#D" n="129" break="no"/>fectum, quem media causa dicitur operari &amp;
+                exe<lb ed="#D" n="130" break="no"/>qui. Eleuat n. Deus creaturas vt secum
+                concur<lb ed="#D" n="131" break="no"/>rant ad aliquos effectus particulares, non tamen vt
+                <pb ed="#D" n="502"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>intimius adsint &amp; agant in aliquo effectu. Haec
+                om<lb ed="#D" n="2" break="no"/>nia in quaest 8. vbi supra satis explicata sunt.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e1870">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="4"/>prima conclusio intelligitur de
+                immediatio<lb ed="#D" n="5" break="no"/>ne virtutis &amp; suppositi, si tamen dictio, immediate,
+                <lb ed="#D" n="6"/>accipiatur exclusiue: Sic enim verificatur, quod
+                <lb ed="#D" n="7"/>Deus diuina ratione sua sola, hoc est, non
+                median<lb ed="#D" n="8" break="no"/>te aliqua ratione creaturae definit vniuersa
+                facien<lb ed="#D" n="9" break="no"/>da &amp; gubernanda, &amp; hoc propria virtute &amp;
+                super<lb ed="#D" n="10" break="no"/>posito. Quis enim prior dedit illi, aut quis
+                con<lb ed="#D" n="11" break="no"/>siliarius eius fuit? Caeterum in executione
+                guber<lb ed="#D" n="12" break="no"/>nationis, vt ostendatur perfectio gubernatoris,
+                <lb ed="#D" n="13"/>facit vt quidam effectus ipsius ita sint boni, vt etiam
+                <lb ed="#D" n="14"/>sint causa bonitatis aliorum. Nihil enim est aliud
+                <lb ed="#D" n="15"/>dicere quantum ad executionem Deus res
+                ali<lb ed="#D" n="16" break="no"/>quas, &amp;c. quam dicere, quod eleuat quasdam
+                <lb ed="#D" n="17"/>creaturas vt habeant rationem efficiendi alias. Ac
+                <lb ed="#D" n="18"/>propterea nunquam D. Thom. dixit, quod Deus
+                <lb ed="#D" n="19"/>non immediate gubernat, Sed dixit, quod Deus
+                <lb ed="#D" n="20"/>gubernat quaedam mediantibus alijs. Quod
+                qui<lb ed="#D" n="21" break="no"/>dem intelligendum est quantum ad rationes
+                par<lb ed="#D" n="22" break="no"/>ticulares effectuum, nam quantum ad rationem
+                <lb ed="#D" n="23"/>vniuersalem &amp; potissimam essendi, Deus
+                immedia<lb ed="#D" n="24" break="no"/>te &amp; se solo conseruat omnia, qui est effectus
+                pri<lb ed="#D" n="25" break="no"/>mus gubernationis vt dictum est artic. 4. &amp; in
+                <lb ed="#D" n="26"/>superioribus late a nobis explicatum est q. 3
+                <lb ed="#D" n="27"/>dubio 4.
+              </p>
+              <p xml:id="dbzsth-b2rt4e-d1e1928">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum iam patet ex dictis,
+                <lb ed="#D" n="29"/>quomodo si loquamur de immediate &amp;
+                immedia<lb ed="#D" n="30" break="no"/>tione exclusiue; Deus non immediate operatur
+                <lb ed="#D" n="31"/>omnia. Si autem loquamur de immediate, &amp;
+                imme<lb ed="#D" n="32" break="no"/>diatione, pro hoc quod est intime adesse &amp;
+                opera<lb ed="#D" n="33" break="no"/>ri; Deus omnia operatur immediate
+                immediatio<lb ed="#D" n="34" break="no"/>ne virtutis &amp; suppositi in omnibus rebus, sicut eius
+                <lb ed="#D" n="35"/>existentia intime in omnibus rebus inuenitur
+                <lb ed="#D" n="36"/>quantum ad virtutem &amp; substantiam diuinam.
+                De<lb ed="#D" n="37" break="no"/>nique aduerte in hoc articulo, quam aperte
+                do<lb ed="#D" n="38" break="no"/>ceat D. Tho. diuinam prouidentiam se extendere ad
+                <lb ed="#D" n="39"/>res omnes singulares, &amp; minimas. Quod quidem
+                <lb ed="#D" n="40"/>aduerterim propter aliquos, qui falso imponunt
+                <lb ed="#D" n="41"/>D. Tho. quod supra quaest. 23. articu. 7. &amp; senserit
+                <lb ed="#D" n="42"/>Deum rerum minimarum prouidentiam non
+                ha<lb ed="#D" n="43" break="no"/>bere. Sed illic ostendimus quam perperam ex
+                ver<lb ed="#D" n="44" break="no"/>bis Diu. Thom, ad confirmandas suas
+                falsissi<lb ed="#D" n="45" break="no"/>mas sententias occasionem accipiant.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2rt4e-Dd1e1974">
+          <head xml:id="dbzsth-b2rt4e-Hd1e1976">Articulus 7</head>
+          <head xml:id="dbzsth-b2rt4e-Hd1e1978" type="question-title">Utrum aliquid praeter ordinem divinae gubernationis contingere possit</head>
+          <p xml:id="dbzsth-b2rt4e-d1e1981">
+            <lb ed="#D" n="46"/>ARTICVLVS SEPTIMVS.
+            <lb ed="#D" n="47"/>Ptrum aliquid praeter ordinem diuinae
+            guberna<lb ed="#D" n="48" break="no"/>tionis contingere possit?
+          </p>
+          <div xml:id="dbzsth-b2rt4e-Dd1e1990">
+            <head xml:id="dbzsth-b2rt4e-Hd1e1992">Summa textus</head>
+            <p xml:id="dbzsth-b2rt4e-d1e1994">
+              <lb ed="#D" n="49"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e1999">
+              <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Conclusis est negatiua. Ratio est quia Deus est
+              vniuer<lb ed="#D" n="51" break="no"/>salis &amp; prima causa totius entis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2rt4e-Dd1e2008">
+            <head xml:id="dbzsth-b2rt4e-Hd1e2010">Commentarium</head>
+            <p xml:id="dbzsth-b2rt4e-d1e2012">
+              <lb ed="#D" n="52"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e2017">
+              <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="initial"/> In hoc art. Praeter illa quae diximus supra q. 19.
+              <lb ed="#D" n="54"/>art. 6. &amp; quae dicuntur aD. Tho. q. 22. artic. 4.
+              <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="initial"/> nihil est amplius necessarium ad huius articuli
+              in<lb ed="#D" n="56" break="no"/>telligentiam. Semper tamen aduerte in doctrina D.
+              <lb ed="#D" n="57"/>Tho. quam vehementer falluntur, qui putant
+              pec<lb ed="#D" n="58" break="no"/>cata ita contingenter euenire, vt permissio illorum
+              <lb ed="#D" n="59"/>non sit effectus diuinae prouidentiae: imo &amp;
+              arbi<lb ed="#D" n="60" break="no"/>trantur, quod non permittit Deus, magis peccata
+              <lb ed="#D" n="61"/>quae fiunt quam quae non fiunt, sed fieri possunt,
+              <lb ed="#D" n="62"/>ita sane, quod virum iustum &amp; sanctum permittit
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="63"/>Deus esse homicidam, quia quamuis non occidat
+              <lb ed="#D" n="64"/>tamen in eius libero arbitrio positum est
+              occide<lb ed="#D" n="65" break="no"/>re. At si haec doctrina vera esset nescio quid
+              peta<lb ed="#D" n="66" break="no"/>mus cum dicimus, &amp; ne nos inducas in
+              tentatio<lb ed="#D" n="67" break="no"/>nem. Petimus profecto, ne permittat nos cadere
+              <lb ed="#D" n="68"/>in tentationem.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e2059">
+              At vero si peccata quɇ non
+              faci<lb ed="#D" n="69" break="no"/>mus, diceretur Deus permittere vt faciamus, stulte
+              <lb ed="#D" n="70"/>petimus, ne permittat Deus nos cadere, siquidem
+              <lb ed="#D" n="71"/>semper permittit, quod in nostro arbitrio positum
+              <lb ed="#D" n="72"/>est vt faciamus. Dicendum igitur est, quod
+              permis<lb ed="#D" n="73" break="no"/>sio peccatorum, quae est effectus diuinae
+              prouiden<lb ed="#D" n="74" break="no"/>tie; non est nisi respectu peccatorum, quae
+              actuali<lb ed="#D" n="75" break="no"/>ter homo admittit. Reliqua vero peccata quae non
+              <lb ed="#D" n="76"/>fiunt ex prouidentia Dei, siue vt autoris gratiae
+              si<lb ed="#D" n="77" break="no"/>ue vt autoris naturae, impediuntur ne fiant,
+              quam<lb ed="#D" n="78" break="no"/>uis sint in potestate liberi arbitrij. Ita profecto
+              sen<lb ed="#D" n="79" break="no"/>tiebat Augustinus cum aiebat, Gratiae tuae deputo
+              <lb ed="#D" n="80"/>peccata quae non feci, &amp; iterum. Non est peccatum
+              <lb ed="#D" n="81"/>quod faciat homo, quod non faceret alius homo,
+              <lb ed="#D" n="82"/>nisi ab illo detineretur per quem factus est homo.
+              <lb ed="#D" n="83"/>Diuina ergo prouidentia se extendit ad
+              impedien<lb ed="#D" n="84" break="no"/>dum efficaciter peccata quae non fiunt, &amp; ad
+              per<lb ed="#D" n="85" break="no"/>mittendum omnia quae fiunt in certo &amp;
+              determi<lb ed="#D" n="86" break="no"/>nato numero, vt diuinae iustitiae ordo in quosdam
+              <lb ed="#D" n="87"/>ostendatur, &amp; diuinae misericordiae magnitudo in
+              <lb ed="#D" n="88"/>alijs superemineat. Et haec doctrina est Thomistica,
+              <lb ed="#D" n="89"/>est Augustiniana, &amp; quantum ego iudico,
+              Aposto<lb ed="#D" n="90" break="no"/>lica. Reliqua vero phantastica est, &amp; eorum qui
+              <lb ed="#D" n="91"/>nolunt intelligere libertatem arbitrij in fuis
+              actio<lb ed="#D" n="92" break="no"/>nibus diuinae prouidentiae subiectam esse. Contra
+              <lb ed="#D" n="93"/>illud quod dicitur Hester, capitulo 13.
+              Domi<lb ed="#D" n="94" break="no"/>ne Deus rex omnipotens in ditione tua cuncta
+              <lb ed="#D" n="95"/>sunt posita, &amp; non est qui possit resistere tuae
+              vo<lb ed="#D" n="96" break="no"/>luntati.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2rt4e-Dd1e2125">
+          <head xml:id="dbzsth-b2rt4e-Hd1e2127">Articulus 8</head>
+          <head xml:id="dbzsth-b2rt4e-Hd1e2129" type="question-title">Utrum aliquid possit reniti contra ordinem gubernationis divinae</head>
+          <p xml:id="dbzsth-b2rt4e-d1e2132">
+            <lb ed="#D" n="97"/>ARTICVLVS OCTAVVS.
+            <lb ed="#D" n="98"/>Vtrum aliquid possit reniti contra ordinem
+            guber<lb ed="#D" n="99" break="no"/>nationis diuinae?
+          </p>
+          <div xml:id="dbzsth-b2rt4e-Dd1e2141">
+            <head xml:id="dbzsth-b2rt4e-Hd1e2143">Summa textus</head>
+            <p xml:id="dbzsth-b2rt4e-d1e2145">
+              <lb ed="#D" n="100"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e2150">
+              <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Nihil contranititur ordini diuina
+              <lb ed="#D" n="102"/>gubernationis, prout ille ordo progreditur a causa
+              gu<lb ed="#D" n="103" break="no"/>bernatiua vniuersi.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e2160">
+              <lb ed="#D" n="104"/>Secunda conclusio in solutione ad primum.
+              Di<lb ed="#D" n="105" break="no"/>cuntur aliqui vel cogitare vel loqui, vel agere
+              con<lb ed="#D" n="106" break="no"/>tra Deum, non quia totaliter renitantur ordini
+              diui<lb ed="#D" n="107" break="no"/>nae gubernationis, sed quia contranituntur determinato
+              <lb ed="#D" n="108"/>bono.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2rt4e-Dd1e2174">
+            <head xml:id="dbzsth-b2rt4e-Hd1e2176">Commentarium</head>
+            <p xml:id="dbzsth-b2rt4e-d1e2178">
+              <lb ed="#D" n="109"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e2183">
+              <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="initial"/> Aduertit hic Caiet. quod hic articulus
+              videre<lb ed="#D" n="111" break="no"/>tur superfluus nisi eius differentia aduertatur;
+              <lb ed="#D" n="112"/>Differt n. a praecedenti, quia illic quaerit de euentu
+              <lb ed="#D" n="113"/>praeter ordinem diuine gubernationis, hic vero de
+              <lb ed="#D" n="114"/>renitentia quaerit, vtrum aliquid sit renitens diuine
+              <lb ed="#D" n="115"/>gubernationi, etiamsi non operetur contra illam &amp;
+              <lb ed="#D" n="116"/>D. Tho. in hoc art. ostendit, quam suauiter Deus
+              <lb ed="#D" n="117"/>omnia gubernet, imprimens singulis rebus
+              inclina<lb ed="#D" n="118" break="no"/>tionem ad bonum, vnde totius vniuersi perfecta
+              <lb ed="#D" n="119"/>gubernatio consurgit.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e2208">
+              <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Aduerte quantum consonet doctrina D. Tho.
+              <lb ed="#D" n="121"/>cum his quae diximus super. q. 19. art. 10. Cum hic in
+              <lb ed="#D" n="122"/>quit, quod omnis inclinatio alicuius rei vel
+              natu<lb ed="#D" n="123" break="no"/>ralis vel voluntaria, nihil est aliud quam
+              que<lb ed="#D" n="124" break="no"/>dam impressio a primo mouente. Ex quo licet
+              <lb ed="#D" n="125"/>colligere, quod motus liberi arbitrij est impressio
+              <pb ed="#D" n="503"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>quaedam a primo mouente per liberum arbitrium.
+              <lb ed="#D" n="2"/>Quapropter libertas in actibus humanis,
+              inquan<lb ed="#D" n="3" break="no"/>tum habent rationem boni efficitur &amp; perficitur a
+              <lb ed="#D" n="4"/>diuina prouidentia.
+            </p>
+            <p xml:id="dbzsth-b2rt4e-d1e2238">
+              <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Aduerte secundo cum Caiet, circa distinctio.
+              <lb ed="#D" n="6"/>nem ordinis diuinae sapientiae, videlicet, quod vno
+              <lb ed="#D" n="7"/>modo consideratur in generali, alio modo in
+              spe<lb ed="#D" n="8" break="no"/>ciali. Notat inquam Caietanus, quod non
+              materia<lb ed="#D" n="9" break="no"/>liter, sed formaliter intelligenda sunt membra
+              di<lb ed="#D" n="10" break="no"/>stinctionis, ita sane quod gubernatio in generali
+              <lb ed="#D" n="11"/>est, prout egreditur a gubernatore vniuersali vt sic:
+              <lb ed="#D" n="12"/>in speciali vero, vt egreditur a causa particulari vt
+              <lb ed="#D" n="13"/>executiua vt sic: Dicit autem vtrobique vt sic,
+              quo<lb ed="#D" n="14" break="no"/>niam Deus non nisi gubernator totius clauditur
+              <lb ed="#D" n="15"/>sub priore membro, &amp; ipsemet Deus dans
+              praece<lb ed="#D" n="16" break="no"/>pta moralia, &amp; vt ordinans Ecclesiam, &amp; secundum
+              <lb ed="#D" n="17"/>similes rationes speciales; clauditur sub posterfore
+              <lb ed="#D" n="18"/>membro, quoniam est vr causa particularis
+              execu<lb ed="#D" n="19" break="no"/>tiua per seipsam aliquando. Ex hac doctrina
+              soluun<lb ed="#D" n="20" break="no"/>tur difficultates de peccato mortali, quomodo sit
+              <lb ed="#D" n="21"/>contra Deum &amp; amicitiam &amp; praecepta eius
+              imme<lb ed="#D" n="22" break="no"/>diate, quoniam consideratur Deus vt specialis
+              gu<lb ed="#D" n="23" break="no"/>bernator creaturae rationalis, cui specialiter
+              praece<lb ed="#D" n="24" break="no"/>pta imponit, consilia dat, &amp;cae. Quod si peccans
+              <lb ed="#D" n="25"/>mortaliter dicitur priuari ordine debito, hoc non
+              <lb ed="#D" n="26"/>contingit quatenus peccans intendat priuari, imo
+              <lb ed="#D" n="27"/>intendit bonum, &amp; sic implet ordinem diuinae
+              gu<lb ed="#D" n="28" break="no"/>bernationis, at vero declinat a quodam
+              determina<lb ed="#D" n="29" break="no"/>to ordine boni, &amp; contra illum nititur, non quia
+              <lb ed="#D" n="30"/>ille debitus ordo sit simpliciter intentus a Deo, alias
+              <lb ed="#D" n="31"/>enim semper adimpleretur diuina intentio, sed quia
+              <lb ed="#D" n="32"/>ordo ille erat debitus in esse secundum legem
+              crea<lb ed="#D" n="33" break="no"/>turae rationali impositam, sic ergo habet locum,
+              <lb ed="#D" n="34"/>quod peccator contranititur ordini diuinae
+              sapien<lb ed="#D" n="35" break="no"/>tiae in particulari.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

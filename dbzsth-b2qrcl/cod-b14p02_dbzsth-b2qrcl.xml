@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 101</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 101</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="493"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2qrcl"><!-- p1q101 -->
+        <head xml:id="dbzsth-b2qrcl-Hd1e101">Quaestio 101</head>
+        <head xml:id="dbzsth-b2qrcl-Hd1e103" type="question-title">De conditione prolis generandae quantum ad scientiam</head>
+        <p xml:id="dbzsth-b2qrcl-d1e106">
+          <lb ed="#D" n="97"/>QVAESTIO CI.
+          <lb ed="#D" n="98"/>De conditione prolis generandae
+          <lb ed="#D" n="99"/>quantum ad scientiam.
+        </p>
+        <div xml:id="dbzsth-b2qrcl-Dd1e115">
+          <head xml:id="dbzsth-b2qrcl-Hd1e117">Expositio quaestionis</head>
+          <p xml:id="dbzsth-b2qrcl-d1e119">
+            <lb ed="#D" n="100"/>Expositio Quaestionis.
+          </p>
+          <p xml:id="dbzsth-b2qrcl-d1e124">
+            <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="initial"/> Circa conclusionem articuli primi notandum
+            <lb ed="#D" n="102"/>est illam esse magis communem inter
+            Scho<lb ed="#D" n="103" break="no"/>lasticos dist. 20, quam docet Scotus q. 3. &amp;
+            AEgi<lb ed="#D" n="104" break="no"/>dius art. 2. quaest. 3. &amp; alij. Ricardus vero cadem
+            <lb ed="#D" n="105"/>distinct. artic. 2. quaest. 4. quamuis defendat hanc
+            <lb ed="#D" n="106"/>conclusionem D. Thom. tanquam probabilem,
+            <lb ed="#D" n="107"/>defendit etiam alteram opinionem tanquam
+            pro<lb ed="#D" n="108" break="no"/>babilem, quod in illo statu pueris scientia rerum
+            <lb ed="#D" n="109"/>naturalium quantum ad habitus ipsos, licet non
+            <lb ed="#D" n="110"/>thaberent eam quantum ad vsum, sicut modo
+            <lb ed="#D" n="111"/>paruulis in baptismo simul cum gratia
+            infun<lb ed="#D" n="112" break="no"/>duntur virtutes in potentijs operatiuis,
+            quam<lb ed="#D" n="113" break="no"/>uis non concedatur illis vsus earum. Et quamuis
+            <lb ed="#D" n="114"/>Richardus, non referat authorem huius
+            opinio<lb ed="#D" n="115" break="no"/>nis, illa est expressa sententia Alberti Magni cadem
+            <pb ed="#D" n="494"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>dist. 30. articulo 7. caeterum haec sententia falsa est.
+            <lb ed="#D" n="2"/>Primo. Quoniam paruuli in illo statu non poterant
+            <lb ed="#D" n="3"/>habere vsum earum scientiarum, antequam
+            habe<lb ed="#D" n="4" break="no"/>rent vsum rationis, sed post vsum rationis poterant
+            <lb ed="#D" n="5"/>facile acquirere illos habitus aut per inuentionem,
+            <lb ed="#D" n="6"/>taut per disciplinam, ergo superflue darentur a
+            prin<lb ed="#D" n="7" break="no"/>cipio. Neque est cadem ratio de virtutibus, quae
+            <lb ed="#D" n="8"/>infunduntur paruulis in baptismo. quoniam
+            huius<lb ed="#D" n="9" break="no"/>modi virtutes funt infusae per se, &amp; quae non
+            pos<lb ed="#D" n="10" break="no"/>sunt haberi per nostros actus, sed solum per
+            infu<lb ed="#D" n="11" break="no"/>sionem. Secundo. Probatur. Quoniam secundum
+            <lb ed="#D" n="12"/>probabiliorem sententiam D. Thom. 3. par. quaest.
+            <lb ed="#D" n="13"/>9. artic. 4. scientiae acquisitae non fuerunt infusae
+            <lb ed="#D" n="14"/>animae Christi a principio, sed ipse eas acquisiuit
+            <lb ed="#D" n="15"/>per inuentionem suceessu temporis, &amp; per
+            opera<lb ed="#D" n="16" break="no"/>tionem intellectus agentis, &amp; hoc magis decebat
+            <lb ed="#D" n="17"/>dignitatem Christi, ergo similiter contingeret in
+            <lb ed="#D" n="18"/>paruulis status innocentiae. Sed Marsil. opinatur
+            <lb ed="#D" n="19"/>in 2. q. 12. art. 3. quod paruuli in illo statu
+            nasce<lb ed="#D" n="20" break="no"/>rentur cum quadam scientia infusa, quae
+            necessa<lb ed="#D" n="21" break="no"/>ria erat ad dirigendam iustitiam originalem,
+            quan<lb ed="#D" n="22" break="no"/>quis caeteras scientias rerum naturalium ipsi
+            acqui<lb ed="#D" n="23" break="no"/>rerent postea, vt D. Thom. dicit. Haec tamen
+            sen<lb ed="#D" n="24" break="no"/>tentia non videtur vera. Ratio est, quoniam si
+            Mar<lb ed="#D" n="25" break="no"/>sil. loquitur de aliqua scientia infusa per se, ad eum
+            <lb ed="#D" n="26"/>modum quo in Christo domino ponimus scientiam
+            <lb ed="#D" n="27"/>inditam, hoc asseritur absque vllo fundamento.
+            <lb ed="#D" n="28"/>Si vero loquitu de aliqua scientia infusa per
+            ac<lb ed="#D" n="29" break="no"/>cidens, quae potest acquiri per nostros actus;
+            <lb ed="#D" n="30"/>haec non erat necessaria paruulis propter
+            ratio<lb ed="#D" n="31" break="no"/>nes quas fecimus contra Richardum &amp;
+            Alber<lb ed="#D" n="32" break="no"/>tum, ergo.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

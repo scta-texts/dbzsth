@@ -1,0 +1,987 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 97</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 97</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="485"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2mipc"><!-- p1q97 -->
+        <head xml:id="dbzsth-b2mipc-Hd1e101">Quaestio 97</head>
+        <head xml:id="dbzsth-b2mipc-Hd1e103" type="question-title">De his, quae pertinent ad statum primi hominis quantum ad individui conservationem</head>
+        <p xml:id="dbzsth-b2mipc-d1e106">
+          <lb ed="#D" n="89"/>QVAESTIO XCVII.
+          <lb ed="#D" n="90"/>De his, quae pertinent ad statum
+          pri<lb ed="#D" n="91" break="no"/>mi hominis quantum ad
+          indi<lb ed="#D" n="92" break="no"/>uidui conseruationem.
+        </p>
+        <p xml:id="dbzsth-b2mipc-d1e117">
+          <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est de his, quae
+          perti<lb ed="#D" n="94" break="no"/>nent ad statum primi hominis secundum
+          cor<lb ed="#D" n="95" break="no"/>pus. Et primo, quantum ad conseruationem indiuidui.
+        </p>
+        <p xml:id="dbzsth-b2mipc-d1e127">
+          <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Secundo, quantum ad conseruationem speciei.
+        </p>
+        <div xml:id="dbzsth-b2mipc-Dd1e134">
+          <head xml:id="dbzsth-b2mipc-Hd1e136">Articulus 1</head>
+          <head xml:id="dbzsth-b2mipc-Hd1e138" type="question-title">Utrum homo in statu innocentiae esset immortalis</head>
+          <p xml:id="dbzsth-b2mipc-d1e141">
+            <lb ed="#D" n="97"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="98"/>Vtrum homo in statu innocentiae esset immortalis?
+          </p>
+          <div xml:id="dbzsth-b2mipc-Dd1e148">
+            <head xml:id="dbzsth-b2mipc-Hd1e150">Summa textus</head>
+            <p xml:id="dbzsth-b2mipc-d1e152">
+              <lb ed="#D" n="99"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2mipc-d1e157">
+              <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="initial"/> Condusio est. Homo in illo statu esset
+              im<lb ed="#D" n="101" break="no"/>mortalis ex parte causae efficientis. Ratio
+              <lb ed="#D" n="102"/>est. In bomine erat quaedam vis
+              superna<lb ed="#D" n="103" break="no"/>turaliter ei a Deo indita, qua poterat
+              con<lb ed="#D" n="104" break="no"/>seruare corpus ab omni corruptione,
+              quan<lb ed="#D" n="105" break="no"/>diu ipsa anima esset Deo subiecta, ergo erat
+              <lb ed="#D" n="106"/>immortalis illo modo. Antecedens confirmat D. Tho.
+              auro<lb ed="#D" n="107" break="no"/>ritate D. Aug. lib de quaest. veteris &amp; noui testam. q. 19.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2mipc-Dd1e179">
+            <head xml:id="dbzsth-b2mipc-Hd1e181">Commentarium</head>
+            <p xml:id="dbzsth-b2mipc-d1e183">
+              <lb ed="#D" n="108"/>COMMENTARLVM.
+            </p>
+            <div xml:id="dbzsth-b2mipc-Dd1e188">
+              <head xml:id="dbzsth-b2mipc-Hd1e190">Dubium 1</head>
+              <head xml:id="dbzsth-b2mipc-Hd1e192" type="question-title">Utrum conclusio sit vera</head>
+              <p xml:id="dbzsth-b2mipc-d1e195">
+                <lb ed="#D" n="109"/>Dubitatur circa istam conclusionem; Vtrum
+                <lb ed="#D" n="110"/>illa sit vera? Pro parte negatiua arguitur
+                pri<lb ed="#D" n="111" break="no"/>mo. Si homo in illo statu non sumeret de ligno
+                vi<lb ed="#D" n="112" break="no"/>tae, absque dubio moreretur, vt patet ex illo Genes.
+                <lb ed="#D" n="113"/>3. Ne forte mittat manum suam, &amp; sumat de ligno
+                <lb ed="#D" n="114"/>vitae, &amp; comedat, &amp; viuat in aeternum; sed
+                pote<lb ed="#D" n="115" break="no"/>rat non comedere, cum esset liber, ergo poterat
+                <lb ed="#D" n="116"/>mori, ac ex consequenti non erat immortalis.
+                <pb ed="#D" n="486"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Confirmatur. Quamuis sumeret homo de ligno
+                vi<lb ed="#D" n="2" break="no"/>tae adhuc pateretur corruptionem, ergo. Probatur
+                <lb ed="#D" n="3"/>antecedens. In illo statu esset digestio cibi &amp;
+                nutri<lb ed="#D" n="4" break="no"/>tio, &amp; augmentatio, engo consumeretur calor
+                natu<lb ed="#D" n="5" break="no"/>ralis ex actione &amp; repassione, &amp; ex consequenti
+                de<lb ed="#D" n="6" break="no"/>ficeret homo.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e232">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Si homo non transiret ab illo statu in
+                <lb ed="#D" n="8"/>statum gloriae, moreretur, ergo. Probatur
+                antece<lb ed="#D" n="9" break="no"/>dens. Ille homo successu temporis senesceret, sed
+                <lb ed="#D" n="10"/>quod seneseit prope interitum est, vt dicitur ad
+                He<lb ed="#D" n="11" break="no"/>brae 8. ergo tandem senio deficeret.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e246">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Homo dicitur mortalis in hoc statu,
+                <lb ed="#D" n="13"/>quamuis possit aliqua virtute supernaturali
+                praeser<lb ed="#D" n="14" break="no"/>uaria Deo, sicut praeseruatur Elias a morte, ergo
+                e<lb ed="#D" n="15" break="no"/>tiam tunc esset mortalis. Probatur consequentia.
+                <lb ed="#D" n="16"/>Quoniam esse mortalem ex sua natura, ita
+                conue<lb ed="#D" n="17" break="no"/>nit homini in illo statu, sicut in isto.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e264">
+                <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio est nobis controuersia, &amp; cum
+                <lb ed="#D" n="19"/>haereticis, &amp; cum catholicis: quoniam Pelagiani, vt
+                <lb ed="#D" n="20"/>refert D. August lib. de haeres. c. 88. &amp; Castro libro
+                <lb ed="#D" n="21"/>2. aduersus haeres. titu. Adam, haeres, a. asserebant,
+                <lb ed="#D" n="22"/>quod Adam moreretur etiamsi non peccasset, &amp; de
+                <lb ed="#D" n="23"/>facto mortuus est, non in poenam peccati, sed
+                neces<lb ed="#D" n="24" break="no"/>sitate nature. Et Sixtus Senens. lib. 5. Biblioth.
+                san<lb ed="#D" n="25" break="no"/>ctae, annot. 36. &amp; 52. refert quosdam alias
+                catholi<lb ed="#D" n="26" break="no"/>cos, qui ex ignorantia fere docuerant istum
+                erro<lb ed="#D" n="27" break="no"/>rem. Theologi vero nonnulli affirmant hominem
+                <lb ed="#D" n="28"/>in illo statu, de facto quidem non esse moriturum,
+                <lb ed="#D" n="29"/>&amp; posse tamen mori. Quapropter non admittunt,
+                <lb ed="#D" n="30"/>quod absolute loquendo, &amp; sine addito esset
+                im<lb ed="#D" n="31" break="no"/>mortalis in illo statu. Ita Scotus in a. dist. 19. quaest.
+                <lb ed="#D" n="32"/>vnica, &amp; Gabr. quae vnica art. 2. &amp; 3. imo &amp;
+                Caieta<lb ed="#D" n="33" break="no"/>nus Gen. 2. in illa verba: Quacunque die
+                comede<lb ed="#D" n="34" break="no"/>ris, &amp;c. dicit, quod non dicimus hominem, ante
+                <lb ed="#D" n="35"/>peccatum fuisse immortalem, sed quod fuisset
+                ser<lb ed="#D" n="36" break="no"/>uandus a morte, diuina virtute. Pro decisione
+                hu<lb ed="#D" n="37" break="no"/>ius difficultatis sit
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e311">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="39"/>Homo in illo statu erat immortalis de facto, in
+                <lb ed="#D" n="40"/>hoc sensu, quod si non peccaret, nunquam
+                more<lb ed="#D" n="41" break="no"/>retur. Ista conclusio est certa secundum fidem
+                con<lb ed="#D" n="42" break="no"/>tra Pelagianos. Et probatur primo ex illo Genes.
+                <lb ed="#D" n="43"/>2. Quacunque die comederis morte morieris.
+                <lb ed="#D" n="44"/>Quem locum sic intelligunt omnes sancti Patres,
+                <lb ed="#D" n="45"/>quod si non comedisset nunquam mortuus fuisset.
+                <lb ed="#D" n="46"/>Et D. Hlierony, in lib. 2. de traditio. Hebraicis
+                di<lb ed="#D" n="47" break="no"/>cit, quod Symmachus melius transtulit:
+                Quacun<lb ed="#D" n="48" break="no"/>que die comederis, eris mortalis.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e338">
+                Praeterea Sapien.
+                <lb ed="#D" n="49"/>1. dicitur: Deus mortem non fecit, &amp;c. Et cap. 2.
+                <lb ed="#D" n="50"/>Deus creauit hominem inexterminabilem: inuidia
+                <lb ed="#D" n="51"/>autem diaboli intrauit mors in orbem terrarum.
+                <lb ed="#D" n="52"/>Denique ad Roman. 5. dicitur; Por vnum
+                homi<lb ed="#D" n="53" break="no"/>nem-intrauit peccatum in mundum, &amp; per
+                pecca<lb ed="#D" n="54" break="no"/>tum mors, &amp; sic in omnes homines mors
+                pertran<lb ed="#D" n="55" break="no"/>sijt. His testimonijs vsus est Diuus August. contra
+                <lb ed="#D" n="56"/>Pelagianos lib. 1. hypogn. circa princ. Probatur
+                se<lb ed="#D" n="57" break="no"/>cundo diffinitionibus Conciliorum: Nam in
+                con<lb ed="#D" n="58" break="no"/>cilio Mileuitano capituloi. habetur, Quicunque
+                <lb ed="#D" n="59"/>dicit, Adam primum hominem mortalem factum,
+                <lb ed="#D" n="60"/>ita vt siue peccaret, siue non peccaret, moreretur
+                <lb ed="#D" n="61"/>in corpore, hoc est, e vita decederet, non merito
+                <lb ed="#D" n="62"/>peccati, sed necessitate naturae, anathema sit.
+                Ean<lb ed="#D" n="63" break="no"/>dem diffinitionem ad literam habet Concilium
+                <lb ed="#D" n="64"/>Africanum tempore Bonifacij I. canone 76.
+                habe<lb ed="#D" n="65" break="no"/>tur de consecratione, dist, 4. cap. Placuit.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e377">
+                Confir<lb ed="#D" n="66" break="no"/>matur ex Concil. Trident. Sessio. 5. cano. 1. &amp;2.
+                <lb ed="#D" n="67"/>vbi definitur primum hominem per peccatum
+                <lb ed="#D" n="68"/>incurrisse mortem, quam Deus illi comminatus
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>est.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e390">
+                Tertio probatur ex communi omnium
+                Sancto<lb ed="#D" n="70" break="no"/>rum Patrum sententia &amp; consensu, sed sufficiat
+                no<lb ed="#D" n="71" break="no"/>bis locus D. Aug. lib. 13. de Ciuit. c. 15. vbi dicit,
+                <lb ed="#D" n="72"/>Constat inter Christianos veraciter catholicam
+                fi<lb ed="#D" n="73" break="no"/>dem, etiam ipsam nobis mortem corporis non lege
+                <lb ed="#D" n="74"/>naturae, qua nullam mortem Deus homini fecit,
+                <lb ed="#D" n="75"/>sed merito inflictam esse peccati.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e406">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="77"/>Homo in illo statu deberet dici absolute &amp;
+                sim<lb ed="#D" n="78" break="no"/>pliciter immortalis. Ista conclusio asseritur contra
+                <lb ed="#D" n="79"/>Theologos supra citatos. Et est D. Tho. art. 1. &amp; in
+                <lb ed="#D" n="80"/>illa dist. 19. quaest. vnica, artic. 2. quam docent ex
+                <lb ed="#D" n="81"/>antiquioribus dist. 19. Albertus &amp; Diu. Bonauent.
+                <lb ed="#D" n="82"/>AEgid. Ricar. &amp; Durand. qui omnes absque vllo
+                <lb ed="#D" n="83"/>addito concedunt hominem in illo statu fuisse
+                im<lb ed="#D" n="84" break="no"/>mortalem. Item colligitur conclusio ex D. Chrys.
+                <lb ed="#D" n="85"/>homil. 11. ad populum, &amp; apertius homil. as. vbi
+                <lb ed="#D" n="86"/>absolute docet, quod corpus hominis in paradiso
+                <lb ed="#D" n="87"/>non erat corruptibile &amp; mortale, sed per peccatum
+                <lb ed="#D" n="88"/>l tale factum est. In cuius confirmationem adducit
+                <lb ed="#D" n="89"/>illud Sap, 2. Inuidia diaboli mors introiuit, &amp;c. &amp;
+                <lb ed="#D" n="90"/>D. August. in lib. quaest. vet. &amp; non testam q. 19.
+                <lb ed="#D" n="91"/>&amp; lib. 22. de Ciuit. cap. 30. absolute etiam docet,
+                <lb ed="#D" n="92"/>primum hominem habuisse immortalitatem per
+                <lb ed="#D" n="93"/>quam posset non mori, &amp; hanc perdidisse per
+                pec<lb ed="#D" n="94" break="no"/>catum, &amp; ad eundem modum loquuntur alij sancti
+                <lb ed="#D" n="95"/>Patres. Secundo probatur ratione. Manente illo
+                <lb ed="#D" n="96"/>statu, in quo erat plena subiectio animae ad Deum,
+                <lb ed="#D" n="97"/>repugnabat illi statui mors &amp; corruptio, ergo
+                ab<lb ed="#D" n="98" break="no"/>solute dicerentur immortales secundum corpus,
+                <lb ed="#D" n="99"/>sicut quoniam beati in patria stante visione
+                beatifi<lb ed="#D" n="100" break="no"/>ca non possunt peccare, absolute dicuntur
+                impec<lb ed="#D" n="101" break="no"/>cabiles.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e467">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e473">
+                <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Homo etiam in illo statu, si consideretur
+                abso<lb ed="#D" n="104" break="no"/>lute, &amp; secundum sua principia naturalia, erat
+                mor<lb ed="#D" n="105" break="no"/>talis. In hac conclusione conueniunt cum D. Tho.
+                <lb ed="#D" n="106"/>vniuersi Theologi in illa dist. 19. quam
+                conclusio<lb ed="#D" n="107" break="no"/>nem explicat egregie D. Tho. in 1. 2. quaest. 85. art. 6.
+                <lb ed="#D" n="108"/>Et probatur. Quia esse mortale vel corruptibile,
+                <lb ed="#D" n="109"/>est praedicatum conueniens homini intrinsece
+                ra<lb ed="#D" n="110" break="no"/>tione materiae, vt etiam D. Tho. docet in art. I.
+                er<lb ed="#D" n="111" break="no"/>go absolute secundum hanc considerationem est
+                <lb ed="#D" n="112"/>mortalis. Denique Diuus Gregor. lib. 4. moral.
+                <lb ed="#D" n="113"/>capitulo 30. docet conclusiones a &amp;3. his verbis:
+                <lb ed="#D" n="114"/>Primus homo sic est immortalis conditus, vt si
+                ta<lb ed="#D" n="115" break="no"/>men peccaret mori posset: &amp; sic est mortalis
+                con<lb ed="#D" n="116" break="no"/>ditus, vt si non peccaret, posset etiam non mori.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e507">
+                <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Hanc etiam conclusionem docet Sanctus Thomas supra
+                <lb ed="#D" n="118"/>quaestione 76. articu scilicet ad primum.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e515">
+                <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="initial"/> QVARTA CONCLVSIO.
+                <lb ed="#D" n="120"/>Illa immortalitas quam habuit primus homo,
+                <lb ed="#D" n="121"/>erat supernaturalis absolute &amp; simpliciter. Ista
+                con<lb ed="#D" n="122" break="no"/>clusio asseritur a Oiu. Thom. in articu. 1. vbi dicit,
+                <lb ed="#D" n="123"/>quod procedit ex virtute supernaturali diuinitus
+                <lb ed="#D" n="124"/>data, &amp; idem docet in illa d. so, artic. 4. est autem
+                <lb ed="#D" n="125"/>contra Scotum eadem dist, quaest. vnica, &amp; contra
+                <lb ed="#D" n="126"/>Durandum quaest. 1. asserentem, quod erat partim
+                <lb ed="#D" n="127"/>naturalis, &amp; partim supernaturalis. Cui
+                consen<lb ed="#D" n="128" break="no"/>tiunt aliqui discipuli D. Thom. Probatur primo:
+                <lb ed="#D" n="129"/>Illa immortalitas erat supra omnia principia
+                natu<lb ed="#D" n="130" break="no"/>ralia hominis de cuius natura est, quod sit
+                corru<lb ed="#D" n="131" break="no"/>ptibilis ratione materiae, ergo. Secundo. Illa quae
+                <lb ed="#D" n="132"/>funt naturalia in homine manserunt integra post
+                <pb ed="#D" n="487"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>peccatum, sicut etiam de angelis dicit D. Dionys.
+                <lb ed="#D" n="2"/>c. 4. de diuin. nomin, sed illa immortalitas nullo
+                <lb ed="#D" n="3"/>modo mansit post peccatum, ergo erat omnino
+                <lb ed="#D" n="4"/>supernaturalis. Verum est tamen quod posset dici
+                <lb ed="#D" n="5"/>naturalis in eo sensu quo solet vocari naturale,
+                il<lb ed="#D" n="6" break="no"/>lud quod habetur ab exordio natiuitatis: sicuti
+                <lb ed="#D" n="7"/>Sap. 12. malitia hominum vocatur naturalis, &amp; ipsa
+                <lb ed="#D" n="8"/>iustitia originalis vocatur naturalis, quoniam ab
+                <lb ed="#D" n="9"/>ipsa natiuitate daretur homini sicut docet D. Tho.
+                <lb ed="#D" n="10"/>4. contra gentes capit. 52. ad 6. rationem, &amp;
+                expli<lb ed="#D" n="11" break="no"/>cat Ferrariensis.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e577">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Sed difficultas est, vnde proueniebat homini
+                <lb ed="#D" n="13"/>immortalitas: nam D. Thom. in articulo docet,
+                <lb ed="#D" n="14"/>quod proueniebat ex quadam virtute
+                supernatura<lb ed="#D" n="15" break="no"/>li, diuinitus data homini, per quam poterat
+                praeser<lb ed="#D" n="16" break="no"/>uare corpus ab omni corruptione, sed non explicat
+                <lb ed="#D" n="17"/>aperte quae esset illa virtus, pro cuius explicatione.
+                <lb ed="#D" n="18"/>Sit
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e596">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="centred"/> QVINTA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e603">
+                <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Illa virtus data, homini diuinitus, de qua D.
+                <lb ed="#D" n="21"/>Thom. agit non erat distincta ab ipsa iustitia
+                origi<lb ed="#D" n="22" break="no"/>nali. Ad cuius explicationem notandum est, quod
+                <lb ed="#D" n="23"/>illa immortalitas proueniebat ex multiplici capite.
+                <lb ed="#D" n="24"/>Primo ex ipsa iustitia originali per quam ipsum
+                <lb ed="#D" n="25"/>corpus suscipiebat vigorem quendam, ne posset
+                lae<lb ed="#D" n="26" break="no"/>di a contrarijs, &amp; ne calor naturalis per actionem
+                <lb ed="#D" n="27"/>&amp; passionem debilitaretur: sicut debilitatur in
+                no<lb ed="#D" n="28" break="no"/>bis post peccatum. Secundo proueniebat ex
+                vigi<lb ed="#D" n="29" break="no"/>lantiffima prudentia ipsius hominis, per quam sibi
+                <lb ed="#D" n="30"/>caueret ab omni causa corruptionis tam intrinseca
+                <lb ed="#D" n="31"/>quam extrinseca. Tertio proueniebat ex speciali
+                <lb ed="#D" n="32"/>Dei prouidentia circa hominem, &amp; continua
+                ange<lb ed="#D" n="33" break="no"/>lorum custodia. Quarto proueniebat ex fructu ligni
+                <lb ed="#D" n="34"/>vitae, per quem prohiberetur omnis corruptio
+                cor<lb ed="#D" n="35" break="no"/>poris. Has quatuor causas assignat Diuus Thom. in
+                <lb ed="#D" n="36"/>hac quaestione articulo primo &amp; articu: secundo, &amp;
+                <lb ed="#D" n="37"/>in quaestio. 2a. de veritate articulo 9. Ex quibus
+                lo<lb ed="#D" n="38" break="no"/>cis facile colligi possunt, vide etiam in secundum
+                di<lb ed="#D" n="39" break="no"/>stinctione 19. quaestione 2. articul. 4. Hoc supposito
+                <lb ed="#D" n="40"/>probatur primo conclusio ex communi consensu
+                <lb ed="#D" n="41"/>omnium Theologorum, qui recte sentiunt in illa
+                <lb ed="#D" n="42"/>distinct. 19. quorum est ista conclusio. Secundo
+                pro<lb ed="#D" n="43" break="no"/>batur. Pluralitas sine necessitate non est
+                admitten<lb ed="#D" n="44" break="no"/>da, sed iustitia originalis poterat efficere id, quod
+                <lb ed="#D" n="45"/>illa qualitas efficeret si esset distincta, ergo.
+                Proba<lb ed="#D" n="46" break="no"/>tur minor. Quoniam vt supra saepe diximus, per
+                iu<lb ed="#D" n="47" break="no"/>stitiam originalem haberet homo corpus omnino
+                <lb ed="#D" n="48"/>sibi subiectum, &amp; ex consequenti poterat, illud
+                prae<lb ed="#D" n="49" break="no"/>seruare a corruptione.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e672">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="centred"/> SEXTA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e678">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> In corpore primi hominis non erat aliqua
+                qua<lb ed="#D" n="52" break="no"/>litas inhaerens, per quam fieret immortalis, praeter
+                <lb ed="#D" n="53"/>quatuor qualitates supra positas. Probatur primo.
+                <lb ed="#D" n="54"/>Quoniam D. Tho. artic. 1. in praesenti quaestione
+                <lb ed="#D" n="55"/>sic dicit; Non enim corpus eius erat indissolubile
+                <lb ed="#D" n="56"/>per aliquem immortalitatis vigorem in eo
+                existen<lb ed="#D" n="57" break="no"/>tem. Secundo, quoniam in articulo 3. ad primum
+                <lb ed="#D" n="58"/>dicit, Dictum est autem supra, videlicet articulo I.
+                <lb ed="#D" n="59"/>quod immortalitas primi status erat secundum
+                <lb ed="#D" n="60"/>quandam vim supernaturalem in anima
+                residen<lb ed="#D" n="61" break="no"/>tem, non autem secundum aliquam dispositionem
+                <lb ed="#D" n="62"/>corpori inhaerentem, ergo.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e708">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra hanc conclusionem potest obijci
+                lo<lb ed="#D" n="64" break="no"/>cus Diui Thomae a. contra gentes, capitulo
+                octua<lb ed="#D" n="65" break="no"/>gesimoprimo, quod Deus aliquam dispositionem
+                <lb ed="#D" n="66"/>dederit corpori primi hominis ad hoc vt posset ab
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="67"/>anima incorruptibile praeseruari, quam
+                dispositio<lb ed="#D" n="68" break="no"/>nem ibi appellat incorruptibilitatem, &amp; dicit illam
+                <lb ed="#D" n="69"/>esse datam corpori, vt conuenienter suae formae,
+                <lb ed="#D" n="70"/>coaptaretur, &amp; vt per illam possit perpetuo, viuere.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e731">
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Ad hanc obiectionem Ferr. ait, q. D. Tho. in
+                <lb ed="#D" n="72"/>hac q. negat corpus primi hominis fuisse
+                incorru<lb ed="#D" n="73" break="no"/>ptibile per formam sibi inhaerentem, quae
+                confer<lb ed="#D" n="74" break="no"/>ret illi incorruptibilitatem formaliter.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e743">
+                At vero in
+                <lb ed="#D" n="75"/>4. cont. gent. loquitur de dispositione in genere
+                <lb ed="#D" n="76"/>causae materialis, per quam corpus ipsum fieret
+                ap<lb ed="#D" n="77" break="no"/>tum &amp; dispositum vt ab anima consequeretur
+                in<lb ed="#D" n="78" break="no"/>corruptibilitatem. Sed ista responsio non est ad
+                <lb ed="#D" n="79"/>mentem D. Tho. Primo, quoniam D. Tho. in locis
+                <lb ed="#D" n="80"/>citatis in 6. conclusione absolute docet, quod
+                il<lb ed="#D" n="81" break="no"/>la immortalitas non erat per aliquam
+                dispositio<lb ed="#D" n="82" break="no"/>nem inhaerentem corpori, neque vnquam
+                distin<lb ed="#D" n="83" break="no"/>xit de dispositione in genere causae materialis, vel
+                <lb ed="#D" n="84"/>formalis. Secundo, quoniam D. Tho. in 4. cont.
+                <lb ed="#D" n="85"/>gent. illam dispositionem vocat
+                incorruptibilita<lb ed="#D" n="86" break="no"/>tem, dispositio autem in genere causae materialis,
+                <lb ed="#D" n="87"/>non poterat dici incorruptibilitas: sed deberet
+                <lb ed="#D" n="88"/>dici dispositio ad incorruptibilitatem. Ad locum
+                <lb ed="#D" n="89"/>vero D. Tho. aperta est responsio, si attente
+                le<lb ed="#D" n="90" break="no"/>gatur eius doctrina in illo loco, &amp; in hac qu. art. 3.
+                <lb ed="#D" n="91"/>quod D. Tho. non loquitur de aliqua dispositione
+                <lb ed="#D" n="92"/>reali quae corpori inhaereat ad suscipiendum
+                effe<lb ed="#D" n="93" break="no"/>ctum immortalitatis ab anima: sed potius ipsum
+                <lb ed="#D" n="94"/>effectum immortalitatis, quem suscipiebat ab
+                ani<lb ed="#D" n="95" break="no"/>ma, mediante iustitia originali, vocat dispositio.
+                <lb ed="#D" n="96"/>nem, propterea quod per illam perpetuo viueret,
+                <lb ed="#D" n="97"/>&amp; ex consequenti esset coaptata rationali, quae
+                per<lb ed="#D" n="98" break="no"/>petuo viuit. Ad suscipiendam autem hanc
+                incorru<lb ed="#D" n="99" break="no"/>ptibilitatem, non oportet ponere in corpore
+                ho<lb ed="#D" n="100" break="no"/>minis dispositionem inhaerentem in genere causae
+                <lb ed="#D" n="101"/>materialis: quoniam illa immortalitas non erat ipsi
+                <lb ed="#D" n="102"/>corpori intrinseca, sed proueniebat ab extrinseco
+                <lb ed="#D" n="103"/>per virtutem iustitiae originalis existentis in anima,
+                <lb ed="#D" n="104"/>&amp; per alias causas extrinsecas quas notauimus
+                <lb ed="#D" n="105"/>conclusione5.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e814">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur ex
+                do<lb ed="#D" n="107" break="no"/>dtrina D. Tho. art. 3. ad tertium, quod homo in il.
+                <lb ed="#D" n="108"/>lo statu habuit praeceptum comedendi tempore
+                de<lb ed="#D" n="109" break="no"/>bito: sic adeo vt peccaret mortaliter si non
+                come<lb ed="#D" n="110" break="no"/>deret. Quapropter, manente illo statu innocentiae,
+                <lb ed="#D" n="111"/>non potuit non comedere, quod si comederet,
+                per<lb ed="#D" n="112" break="no"/>petuo conseruaretur.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e833">
+                Ad confirmationem
+                respon<lb ed="#D" n="113" break="no"/>detur, quod quamuis fieret aliqua deperditio
+                hu<lb ed="#D" n="114" break="no"/>midi radicalis, non tamen omnino deperderetur:
+                <lb ed="#D" n="115"/>vt D. Thom. art. 3. ad primum dicit, de quo
+                dice<lb ed="#D" n="116" break="no"/>mus art 2. &amp; 4.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e844">
+                <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="118"/>homo nunquam posset mori in illo statu, quoniam
+                <lb ed="#D" n="119"/>vel sumeret de ligno vitae, quando opus esset, vel
+                <lb ed="#D" n="120"/>transferretur ad statum gloriae, vt D. Tho. art.
+                <lb ed="#D" n="121"/>4 dicit.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e858">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur nego consequentiam.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e864">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> Quoniam in statu innocentiae, illa esset lex
+                ordina<lb ed="#D" n="124" break="no"/>ria, &amp; propria illius status conditio, quod homo
+                <lb ed="#D" n="125"/>nunquam moreretur. Et propterea absolute potuit
+                <lb ed="#D" n="126"/>dici immortalis. Caeterum in hoc statu nulla esset
+                <lb ed="#D" n="127"/>talis lex, sed speciale priuilegium alicuius hominis.
+                <lb ed="#D" n="128"/>Et propterea non potest dici immortalis absolute.
+                <lb ed="#D" n="129"/>De alijs quae in hoc poterant artic. disputari, vide
+                <lb ed="#D" n="130"/>D. Thom. &amp; Doctores in 2. d. 19.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2mipc-Dd1e888">
+          <head xml:id="dbzsth-b2mipc-Hd1e890">Articulus 2</head>
+          <head xml:id="dbzsth-b2mipc-Hd1e892" type="question-title">Utrum homo in statu innocentiae fuisset passibilis</head>
+          <p xml:id="dbzsth-b2mipc-d1e895">
+            <pb ed="#D" n="488"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS SECVNDVS
+            <lb ed="#D" n="2"/>Etrum homo in statu innocentiae fuisset passibi lis?
+          </p>
+          <div xml:id="dbzsth-b2mipc-Dd1e906">
+            <head xml:id="dbzsth-b2mipc-Hd1e908">Summa textus</head>
+            <p xml:id="dbzsth-b2mipc-d1e910">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2mipc-d1e915">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Opima conclusio. Primus homo in ille statu non esset
+              pas<lb ed="#D" n="5" break="no"/>sibilis passsione, quae remoueret ipsum a sua
+              dispositio<lb ed="#D" n="6" break="no"/>ne naturali. Ratio. Homo in illo statu erat
+              immorta<lb ed="#D" n="7" break="no"/>lis, ut patuit articulo praecedenti, ergo &amp; impassibilis, quia
+              <lb ed="#D" n="8"/>illa passio semper disponit ad corruptionem, &amp; ad mortem.
+            </p>
+            <p xml:id="dbzsth-b2mipc-d1e929">
+              <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Passione communiter dicta &amp;
+              perfe<lb ed="#D" n="10" break="no"/>Etiua naturae, homo in illo statu erat passibilis &amp; quantum
+              <lb ed="#D" n="11"/>ad animam &amp; quantum ad corpus. Ratio. Quia sentiebat,
+              <lb ed="#D" n="12"/>dormiebat, &amp;c. ergo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2mipc-Dd1e942">
+            <head xml:id="dbzsth-b2mipc-Hd1e944">Commentarium</head>
+            <p xml:id="dbzsth-b2mipc-d1e946">
+              <lb ed="#D" n="13"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2mipc-Dd1e951">
+              <head xml:id="dbzsth-b2mipc-Hd1e953">Dubium 1</head>
+              <head xml:id="dbzsth-b2mipc-Hd1e955" type="question-title">An prima conclusio D. Thomae sit vera</head>
+              <p xml:id="dbzsth-b2mipc-d1e958">
+                <lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est de conclusione 1. D. Tho, videtur
+                <lb ed="#D" n="15"/>enim falsa. Primo. Nam homo in illo statu
+                <lb ed="#D" n="16"/>per actionem caloris naturalis, deperderet partem
+                <lb ed="#D" n="17"/>aliquam praeexistentis materiae proprie, ergo esset
+                <lb ed="#D" n="18"/>ibi passio proprie dicta.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e972">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. In illo statu innocentiae esse fames,
+                <lb ed="#D" n="20"/>alias enim, si homo sumeret de ligno vitae absque
+                <lb ed="#D" n="21"/>vlla fame peccaret venialiter, quod peccatum non
+                <lb ed="#D" n="22"/>poterat esse in illo statu secundum doctrinam D.
+                <lb ed="#D" n="23"/>Tho. in 1. 2. quaest. 89. artic. 3, sed fames importat
+                <lb ed="#D" n="24"/>passionem proprie dictam, ergo.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e989">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Scotus in illa dist. 19. quaes vnica, censet
+                homi<lb ed="#D" n="26" break="no"/>nem in illo statu passibilem fuisse passione proprie
+                <lb ed="#D" n="27"/>dicta. Nihilominus tamen conclusio D. Thom. &amp;
+                <lb ed="#D" n="28"/>eius rationes maiorem probabilitatem habent. Pro
+                <lb ed="#D" n="29"/>quarum intelligentia vide ipsum Di. Thom. in 2.
+                <lb ed="#D" n="30"/>distin. 19, arti. 3.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1007">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur ex
+                do<lb ed="#D" n="32" break="no"/>ctrina Di. Thom. &amp; Caiet. articu. 3. sequenti circa
+                <lb ed="#D" n="33"/>primum &amp; secundum, quod per actionem caloris
+                <lb ed="#D" n="34"/>naturalis aliquid deperderetur humidi radicalis,
+                <lb ed="#D" n="35"/>caeterum nunquam omnino consumeretur, quia
+                <lb ed="#D" n="36"/>auxilio ligni vitae restauraretur deperditum, vt
+                ex<lb ed="#D" n="37" break="no"/>plicabimus artic. quarto. Respondetur secundo,
+                <lb ed="#D" n="38"/>quod per nutritionem illam corpus hominis non
+                <lb ed="#D" n="39"/>pateretur illo genere passionis propter virtutem
+                <lb ed="#D" n="40"/>animae habentis iustitiam originalem, sed passio illa
+                <lb ed="#D" n="41"/>teneret se ex parte alimenti tantum. Tertio
+                respon<lb ed="#D" n="42" break="no"/>detur, quod quamuis in illo statu esset eiusmodi
+                <lb ed="#D" n="43"/>passio per nutritionem, tamen illa esset perfectiua,
+                <lb ed="#D" n="44"/>&amp; conueniens naturae hominis, non autem
+                induce<lb ed="#D" n="45" break="no"/>ret disproportionem humorum, quod esset malum
+                <lb ed="#D" n="46"/>ipsius hominis.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1045">
+                <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod illi statui
+                <lb ed="#D" n="48"/>non erat disconueniens fames, quae importat
+                appe<lb ed="#D" n="49" break="no"/>titum cibi conuenientis ad conseruationem
+                indi<lb ed="#D" n="50" break="no"/>uidui. Ceterum eiusmodi appetitus in illo statu non
+                <lb ed="#D" n="51"/>procedebat ex passione inordinata, aut quae
+                afflige<lb ed="#D" n="52" break="no"/>ret animam: sed quando opus esset, &amp; quantum
+                <lb ed="#D" n="53"/>opus esset secundum rectam rationem, homo
+                ap<lb ed="#D" n="54" break="no"/>peteret cibum, &amp; comederet. Et ita docet D. Tho.
+                <lb ed="#D" n="55"/>articu. 3. ad tertium &amp; quartum. Imo vero &amp; Di.
+                <lb ed="#D" n="56"/>August. id docet lib. quarto contra Iulianum: c. 14.
+                <lb ed="#D" n="57"/>qui locus est maxime notandus pro dicendis artic.
+                <lb ed="#D" n="58"/>sequenti.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2mipc-Dd1e1078">
+          <head xml:id="dbzsth-b2mipc-Hd1e1080">Articulus 3</head>
+          <head xml:id="dbzsth-b2mipc-Hd1e1082" type="question-title">Utrum homo in statu innocentiae indigebat cibis</head>
+          <p xml:id="dbzsth-b2mipc-d1e1085">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="59"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="60"/>Vtrum homo in statu imocentiae indigebat cibis?
+          </p>
+          <div xml:id="dbzsth-b2mipc-Dd1e1094">
+            <head xml:id="dbzsth-b2mipc-Hd1e1096">Summa textus</head>
+            <p xml:id="dbzsth-b2mipc-d1e1098">
+              <lb ed="#D" n="61"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2mipc-d1e1103">
+              <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio. Quia homo in illa
+              <lb ed="#D" n="63"/>statu agebat vitam animalem, sed ad hanc vitam
+              <lb ed="#D" n="64"/>necessario pertinent opera animae vegetatiuae, ex
+              <lb ed="#D" n="65"/>quibus vnum est, alimento vti, &amp; nutriri, vt constat ex
+              <lb ed="#D" n="66"/>Arist. 2. de ani. C. 4. tex. 34. ergo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2mipc-Dd1e1118">
+            <head xml:id="dbzsth-b2mipc-Hd1e1120">Commentarium</head>
+            <p xml:id="dbzsth-b2mipc-d1e1122">
+              <lb ed="#D" n="67"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2mipc-Dd1e1127">
+              <head xml:id="dbzsth-b2mipc-Hd1e1129">Dubium 1</head>
+              <head xml:id="dbzsth-b2mipc-Hd1e1131" type="question-title">Utrum conclusio D. Thomae sit vera</head>
+              <p xml:id="dbzsth-b2mipc-d1e1134">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Dubitatur de conclusione Di. Thom. Vtrum
+                <lb ed="#D" n="69"/>fit vera? Et videtur quod non. Primo. Quia
+                <lb ed="#D" n="70"/>homo in illo statu erat incorruptibilis, ergo non
+                in<lb ed="#D" n="71" break="no"/>digebat cibis. Probatur consequentia. Quia cibi
+                or<lb ed="#D" n="72" break="no"/>dinantur ad conseruationem vitae, ne fame &amp;
+                ine<lb ed="#D" n="73" break="no"/>dia consumatur. Confirmatur. Nam in
+                resurrectio<lb ed="#D" n="74" break="no"/>ne non erit vsus ciborum, quia homines resurgent
+                <lb ed="#D" n="75"/>immortales, ergo neque in illo statu esset talis vsus
+                <lb ed="#D" n="76"/>eadem ratione.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1157">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Secundo: Si cibis vtebatur Adam contra
+                defe<lb ed="#D" n="78" break="no"/>ctum, necesse fuit fieri digestionem, &amp; impuri
+                ege<lb ed="#D" n="79" break="no"/>stionem, talibus autem subiacere miserrimum est,
+                <lb ed="#D" n="80"/>ergo in primo statu miserrimae necessitati
+                fubiacuis<lb ed="#D" n="81" break="no"/>set homo.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1171">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est, quod Di. Augus lib. a. contra
+                <lb ed="#D" n="83"/>Iulian. c. 11. refert, quod nonnulli diuini eloquij
+                tra<lb ed="#D" n="84" break="no"/>ctatores non contemptibiles, docuerunt, primos
+                <lb ed="#D" n="85"/>parentes in illo statu non indiguisse eiusmodi cibo
+                <lb ed="#D" n="86"/>corporali, vt ea sola in paradiso voluptas &amp;
+                alimo<lb ed="#D" n="87" break="no"/>nia fuisse existimetur, qua delectantur corda
+                sa<lb ed="#D" n="88" break="no"/>pientum. Et Diuus Augustinus non refert, quis
+                fue<lb ed="#D" n="89" break="no"/>rit iste autor huius opinionis, sed mihi videtur
+                il<lb ed="#D" n="90" break="no"/>lam docuisse aperte Gregor. Nyssen. lib. de
+                opifi<lb ed="#D" n="91" break="no"/>cio hominis cap. 19. &amp; 20. Alij vero quos refert D.
+                <lb ed="#D" n="92"/>Thom. in 2. dist. 19. quaest. vnica, arti. 2. ad
+                secun<lb ed="#D" n="93" break="no"/>dum, dicunt, quod nulla dissolutio vel perditio
+                fa<lb ed="#D" n="94" break="no"/>cta fuisset in corpore Adae &amp; quod cibus ab eo non
+                <lb ed="#D" n="95"/>sumebatur ad restaurationem deperditi, sed contra
+                <lb ed="#D" n="96"/>hunc defectum communem omni creaturae, qui
+                <lb ed="#D" n="97"/>est vertibilitas in nihil. Alij autem quos refert
+                Abu<lb ed="#D" n="98" break="no"/>lens. Genes. 53. quaestione;55. inquiunt, quod cibus
+                <lb ed="#D" n="99"/>ille, quem tunc sumerent homines, non
+                conuertere<lb ed="#D" n="100" break="no"/>tur in substantiam aliti, sed ipsa substantia cresceret
+                <lb ed="#D" n="101"/>in seipsa, sicut quando Christus multiplicauit
+                pa<lb ed="#D" n="102" break="no"/>nes, de qua multiplicatione supra egimus
+                quaestio<lb ed="#D" n="103" break="no"/>ne 92. ar. 3.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1223">
+                <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1229">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Homo in illo statu indigeret cibis
+                corporali<lb ed="#D" n="106" break="no"/>bus. Haec conclusio est contra primam sententiam,
+                <lb ed="#D" n="107"/>quam optima ratione probat hic Di. Tho. &amp; eam
+                <lb ed="#D" n="108"/>tenet Di. August. in loco citato, vbi dicit, quod
+                po<lb ed="#D" n="109" break="no"/>tius vult ad literam, de cibo corporali intelligere
+                il<lb ed="#D" n="110" break="no"/>la, quae habentur Gen. 1. &amp; 2. quam spiritualiter.
+                <lb ed="#D" n="111"/>Et ista est communis sententia omnium
+                Sancto<lb ed="#D" n="112" break="no"/>rum Ecclesiae, &amp; illam conuincit ratio. Di. Tho.
+                <lb ed="#D" n="113"/>quae desumpta est ex Di. Augusti. lib. 3. de Ciuita.
+                <lb ed="#D" n="114"/>capite 20. vbi docet, quod cum primus homo in
+                il<lb ed="#D" n="115" break="no"/>lo statu non haberet corpus spirituale, quale
+                futu<lb ed="#D" n="116" break="no"/>rum est in vltima resurrectione, indigebat cibis, &amp;
+                <lb ed="#D" n="117"/>alimentis vtebatur.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1261">
+                <pb ed="#D" n="489"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>SECVNDA CONCLVSIO.
+                <lb ed="#D" n="2"/>Homo in illo statu conuerteret alimentum in
+                <lb ed="#D" n="3"/>substantiam suam, &amp; sumeret ipsum non contra
+                de<lb ed="#D" n="4" break="no"/>fectum vertibilitatis iu nihil, sed ad restaurationem
+                <lb ed="#D" n="5"/>deperdiri. Haec conclusio est contra alias duas
+                sen<lb ed="#D" n="6" break="no"/>tentias, &amp; eam habet D. Thom. hic; &amp; prima pars
+                <lb ed="#D" n="7"/>patet, Primo quidem quia eam manifeste
+                conuin<lb ed="#D" n="8" break="no"/>¡cit ratio D. Tho. Secundo, quia de ratione
+                alimen<lb ed="#D" n="9" break="no"/>ti est, vt conuertatur in substantiam illius quod
+                ali<lb ed="#D" n="10" break="no"/>tur, vr patet 1. de Generat. c. 5. de quo nos ibi
+                mul<lb ed="#D" n="11" break="no"/>ta diximus, &amp; homines in illo statu vterentur
+                ali<lb ed="#D" n="12" break="no"/>mentis, ergo. Tertio. Quia alias homines in illo
+                <lb ed="#D" n="13"/>statu non nutrirentur nec augerentur, hoc autem
+                <lb ed="#D" n="14"/>est falsum, ergo. Secunda vero pars, praeterquam,
+                <lb ed="#D" n="15"/>quod est D. Tho. hic, &amp; in secundum, vbi supra
+                <lb ed="#D" n="16"/>sequitur ex primam. Cibus enim sumitur ad
+                restaura<lb ed="#D" n="17" break="no"/>tionem deperditi, ad augmentum corporis in
+                quan<lb ed="#D" n="18" break="no"/>titate perfecta, &amp; ad multiplicationem speciei per
+                <lb ed="#D" n="19"/>viam seminalem, secundum quod nutritiua,
+                aug<lb ed="#D" n="20" break="no"/>mentatiuae &amp; vegetatiuae deseruit, &amp; propter hoc
+                <lb ed="#D" n="21"/>conuertitur in substantiam aliti. Praeterea. Quia
+                ri<lb ed="#D" n="22" break="no"/>diculum videtur dicere, quod cibus tunc
+                sumeba<lb ed="#D" n="23" break="no"/>tur contra illum defectum communem omni
+                crea<lb ed="#D" n="24" break="no"/>turae, qui est vertibilitas in nihil, quia secundum
+                <lb ed="#D" n="25"/>hoc etiam corpora caelestia cibis indigerent, &amp;
+                e<lb ed="#D" n="26" break="no"/>tiam incorporeae substantiae, praecipue cum contra
+                <lb ed="#D" n="27"/>hunc defectum cibis subueniri non possit.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1326">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Ex hac conclusione sequitur id quod colligit Caie.
+                <lb ed="#D" n="29"/>ex solutione D. Tho. ad secundum, quod aliqua
+                <lb ed="#D" n="30"/>deperditio humidi fiebat in illo statu: quod etiam
+                <lb ed="#D" n="31"/>expresse concedit D. Tho. in 2. dist. 19. vbi supra.
+                <lb ed="#D" n="32"/>In quo loco ait, quod oportet ponere quod aliqua
+                <lb ed="#D" n="33"/>particularis deperditio in corpore Adae fieret: non
+                <lb ed="#D" n="34"/>tamen poterat subsequi dissolutio propter hanc
+                de<lb ed="#D" n="35" break="no"/>perditionem in toto corpore propter rationes
+                su<lb ed="#D" n="36" break="no"/>pra positas in art. 1. sicut etiam in partibus mundi
+                <lb ed="#D" n="37"/>contingit elementorum in partibus corruptionem
+                <lb ed="#D" n="38"/>fieri, non autem in toto contingit elementa
+                cor<lb ed="#D" n="39" break="no"/>rumpi, ex eo quod inferiorum corporum ordo
+                vir<lb ed="#D" n="40" break="no"/>tute superiorum conseruatur.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1358">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="42"/>ad restaurandam hanc deperditionem
+                sume<lb ed="#D" n="43" break="no"/>rentur cibi. Cum enim homo tunc ex natura sua
+                <lb ed="#D" n="44"/>non esset immortalis, sed ex supernaturali virtute,
+                <lb ed="#D" n="45"/>multis ex causis hanc immortalitatem habebat, de
+                <lb ed="#D" n="46"/>quibus diximus articulo primo, inter eas autem vna
+                <lb ed="#D" n="47"/>est sumptio ciborum.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1377">
+                Ad confirmationem
+                respon<lb ed="#D" n="48" break="no"/>detur, quod in resurrectione homines resurgent,
+                <lb ed="#D" n="49"/>vitam spiritualem, non animalem habentes, at vero
+                <lb ed="#D" n="50"/>in statu innocentiae viuebant homines secundum
+                <lb ed="#D" n="51"/>vitam animalem, quae indiget cibis. Vide de hoc
+                <lb ed="#D" n="52"/>D. Tho. 4. contra gent. cap. 81.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1391">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod vt bene dixit
+                <lb ed="#D" n="54"/>D. Tho. ad quartum, in illo statu esset emissio
+                su<lb ed="#D" n="55" break="no"/>persluitatum, &amp; excrementorum, quamuis absque
+                <lb ed="#D" n="56"/>vlla indecentia, in qua re consentit cum D. Tho.
+                <lb ed="#D" n="57"/>Alb. Magn. in summa de homine tract.!13. q. 78. ad
+                <lb ed="#D" n="58"/>vlt. &amp; Abulens. Gen. 13. quaest. 335. Subdit tamen
+                <lb ed="#D" n="59"/>Abulens. in illa quaestione vnum quod postea latius
+                <lb ed="#D" n="60"/>prosequitur Leu. 12. q. 13. vsque ad 18. quod etiam
+                <lb ed="#D" n="61"/>in Christo Domino, quando agebat vitam
+                morta<lb ed="#D" n="62" break="no"/>lem, erant haec emissio excrementorum, &amp; dicit
+                op<lb ed="#D" n="63" break="no"/>positum asserere esse absurdum, &amp; ab insipientibus
+                <lb ed="#D" n="64"/>affirmari. Sed nobis videtur potius esse eius
+                senten<lb ed="#D" n="65" break="no"/>tia absurda, &amp; derogare dignitati Christi, de quo
+                <lb ed="#D" n="66"/>non est praesentis loci disputare. Solet tamen de ca
+                <lb ed="#D" n="67"/>agi in z. par. quaestione 35. artic. 6. ad tertium, vbi
+                <lb ed="#D" n="68"/>&amp; Caiet. insinuat hanc veritatem dum ait, quod
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>ministerio angelorum in infante Christo
+                dispare<lb ed="#D" n="70" break="no"/>bant huiusmodi excrementa. Interea legatur Diu.
+                <lb ed="#D" n="71"/>Epiphanius lib. 3. contra haeres. cap. 77. vbi ex
+                pro<lb ed="#D" n="72" break="no"/>fesso disputat de hac re, &amp; diffinit inter alia, quod
+                <lb ed="#D" n="73"/>non decuit diuinitatem Christi, vt subiaceret his im
+                <lb ed="#D" n="74"/>perfectionibus. Maxime quod istae operationes
+                <lb ed="#D" n="75"/>egerendi excrementa, non erant necessariae ad
+                ma<lb ed="#D" n="76" break="no"/>nifestandam veritatem humanae naturae. Homines
+                <lb ed="#D" n="77"/>enim modesti secreto exercent.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2mipc-Dd1e1454">
+          <head xml:id="dbzsth-b2mipc-Hd1e1456">Articulus 4</head>
+          <head xml:id="dbzsth-b2mipc-Hd1e1458" type="question-title">Utrum homo in statu innocentiae per lignum vitae immortalitatem consecutus fuisset</head>
+          <p xml:id="dbzsth-b2mipc-d1e1461">
+            <lb ed="#D" n="78"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="79"/>Frrum homo in statu innocentiae per lignum vitae
+            im<lb ed="#D" n="80" break="no"/>mortalitatem consecutus fuisset?
+          </p>
+          <div xml:id="dbzsth-b2mipc-Dd1e1470">
+            <head xml:id="dbzsth-b2mipc-Hd1e1472">Summa textus</head>
+            <p xml:id="dbzsth-b2mipc-d1e1474">
+              <lb ed="#D" n="81"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2mipc-d1e1479">
+              <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio. Lignum vitae causabat immortalitatem
+              <lb ed="#D" n="83"/>non simpliciter &amp; absolute, sed quodam modo.
+              <lb ed="#D" n="84"/>Prima pars probatur. Quia virtus animae ad
+              con<lb ed="#D" n="85" break="no"/>seruandum corpus sine corruptione non causabatur ex ligno
+              <lb ed="#D" n="86"/>vitae. Item ettam lignum vitae non poterat dare corpori
+              <lb ed="#D" n="87"/>dispositionem immortalitatis, vt nunquam diffolueretur,
+              <lb ed="#D" n="88"/>ergo non simpliciter &amp; c. Secunda pars probatur. Lignum
+              <lb ed="#D" n="89"/>vitae confortabat virtutem actiuam speciei, ne
+              debilitare<lb ed="#D" n="90" break="no"/>rur ex admixtione alimenti extranei, ergo quodammodo
+              <lb ed="#D" n="91"/>praeseruabat hominem a corruptione, &amp; ex consequenti
+              quo<lb ed="#D" n="92" break="no"/>dammodo causabat immortalitatem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2mipc-Dd1e1507">
+            <head xml:id="dbzsth-b2mipc-Hd1e1509">Commentarium</head>
+            <p xml:id="dbzsth-b2mipc-d1e1511">
+              <lb ed="#D" n="93"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2mipc-Dd1e1516">
+              <head xml:id="dbzsth-b2mipc-Hd1e1518">Dubium 1</head>
+              <head xml:id="dbzsth-b2mipc-Hd1e1520" type="question-title">De veritate doctrinae D. Thomae in isto articulo</head>
+              <p xml:id="dbzsth-b2mipc-d1e1523">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur de veritate doctrinae D. Tho. in isto
+                <lb ed="#D" n="95"/>articulo contra quam arguitur. Primo.
+                Debi<lb ed="#D" n="96" break="no"/>litatio virtutis actiuae ex admixtione extranei est
+                <lb ed="#D" n="97"/>passio proprie dicta, &amp; remouet hominem a sua
+                na<lb ed="#D" n="98" break="no"/>turali dispositione: sed deperditio humidi radicalis
+                <lb ed="#D" n="99"/>est huiusmodi, quae erat secundum D. Thom in illo
+                <lb ed="#D" n="100"/>statu, ergo esset ibi proprie passio, cuius contrarium
+                <lb ed="#D" n="101"/>D. Thom. docuit ar. 2.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1544">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Virtus conuersiua alimenti in Adam,
+                <lb ed="#D" n="103"/>etiam conuertendo fructum ligni vitae in
+                substan<lb ed="#D" n="104" break="no"/>tiam suam, debilitabatur aliquo modo, propterea
+                <lb ed="#D" n="105"/>quod omne agens physicum agendo repatitur, &amp;
+                <lb ed="#D" n="106"/>debilitatur, vt patet in exemplo D. Thom. quando
+                <lb ed="#D" n="107"/>aqua miscetur vino, quod desumpsit ex libr. 1. de
+                <lb ed="#D" n="108"/>Gener. text. 34. x 39, ergo pluries debilitata illa
+                vir<lb ed="#D" n="109" break="no"/>tus deficeret, &amp; ex consequenti non poterat
+                causa<lb ed="#D" n="110" break="no"/>re immortalitatem.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1567">
+                <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Iustitia originalis perfecte hominem
+                <lb ed="#D" n="112"/>reddebat immortalem, ergo impertinens erat ad
+                <lb ed="#D" n="113"/>hoc lignum vitae.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1578">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Quarto: Aut illa virtus ligni vitae erat
+                natura<lb ed="#D" n="115" break="no"/>lis, aut supernaturalis, non potest dici, quod esset
+                <lb ed="#D" n="116"/>supernaturalis: quoniam illa virtus non esset magis
+                <lb ed="#D" n="117"/>in ligno vitae quam in alio. Nam quicunque cibus
+                <lb ed="#D" n="118"/>ex virtute illa supernaturali posset habere illum
+                ef<lb ed="#D" n="119" break="no"/>fectum, nec erat naturalis, quoniam si illud lignum
+                <lb ed="#D" n="120"/>relinqueretur suae naturae non esset perpetuum, &amp;
+                <lb ed="#D" n="121"/>incorruptibile, ergo nec posset facere hominem
+                in<lb ed="#D" n="122" break="no"/>corruptibilem. Quo argumento vsus est D. Thom.
+                <lb ed="#D" n="123"/>q. 5. de malo art. 3. ad nonum.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1603">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="initial"/> His tamen non obstantibus doctrina D.
+                Tho<lb ed="#D" n="125" break="no"/>mae in ista conclusione est certissima, &amp;
+                pro<lb ed="#D" n="126" break="no"/>bationes eius eam conuincunt sic, vt sit communis
+                <lb ed="#D" n="127"/>doctrina Theologorum in 2. d. 19. &amp; 29. Cuius
+                ve<lb ed="#D" n="128" break="no"/>ritas amplius patebit ex solutionibus
+                argumento<lb ed="#D" n="129" break="no"/>rum. Ad cuius rei explicationem supponendum est
+                <lb ed="#D" n="130"/>cum Caieta. in hoc articulo quod passio proprie
+                <lb ed="#D" n="131"/>eatenus repugnabat statui innocentiae, quatenus
+                <pb ed="#D" n="490"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>poterat remouere hominem a sua naturali
+                disposi<lb ed="#D" n="2" break="no"/>tione, non autem absolute, prout dicit quancunque
+                <lb ed="#D" n="3"/>abiectioneni contrarij. Quapropter si in illo statu
+                <lb ed="#D" n="4"/>posset esse ista abiectio contrarij absque remotione
+                <lb ed="#D" n="5"/>corporis a sua naturali dispositione, non
+                repugna<lb ed="#D" n="6" break="no"/>ret illi statui: quamuis diceretur vera passio realis,
+                <lb ed="#D" n="7"/>non tamen diceretur tunc corpus hominis pati
+                pas<lb ed="#D" n="8" break="no"/>sione proprie dicta repugnante illi statui. Est autem
+                <lb ed="#D" n="9"/>latum discrimen inter illos duos defectus, quos D.
+                <lb ed="#D" n="10"/>Th. assignat in art. videlicet inter deperditionem
+                <lb ed="#D" n="11"/>humidi, &amp; debilitationem virtutis act inae, quod
+                de<lb ed="#D" n="12" break="no"/>perditio humidi non necessario remouet hominem
+                <lb ed="#D" n="13"/>a sua naturali dispositione, quia potius potest
+                con<lb ed="#D" n="14" break="no"/>ducere ad perfectionem humano naturae, vt D. Cho.
+                <lb ed="#D" n="15"/>dixit in art. 3. ad secundum, &amp; patet manifeste in
+                <lb ed="#D" n="16"/>pueris qui nutriuntur &amp; augentur interueniente
+                <lb ed="#D" n="17"/>aliqua deperditione humidi radicalis.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1665">
+                At vero
+                de<lb ed="#D" n="18" break="no"/>bilitatio virtutis actiuae remouet necessario
+                homi<lb ed="#D" n="19" break="no"/>nem a sua naturali dispositione, &amp; poffet illum
+                cor<lb ed="#D" n="20" break="no"/>rumpere. Quapropter repugnabat illi statui, sicut
+                <lb ed="#D" n="21"/>repagnabat senectus, &amp; alij defectus Vnde illa
+                de<lb ed="#D" n="22" break="no"/>perditio humidi, quam D. Tho. admittit in art. 3
+                <lb ed="#D" n="23"/>&amp; 4 semper est intelligenda intra latitudinem
+                dis<lb ed="#D" n="24" break="no"/>positionis naturalis requisitae ad perfectam
+                con<lb ed="#D" n="25" break="no"/>seruationem hominis, ita vt neque esset maior
+                ne<lb ed="#D" n="26" break="no"/>que minor.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1687">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> His suppositis ad primum argumentum
+                res<lb ed="#D" n="28" break="no"/>pondetur, quod deperditio humidi radicalis, qui
+                <lb ed="#D" n="29"/>ibi esset, non remoueret hominem a sua naturali
+                <lb ed="#D" n="30"/>dispositione, sed potius perficeret illum, vt modo
+                <lb ed="#D" n="31"/>dicebamus. Debilitatio vero virtutis actiuae nulla
+                <lb ed="#D" n="32"/>esset in illo statu: quoniam lignum vitae occurrisset
+                <lb ed="#D" n="33"/>huic defectui; non quidem restaurando
+                deperdi<lb ed="#D" n="34" break="no"/>tum, sed praeueniendo ne accideret debilitatio. In
+                <lb ed="#D" n="35"/>quo sensu debemus accipere id quod dixit D.
+                Au<lb ed="#D" n="36" break="no"/>gust lib. 14 de Ciuit. cap. 26. quod aderat lignum
+                <lb ed="#D" n="37"/>vitae, ne senectus hominem dissolueret. Et in libro
+                <lb ed="#D" n="38"/>q. veter. &amp; noui testamenti q. 19. quod arbor vitae
+                <lb ed="#D" n="39"/>medicinae modo corruptionem corporis inhibebat.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1719">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur negando, quod
+                vir<lb ed="#D" n="41" break="no"/>tus actiua debilitaretur conuertendo cibum ligni
+                <lb ed="#D" n="42"/>vitae in substantiam, quoniam in anima crat virtus,
+                <lb ed="#D" n="43"/>per quam agendo corpus in ipsum alimentum, non
+                <lb ed="#D" n="44"/>debilitabatur, nec rapatiebatur ab ipso,
+                quemad<lb ed="#D" n="45" break="no"/>modum virtus actiua in praesenti statu repatirur ab
+                <lb ed="#D" n="46"/>alimento &amp; debilitatur, quoniam non habemus in
+                <lb ed="#D" n="47"/>anima virtutem iustitiae originalis.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1740">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium negatur consequentia. Quia iustitia
+                <lb ed="#D" n="49"/>originalis erat causa principalis, quae mediante
+                li<lb ed="#D" n="50" break="no"/>gno vitae &amp; alijs causis extrinsecis supra enumeratis
+                <lb ed="#D" n="51"/>hoc efficiebat, sicut, licet appetitum omnino
+                sub<lb ed="#D" n="52" break="no"/>debat rationi, id tamen efficiebat mediantibus
+                vir<lb ed="#D" n="53" break="no"/>tutibus existentibus in ipso homine, vt supra iam
+                <lb ed="#D" n="54"/>late diximus.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1760">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="initial"/> Ad quartum respondetur, quod tangit
+                diffi<lb ed="#D" n="56" break="no"/>cultatem? An illa virtus ligni vitae esset
+                na<lb ed="#D" n="57" break="no"/>turalis, An vero supernaturalis? In qua re aliqui
+                <lb ed="#D" n="58"/>Theologi opinantur, illam virtutem fuisse
+                natura<lb ed="#D" n="59" break="no"/>lem Hanc sententiam docet Marsil. in 2. q 12. art.
+                <lb ed="#D" n="60"/>par. 3 &amp; consentiunt illi aliqui ex discipulis D.
+                <lb ed="#D" n="61"/>Tho Quae sententia probatur, Primo: Illa virtus
+                <lb ed="#D" n="62"/>non fuit illi ablata post peccatum, ergo erat
+                natura<lb ed="#D" n="63" break="no"/>lis. Probatur antecedens primo ex illo Genes. 3. Ne
+                <lb ed="#D" n="64"/>forte sumat de ligno vitae &amp; comedat, &amp; viuat in
+                <lb ed="#D" n="65"/>aeternum, quae verba post peccatum hominis dicta
+                <lb ed="#D" n="66"/>sunt. Secundo, quoniam D. Tho in art. 2. d. 29. q.
+                <lb ed="#D" n="67"/>vnica, art 5. ad quartum, expresse dicit, quod Elias
+                <lb ed="#D" n="68"/>&amp; Enoch sustentantur modo in paradiso fructu
+                li<lb ed="#D" n="69" break="no"/>gni vitae.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1796">
+                <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Oppositam sententiam, quod illa virtus esset
+                su<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>pernaturalis, videtur docere D. Thom. in 2. d. 19.
+                <lb ed="#D" n="72"/>quaest. vnica, art. 4. vbi dicit, lignum vitae habere
+                <lb ed="#D" n="73"/>hunc effectum virtute sibi diuinitus concessa:
+                quam<lb ed="#D" n="74" break="no"/>uis postea ad quintum videtur docere, quod sit
+                na<lb ed="#D" n="75" break="no"/>turalis. Dicit enim, quod immortalitas primi
+                ho<lb ed="#D" n="76" break="no"/>minis non esset naturalis propter virtutem ligni
+                vi<lb ed="#D" n="77" break="no"/>tae, sed potius esset supernaturalis propter iustitiam
+                <lb ed="#D" n="78"/>originalem. Et ex locis D. Thom. non potest
+                aper<lb ed="#D" n="79" break="no"/>te colligi, quae fuerit eius expressa sententia. Sed
+                <lb ed="#D" n="80"/>D. Bonau aperte docet, quod illa virtus fuerit
+                su<lb ed="#D" n="81" break="no"/>pernaturalis, vt patet illa distinct. 19. ar. 3. quaestio.
+                <lb ed="#D" n="82"/>1. quem sequutus est Gabr. quaest vnica dub. 3. Et
+                <lb ed="#D" n="83"/>hanc sententiam videtur docuisse D. August lib. 8.
+                <lb ed="#D" n="84"/>super Gen. ad literam c. 5. vbi dicit, cibum illius
+                li<lb ed="#D" n="85" break="no"/>gni vitae habuisse nonnullam inspirationem
+                salubri<lb ed="#D" n="86" break="no"/>tatis occultam, sicut habuit occultam virtutem
+                pa<lb ed="#D" n="87" break="no"/>nis ille subcinericius Eliae, de quo dicitur 3. Reg. 19.
+                <lb ed="#D" n="88"/>quod in fortitudine cibi illius ambulauit
+                quadra<lb ed="#D" n="89" break="no"/>ginta diebus, &amp;c. &amp; sicut habuit occultam
+                virtu<lb ed="#D" n="90" break="no"/>tem illa farina mulieris viduae 3. Reg 17. quae
+                mul<lb ed="#D" n="91" break="no"/>tiplicata est. Si teneamus istam secundam
+                senten<lb ed="#D" n="92" break="no"/>tiam, quod illa virtus fuit supernaturalis,
+                respon<lb ed="#D" n="93" break="no"/>deri potest ad quartum argumentum, quod Deus
+                <lb ed="#D" n="94"/>voluit solum illi arbori conferre eiusmodi virtutem,
+                <lb ed="#D" n="95"/>sicut voluit, quod cum alia ligna paradisi essent
+                ho<lb ed="#D" n="96" break="no"/>mini alimentum, hoc lignum illi esset etiam
+                sacra<lb ed="#D" n="97" break="no"/>mentum, sicut dicit D. August. 17. de Ciuit. C. 20.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1861">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta vero primae sententiae
+                respon<lb ed="#D" n="99" break="no"/>deri potest.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1869">
+                Ad primum, quod in illo
+                testi<lb ed="#D" n="100" break="no"/>monio illa dictio, aeternum, accipitur pro tempore
+                <lb ed="#D" n="101"/>longissimo, sicut frequenter in Sacra scriptura
+                vsur<lb ed="#D" n="102" break="no"/>pari solet, vt cum vocantur montes aeterni, vel
+                pa<lb ed="#D" n="103" break="no"/>ctum aeternum, &amp; ita respondet D. Tho. in 2. 2.
+                <lb ed="#D" n="104"/>quaest 164 art. a. ad sextum. Aliqui existimant
+                il<lb ed="#D" n="105" break="no"/>la verba interpretanda esse ironice, sicut verba
+                <lb ed="#D" n="106"/>praecedentia, Ecce Adam factus est quasi vnus ex
+                <lb ed="#D" n="107"/>nobis, vt interpretatur D. Chrysost. hom. 3. in
+                <lb ed="#D" n="108"/>Matth. Quae explicatio habet aliquam
+                probabili<lb ed="#D" n="109" break="no"/>tatem, quamuis D. Tho. in loco modo citato ad
+                se<lb ed="#D" n="110" break="no"/>ptimum ex sententia D. August lib. 11. super
+                Ge<lb ed="#D" n="111" break="no"/>nes. ad liter. ca. 39. non admittat illa verba dicta
+                <lb ed="#D" n="112"/>esse per modum insultationis, sed potius per
+                mo<lb ed="#D" n="113" break="no"/>dum admonitionis.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1902">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum vero argumentum respondetur,
+                <lb ed="#D" n="115"/>Eliam &amp; Enoch substentari illo cibo ligni vitae
+                tem<lb ed="#D" n="116" break="no"/>pore longissimo: Caeterum non possent perpetuo
+                <lb ed="#D" n="117"/>conseruari in immortalitate ex defectu iustitiae
+                ori<lb ed="#D" n="118" break="no"/>ginalis, quae erat praecipua causa immortalitatis.
+                <lb ed="#D" n="119"/>Vel possumus dicere cum Ric. in illa d. 19. art. 2. q.
+                <lb ed="#D" n="120"/>2. quod in sustentatione Eliae &amp; Enoch non solum
+                <lb ed="#D" n="121"/>interuenit virtus ligni vitae, sed etiam aliquod
+                spe<lb ed="#D" n="122" break="no"/>ciale auxilium supernaturale.
+              </p>
+              <p xml:id="dbzsth-b2mipc-d1e1925">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> Si vero teneamus sententiam primam, quae est
+                <lb ed="#D" n="124"/>valde probabilis, quod illa virtus ligni vitae erat
+                na<lb ed="#D" n="125" break="no"/>turalis, responderi potest ad tertium argumentum,
+                <lb ed="#D" n="126"/>quod sola virtus ligni vitae non sufficeret hominem
+                <lb ed="#D" n="127"/>facere immortalem, quin potius potissima causa
+                im<lb ed="#D" n="128" break="no"/>mortalitatis erat iustitia originalis existens in
+                ani<lb ed="#D" n="129" break="no"/>ma, qua iustitia deficiente, non poterat homo esse
+                <lb ed="#D" n="130"/>immortalis. Et ita docet D. Tho in illa solutione ad
+                <lb ed="#D" n="131"/>nonum citata in argumento. Ex qua doctrina
+                colli<lb ed="#D" n="132" break="no"/>gendum est, quam vere D. Tho. docuit in 2. 2.
+                lo<lb ed="#D" n="133" break="no"/>co citato ad sextum, quod si homo post peccantum
+                <lb ed="#D" n="134"/>sumeret de ligno vitae, quamuis, prolongaret
+                vi<lb ed="#D" n="135" break="no"/>tam, non tamen posset perpetuo durare. Quam
+                <lb ed="#D" n="136"/>doctrinam sequuti sunt etiam in illa d. 19 Bonauen.
+                <lb ed="#D" n="137"/>&amp; Ricard. vterque ar. 2. &amp; Gab. quaest. vnica dub.
+                <lb ed="#D" n="138"/>1. Contrariam tamen sententiam videtur magis
+                e<lb ed="#D" n="139" break="no"/>ligere Duran. in illa dist. 19. quaest. 1. &amp; ante illum
+                <lb ed="#D" n="140"/>Albertus Magnus ead. dist. 89. art. 6. docet, quod
+                <pb ed="#D" n="491"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>si homo post peccatum sumeret de ligno vitae,
+                ha<lb ed="#D" n="2" break="no"/>beret quidem necessitatem; caeterum de facto
+                nun<lb ed="#D" n="3" break="no"/>quam moreretur, si fiequentaret esum illius ligni.
+                <lb ed="#D" n="4"/>Et alij etiam iuniores Theologi sequuntur hanc
+                <lb ed="#D" n="5"/>sententiam. In cuius confirmationem adducunt D.
+                <lb ed="#D" n="6"/>August. libro de quaestionibus veteris &amp; noui
+                testa<lb ed="#D" n="7" break="no"/>menti, quaestione 19. vbi dicit aperte: Denique post
+                <lb ed="#D" n="8"/>peccatum potuit homo indissolubilis manere, si a
+                <lb ed="#D" n="9"/>Domino permissum illi esset edere de ligno vitae, &amp;
+                <lb ed="#D" n="10"/>in hoc sensu intelligunt ctiam illud Genc. 3. Ne
+                <lb ed="#D" n="11"/>forte comedat de ligno vitae &amp; viuat in aeternum.
+                <lb ed="#D" n="12"/>Quam intelligentiam inter alias, admittit criam
+                <lb ed="#D" n="13"/>Caietan. super illum locum, sed nos dicimus
+                sen<lb ed="#D" n="14" break="no"/>tentiam D. Thom. effe veram, nec locus Diui
+                Au<lb ed="#D" n="15" break="no"/>gustini conuincit oppositum apud nos: quoniam
+                <lb ed="#D" n="16"/>fortasse liber ille non est. D. Augustini, sicut
+                Eras<lb ed="#D" n="17" break="no"/>mus multis coniecturis conatur ostendere.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

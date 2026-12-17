@@ -1,0 +1,794 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 22</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 22</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="325"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c1uzfx"><!-- p2p2q22 -->
+        <head xml:id="dbzsth-c1uzfx-Hd1e101">Quaestio 22</head>
+        <head xml:id="dbzsth-c1uzfx-Hd1e103" type="question-title">De praeceptis pertinentibus ad spem et timorem</head>
+        <p xml:id="dbzsth-c1uzfx-d1e106">
+          <lb ed="#D" n="63"/>QUAESTIO XXII.
+          <lb ed="#D" n="64"/>De praeceptis pertinentibus ad
+          <lb ed="#D" n="65"/>spem &amp; timorem?
+        </p>
+        <p xml:id="dbzsth-c1uzfx-d1e115">
+          <lb ed="#D" n="66"/>Deinde considerandum est de Praeceptis
+          per<lb ed="#D" n="67" break="no"/>tinentibus ad spem &amp;
+          timorem
+        </p>
+        <div xml:id="dbzsth-c1uzfx-Dd1e122">
+          <head xml:id="dbzsth-c1uzfx-Hd1e124">Articulus 1</head>
+          <head xml:id="dbzsth-c1uzfx-Hd1e126" type="question-title">Utrum de spe debeat dari aliquod praeceptum</head>
+          <p xml:id="dbzsth-c1uzfx-d1e129">
+            <lb ed="#D" n="68"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="69"/>Vtrum de spe debeat dari aliquad praceptum?
+          </p>
+          <div xml:id="dbzsth-c1uzfx-Dd1e136">
+            <head xml:id="dbzsth-c1uzfx-Hd1e138">Summa textus</head>
+            <p xml:id="dbzsth-c1uzfx-d1e140">
+              <lb ed="#D" n="70"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1uzfx-d1e145">
+              <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est vnica. Praeceptum est de spe, sicut
+              <lb ed="#D" n="72"/>de fide, non quidem in lege positum, sed
+              praam<lb ed="#D" n="73" break="no"/>bulum ad fidem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1uzfx-Dd1e156">
+            <head xml:id="dbzsth-c1uzfx-Hd1e158">Commentarium</head>
+            <p xml:id="dbzsth-c1uzfx-d1e160">
+              <lb ed="#D" n="74"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1uzfx-d1e165">
+              <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="initial"/> Circa vtramque partem huius conclusionis, &amp;
+              <lb ed="#D" n="76"/>rationem eius vide quae supra dicta sunt qu.
+              <lb ed="#D" n="77"/>16. art. 1. &amp; aduerte, quod ex doctrina huius
+              arti<lb ed="#D" n="78" break="no"/>culi explicatur, quod illic D. Thomas dicit. Visus
+              <lb ed="#D" n="79"/>est enim asseruisse non esse praeceptum de fide, &amp;
+              <lb ed="#D" n="80"/>inuenies quae illic diximus esse vera, &amp; doctrinae
+              <lb ed="#D" n="81"/>D. Thom. consona.
+            </p>
+            <div xml:id="dbzsth-c1uzfx-Dd1e184">
+              <head xml:id="dbzsth-c1uzfx-Hd1e186">Dubium 1</head>
+              <head xml:id="dbzsth-c1uzfx-Hd1e188" type="question-title">An sit certum secundum fidem catholicam esse praeceptum de spe</head>
+              <p xml:id="dbzsth-c1uzfx-d1e191">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatut autem primo, an sit certum
+                secun<lb ed="#D" n="83" break="no"/>dum fidem Catholicam esse praeceptum de
+                <lb ed="#D" n="84"/>spe. Ad quod breuiter respondetur, praeceptum de
+                <lb ed="#D" n="85"/>spe colligi ex sacris literis, in quibus saepe per
+                mo<lb ed="#D" n="86" break="no"/>dum imperatiui admonentur homines sperare
+                ve<lb ed="#D" n="87" break="no"/>niam &amp; retributionem a Deo, v. g. Psal quarto:
+                <lb ed="#D" n="88"/>Sacrificate sacrificium iustitiae, &amp; sperate in
+                Domi<lb ed="#D" n="89" break="no"/>no, &amp; Ptalm e1 Sperate in co omnis congregatio
+                <lb ed="#D" n="90"/>populi: effundite coram illo corda vestra, &amp; ad
+                Ti<lb ed="#D" n="91" break="no"/>tum capite secundo: Apparuit gratia saluatoris
+                no<lb ed="#D" n="92" break="no"/>stri Dei, vt abnegantes impietatem, &amp; secularia
+                de<lb ed="#D" n="93" break="no"/>sideria sobrie, &amp; iuste, &amp; pie viuamus in hos
+                secu<lb ed="#D" n="94" break="no"/>lo expectantes beatam tpem. Ex quo loco potest
+                <lb ed="#D" n="95"/>colligi praeceptum de sobrietate, &amp; iustitia, &amp;
+                pie<lb ed="#D" n="96" break="no"/>tate, ergo ettam de spe.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e227">
+                Item ad Haebreos
+                vndeci<lb ed="#D" n="97" break="no"/>mo: Accedentem ad Deum oportet, credere:
+                <lb ed="#D" n="98"/>quia est, &amp; quod inquirentibus se remunerator est,
+                <lb ed="#D" n="99"/>Vbi verbum (oportet) praeceptum significat non
+                <lb ed="#D" n="100"/>solum fidei, sed etiam spei, cuius obiectum est ipsa
+                <lb ed="#D" n="101"/>remuneratio diuina. Et denique Theologica
+                ratio<lb ed="#D" n="102" break="no"/>ne hoc praeceptum ostenditur. De omni namque
+                <lb ed="#D" n="103"/>actione necessaria ad vitam aeternam, est
+                praece<lb ed="#D" n="104" break="no"/>ptumsed sperare est actio necessaria ad vitam
+                aeter<lb ed="#D" n="105" break="no"/>nam: ergo de illa est praeceptum. Maior est quasi
+                <lb ed="#D" n="106"/>axioma receptissimum inter Theologos. Minor
+                <lb ed="#D" n="107"/>probatur ex Concilio Tridentino Sessione sexta,
+                <lb ed="#D" n="108"/>capite sexto, vbi tanquam dispositio necessaria ad
+                <lb ed="#D" n="109"/>iustificationem ponitur spes, &amp; canone 26. dicitur,
+                <lb ed="#D" n="110"/>quod iusti debent sperare retributionem a Deo pro
+                <lb ed="#D" n="111"/>bonis operibus. Ex dictis constat, hoc praeceptum
+                <lb ed="#D" n="112"/>esse affirmatiuum &amp; includens negatiuum non
+                des<lb ed="#D" n="113" break="no"/>perandi, quod semper, &amp; pro semper obligat.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c1uzfx-Dd1e267">
+              <head xml:id="dbzsth-c1uzfx-Hd1e269">Dubium 2</head>
+              <head xml:id="dbzsth-c1uzfx-Hd1e271" type="question-title">An possit determinari tempus quando obligat praeceptum spei</head>
+              <p xml:id="dbzsth-c1uzfx-d1e274">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo, an possit determinari
+                tem<lb ed="#D" n="115" break="no"/>pus, quando obligat hoc praeceptum spei,
+                <lb ed="#D" n="116"/>Respondetur, &amp; sit
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e284">
+                <pb ed="#D" n="326"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="2"/>Cum primum homo venit ad vsum rationis, &amp;
+                <lb ed="#D" n="3"/>facit quod in se est, &amp; illuminatur a Deo, tenetur
+                <lb ed="#D" n="4"/>sperare beatitudinem ab illo. Nolumus hic
+                dis<lb ed="#D" n="5" break="no"/>putare quaestionem illam celebrem, an cum
+                pri<lb ed="#D" n="6" break="no"/>mum venit homo ad vsum rationis teneatur ex
+                pre<lb ed="#D" n="7" break="no"/>cepto conuertere se in Deum, ita vt si non fecerit
+                <lb ed="#D" n="8"/>peccet mortaliter. Haec enim quaestio satis
+                dispu<lb ed="#D" n="9" break="no"/>tata est, &amp; definita supra, quaestione decima,
+                arti<lb ed="#D" n="10" break="no"/>culo primo. Sed quod in praesenti asserimus, illud
+                <lb ed="#D" n="11"/>est, quod si tunc cum venit homo ad vsum rationis,
+                <lb ed="#D" n="12"/>praeuenitur auxilio Dei supernaturali, &amp; fecerit
+                <lb ed="#D" n="13"/>quod in se est ita praeuentus, illuminabitur
+                super<lb ed="#D" n="14" break="no"/>naturaliter a Deo circa supernaturalem
+                remunera<lb ed="#D" n="15" break="no"/>tionem: &amp; tunc tenebitur sperare talem
+                beatitudi<lb ed="#D" n="16" break="no"/>nem ab ipso Deo. Et ratio est. Quia tunc finem
+                vl<lb ed="#D" n="17" break="no"/>timum constituere debet homo, atque praefigere,
+                <lb ed="#D" n="18"/>ad quem seipsum &amp; omnia sua referat. Item
+                pro<lb ed="#D" n="19" break="no"/>batur ex illo ad Hebraeos 11. Accedentem, ad
+                <lb ed="#D" n="20"/>Deum oportet credere: quia est, &amp; quod
+                inqui<lb ed="#D" n="21" break="no"/>rentibus se remunerator est, ergo supposito, quod
+                <lb ed="#D" n="22"/>tunc sit praeceptum conuertendi se in Deum, aut
+                <lb ed="#D" n="23"/>paulo post, sequitur, quod teneatur sperare
+                re<lb ed="#D" n="24" break="no"/>munerationem Quod si quis obijciat, ex hac
+                sen<lb ed="#D" n="25" break="no"/>tentia sequi, quod quando homo tenetur se in Deum
+                <lb ed="#D" n="26"/>conuertere, si id non fecerit, peccat triplex peccatum,
+                <lb ed="#D" n="27"/>primum contra fidem, secundum contra spem,
+                ter<lb ed="#D" n="28" break="no"/>tium contra charitatem; Respondetur, concedo
+                se<lb ed="#D" n="29" break="no"/>quelam. Quia omnes illos actus tenetur homo habere
+                <lb ed="#D" n="30"/>ex praeceptis specialibus fidei, spei, &amp; charitatis. Sit
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e357">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="32"/>Non est facile definire tempus certum &amp;
+                de<lb ed="#D" n="33" break="no"/>terminatum, postquam homo iam est conuersus in
+                <lb ed="#D" n="34"/>Deum, quando obliget speciale praeceptum
+                speran<lb ed="#D" n="35" break="no"/>di Ratio est. Quia etiam est difficile determinatum
+                <lb ed="#D" n="36"/>tempus designare, pro quo obligat praeceptum
+                cre<lb ed="#D" n="37" break="no"/>dendi, vel diligendi ex charitate ipsum Deum.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e377">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e383">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Saepe tenebitur homo sperare ex vi obligationis
+                <lb ed="#D" n="40"/>alterius praecepti, vt v. g quotiescunque tenebitur
+                <lb ed="#D" n="41"/>agere poenitentiam, tenebitur sperare, quia actus
+                <lb ed="#D" n="42"/>poenitentiae sine spe veniae esse non potest: tamen si
+                <lb ed="#D" n="43"/>tunc non speret, non peccat duo peccata, vnum
+                <lb ed="#D" n="44"/>contra praeceptum poenitentiae, alterum contra
+                <lb ed="#D" n="45"/>praeceptum spei. Et ratio est. Quia pro tunc solum
+                <lb ed="#D" n="46"/>instabat obligatio agendi poenitentiam, quae est
+                vir<lb ed="#D" n="47" break="no"/>tus specialis, ex qua obligatione oriebatur obligatio
+                <lb ed="#D" n="48"/>mediorum ad agendum poenitentiam. Sit
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e408">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="initial"/> QVARTA CONCLVSIO.
+                <lb ed="#D" n="50"/>Satis probabiliter dicitur, quod speciale
+                tem<lb ed="#D" n="51" break="no"/>pus, quo tenetur homo sperare, sit quando
+                insur<lb ed="#D" n="52" break="no"/>gunt tentationes, quae hominem ad desperationem
+                <lb ed="#D" n="53"/>rapiunt Et ratio est. Quia codem praecepto
+                tene<lb ed="#D" n="54" break="no"/>tur homo sperare, &amp; non de sperare, ergo si tunc
+                <lb ed="#D" n="55"/>sperare est per se medium ad non desperandum, ex
+                <lb ed="#D" n="56"/>codem praecepto tenebitur sperare. Ex quo
+                sequi<lb ed="#D" n="57" break="no"/>tur, quod in articulo mortis, quamuis homo iam
+                <lb ed="#D" n="58"/>sit contritus &amp; confessus; si tamen insurgant
+                mo<lb ed="#D" n="59" break="no"/>tus desperationis, tenebitur eos reijcere exercendo
+                <lb ed="#D" n="60"/>actus sperandi. Sit
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e438">
+                <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> VLTIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e444">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Quod qui aliquoties in anno exercet actum spei,
+                <lb ed="#D" n="63"/>tutus esse potest de adimpletione huius praecepti,
+                <lb ed="#D" n="64"/>dummodo non desperet aliquando.
+                Quemadmo<lb ed="#D" n="65" break="no"/>dum qui aliquoties orant, implent praeceptum de
+                ora<lb ed="#D" n="66" break="no"/>tione: si tamen aliquando sese offerat aliqua specialis
+                <lb ed="#D" n="67"/>tribulatio, tenebitur homo orare eadem
+                obligatio<lb ed="#D" n="68" break="no"/>ne, qua tenebitur tali periculo remedium quaerere.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c1uzfx-Dd1e467">
+              <head xml:id="dbzsth-c1uzfx-Hd1e469">Dubium 3</head>
+              <head xml:id="dbzsth-c1uzfx-Hd1e471" type="question-title">An si Deus alicui homini suam reprobationem revelaret, teneretur ille homo adhuc sperare</head>
+              <p xml:id="dbzsth-c1uzfx-d1e474">
+                <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur tertio principaliter, an si Deus alicui
+                <lb ed="#D" n="70"/>homini suam reprobationem reuelaret,
+                tene<lb ed="#D" n="71" break="no"/>retur ille homo adhuc sperare, an potius tunc
+                de<lb ed="#D" n="72" break="no"/>sperare non esset peccatum. Pro vtraque parte huius
+                <lb ed="#D" n="73"/>quaestionis argumenta non contemnenda fiunt, ita
+                <lb ed="#D" n="74"/>vt sint differentes opiniones.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e491">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Et quidem pro parte affirmatiua, quod ille
+                ho<lb ed="#D" n="76" break="no"/>mo adhuc teneatur sperare, arguitur primo. Per
+                <lb ed="#D" n="77"/>illam reuelationem Deus non aufert praeceptum
+                <lb ed="#D" n="78"/>spei, ergo adhuc obligat illum hominem. Et
+                confir<lb ed="#D" n="79" break="no"/>matur, &amp; probatur antecedens. Si Deus alicui
+                re<lb ed="#D" n="80" break="no"/>uelaret, quod peccatum homicidij commissurus
+                es<lb ed="#D" n="81" break="no"/>ses, sicut reuelauit Petro, quod ter esset negaturus
+                <lb ed="#D" n="82"/>ipsum Christum, ille homo adhuc teneretur
+                prae<lb ed="#D" n="83" break="no"/>cepto non occidendi, &amp; peccaret occidendo, alias
+                <lb ed="#D" n="84"/>diuina reuelatio &amp; praescientia esset fa sa, ergo neque
+                <lb ed="#D" n="85"/>in nostro casu tollitur obligatio praecepti sperandi.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e518">
+                <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Possibile est, quod aliquis
+                <lb ed="#D" n="87"/>condemnetur propter sol m desperationis
+                pecca<lb ed="#D" n="88" break="no"/>tum, poterit ergo Deus futurum illud contingens
+                <lb ed="#D" n="89"/>reuelare eidem homini; &amp; tunc tenebitur sperare,
+                <lb ed="#D" n="90"/>alias reuelatio esset falsa, quod est impossibile, sicut
+                <lb ed="#D" n="91"/>est impossibile, quod Deus praedicat aliquem
+                pec<lb ed="#D" n="92" break="no"/>caturum, &amp; non peccet.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e538">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Esto ita, quod ille homo, cui
+                <lb ed="#D" n="94"/>fit talis reuelatio, sit in charitate: tunc ille homo
+                <lb ed="#D" n="95"/>simpliciter loquendo perseuerare in charitate
+                po<lb ed="#D" n="96" break="no"/>test, ergo simpliciter potest saluari, ac per
+                conse<lb ed="#D" n="97" break="no"/>quens salutem aeternam sperare. Probo minorem.
+                <lb ed="#D" n="98"/>Quia per talem reuelationem Deus non aufert
+                au<lb ed="#D" n="99" break="no"/>xilia supernaturalia necessaria aut sufficientia, sicut
+                <lb ed="#D" n="100"/>non auferret, si nihil reuelasset.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e559">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. Nam si ille homo non
+                tene<lb ed="#D" n="102" break="no"/>tur sperare, ergo nec tenebitur alia praecepta
+                ser<lb ed="#D" n="103" break="no"/>uare. Probo consequentiam ex eo, quod inquit
+                A<lb ed="#D" n="104" break="no"/>postolus; Qui arat, in spe fructus percipiendi debet
+                <lb ed="#D" n="105"/>arare. Aristot etiam dixit 8. Ethic. capit. 2,
+                amabi<lb ed="#D" n="106" break="no"/>le quidem bonum, vnicuique autem proprium,
+                er<lb ed="#D" n="107" break="no"/>go si ille homo nullum praemium potest sperare
+                <lb ed="#D" n="108"/>tanquam proprium bonum, non poterit velle
+                ser<lb ed="#D" n="109" break="no"/>uare mandata aliqua
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e582">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Quinto arguitur. Quia si ille homo non
+                tenere<lb ed="#D" n="111" break="no"/>tur sperare, sequeretur, quod ratio quare modo
+                <lb ed="#D" n="112"/>presciti sperant, est ignorantia suae reprobationis.
+                <lb ed="#D" n="113"/>Probo consequentiam. Quia diuina reuelatio nihil
+                <lb ed="#D" n="114"/>aliud facit, quam tollere ignorantiam: non enim
+                <lb ed="#D" n="115"/>tollit possibilitatem. Et confirmatur. Diuina
+                prae<lb ed="#D" n="116" break="no"/>scientia non ponit necessitatem, neque tollit
+                con<lb ed="#D" n="117" break="no"/>tingentiam rerum, ergo nec nostra praescientia
+                de<lb ed="#D" n="118" break="no"/>struit possibilitatem actus, cuius oppositum
+                praesci<lb ed="#D" n="119" break="no"/>mus. Patet consequentia, Quia multo minus
+                de<lb ed="#D" n="120" break="no"/>pendent futura contingentia a nostra praescientia,
+                <lb ed="#D" n="121"/>quam a praescientia Dei.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e612">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro diuersa parte arguitur primo. Spes
+                de<lb ed="#D" n="123" break="no"/>finitur certa expectatio futurae beatitudinis; sed
+                <lb ed="#D" n="124"/>hanc expectationem ille homo habere non potest,
+                <lb ed="#D" n="125"/>ergo neque spem. Probo minorem. Quia illa
+                cer<lb ed="#D" n="126" break="no"/>ta explicatio est in iudicio intellectus; sed ille homo
+                <lb ed="#D" n="127"/>habet certum iudicium de opposito, scilicet ergo
+                <lb ed="#D" n="128"/>non saluabor, ergo nullo modo habere potest
+                cer<lb ed="#D" n="129" break="no"/>tam expectationem futurae suae beatitudinis.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e633">
+                <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Spes innititur diuinae
+                promis<lb ed="#D" n="131" break="no"/>sioni; sed ipsemet Deus, qui promisit in communi
+                <pb ed="#D" n="327"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>hominibus beatitudinem, reuelat certo illi homini, i
+                <lb ed="#D" n="2"/>quod non assequetur promissum, ergo non
+                pote<lb ed="#D" n="3" break="no"/>rit sperare illud promissum. Probatur
+                consequen<lb ed="#D" n="4" break="no"/>tia. Quia ille homo tenetur credere Deo reuelanti
+                <lb ed="#D" n="5"/>oppositum eius, quod est obiectum spei, ac per
+                <lb ed="#D" n="6"/>consequens destruitur fundamentum spei.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e658">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur, Ad rationem spei non satis est,
+                <lb ed="#D" n="8"/>vt bonum arduum concipiatur vt possibile
+                absolu<lb ed="#D" n="9" break="no"/>te loquendo, sed vt iudicetur possibile hic &amp; nunc
+                <lb ed="#D" n="10"/>cum ommbus circunstantijs sibi cognitis; ste ille
+                <lb ed="#D" n="11"/>homo non potest iudicare illud bonum sibi' esse
+                <lb ed="#D" n="12"/>possibile iudicando simul Deum reuelantem non
+                <lb ed="#D" n="13"/>posse mentiri, neque falli, ergo non poterit sperare
+                <lb ed="#D" n="14"/>illud bonum vt compossibile cum tali reuelatione.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e680">
+                <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. Damnati in inferno non
+                pos<lb ed="#D" n="16" break="no"/>sunt sperare, neque peccant desperando, vt ait D.
+                <lb ed="#D" n="17"/>Tho qu2o. art. 1, ad 3. ergo neque ille homo cui
+                <lb ed="#D" n="18"/>fit talis reuelatio. Probatur consequentia. Quia
+                <lb ed="#D" n="19"/>propterea illi neque sperare possunt, neque peccant
+                <lb ed="#D" n="20"/>desperando, quia certum iudicium habent, quod
+                <lb ed="#D" n="21"/>non liberabuntur: sed ita ille homo certo iudicat,
+                <lb ed="#D" n="22"/>quod non enadet damnationem, ergo, &amp;c.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e701">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Confirmatur. Si ego scu em aliquem esse
+                repro<lb ed="#D" n="24" break="no"/>bum, non sperarem illi beatitudinem, nec
+                pecca<lb ed="#D" n="25" break="no"/>rem desperando de salute illius, ergo neque
+                ipse<lb ed="#D" n="26" break="no"/>met poterit sperare, aut desperando peccare.
+                Ante<lb ed="#D" n="27" break="no"/>cedens patet ex doctrina Augustini lib. 21. de ciuit.
+                <lb ed="#D" n="28"/>cap. 24. vbi ait, quod si sciret Ecclesia de aliquo
+                <lb ed="#D" n="29"/>esse reprobum, non magis oraret pro illo, quam
+                <lb ed="#D" n="30"/>pro his, qui funt in inferno, ergo de huiusmodi
+                <lb ed="#D" n="31"/>non possumus habere spem. Patet consequentia.
+                <lb ed="#D" n="32"/>Quia pro salute illius, de quo speramus, potest
+                fie<lb ed="#D" n="33" break="no"/>ri oratio.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e728">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Hanc quaestionem disputant Doct. lib. 1. sent.
+                <lb ed="#D" n="35"/>d. a8. vbi tractant, an voluntas humana possit
+                con<lb ed="#D" n="36" break="no"/>formari diuinae in volito, &amp; illic Gregor. Arim. in
+                <lb ed="#D" n="37"/>fine vltimae quaestionis dubius est, an fieri possit
+                ta<lb ed="#D" n="38" break="no"/>lis reuelatio. Sed si casus admittatur, ait, quod tunc
+                <lb ed="#D" n="39"/>tenetur homo velle suam condemnationem.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e745">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Altisiodorens. in 3. tract. 5. cap. 6. q. 5. paulo
+                <lb ed="#D" n="41"/>ante finem, dicit duo, quorum alterum est, quod
+                <lb ed="#D" n="42"/>talis reuelatio debet intelligi semper comminatorie
+                <lb ed="#D" n="43"/>facta, &amp; non ex absoluta praescientia Dei. Alterum
+                <lb ed="#D" n="44"/>est, quod de potentia absoluta non potest fieri talis
+                <lb ed="#D" n="45"/>reuelatio. Ratio est. Quia ille homo cui fieret talis
+                <lb ed="#D" n="46"/>reuelatio, esset perplexus: quia ex vna parte
+                tene<lb ed="#D" n="47" break="no"/>tur sperare, ex altera parte non potest: quia non
+                iu<lb ed="#D" n="48" break="no"/>dicat sibi possibile assequi beatitudinem. At vero
+                <lb ed="#D" n="49"/>D. Thom. de verit, quaest. 23. art. 8. ad 2. duo
+                di<lb ed="#D" n="50" break="no"/>cit. Primum est, quod de potentia ordinaria non
+                <lb ed="#D" n="51"/>potest fieri talis reuelatio, &amp; si de facto fieret alicui,
+                <lb ed="#D" n="52"/>intelligenda est secundum prophetiam
+                commina<lb ed="#D" n="53" break="no"/>tionis. Secundum est, quod admissa tali
+                reuelatio<lb ed="#D" n="54" break="no"/>ne ex certa praescientia Dei, tunc ille homo, non
+                <lb ed="#D" n="55"/>teneretur velle suam damnationem absolute, sed
+                <lb ed="#D" n="56"/>supposito ordine diuinae iustitiae, quae peccantes
+                <lb ed="#D" n="57"/>punit in aeternum, nisi poenitentiam agant. Et
+                ra<lb ed="#D" n="58" break="no"/>tio huius est. Quia ipsemet Deus, non vult
+                damna<lb ed="#D" n="59" break="no"/>tionem alicuius absolute loquendo: sed vult
+                dam<lb ed="#D" n="60" break="no"/>nationem absolute loquendo praesupposita culpa
+                <lb ed="#D" n="61"/>ex parte hominis, ergo homo non tenebitur
+                abso<lb ed="#D" n="62" break="no"/>lute velle damnationem suam, vt se conformet cum
+                <lb ed="#D" n="63"/>diuina voluntate: imo vero tenebitur non velle
+                ab<lb ed="#D" n="64" break="no"/>folu te suam damnationem, quia hoc esset velle
+                pec<lb ed="#D" n="65" break="no"/>catum, propter quod erit damnandus.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e805">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Circa primum dictum D. Tho aduerte
+                ratio<lb ed="#D" n="67" break="no"/>nem, quare de potentia ordinaria non possit fieri
+                <lb ed="#D" n="68"/>talis reuelatio: quia lex communis sperandi obligat
+                <lb ed="#D" n="69"/>omnem hominem, quandiu est in hac vita, ergo
+                <lb ed="#D" n="70"/>non reuelabitur oppositum huius.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e819">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra videtur, quod de facto Deus iam
+                <lb ed="#D" n="72"/>reuelauerit aliquem hominem, scilicet,
+                Antichti<lb ed="#D" n="73" break="no"/>stum esse condemnandum; &amp; probabiliter
+                credi<lb ed="#D" n="74" break="no"/>tur, quod ipse Antichristus cognoscet suam
+                con<lb ed="#D" n="75" break="no"/>demnationem in sacris literis reuelatam. Atque
+                <lb ed="#D" n="76"/>hoc pacto procedunt argumenta facta quae
+                necessa<lb ed="#D" n="77" break="no"/>rio dissoluenda sunt.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e841">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc potest responderi, quod fortassis
+                Anti<lb ed="#D" n="79" break="no"/>christus non habebit talem reuelationem, vel
+                sal<lb ed="#D" n="80" break="no"/>tem non credet tali reuelationi; ita vt omnino
+                cer<lb ed="#D" n="81" break="no"/>tus fiat de sua condemnatione; quapropter
+                pecca<lb ed="#D" n="82" break="no"/>bit non sperando, sicut peccabit non credendo
+                <lb ed="#D" n="83"/>Christum esse filium Dei viui.
+                <lb ed="#D" n="84"/>Iam vero pro decisione huius quaestionis sit nobis
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e860">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSO.
+                <lb ed="#D" n="86"/>Admissa tali reuelatione siue de potentia Dei
+                <lb ed="#D" n="87"/>absoluta siue ordinaria, ille homo non tenetur
+                spe<lb ed="#D" n="88" break="no"/>rare beatitudinem. Haec probatur argumentis pro
+                <lb ed="#D" n="89"/>parte negatiua factis.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e874">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="91"/>Ille homo etiamsi desperet a consequutione
+                <lb ed="#D" n="92"/>beatitudinis, non peccat. Haec probatur eisdem
+                ar<lb ed="#D" n="93" break="no"/>gumentis. Sed obseruandum est, quod desperare
+                <lb ed="#D" n="94"/>dupliciter potest accipi sicut &amp; desperatio. Vno
+                <lb ed="#D" n="95"/>modo vt significet actionem directe contrariam
+                a<lb ed="#D" n="96" break="no"/>ctioni spei virtutis Theologicae, quemadmodum
+                <lb ed="#D" n="97"/>infidelitas potest contrariari fidei. Et isto modo
+                <lb ed="#D" n="98"/>intrinsece est peccatum, &amp; vitium contrarium spei,
+                <lb ed="#D" n="99"/>sicut intemperantia opponitur temperantiae.
+                Al<lb ed="#D" n="100" break="no"/>tero modo potest accipi desperatio, seu desperare
+                <lb ed="#D" n="101"/>negatiue, quatenus aliquis desinit sperare. Et sic
+                <lb ed="#D" n="102"/>non est intrinsece peccatum, ita vt non possit
+                ho<lb ed="#D" n="103" break="no"/>mo in aliquo casu demittere animum a
+                consequu<lb ed="#D" n="104" break="no"/>tione beatitudinis, quam certo iudicat se non
+                asse<lb ed="#D" n="105" break="no"/>quuturum.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e912">
+                Imo vero etiamsi importet actum
+                po<lb ed="#D" n="106" break="no"/>sitiuum, quo aliquis vult discedere a
+                prosequutio<lb ed="#D" n="107" break="no"/>ne beatitudinis: non tamen ille actus erit directe,
+                <lb ed="#D" n="108"/>&amp; formaliter contrarius spei. Et ratio est. Quia
+                ta<lb ed="#D" n="109" break="no"/>lis actus non habet rationem formalem oppositam
+                <lb ed="#D" n="110"/>rationi formali spei, quae innititur diuinae
+                miseri<lb ed="#D" n="111" break="no"/>cordiae sufficienti ad perducendum hominem in
+                <lb ed="#D" n="112"/>vitam aeternam. Vnde opposita ratio formalis
+                il<lb ed="#D" n="113" break="no"/>la esset, si quis deijceret animum a prosequutione
+                <lb ed="#D" n="114"/>beatitudinis: quia judicaret speculatiue, vel
+                pra<lb ed="#D" n="115" break="no"/>ctice diuinam misericordiam insufficientem esse
+                <lb ed="#D" n="116"/>ad saluandum hominem.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e938">
+                At vero ille qui
+                desi<lb ed="#D" n="117" break="no"/>stit ab actu sperandi beatitudinem: quia se
+                con<lb ed="#D" n="118" break="no"/>format iudicio vero ex diuina reuelatione habito,
+                <lb ed="#D" n="119"/>non habet actum circa obiectum formaliter
+                op<lb ed="#D" n="120" break="no"/>positum obiecto spei: &amp; ideo non peccat
+                con<lb ed="#D" n="121" break="no"/>tra spem.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e951">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO:
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e958">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> In casu proposito ille homo potest, &amp; debet
+                spe<lb ed="#D" n="124" break="no"/>rare opem diuinam ad vitanda singula peccata, &amp;
+                <lb ed="#D" n="125"/>debet petere ab Deo auxilium ad non peccandum.
+                <lb ed="#D" n="126"/>Probatur. Quia per talem reuelationem non
+                effici<lb ed="#D" n="127" break="no"/>tur impotens seruare alia praecepta, v. g. non
+                fura<lb ed="#D" n="128" break="no"/>beris, non occides, &amp;c. Ergo tenetur illa seruare, quae
+                <lb ed="#D" n="129"/>tamen diu seruare non potest sine auxilio gratiae,
+                <lb ed="#D" n="130"/>ergo tenetur implorare diuinum auxilium.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e979">
+                <lb ed="#D" n="131"/><milestone ed="#D" unit="p" rend="indent"/> Quod si quis obijciat. Esto ira, quod
+                reuela<lb ed="#D" n="132" break="no"/>tum sit illi homini, quod cras furabitur, &amp;
+                pro<lb ed="#D" n="133" break="no"/>pter illud furtum damnabitur, ergo tunc non
+                po<lb ed="#D" n="134" break="no"/>terit sperare, aut implorare auxilium Dei ad pon
+                <pb ed="#D" n="328"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>furandum. Respondetur, quod etiam tunc tenebi<lb ed="#D" n="2" break="no"/>tur non furari: sicut Petrus tenebatur non negare
+                <lb ed="#D" n="3"/>Christum, quanquam sibi oppositum reuelatum
+                <lb ed="#D" n="4"/>erat. Sed cum hoc stat, quod ille homo haberet
+                iu<lb ed="#D" n="5" break="no"/>dicium hoc certum speculatiue: Ego furabor, in
+                <lb ed="#D" n="6"/>quo iudicio non peccaret. Et ita concedimus
+                obie<lb ed="#D" n="7" break="no"/>ctioni, quod ille homo non tenetur sperare, se non
+                <lb ed="#D" n="8"/>furaturum, ac multo minus beatitudinem.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1013">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="initial"/> QVARTA CONCLVSIO.
+                <lb ed="#D" n="10"/>Non repugnat, quod ille homo, cui fit talis
+                re<lb ed="#D" n="11" break="no"/>uelatio: diligat Deum ex charitate, qua pro tunc
+                <lb ed="#D" n="12"/>velit conformare se diuinae voluntati, secundum
+                <lb ed="#D" n="13"/>ordinem diuinae iustitiae Probatur. Quia ille homo
+                <lb ed="#D" n="14"/>potest habere talem actum charitatis erga Deum,
+                <lb ed="#D" n="15"/>ctiamsi reuelatum sibi fuisset, quod pater suus foret
+                <lb ed="#D" n="16"/>condemnandus, ergo similem actum poterit
+                ha<lb ed="#D" n="17" break="no"/>bere de praesenti, etiamsi talis reuelatio de seipso
+                <lb ed="#D" n="18"/>sibi facta fuerit. Confirmatur. Quia ex tali
+                reuela<lb ed="#D" n="19" break="no"/>tione non statim sequitur, quod homo amittat
+                cha<lb ed="#D" n="20" break="no"/>ritatem, ergo poterit illam exercere, ac vere
+                dice<lb ed="#D" n="21" break="no"/>re, Dominus est, faciet quod bonum est in oculis
+                <lb ed="#D" n="22"/>suis. Secundo probatur conclusio. Si quis iustus
+                <lb ed="#D" n="23"/>ignorans quid futurum sit de se, supponat in
+                ani<lb ed="#D" n="24" break="no"/>mo suo speculatiue iudicans, quod forte
+                damna<lb ed="#D" n="25" break="no"/>bitur nihilominus facta hac hypothesi, non
+                repu<lb ed="#D" n="26" break="no"/>gnat, quod ille ita in praesenti conformetur
+                diui<lb ed="#D" n="27" break="no"/>nae voluntati quantum ad ordinem suae iustitiae,
+                <lb ed="#D" n="28"/>ac vere dicat, Iustus es domine &amp; rectum iudicium
+                <lb ed="#D" n="29"/>tuum: &amp; vere proponat seruire Deo quantum
+                si<lb ed="#D" n="30" break="no"/>bi datum fuerit; profecto iste actus magnae
+                perfe<lb ed="#D" n="31" break="no"/>ctionis est, &amp; humilitatis, &amp; charitatis, ergo
+                etiam<lb ed="#D" n="32" break="no"/>si certo sciret ex reuelatione sibi facta, se praescitum
+                <lb ed="#D" n="33"/>esse, poterit habere similem actum, &amp; maioris
+                per<lb ed="#D" n="34" break="no"/>fectionis. Sed dicet aliquis, non dubium esse de
+                <lb ed="#D" n="35"/>perfectione actus sed de possibilitate, an ille
+                ho<lb ed="#D" n="36" break="no"/>mo posset tunc se continere; vt non odio
+                prose<lb ed="#D" n="37" break="no"/>queretur Deum, ac blasphemaret aduersus illum.
+                <lb ed="#D" n="38"/>Sit ergo
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1082">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> QVINTA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1088">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Si attendamus humanae naturae imbecillitatem,
+                <lb ed="#D" n="41"/>difficile erit valde illi homini non desperare; imo
+                <lb ed="#D" n="42"/>&amp; non prorumpere in odium Dei, sed tamen ex vi
+                <lb ed="#D" n="43"/>charitatis &amp; auxilij gratiae Dei possibile est vt
+                dili<lb ed="#D" n="44" break="no"/>gat Deum magis quam seipsum. &amp; conformetur
+                <lb ed="#D" n="45"/>diuinae voluntati quantum ad ordinem iustitiae
+                super<lb ed="#D" n="46" break="no"/>posito proprio peccato. Et in hac conclusione non
+                <lb ed="#D" n="47"/>inuenimus aliquam repugnantiam, quin potius
+                <lb ed="#D" n="48"/>probari potest ex definitione charitatis, ad quam
+                <lb ed="#D" n="49"/>pertinet, vt per eam diligatur Deus super omnia.
+                <lb ed="#D" n="50"/>Ex quo sequitur, quod in minima charitate, si
+                ve<lb ed="#D" n="51" break="no"/>ra charitas est, includitur virtualiter hic actus
+                con<lb ed="#D" n="52" break="no"/>ditionalis; Etiamsi condemnandus sim propter
+                fu<lb ed="#D" n="53" break="no"/>tura peccata, nunc autem Deum amo super
+                om<lb ed="#D" n="54" break="no"/>nia, &amp; conformitatem habeo cum ordine diuinae
+                <lb ed="#D" n="55"/>iustitiae, qui in me exercebitur propter peccata
+                <lb ed="#D" n="56"/>mea. Et ratio huius manifesta est; quia charitas est
+                <lb ed="#D" n="57"/>participatio quaedam diuinae voluntatis, &amp; ideo
+                <lb ed="#D" n="58"/>inclinatio quaedam est in omnia, quae Deus vult
+                <lb ed="#D" n="59"/>secundum ordinem diuinae iustitiae. Et
+                confirma<lb ed="#D" n="60" break="no"/>tur. Quia si quis habeat hunc actum in affectu
+                <lb ed="#D" n="61"/>suo; Si scirem, quod essem reprobus, non
+                dilige<lb ed="#D" n="62" break="no"/>rem Deum, peccaret mortaliter, ergo si actualiter
+                <lb ed="#D" n="63"/>sciret, se reprobum esse, posset diligere Deum.
+                <lb ed="#D" n="64"/>Probo consequentiam, quia alias nec modo
+                pec<lb ed="#D" n="65" break="no"/>caret, si conditionaliter haberet illum affectum;
+                <lb ed="#D" n="66"/>Si scirem me reprobum esse, non diligerem Deum.
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="67"/>Probatur: quia ad impossibile nemo obligatur be
+                <lb ed="#D" n="68"/>bere propositum. Ex dictis sequitur, quod tantum
+                <lb ed="#D" n="69"/>abest, vt ille homo, cui fit talis reuelatio, peccet
+                de<lb ed="#D" n="70" break="no"/>sperando illo secundo modo a nobis praedicto, quod
+                <lb ed="#D" n="71"/>potius potest pro tunc gratiae augmentum mereri, si
+                <lb ed="#D" n="72"/>cum illa desperatione diligat Deum.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1165">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Superest respondere ad argumenta oppositae
+                sen<lb ed="#D" n="74" break="no"/>tentiae
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1174">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum respondetur, quod per illam
+                reue<lb ed="#D" n="76" break="no"/>latiquem destruitur ratio formalis obiecti spei
+                res<lb ed="#D" n="77" break="no"/>pectu illius hominis, quia omnino destruitur
+                aesti<lb ed="#D" n="78" break="no"/>matio probabilis assequendi beatitudinem propter
+                <lb ed="#D" n="79"/>certum iudicium non assequendi Ad
+                confirmatio<lb ed="#D" n="80" break="no"/>nem respondetur, quod est eadem ratio de
+                homi<lb ed="#D" n="81" break="no"/>cidio reuelato; quia talis reuelatio non destruit
+                ra<lb ed="#D" n="82" break="no"/>tionem formalem obiecti iustitiae, quae obligat ad
+                <lb ed="#D" n="83"/>non occidendum.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1197">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="85"/>illa reuelatio implicat contradictionem, si
+                despera<lb ed="#D" n="86" break="no"/>tio futura reuelata accipiatur secundo modo a
+                no<lb ed="#D" n="87" break="no"/>bis explicato circa secundam conclusionem. Et
+                ra<lb ed="#D" n="88" break="no"/>tio est. Quia propter illum actum, quo voluntas
+                <lb ed="#D" n="89"/>declinat ab intentione beatitudinis, non potest
+                ali<lb ed="#D" n="90" break="no"/>quis condemnari, cum ille non sit peccatum facta
+                <lb ed="#D" n="91"/>reuelatione. Caeterum si futura desperatio
+                reuela<lb ed="#D" n="92" break="no"/>ta accipiatur priore modo, prout est actus directe
+                <lb ed="#D" n="93"/>contrarius spei, non implicat contradictionem, quod
+                <lb ed="#D" n="94"/>Deus reuelet alicui, periturum esse propter solum
+                <lb ed="#D" n="95"/>illud peccatum. Et tunc dicendum est ad
+                argumen<lb ed="#D" n="96" break="no"/>tum, quod quamuis ille homo non teneatur
+                spera<lb ed="#D" n="97" break="no"/>re, tenetur tamen non desperare desperatione
+                prio<lb ed="#D" n="98" break="no"/>re modo accepta, sed poterit se habere mere
+                nega<lb ed="#D" n="99" break="no"/>tiue non sperando; aut si habuerit actum aliquem,
+                <lb ed="#D" n="100"/>poterit esse licitus ille actus circa obiectum
+                nega<lb ed="#D" n="101" break="no"/>tiuum scilicet, volo non sperare, aut volo cessare ab
+                <lb ed="#D" n="102"/>actu spei. At vero si desperat de diuina misericordia
+                <lb ed="#D" n="103"/>tanquam de insufficienti ad saluandum, peccat
+                pec<lb ed="#D" n="104" break="no"/>catum desperationis, &amp; blasphemiae, aut etiam
+                infi<lb ed="#D" n="105" break="no"/>delitatis, si speculatiue iudicat diuinam
+                misericor<lb ed="#D" n="106" break="no"/>diam insufficientem esse ad saluandum.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1250">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur, quod
+                <lb ed="#D" n="108"/>ille homo simpliciter potest saluari; &amp; absolute
+                lo<lb ed="#D" n="109" break="no"/>quendo potest sperare: sed facta suppositione in
+                <lb ed="#D" n="110"/>sensu composito non potest saluari, neque spem
+                sa<lb ed="#D" n="111" break="no"/>lutis habere; potest tamen pro aliquo tempore
+                dili<lb ed="#D" n="112" break="no"/>gere Deum ex charitate Et ratio est. Quia obiectum
+                <lb ed="#D" n="113"/>formale charitatis non habet repugnantiam cum
+                <lb ed="#D" n="114"/>tali reuelatione.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1271">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum argumentum respondetur, quod
+                <lb ed="#D" n="116"/>Apostolus loquitur secundum legem ordinariam:
+                <lb ed="#D" n="117"/>at de potentia Dei absoluta fieri potest supposita
+                ta<lb ed="#D" n="118" break="no"/>li reuelatione, quod ille homo velit ad tempus
+                ser<lb ed="#D" n="119" break="no"/>uare alia praecepta, quae cum illa reuelatione
+                repu<lb ed="#D" n="120" break="no"/>gnantiam non habent. Ad Aristotel. respondetur,
+                <lb ed="#D" n="121"/>quod etiam in casu talis reuelationis potest ille
+                ho<lb ed="#D" n="122" break="no"/>mo concipere vt bonum proprium ad tempus
+                ser<lb ed="#D" n="123" break="no"/>uare alia mandata.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1294">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum argumentum respondetur, quod
+                <lb ed="#D" n="125"/>ignorantia modo in praescitis, qui suam ignorant
+                <lb ed="#D" n="126"/>reprobationem, non est ratio sperandi, quamuis sit
+                <lb ed="#D" n="127"/>conditio necessaria, vt illis ad mentem applicetur
+                <lb ed="#D" n="128"/>practica possibilitas obiecti spei. Et similiter diuina
+                <lb ed="#D" n="129"/>reuelatio in casu posito non solum tollit
+                ignoran<lb ed="#D" n="130" break="no"/>tiam, sed ctiam iudicium practicum possibilitatis
+                <lb ed="#D" n="131"/>obiecti spei. Ad confirmoationem nego
+                consequen<lb ed="#D" n="132" break="no"/>tiam. Quia in casu posito talis certa praescientia
+                im<lb ed="#D" n="133" break="no"/>pedit applicationem obiecti formalis spei. Ad
+                argu<lb ed="#D" n="134" break="no"/>menta vero pro diuersa parte respondetur, quod
+                <lb ed="#D" n="135"/>probant secundam conclusionem a nobis positam.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1uzfx-Dd1e1328">
+          <head xml:id="dbzsth-c1uzfx-Hd1e1330">Articulus 2</head>
+          <head xml:id="dbzsth-c1uzfx-Hd1e1332" type="question-title">Utrum de timore fuerit dandum aliquod praeceptum</head>
+          <p xml:id="dbzsth-c1uzfx-d1e1335">
+            <pb ed="#D" n="329"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="2"/>Vtrum de timore fuerit dandum aliquod praceptum?
+          </p>
+          <div xml:id="dbzsth-c1uzfx-Dd1e1346">
+            <head xml:id="dbzsth-c1uzfx-Hd1e1348">Summa textus</head>
+            <p xml:id="dbzsth-c1uzfx-d1e1350">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1uzfx-d1e1355">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. De timore seruili seu paena
+              praece<lb ed="#D" n="5" break="no"/>ptum est, non quidem positum in lege, sed
+              pranambu<lb ed="#D" n="6" break="no"/>lum ad legem.
+              <lb ed="#D" n="7"/>Secunda conclusio. De timore filiali est praeceptum in
+              <lb ed="#D" n="8"/>lege positum, sicut etiam de dilectione.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1uzfx-Dd1e1370">
+            <head xml:id="dbzsth-c1uzfx-Hd1e1372">Commentarium</head>
+            <p xml:id="dbzsth-c1uzfx-d1e1374">
+              <lb ed="#D" n="9"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c1uzfx-Dd1e1379">
+              <head xml:id="dbzsth-c1uzfx-Hd1e1381">Dubium 1</head>
+              <head xml:id="dbzsth-c1uzfx-Hd1e1383" type="question-title">Quodnam tempus sit pro quo determinari potest obligatio horum praeceptorum</head>
+              <p xml:id="dbzsth-c1uzfx-d1e1386">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="initial"/> Circa istas duas conclusiones dubitatur,
+                quod<lb ed="#D" n="11" break="no"/>nam tempus sit, pro quo determinari potest
+                <lb ed="#D" n="12"/>obligatio horum praeceptorum: siquidem sunt
+                af<lb ed="#D" n="13" break="no"/>firmatiua praecepta. Et arguitur primo, &amp;
+                proba<lb ed="#D" n="14" break="no"/>tur, quod praeceptum timoris poenarum nunquam
+                <lb ed="#D" n="15"/>obliget. Est argumentum: Potest quis credens
+                <lb ed="#D" n="16"/>paenas inferni conuerti ad Deum non propter
+                ti<lb ed="#D" n="17" break="no"/>morern illarum, sed solum propter bonitatem
+                <lb ed="#D" n="18"/>Dei; ergo absque timore poenarum per totam
+                vi<lb ed="#D" n="19" break="no"/>tam licitum erit transire: &amp; nihilominus
+                saluabi<lb ed="#D" n="20" break="no"/>tur homo, non igitur est praeceptum de timore
+                <lb ed="#D" n="21"/>poenae.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1416">
+                <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Nam alias sequeretur, quod
+                <lb ed="#D" n="23"/>omnis fornicarius, &amp; omnis fur, peccaret duo
+                pec<lb ed="#D" n="24" break="no"/>cata semper, alterum quia fornicatur, vel furatur:
+                <lb ed="#D" n="25"/>alterum quia non timet poenam.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1428">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur contra secundam
+                conclusio<lb ed="#D" n="27" break="no"/>nem. Non datur tempus, quo obliget praeceptum
+                <lb ed="#D" n="28"/>timoris filialis, nisi ratione praecepti charitatis,; ergo
+                <lb ed="#D" n="29"/>non est speciale praeceptum de timore filiali. Et
+                con<lb ed="#D" n="30" break="no"/>firmatur. Quia si quis diligit Deum super omnia,
+                <lb ed="#D" n="31"/>consequenter virtualiter timet offensam Dei super
+                <lb ed="#D" n="32"/>omnia mala; ergo non est distinctum praeceptum
+                <lb ed="#D" n="33"/>timoris a praecepto charitatis.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1450">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. Nullum praeceptum obligat
+                <lb ed="#D" n="35"/>quantum ad modum charitatis: sed solum
+                quan<lb ed="#D" n="36" break="no"/>tum ad substantiam actus praeter ipsum charitatis
+                <lb ed="#D" n="37"/>praeceptum, quod etiam obligat quantum ad
+                mo<lb ed="#D" n="38" break="no"/>dum, qui est intrinsecus charitati, vt docet Diuus
+                <lb ed="#D" n="39"/>Thomas prima secundae quaestione 300. artic. 9. &amp;
+                <lb ed="#D" n="40"/>10. Sed praeceptum timoris filialis non potest
+                im<lb ed="#D" n="41" break="no"/>pleri, nisi in charitate, ergo non est distinctum
+                prae<lb ed="#D" n="42" break="no"/>ceptum a praecepto charitatis.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1473">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Ad haec argumenta respondetur. Ad primum,
+                <lb ed="#D" n="44"/>quod timere poenas inferni non est medium
+                neces<lb ed="#D" n="45" break="no"/>sarium ad salutem, sicut credere, vel sperare. Vnde
+                <lb ed="#D" n="46"/>concedimus argumento, quod potest homo per
+                to<lb ed="#D" n="47" break="no"/>tam vitam non timere poenas inferni, &amp; saluari.
+                <lb ed="#D" n="48"/>Sed dicimus, quod est praeceptum affirmatiuum
+                <lb ed="#D" n="49"/>obligans tempore necessitatis; quando scilicet
+                ti<lb ed="#D" n="50" break="no"/>mor poenae est necessarius ad conuersionem eius
+                <lb ed="#D" n="51"/>qui non amore ducitur vt abstineat a peccato. Et
+                <lb ed="#D" n="52"/>hic tenebitur se disponere cogitando de poenis
+                in<lb ed="#D" n="53" break="no"/>ferni, vt saltem illarum timore concussus
+                con<lb ed="#D" n="54" break="no"/>uertatur.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1503">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod qui fornicatur,
+                <lb ed="#D" n="56"/>nisi id faciat ex quodam contemptu poenarum, non
+                <lb ed="#D" n="57"/>peccat duplex peccatum: co quod generale est in
+                <lb ed="#D" n="58"/>omnibus peccatis, vt incurrat homo reatum
+                poena<lb ed="#D" n="59" break="no"/>rum, quas non tenetur ex praecepto speciali timere,
+                <lb ed="#D" n="60"/>quoties tenetur ab alijs abstinere peccatis.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1520">
+                <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod timor filialis
+                <lb ed="#D" n="62"/>obligat aliquando sub praecepto, quando non
+                obli<lb ed="#D" n="63" break="no"/>garet praeceptum charitatis, vt v. g. tenetur quis
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="64"/>cauere occasiones offensae Dei ex timore ipsius
+                of<lb ed="#D" n="65" break="no"/>fensae. Quod si non timeat, peccat; etiamsi pro tunc
+                <lb ed="#D" n="66"/>non teneretur diligere Deum ex praecepto speciali
+                <lb ed="#D" n="67"/>charitatis.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1541">
+                Ad confirmationem respondetur, quod
+                <lb ed="#D" n="68"/>etiam qui diligit Deum super omnia, dolet
+                virtua<lb ed="#D" n="69" break="no"/>liter de peccatis, &amp; nihilominus tenetur
+                formali<lb ed="#D" n="70" break="no"/>ter dolere speciali praecepto contritionis: ita etiam
+                <lb ed="#D" n="71"/>poterit esse distinctum praeceptum timoris filialis
+                <lb ed="#D" n="72"/>speciale, etiamsi timere culpam virtualiter
+                conti<lb ed="#D" n="73" break="no"/>neatur in dilectione Dei.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1557">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod fortassis
+                ali<lb ed="#D" n="75" break="no"/>quando poterit impleri praeceptum timoris filialis,
+                <lb ed="#D" n="76"/>quantum ad substantiam actus sine charitate, vt v.
+                <lb ed="#D" n="77"/>quod. si aliquis existens in mortali peccato caueat
+                de<lb ed="#D" n="78" break="no"/>inceps pericula ne amplius offendat Deum.
+                Res<lb ed="#D" n="79" break="no"/>pondetur secundo, quod sicut praeceptum
+                contri<lb ed="#D" n="80" break="no"/>tionis non potest sine charitate impleri: quia est
+                vl<lb ed="#D" n="81" break="no"/>tima dispositio ad gratiam: ita nec praeceptum
+                ti<lb ed="#D" n="82" break="no"/>moris filialis, qui est primus effectus doni sapientiae,
+                <lb ed="#D" n="83"/>quod non est sine charitate. Doctrina vero D. Tho.
+                <lb ed="#D" n="84"/>in 1. a. vbi supra intelligenda est per se loquendo,
+                <lb ed="#D" n="85"/>non autem per accidens. Dixi autem, quod
+                prae<lb ed="#D" n="86" break="no"/>ceptum contritionis non potest impleri sine
+                cha<lb ed="#D" n="87" break="no"/>ritate, intelligens de adimpletione praecepti
+                ex<lb ed="#D" n="88" break="no"/>tra sacramentum poenitentiae, quod facit ex attrito
+                <lb ed="#D" n="89"/>contritum habitualiter.
+              </p>
+              <p xml:id="dbzsth-c1uzfx-d1e1596">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est denique, quod si aliquis
+                nega<lb ed="#D" n="91" break="no"/>ret, huiusmodi praecepta de timore fliali, vel
+                ser<lb ed="#D" n="92" break="no"/>uili esse specialia, &amp; distincta a praeceptis aliarum
+                <lb ed="#D" n="93"/>virtutum, vt v. g. praeceptum de timore filiali
+                asse<lb ed="#D" n="94" break="no"/>reret quis non esse distinctum a praecepto
+                charita<lb ed="#D" n="95" break="no"/>tis; &amp; praeceptum de timore poenarum non esse
+                di<lb ed="#D" n="96" break="no"/>stinctum a praeceptis virtutum, quibus tenemur
+                o<lb ed="#D" n="97" break="no"/>perari bonum, &amp; declinare a malo, &amp; fugere
+                rea<lb ed="#D" n="98" break="no"/>tum poenae xternae; si quis (inquam) ita assereret,
+                <lb ed="#D" n="99"/>non video, quomodo aduersaretur sanae doctrinae.
+                <lb ed="#D" n="100"/>Atque hactenus de virtute Theologica spe
+                di<lb ed="#D" n="101" break="no"/>ctum sit.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

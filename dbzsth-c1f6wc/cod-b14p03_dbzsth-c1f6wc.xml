@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 8</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 8</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="238"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c1f6wc"><!-- p2p2q8 -->
+        <head xml:id="dbzsth-c1f6wc-Hd1e101">Quaestio 8</head>
+        <head xml:id="dbzsth-c1f6wc-Hd1e103" type="question-title">De dono intellectus</head>
+        <p xml:id="dbzsth-c1f6wc-d1e106">
+          <lb ed="#D" n="5"/>QUAESTIO VIII.
+          <lb ed="#D" n="6"/>De dono intellectus.
+        </p>
+        <p xml:id="dbzsth-c1f6wc-d1e113">
+          <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum de dono intellectus, &amp;
+          <lb ed="#D" n="8"/>scientiae, quae respondent virtuti fidei.
+        </p>
+        <p xml:id="dbzsth-c1f6wc-d1e121">
+          <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="initial"/> HAEC quaestio &amp; sequens intelligi non
+          <lb ed="#D" n="10"/>potest, nisi legatur Diuus Thomas1.
+          <lb ed="#D" n="11"/>2. quaestione 68. vbi definitur, dona
+          <lb ed="#D" n="12"/>esse habitus quosdam, quibus homo
+          <lb ed="#D" n="13"/>disponitur ad exercenda opera
+          virtu<lb ed="#D" n="14" break="no"/>tum secundum quod homo est mobilis ab Spiritu
+          <lb ed="#D" n="15"/>sancto. Virtutes autem ponuntur in homine,
+          secun<lb ed="#D" n="16" break="no"/>dum quod homo mobilis est ab humana ratione
+          <lb ed="#D" n="17"/>seu mente: &amp; per hoc differunt dona a virtutibus.
+          <lb ed="#D" n="18"/>Quamobrem Diuus Thomas in. 2. quaest. 68. art. 1.
+          <lb ed="#D" n="19"/>ad tertium in definitione virtutis in communi, quae
+          <lb ed="#D" n="20"/>ex Diuo Augustino in secundo de libero arbitrio
+          <lb ed="#D" n="21"/>cap. 18. &amp; 19. &amp; in primo retracta. cap 9. tom. 1.
+          <lb ed="#D" n="22"/>scilicet, est qualitas bona mentis, qua recte viuitur
+          <lb ed="#D" n="23"/>qua nullus male vtitur, quam Deus in nobis fine
+          <lb ed="#D" n="24"/>nobis operatur, ait, illam particulam (qua recte
+          vi<lb ed="#D" n="25" break="no"/>uitur) intelligendam esse de rectitudine, quae
+          acci<lb ed="#D" n="26" break="no"/>pitur secundum regulam rationis, vt per hoc
+          diffe<lb ed="#D" n="27" break="no"/>rant virtutes a donis. Quoniam donis recte viuitur
+          <lb ed="#D" n="28"/>secundum regulam diuinae motionis, &amp; Spiritus
+          <lb ed="#D" n="29"/>sancti excedentem humanam rationem. Item ibi
+          <lb ed="#D" n="30"/>docet D. Thom. dona esse potiora virtutibus
+          om<lb ed="#D" n="31" break="no"/>nibus exceptis Theologicis Fide, Spe, &amp; Charitate.
+          <lb ed="#D" n="32"/>Quoniam istae virtutes sunt principia quaedam, &amp;
+          <lb ed="#D" n="33"/>radix bonorum, eo quod per virtutes Theologicas
+          <lb ed="#D" n="34"/>vnitur homo Deo supernaturaliter mouenti, vt
+          do<lb ed="#D" n="35" break="no"/>cet ibi Diuus Thomas artic. A. ad tertium.
+        </p>
+        <p xml:id="dbzsth-c1f6wc-d1e184">
+          <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Sciendum etiam est, quod inter septem dona
+          <lb ed="#D" n="37"/>Spiritus sancti duo sunt, quae fidei correspondent,
+          <lb ed="#D" n="38"/>scilicet, donum intellectus, donum scientiae.
+          Do<lb ed="#D" n="39" break="no"/>num autem sapientiae correspondet charitati.
+          Vn<lb ed="#D" n="40" break="no"/>de Diuus Thomas agit de hoc dono infra
+          quae<lb ed="#D" n="41" break="no"/>stion. 45.
+        </p>
+        <div xml:id="dbzsth-c1f6wc-Dd1e201">
+          <head xml:id="dbzsth-c1f6wc-Hd1e203">Articulus 1</head>
+          <head xml:id="dbzsth-c1f6wc-Hd1e205" type="question-title">Utrum intellectus sit donum Spiritus Sancti</head>
+          <p xml:id="dbzsth-c1f6wc-d1e208">
+            <lb ed="#D" n="42"/>ARTICVLVS PRIMVS. »
+            <lb ed="#D" n="43"/>Vtrum intellectus sit donum Spiritus sancti?
+          </p>
+          <div xml:id="dbzsth-c1f6wc-Dd1e215">
+            <head xml:id="dbzsth-c1f6wc-Hd1e217">Summa textus</head>
+            <p xml:id="dbzsth-c1f6wc-d1e219">
+              <lb ed="#D" n="44"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e224">
+              <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est. Indiget homo supernaturali
+              <lb ed="#D" n="46"/>lumine, vt penetret ad cognoscendum quaedam,
+              <lb ed="#D" n="47"/>quae per lumen naturale cognoscere non valet:
+              <lb ed="#D" n="48"/>to illad tamen vocarar donm intellectas.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e236">
+              <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio ad secundum. Hoc lumen
+              superaddi<lb ed="#D" n="50" break="no"/>tum naturae ad ea, quae supernaturaliter innotescunt, ita
+              <lb ed="#D" n="51"/>se habet, sicut se habet lmmen naturale ad ea, quae
+              primor<lb ed="#D" n="52" break="no"/>dialiter cognoscimus.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1f6wc-Dd1e249">
+            <head xml:id="dbzsth-c1f6wc-Hd1e251">Commentarium</head>
+            <p xml:id="dbzsth-c1f6wc-d1e253">
+              <lb ed="#D" n="53"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c1f6wc-Dd1e258">
+              <head xml:id="dbzsth-c1f6wc-Hd1e260">Dubium 1</head>
+              <head xml:id="dbzsth-c1f6wc-Hd1e262" type="question-title">An donum intellectus distinctum a lumine fidei sit superfluum</head>
+              <p xml:id="dbzsth-c1f6wc-d1e265">
+                <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo statim occurrit dubitatio. Nam
+                <lb ed="#D" n="55"/>videtur superfluum donum intellectus
+                distin<lb ed="#D" n="56" break="no"/>ctum a lumine fidei Quia per fidem sufficienter
+                as<cb ed="#D" n="b"/><lb ed="#D" n="57" break="no"/>sentimus rebus supernaturaliter propositis a Deo,
+                <lb ed="#D" n="58"/>ergo non est necessarium donum intellectus. Sed
+                <lb ed="#D" n="59"/>haec difficultas non est in hoc loco dissoluenda,
+                vs<lb ed="#D" n="60" break="no"/>que dum explicemus articulum secundum, &amp;
+                <lb ed="#D" n="61"/>tertium.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1f6wc-Dd1e290">
+          <head xml:id="dbzsth-c1f6wc-Hd1e292">Articulus 2</head>
+          <head xml:id="dbzsth-c1f6wc-Hd1e294" type="question-title">Utrum donum intellectus possit simul esse cum fide</head>
+          <p xml:id="dbzsth-c1f6wc-d1e297">
+            <lb ed="#D" n="62"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="63"/>Vtrum donum intellectus possit simul
+            <lb ed="#D" n="64"/>esse cum fide?
+          </p>
+          <div xml:id="dbzsth-c1f6wc-Dd1e306">
+            <head xml:id="dbzsth-c1f6wc-Hd1e308">Summa textus</head>
+            <p xml:id="dbzsth-c1f6wc-d1e310">
+              <lb ed="#D" n="65"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e315">
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Ea, quae cadunt directe sub fide,
+              intel<lb ed="#D" n="67" break="no"/>Iigere non possumus perfecte in statu fidei.
+              <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio Quaedam alia ad fidem
+              ordina<lb ed="#D" n="69" break="no"/>ta possumus perfecte intelligere pro hoc statu.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e328">
+              <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Durante statu fidei possumus
+              intelli<lb ed="#D" n="71" break="no"/>gere ea, quae directe cadunt sub fide im perfecte, scilicet,
+              qua<lb ed="#D" n="72" break="no"/>tenus cognoscimus, quod secundum ea, qua exterius
+              appa<lb ed="#D" n="73" break="no"/>rent, non contrariantur veritate res fidei, neque ab illis
+              rece<lb ed="#D" n="74" break="no"/>dendum est propter ea, quae exterius apparent. Vult itaque
+              <lb ed="#D" n="75"/>Diuus Thomas docere, quod munus &amp; officium dent
+              intel<lb ed="#D" n="76" break="no"/>lectus non est penetrare res fidei perfecte secundum quod in se
+              <lb ed="#D" n="77"/>sunt, sed secundum quod sunt credibiles vsque adeo, ut
+              pro<lb ed="#D" n="78" break="no"/>pter nullam aliam rationem discedendum sit ab illis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1f6wc-Dd1e352">
+            <head xml:id="dbzsth-c1f6wc-Hd1e354">Commentarium</head>
+            <p xml:id="dbzsth-c1f6wc-d1e356">
+              <lb ed="#D" n="79"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e361">
+              <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="initial"/> Circa hunc articulum quaedam aduertit
+              Caie<lb ed="#D" n="81" break="no"/>tanus, quae manifesta sunt ex dictis supra
+              quae<lb ed="#D" n="82" break="no"/>stione prima articulo quarto. Vbi explicatum est,
+              <lb ed="#D" n="83"/>quomodo ea quae sunt fidei possint habere
+              euiden<lb ed="#D" n="84" break="no"/>tiam secundum rationem communem credibilis.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1f6wc-Dd1e377">
+          <head xml:id="dbzsth-c1f6wc-Hd1e379">Articulus 3</head>
+          <head xml:id="dbzsth-c1f6wc-Hd1e381" type="question-title">Utrum donum intellectus sit speculativum tantum, an etiam practicum</head>
+          <p xml:id="dbzsth-c1f6wc-d1e384">
+            <lb ed="#D" n="85"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="86"/>Vtrum donum intellectus sit speculatiuam tantum,
+            <lb ed="#D" n="87"/>an etiam practicum?
+          </p>
+          <div xml:id="dbzsth-c1f6wc-Dd1e393">
+            <head xml:id="dbzsth-c1f6wc-Hd1e395">Summa textus</head>
+            <p xml:id="dbzsth-c1f6wc-d1e397">
+              <lb ed="#D" n="88"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e402">
+              <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est, quod donum intellectus principaliser
+              <lb ed="#D" n="90"/>est speculatiuum, sed secundario ect practicum.
+              Ra<lb ed="#D" n="91" break="no"/>tio est. Quia donum intellectus primo &amp;
+              principa<lb ed="#D" n="92" break="no"/>liter respicit ea, quae primo &amp; principaliter cadunt sub fide:
+              <lb ed="#D" n="93"/>at vero operationes bonae quendam ordinem ad fidem
+              ha<lb ed="#D" n="94" break="no"/>bent; Fides enim per dilectionem operatur, vt dicit ad
+              <lb ed="#D" n="95"/>Galar. 5.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1f6wc-Dd1e422">
+            <head xml:id="dbzsth-c1f6wc-Hd1e424">Commentarium</head>
+            <p xml:id="dbzsth-c1f6wc-d1e426">
+              <lb ed="#D" n="96"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e431">
+              <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="initial"/> Ex doctrina huius articuli, facile est
+              responde<lb ed="#D" n="98" break="no"/>re ad illam dubitationem, in qua quaerebatur,
+              <lb ed="#D" n="99"/>an donum intellectus sit supra fidem &amp; eius lumen
+              <lb ed="#D" n="100"/>Et respondendum est, quod ad habitum fidei &amp;
+              lu<lb ed="#D" n="101" break="no"/>men eius hoc solum attinet secundum se, quod
+              de<lb ed="#D" n="102" break="no"/>terminet intellectum ad vnum, videlicet, ad
+              assen<lb ed="#D" n="103" break="no"/>tiendum reuelatis a Deo; at vero donum intellectus
+              <lb ed="#D" n="104"/>datur homini ad intelligenda &amp; penetranda ea quae
+              <lb ed="#D" n="105"/>reuelata sunt, vt ait D. Thom. arti. 5. ad tertium,
+              <lb ed="#D" n="106"/>&amp; arti. 6. ad secundum.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e456">
+              <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tamen contra responsionem. Primo,
+              <lb ed="#D" n="108"/>quia in naturalibus vnus habitus sufficit ad
+              assenti<lb ed="#D" n="109" break="no"/>endum &amp; ad intelligendum.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e466">
+              <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Nam Christianus peccator
+              <lb ed="#D" n="111"/>non solum credit, sed etiam intelligit quae credit,
+              <lb ed="#D" n="112"/>&amp; iudicat non esse discedendum ab illis propter ea,
+              <pb ed="#D" n="239"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>quae extrinsecus apparent, praesertim si sit
+              Theolo<lb ed="#D" n="2" break="no"/>gus, qui sciat dissoluere argumenta contraria, ergo
+              <lb ed="#D" n="3"/>donum intellectus ad ea quae sunt fidei
+              intelligen<lb ed="#D" n="4" break="no"/>da &amp; penet randa non requiritur.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e490">
+              <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur ad primum, nego
+              consequen<lb ed="#D" n="6" break="no"/>tiam. Et ratio discriminis est, quia naturalis
+              habi<lb ed="#D" n="7" break="no"/>tus primorum principiorum est in nobis
+              dima<lb ed="#D" n="8" break="no"/>nans ex perfecta participatione humanae naturae; &amp;
+              <lb ed="#D" n="9"/>idcirco non requiritur noua motio Dei ad
+              intelli<lb ed="#D" n="10" break="no"/>gendum prima principia praeter motionem
+              gene<lb ed="#D" n="11" break="no"/>ralem authoris naturae humanae, quae
+              proportiona<lb ed="#D" n="12" break="no"/>ta est ad talem operationem: at vero participatio
+              <lb ed="#D" n="13"/>gratiae diuinae maxime in statu fidei imperfecta est.
+              <lb ed="#D" n="14"/>Vnde opus habet adiuuari ad supernaturales
+              ope<lb ed="#D" n="15" break="no"/>rationes ab ipso Deo vt specialiter mouente, vt
+              ho<lb ed="#D" n="16" break="no"/>mo in gratiaexistens perfecte operetur opera
+              vir<lb ed="#D" n="17" break="no"/>tutum, &amp; proportionabili ter ad ipsum principium
+              <lb ed="#D" n="18"/>primum. Ad hanc autem motionem diuinam
+              reci<lb ed="#D" n="19" break="no"/>pienda m, non efficitur homo competenter habilis,
+              <lb ed="#D" n="20"/>nisi mediantibus donis habitualibus.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e528">
+              <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+              <lb ed="#D" n="22"/>intelligentia eorum quae sunt fidei, proportionata
+              <lb ed="#D" n="23"/>rebus ipsis fidei, non inuenitur in peccatore
+              Chri<lb ed="#D" n="24" break="no"/>stiano, sed in solo iusto, qui proportionabiliter ad
+              <lb ed="#D" n="25"/>primum principium intelligit rationem vltimi
+              fi<lb ed="#D" n="26" break="no"/>nis, de quo habet rectam aestimationem ordinans
+              <lb ed="#D" n="27"/>se &amp; omnia sua in illum.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1f6wc-Dd1e549">
+          <head xml:id="dbzsth-c1f6wc-Hd1e551">Articulus 4</head>
+          <head xml:id="dbzsth-c1f6wc-Hd1e553" type="question-title">Utrum donum intellectus insit omnibus habentibus gratiam</head>
+          <p xml:id="dbzsth-c1f6wc-d1e556">
+            <lb ed="#D" n="28"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="29"/>Vtrum donum intellectus insit omnibus
+            ha<lb ed="#D" n="30" break="no"/>bentibas gratiam?
+          </p>
+          <div xml:id="dbzsth-c1f6wc-Dd1e565">
+            <head xml:id="dbzsth-c1f6wc-Hd1e567">Summa textus</head>
+            <p xml:id="dbzsth-c1f6wc-d1e569">
+              <lb ed="#D" n="31"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e574">
+              <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio est affirmatiua.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e580">
+              <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Secanda conclusio. Donum intellectus nunquam
+              <lb ed="#D" n="34"/>se fubtramt sanctis circa ea, quae sunt necessaria ad
+              sa<lb ed="#D" n="35" break="no"/>lutem. Hac habetur ad tertium. Notentur ea, quae dicit
+              <lb ed="#D" n="36"/>Caietanus in hoc articulo.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1f6wc-Dd1e594">
+          <head xml:id="dbzsth-c1f6wc-Hd1e596">Articulus 5</head>
+          <head xml:id="dbzsth-c1f6wc-Hd1e598" type="question-title">Utrum donum intellectus inveniatur etiam in non habentibus gratiam gratum facientem</head>
+          <p xml:id="dbzsth-c1f6wc-d1e601">
+            <lb ed="#D" n="37"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="38"/>Vnum donum intellectus inueniatur etiam in
+            <lb ed="#D" n="39"/>non habentibus gratiam gratum
+            <lb ed="#D" n="40"/>facientem?
+          </p>
+          <div xml:id="dbzsth-c1f6wc-Dd1e612">
+            <head xml:id="dbzsth-c1f6wc-Hd1e614">Summa textus</head>
+            <p xml:id="dbzsth-c1f6wc-d1e616">
+              <lb ed="#D" n="41"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e621">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est negans. Et ratio est. Quoniam illi non
+              <lb ed="#D" n="43"/>habent rectam aestimationem finis,
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1f6wc-Dd1e632">
+          <head xml:id="dbzsth-c1f6wc-Hd1e634">Articulus 6</head>
+          <head xml:id="dbzsth-c1f6wc-Hd1e636" type="question-title">Utrum donum intellectus distinguatur ab aliis donis</head>
+          <p xml:id="dbzsth-c1f6wc-d1e639">
+            <lb ed="#D" n="44"/>ARTICVLVS SEXTVS.
+            <lb ed="#D" n="45"/>Ptrum donum intellectus distinguatur
+            <lb ed="#D" n="46"/>ab alijs donis?
+          </p>
+          <div xml:id="dbzsth-c1f6wc-Dd1e648">
+            <head xml:id="dbzsth-c1f6wc-Hd1e650">Summa textus</head>
+            <p xml:id="dbzsth-c1f6wc-d1e652">
+              <lb ed="#D" n="47"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e657">
+              <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Aperta est differentia doni
+              intelle<lb ed="#D" n="49" break="no"/>ctus a tribus donis, scilicet, pietatis fortitudinis &amp;
+              <lb ed="#D" n="50"/>timoris. Quia haec tria dona pertinent ad vim
+              ap<lb ed="#D" n="51" break="no"/>petitiuam: donum autem intellectus ad potentiam
+              intel<lb ed="#D" n="52" break="no"/>lectiuam.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e671">
+              <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Citra ea quae fidei proponuntur
+              cre<lb ed="#D" n="54" break="no"/>denda, primo quidem oportet intellectum bene capere illa
+              <lb ed="#D" n="55"/>seu penetrare, &amp; hoc pertinet ad donum intellectus:
+              secun<cb ed="#D" n="b"/><lb ed="#D" n="56" break="no"/>do vero obortef, ve de eis boma balcar iadiciam rectam, vo
+              <lb ed="#D" n="57"/>aestimet his esse inhaerendum &amp; ab oppositis recedendum.
+              <lb ed="#D" n="58"/>Ad hoc autem ponuntur tria dona, scilicet, sapientia,
+              <lb ed="#D" n="59"/>&amp; consilium. Donum quidem sapientiae quantum ad
+              cre<lb ed="#D" n="60" break="no"/>dendum de rebus diuinis. Donum vero scientiae, ad
+              iudi<lb ed="#D" n="61" break="no"/>candum de rebus creatis. Donum autem consilij quantum
+              <lb ed="#D" n="62"/>ad iudicium singulare, per quod homo applicatur ad opera
+              <lb ed="#D" n="63"/>singularia.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1f6wc-Dd1e701">
+            <head xml:id="dbzsth-c1f6wc-Hd1e703">Commentarium</head>
+            <p xml:id="dbzsth-c1f6wc-d1e705">
+              <lb ed="#D" n="64"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c1f6wc-Dd1e710">
+              <head xml:id="dbzsth-c1f6wc-Hd1e712">Dubium 1</head>
+              <head xml:id="dbzsth-c1f6wc-Hd1e714" type="question-title">An D. Thomas sibi contradicat de recta aestimatione ultimi finis</head>
+              <p xml:id="dbzsth-c1f6wc-d1e717">
+                <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="initial"/> Circa istum articulum dubium est breue. Quia
+                <lb ed="#D" n="66"/>videtur D. Tho. sibi contrarius. Dixerat enim
+                <lb ed="#D" n="67"/>in articulo quinto, donum intellectus non inueniri in
+                <lb ed="#D" n="68"/>non habentibus gratiam, quia illi non habent rectam
+                <lb ed="#D" n="69"/>aestimationem de fine vlumotat in hoc articulo
+                sex<lb ed="#D" n="70" break="no"/>to attribuit rectam aestimationem de vltimo fine
+                <lb ed="#D" n="71"/>dono sapientiae, ergo non est attribuenda dono
+                in<lb ed="#D" n="72" break="no"/>tellectus, vt insinuatur in articulo quinto.
+              </p>
+              <p xml:id="dbzsth-c1f6wc-d1e738">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondetur, Diuum Thomam non
+                di<lb ed="#D" n="74" break="no"/>zisse rectam aestimationem de vltimo fine esse
+                a<lb ed="#D" n="75" break="no"/>ctum don intellectus, sed non haberi donum
+                in<lb ed="#D" n="76" break="no"/>tellectus sine illa aestimatione. Et hoc verissimum
+                <lb ed="#D" n="77"/>est Quia dona Spiritus sancti sunt inter se connexa,
+                <lb ed="#D" n="78"/>maxime donum sapientiae, cuius officium est
+                iudi<lb ed="#D" n="79" break="no"/>care &amp; aestimare: per quod perficitur apprehensio
+                <lb ed="#D" n="80"/>&amp; penetratio de rebus fidei.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1f6wc-Dd1e762">
+          <head xml:id="dbzsth-c1f6wc-Hd1e764">Articulus 7</head>
+          <head xml:id="dbzsth-c1f6wc-Hd1e766" type="question-title">Utrum dono intellectus respondeat sexta beatitudo, scilicet: Beati mundo corde, etc</head>
+          <p xml:id="dbzsth-c1f6wc-d1e769">
+            <lb ed="#D" n="81"/>ARTICVLVS SEPTIMVS.
+            <lb ed="#D" n="82"/>Vtrum dono intellectus respondeat sexta
+            beatitu<lb ed="#D" n="83" break="no"/>do, scilicet Reali mundo corde, &amp;c.
+          </p>
+          <div xml:id="dbzsth-c1f6wc-Dd1e778">
+            <head xml:id="dbzsth-c1f6wc-Hd1e780">Summa textus</head>
+            <p xml:id="dbzsth-c1f6wc-d1e782">
+              <lb ed="#D" n="84"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e787">
+              <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Et est Augustini libr. 1.
+              <lb ed="#D" n="86"/>de sermone Domini in monte post principium.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1f6wc-Dd1e796">
+            <head xml:id="dbzsth-c1f6wc-Hd1e798">Commentarium</head>
+            <p xml:id="dbzsth-c1f6wc-d1e800">
+              <lb ed="#D" n="87"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c1f6wc-Dd1e805">
+              <head xml:id="dbzsth-c1f6wc-Hd1e807">Dubium 1</head>
+              <head xml:id="dbzsth-c1f6wc-Hd1e809" type="question-title">Utrum in patria sit usus doni intellectus ad videndum</head>
+              <p xml:id="dbzsth-c1f6wc-d1e812">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo est dubium, vtrum in patria sit
+                <lb ed="#D" n="89"/>vsus doni mrellectus ad videndum. Nam D.
+                <lb ed="#D" n="90"/>Thomas videtur sequi partem affirmatiuam in
+                arti<lb ed="#D" n="91" break="no"/>culo. Vbi dicit, quod visio Dei correspondet dono
+                <lb ed="#D" n="92"/>intellectus consummato secundum quod erit in
+                <lb ed="#D" n="93"/>patria.
+              </p>
+              <p xml:id="dbzsth-c1f6wc-d1e829">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Sed in oppositum est, quod lumen gloriae
+                ex<lb ed="#D" n="95" break="no"/>cellentissimum lumen est ad perficiendum
+                poten<lb ed="#D" n="96" break="no"/>tiam intellectiuam, vt videat Deum sicuti est.
+              </p>
+              <p xml:id="dbzsth-c1f6wc-d1e839">
+                <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur breuiter, quod ad videndum
+                <lb ed="#D" n="98"/>Deum non vtuntur beati alio lumine nisi gloriae,
+                <lb ed="#D" n="99"/>quod quidem eminenter continet omnem
+                perfe<lb ed="#D" n="100" break="no"/>ctionem inferioris luminis. Verba autem D.
+                Tho<lb ed="#D" n="101" break="no"/>mae intelligenda sunt non formaliter sed causaliter,
+                <lb ed="#D" n="102"/>ita quod quia intellectus in hac vita purificatus est
+                <lb ed="#D" n="103"/>per donum intellectus, consummabitur haec
+                purifi<lb ed="#D" n="104" break="no"/>catio per lumen gloriae tanquam per praemium. Ad
+                <lb ed="#D" n="105"/>quem modum solemus dicere, quod gloria est
+                gra<lb ed="#D" n="106" break="no"/>tia consummata. Caeterum fortassis erit probabile,
+                <lb ed="#D" n="107"/>beatos vri dono intellectus in patria, quando
+                co<lb ed="#D" n="108" break="no"/>gnoscunt res per proprias species, quae per se
+                perti<lb ed="#D" n="109" break="no"/>nent ad ordinem supernaturalem, vt ad
+                cognoscen<lb ed="#D" n="110" break="no"/>dum virtutes supernaturales in seipsis.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1f6wc-Dd1e876">
+          <head xml:id="dbzsth-c1f6wc-Hd1e878">Articulus 8</head>
+          <head xml:id="dbzsth-c1f6wc-Hd1e880" type="question-title">Utrum in fructibus fides respondeat dono intellectus</head>
+          <p xml:id="dbzsth-c1f6wc-d1e883">
+            <pb ed="#D" n="240"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS OCTAVVS.
+            <lb ed="#D" n="2"/>Vtrum in fructibus fides respondeat dono intellectus?
+          </p>
+          <div xml:id="dbzsth-c1f6wc-Dd1e894">
+            <head xml:id="dbzsth-c1f6wc-Hd1e896">Summa textus</head>
+            <p xml:id="dbzsth-c1f6wc-d1e898">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e903">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Donum intellectus habet pro fructu
+              pro<lb ed="#D" n="5" break="no"/>prio fidem, id est, certitudinem fideis sed pro
+              vlti<lb ed="#D" n="6" break="no"/>mo fructu habet gaudium quoddam de certitudine
+              <lb ed="#D" n="7"/>fidei.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1f6wc-Dd1e916">
+            <head xml:id="dbzsth-c1f6wc-Hd1e918">Commentarium</head>
+            <p xml:id="dbzsth-c1f6wc-d1e920">
+              <lb ed="#D" n="8"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1f6wc-d1e925">
+              <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo notanda est solutio ad
+              secun<lb ed="#D" n="10" break="no"/>dum, vbi docet D. Thomas, quod fides non
+              po<lb ed="#D" n="11" break="no"/>test vniuersaliter praecedere intellectum. Non enim
+              <lb ed="#D" n="12"/>posset homo assentire credendo aliquibus
+              propo<lb ed="#D" n="13" break="no"/>sitis, nisi ea aliqualiter intelligeret. Vbi Caietanus
+              <lb ed="#D" n="14"/>admonet, ne quis fallatur, putans quod per
+              intelle<lb ed="#D" n="15" break="no"/>ctum intelligit D. Thom. donum intellectus. Hoc
+              <lb ed="#D" n="16"/>tenim falsum est, quod vniuersaliter fides non
+              prae<lb ed="#D" n="17" break="no"/>cedat donum intellectus: imo semper praecedit
+              sal<lb ed="#D" n="18" break="no"/>tem prius natura. Quia donum intellectus:
+              impor<lb ed="#D" n="19" break="no"/>tat intelligere quoddam perfectum; quod proprium
+              <lb ed="#D" n="20"/>est existentibus in gratia Caeterum intelligere
+              ali<lb ed="#D" n="21" break="no"/>(quo modo ea, quae quis credit, necessarium est
+              <lb ed="#D" n="22"/>etiam ad fidem informem. Hoc autem efficit
+              auxi<lb ed="#D" n="23" break="no"/>lium Dei, qui illuminat mentem credentis, vt
+              ali<lb ed="#D" n="24" break="no"/>quo modo intelligat quae credit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

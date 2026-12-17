@@ -1,0 +1,982 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 5</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 5</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="124"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a22oqg"><!-- p1q5 -->
+        <head xml:id="dbzsth-a22oqg-Hd1e101">Quaestio 5</head>
+        <head xml:id="dbzsth-a22oqg-Hd1e103" type="question-title">De bono in communi</head>
+        <p xml:id="dbzsth-a22oqg-d1e106">
+          <lb ed="#D" n="39"/>QVAESTIO V.
+          <lb ed="#D" n="40"/>De bono in communi.
+        </p>
+        <div xml:id="dbzsth-a22oqg-Dd1e113">
+          <head xml:id="dbzsth-a22oqg-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a22oqg-Hd1e117" type="question-title">Utrum bonum differat secundum rem ab ente</head>
+          <p xml:id="dbzsth-a22oqg-d1e120">
+            <lb ed="#D" n="41"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="42"/>Vtrum bonum differat secundam rem ab ente?
+          </p>
+          <div xml:id="dbzsth-a22oqg-Dd1e127">
+            <head xml:id="dbzsth-a22oqg-Hd1e129">Summa textus</head>
+            <p xml:id="dbzsth-a22oqg-d1e131">
+              <lb ed="#D" n="43"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e136">
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Bonum &amp; ens secundum rem
+              <lb ed="#D" n="45"/>sunt idem, sed differunt secundum rationem
+              tan<lb ed="#D" n="46" break="no"/>tum. Ratio pimae partis canclusionis ira colligitur
+              <lb ed="#D" n="47"/>a Caiet. quia bonum habet rationem appetibilis,
+              <lb ed="#D" n="48"/>ergo perfecti, ergo entis in actu, ergo entis, ergo bonum, &amp;
+              <lb ed="#D" n="49"/>ens sunt idem. Secunda pars probatur, quia bonum dicit
+              ra<lb ed="#D" n="50" break="no"/>tionem appetibilis, quam non dicit ens expresse, ergo.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e155">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio in solutione ad primum.
+              Vnum<lb ed="#D" n="52" break="no"/>quodque dicitur ens simpliciter per suum esse
+              substan<lb ed="#D" n="53" break="no"/>tiale: per actus autem superadditos dicitur aliquid esse
+              <lb ed="#D" n="54"/>secundum quid. Ratio est, quia secundum hoc aliquid
+              di<lb ed="#D" n="55" break="no"/>citur simpliciter ens, secundum quod primo
+              discerni<lb ed="#D" n="56" break="no"/>tur ab eo, quod est in potentia, hoc autem est esse
+              substan<lb ed="#D" n="57" break="no"/>tiale rei uniuscuiusque, ergo, &amp;c. Ratio alterius
+              parti<lb ed="#D" n="58" break="no"/>est, quia actus superadditi substantiae non auferunt es,
+              <lb ed="#D" n="59"/>in potentia simpliciter, cum adueniant iam existenti in a
+              <lb ed="#D" n="60"/>cta. v. g. esse album, ergo.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e180">
+              <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio ibidem. Bonum e contrario se
+              ha<lb ed="#D" n="62" break="no"/>bet: dicitur enim bonam secundum quid, secundum esse
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="63"/>quod est substantiale, secundum vero vltimum actum
+              di<lb ed="#D" n="64" break="no"/>citur bonum simpliciter. Per hanc explicat dictum Boetij
+              <lb ed="#D" n="65"/>in libro cui titulus est, an omne quod est sit bonum. Vbi ait,
+              <lb ed="#D" n="66"/>intueor in rebus aliud esse quod sunt bona, &amp; aliud esse
+              <lb ed="#D" n="67"/>quod sunt. Ratio conclusionis est, quia bonum dicit rationem
+              <lb ed="#D" n="68"/>perfecti, quod est appetibile, &amp; per consequens dicit
+              ratio<lb ed="#D" n="69" break="no"/>nem vltimi.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a22oqg-Dd1e206">
+            <head xml:id="dbzsth-a22oqg-Hd1e208">Commentarium</head>
+            <p xml:id="dbzsth-a22oqg-d1e210">
+              <lb ed="#D" n="70"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e215">
+              <lb ed="#D" n="71"/>Pro intelligentia huius doctrinae nota ex D. Th.
+              <lb ed="#D" n="72"/>de verit. q. 1 ar. 1. quod enti non potest addi
+              ali<lb ed="#D" n="73" break="no"/>quid, quod sit velut extranea natura, sicut
+              differen<lb ed="#D" n="74" break="no"/>tia additur generi, &amp; accidens subiecto. Ratio
+              hu<lb ed="#D" n="75" break="no"/>ius est, quia quod primo intellectus concipit quasi
+              <lb ed="#D" n="76"/>notissimum, est ens: vt dicit Auic. li. 2. suae Met. sed
+              <lb ed="#D" n="77"/>quaelibet natura essentialiter est ens: ex hoc enim
+              <lb ed="#D" n="78"/>probat Arist. 3. Met. tex. 10. quod ens non potest esse
+              <lb ed="#D" n="79"/>genus: quia scilicet est intrinsecum essentialiter
+              <lb ed="#D" n="80"/>omni differentiae, ergo nulla natura, nulla
+              diffe<lb ed="#D" n="81" break="no"/>rentia potest addi enti, tanquam extranea.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e241">
+              <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod nihilominus aliqua
+              dicun<lb ed="#D" n="83" break="no"/>tur addere supra ens, inquantum exprimunt ipsius
+              <lb ed="#D" n="84"/>modum intrinsecum qui non exprimitur nomine
+              <lb ed="#D" n="85"/>entis, &amp; hoc contingit dupliciter. Vno modo ita vt
+              <lb ed="#D" n="86"/>modus ille expressus sit specialis modus entis non
+              <lb ed="#D" n="87"/>communis omni enti: &amp; ita accipiuntur decem
+              re<lb ed="#D" n="88" break="no"/>rum genera, vt v. g. substantia exprimit specialem
+              <lb ed="#D" n="89"/>modum essendi scilicet ens per se, idest non in subiecto.
+              <lb ed="#D" n="90"/>Alio modo ita vt expressus ille modus sit
+              generali<lb ed="#D" n="91" break="no"/>ter consequens ad omne ens, &amp; sic distinguuntur
+              <lb ed="#D" n="92"/>sex transcendentia s. Ens, quod sumitur ab actu
+              es<lb ed="#D" n="93" break="no"/>sendi: Res, exprimit quidditatem, siue essentiam
+              <lb ed="#D" n="94"/>entis: Vnum, exprimit negationem diuisionis in se:
+              <lb ed="#D" n="95"/>Aliquid, vero exprimit diuisionem ab alio: Bonum,
+              <lb ed="#D" n="96"/>exprimit conuenientiam entis ad appetitum:
+              Ve<lb ed="#D" n="97" break="no"/>rum, exprimit conuenientiam entis ad intellectum.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e279">
+              <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Nota tertio quod distinctio rationis? altera est
+              <lb ed="#D" n="99"/>rationis ratiocinantis, siue vt alij dicunt, rationis
+              si<lb ed="#D" n="100" break="no"/>gnificantis, vel concipientis. Altera est rationis ra
+              <lb ed="#D" n="101"/>tiocinatae, siue rationis significatae, &amp; conceptae.
+              <lb ed="#D" n="102"/>Prior distinctio est inter extrema, quae non sunt
+              se<lb ed="#D" n="103" break="no"/>clusa operatione intellectus: vt est distinctio
+              ratio<lb ed="#D" n="104" break="no"/>nis inter genus &amp; speciem, si sumantur formaliter,
+              <lb ed="#D" n="105"/>vt important secundas intentiones. Altera
+              distin<lb ed="#D" n="106" break="no"/>ctio est inter ea, quae sunt a parte rei idem, &amp; sunt
+              <lb ed="#D" n="107"/>in rebus seclusa operatione intellectus. Hac
+              di<lb ed="#D" n="108" break="no"/>stinctione distinguuntur sex praedicta
+              transcenden<lb ed="#D" n="109" break="no"/>tia. Non enim sunt entia rationis, sed reales
+              passio<lb ed="#D" n="110" break="no"/>nes entis, quamuis non distinguuntur realiter, sed
+              <lb ed="#D" n="111"/>in ordine ad rationem nostram. Alij doctores
+              so<lb ed="#D" n="112" break="no"/>lent aliter explicare distinctiones istas rationis
+              ra<lb ed="#D" n="113" break="no"/>tiocinantis &amp; ratiocinatae. Ita sane vt distinctio
+              ra<lb ed="#D" n="114" break="no"/>tionis ratiocinantis conueniat etiam extremis
+              rea<lb ed="#D" n="115" break="no"/>libus, sed non habentibus in se aliquam
+              composi<lb ed="#D" n="116" break="no"/>tionem. Et sic dicunt quod attributa diuina sola
+              <lb ed="#D" n="117"/>ratione ratiocinante distinguuntur: quia ex parte
+              <lb ed="#D" n="118"/>rei non inuenitur fundamentum distinctionis, cum
+              <lb ed="#D" n="119"/>Deus sit vnica simplicissima perfectio. At
+              distin<lb ed="#D" n="120" break="no"/>ctionem ratiocinatae, dicunt esse inter illa, quae
+              ha<lb ed="#D" n="121" break="no"/>bent aliquam compositionem saltim metaphy
+              si<lb ed="#D" n="122" break="no"/>cam: vt homo &amp; animal distinguuntur ratione
+              ra<lb ed="#D" n="123" break="no"/>tiocinata: quia aliunde sumitur ratio animalis
+              a<lb ed="#D" n="124" break="no"/>liunde vero ratio differentiae, quae est rationale.
+              Ete<lb ed="#D" n="125" break="no"/>nim differentia non essentialiter includit genus,
+              a<lb ed="#D" n="126" break="no"/>lias non contraheret illud ad speciem. Dicunt ergo
+              <lb ed="#D" n="127"/>isti doctores, quod bonum in creaturis
+              distingui<lb ed="#D" n="128" break="no"/>tur ratione ratiocinata ab ente, sed in diuinis
+              pri<lb ed="#D" n="129" break="no"/>mo modo distinguitur, nempe ratione ratiocinante.
+              <lb ed="#D" n="130"/>Nobis tame magis placet prior illa explicatio, puto
+              <pb ed="#D" n="125"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>enim attributa diuina distingui ratione ratiocinata:
+              <lb ed="#D" n="2"/>sufficit namque ad hanc distinctionem fundamentum
+              <lb ed="#D" n="3"/>esse in re, quae propter sui infinitam perfectionem
+              <lb ed="#D" n="4"/>potest vere, &amp; realiter fundare distinctos
+              conce<lb ed="#D" n="5" break="no"/>ptus in nostro intellectu.
+            </p>
+            <div xml:id="dbzsth-a22oqg-Dd1e370">
+              <head xml:id="dbzsth-a22oqg-Hd1e372">Dubium 1</head>
+              <head xml:id="dbzsth-a22oqg-Hd1e374" type="question-title">Utrum bonum distinguatur ab ente per hoc quod formaliter exprimit relationem appetibilis ad appetitum</head>
+              <p xml:id="dbzsth-a22oqg-d1e377">
+                <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> His positis dubitatur. Vtrum bonum
+                distin<lb ed="#D" n="7" break="no"/>guatur ab ente per hoc quod formaliter exprimit
+                <lb ed="#D" n="8"/>relationem appetibilis ad appetitum.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e387">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo pro parte affirmatiua ex co
+                <lb ed="#D" n="10"/>quod D. Th. ait in articulo rationem boni in hoc
+                <lb ed="#D" n="11"/>consistere, quod aliquid sit appetibile: sed
+                appeti<lb ed="#D" n="12" break="no"/>bile formaliter dicit relationem ad appetitum,
+                er<lb ed="#D" n="13" break="no"/>go bonum formaliter dicit relationem ad
+                appeti<lb ed="#D" n="14" break="no"/>tum.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e404">
+                <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Malum importat formaliter
+                discon<lb ed="#D" n="16" break="no"/>uenientiam, vel priuationem conuenientiae ad
+                ap<lb ed="#D" n="17" break="no"/>petitum, ergo bonum formaliter dicit
+                conuenien<lb ed="#D" n="18" break="no"/>tiam ad appetitum, &amp; per consequens relationem.
+                <lb ed="#D" n="19"/>Conseque probatur. Quia bonum &amp; malum sunt
+                <lb ed="#D" n="20"/>opposita, ergo si vnum est relatiuum formaliter,
+                <lb ed="#D" n="21"/>vel dicit priuationem relationis, necesse est, quod
+                <lb ed="#D" n="22"/>alterum sit relatiuum.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e426">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Eadem res dicitur bona &amp; mala
+                <lb ed="#D" n="24"/>respectu diuersorum, ergo bonum &amp; malum
+                rela<lb ed="#D" n="25" break="no"/>tiue dicuntur. Antecedens patet in motu
+                calefa<lb ed="#D" n="26" break="no"/>ctionis aquae: nam calor est malus respectu formae
+                <lb ed="#D" n="27"/>aquae, &amp; bonus respectu formae generandae.
+                Con<lb ed="#D" n="28" break="no"/>sequentia probatur, quia hoc est proprium relatiue
+                <lb ed="#D" n="29"/>oppositorum, vt respectu diuersorum possint, de
+                <lb ed="#D" n="30"/>eadem re verificari.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e447">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> De hac difficultate vide Durandum in 2. d. 34. qu.
+                <lb ed="#D" n="32"/>vbi tenet specialem sententiam contra Thomist.
+                <lb ed="#D" n="33"/>Ait enim, quod bonitas est formaliter ipsa
+                conue<lb ed="#D" n="34" break="no"/>nientia ad appetitum, ita vt bonitas contrahat
+                en<lb ed="#D" n="35" break="no"/>titatem ad partem subiectiuam, quae est relatio: imo
+                <lb ed="#D" n="36"/>ad talem relationem, quae est conuenientia. Vnde
+                <lb ed="#D" n="37"/>infert primo, quod non omnis entitas est bonitas
+                <lb ed="#D" n="38"/>quamuis omnis bonitas sit quaedam entitas, quae
+                <lb ed="#D" n="39"/>est respectiua. Secundo infert, quod bonum in
+                <lb ed="#D" n="40"/>concreto conuertitur cum ente non essentialiter,
+                <lb ed="#D" n="41"/>sed denominatiue, quia omne ens est subiectum
+                <lb ed="#D" n="42"/>seu fundamentum talis relationis.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e477">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Sed opposita sententia est communis &amp; vera,
+                <lb ed="#D" n="44"/>quae consistit in duabus conclusionibus.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e485">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Bonum non significat
+                for<lb ed="#D" n="46" break="no"/>maliter relationem ad appetitum.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e493">
+                <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> Probatur primo. Bonum formaliter importat
+                <lb ed="#D" n="48"/>perfectionem, sed relatio quatenus relatio est, non
+                <lb ed="#D" n="49"/>est perfectio, ergo.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e503">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probatur. Deus est maxime bonus:
+                <lb ed="#D" n="51"/>sed non est bonus formaliter per relationem, ergo.
+                <lb ed="#D" n="52"/>Minor probatur, quia non est bonus per
+                relatio<lb ed="#D" n="53" break="no"/>nem realem, neque rationis, ergo per nullam.
+                Pro<lb ed="#D" n="54" break="no"/>batur antecedens, quia in Deo nulla relatio realis
+                <lb ed="#D" n="55"/>ponitur nisi constituens, vel distinguens personas:
+                <lb ed="#D" n="56"/>sed bonitas Dei non est huusmodi, ergo non est in
+                <lb ed="#D" n="57"/>Deo relatio realis bonitatis. Quod autem non sit
+                <lb ed="#D" n="58"/>relatio rationis patet, quia alias bonitas Dei non
+                <lb ed="#D" n="59"/>esset realis: cum tamen sit ipse Deus.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e529">
+                <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Tertio probatur. Quia omnis motus &amp;
+                pro<lb ed="#D" n="61" break="no"/>pensio rerum omnium est per se ad bonum: sed ad
+                <lb ed="#D" n="62"/>relationem non est per se motus, ergo bonum non
+                <lb ed="#D" n="63"/>est relatio formaliter.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e541">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Quarto probatur. Bonum transcendentaliter
+                <lb ed="#D" n="65"/>est commune omnibus praedicamentis, sed relatio
+                <lb ed="#D" n="66"/>formaliter non est communis omnibus
+                praedica<lb ed="#D" n="67" break="no"/>mentis, ergo bonum non dicit formaliter
+                relatio<lb ed="#D" n="68" break="no"/>nem.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e555">
+                <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Denique probatur. Omnis relatio obiecti ad
+                <lb ed="#D" n="70"/>potentiam cuius actus mensuratur ab obiecto, est
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>l relatio rationis, ergo si bonum formaliter dicit
+                re<lb ed="#D" n="72" break="no"/>lationem ad appetitum, sequitur quod ratio boni
+                <lb ed="#D" n="73"/>sit relatio rationis vniuersaliter loquendo.
+                Antece<lb ed="#D" n="74" break="no"/>dens probatur inductiue in omnibus obiectis
+                sen<lb ed="#D" n="75" break="no"/>suum, &amp; est eadem ratio, sicut de scientia &amp;
+                scibi<lb ed="#D" n="76" break="no"/>li, nam quia scibile est mensura scientiae, non
+                re<lb ed="#D" n="77" break="no"/>fertur relatione reali ad ipsam, sed e contra scientia
+                <lb ed="#D" n="78"/>realiter refertur ad scibile, ergo si bonum, quod est
+                <lb ed="#D" n="79"/>obiectum appetitus est mensura ipsius, non dicit
+                <lb ed="#D" n="80"/>relationem realem ad appetitum.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e587">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Bonum formaliter
+                impor<lb ed="#D" n="82" break="no"/>tat perfectionem absolutam, ad quam tamen
+                se<lb ed="#D" n="83" break="no"/>quitur ratio appetibilis &amp; ordo ad appetitum, sicut
+                <lb ed="#D" n="84"/>risibile sequitur ex rationali. Prima pars probatur
+                <lb ed="#D" n="85"/>ex praecedenti conclusione, nam si bonum non
+                <lb ed="#D" n="86"/>importat formaliter relationem, ergo aliquid
+                ab<lb ed="#D" n="87" break="no"/>solutum. Secunda pars probatur ex modo
+                loquen<lb ed="#D" n="88" break="no"/>di sapientum, quia propterea dicitur aliquid
+                ap<lb ed="#D" n="89" break="no"/>petibile esse, quia bonum est, &amp; non ideo bonum,
+                <lb ed="#D" n="90"/>quia appetibile. Secundo probatur. Bonum est
+                <lb ed="#D" n="91"/>formale obiectum per se appetitus, mouens &amp;
+                ter<lb ed="#D" n="92" break="no"/>minans ipsum, sed appetibile importat
+                extrinse<lb ed="#D" n="93" break="no"/>cam denominationem, quae sequitur ex ordine
+                ap<lb ed="#D" n="94" break="no"/>petitus ad ipsum bonum, ergo ratio boni absoluta
+                <lb ed="#D" n="95"/>est, &amp; prior, quam ratio appetibilis. Confirmatur,
+                <lb ed="#D" n="96"/>quia ita se habent coloratum &amp; visibile respectu
+                <lb ed="#D" n="97"/>visus, sicut bonum &amp; appetibile respectu
+                appeti<lb ed="#D" n="98" break="no"/>tus, sed coloratum est obiectum per se, &amp;
+                absolu<lb ed="#D" n="99" break="no"/>tum respectu visus, visibile autem est
+                denomina<lb ed="#D" n="100" break="no"/>tio extrinseca colorati, quae sequitur ex ordine
+                vi<lb ed="#D" n="101" break="no"/>sus ad coloratum, ergo appetibile
+                proportiona<lb ed="#D" n="102" break="no"/>biliter se habet cum bono, sicut visibile cum
+                co<lb ed="#D" n="103" break="no"/>lorato. Tertio probatur. Omnia obiecta
+                potentia<lb ed="#D" n="104" break="no"/>rum sunt prius, quam potentiae, ergo denominatio
+                <lb ed="#D" n="105"/>obiectorum, quae sumitur a potentijs, posterior
+                <lb ed="#D" n="106"/>est, quam ratio obiectorum. Antecedens patet
+                indu<lb ed="#D" n="107" break="no"/>ctiue in sensuum obiectis. Item quia obiecta sunt
+                <lb ed="#D" n="108"/>mensura potentiarum, &amp; finis, mensura autemt
+                <lb ed="#D" n="109"/>prior est mensurato, &amp; finis prior est, quam id,
+                <lb ed="#D" n="110"/>quod est ad finem, ergo.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e656">
+                <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum respondetur.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e662">
+                <lb ed="#D" n="112"/>Ad primum dicimus cum Caie. quod
+                appetibi<lb ed="#D" n="113" break="no"/>le dupliciter potest accipi. Vno modo, vt
+                forma<lb ed="#D" n="114" break="no"/>liter dicit rationem appetibilis. Alio modo, vt
+                fun<lb ed="#D" n="115" break="no"/>damentaliter, &amp; radicaliter importat illam, quasi
+                <lb ed="#D" n="116"/>proximum fundamentum appetibilitatis (dixi
+                pro<lb ed="#D" n="117" break="no"/>ximum, quoniam etiam ens importat
+                fundamen<lb ed="#D" n="118" break="no"/>tum &amp; radicem appetibilitatis, sed quasi remote,
+                <lb ed="#D" n="119"/>&amp; non expresse, bonum autem proxime, &amp;
+                expres<lb ed="#D" n="120" break="no"/>se importat tale fundamentum appetibilitatis) hoc
+                <lb ed="#D" n="121"/>ergo secundo modo verificatur, quod ratio boni
+                <lb ed="#D" n="122"/>intrinseca est ratio appetibilis. Cum enim
+                diffe<lb ed="#D" n="123" break="no"/>rentiae rerum nos lateant, saepe vtimur nominibus
+                <lb ed="#D" n="124"/>propriarum passionum ad significandas
+                differen<lb ed="#D" n="125" break="no"/>tias, vt fundamenta talium passionum: sicut
+                dici<lb ed="#D" n="126" break="no"/>mus, equus est animal hinnibile.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e698">
+                <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod malum in
+                <lb ed="#D" n="128"/>communi importat priuationem fundamenti
+                ap<lb ed="#D" n="129" break="no"/>petibilitatis, &amp; non dicit formaliter relationem,
+                <lb ed="#D" n="130"/>neque priuationem relationis.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e710">
+                <lb ed="#D" n="131"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, concedo
+                antece<lb ed="#D" n="132" break="no"/>dens, &amp; nego consequentiam. Ad probationem,
+                <lb ed="#D" n="133"/>nego proprium esse oppositorum relatiue, vt ea
+                <lb ed="#D" n="134"/>sola dicantur de eodem respectu diuersorum: sed
+                <lb ed="#D" n="135"/>etiam conuenit contrarijs suo modo. v. g Aliquod
+                <lb ed="#D" n="136"/>corpus est calidum respectu vnius, &amp; frigidum
+                re<lb ed="#D" n="137" break="no"/>spectu alterius. Similiter aliquid est magnum
+                res<lb ed="#D" n="138" break="no"/>pectu vnius, &amp; paruum respectu alterius. Verum
+                <lb ed="#D" n="139"/>est tamen, quod quotiescunque inuenitur huiusmodi
+                <lb ed="#D" n="140"/>proprietas in oppositis, aut sunt relatiua opposita,
+                <pb ed="#D" n="126"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>aut certe adiungitur eis aliqua relatio, saltim
+                respe<lb ed="#D" n="2" break="no"/>ctus ille ad diueisa.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e744">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Circa secundam &amp; tertiam conclusionem in
+                so<lb ed="#D" n="4" break="no"/>lutione ad primum obseruandum est valde, quantae
+                <lb ed="#D" n="5"/>differentiae causa fit, sola distinctio rationis inter
+                a<lb ed="#D" n="6" break="no"/>liqua extrema, quando interuenit aliqua
+                compo<lb ed="#D" n="7" break="no"/>sitio alterius extremi adiuncti cum illis, quae sola
+                <lb ed="#D" n="8"/>ratione differunt. v. g. in diuinis Pater &amp; essentia
+                <lb ed="#D" n="9"/>sola ratione differunt. &amp; tamen de Patre
+                verifica<lb ed="#D" n="10" break="no"/>tur, quod generat, de essentia vero hoc asserere, est
+                <lb ed="#D" n="11"/>haereticum. Imo etiam contingit, quod quae sola
+                <lb ed="#D" n="12"/>ratione differunt de se inuicem non praedicentur.
+                <lb ed="#D" n="13"/>v. g. In exemplo posito, essentia generat, falsa est:
+                <lb ed="#D" n="14"/>&amp; tamen praedicatum &amp; subiectum sola ratione
+                <lb ed="#D" n="15"/>differunt.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e776">
+                Item haec est falsa, generatio est spiratio,
+                <lb ed="#D" n="16"/>seu generare est spirare, &amp; tamen extrema sola
+                ra<lb ed="#D" n="17" break="no"/>tione differunt, &amp; tamen haec est vera, generator
+                <lb ed="#D" n="18"/>est spirator. Ratio haec est, non sola distinctio
+                ra<lb ed="#D" n="19" break="no"/>tionis inter extrema, quae nunquam sola sufficit
+                <lb ed="#D" n="20"/>falsificare propositionem affirmatiuam, alioquin
+                <lb ed="#D" n="21"/>illa esset falsa, generator est spirator, &amp; haec, homo
+                <lb ed="#D" n="22"/>est animal rationale, sed ratio est, quia contingit
+                <lb ed="#D" n="23"/>compositionem esse talem, vnde consurgit noua
+                <lb ed="#D" n="24"/>significatio totius enunciationis propter aliquam
+                <lb ed="#D" n="25"/>proprietatem logicalem, aut etiam
+                grammatica<lb ed="#D" n="26" break="no"/>lem, quae varium sensum facit in compositione
+                <lb ed="#D" n="27"/>quorundam terminorum, vt v. g. Illa est falsa,
+                ge<lb ed="#D" n="28" break="no"/>neratio est spiratio: quia efficitur sensus formalis
+                <lb ed="#D" n="29"/>propter modum significandi extremorum
+                (signifi<lb ed="#D" n="30" break="no"/>cant enim actionem in abstracto) &amp; fit talis sensus
+                <lb ed="#D" n="31"/>aequiualenter, quod generatio terminatur ad
+                eun<lb ed="#D" n="32" break="no"/>dem terminum, ad quem spiratio, &amp; per
+                conse<lb ed="#D" n="33" break="no"/>quens generatum esset spiratum, quod est
+                haereti<lb ed="#D" n="34" break="no"/>cum. Similiter etiam, quia essentia non significat
+                <lb ed="#D" n="35"/>suppositum, haec est falsa, essentia generat, eo quod
+                <lb ed="#D" n="36"/>adiectiuum applicat significationem formalem ad
+                <lb ed="#D" n="37"/>significatum formale, &amp; immediatum substantiui,
+                <lb ed="#D" n="38"/>quod reddit suppositum verbo, &amp; fit sensus, quod
+                <lb ed="#D" n="39"/>essentia generat aliquid a se distinctum in natura,
+                <lb ed="#D" n="40"/>sed de hoc in materia de trinitate latius dicemus.
+                <lb ed="#D" n="41"/>Interim tamen in proposita, &amp; praesenti materia
+                <lb ed="#D" n="42"/>nota, quod quamuis bonum &amp; ens differant sola
+                <lb ed="#D" n="43"/>ratione: tamen cum huiusmodi addito, scilicet
+                se<lb ed="#D" n="44" break="no"/>cundum quid vel simpliciter, non eodem modo se
+                <lb ed="#D" n="45"/>habent bonum, &amp; ens propter rationem D. Tho.
+                <lb ed="#D" n="46"/>in solutione ad primum.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e846">
+                <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> Nota denique pro intelligentia doctrinae D.
+                <lb ed="#D" n="48"/>Thom. in solutione ad primum, vbi ait, quod ens
+                <lb ed="#D" n="49"/>dicit aliquid proprie esse in actu, nota inquam,
+                <lb ed="#D" n="50"/>quod ens accipitur dupliciter. Vno modo, vt est
+                <lb ed="#D" n="51"/>participium verbi sum, es, fui, &amp; tunc tantum
+                va<lb ed="#D" n="52" break="no"/>let, sicut existens. Alio modo accipitur
+                nominali<lb ed="#D" n="53" break="no"/>ter, vt significat essentias rerum cum ordine
+                intrin<lb ed="#D" n="54" break="no"/>seco ad ipsum esse, siue actu sint, siue in potentia
+                <lb ed="#D" n="55"/>existant, &amp; hoc modo ens diuiditur in decem
+                pre<lb ed="#D" n="56" break="no"/>dicamenta, &amp; est essentialissimum praedicatum
+                tran<lb ed="#D" n="57" break="no"/>scendentale conueniens vnicuique rei intime.
+                Ni<lb ed="#D" n="58" break="no"/>hilominus, quia ens participialiter sumptum
+                im<lb ed="#D" n="59" break="no"/>portat actum essendi: propterea D. Thom. ex
+                si<lb ed="#D" n="60" break="no"/>gnificatione entis participialiter accepti, explicat
+                <lb ed="#D" n="61"/>quomodo ens nominaliter sumptum dicatur
+                sim<lb ed="#D" n="62" break="no"/>pliciter ens, id quod habet immediatum ordinem
+                <lb ed="#D" n="63"/>ad esse per quod res educitur de potentia in actum
+                <lb ed="#D" n="64"/>primum qui dicitur esse substantiale, quia
+                recipi<lb ed="#D" n="65" break="no"/>tur in substantia, quae non est in subiecto, sed per
+                <lb ed="#D" n="66"/>se subsistens.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a22oqg-Dd1e896">
+          <head xml:id="dbzsth-a22oqg-Hd1e898">Articulus 2</head>
+          <head xml:id="dbzsth-a22oqg-Hd1e900" type="question-title">Utrum bonum secundum rationem sit prius quam ens</head>
+          <p xml:id="dbzsth-a22oqg-d1e903">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="67"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="68"/>Vtrum bonum secundum rationem sit prius
+            <lb ed="#D" n="69"/>quam ens?
+          </p>
+          <div xml:id="dbzsth-a22oqg-Dd1e914">
+            <head xml:id="dbzsth-a22oqg-Hd1e916">Summa textus</head>
+            <p xml:id="dbzsth-a22oqg-d1e918">
+              <lb ed="#D" n="70"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e923">
+              <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Ens secundum rationem est prius
+              <lb ed="#D" n="72"/>quam bonum. Ratio est, quia in conceptione
+              intelle<lb ed="#D" n="73" break="no"/>ctus prius cadit ens, cum vnumquodque sit
+              cognosci<lb ed="#D" n="74" break="no"/>bile inquantum est actu, vt dicitur 9. Metaph. tex. 20.
+              <lb ed="#D" n="75"/>vnde ens est proprium obiectum intellectus, &amp; primam
+              <lb ed="#D" n="76"/>intelligibile.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e940">
+              <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio ad tertium. Bonum est prius quam
+              <lb ed="#D" n="78"/>ens in causando. Ratio est, quia bonum habet rationem finis,
+              <lb ed="#D" n="79"/>quae est prima causa, &amp; ira intelligitur Diony. capit. 3. de
+              <lb ed="#D" n="80"/>diuinis nominibus. Ebi inter nomina Dei, primum ponit
+              <lb ed="#D" n="81"/>bonum: quia loquebatur de nominibus significantibus
+              cau<lb ed="#D" n="82" break="no"/>salitatem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a22oqg-Dd1e958">
+            <head xml:id="dbzsth-a22oqg-Hd1e960">Commentarium</head>
+            <p xml:id="dbzsth-a22oqg-d1e962">
+              <lb ed="#D" n="83"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a22oqg-Dd1e967">
+              <head xml:id="dbzsth-a22oqg-Hd1e969">Dubium 1</head>
+              <head xml:id="dbzsth-a22oqg-Hd1e971" type="question-title">An ratio primae conclusionis sit bona</head>
+              <p xml:id="dbzsth-a22oqg-d1e974">
+                <lb ed="#D" n="84"/>Dubitat Caiet. circa rationem primae
+                conclu<lb ed="#D" n="85" break="no"/>sionis, &amp; arguit contra illam, quia vel D. Th.
+                <lb ed="#D" n="86"/>intendit inferre, quod ens sit prius secundum
+                or<lb ed="#D" n="87" break="no"/>dinem rationis secundum se, vel quoad nos. Si
+                pri<lb ed="#D" n="88" break="no"/>mum, hoc repugnat dictis q. 3. ar. 5. vbi asseritur,
+                <lb ed="#D" n="89"/>quod Deo nihil est prius, neque secundum se,
+                ne<lb ed="#D" n="90" break="no"/>que secundum intellectum, sed si ens est primum
+                <lb ed="#D" n="91"/>intelligibile secundum se: sequitur quod Deus non
+                <lb ed="#D" n="92"/>sit primum intelligibile. Si autem D. Th. vult
+                in<lb ed="#D" n="93" break="no"/>ferre, quod sit prius secundum ordinem rationis
+                <lb ed="#D" n="94"/>quo ad nos, non videtur satisfacere titulo articuli.
+                <lb ed="#D" n="95"/>Est enim quaestio an ratio entis secundum se sit
+                <lb ed="#D" n="96"/>prior quam ratio boni.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1005">
+                <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Ad hanc difficultatem Caiet. duplicem
+                solutio<lb ed="#D" n="98" break="no"/>nem assignat, prior est, quod ens dupliciter potest
+                <lb ed="#D" n="99"/>comparari ad alias rationes formales, vno modo
+                <lb ed="#D" n="100"/>prout distinguitur a rebus subsistentibus. v. g.
+                Po<lb ed="#D" n="101" break="no"/>test comparari ad vitam, ad sapientiam, &amp;c. Altero
+                <lb ed="#D" n="102"/>modo ad res ipsas subsistentes. Si comparatio fiat
+                <lb ed="#D" n="103"/>primo modo: sic ens est primum intelligibile
+                se<lb ed="#D" n="104" break="no"/>cundum se, &amp; caeterae rationes sunt posterius
+                in<lb ed="#D" n="105" break="no"/>telligibiles secundum se: sed tamen inter caeteras
+                <lb ed="#D" n="106"/>rationes non includitur quod quid est Dei: quia
+                <lb ed="#D" n="107"/>non potest esse ratio Dei quin sit res subsistens
+                in<lb ed="#D" n="108" break="no"/>trinsece. Et ratio est, quia quidditas Dei, non
+                ab<lb ed="#D" n="109" break="no"/>strahit ab existentia, cum sit ipsum esse
+                essentiali<lb ed="#D" n="110" break="no"/>ter. Caeterum si ratio entis comparetur ad
+                ratio<lb ed="#D" n="111" break="no"/>nes, &amp; ad res subsistentes simul: tunc ens non est
+                <lb ed="#D" n="112"/>simpliciter primum intelligibile, quin potius
+                dei<lb ed="#D" n="113" break="no"/>tas est primum intelligibile simpliciter: ita vt
+                in<lb ed="#D" n="114" break="no"/>telligibilitas prius conueniat Deo quam enti in
+                <lb ed="#D" n="115"/>communi: imo conuenit enti in communi, quia
+                <lb ed="#D" n="116"/>prius competit Deo. Et ratio est, quia Deus non
+                <lb ed="#D" n="117"/>est intelligibile participatiue, sed ex propria
+                essen<lb ed="#D" n="118" break="no"/>tia singularissima, quae est ipsum esse primum &amp;
+                <lb ed="#D" n="119"/>principium totius entis. Hoc ergo modo verum
+                <lb ed="#D" n="120"/>est, quod dicit D. Thom. q. 3. artic. «. quia ibi
+                lo<lb ed="#D" n="121" break="no"/>quitur de Deo, secundum quod absolute, &amp;
+                sim<lb ed="#D" n="122" break="no"/>pliciter dicitur primum secundum intellectum: hic
+                <lb ed="#D" n="123"/>vero dicitur ens primum intelligibile inter rationes
+                <lb ed="#D" n="124"/>formales eiusdem ordinis distinctas a rebus
+                subsi<lb ed="#D" n="125" break="no"/>stentibus.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1071">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Altera solutio Caietani est, quod accidit
+                am<lb ed="#D" n="127" break="no"/>phibologia in huiusmodi locutionibus, quia illa
+                <lb ed="#D" n="128"/>particula, quo ad nos, potest determinare, vel
+                or<lb ed="#D" n="129" break="no"/>dinem cognoscendi, vel ipsa intelligibilia. Si
+                deter<pb ed="#D" n="127"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>minet primum, tunc distinguitur contra ordinem
+                <lb ed="#D" n="2"/>secundum se, &amp; dicendum est, quod diuus
+                Tho<lb ed="#D" n="3" break="no"/>mas loquitur de ordine secundum se. Non enim
+                <lb ed="#D" n="4"/>hic quaestio est de ordine cognitionis quoad nos
+                <lb ed="#D" n="5"/>scilicet quidnam prius a nobis cognoscatur: sec
+                <lb ed="#D" n="6"/>potius de ordine rationis secundum se, videlicet
+                <lb ed="#D" n="7"/>cuius nam ratio formalis prior sit, entis, an boni
+                <lb ed="#D" n="8"/>in ordine ad intellectum secundum se. Si autem
+                <lb ed="#D" n="9"/>particula, quoad nos, determinet intelligibilia: tunc
+                <lb ed="#D" n="10"/>distinguit intelligibilia nostra a non
+                intelligibili<lb ed="#D" n="11" break="no"/>bus a nobis, &amp; hoc modo ens est primum
+                intelli<lb ed="#D" n="12" break="no"/>gibile secundum se a nobis. Deus autem est
+                pri<lb ed="#D" n="13" break="no"/>mum intelligibile simpliciter, &amp; iste sensus videtur
+                <lb ed="#D" n="14"/>consonus D. Thom. dum inquit, quod ratio
+                signi<lb ed="#D" n="15" break="no"/>ficata per nomen est id quod intellectus concipit
+                <lb ed="#D" n="16"/>de re, &amp; significatur illud per vocem: vbi insinuat
+                <lb ed="#D" n="17"/>se loqui de prioritate intelligibilis quoad nos,
+                no<lb ed="#D" n="18" break="no"/>strum enim est significare conceptus per voces.
+                <lb ed="#D" n="19"/>Tertia solutio assignatur a nobis, quod D. Thom
+                <lb ed="#D" n="20"/>loquitur de ente &amp; bono, vr includit ens
+                increa<lb ed="#D" n="21" break="no"/>tum &amp; bonum increatum: sed comparatio est inter
+                <lb ed="#D" n="22"/>rationem boni, &amp; entis eiusdem ordinis: ita sane,
+                <lb ed="#D" n="23"/>quod in vnaquaque re prior est ratio entis quam
+                <lb ed="#D" n="24"/>boni, neque fit comparatio inter esse Dei &amp; ens in
+                <lb ed="#D" n="25"/>communi: sic ergo verificatur, quod in vnoquoque
+                <lb ed="#D" n="26"/>ente prior est ratio entis quam boni. Loquimur
+                <lb ed="#D" n="27"/>autem de prioritate ordinis, quem habet ens de
+                <lb ed="#D" n="28"/>natura sua ad intellectum prius quam bonum,
+                vn<lb ed="#D" n="29" break="no"/>de ipsa deitas intelligitur a nobis esse obiectum
+                in<lb ed="#D" n="30" break="no"/>tellectus diuini, quatenus est ipsum esse,
+                prius<lb ed="#D" n="31" break="no"/>quam intelligatur, vt est bonitas, &amp; obiectum
+                di<lb ed="#D" n="32" break="no"/>uinae voluntatis. Et iste ordo oritur in nobis ex
+                na<lb ed="#D" n="33" break="no"/>tura rei quae propter sui infinitatem potest fundare
+                <lb ed="#D" n="34"/>ordinem istorum conceptuum, non minus quam
+                <lb ed="#D" n="35"/>si in ipsa re esset aliquis ordo causalitatis, secundum
+                <lb ed="#D" n="36"/>prius &amp; posterius.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a22oqg-Dd1e1168">
+          <head xml:id="dbzsth-a22oqg-Hd1e1170">Articulus 3</head>
+          <head xml:id="dbzsth-a22oqg-Hd1e1172" type="question-title">Utrum omne ens sit bonum</head>
+          <p xml:id="dbzsth-a22oqg-d1e1175">
+            <lb ed="#D" n="37"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="38"/>Vtrum omne ens sit bonum?
+          </p>
+          <div xml:id="dbzsth-a22oqg-Dd1e1182">
+            <head xml:id="dbzsth-a22oqg-Hd1e1184">Summa textus</head>
+            <p xml:id="dbzsth-a22oqg-d1e1186">
+              <lb ed="#D" n="39"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1191">
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio quia omne ens
+              in<lb ed="#D" n="41" break="no"/>quantum est ens est in actu, &amp; quodammodo
+              per<lb ed="#D" n="42" break="no"/>fectum: perfectum vero habet rationem appetibilis
+              <lb ed="#D" n="43"/>&amp; boni.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1203">
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio in solutione ad secundum. Nullum
+              <lb ed="#D" n="45"/>ens dicitur malum inquantum est ens, sed inquantum caret
+              <lb ed="#D" n="46"/>quodam esse.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1213">
+              <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio ad tertium. Materia prima sicut non
+              <lb ed="#D" n="48"/>est ens, nisi in potentia: ita neque bona, nisi in potentia.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a22oqg-Dd1e1222">
+            <head xml:id="dbzsth-a22oqg-Hd1e1224">Commentarium</head>
+            <p xml:id="dbzsth-a22oqg-d1e1226">
+              <lb ed="#D" n="49"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1231">
+              <lb ed="#D" n="50"/>Nota solutionem ad quartum. Vbi D. Tho.
+              <lb ed="#D" n="51"/>docet, quomodo intelligatur, quod dicit
+              A<lb ed="#D" n="52" break="no"/>rist. 3. Metaph. tex. 4. quod in mathematicis non
+              <lb ed="#D" n="53"/>est bonum. Est n. sensus quod consideratio in
+              ma<lb ed="#D" n="54" break="no"/>thematicis abstrahit a ratione boni, eo quod
+              ab<lb ed="#D" n="55" break="no"/>strahit ab omni motu &amp; materia sensibili, &amp; per
+              <lb ed="#D" n="56"/>consequens abstrahit a ratione finis, qui habet
+              ra<lb ed="#D" n="57" break="no"/>tionem mouentis causam efficientem, &amp; hoc
+              mo<lb ed="#D" n="58" break="no"/>do non est inconueniens (dicit D. Tho.) quod in
+              <lb ed="#D" n="59"/>aliquo ente secundum rationem non sic bonum.
+              <lb ed="#D" n="60"/>Ac si dicat secundum considerationem fit
+              abstra<lb ed="#D" n="61" break="no"/>ctio negatita simplex a ratione boni. Cum hoc
+              ta<lb ed="#D" n="62" break="no"/>men stat, quod in Mathematicis, secundum quod
+              <lb ed="#D" n="63"/>sunt in re, inueniatur ratio boni, ticut ratio entis.
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="64"/>Et ex hoc patent quae Caietanus ait ad quartum.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1268">
+              <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Vnnm autem est obseruandum, quomodo sit
+              <lb ed="#D" n="66"/>haec bona consequentia. Mathematicae abstrahunt
+              <lb ed="#D" n="67"/>a motu, &amp; materia, ergo a ratione finis: etenim
+              <lb ed="#D" n="68"/>Metaphy sicalia abstrahunt etiam ab omni motu &amp;
+              <lb ed="#D" n="69"/>materia magis quam Mathem. &amp; tamen non
+              ab<lb ed="#D" n="70" break="no"/>strahunt a ratione finis, vt patet 12. Metaph. rex., 7.
+              <lb ed="#D" n="71"/>vbi ponitur finis in immobilibus.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1287">
+              <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur, quod illa consequentia bona est
+              <lb ed="#D" n="73"/>iuxta subiectam materiam, &amp; est materialis
+              conse<lb ed="#D" n="74" break="no"/>quentia, &amp; verificatur hoc pacto. Valet enim haec
+              <lb ed="#D" n="75"/>consequentia: mathematicae abstrahunt a materia
+              <lb ed="#D" n="76"/>&amp; motu, ergo &amp; a fine. Ratio est nam
+              matherra<lb ed="#D" n="77" break="no"/>tica non sunt nata habere finem nisi materiae &amp;
+              <lb ed="#D" n="78"/>motus, quoniam secundum rem sunt entia
+              natura<lb ed="#D" n="79" break="no"/>lia, si ergo abstrahunt a materia &amp; motu, necesse
+              <lb ed="#D" n="80"/>est, vt abstrahant a fine materiae &amp; motus, ac per
+              <lb ed="#D" n="81"/>consequens totaliter a fine, quoniam non sunt apta
+              <lb ed="#D" n="82"/>habere alio modo finem. Caeterum cum dicitur
+              <lb ed="#D" n="83"/>finis habere rationem mouentis, sensus est, quod
+              <lb ed="#D" n="84"/>finis causat motum finalizando non efficiendo.
+              Ete<lb ed="#D" n="85" break="no"/>nim efficiendo proprium est causae efficientis, finis
+              <lb ed="#D" n="86"/>enim mouet metaphorice, vt ait Aristoteles de Gener.
+              <lb ed="#D" n="87"/>lib. 1. tex. 55.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a22oqg-Dd1e1327">
+          <head xml:id="dbzsth-a22oqg-Hd1e1329">Articulus 4</head>
+          <head xml:id="dbzsth-a22oqg-Hd1e1331" type="question-title">Utrum bonum habeat rationem causae finalis</head>
+          <p xml:id="dbzsth-a22oqg-d1e1334">
+            <lb ed="#D" n="88"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="89"/>Ftrum bonum habeat rationem causae finalis?
+          </p>
+          <div xml:id="dbzsth-a22oqg-Dd1e1341">
+            <head xml:id="dbzsth-a22oqg-Hd1e1343">Summa textus</head>
+            <p xml:id="dbzsth-a22oqg-d1e1345">
+              <lb ed="#D" n="90"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1350">
+              <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Bonum rationem finis importat.
+              Ra<lb ed="#D" n="92" break="no"/>tio est, quia bonum est, quod omnia appetunt.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1358">
+              <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Ratio boni praesapponit
+              ratio<lb ed="#D" n="94" break="no"/>nem causae efficientis, &amp; rattonem causae formalis. Ratio
+              <lb ed="#D" n="95"/>quia quod est primum in causando est vltimum in causato:
+              <lb ed="#D" n="96"/>sed in causando, primum est bonum &amp; finis, secundo est
+              <lb ed="#D" n="97"/>actio efficientis, tertio forma qua res constituitur, ergo in
+              <lb ed="#D" n="98"/>causare primo est forma, deinde virtus effectiaa, tandem
+              <lb ed="#D" n="99"/>ratto boni &amp; finis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a22oqg-Dd1e1378">
+            <head xml:id="dbzsth-a22oqg-Hd1e1380">Commentarium</head>
+            <p xml:id="dbzsth-a22oqg-d1e1382">
+              <lb ed="#D" n="100"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a22oqg-Dd1e1387">
+              <head xml:id="dbzsth-a22oqg-Hd1e1389">Dubium 1</head>
+              <head xml:id="dbzsth-a22oqg-Hd1e1391" type="question-title">An prima conclusio sit vera</head>
+              <p xml:id="dbzsth-a22oqg-d1e1394">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur circa primam conclusionem an sit
+                <lb ed="#D" n="102"/>vera?
+                <lb ed="#D" n="103"/>Pro parte negatiua arguitur primo Deus ab
+                e<lb ed="#D" n="104" break="no"/>terno erat maxime bonus etiam si nihil fuisset
+                <lb ed="#D" n="105"/>creaturus, &amp; tamen non habebat rationem finis,
+                <lb ed="#D" n="106"/>ergo bonum non importat formaliter rationem
+                fi<lb ed="#D" n="107" break="no"/>nis. Minor probatur, quia nihil erat, vel
+                moueba<lb ed="#D" n="108" break="no"/>tur propter finem, ergo non erat ratio formalis
+                fi<lb ed="#D" n="109" break="no"/>nis. Patet consequentia, quia finis est, cuius gratia
+                <lb ed="#D" n="110"/>aliquid fit, vt dicitur. 2. Phy. tex. 75. &amp;
+                sequenti<lb ed="#D" n="111" break="no"/>bus.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1421">
+                <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Secundum argumentum. Ratio finis est ratio
+                <lb ed="#D" n="113"/>appetibilis formaliter, sed ratio boni non est
+                for<lb ed="#D" n="114" break="no"/>maliter, sed fundamentaliter ratio appetibilis, ergo
+                <lb ed="#D" n="115"/>non est eadem ratio boni &amp; finis.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1433">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Finis non praesupponit rationem causae
+                <lb ed="#D" n="117"/>efficientis, aut formalis: sed bonum praesupponit
+                <lb ed="#D" n="118"/>rationem vtriusque causae, vt dicit secunda
+                conclu<lb ed="#D" n="119" break="no"/>sio, ergo non est eadem ratio boni, &amp; finis,
+                for<lb ed="#D" n="120" break="no"/>maliter loquendo. Maior probatur, quia finis
+                for<lb ed="#D" n="121" break="no"/>maliter dicit primam omnium causarum, ergo
+                nul<lb ed="#D" n="122" break="no"/>lam causam praesupponit.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1453">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> Propter haec argumenta aliqui intelligunt. D.
+                <lb ed="#D" n="124"/>Th. quod loquatur identice, &amp; non formaliter de
+                <lb ed="#D" n="125"/>ratione boni &amp; finis. Argumenta autor probant,
+                <lb ed="#D" n="126"/>quod differunt secundum rationem: sed haec
+                inrel<pb ed="#D" n="128"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>ligentia non consonat cum solutione ad primum.)
+                <lb ed="#D" n="2"/>Vbi D. Tho. concedit quod bonum &amp; pulchrum
+                <lb ed="#D" n="3"/>sunt idem secundum rem: differunt autem
+                secun<lb ed="#D" n="4" break="no"/>dum rationem, &amp; propter hanc causam, negat
+                bo<lb ed="#D" n="5" break="no"/>num dicere rationem causae formalis, quam tamen
+                <lb ed="#D" n="6"/>dicit pulchrum, ergo satis insinuat D. Tho. quod
+                <lb ed="#D" n="7"/>bonum formaliter dicit rationem causae finalis:
+                a<lb ed="#D" n="8" break="no"/>lias nulla esset differentia assignata inter bonum
+                <lb ed="#D" n="9"/>&amp; pulchrum ex vna parte, &amp; bonum &amp; finem ex
+                <lb ed="#D" n="10"/>altera.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1489">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Vnde aliter dicendum est, &amp; nota quod ratio
+                <lb ed="#D" n="12"/>cuiuslibet causae, siue formalis, siue efficientis, siue
+                <lb ed="#D" n="13"/>finalis, dupliciter potest considerari &amp; dici. Vno
+                <lb ed="#D" n="14"/>modo prout explicatur illa ratio per definitionem
+                <lb ed="#D" n="15"/>ipsius causae, vt causans est v. g. Finis est id cuius
+                <lb ed="#D" n="16"/>gratia aliquid fit, &amp; causa efficiens est vnde incipit
+                <lb ed="#D" n="17"/>motus realiter. Altero modo consideratur &amp;
+                su<lb ed="#D" n="18" break="no"/>mitur ratio causae pro principio, per quod ipsa
+                cau<lb ed="#D" n="19" break="no"/>sa habet potestatem causandi, vt v. g. ratio causae
+                <lb ed="#D" n="20"/>efficientis dicitur esse forma, per quam est in actu,
+                <lb ed="#D" n="21"/>vt sit potens efficere: sic etiam bonitas rei est ratio
+                <lb ed="#D" n="22"/>causae finalis: quia per eam constituitur res in esse
+                <lb ed="#D" n="23"/>finalizatiuo, etiam si nihil fiat actu per finem.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1521">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Haec distinctio ponitur hic a Caiet. satis
+                obscu<lb ed="#D" n="25" break="no"/>re: videtur enim appellare rationem finis priori
+                <lb ed="#D" n="26"/>modo acceptam a nobis, rationem in actu
+                exerci<lb ed="#D" n="27" break="no"/>to, cuius ratio nominis est, quia per talem rationem
+                <lb ed="#D" n="28"/>causa finalis exercet actum finalizandi?
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1535">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Secundam vero rationem videtur appellare
+                ra<lb ed="#D" n="30" break="no"/>tionem finis in actu signato, quia, certe ita
+                signifi<lb ed="#D" n="31" break="no"/>catur ratio finis, quod non est necesse, vt actu
+                fina<lb ed="#D" n="32" break="no"/>lizet cum intelligitur habere illam rationem. At
+                <lb ed="#D" n="33"/>vero postea Caiet, videtur e contrario sentire.
+                No<lb ed="#D" n="34" break="no"/>bis tamen magis placet prior modus loquendi de
+                <lb ed="#D" n="35"/>fine in actu signato, &amp; actu exercito.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1554">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Hoc supposito ad argumenta respondetur, quod
+                <lb ed="#D" n="37"/>D. Tho. loquitur in priori conclusione de ratione
+                <lb ed="#D" n="38"/>finis secundo modo, quae potest dici ratio finis in
+                <lb ed="#D" n="39"/>actu signato.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1566">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Vnde ad primum argumentum respondetur,
+                <lb ed="#D" n="41"/>quod Deus ab aeterno habuit rationem finis per
+                <lb ed="#D" n="42"/>suam bonitatem, quamuis priori modo non
+                habe<lb ed="#D" n="43" break="no"/>ret rationem finis actualiter finalizando motum, vel
+                <lb ed="#D" n="44"/>inclinationem naturae.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1581">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum, quod si appetibile sumatur pro
+                <lb ed="#D" n="46"/>fundamento proximo appetibilitatis, eadem est
+                ra<lb ed="#D" n="47" break="no"/>tio formalis appetibilis, &amp; boni &amp; finis.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1591">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur per distinctionem: si
+                <lb ed="#D" n="49"/>enim intelligatur maior de fine in causando in actu
+                <lb ed="#D" n="50"/>exercito, vera est: quia prima omnium causarum
+                <lb ed="#D" n="51"/>est finis, si autem intelligatur quod habere
+                ratio<lb ed="#D" n="52" break="no"/>nem finis in ipsomet causato non praesupponit
+                ra<lb ed="#D" n="53" break="no"/>tionem formae &amp; causae effectiuae, falsa est. Imo
+                <lb ed="#D" n="54"/>vero in vnoquoque causato prius est ipsa forma,
+                <lb ed="#D" n="55"/>per quam est ens, deinde consideratur vt virtus
+                ef<lb ed="#D" n="56" break="no"/>fectiua, secundum quod est perfectum in suo esse:
+                <lb ed="#D" n="57"/>quia potest generare sibi simile. Tertio
+                consequi<lb ed="#D" n="58" break="no"/>tur ratio boni &amp; finis propter quem alia moueri
+                <lb ed="#D" n="59"/>possunt &amp; appetere assimilationem ad ipsum, quin
+                <lb ed="#D" n="60"/>potius etiam in ipso Deo, iste ordo verificatur
+                no<lb ed="#D" n="61" break="no"/>stro modo intelligendi qui fundatur in ipsa re:
+                pri<lb ed="#D" n="62" break="no"/>mo enim intelligimus de Deo ipsum esse, deinde
+                <lb ed="#D" n="63"/>perfectionem, &amp; tandem bonitatem &amp; rationem
+                <lb ed="#D" n="64"/>finis.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a22oqg-Dd1e1632">
+              <head xml:id="dbzsth-a22oqg-Hd1e1634">Dubium 2</head>
+              <head xml:id="dbzsth-a22oqg-Hd1e1636" type="question-title">An finis habeat causare et movere secundum quod est in intentione, an secundum quod est in re</head>
+              <p xml:id="dbzsth-a22oqg-d1e1639">
+                <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Alterum dubium solet hic disputari, an finis
+                <lb ed="#D" n="66"/>habeat causare &amp; mouere secundum quod est in
+                <lb ed="#D" n="67"/>intentione, an secundum quod est in re? Hanc
+                ta<lb ed="#D" n="68" break="no"/>men quaestionem late disputat Caiet. in 1. 2. q. 1. art.
+                <lb ed="#D" n="69"/>1. &amp; ibidem scholastici. Vide Soto de hoc in 2.
+                <lb ed="#D" n="70"/>Phy. q. 3. At vero in hoc art. breuissime dissoluit
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>quaestionem Caiet. Ait enim quod sicut forma est
+                <lb ed="#D" n="72"/>ratio causandi effectiua: existere autem est
+                condi<lb ed="#D" n="73" break="no"/>tio formae efficientis: ita esse realiter est ratio
+                cau<lb ed="#D" n="74" break="no"/>sandi finaliter, esse autem in intentione est
+                condi<lb ed="#D" n="75" break="no"/>nio causae finalis, esse autem in executione non est
+                <lb ed="#D" n="76"/>ratio finis, sed terminus &amp; effectus tam efficientis
+                <lb ed="#D" n="77"/>quam etiam ipsius finis. Aliqui vero tenent quod
+                <lb ed="#D" n="78"/>finis habet rationem causae prout est in intentione
+                <lb ed="#D" n="79"/>ita vt esse in intentione sit rano formalis
+                finali<lb ed="#D" n="80" break="no"/>zandi.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1679">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Sed profecto cum ex doctrina D. Tho. in hoc
+                <lb ed="#D" n="82"/>articulo habeamus, quod bonum habet rationem
+                <lb ed="#D" n="83"/>finis formaliter, necesse est, vt eadem sit ratio qua
+                <lb ed="#D" n="84"/>res sit bona, &amp; qua sit finis, virtutem habens
+                finali<lb ed="#D" n="85" break="no"/>zandi: sed non est bona, prout est in intentione
+                <lb ed="#D" n="86"/>formaliter, ergo neque habet rationem finis
+                for<lb ed="#D" n="87" break="no"/>maliter, prout est in intentione.
+              </p>
+              <p xml:id="dbzsth-a22oqg-d1e1698">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad primum, nota ex Platone
+                <lb ed="#D" n="89"/>in Phedro, &amp; in Symposio, &amp; in Hypia maiori,
+                <lb ed="#D" n="90"/>quod pulchritudo est quaedam gratia &amp; splendor
+                <lb ed="#D" n="91"/>rei, quae percepta per mentem, vel auditum, vel
+                vi<lb ed="#D" n="92" break="no"/>sum allicit animam. Est autem triplex pulchritudo,
+                <lb ed="#D" n="93"/>quaedam, quae reperitur in rebus corporalibus,
+                <lb ed="#D" n="94"/>quam definit Augu. lib. 22. de ciui. C. 19. quod sit
+                <lb ed="#D" n="95"/>membrorum debita congruentia cum quadam
+                ca<lb ed="#D" n="96" break="no"/>loris suauitate. Eodem modo definit Cice. in 3.
+                <lb ed="#D" n="97"/>Tuscu. Et Arist. 4. Etic. c. 3. ait, insuper
+                necessa<lb ed="#D" n="98" break="no"/>riam esse quandam magnitudinem, &amp;
+                procerita<lb ed="#D" n="99" break="no"/>tem corporis &amp; membrorum, vt aliquis sit
+                pul<lb ed="#D" n="100" break="no"/>cher simpliciter, qui enim sunt pusilli corpore,
+                <lb ed="#D" n="101"/>quamuis sint bene proportionati, non appellantur
+                <lb ed="#D" n="102"/>pulchri, sed dicuntur formosi. Altera pulchritudo
+                <lb ed="#D" n="103"/>est in vocibus, quae consistit in quadam harmonia
+                <lb ed="#D" n="104"/>vocum, quae consurgit ex proportione
+                numero<lb ed="#D" n="105" break="no"/>rum &amp; quibusdam interuallis. Tertia pulchritudo
+                <lb ed="#D" n="106"/>est in spiritualibus, quae consurgit ex debita
+                pro<lb ed="#D" n="107" break="no"/>portione potentiarum spiritualis creaturae in
+                ordi<lb ed="#D" n="108" break="no"/>ne ad perfectionem suae speciei, &amp; ad finem
+                pro<lb ed="#D" n="109" break="no"/>prium v. g. In homine studioso sunt potentiae
+                in<lb ed="#D" n="110" break="no"/>tellectus &amp; voluntatis bene proportionate, &amp;
+                con<lb ed="#D" n="111" break="no"/>sonantes cum ipsa natura rationali, &amp; cum fine
+                ip<lb ed="#D" n="112" break="no"/>sius: quae pulchritudo amittitur per peccatum
+                mor<lb ed="#D" n="113" break="no"/>tale, per quod auertitur homo ab vltimo fine.
+                Ce<lb ed="#D" n="114" break="no"/>terum in ipso Deo, qui simplicissimus est, dicitur
+                <lb ed="#D" n="115"/>esse pulchritudo propter infinitam perfectionem
+                <lb ed="#D" n="116"/>deitatis, in qua est diuinus intellectus &amp; diuina
+                vo<lb ed="#D" n="117" break="no"/>luntas, quae nostro modo intelligendi maxime
+                pro<lb ed="#D" n="118" break="no"/>portionantur. Sed insuper videtur singularis
+                pul<lb ed="#D" n="119" break="no"/>chritudo Deo esse attribuenda, quatenus in eo
+                <lb ed="#D" n="120"/>sunt tres personae realiter distincte cum maxima
+                v<lb ed="#D" n="121" break="no"/>nitate essentiae, vbi est maxima proportio
+                equalita<lb ed="#D" n="122" break="no"/>tis distinctarum personarum conuenientium in
+                v<lb ed="#D" n="123" break="no"/>na essentia, quin potius in omnibus creaturis est
+                <lb ed="#D" n="124"/>quoddam vestigium huiusmodi pulchritudinis
+                di<lb ed="#D" n="125" break="no"/>uinae, quatenus in omnibus inuenitur differentia
+                <lb ed="#D" n="126"/>cum vnitate. Et hoc est quod in ipsis rebus nobis
+                <lb ed="#D" n="127"/>maxime placet &amp; delectat, vt ratio boni consistat
+                <lb ed="#D" n="128"/>in modo, specie, &amp; ordine.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a22oqg-Dd1e1793">
+          <head xml:id="dbzsth-a22oqg-Hd1e1795">Articulus 5</head>
+          <head xml:id="dbzsth-a22oqg-Hd1e1797" type="question-title">Utrum ratio boni consistat in modo, specie et ordine</head>
+          <p xml:id="dbzsth-a22oqg-d1e1800">
+            <lb ed="#D" n="129"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="130"/>Vtrum ratio boni consistat modo, &amp; specie,
+            <lb ed="#D" n="131"/>&amp;ordine.
+          </p>
+          <div xml:id="dbzsth-a22oqg-Dd1e1809">
+            <head xml:id="dbzsth-a22oqg-Hd1e1811">Summa textus</head>
+            <p xml:id="dbzsth-a22oqg-d1e1813">
+              <lb ed="#D" n="132"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1818">
+              <lb ed="#D" n="133"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio, quia vr aliquid
+              <lb ed="#D" n="134"/>perfectum sit &amp; bonum, necesse est vt habeat
+              for<lb ed="#D" n="135" break="no"/>mam, &amp; ea, quae praesupponuntur ad formam, &amp;
+              <pb ed="#D" n="129"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>quae consequuntur ad illam. Erfic modus pertinet ad
+              com<lb ed="#D" n="2" break="no"/>mensurationem principiorum materialium siue efficientium.
+              <lb ed="#D" n="3"/>Species autem pertinet ad ipsam formam. ordo vero
+              perti<lb ed="#D" n="4" break="no"/>net ad inclinationem in finem, quae consequitur formam
+              <lb ed="#D" n="5"/>ipsam. Bt nota, quod ad idem pertinet, quod dicitur
+              Sa<lb ed="#D" n="6" break="no"/>pien. 11. omnia in mensura &amp; numero, &amp; pondere
+              fe<lb ed="#D" n="7" break="no"/>cisti.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a22oqg-Dd1e1849">
+            <head xml:id="dbzsth-a22oqg-Hd1e1851">Commentarium</head>
+            <p xml:id="dbzsth-a22oqg-d1e1853">
+              <lb ed="#D" n="8"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1858">
+              <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="initial"/> De hoc articulo vide Augustinum lib. supra Genes.
+              <lb ed="#D" n="10"/>ad lit. C. 3. &amp; lib. de natura boni. c. 3. Vide
+              <lb ed="#D" n="11"/>Caieta. hic. Ex quo aduerte, conclusionem
+              intelli<lb ed="#D" n="12" break="no"/>gendam de bono creato. Etenim bonum diuinum
+              <lb ed="#D" n="13"/>non habet modum neque mensuram. Item
+              intel<lb ed="#D" n="14" break="no"/>ligitur de bono, vt quod, quod est bonum, non de
+              <lb ed="#D" n="15"/>bono, vt quo aliquid est bonum, alias esset
+              proces<lb ed="#D" n="16" break="no"/>sus in infinitum: quia singula illorum trium,
+              nem<lb ed="#D" n="17" break="no"/>pe, modus, species, &amp; ordo consisterent in modo,
+              <lb ed="#D" n="18"/>specie, &amp; ordine. De hoc docet D. Thom. ad
+              se<lb ed="#D" n="19" break="no"/>cundum. Nota denique bonum in his tribus
+              con<lb ed="#D" n="20" break="no"/>sistere tanquam in partibus integralibus.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a22oqg-Dd1e1890">
+          <head xml:id="dbzsth-a22oqg-Hd1e1892">Articulus 6</head>
+          <head xml:id="dbzsth-a22oqg-Hd1e1894" type="question-title">Utrum convenienter dividatur bonum per honestum, utile et delectabile</head>
+          <p xml:id="dbzsth-a22oqg-d1e1897">
+            <lb ed="#D" n="21"/>ARTICVLVS VI.
+            <lb ed="#D" n="22"/>Ftrum conuenienter diuidatur bonum per
+            hone<lb ed="#D" n="23" break="no"/>stum, vtile &amp; delectabile?
+          </p>
+          <div xml:id="dbzsth-a22oqg-Dd1e1906">
+            <head xml:id="dbzsth-a22oqg-Hd1e1908">Summa textus</head>
+            <p xml:id="dbzsth-a22oqg-d1e1910">
+              <lb ed="#D" n="24"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1915">
+              <lb ed="#D" n="25"/>Prima conclusio. Ista diuisio proprie videtur esse boni
+              <lb ed="#D" n="26"/>humani, potest tamen competere bono secundum quod
+              <lb ed="#D" n="27"/>bonum est. Ratio sufficientiae diuisionis non potest
+              bre<lb ed="#D" n="28" break="no"/>uius colligi quam aD. Thoma ponitur in articulo.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1926">
+              <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusis ad secundum. Haec diuisio non est per
+              <lb ed="#D" n="30"/>oppositas res, sed per oppositas rationes.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1934">
+              <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio ad fercium. Bonum non diuidituz in
+              <lb ed="#D" n="32"/>ista tria sicut vniuocum: sed sicut analogum, quod per prius
+              <lb ed="#D" n="33"/>competit bono honesto, deinde bono delectabili, Tertio bone
+              <lb ed="#D" n="34"/>vtili.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a22oqg-Dd1e1947">
+            <head xml:id="dbzsth-a22oqg-Hd1e1949">Commentarium</head>
+            <p xml:id="dbzsth-a22oqg-d1e1951">
+              <lb ed="#D" n="35"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a22oqg-d1e1956">
+              <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="initial"/> Circa articulum nota, quod multis alijs modis
+              <lb ed="#D" n="37"/>potest fieri diuisio boni, vt v. g. bonorum
+              <lb ed="#D" n="38"/>quaedam sunt maxima, vt sunt virtutes, quibus
+              re<lb ed="#D" n="39" break="no"/>cte viuitur, quaedam sunt media, vt sunt potentiae
+              <lb ed="#D" n="40"/>animae, sine quibus non potest aliquis recte viuere:
+              <lb ed="#D" n="41"/>infima vero bona, sunt bona corporis, &amp;
+              tempo<lb ed="#D" n="42" break="no"/>ralia. Haec diuisio est D. Aug. lib. 2. de lib. arbit. c.
+              <lb ed="#D" n="43"/>19. &amp; in lib. de cognitio. verae vitae c. 7. vbi diuidit
+              <lb ed="#D" n="44"/>bonum secundum quadruplicem gradum rerum.
+              <lb ed="#D" n="45"/>scilicet existentium, viuentium, sensibilium, &amp;
+              in<lb ed="#D" n="46" break="no"/>telligentium. Praeterea super Psal. 134. diuidit
+              bo<lb ed="#D" n="47" break="no"/>num in bonum, quod per seipsum bonum est, &amp;
+              <lb ed="#D" n="48"/>quod ab alio est bonum, hoc est, in bonum per
+              es<lb ed="#D" n="49" break="no"/>sentiam, &amp; bonum per participationem: in lib.
+              au<lb ed="#D" n="50" break="no"/>tem de bono coniugali ponit diuisionem, quam
+              <lb ed="#D" n="51"/>D. Thom. ponit in hoc artic. Alias vero diuisiones
+              <lb ed="#D" n="52"/>omisit D. Thom. quia non sunt boni, secundum
+              <lb ed="#D" n="53"/>quod est bonum formaliter, sed secundum alias
+              <lb ed="#D" n="54"/>rationes materiales, vel quatenus bonum est idem
+              <lb ed="#D" n="55"/>cum ente.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,956 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 51</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 51</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="464"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a3fk7e"><!-- p1q51 -->
+        <head xml:id="dbzsth-a3fk7e-Hd1e101">Quaestio 51</head>
+        <head xml:id="dbzsth-a3fk7e-Hd1e103" type="question-title">De comparatione angelorum ad corpora</head>
+        <p xml:id="dbzsth-a3fk7e-d1e106">
+          <lb ed="#D" n="117"/>QVAESTIO. LI.
+          <lb ed="#D" n="118"/>De comparatione Angelorum
+          <lb ed="#D" n="119"/>ad corpora.
+        </p>
+        <div xml:id="dbzsth-a3fk7e-Dd1e115">
+          <head xml:id="dbzsth-a3fk7e-Hd1e117">Articulus 1</head>
+          <head xml:id="dbzsth-a3fk7e-Hd1e119" type="question-title">Utrum angeli habeant corpora naturaliter sibi unita</head>
+          <p xml:id="dbzsth-a3fk7e-d1e122">
+            <lb ed="#D" n="120"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="121"/>Frrum Angeli habeant corpora naturaliter
+            <lb ed="#D" n="122"/>sibi vnita?
+          </p>
+          <div xml:id="dbzsth-a3fk7e-Dd1e131">
+            <head xml:id="dbzsth-a3fk7e-Hd1e133">Summa textus</head>
+            <p xml:id="dbzsth-a3fk7e-d1e135">
+              <lb ed="#D" n="123"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e140">
+              <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est negatiua Rat'n est in summa.
+              <lb ed="#D" n="125"/>Quia habere corpus nai. aliter sibi vnitum
+              <lb ed="#D" n="126"/>accidit substantra intellectuali ut sic, verbi
+              <lb ed="#D" n="127"/>gratia, animae rationali competit
+              naturali<lb ed="#D" n="128" break="no"/>Ser habere corpus fibi vnitum, co
+              quedpr<lb ed="#D" n="129" break="no"/>pter saam imperfectionem necesse est, quod
+              <lb ed="#D" n="130"/>accipiat scientiam a rebus sensibilibus, sed in quocanque
+              <pb ed="#D" n="465"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>genere, in quo inuenitur aliquid imperfectum, oportet
+              prae<lb ed="#D" n="2" break="no"/>existere aliquid perfectum in illo genere, ergo sunt aliquae
+              <lb ed="#D" n="3"/>substantiae perfectae intellectuales non indigentes acquirere
+              <lb ed="#D" n="4"/>scientiam a rebus, ac per consequens non habent corpora
+              na<lb ed="#D" n="5" break="no"/>turaliter sibi vnita.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3fk7e-Dd1e175">
+            <head xml:id="dbzsth-a3fk7e-Hd1e177">Commentarium</head>
+            <p xml:id="dbzsth-a3fk7e-d1e179">
+              <lb ed="#D" n="6"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e184">
+              <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Pro intelligentia rationis Diui Thomae
+              argui<lb ed="#D" n="8" break="no"/>tur sic contra illam. Primo. Nam consequentia
+              <lb ed="#D" n="9"/>huius rationis fundatur in hoc, quod in
+              quocun<lb ed="#D" n="10" break="no"/>que genere inuenitur aliquid imperfectum,
+              opor<lb ed="#D" n="11" break="no"/>tet praeexistere aliquid perfectum in illo genere, sed
+              <lb ed="#D" n="12"/>ad hoc sufficit in exemplo adducto animae
+              ratio<lb ed="#D" n="13" break="no"/>nalis ponere intellectum agentem, vt anima quae
+              <lb ed="#D" n="14"/>est imperfecta, &amp; in potentia ad intelligendum
+              re<lb ed="#D" n="15" break="no"/>ducatur in actum, ergo non concluditur inde esse
+              <lb ed="#D" n="16"/>necessariam aliam substantiam perfecte
+              intelligen<lb ed="#D" n="17" break="no"/>tem, neque vnitam corpori.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e211">
+              <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. In genere naturae sensitiuae
+              <lb ed="#D" n="19"/>inueniuntur quaedam animalia imperfecte
+              sentien<lb ed="#D" n="20" break="no"/>tia, &amp; tamen inde non sequitur, quod dentur alia
+              <lb ed="#D" n="21"/>animalia ita perfecte sensitiua vt non acquirant
+              <lb ed="#D" n="22"/>species sensibiles a rebus, ergo. Similiter valet
+              con<lb ed="#D" n="23" break="no"/>sequentia facta in natura intellectuali.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e228">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Nam ratio facta vt plurimum
+              <lb ed="#D" n="25"/>videtur concludere necessarium esse praeexistere in
+              <lb ed="#D" n="26"/>genere intellectualium substantiarum aliquam
+              <lb ed="#D" n="27"/>substantiam perfectam in illo genere, quam
+              possu<lb ed="#D" n="28" break="no"/>mus dicere esse Deum, ergo non concluditur, quod
+              <lb ed="#D" n="29"/>sit Angelus vel plures Angeli vt concludit D. Tho.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e246">
+              <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Bene potest esse, quod aliquid
+              <lb ed="#D" n="31"/>accidat alicui naturae, &amp; tamen conueniat
+              omni<lb ed="#D" n="32" break="no"/>bus existentibus in natura illa verbi gratia, color
+              <lb ed="#D" n="33"/>accidit naturae animalis, &amp; tamen omne animal est
+              <lb ed="#D" n="34"/>coloratum, ergo falsum est fundamentum D. Tho.
+              <lb ed="#D" n="35"/>positum in principio articuli.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e263">
+              <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Pro solutione huius difficultatis nota cum
+              <lb ed="#D" n="37"/>Caietano hic quod vis rationis huius articuli
+              consi<lb ed="#D" n="38" break="no"/>stit in hoc, quod quandocunque datur aliqua
+              natu<lb ed="#D" n="39" break="no"/>ra distinguibilis per plures modos aut differentias
+              <lb ed="#D" n="40"/>essentiales, necesse est, quod sicut inuenitur
+              secun<lb ed="#D" n="41" break="no"/>dum imperfectiorem modum, sic etiam inueniatur
+              <lb ed="#D" n="42"/>secundum perfectiorem. Cuius ratio est multiplex,
+              <lb ed="#D" n="43"/>tum quia natura non est magis folicita circa
+              im<lb ed="#D" n="44" break="no"/>perfecta quam circa perfecta, tum etiam quia
+              im<lb ed="#D" n="45" break="no"/>perfectiora sunt propter magis perfecta, ergo ad
+              <lb ed="#D" n="46"/>perfectionem vniuersi pertinet, quod si sint
+              im<lb ed="#D" n="47" break="no"/>perfectiora, sint etiam magis perfecta; tum
+              deni<lb ed="#D" n="48" break="no"/>que, quia diuisiua naturae plurificabilis, aut sunt
+              si<lb ed="#D" n="49" break="no"/>mul natura, vt patet de differentijs condiuidentibus
+              <lb ed="#D" n="50"/>genus, aut certe aliquid se habet vt prius, &amp;
+              alte<lb ed="#D" n="51" break="no"/>rum vt posterius vt in diuisione analogi &amp; hoc
+              mo<lb ed="#D" n="52" break="no"/>do etiam id quod posterius est infert illud, quod
+              <lb ed="#D" n="53"/>prius est.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e306">
+              <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Et si aliquis obijciat, quod inexistendi
+              conse<lb ed="#D" n="55" break="no"/>quentia non necesse est, vt quod posterius est in
+              <lb ed="#D" n="56"/>analoga diuisione, inferat quod prius est, verbi
+              gra<lb ed="#D" n="57" break="no"/>tia, non sequitur, quod si medicina existit sana,
+              <lb ed="#D" n="58"/>quod animal sanum existat. Respondetur quod in
+              <lb ed="#D" n="59"/>rem praesentem &amp; iuxta subiectam materiam non
+              <lb ed="#D" n="60"/>habet locum ista obiectio. Loquimur enim de
+              <lb ed="#D" n="61"/>substantijs pertinentibus ad bonum vniuersi &amp;
+              in<lb ed="#D" n="62" break="no"/>corruptibilibus neque analogice diuidentibus
+              na<lb ed="#D" n="63" break="no"/>turam substantiae intellectualis. Caeterum etiam
+              <lb ed="#D" n="64"/>verificatur de facto, quod si est analogum
+              imperfe<lb ed="#D" n="65" break="no"/>ctum in rerum natura, etiam existit in rerum natura
+              <lb ed="#D" n="66"/>analogum perfectum, eo modo quo sibi competit
+              <lb ed="#D" n="67"/>existere ad perfectionem vniuersi.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e340">
+              <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo ex D. Thom-infra q. 70. artic. 3.
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="69"/>1&amp; 76. artic. 5. in corpore quod cum forma non sit
+              <lb ed="#D" n="70"/>propter materiam, sed potius materia propter
+              for<lb ed="#D" n="71" break="no"/>mam, hinc est, quod quando forma ad propriam
+              <lb ed="#D" n="72"/>operationem suae speciei indiget corpore, tunc
+              na<lb ed="#D" n="73" break="no"/>turaliter habet tale corpus vnitum, quale
+              necessa<lb ed="#D" n="74" break="no"/>rium est ad propriam operationem exercendam. Ex
+              <lb ed="#D" n="75"/>qua doctrina colligit D. Thom. vbi supra, quod
+              <lb ed="#D" n="76"/>substantiae motrices caelorum non sunt vnitae
+              cae<lb ed="#D" n="77" break="no"/>lestibus corporibus, vt formae materiae. Et quod
+              <lb ed="#D" n="78"/>anima intellectiua conuenienter vnitur corpori
+              <lb ed="#D" n="79"/>possibili, vt possit recipere species a sensibilibus.
+              <lb ed="#D" n="80"/>His positis.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e374">
+              <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur, quod
+              <lb ed="#D" n="82"/>ratio D. Thom non fundatur in illo principio,
+              sci<lb ed="#D" n="83" break="no"/>licet id quod est in potentia necesse est, vt reducatur
+              <lb ed="#D" n="84"/>in actum ab aliquo perfecto; hac enim via
+              ostendi<lb ed="#D" n="85" break="no"/>tur necessarius intellectus agens, vt anima reducat
+              <lb ed="#D" n="86"/>se in actum intelligendi per intellectum
+              possibi<lb ed="#D" n="87" break="no"/>lem, per quem est in potentia intelligendi. Sed
+              <lb ed="#D" n="88"/>ratio D. Thom. fundatur in primo notabili, quod
+              <lb ed="#D" n="89"/>notauimus ex Caietano. Vnde bene concluditur,
+              <lb ed="#D" n="90"/>quod si datur substantia in genere intellectuali
+              im<lb ed="#D" n="91" break="no"/>perfecta detur etiam perfecta quae non indigeat
+              ac<lb ed="#D" n="92" break="no"/>quirere scientiam a rebus, ac per consequens neque
+              <lb ed="#D" n="93"/>corpore.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e406">
+              <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum negatur
+              conse<lb ed="#D" n="95" break="no"/>quent ia, nec enim est eadem ratio in natura int
+              el<lb ed="#D" n="96" break="no"/>lectuali &amp; sensitiua, eo quod modus habendi
+              natu<lb ed="#D" n="97" break="no"/>ram sensitiuam quantumlbet perfectam non
+              in<lb ed="#D" n="98" break="no"/>cludit habere species sensibiles naturaliter inditas,
+              <lb ed="#D" n="99"/>quin potius iste modus est impossibilis secundum
+              <lb ed="#D" n="100"/>ordinem naturae. At vero modus habendi naturam
+              <lb ed="#D" n="101"/>intellectualem cum plenitudine virtutis includit
+              <lb ed="#D" n="102"/>habere species congenitas naturaliter &amp; non ab
+              <lb ed="#D" n="103"/>intrinseco acquisitas: iste modus possibilis est
+              natu<lb ed="#D" n="104" break="no"/>raliter naturae intellectuali, eo quod intelligere non
+              <lb ed="#D" n="105"/>est actus corporis, neque alicuius corporeae
+              virtu<lb ed="#D" n="106" break="no"/>tis, vt infra patet q. 75. artic. 2. in corpore, sentire
+              <lb ed="#D" n="107"/>vero quantumlibet perfectum sit, oportet esse
+              <lb ed="#D" n="108"/>actum corporeae virtutis.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e443">
+              <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod Deus non
+              clau<lb ed="#D" n="110" break="no"/>ditur in coordinatione intellectualium
+              substantia<lb ed="#D" n="111" break="no"/>rum, quoniam non est pars vniuersi: sed bonum
+              <lb ed="#D" n="112"/>separatum eiusdem vniuer si vt dicitur 12. met. tex.
+              <lb ed="#D" n="113"/>52. hinc ergo est, quod ad perfectionem vniuersi
+              <lb ed="#D" n="114"/>pertineat, vt in illo sint partes imitantes (quamuis
+              <lb ed="#D" n="115"/>analogice) ipsum primum ens secundum omnem
+              <lb ed="#D" n="116"/>modum possibilem essendi &amp; operandi.. Bene
+              er<lb ed="#D" n="117" break="no"/>go concludit D. Tho. quod aliquae substantiae
+              in<lb ed="#D" n="118" break="no"/>tellectuales non vnitae corporibus sint in rerum
+              na<lb ed="#D" n="119" break="no"/>tura, quas dicimus Angelos. Verum est tamen, quod
+              <lb ed="#D" n="120"/>ratio huius articuli non concludit esse plures
+              sub<lb ed="#D" n="121" break="no"/>stantias huiusmodi, sed supponit, quae dicta sunt
+              <lb ed="#D" n="122"/>supra q. 50. art. 3. de numero Angelorum.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e477">
+              <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, cum Caietano hic,
+              <lb ed="#D" n="124"/>quod praem dicata accidentaria sunt in duplici
+              ordi<lb ed="#D" n="125" break="no"/>ne, quaedam sunt accidentaria superiori &amp;
+              inferio<lb ed="#D" n="126" break="no"/>ri, quaedam sunt accidentaria superiori, essentialia
+              <lb ed="#D" n="127"/>vero &amp; constitutiua respectu inferioris, vel
+              conse<lb ed="#D" n="128" break="no"/>quentia ex constitutiuis essentialiter v. g.
+              rationa<lb ed="#D" n="129" break="no"/>le, vel risibile accidit animali, sed respectu hominis
+              <lb ed="#D" n="130"/>est essentiale, vel consequens ad essentiale. Atque
+              <lb ed="#D" n="131"/>isto secundo modo loquitur D. Tho, de accidente
+              <lb ed="#D" n="132"/>cum inquit, quod accidit alicui naturae, non
+              inue<lb ed="#D" n="133" break="no"/>nitur vniuersaliter in illa. Reliqua vero quae
+              repe<lb ed="#D" n="134" break="no"/>riuntur in Caietano in hoc loco manifesta erunt ex
+              <lb ed="#D" n="135"/>his quae dicenda sunt infra q. 70. &amp; 76.
+            </p>
+            <div xml:id="dbzsth-a3fk7e-Dd1e509">
+              <head xml:id="dbzsth-a3fk7e-Hd1e511">Dubium 1</head>
+              <head xml:id="dbzsth-a3fk7e-Hd1e513" type="question-title">Utrum sit certum et quam certum debeat esse theologo angelos esse omnino incorporeos</head>
+              <p xml:id="dbzsth-a3fk7e-d1e516">
+                <lb ed="#D" n="136"/><milestone ed="#D" unit="p" rend="initial"/> Principaliter autem dubitatur. Vtrum sit
+                cer<lb ed="#D" n="137" break="no"/>tum, &amp; quam certum debeat esse Theologo,
+                <lb ed="#D" n="138"/>Angelos esse omnino incorporeos.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e526">
+                <pb ed="#D" n="466"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Pro parte negatiua arguitur primo. Nam
+                gra<lb ed="#D" n="2" break="no"/>uissimi philosophi senserunt solum Deum &amp;
+                men<lb ed="#D" n="3" break="no"/>tem ab illo productam carere omnino corpore,
+                <lb ed="#D" n="4"/>reliquos vero deos, vel daemones, quos angelos
+                <lb ed="#D" n="5"/>bonos, vel malos vocamus, esse corporeos. Hanc
+                <lb ed="#D" n="6"/>sententiam secuta est schola Platonicorum,
+                quam<lb ed="#D" n="7" break="no"/>uis Apuleius in lib. de Socratis Deo, excipiat duas
+                <lb ed="#D" n="8"/>substantias separatas, scilicet amorem &amp; sonum.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e551">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Hanc sententiam Platonis
+                <lb ed="#D" n="10"/>sequuti funt quam plurimi ex doctoribus Ecclesiae
+                <lb ed="#D" n="11"/>antiquissimis. v. g. Origenes lib. 2. Periarchon. cap.
+                <lb ed="#D" n="12"/>2. &amp;3. vbi ait esse impossibile, vt aliquid sine
+                cor<lb ed="#D" n="13" break="no"/>pore viuat praeter Patrem Filium &amp; Spiritum
+                san<lb ed="#D" n="14" break="no"/>ctum &amp; codem lib. ca. 8. inquit Angelos sicut &amp;
+                <lb ed="#D" n="15"/>hominem habere animam. Idem tenet antiquus
+                <lb ed="#D" n="16"/>Tertulianus libro de carne christi inter principium
+                <lb ed="#D" n="17"/>&amp; medium &amp; lib. de velandis virginibus,
+                praeten<lb ed="#D" n="18" break="no"/>dit probare ex illo Gen. 6. videntes filij Dei filias
+                <lb ed="#D" n="19"/>hominum, quod essent pulchrae, acceperunt sibi
+                <lb ed="#D" n="20"/>vxores, ex omnibus quas elegerant. Vbi nomine
+                <lb ed="#D" n="21"/>filiorum Dei intelligit Angelos, &amp; Lactantius
+                Fir<lb ed="#D" n="22" break="no"/>mianus lib. 2. de diuinis institutionibus cap. 15.
+                <lb ed="#D" n="23"/>candem sententiam tenet propter idem testimo.
+                <lb ed="#D" n="24"/>nium. Imo D. Ambros. lib. de arca &amp; Noe c. 4, ad
+                <lb ed="#D" n="25"/>eandem illius loci intelligentiam videtur accedere.
+                <lb ed="#D" n="26"/>Hanc sententiam quoque sequitur auctor libri de
+                <lb ed="#D" n="27"/>Ecclesiasticis dogmatibus cap. 12. &amp; 13. qui tractatus
+                <lb ed="#D" n="28"/>licet habeatur inter opera Augustini non est tamen
+                <lb ed="#D" n="29"/>ipsius. Eandem sententiam sequitur Basilius libro
+                <lb ed="#D" n="30"/>de Spiritu sancto ca 16. vbi ait substantiam Angeli
+                <lb ed="#D" n="31"/>esse spiritum aereum, aut ignem immaterialem Et
+                <lb ed="#D" n="32"/>quidem alius antiquus auctor nomine Ioannes
+                E<lb ed="#D" n="33" break="no"/>piscopus. Thessalonicensis vt habetur in concilio
+                <lb ed="#D" n="34"/>Niceno 2. tenet eandem sententiam, &amp; citat pro
+                <lb ed="#D" n="35"/>illa D. Basil. Athanasium, Nestorium, &amp; ait quod
+                <lb ed="#D" n="36"/>ita docet, &amp; sentit Ecclesia. Cassianus etiam in col.
+                <lb ed="#D" n="37"/>7. cap. i3. tenet eandem sententiam. Citatur etiam
+                <lb ed="#D" n="38"/>Rupertus Abbas in libro de Victoria verbi c. 26. &amp;
+                <lb ed="#D" n="39"/>28. sed non inuenitur talis sententia in illo loco,
+                <lb ed="#D" n="40"/>habetur autem lib. 1. de Trinitate &amp; operibus
+                su<lb ed="#D" n="41" break="no"/>per Gene. vbi expresse sequitur hanc sententiam
+                <lb ed="#D" n="42"/>imo &amp; Caietanus de aliquibus daemonibus tenet
+                <lb ed="#D" n="43"/>hanc sententiam supra epist. ad Ephes. cap. 2. Et
+                <lb ed="#D" n="44"/>Augustinus dubius fuit de hac q. in Enchirid. cap.
+                <lb ed="#D" n="45"/>59. &amp; lib 21. de ciuitate cap. 10. &amp; lib. 3. de trinitate
+                <lb ed="#D" n="46"/>cap. 1. &amp; lib. 2. super Genes. ad literam capit. 17. &amp;
+                <lb ed="#D" n="47"/>libr. 3. cap. 10. semper tamen videtur magis
+                acce<lb ed="#D" n="48" break="no"/>dere ad Platonicorum sententiam. vnde lib. 8. de
+                <lb ed="#D" n="49"/>ciuit. cap. 16. non reijcit sententiam Apuleij, &amp;
+                alio<lb ed="#D" n="50" break="no"/>rum Platonicorum, imo ibi nititur ostendere, quod
+                <lb ed="#D" n="51"/>anima rationalis non debet offerre sacrificium hisi
+                <lb ed="#D" n="52"/>soli Deo.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e651">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Ex concilio citato vbi
+                potissi<lb ed="#D" n="54" break="no"/>me desiniebatur vsus imaginum &amp; ipsarum
+                reue<lb ed="#D" n="55" break="no"/>rentia, in cuius testimonium adducitur sententia
+                <lb ed="#D" n="56"/>Ioannis episcopi Thessalonicensis contra quendam
+                <lb ed="#D" n="57"/>gentilem asserentem Angelos non debere depingi,
+                <lb ed="#D" n="58"/>quia erant spirituales, &amp; omnino incorporei,
+                con<lb ed="#D" n="59" break="no"/>tra quem aiebat ipse episcopus, quod Angeli licet
+                <lb ed="#D" n="60"/>non haberent corpora ita crassa sicut sensibilia,
+                e<lb ed="#D" n="61" break="no"/>rant tamen illis corpora subtilia, aetherea, vel
+                ae<lb ed="#D" n="62" break="no"/>rea. Et probabat hoc, quia ipsimet Angeli semper
+                <lb ed="#D" n="63"/>apparucrunt hominibus in forma corporea verbi
+                <lb ed="#D" n="64"/>gratia, Raphael apparuit Tobiae. Quam sententiam
+                <lb ed="#D" n="65"/>Tharasius episcopus qui concilio praesidebat in
+                <lb ed="#D" n="66"/>hunc modum proposuit toti concilio: Angelos
+                de<lb ed="#D" n="67" break="no"/>bere depingi, quoniam circunscribi possunt &amp; in
+                <lb ed="#D" n="68"/>humana figura apparuere. Et respondit totum
+                con<lb ed="#D" n="69" break="no"/>cilium, Etiam Domine.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e691">
+                <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Angeli mali cruciantur igne
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>in inferno, ergo habent aliquod corpus. Patet
+                con<lb ed="#D" n="72" break="no"/>sequentia. Quia corpus non potest agere in
+                spiri<lb ed="#D" n="73" break="no"/>tum purum. Hoc argumentum est Augustini
+                Ni<lb ed="#D" n="74" break="no"/>phi in lib. de damonibus. cap. 4. vbi tenet partem
+                <lb ed="#D" n="75"/>affirmatiuam, vbi eam confirmat friuolis
+                rationi<lb ed="#D" n="76" break="no"/>bus. Confirmatur. Angeli circunscribuntur loco,
+                <lb ed="#D" n="77"/>vt ait D. Greg. lib. 2. moral. ca. 8. ergo habent
+                cor<lb ed="#D" n="78" break="no"/>pora Patet consequentia. Quia proprium corporis
+                <lb ed="#D" n="79"/>est posse circunscribi loco.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e718">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Oppositam sententiam tenet diuinus
+                Diony<lb ed="#D" n="81" break="no"/>sius, libr. de diui. nomi. cap. a. vbi apertissime
+                do<lb ed="#D" n="82" break="no"/>cet Angelos esse omnino incorporeos &amp;
+                immate<lb ed="#D" n="83" break="no"/>riales. Idem sentit D. Damascenus lib. 2. suae
+                Theo<lb ed="#D" n="84" break="no"/>logiae cap. 3. Et quamuis hic sanctus dicat Angelos
+                <lb ed="#D" n="85"/>in comparatione ad ipsum Deum esse corporeos,
+                <lb ed="#D" n="86"/>tamen non simpliciter esse corporeos affirmat. Sed
+                <lb ed="#D" n="87"/>quia habent potentiam &amp; actum &amp; mutabilitat em
+                <lb ed="#D" n="88"/>&amp; finitam essentiam definitumque sibi locum
+                ven<lb ed="#D" n="89" break="no"/>dicant, quae omnia proprius conueniunt corpori,
+                <lb ed="#D" n="90"/>Angelis autem suo modo, Deo vero nullo modo,
+                <lb ed="#D" n="91"/>ideo dixit, quod in comparatione ad Deum sunt
+                <lb ed="#D" n="92"/>corporei. Ad hanc etiam sententiam magis accedit
+                <lb ed="#D" n="93"/>Greg. Nazian. lib. suae Theolog. in fine. &amp; in
+                ora<lb ed="#D" n="94" break="no"/>tione de natali saluatoris. Et D. Greg. lib. 4. moral.
+                <lb ed="#D" n="95"/>cap. 9. vbi ait. quod Angeli sunt tantum spiritus.
+                <lb ed="#D" n="96"/>Sed Chrysostomus expressius hoc docet homil. 22.
+                <lb ed="#D" n="97"/>super Gene. vbi irridet illorum sententiam qui
+                di<lb ed="#D" n="98" break="no"/>cunt, in nomine filiorum Dei Gene. 6. Angelos
+                in<lb ed="#D" n="99" break="no"/>telligi. Nam cum sint inquit spirituales &amp;
+                incor<lb ed="#D" n="100" break="no"/>porei, non poterant generare. Id ipsum docet
+                <lb ed="#D" n="101"/>homil. 16. supra. 1. Epist. Cor. explicans illud an
+                <lb ed="#D" n="102"/>nescitis quoniam angelos iudicabitis. Vbi ait quod
+                <lb ed="#D" n="103"/>angeli sunt incorporeae substantiae. &amp; hom. 44.
+                <lb ed="#D" n="104"/>super Matth. nonne naturae incorporeae diabolus
+                <lb ed="#D" n="105"/>est? imo D. Basilius quem citat pro sua sententia
+                <lb ed="#D" n="106"/>August. Niphus, dicit super Psal. 44.
+                differen<lb ed="#D" n="107" break="no"/>tiam esse inter hominem &amp; angelum, quod homo
+                <lb ed="#D" n="108"/>patitur continuam mutationem, sed angelus mini.
+                <lb ed="#D" n="109"/>me. Et paulo inferius inquit, quod omnis creatura
+                <lb ed="#D" n="110"/>corporea patitur mutationem. Vnde sane
+                colligi<lb ed="#D" n="111" break="no"/>tur, quod angelus non est naturae corporeae. Hugo
+                <lb ed="#D" n="112"/>de Sancto Victore lib. 1. de sacramentis parte j.
+                <lb ed="#D" n="113"/>cap. 7. &amp; 8. dicit, quod angelus est natura quaedam
+                <lb ed="#D" n="114"/>simplex &amp; immaterialis.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e797">
+                Item tota fere schola
+                <lb ed="#D" n="115"/>Theologorum tenet hanc sententiam D. Thom.
+                <lb ed="#D" n="116"/>hic &amp; in 2. distinct. 7. quaest. 1. Albertus Magnus
+                <lb ed="#D" n="117"/>ibidem artic. I. Diuus Bonauentura ibidem quaest. 1.
+                <lb ed="#D" n="118"/>Maioris ibidem ait, quod etiam si aliquando
+                dubi<lb ed="#D" n="119" break="no"/>tatum fuerit de hacre, iam tamen apud omnem
+                <lb ed="#D" n="120"/>scholam tenetur, angelos esse incorporeos. Scotus
+                <lb ed="#D" n="121"/>in secundum distinctione secunda, quaest. 6. &amp;
+                di<lb ed="#D" n="122" break="no"/>stinct. 8. quaest. 1. Eandem sequitur sententiam
+                <lb ed="#D" n="123"/>Thomas de argent. in 2. sent. distin. 3. quaest. 1.
+                op<lb ed="#D" n="124" break="no"/>time de hac re disputat Marsil. in quaest. 2. eandem
+                <lb ed="#D" n="125"/>sententiam sequitur Alexander Alens. in 2. parte
+                <lb ed="#D" n="126"/>quaest. 20. memb. 3. ad septimum. Pro decisione
+                <lb ed="#D" n="127"/>huius difficultatis sit.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e828">
+                <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e834">
+                <lb ed="#D" n="129"/><milestone ed="#D" unit="p" rend="indent"/> Secundum rationem naturalem multo
+                proba<lb ed="#D" n="130" break="no"/>bilior est sententia, quae negat angelos esse
+                corpo<lb ed="#D" n="131" break="no"/>reos. Probatur ex rationibus quae fiunt ab Aristotele 12.
+                <lb ed="#D" n="132"/>met. cap. 6. 8. &amp; vltimo quae quidem sunt egregiae.
+                <lb ed="#D" n="133"/>Nam substantiae mouentes caelestia corpora si
+                es<lb ed="#D" n="134" break="no"/>sent corporeae &amp; mediante proprio corpore
+                moue<lb ed="#D" n="135" break="no"/>rent, sequitur, quod esset illis virtus finita &amp;
+                defa<lb ed="#D" n="136" break="no"/>tigata, ac per consequens motus caelorum non
+                es<lb ed="#D" n="137" break="no"/>set tam diuturnus &amp; regularis. Et si aliquis
+                res<lb ed="#D" n="138" break="no"/>pondeat, quod haberent corpora incorruptibilia, &amp;
+                <pb ed="#D" n="467"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>indefatigabilla, contra, nam corpora attributa
+                an<lb ed="#D" n="2" break="no"/>gelis ab illis qui oppositum opinantur, sunt ignea,
+                <lb ed="#D" n="3"/>vel aerea, ergo corroptibilia, vel fatigabilia. Deinde
+                <lb ed="#D" n="4"/>accedit ratio D. Thom. quam fecimus ex q. 70.
+                <lb ed="#D" n="5"/>&amp; 76. scilicet, quod corpus impassibile non est
+                a<lb ed="#D" n="6" break="no"/>ptum vt vniatur formae intellectuali, quia non
+                po<lb ed="#D" n="7" break="no"/>test prodesse ad perfectam operationem formae
+                in<lb ed="#D" n="8" break="no"/>tellectualis. Vnde forma esset propter materiam &amp;
+                <lb ed="#D" n="9"/>non materia propter formam, quod est maximum
+                <lb ed="#D" n="10"/>inconueniens.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e886">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Praeterea. Si angeli haberent corpora aut illa
+                <lb ed="#D" n="12"/>essent organizata &amp; omnino distincta, aut confusa
+                <lb ed="#D" n="13"/>absque distinctione sicut sunt corpora
+                homoge<lb ed="#D" n="14" break="no"/>nea. Si primum, sequitur eos habere sensitiuam
+                co<lb ed="#D" n="15" break="no"/>gnitionem &amp; passiones &amp; perturbationes. Etenim
+                <lb ed="#D" n="16"/>distinctio membrorum non videtur ad aliquid aliud
+                <lb ed="#D" n="17"/>deseruire posse.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e905">
+                Item essent corruptibiles, compositi
+                <lb ed="#D" n="18"/>ex contrarijs, &amp; si aliquis dicat, quod nihilominus
+                <lb ed="#D" n="19"/>nunquam corpora relinquerent, tunc profecto
+                es<lb ed="#D" n="20" break="no"/>sent miserabiliores hominibus. Est enim miseria
+                <lb ed="#D" n="21"/>magna pari huiusmodi perturbationes, ergo bonum
+                <lb ed="#D" n="22"/>esset spiritui relinquere huiusmodi corpus post
+                ac<lb ed="#D" n="23" break="no"/>quisitam cognitionem a rebus. Si autem dicatur
+                <lb ed="#D" n="24"/>quod angelorum corpora non sunt membris
+                di<lb ed="#D" n="25" break="no"/>stincta, hoc certe irrationabiliter videtur dictum,
+                <lb ed="#D" n="26"/>non enim possent habere figuram conuenientem
+                <lb ed="#D" n="27"/>spirituali substantiae v. g. rotundam, vel quadratam,
+                <lb ed="#D" n="28"/>vel triangulatam. Deinde probatur. Quia
+                eiusmo<lb ed="#D" n="29" break="no"/>di corpora essent omnino superflua, nam ad
+                nul<lb ed="#D" n="30" break="no"/>lam actionem deseruirent ipsis angelis: non n. ad
+                <lb ed="#D" n="31"/>intellectionem, quia esset imperfecta angelica
+                in<lb ed="#D" n="32" break="no"/>tellectio si mediante corpore a rebus intellectionem
+                <lb ed="#D" n="33"/>mendicaret, neque differret ab homine. Neque etiam
+                <lb ed="#D" n="34"/>esset necessarium ad motionem rerum inferiorum.
+                <lb ed="#D" n="35"/>Probatur, quia si mediante corpore mouerent alia
+                <lb ed="#D" n="36"/>corpora, necesse erat, vt prius mouerent propria
+                <lb ed="#D" n="37"/>corpora, quia omne corpus quod mouet,
+                moue<lb ed="#D" n="38" break="no"/>tur, &amp; tunc aut mouerent proprium corpus,
+                infor<lb ed="#D" n="39" break="no"/>mando ipsum, sicut anima informat humanum
+                <lb ed="#D" n="40"/>corpus, vel sicut motor extrinsecus mobili. Si
+                pri<lb ed="#D" n="41" break="no"/>mum, oporteret designate in angelo membra
+                distin<lb ed="#D" n="42" break="no"/>cta, vt pars per se mota distingueretur a parte per se
+                <lb ed="#D" n="43"/>mouente. Similiter etiam tunc non differet angelus
+                <lb ed="#D" n="44"/>ab homine, siquidem essent compositi ex corpore
+                <lb ed="#D" n="45"/>&amp; spiritu intellectuali. Si vero dicatur secundum,
+                <lb ed="#D" n="46"/>quod angelus mouet proprium corpus tanquam
+                <lb ed="#D" n="47"/>mouens extrinsecus &amp; per se subsistens, tunc qua
+                <lb ed="#D" n="48"/>ratione mouet illud corpus immediate, poterat
+                a<lb ed="#D" n="49" break="no"/>liud mouere, atque adeo non opus habet proprio
+                <lb ed="#D" n="50"/>corpore. Eo vel maxime, quod tunc illud corpus
+                <lb ed="#D" n="51"/>non diceretur proprium, siquidem non pertineret
+                <lb ed="#D" n="52"/>ad propriam substantiam.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e983">
+                Praeterea aut illa corpora
+                <lb ed="#D" n="53"/>essent solida, aut fluxibilia &amp; liquida, hoc secundum
+                <lb ed="#D" n="54"/>esset maxima imperfectio, quia talia corpora facile
+                <lb ed="#D" n="55"/>cederent diuisioni, &amp; in varias formas
+                transmuta<lb ed="#D" n="56" break="no"/>rentur, sicut aer, &amp; aqua ad modum recipientis. Si
+                <lb ed="#D" n="57"/>autem essent solida &amp; firma, tunc haberent
+                quan<lb ed="#D" n="58" break="no"/>titatem firmam, neque possent esse, vbi est aliud
+                <lb ed="#D" n="59"/>corpus, verbi gratia intra corpus caeli neque inter
+                <lb ed="#D" n="60"/>caelum &amp; caelum, quia alias ibi esset aliquod vacuum,
+                <lb ed="#D" n="61"/>aut caelum, non immediate contineretur aliquo
+                <lb ed="#D" n="62"/>caelo, neque esset proprie in loco. Imo neque
+                ange<lb ed="#D" n="63" break="no"/>li, qui sunt in caelo, possent ad nos descendere, nisi
+                <lb ed="#D" n="64"/>rumpendo caelos. Et similia multa inconuenientia
+                <lb ed="#D" n="65"/>sequerentur, satis irrationabilia, Vide D Thom.
+                <lb ed="#D" n="66"/>de spiritualibus creaturis art. 5. &amp; 7. &amp; de
+                daemo<lb ed="#D" n="67" break="no"/>nibus art. 1. &amp; lib. 2. contra gentes, cap. 91.
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="68"/>SECVNDA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1022">
+                <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Saluo meliore iudicio, iam nostris
+                tempori<lb ed="#D" n="70" break="no"/>bus non potest affirmari absque aliqua temeritate,
+                <lb ed="#D" n="71"/>quod angeli habent corpora. Probatur. Nam in
+                <lb ed="#D" n="72"/>concil. Latera. sub Innoc. 3. distinguitur expresse
+                <lb ed="#D" n="73"/>creatura spiritualis contra corpoream, &amp; dicitur
+                <lb ed="#D" n="74"/>Deus omnium creator visibilium &amp; inuisibilium,
+                spi<lb ed="#D" n="75" break="no"/>ritualium, &amp; corporalium, qui simul ab initio
+                tem<lb ed="#D" n="76" break="no"/>poris vtramque de nihilo condidit creaturam,
+                spi<lb ed="#D" n="77" break="no"/>ritualem &amp; corporalem, angelicam scilicet &amp;
+                mun<lb ed="#D" n="78" break="no"/>danam, ac deinde humanam, quasi communem ex
+                <lb ed="#D" n="79"/>spiritu &amp; corpore constitutam. Hactenus
+                conci<lb ed="#D" n="80" break="no"/>lium. Neque valet respondere quod nomine
+                spiri<lb ed="#D" n="81" break="no"/>tualis creaturae intelligitur corpus aereum, &amp; sic
+                <lb ed="#D" n="82"/>distinguitur contra corpus terrestre visibile, quia
+                <lb ed="#D" n="83"/>hoc pacto etiam intra istum mundum corporeum
+                <lb ed="#D" n="84"/>diceretur aer spiritualis creatura atque adeo non
+                <lb ed="#D" n="85"/>bene distingueretur inter spiritualem &amp;
+                munda<lb ed="#D" n="86" break="no"/>nam atque corporalem creaturam. Deinde
+                secun<lb ed="#D" n="87" break="no"/>dum hanc explicationem, anima hominis posset
+                <lb ed="#D" n="88"/>dici habere corpus aereum nam dicitur homo
+                <lb ed="#D" n="89"/>compositus ex spiritu &amp; corpore, quod secundum
+                <lb ed="#D" n="90"/>spiritum communicat cum angelis, ergo anima
+                <lb ed="#D" n="91"/>hominis habet etiam corpus aereum: alias esset
+                <lb ed="#D" n="92"/>perfectior angelis aut non communicat cum
+                <lb ed="#D" n="93"/>in illis in ratione spiritus &amp; mentis, quae
+                om<lb ed="#D" n="94" break="no"/>nia repugnant concilio dum dicit, deinde
+                huma<lb ed="#D" n="95" break="no"/>nam quasi communem ex corpore &amp; spiritu
+                consti<lb ed="#D" n="96" break="no"/>tutam, ergo nomine spiritus &amp; spiritualis creaturae
+                <lb ed="#D" n="97"/>intelligit concilium aliquid, quod omnino caret
+                <lb ed="#D" n="98"/>corpore. Sicut anima rationalis, ita est spiritus, vt
+                <lb ed="#D" n="99"/>nemo catholicus audeat dicere quod est composita
+                <lb ed="#D" n="100"/>ex corpore quodam aereo &amp; mente. Haec doctrina
+                <lb ed="#D" n="101"/>valde confirmatur ex modo loquendi scripturae, vbi
+                <lb ed="#D" n="102"/>nomine spiritus intelligitur saepissime substantia
+                <lb ed="#D" n="103"/>omnino incorporea v. g. Ioan. 4. spiritus est Deus,
+                <lb ed="#D" n="104"/>&amp; eos qui adorant eum in spiritu &amp; veritate
+                opor<lb ed="#D" n="105" break="no"/>tet adorare. Vbi docet Christus, quod sicut Deus
+                <lb ed="#D" n="106"/>dicitur spiritus, quia omnino est incorporeus ita
+                <lb ed="#D" n="107"/>etiam homines habent spiritum incorporeum in
+                <lb ed="#D" n="108"/>quo debent adorare.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1112">
+                Item 1. Cor. 1. nemo nouit
+                <lb ed="#D" n="109"/>quae sunt hominis nisi spiritus hominis qui in ipso
+                <lb ed="#D" n="110"/>est, ita &amp; quae Dei sunt nemo cognouit nisi spiritus
+                <lb ed="#D" n="111"/>Dei, &amp; ad Ephes. 6. non est nobis colluctatio
+                ad<lb ed="#D" n="112" break="no"/>uersus carnem &amp; sanguinem, sed aduersus spiritus
+                <lb ed="#D" n="113"/>tenebrarum harum, contra spiritualia nequitiae in
+                <lb ed="#D" n="114"/>caelestibus, quem locum D. Basilius contemplatur
+                <lb ed="#D" n="115"/>in homil. cui est titulus, quod Deus non est autor
+                <lb ed="#D" n="116"/>malorum. circa finem, &amp; asseuerat quod daemones
+                <lb ed="#D" n="117"/>sunt incorporei, &amp; explicat illud verbum, in
+                caele<lb ed="#D" n="118" break="no"/>stibus, non quia daemones habeant corpora
+                caele<lb ed="#D" n="119" break="no"/>stia, vel aera, sed quia versantur inregione ista
+                ae<lb ed="#D" n="120" break="no"/>rea, quae nomine caeli aliquando designatur. Et iuxta
+                <lb ed="#D" n="121"/>eundem modum explicat illud ad Ephes. 2.
+                secun<lb ed="#D" n="122" break="no"/>dum principem potestatis aeris huius, scilicet qui
+                <lb ed="#D" n="123"/>est spiritus, qui nunc operatur in filios diffidentie.
+                <lb ed="#D" n="124"/>Et praeterea Act. 23. Saducaei dicunt non esse
+                resur<lb ed="#D" n="125" break="no"/>rectionem, neque angelos neque spiritus, eo quod
+                <lb ed="#D" n="126"/>existimabant omnes creaturas esse corporeas. In
+                <lb ed="#D" n="127"/>quo loco nomine spiritus videtur necessario
+                intel<lb ed="#D" n="128" break="no"/>ligendum aliquid incorporeum: ea enim ratione
+                <lb ed="#D" n="129"/>contendebant Saducaei animam hominis esse
+                mor<lb ed="#D" n="130" break="no"/>talem quia erat corporea. Insuper nomine
+                inuisi<lb ed="#D" n="131" break="no"/>bilium intelliguntur spiritualia &amp; incorporea vt
+                di<lb ed="#D" n="132" break="no"/>citur Rom. 1. inuisibilia enim ipsius &amp;c. sed angeli
+                <lb ed="#D" n="133"/>dicuntur inuisibiles in concil. Later. vbi supra. Et
+                <lb ed="#D" n="134"/>in concil. Constantin. 6. actio n. &amp; in symb.
+                Nyce<lb ed="#D" n="135" break="no"/>Ino canimus visibilium omnium &amp; inuisibilium:
+                er<pb ed="#D" n="468"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>go angeli omnino sunt incorporei. Et tandem Luce
+                <lb ed="#D" n="2"/>8. asseritur, quod in quodam homine erat legio
+                de<lb ed="#D" n="3" break="no"/>moniorum, videtur autem impossibile, quod si
+                dae<lb ed="#D" n="4" break="no"/>mones haberent corpora, tanta multitudo esset
+                in<lb ed="#D" n="5" break="no"/>tra vnum humanum corpus: est enim legio, sex
+                mil<lb ed="#D" n="6" break="no"/>lia, sexcentum sexaginta sex. Vnde videtur
+                incredi<lb ed="#D" n="7" break="no"/>bile, quod tot daemones essent in vno homine si
+                <lb ed="#D" n="8"/>haberent corpora.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1193">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1200">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Non est haeresis aut error in fide, asserere
+                ange<lb ed="#D" n="11" break="no"/>los esse corporeos. Nam magister sententiarum
+                <lb ed="#D" n="12"/>in 2. d. 3. non audet aliquam partem definire,
+                vi<lb ed="#D" n="13" break="no"/>dens varias sententias patrum. Imo August. lib. 21.
+                <lb ed="#D" n="14"/>de ciuit. c. io. inquit, sunt daemonibus sua quaedam
+                <lb ed="#D" n="15"/>corpora, vt magnis autoribus visum est. Siquis
+                au<lb ed="#D" n="16" break="no"/>tem nulla habere corpora daemones asserat non est
+                <lb ed="#D" n="17"/>de hac re, aut operosa inquisitione laborandum,
+                <lb ed="#D" n="18"/>aut contentios a disputatione certandum. Id ipsum
+                <lb ed="#D" n="19"/>insinuat in enchiridione capit. 59. vide D. Thom.
+                <lb ed="#D" n="20"/>in quaestione de daemonibus artic. I.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1227">
+                Praeterea non
+                <lb ed="#D" n="21"/>est credendum, quod tot &amp; tam graues autores
+                Ec<lb ed="#D" n="22" break="no"/>clesiae errassent tam grauiter circa rem ad fidem per.
+                <lb ed="#D" n="23"/>tinentem. Item non inuenitur expressa determinatio
+                <lb ed="#D" n="24"/>Ecclesiae, neque locus scripturae ita apertus, quo
+                <lb ed="#D" n="25"/>posset conuinci angelos esse incorporeos. Quod si
+                <lb ed="#D" n="26"/>quis dicat iam in concil. Later. hoc esse definitum,
+                <lb ed="#D" n="27"/>potest aliquis dicere, quod concilium intendebat
+                <lb ed="#D" n="28"/>diffinire, Deum esse autorem omnium, tam eorum
+                <lb ed="#D" n="29"/>quae dicuntur corporalia &amp; visibilia, qualia sunt
+                <lb ed="#D" n="30"/>quae corporeis oculis cernimus, quam ctiam
+                eo<lb ed="#D" n="31" break="no"/>rum quae vulgo dicuntur inuisibilia &amp; spiritualia,
+                <lb ed="#D" n="32"/>quae oculis corporeis non videntur, non tamen
+                in<lb ed="#D" n="33" break="no"/>tendebat definire, quod ratio spiritualitatis in
+                crea<lb ed="#D" n="34" break="no"/>turis consistat in omnimoda carentia cuiuslibet
+                <lb ed="#D" n="35"/>corporis, sicut Deus dicitur spiritus; possunt enim
+                <lb ed="#D" n="36"/>dici inuisibilia, quia carent colore aut luce
+                corpo<lb ed="#D" n="37" break="no"/>rali &amp; spiritualia quia non habent crassitudinem
+                <lb ed="#D" n="38"/>sed subtilitatem insensibilem &amp; corpoream vt
+                <lb ed="#D" n="39"/>Paulus dicit, quod corpora nostra resurgent
+                spiri<lb ed="#D" n="40" break="no"/>tualia. Et proportionabiliter possumus
+                responde<lb ed="#D" n="41" break="no"/>re ad autoritates adductas ex scriptura, quod
+                nomi<lb ed="#D" n="42" break="no"/>ne spiritus quando fit sermo de creaturis
+                spirituali<lb ed="#D" n="43" break="no"/>bus, intelligitur aliquid distinctum contra carnem
+                <lb ed="#D" n="44"/>&amp; sanguinem &amp; corpora sensibilia. Verumtamen
+                <lb ed="#D" n="45"/>quia eiusmodi solutiones vix euacuant
+                argumen<lb ed="#D" n="46" break="no"/>tum factum de anima rationali ex concil. Lateran.
+                <lb ed="#D" n="47"/>visum est nobis, quod nostris temporibus non sit satis
+                <lb ed="#D" n="48"/>tutum asserere angelos esse corporeos. Nam
+                profe<lb ed="#D" n="49" break="no"/>cto ex definitione concilij sequitur, quod anima
+                ra<lb ed="#D" n="50" break="no"/>tionalis sit perfectior angelo, si nullo modo est
+                cor<lb ed="#D" n="51" break="no"/>pus vel quod etiam ipsa sit composita ex corpore
+                <lb ed="#D" n="52"/>sicut angelus. Ex quo rursus sequitur, quod non
+                <lb ed="#D" n="53"/>possit esse forma corporis, neque ex illa &amp;
+                corpo<lb ed="#D" n="54" break="no"/>re humano constitueretur vnum per se, sed illa
+                <lb ed="#D" n="55"/>esset in humano corpore sicut motor in mobili,
+                <lb ed="#D" n="56"/>quae omnia non solum philosophiae sed etiam
+                sa<lb ed="#D" n="57" break="no"/>nae doctrinae aduersantur, vt patet in materia de
+                <lb ed="#D" n="58"/>anima.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1312">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum respondetur. quod Platonici
+                erra<lb ed="#D" n="60" break="no"/>uerunt, in illa sententia: &amp; Peripatetici multo
+                me<lb ed="#D" n="61" break="no"/>lius sunt philosophati.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1322">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="63"/>patres antiqui diuersimode de hac re senserunt, &amp;
+                <lb ed="#D" n="64"/>res dubia erat apud illos, vt ait Bernardus vbi
+                su<lb ed="#D" n="65" break="no"/>pra. Neque ipse vult hanc quaestionem definire,
+                <lb ed="#D" n="66"/>quod non inuenit rationes propter quas altera pars
+                <lb ed="#D" n="67"/>teneri debeat. Tandem dicit, quia ista quaestio
+                ni<lb ed="#D" n="68" break="no"/>hil est vtilis profectibus nostris, ideo non est
+                mi<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>rum, si sancti nihil dererminauerint. Caeterum
+                <lb ed="#D" n="70"/>quod in illo argumento ex Genes. 6. obijcitur
+                ex<lb ed="#D" n="71" break="no"/>plicat D. Thom. artic. tertio ad o. quod filij Dei
+                <lb ed="#D" n="72"/>appellantur filij Seth quoniam in eius
+                progenic<lb ed="#D" n="73" break="no"/>persenerauit ritus diuini cultus, filias autem
+                homi<lb ed="#D" n="74" break="no"/>num appellat scriptura descendentes ex stirpe Cain
+                <lb ed="#D" n="75"/>quae est explicatio glossae interlinearis, &amp; Augusti.
+                <lb ed="#D" n="76"/>libr. 15. de ciuitate 23.. &amp; est communis explicatio
+                <lb ed="#D" n="77"/>catholicorum. Vide Dionysium Cartusian. in articu.
+                <lb ed="#D" n="78"/>32. super Genes. vbi refert Ioseph. libr. 1. de anti.
+                <lb ed="#D" n="79"/>quitatibus dicentem quod filij Dei erant angeli, &amp;
+                <lb ed="#D" n="80"/>interpretatur Dionysius de angelis incubis, qui
+                ac<lb ed="#D" n="81" break="no"/>cipientes humanum semen decisum ab
+                homini<lb ed="#D" n="82" break="no"/>bus, accedebant ad mulier es.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1372">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Alia explicatio curiosa esse potest, quod filij
+                <lb ed="#D" n="84"/>Dei dicantur principes potentes in seculo, vt legit
+                <lb ed="#D" n="85"/>translatio Caldaica &amp; Pagninus in sua translatione
+                <lb ed="#D" n="86"/>habet filij principum, sed tutior est communis
+                ex<lb ed="#D" n="87" break="no"/>positio.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1386">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod quidquid
+                sen<lb ed="#D" n="89" break="no"/>serit ille Ioannes Episcopus, concilium tamen non
+                <lb ed="#D" n="90"/>intendit definire, quod Angeli habent corpora, sed
+                <lb ed="#D" n="91"/>quod religiose possunt depingi, eo quod si ipsi
+                an<lb ed="#D" n="92" break="no"/>geli apparuerunt in corporibus assumptis, vt
+                seip<lb ed="#D" n="93" break="no"/>sos repraesentarent, etiam a nobis per figuras
+                cor<lb ed="#D" n="94" break="no"/>poreas poterunt significari. Quod autem dicitur
+                <lb ed="#D" n="95"/>ibi, quod angeli possunt circunscribi,
+                intelligen<lb ed="#D" n="96" break="no"/>dum est, non de circunscriptione loci, sed quod
+                <lb ed="#D" n="97"/>possunt a nobis intelligi per quasdam descriptiones
+                <lb ed="#D" n="98"/>quae illos nobis repraesentent.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1414">
+                <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod daemones
+                cru<lb ed="#D" n="100" break="no"/>ciantur realiter igne inferni, non tanquam a causa
+                <lb ed="#D" n="101"/>principali, sed tanquam ab instrumento diuinae
+                <lb ed="#D" n="102"/>virtutis supernaturaliter operantis, ita corpus bene
+                <lb ed="#D" n="103"/>potest eleuari, vt agat in spiritum, sicut baptismus
+                <lb ed="#D" n="104"/>efficit gratiam in anima.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1431">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum respondetur, quod angeli
+                defini<lb ed="#D" n="106" break="no"/>untur loco: non enim possunt esse vbique, sed
+                sem<lb ed="#D" n="107" break="no"/>per sunt in loco determinato. Quod autem D.
+                <lb ed="#D" n="108"/>Grego. dixit, quod circunscribuntur loco, non est
+                <lb ed="#D" n="109"/>intelligendum de circunscriptione quantitatiua,
+                <lb ed="#D" n="110"/>sed de definitione propriae virtutis ad operandum
+                <lb ed="#D" n="111"/>in determinato loco.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3fk7e-Dd1e1453">
+          <head xml:id="dbzsth-a3fk7e-Hd1e1455">Articulus 2</head>
+          <head xml:id="dbzsth-a3fk7e-Hd1e1457" type="question-title">Utrum angeli assumant corpus</head>
+          <p xml:id="dbzsth-a3fk7e-d1e1460">
+            <lb ed="#D" n="112"/>ARTIGVLVS SECVNDVS.
+            <lb ed="#D" n="113"/>Vnum Angeli assumant corpus?
+          </p>
+          <div xml:id="dbzsth-a3fk7e-Dd1e1467">
+            <head xml:id="dbzsth-a3fk7e-Hd1e1469">Summa textus</head>
+            <p xml:id="dbzsth-a3fk7e-d1e1471">
+              <lb ed="#D" n="114"/>SVMMA TEXTVS
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e1476">
+              <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Repugnat intentioni scripturae dicere,
+              <lb ed="#D" n="116"/>omnes apparitimes angelorum contigisse in visione
+              <lb ed="#D" n="117"/>prophetiae. Ratio est. Quia scriptura sic introducit
+              an<lb ed="#D" n="118" break="no"/>gelos apparentes, vn communiter ab omnibus viderentur:
+              <lb ed="#D" n="119"/>Sed illud quod contingit in visione prophetiae &amp;
+              imaginae<lb ed="#D" n="120" break="no"/>ria, est in sola imaginatione videntis, ergo.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e1493">
+              <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio est affirmatiua. Ratio est. Quia visio
+              <lb ed="#D" n="122"/>corporea necesselest, ut cerminerun ad aliquod cerpas extra
+              <lb ed="#D" n="123"/>positum, sed angeli neque sunt corpus, neque habent corpora
+              <lb ed="#D" n="124"/>mαruraliter sibi anisa, ergo vt videantur necesse est quod
+              as<lb ed="#D" n="125" break="no"/>sumant corpus.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e1507">
+              <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio in solutione ad secundum. Carpus
+              es<lb ed="#D" n="127" break="no"/>sumptum vnitur angelo non vt formae, neque salum Vt
+              mo<lb ed="#D" n="128" break="no"/>tori, sed sicut motori repraesentata per corpus mobile
+              assum<lb ed="#D" n="129" break="no"/>ptum.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e1520">
+              <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> Quarta concluso in solutione ad vltimum. Angeli at
+              <lb ed="#D" n="131"/>sumunt corpora ex aere condensando ipsum virtute diuina.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3fk7e-Dd1e1529">
+            <head xml:id="dbzsth-a3fk7e-Hd1e1531">Commentarium</head>
+            <p xml:id="dbzsth-a3fk7e-d1e1533">
+              <pb ed="#D" n="469"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e1542">
+              <lb ed="#D" n="2"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio manifesta videtur ex historijs
+              <lb ed="#D" n="3"/>scripturarum, quas refert D. Thom. in
+              articu<lb ed="#D" n="4" break="no"/>lo. Secunda asseritur ab August, lib. 15. de ciuitate
+              <lb ed="#D" n="5"/>cap. 25. &amp; sermone 16. de diuersis qui est tractatus
+              <lb ed="#D" n="6"/>tertius contra Manichaeos tom. 10. &amp; est
+              commu<lb ed="#D" n="7" break="no"/>nis sententia Theologorum in 1. senten. distin. 8.
+              <lb ed="#D" n="8"/>Et haec conclusio videtur concedenda necessario
+              <lb ed="#D" n="9"/>etiam ab illis, qui dicunt angelos habere corpora
+              <lb ed="#D" n="10"/>naturaliter sibi vnita, eo quod illa corpora non sunt
+              <lb ed="#D" n="11"/>visibilia naturaliter corporeis oculis, alioquin
+              an<lb ed="#D" n="12" break="no"/>geli non annumerarentur inter inuisibilia, quod
+              <lb ed="#D" n="13"/>est contra concil. Lateranen. vbi supra. Tertia
+              ve<lb ed="#D" n="14" break="no"/>ro conclusio est contra Tertulianum in lib. de
+              <lb ed="#D" n="15"/>carne Christi, qui credebat angelos assumere
+              natu<lb ed="#D" n="16" break="no"/>ram corpoream sicut filius Dei assumpsit
+              humani<lb ed="#D" n="17" break="no"/>tatem vnione hypostatica. Quae opinio
+              irrationa<lb ed="#D" n="18" break="no"/>bilis est, quia quod vnicum suppositum duas
+              natu<lb ed="#D" n="19" break="no"/>ras terminet, magnum miraculum est, ergo non est
+              <lb ed="#D" n="20"/>credendum, quod hoc passim fieret &amp; in veteri
+              te<lb ed="#D" n="21" break="no"/>stamento.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e1589">
+              Et confirmatur. Quia corpora in quibus
+              <lb ed="#D" n="22"/>angeli apparuerunt, erant figurae humanae, ergo si
+              <lb ed="#D" n="23"/>illa vnio erat vere hypostatica, sequitur quod
+              an<lb ed="#D" n="24" break="no"/>geli, vel fiebant homines vel erant monstra, aliam
+              <lb ed="#D" n="25"/>naturam assumentes in figura humana. Deinde non
+              <lb ed="#D" n="26"/>esset tam mirabilis apud angelos incarnatio verbi,
+              <lb ed="#D" n="27"/>si ipsi experti iam fuissent in seipsis hypostaticam
+              <lb ed="#D" n="28"/>vnionem alienae naturae.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e1607">
+              Caeterum an sit possibile,
+              <lb ed="#D" n="29"/>quod angelus possit assumere supernaturaliter
+              alie<lb ed="#D" n="30" break="no"/>nam naturam ad vnionem hy postaticam disputari
+              <lb ed="#D" n="31"/>solet in 3. p. q. 2. &amp; 3. &amp; pars negatiua est
+              probabi<lb ed="#D" n="32" break="no"/>lior sententia. Quia omnis personalitas &amp;
+              existen<lb ed="#D" n="33" break="no"/>tia creaturae est finita, ergo non potest terminare
+              <lb ed="#D" n="34"/>duas naturas distinctas. Confirmatur, quia infinitati
+              <lb ed="#D" n="35"/>diuinae personae tribuitur quod possit alienam
+              na<lb ed="#D" n="36" break="no"/>turam assumere hypostatice.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e1628">
+              <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Circa tertiam conclusionem posset aliquis
+              que<lb ed="#D" n="38" break="no"/>rere, an quando daemon possedit corpus
+              huma<lb ed="#D" n="39" break="no"/>num, sit dicendus assumere illud corpus. Ad quod
+              <lb ed="#D" n="40"/>Fespondet D. Thom. in 2. distinct. 8. quaest. 1.
+              ar<lb ed="#D" n="41" break="no"/>ticu. 3. quod non assumit tale corpus. Et ratio est,
+              <lb ed="#D" n="42"/>quia non vnitur illi vt seipsum repraesentet, sed ad
+              <lb ed="#D" n="43"/>ligandum illud corpus, &amp; mouendum, aut
+              quibus<lb ed="#D" n="44" break="no"/>dam passionibus afficiendum. Et similiter posset
+              <lb ed="#D" n="45"/>dubitare an daemon possit assumere corpus lamiae
+              <lb ed="#D" n="46"/>aut strigis.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e1653">
+              Respondetur ad hoc ab aliquibus, quod
+              <lb ed="#D" n="47"/>daemon nunquam mouet localiter corpus
+              lamia<lb ed="#D" n="48" break="no"/>rum, sed ipsae imaginatione duntaxat vehementi
+              <lb ed="#D" n="49"/>putant se localiter moueri, &amp; hoc dicunt
+              experien<lb ed="#D" n="50" break="no"/>tia compertum esse ab aliquibus, qui viderunt
+              hu<lb ed="#D" n="51" break="no"/>iusmodi mulieres quibusdam vnctionibus
+              delini<lb ed="#D" n="52" break="no"/>tas sensu priuari &amp; in terram cadere, illicque
+              ma<lb ed="#D" n="53" break="no"/>nere iacentes per aliquod spatium temporis. Et
+              <lb ed="#D" n="54"/>ita videtur esse determinatum in concil. Ancitano,
+              <lb ed="#D" n="55"/>&amp; habetur in decreto 26. quaest. 5. c. Episcopi. vbi
+              <lb ed="#D" n="56"/>dicitur, quod cum istae tantum in animo patiantur
+              <lb ed="#D" n="57"/>Infideles putant, quod in corpore fiant. Atque hoc
+              <lb ed="#D" n="58"/>stip posito facile esset respondere, quod daemones
+              <lb ed="#D" n="59"/>non assumunt corpora lamiarum. Nihilominus
+              a<lb ed="#D" n="60" break="no"/>liquando eiusmodi mulieres vere &amp; realiter
+              por<lb ed="#D" n="61" break="no"/>tantut a daemone in diuersa loca, &amp; solent illas
+              o<lb ed="#D" n="62" break="no"/>perite alio corpore, vt ab alijs videntibus
+              appa<lb ed="#D" n="63" break="no"/>reant transformari in varias formas: quod patet ex
+              <lb ed="#D" n="64"/>aliquibus exemplis fide dignis quae apud Hispanos
+              <lb ed="#D" n="65"/>contigerunt, de quibus vide Abulen. super Matt.
+              <lb ed="#D" n="66"/>capit. 4. quaest. 47. Et in historijs Ecclesiasticis
+              le<lb ed="#D" n="67" break="no"/>gitur, Simonem magum portatum fuisse
+              adae<lb ed="#D" n="68" break="no"/>monibus per aenta quasi volando, &amp; D. Petri
+              ora<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>tionibus praecipitatum atque occisum.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e1707">
+              Item
+              tecun<lb ed="#D" n="70" break="no"/>dum explicationem D. Gregorij &amp; aliorum
+              san<lb ed="#D" n="71" break="no"/>ctorum, circa illud Matth. ». Assumpsit eum
+              dia<lb ed="#D" n="72" break="no"/>bolus in montem excelsum &amp;c. Christus dominus
+              <lb ed="#D" n="73"/>permisit se portati a Daemone corporaliter, habet
+              <lb ed="#D" n="74"/>igitur daemon virtutem, asportandi humanum
+              <lb ed="#D" n="75"/>corpus localiter. Nihilominus huiusmodi corpora
+              <lb ed="#D" n="76"/>non assumit sibi proprie diabolus, quia in illis non
+              <lb ed="#D" n="77"/>repraesentatur, sed solum vnitur sicut motor
+              mo<lb ed="#D" n="78" break="no"/>bili.
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e1729">
+              Caeterum quod dicitur in concil. Ancir. supra,
+              <lb ed="#D" n="79"/>non intelligendum est ita, quod nunquam daemon
+              <lb ed="#D" n="80"/>rapiat &amp; portet localiter humana corpora, sed de
+              <lb ed="#D" n="81"/>particulari casu fiebat sermo scilicet de quibusdam
+              <lb ed="#D" n="82"/>sceleratissimis foeminis quae quidem seductae
+              dae<lb ed="#D" n="83" break="no"/>monum illusionibus nocturnis horis cum Diana
+              <lb ed="#D" n="84"/>Paganorum Dea credebant se equit are in quadam
+              <lb ed="#D" n="85"/>bestia, &amp; multa terrarum spatia pertransire. Vide
+              <lb ed="#D" n="86"/>de his Magistrum Cyruelo in tractatu de
+              quibus<lb ed="#D" n="87" break="no"/>dam superstitionibus.
+            </p>
+            <div xml:id="dbzsth-a3fk7e-Dd1e1751">
+              <head xml:id="dbzsth-a3fk7e-Hd1e1753">Dubium 1</head>
+              <head xml:id="dbzsth-a3fk7e-Hd1e1755" type="question-title">An ipse Deus aliquando assumpserit sibi corpus eo modo quo angelus dicitur assumere</head>
+              <p xml:id="dbzsth-a3fk7e-d1e1758">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Circa candem conclusionem potest quaeri, an
+                <lb ed="#D" n="89"/>ipse Deus aliquando assumpserit sibi corpus eo
+                <lb ed="#D" n="90"/>modo, quo angelus dicitur assumere. Et videtur
+                <lb ed="#D" n="91"/>pars affirmatiua vera. Nam Exod.; dicitur, quod
+                <lb ed="#D" n="92"/>apparuit dominus Moysi in flamma ignis &amp;
+                locu<lb ed="#D" n="93" break="no"/>tus est dicens, ego sum Deus Abraham &amp;c. &amp;
+                Lu<lb ed="#D" n="94" break="no"/>cae3. habetur, descendit Spiritus sanctus corporali
+                <lb ed="#D" n="95"/>specie sicut columba in Christum, ergo Deus
+                as<lb ed="#D" n="96" break="no"/>sumpsit huiusmodi corpora, siquidem ipse fecit illa
+                <lb ed="#D" n="97"/>specialiter ad se ipsum repraesentandum.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1783">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondet August. 3. de Trinit. C. 1. quod
+                <lb ed="#D" n="99"/>omnes apparitiones quae factae leguntur in veteri
+                <lb ed="#D" n="100"/>testamento, fiebant angelorum ministerio, &amp; sic
+                <lb ed="#D" n="101"/>apparebat &amp; loquebatur dominus Moysi &amp;
+                Pro<lb ed="#D" n="102" break="no"/>phetis. Imo vero actorum 7. dicitur aB. Stephano,
+                <lb ed="#D" n="103"/>quod erat angelus qui loquebatur in rubo Moysi,
+                <lb ed="#D" n="104"/>&amp; ad Galat. 3. inquit Apostolus, quod ipsa lex data
+                <lb ed="#D" n="105"/>est per angelos in manu mediatoris, scilicet Moysi.
+                <lb ed="#D" n="106"/>Vnde potest fieri argumentum. Si quando Deus
+                as<lb ed="#D" n="107" break="no"/>sumpsit eiusmodi corpora, maxime quando dicitur
+                <lb ed="#D" n="108"/>locutus Moysi in rubo, aut in Syna, sed in istis loaeis
+                <lb ed="#D" n="109"/>habetur in alijs testimonijs scripturae, quod
+                ange<lb ed="#D" n="110" break="no"/>lus erat cuius ministerio haec fiebant, ergo
+                nun<lb ed="#D" n="111" break="no"/>quam Deus assumpsit huiusmodi corpora. Vide
+                <lb ed="#D" n="112"/>Abulensem super c. 3. Matt. q. 85. &amp; 89. vbi docet,
+                <lb ed="#D" n="113"/>quod etiam in nouo testamento factae apparitiones
+                <lb ed="#D" n="114"/>fiebant angelorum ministerio in corporibus ab illis
+                <lb ed="#D" n="115"/>assumptis.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1826">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Ad hanc dubitationem breuiter respondeo,
+                <lb ed="#D" n="117"/>quod si proprie loquamur iuxta doctrinam in
+                solu<lb ed="#D" n="118" break="no"/>tione ad secundum licet ministerio angelorum
+                vni<lb ed="#D" n="119" break="no"/>uersae apparitiones fierent, angeli non assumebant
+                <lb ed="#D" n="120"/>eiusmodi corpora, quoniam non vniebantur illis
+                <lb ed="#D" n="121"/>ad seipsos repraesentandos, sed potius ad
+                reprae<lb ed="#D" n="122" break="no"/>sentandum Deum. Neque etiam ipse Deus
+                assume<lb ed="#D" n="123" break="no"/>bat sibi illa corpora quia non faciebat illa se solo,
+                <lb ed="#D" n="124"/>sed mediante angelorum ministerio. Si quis autem
+                <lb ed="#D" n="125"/>dixerit, quod species illa columbae quae apparuit
+                <lb ed="#D" n="126"/>super Christum facta est immediate a solo Deo ad
+                <lb ed="#D" n="127"/>representandum Spiritum sanctum, &amp; hoc propter
+                <lb ed="#D" n="128"/>dignitatem Christi, nihil dicit, quod sanae
+                doctrine<lb ed="#D" n="129" break="no"/>aduersetur, sed quod pium est &amp; probabile, Ita
+                sen<lb ed="#D" n="130" break="no"/>tiebat Magister Soto.
+              </p>
+              <p xml:id="dbzsth-a3fk7e-d1e1863">
+                <lb ed="#D" n="131"/><milestone ed="#D" unit="p" rend="indent"/> Circa vltimam conclusionem nota quod
+                Sco<lb ed="#D" n="132" break="no"/>tus in 2. d. 8. q. i bene impugnat, quod Tertulianus
+                <lb ed="#D" n="133"/>dixit in lib. de carne Christi, scilicet quod Angeli
+                <lb ed="#D" n="134"/>ex nihilo assumerent sibi corpora, vel ex corpore
+                <lb ed="#D" n="135"/>caelesti. Arguit contra illum Scotus, quia solus ipse
+                <lb ed="#D" n="136"/>Deus potest creare, &amp; caelum est incorruptibile &amp;
+                <lb ed="#D" n="137"/>ingenerabile. Dicit tamen Scotus, quod illa corpora
+                <lb ed="#D" n="138"/>fiebant ex ipso aere imperfecte mixto, eo quod alias
+                <pb ed="#D" n="470"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>non possent hapere hguram neque colorem. Sed
+                <lb ed="#D" n="2"/>D. Thom. in 2. vbi supra docet, quod illa corpora
+                <lb ed="#D" n="3"/>assumpta ab angelis accedunt ad humorem
+                terre<lb ed="#D" n="4" break="no"/>strem nihilominus in illis erat verus aer. Et ad
+                ar<lb ed="#D" n="5" break="no"/>gumentum Scoti possumus respondere, quod aer
+                <lb ed="#D" n="6"/>potest ab angelo condensari absque corruptione
+                <lb ed="#D" n="7"/>acris ita vt colores varios accipiat.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3fk7e-Dd1e1907">
+          <head xml:id="dbzsth-a3fk7e-Hd1e1909">Articulus 3</head>
+          <head xml:id="dbzsth-a3fk7e-Hd1e1911" type="question-title">Utrum angeli in corporibus assumptis opera vitae exerceant</head>
+          <p xml:id="dbzsth-a3fk7e-d1e1914">
+            <lb ed="#D" n="8"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="9"/>Ftrum angeli in corporibus assumptis opera vitae exerceant.
+          </p>
+          <div xml:id="dbzsth-a3fk7e-Dd1e1921">
+            <head xml:id="dbzsth-a3fk7e-Hd1e1923">Summa textus</head>
+            <p xml:id="dbzsth-a3fk7e-d1e1925">
+              <lb ed="#D" n="10"/>SVMMA TEXTVS
+            </p>
+            <p xml:id="dbzsth-a3fk7e-d1e1930">
+              <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est negatiua. Ratio. Quia nihil potest
+              ha<lb ed="#D" n="12" break="no"/>bere opera vitae, quod non habeat potentiale
+              princi<lb ed="#D" n="13" break="no"/>pium talis actionis, sed angeli quamuis habeant
+              <lb ed="#D" n="14"/>principium ad figurandum &amp; afficiendum quaedam corpora
+              <lb ed="#D" n="15"/>&amp; mouendum illa per aliquem motum, qui habeat
+              ali<lb ed="#D" n="16" break="no"/>quid commune cum operibus vitae corporalis, tamen non
+              ha<lb ed="#D" n="17" break="no"/>bent principium vitale corporale, quale requiritur ad
+              huius<lb ed="#D" n="18" break="no"/>modi actiones, propterea non proprie dicuntur exercere
+              huius<lb ed="#D" n="19" break="no"/>modi actiones sed metaphorice. De quibus vide D. Thom. in
+              <lb ed="#D" n="20"/>solutionibus argumentorum. Huic doctrinae consonat quod
+              <lb ed="#D" n="21"/>docet Aristoteles 2. de anima tex. 87. dicens quod vox est actus
+              <lb ed="#D" n="22"/>animati corporis, &amp; quod tibia aut lyra non emittit vocem
+              <lb ed="#D" n="23"/>proprie, sed secundam metaphoram.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

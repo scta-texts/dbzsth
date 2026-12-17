@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 54</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 54</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="494"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a3j00n"><!-- p1q54 -->
+        <head xml:id="dbzsth-a3j00n-Hd1e101">Quaestio 54</head>
+        <head xml:id="dbzsth-a3j00n-Hd1e103" type="question-title">De cognitione angelorum</head>
+        <p xml:id="dbzsth-a3j00n-d1e106">
+          <lb ed="#D" n="74"/>QVAESTIO LIIII.
+          <lb ed="#D" n="75"/>De cognitione angelorum, in
+          <lb ed="#D" n="76"/>quinque articulos diuisa.
+        </p>
+        <div xml:id="dbzsth-a3j00n-Dd1e115">
+          <head xml:id="dbzsth-a3j00n-Hd1e117">Articulus 1</head>
+          <head xml:id="dbzsth-a3j00n-Hd1e119" type="question-title">Utrum intelligere angeli sit eius substantia</head>
+          <p xml:id="dbzsth-a3j00n-d1e122">
+            <lb ed="#D" n="77"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="78"/>Vtrum intelligere angeli sit eius substantiam.
+          </p>
+          <div xml:id="dbzsth-a3j00n-Dd1e129">
+            <head xml:id="dbzsth-a3j00n-Hd1e131">Summa textus</head>
+            <p xml:id="dbzsth-a3j00n-d1e133">
+              <lb ed="#D" n="79"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e138">
+              <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio. Impossibile est, quod actio angeli
+              <lb ed="#D" n="81"/>vel alterius creaturae sit eius substantia. Prima
+              <lb ed="#D" n="82"/>ratio est in argumento, sed contra. Plus differt
+              <lb ed="#D" n="83"/>actio rei a substansia eius, quam ipsum esse:
+              <lb ed="#D" n="84"/>sed nullius creati suum esse est sua subflantia, ergo. Maior
+              <lb ed="#D" n="85"/>potest probari, quia ipsum esse est primus actus &amp;
+              imme<lb ed="#D" n="86" break="no"/>diatus cuiuslibet essentiae, ratione cuius est intelligibilis.
+              <lb ed="#D" n="87"/>Minor probatur ex ipsis terminis, quoniam idem est aliquid
+              <lb ed="#D" n="88"/>esse creatum, quod recipere esse ab aliquo ex nihilo, ergo non
+              <lb ed="#D" n="89"/>potest ei ipsum esse competere per essentiam &amp; substantiam
+              <lb ed="#D" n="90"/>suam, quin potius ipsa essentia &amp; substantia se habet, ut
+              <lb ed="#D" n="91"/>subiectum &amp; potentia respectu actus qui est ipsum esse
+              re<lb ed="#D" n="92" break="no"/>ceptum &amp; limitatum ab illa.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e170">
+              <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> In articulo sunt aliae tres rationes. Prima ratio. Actio
+              <lb ed="#D" n="94"/>est propria actualitas virtutis, ergo impossibile est, quod
+              <lb ed="#D" n="95"/>compositum ex actu &amp; potentia sit ipsa actualitas sua,
+              si<lb ed="#D" n="96" break="no"/>cut non potest esse saum esse. Patet consequentia. Quia
+              actua<lb ed="#D" n="97" break="no"/>litas potentialitati repugnat. Secunda ratio ducit ad
+              impos<lb ed="#D" n="98" break="no"/>sibile. Nam si intelligere Angeli est eius substantia,
+              sequi<lb ed="#D" n="99" break="no"/>tur quod sit subsistens, &amp; rursus quod non possit esse nisi
+              v<lb ed="#D" n="100" break="no"/>nicum intelligere, quia abstractum subsistens non potest esse nisi
+              <lb ed="#D" n="101"/>vnicum.. quod. Si albedo esset omnino subsistens, non possent
+              es<lb ed="#D" n="102" break="no"/>se duae albedines subsistentes. Ac tandem sequeretur, quod
+              <lb ed="#D" n="103"/>intelligere Angeli non distingueretur a substantia Dei,
+              <lb ed="#D" n="104"/>quae est ipsum intelligere subsistens. Tertia ratio est, quae ex
+              <lb ed="#D" n="105"/>hac secunda sequitur: Si angelus esset suum intelligere,
+              se<lb ed="#D" n="106" break="no"/>quitur quod non possent esse gradus in intelligendo perfectius
+              <lb ed="#D" n="107"/>&amp; minus perfecte, quia eiusmodi gradus distinguuntur per
+              <lb ed="#D" n="108"/>diuersam participationem ipsius intelligere. Haec ratio D.
+              <lb ed="#D" n="109"/>Thom. potest fundari in hoc quod ipsum intelligere esset
+              v<lb ed="#D" n="110" break="no"/>nicum &amp; in hoc quod substantia non suscipit magis &amp;
+              <lb ed="#D" n="111"/>minus. Quarta ratio adhibeatur a nobis: nam sequeretus,
+              <lb ed="#D" n="112"/>quod illud intelligere angelicum esset infinitum simplicitez.
+              <lb ed="#D" n="113"/>Probatur sequela. Quia non haberet vnde limitaretur.
+              <lb ed="#D" n="114"/>Non enim ex parte obiecti quod est ens in communi, neque
+              <lb ed="#D" n="115"/>ex parte subiecti, quia non reciperetur in alio, ergo. Et
+              con<lb ed="#D" n="116" break="no"/>firmatur. Quia illud intelligere non posset esse minus
+              perfe<lb ed="#D" n="117" break="no"/>ctum ex parte obiecti, quam ex parte modi essendi: sed
+              mo<lb ed="#D" n="118" break="no"/>dus essendi esset illimitatus, eo quod esset actus per se
+              subsi<lb ed="#D" n="119" break="no"/>stens non receptus nec limitatus, ergo ex parte obiecti
+              opor<lb ed="#D" n="120" break="no"/>tebat esse infinttum &amp; illimitatum. Maior huius rationis
+              <lb ed="#D" n="121"/>in articulo sequenti explicabitur.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3j00n-Dd1e237">
+            <head xml:id="dbzsth-a3j00n-Hd1e239">Commentarium</head>
+            <p xml:id="dbzsth-a3j00n-d1e241">
+              <lb ed="#D" n="122"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e246">
+              <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="initial"/> Tota haec quaestio breuiter percurrenda est a
+              <lb ed="#D" n="124"/>nobis, quoniam illius intelligentia pendet ex
+              <lb ed="#D" n="125"/>his quae dicta sunt supra q. 3. Breuiter autem
+              dubi<lb ed="#D" n="126" break="no"/>tatur, an illa sit vera, &amp; in quo gradu certitudinis sit
+              <lb ed="#D" n="127"/>tenenda? Arguitur primo contra illam, &amp;
+              proba<lb ed="#D" n="128" break="no"/>tur, quod non demonstretur. Nam probabile est,
+              <lb ed="#D" n="129"/>quod in Angelo non distinguitur realiter tanquam
+              <pb ed="#D" n="495"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>res a re, essentia &amp; esse vt solet definiri super. quaest.
+              <lb ed="#D" n="2"/>3. arti. 4. ergo etiam erit probabile, quod actio
+              in<lb ed="#D" n="3" break="no"/>telligendi non distinguitur tanquam res a re ab ipsa
+              <lb ed="#D" n="4"/>essentia &amp; substantia intelligendi.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e278">
+              <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Omnes rationes D. Thom.
+              <lb ed="#D" n="6"/>non possunt concludere maiorem distinctionem
+              <lb ed="#D" n="7"/>inter substantiam angeli &amp; eius intelligere, quam
+              <lb ed="#D" n="8"/>sit inter res diuersorum praedicamentorum sed
+              in<lb ed="#D" n="9" break="no"/>ter ea quae sunt diuersorum praedicamentorum non
+              <lb ed="#D" n="10"/>semper est tanta distinct io realis vt distinguantur
+              <lb ed="#D" n="11"/>tanquam res a re in sensu identico &amp; materiali, vt
+              <lb ed="#D" n="12"/>verbi gratia quantitas &amp; figura, relatio &amp; suum
+              <lb ed="#D" n="13"/>fundamentum, imo aliqua relatio verbi gratia,
+              Pa<lb ed="#D" n="14" break="no"/>ternitas &amp; substantia Petri; nam etiam si Deus
+              se<lb ed="#D" n="15" break="no"/>pararet vniuersa accidentia a Petro, manente
+              ta<lb ed="#D" n="16" break="no"/>men filio, quem semel genuit, semper est pater
+              ve<lb ed="#D" n="17" break="no"/>rus, &amp; tamen tunc paternitas non poterat
+              rema<lb ed="#D" n="18" break="no"/>nere nisi identificata cum substantia Petri, ergo
+              ra<lb ed="#D" n="19" break="no"/>tiones D. Thomae, vt plurimum concludunt, quod
+              <lb ed="#D" n="20"/>intelligere angeli distinguitur realiter formaliter a
+              <lb ed="#D" n="21"/>substantia illius.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e318">
+              <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Nota pro resolutione, quod dupliciter potest
+              <lb ed="#D" n="23"/>intelligi, quod operatio realiter distinguatur ab
+              es<lb ed="#D" n="24" break="no"/>sentia, vno modo realiter formaliter, quamuis
+              <lb ed="#D" n="25"/>identifice sint vna res materialis. Et sic distinguitur
+              <lb ed="#D" n="26"/>actio &amp; passio, quae sunt vnus motus. Altero
+              mo<lb ed="#D" n="27" break="no"/>do, quod distinguantur etiam identifice, ita quod
+              <lb ed="#D" n="28"/>sint duae res omnino distinctae, sicut albedo &amp;
+              sub<lb ed="#D" n="29" break="no"/>stantia.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e340">
+              <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod possumus loqui de
+              opera<lb ed="#D" n="31" break="no"/>tionibus angeli, tam intellectus quam voluntatis,
+              <lb ed="#D" n="32"/>vel naturalibus, vel supernaturalibus.
+              Responde<lb ed="#D" n="33" break="no"/>tur ergo sequentibus conclusionibus.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e352">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+              <lb ed="#D" n="35"/>Secundum fidem tenendum est quod
+              operatio<lb ed="#D" n="36" break="no"/>nes supernaturales distinguuntur formaliter ab
+              es<lb ed="#D" n="37" break="no"/>sentia angeli &amp; substantia. Probatur quia alias haec
+              <lb ed="#D" n="38"/>esset vera: substantia angeli est visio beatifica &amp; est
+              <lb ed="#D" n="39"/>charitas. Consequens est erroneum, quia
+              sequere<lb ed="#D" n="40" break="no"/>tur quod angelus per naturam suam esset beatus,
+              <lb ed="#D" n="41"/>quod damnatum est in Clementina, Ad nostrum. de
+              <lb ed="#D" n="42"/>haereticis, praeterquam quod etiam est implicatio
+              <lb ed="#D" n="43"/>in adiecto asserere quod sit operatio supernaturalis
+              <lb ed="#D" n="44"/>&amp; quod ipsa sit natura &amp; substantia angeli.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e379">
+              <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+              <lb ed="#D" n="46"/>Operationes intellectus &amp; voluntatis angeli
+              <lb ed="#D" n="47"/>distinguuntur ab essentia angeli saltim realiter
+              for<lb ed="#D" n="48" break="no"/>maliter. Probatur quia est communis omnium
+              <lb ed="#D" n="49"/>Theologorum sententia, imo philosophorum,
+              ex<lb ed="#D" n="50" break="no"/>cepto commentatore in 12. Met. tex. 51. asserente,
+              <lb ed="#D" n="51"/>quod in substantijs separatis essentia &amp; operatio
+              <lb ed="#D" n="52"/>non distinguuntur. Contra quem D. Thom. hunc
+              <lb ed="#D" n="53"/>articulum composuit. Sed probatur conclusio:
+              An<lb ed="#D" n="54" break="no"/>geli inferiores habent aliquas operationes per
+              illu<lb ed="#D" n="55" break="no"/>minationem superiorum etiam naturaliter, quas
+              <lb ed="#D" n="56"/>non haberent, nisi a superioribus illuminarentur,
+              <lb ed="#D" n="57"/>ergo tales operationes ab essentia distinguuntur.
+              <lb ed="#D" n="58"/>Probatur consequentia. Quia essentia est
+              immuta<lb ed="#D" n="59" break="no"/>bilis &amp; semper eadem. Confirmatur. Nam omnes
+              <lb ed="#D" n="60"/>angeli habent operationes aliquas voluntarias &amp;
+              <lb ed="#D" n="61"/>liberas quae distinguuntur a naturalibus &amp;
+              neces<lb ed="#D" n="62" break="no"/>sarijs operationibus, ergo tales operationes
+              distin<lb ed="#D" n="63" break="no"/>guuntur ab essentia saltem realiter formaliter.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e424">
+              <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Secundo, quia in Angelis distinguitur
+              intelle<lb ed="#D" n="65" break="no"/>ctio a volitione, ergo neutra operatio est idem
+              for<lb ed="#D" n="66" break="no"/>maliter cum essentia. Probatur consequentia. Quia
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="67"/>alias in angelis inueniretur quod est proprium
+              my<lb ed="#D" n="68" break="no"/>sterij Trinitatis, scilicet quod duae res aliter
+              forma<lb ed="#D" n="69" break="no"/>liter distinctae sint vna res realiter formaliter, imo
+              <lb ed="#D" n="70"/>aliquid maius &amp; mirabilius, scilicet quod duae res
+              <lb ed="#D" n="71"/>quae non opponuntur relatiue essent vna res
+              reali<lb ed="#D" n="72" break="no"/>ter formaliter. Et denique sequitur ex illa
+              senten<lb ed="#D" n="73" break="no"/>tia quod substantia daemonis esset peccatum &amp;
+              <lb ed="#D" n="74"/>quod autor illius substantiae esset autor peccati.
+              <lb ed="#D" n="75"/>Probatur sequela. Quia non distingueretur ipsa
+              <lb ed="#D" n="76"/>substantia realiter formaliter ab ipso peccato.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e458">
+              <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e464">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Omnes operationes angeli distinguuntur ab eius
+              <lb ed="#D" n="79"/>essentia non solum realiter &amp; formaliter, sed etiam
+              <lb ed="#D" n="80"/>tanquam res a re. Haec est communis opinio
+              Tho<lb ed="#D" n="81" break="no"/>mistarum, &amp; probatur primo de operationibus
+              su<lb ed="#D" n="82" break="no"/>pernaturalibus, quia eiusmodi operationes
+              secun<lb ed="#D" n="83" break="no"/>dum totam suam substantiam sunt ordinis
+              super<lb ed="#D" n="84" break="no"/>naturalis vt visio beatifica, quae procedit a lumine
+              <lb ed="#D" n="85"/>gloriae superaddito naturae ergo non videtur satis
+              <lb ed="#D" n="86"/>intelligibile quomodo illa visio sit cadem res cum
+              <lb ed="#D" n="87"/>essentia angeli. De alijs vero operationibus
+              natura<lb ed="#D" n="88" break="no"/>libus probatur conclusio, quia omnis operatio
+              an<lb ed="#D" n="89" break="no"/>geli est accidens absolutum: sed tale accidens non
+              <lb ed="#D" n="90"/>i dentificatur cum substantia etiam materialiter,
+              er<lb ed="#D" n="91" break="no"/>g0. Minor inductiue potest probari, vt albedo &amp;
+              <lb ed="#D" n="92"/>quantitas. Praeterea omnis operatio angeli est
+              ef<lb ed="#D" n="93" break="no"/>fectus quidam substantiae angeli operantis: sed
+              ef<lb ed="#D" n="94" break="no"/>fectus realiter distinguitur a sua causa efficiente,
+              er<lb ed="#D" n="95" break="no"/>go vera est conclusio. Et denique probatur ratione
+              <lb ed="#D" n="96"/>prima D. Tho. quae concludit, quod huiusmodi
+              di<lb ed="#D" n="97" break="no"/>stinctio sit tanquam res a re sicut distinguitur
+              es<lb ed="#D" n="98" break="no"/>sentia &amp; esse in creaturis. Reliqua vero quae circa
+              <lb ed="#D" n="99"/>hunc articulum dicuntur a Caietano non videntur
+              <lb ed="#D" n="100"/>nobis necessaria,
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e518">
+              <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum respondetur, ad
+              <lb ed="#D" n="102"/>primum negatur consequentia, non enim est
+              ea<lb ed="#D" n="103" break="no"/>dem ratio, quia ipsum esse magis propinquum est
+              <lb ed="#D" n="104"/>essentiae quam actio, eo quod esse est
+              fundamen<lb ed="#D" n="105" break="no"/>tum in ipsa essentia, quo fit potens operari, omne
+              <lb ed="#D" n="106"/>enim agens operatur inquantum est in actu, &amp; quia
+              <lb ed="#D" n="107"/>ipsum esse est primus actus, est primum
+              funda<lb ed="#D" n="108" break="no"/>mentum ad operandum. Et praeterea ipsa actio
+              <lb ed="#D" n="109"/>vere &amp; proprie est accidens &amp; effectus substantiae,
+              <lb ed="#D" n="110"/>at ipsum esse quamuis dicatur accidere substantiae,
+              <lb ed="#D" n="111"/>quia haec praedicatio homo existit, vel angelus
+              exi<lb ed="#D" n="112" break="no"/>stit non est essentialis &amp; per se, tamen est proprie
+              <lb ed="#D" n="113"/>accidens, quia accidens est entis ens, at vero ipsum
+              <lb ed="#D" n="114"/>esse non praesupponit ens, sed est primus actus
+              cu<lb ed="#D" n="115" break="no"/>iuslibet entis per quem constituitur ens. Imo vero
+              <lb ed="#D" n="116"/>&amp; intelligitur, quapropter magis proprium est
+              ip<lb ed="#D" n="117" break="no"/>sum esse substantiae &amp; essentiae rei quam ipsum
+              ac<lb ed="#D" n="118" break="no"/>cidens. Et per haec patet ad hoc argumentum.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e561">
+              <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur. Satis esse quod
+              ra<lb ed="#D" n="120" break="no"/>tiones D. Thom, efficaciter probent operationes
+              <lb ed="#D" n="121"/>angeli distingui realiter formaliter ab essentia siue
+              <lb ed="#D" n="122"/>substantia. Caeterum etiam satis probabiliter
+              effi<lb ed="#D" n="123" break="no"/>ciunt, quod distinguuntur tanquam res a re, etiam
+              <lb ed="#D" n="124"/>materialiter loquendo. Nec est eadem ratio de
+              re<lb ed="#D" n="125" break="no"/>latione paternitatis, quia quamuis ratio fundandi
+              <lb ed="#D" n="126"/>sit generare sibi simile in specie, tamen relatio inde
+              <lb ed="#D" n="127"/>consecuta semper comitatur suppositum
+              substan<lb ed="#D" n="128" break="no"/>tiale, quandiu manet terminus, ad quem refertur:
+              <lb ed="#D" n="129"/>at vero intelligere non est relatio, sed accidens
+              <lb ed="#D" n="130"/>quoddam productum a substantia intelligentis, &amp;
+              <lb ed="#D" n="131"/>ideo distinguitur ab illa tanquam res a re.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3j00n-Dd1e595">
+          <head xml:id="dbzsth-a3j00n-Hd1e597">Articulus 2</head>
+          <head xml:id="dbzsth-a3j00n-Hd1e599" type="question-title">Utrum intelligere angeli sit eius esse</head>
+          <p xml:id="dbzsth-a3j00n-d1e602">
+            <pb ed="#D" n="496"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="2"/>Vtrum intelligere Angeli sit cius esse?
+          </p>
+          <div xml:id="dbzsth-a3j00n-Dd1e613">
+            <head xml:id="dbzsth-a3j00n-Hd1e615">Summa textus</head>
+            <p xml:id="dbzsth-a3j00n-d1e617">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e622">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Nulla actio creaturae est eius esse.
+              Ra<lb ed="#D" n="5" break="no"/>tio est. Quia neque actio transiens, neque
+              imma<lb ed="#D" n="6" break="no"/>nens, est ipsum esse creaturae, ergo nulla. Probatur
+              <lb ed="#D" n="7"/>antecedens, quoad primum, quoniam isla est effluxus in
+              <lb ed="#D" n="8"/>actum ab agente (&amp; obserua, quod actas accipitur
+              passi<lb ed="#D" n="9" break="no"/>ue &amp; denominatiue vt opponitur agenti) ac si diceret, est
+              <lb ed="#D" n="10"/>effluxus in aliud, quod agitur seu mouetur ab agente. At
+              <lb ed="#D" n="11"/>vero esse, significatur vt intra ipsum agentem, ergo non
+              po<lb ed="#D" n="12" break="no"/>test esse actio transiens. Quoad secundum probatur antece.
+              <lb ed="#D" n="13"/>dens iterum. Quia actio immanens, vel est infinita
+              simpli<lb ed="#D" n="14" break="no"/>citer, vel secundum quid in aliquo genere. At vero ipsum
+              <lb ed="#D" n="15"/>esse cuiuscunque rei est finitum &amp; determinatum ad vnum
+              <lb ed="#D" n="16"/>genus &amp; speciem, ergo ipsum esse non est actio immanens.
+              <lb ed="#D" n="17"/>Maior probatur, &amp; explicatur aD. Tho. quasi inductiue.
+              <lb ed="#D" n="18"/>Nam intelligere cuius obiectum est verum, &amp; velle cuius
+              <lb ed="#D" n="19"/>obiectum est bonum de sui ratione habent infinitatem
+              sim<lb ed="#D" n="20" break="no"/>pliciter: quia vtriusque obiectum conuertitur cum ente.
+              <lb ed="#D" n="21"/>Caeterum sentire est infinitum secundum quid, quia
+              respi<lb ed="#D" n="22" break="no"/>cit omnia sensibilia, sicut visio omnia visibilia sine
+              limita<lb ed="#D" n="23" break="no"/>tione: minorem autem tanquam manifestam relinquit
+              <lb ed="#D" n="24"/>Diuus Thomas.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3j00n-Dd1e672">
+            <head xml:id="dbzsth-a3j00n-Hd1e674">Commentarium</head>
+            <p xml:id="dbzsth-a3j00n-d1e676">
+              <lb ed="#D" n="25"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e681">
+              <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="initial"/> Nota circa hanc rationem D. Tho. cum
+              Caie<lb ed="#D" n="27" break="no"/>tano, Quod operatio immanens dupliciter
+              <lb ed="#D" n="28"/>potest sumi. Vno modo in communi, vt
+              intellige<lb ed="#D" n="29" break="no"/>re, videre, &amp;c. Alio modo in speciali, quatenus
+              <lb ed="#D" n="30"/>contrahitur ad tale, vel tale subiectum. v. g.
+              intel<lb ed="#D" n="31" break="no"/>ligere humanum, videre equinum. Ait ergo
+              Caie<lb ed="#D" n="32" break="no"/>tanus, quod in ratione D. Thomae non fit sermo
+              <lb ed="#D" n="33"/>de operatione immanente in communi. Nam
+              <lb ed="#D" n="34"/>isto modo non esset differentia inter eam &amp;
+              in<lb ed="#D" n="35" break="no"/>ter ipsum esse abstractum a subiecto, neutrum
+              e<lb ed="#D" n="36" break="no"/>nim habet vt sic determinationem ad aliquam
+              spe<lb ed="#D" n="37" break="no"/>ciem; sed fit sermo de actione immanente, &amp; de
+              <lb ed="#D" n="38"/>ipso esse, quatenus contrahuntur ad subiecta, in
+              <lb ed="#D" n="39"/>quibus recipiuntur, &amp; ita intendit D. Thom.
+              <lb ed="#D" n="40"/>quod quia esse humanum est certae speciei,
+              intel<lb ed="#D" n="41" break="no"/>ligere vero humanum non est certae speciei, sed
+              <lb ed="#D" n="42"/>potius est infinitum, ideo non sunt idem
+              intel<lb ed="#D" n="43" break="no"/>ligere hominis &amp; esse, intelligere angeli &amp; eius
+              <lb ed="#D" n="44"/>esse, &amp;c.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e726">
+              <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod determinari, vel esse in
+              <lb ed="#D" n="46"/>aliqua specie contingit dupliciter. Primo modo
+              <lb ed="#D" n="47"/>per accidens, vel extrinsece. v. g. Visio equina est
+              <lb ed="#D" n="48"/>alterius speciei a visione, quam habet homo etiam
+              <lb ed="#D" n="49"/>circa idem obiectum, per accidens tamen ex parte
+              <lb ed="#D" n="50"/>subiecti, &amp; non intrinsece in ratione visionis. Alio
+              <lb ed="#D" n="51"/>modo per se &amp; intrinsece. In proposito ergo fit
+              <lb ed="#D" n="52"/>sermo de specificatione per se &amp; intrinseca, &amp; ita
+              <lb ed="#D" n="53"/>intendit D. Tho. quod quia humanum esse &amp;
+              cu<lb ed="#D" n="54" break="no"/>iuscunque creaturae determinatur ad speciem per
+              <lb ed="#D" n="55"/>se &amp; intrinsece, in quantum recipitur in essentia,
+              <lb ed="#D" n="56"/>intelligere vero cuiuscunque creaturae humanae
+              <lb ed="#D" n="57"/>seu angelicae intrinsece &amp; per se non limitatur ad
+              <lb ed="#D" n="58"/>certam speciem ex eo quod est humanum, vel
+              an<lb ed="#D" n="59" break="no"/>gelicum, sed potius potest specificari essentialiter
+              <lb ed="#D" n="60"/>ab speciebus entis &amp; veri in ratione obiecti, &amp; per
+              <lb ed="#D" n="61"/>hoc dicitur esse infinitum &amp; indeterminatum
+              sim<lb ed="#D" n="62" break="no"/>pliciter intelligere humanum, seu angelicum: &amp;
+              <lb ed="#D" n="63"/>propterea non est idem cum ipso esse humano seu
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="64"/>angelico. Reliqua vero quae Caietanus hic dicit,
+              vi<lb ed="#D" n="65" break="no"/>deat qui voluerit.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e777">
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Aduerte denique solutionem ad secundum at
+              <lb ed="#D" n="67"/>gumentum, vbi dicit D. Thom. quod essentia
+              an<lb ed="#D" n="68" break="no"/>geli est causa &amp; ratio totius esse angeli, non autem
+              <lb ed="#D" n="69"/>est ratio totius sui intelligere. Aduerte inquam,
+              <lb ed="#D" n="70"/>quod hoc habet difficultatem quantum ad
+              prio<lb ed="#D" n="71" break="no"/>rem partem. Etenim essentia angeli respectu esse
+              <lb ed="#D" n="72"/>ipsius non se habet vt ratio formalis, sed potius
+              <lb ed="#D" n="73"/>vt potentia ad actum, vt dicit Sanctus Thomas articulo
+              <lb ed="#D" n="74"/>sequenti: quoniam ipsum esse &amp; ratio existendi
+              <lb ed="#D" n="75"/>omnibus est primus actus, ergo falsum est, quod
+              <lb ed="#D" n="76"/>essentia angeli est ratio totius sui esse. Ad hoc
+              dici<lb ed="#D" n="77" break="no"/>tur, quod quamuis essentia se habeat vt potentia
+              <lb ed="#D" n="78"/>respectu actus existendi, qui ex propria ratione
+              <lb ed="#D" n="79"/>non pertinet ad aliquam speciem, imo neque ad
+              <lb ed="#D" n="80"/>genus, tamen secundum quod recipitur in essentia,
+              <lb ed="#D" n="81"/>determinatur &amp; limitatur ad speciem, in hoc sensu
+              <lb ed="#D" n="82"/>essentia angeli est ratio totius sui esse, scilicet,
+              <lb ed="#D" n="83"/>quantum ad specificationem ipsius esse. Et si
+              <lb ed="#D" n="84"/>quis dicat, quod est ratio specificationis,
+              simplici<lb ed="#D" n="85" break="no"/>ter est ratio formalis respectu specificati, ergo
+              es<lb ed="#D" n="86" break="no"/>sentia simpliciter est ratio formalis essendi.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e827">
+              Res<lb ed="#D" n="87" break="no"/>pondetur, quod specificatum dupliciter potest dici.
+              <lb ed="#D" n="88"/>Primo modo, quod antea erat in potentia ad
+              speci<lb ed="#D" n="89" break="no"/>ficationem, sicut materia specificatur per formam
+              <lb ed="#D" n="90"/>tanquam ab ipsa contractum, &amp; animal etiam
+              spe<lb ed="#D" n="91" break="no"/>cificatur metaphysice per differentiam rationalis
+              <lb ed="#D" n="92"/>&amp; contrahitur ad speciem hominis. Alio modo
+              <lb ed="#D" n="93"/>dicitur specificatum id ipsum quod intrinsece
+              in<lb ed="#D" n="94" break="no"/>cludit rationem suae specificationis, sicut homo
+              <lb ed="#D" n="95"/>specificatur &amp; dicitur specificari a propria forma,
+              <lb ed="#D" n="96"/>vel a differentia quam includit actu &amp; intrinsece.
+              <lb ed="#D" n="97"/>Dicimus ergo, quod ipsum esse non specificatur
+              <lb ed="#D" n="98"/>isto secundo modo ab essentia, &amp; ideo simpliciter
+              <lb ed="#D" n="99"/>loquendo non potest dici, quod essentia est ratio
+              <lb ed="#D" n="100"/>essendi. Sicut non dicitur quod rationale est ratio
+              <lb ed="#D" n="101"/>animalis, nisi forte cum addito, secundum quod
+              <lb ed="#D" n="102"/>contrahitur ad speciem hominis. Et aduerte, quod
+              <lb ed="#D" n="103"/>est magna differentia inter ipsum esse, respectu
+              es<lb ed="#D" n="104" break="no"/>sentiae per quam specificatur, &amp; inter animal
+              res<lb ed="#D" n="105" break="no"/>pectu differentiae per quam specificatur &amp;
+              limita<lb ed="#D" n="106" break="no"/>tur, quod animal perficitur simpliciter ex eo, quod
+              <lb ed="#D" n="107"/>recipit in se differentiam sicut potentia dicitur
+              <lb ed="#D" n="108"/>perfici per actum, at vero ipsum esse omnino se
+              <lb ed="#D" n="109"/>habet vt potentia quae perficitur per essentiae
+              a<lb ed="#D" n="110" break="no"/>ctum, sed viceversa ipsa essentia specificans ipsum
+              <lb ed="#D" n="111"/>esse perficitur per ipsum esse, habens se vt potentia
+              <lb ed="#D" n="112"/>respectu ipsius esse, quia esse est primus actus
+              res<lb ed="#D" n="113" break="no"/>pectu essentiae creatae, &amp; ideo in se nihil recipit,
+              <lb ed="#D" n="114"/>sed ab omnibus recipitur &amp; limitatur. De quo vide
+              <lb ed="#D" n="115"/>sententiam D. Tho. supra q. 4. ar. 1. ad tertium, &amp;
+              <lb ed="#D" n="116"/>ea quae a nobis dicta sunt ibi.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3j00n-Dd1e898">
+          <head xml:id="dbzsth-a3j00n-Hd1e900">Articulus 3</head>
+          <head xml:id="dbzsth-a3j00n-Hd1e902" type="question-title">Utrum potentia intellectiva angeli sit eius essentia</head>
+          <p xml:id="dbzsth-a3j00n-d1e905">
+            <lb ed="#D" n="117"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="118"/>Vtrum potentia intellectiua Angeli sit
+            <lb ed="#D" n="119"/>eius essentia?
+          </p>
+          <div xml:id="dbzsth-a3j00n-Dd1e914">
+            <head xml:id="dbzsth-a3j00n-Hd1e916">Summa textus</head>
+            <p xml:id="dbzsth-a3j00n-d1e918">
+              <lb ed="#D" n="120"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e923">
+              <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio. Neque in Angelis, neque in aliqua
+              <lb ed="#D" n="122"/>creatura virtus, vel potentia operatiua est idem
+              <lb ed="#D" n="123"/>quod sua essentia. Ratio est. Quia nullius creatura
+              <lb ed="#D" n="124"/>esse est sua operatio vt artic. 2. ostensum est, ergo nullius
+              <lb ed="#D" n="125"/>creaturae substantia est sua potentia operatiua. Probatur
+              con<lb ed="#D" n="126" break="no"/>sequentia. Quia secundum diuersitatem actuum
+              distin<lb ed="#D" n="127" break="no"/>guuntur potentiae, vnicuique enim actui distincto propria
+              <lb ed="#D" n="128"/>potentia respondet: sed operatio &amp; esse funt actus distincti,
+              <pb ed="#D" n="497"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>quorum propriae potentiae sunt essentia &amp; virtus operatiua,
+              <lb ed="#D" n="2"/>ergo essentia &amp; potentia operatiua distingaunrur. Quod
+              <lb ed="#D" n="3"/>autem essentia fit propria potentia ipsius esse, probat D.
+              Tho<lb ed="#D" n="4" break="no"/>co quod in omni creatura ipsum esse comparatur ad
+              essen<lb ed="#D" n="5" break="no"/>tiam ficur actus, &amp; citat seipsum in his quae supra dicta
+              <lb ed="#D" n="6"/>sunt, scilicet. q. 3 art. 4 &amp; quaest. 4 art. I. ad; &amp; alias
+              <lb ed="#D" n="7"/>saepe,
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3j00n-Dd1e965">
+          <head xml:id="dbzsth-a3j00n-Hd1e967">Articulus 4</head>
+          <head xml:id="dbzsth-a3j00n-Hd1e969" type="question-title">Utrum in angelo sit intellectus agens et possibilis</head>
+          <p xml:id="dbzsth-a3j00n-d1e972">
+            <lb ed="#D" n="8"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="9"/>Vtrum in Angelo sit intellectus agens &amp;
+            <lb ed="#D" n="10"/>possibilis?
+          </p>
+          <div xml:id="dbzsth-a3j00n-Dd1e981">
+            <head xml:id="dbzsth-a3j00n-Hd1e983">Summa textus</head>
+            <p xml:id="dbzsth-a3j00n-d1e985">
+              <lb ed="#D" n="11"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e990">
+              <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est negatiua. Ratio est. Quia causa propter
+              <lb ed="#D" n="13"/>quam distinguitur in nobis vis intellectiua in
+              in<lb ed="#D" n="14" break="no"/>tellectum possibilem &amp; agentem non reperitur in
+              <lb ed="#D" n="15"/>Angelis, ergo in illis non distinguuntur intellectus agens
+              <lb ed="#D" n="16"/>&amp; possibilis. Antecedens ostenditur aD. Thom.
+              apertis<lb ed="#D" n="17" break="no"/>sime in discursu articuli.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3j00n-Dd1e1008">
+            <head xml:id="dbzsth-a3j00n-Hd1e1010">Commentarium</head>
+            <p xml:id="dbzsth-a3j00n-d1e1012">
+              <lb ed="#D" n="18"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a3j00n-Dd1e1017">
+              <head xml:id="dbzsth-a3j00n-Hd1e1019">Dubium 1</head>
+              <head xml:id="dbzsth-a3j00n-Hd1e1021" type="question-title">An ratio D. Thomae probet conclusionem</head>
+              <p xml:id="dbzsth-a3j00n-d1e1024">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur, an ratio D. Thom. probet
+                conclu<lb ed="#D" n="20" break="no"/>sionem, &amp; videtur quod non. Primo.
+                Intel<lb ed="#D" n="21" break="no"/>lectus angeli quandoque est in potentia ad
+                cognos<lb ed="#D" n="22" break="no"/>cendum aliquod obiectum, &amp; postea reducitur in
+                <lb ed="#D" n="23"/>actum, ergo pari ratione in angelo dabitur intelle.
+                <lb ed="#D" n="24"/>ctus possibilis. Probatur antecedens. Quia angelus
+                <lb ed="#D" n="25"/>non semper cognoscit actu omnia illa quae potest
+                <lb ed="#D" n="26"/>cognoscere. Quod si quis respondeat, quod D. Th.
+                <lb ed="#D" n="27"/>loquitur de intellectu possibili secundum quod est
+                <lb ed="#D" n="28"/>l in potentia remota ad intelligendum antequam
+                <lb ed="#D" n="29"/>receperit speciem intelligibilem, per quam
+                con<lb ed="#D" n="30" break="no"/>stituitur in potentia proxima ad intelligendum,
+                <lb ed="#D" n="31"/>quod quidem non competit angelo qui habet
+                spe<lb ed="#D" n="32" break="no"/>cies rerum omnium congenitas, ab autore naturae
+                <lb ed="#D" n="33"/>inditas, &amp; idcirco intellectus angeli non dicetur
+                <lb ed="#D" n="34"/>possibilis vniuoce cum nostro intellectu: Contra
+                <lb ed="#D" n="35"/>hanc solutionem replicatur. Nam in intellectu
+                <lb ed="#D" n="36"/>Adae fuerunt inditae species rerum omnium ab
+                au<lb ed="#D" n="37" break="no"/>tore naturae, &amp; nihilominus in Adam erat
+                intelle<lb ed="#D" n="38" break="no"/>ctus possibilis &amp; agens, ergo.
+              </p>
+              <p xml:id="dbzsth-a3j00n-d1e1071">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probatur, quod in angelo sit
+                intelle<lb ed="#D" n="40" break="no"/>ctus agens. Quia obiectum intellectus angelici esto
+                <lb ed="#D" n="41"/>sit quidditas rei immaterialis, tamen vel est
+                quid<lb ed="#D" n="42" break="no"/>ditas singularis aut quidditas in communi. Primum
+                <lb ed="#D" n="43"/>dici non potest, quia si esset quidditas singularis,
+                <lb ed="#D" n="44"/>intellectus angeli non se extenderet ad plura, quam
+                <lb ed="#D" n="45"/>illa quidditas singularis. Si secundum detur,
+                sequi<lb ed="#D" n="46" break="no"/>tur quod in angelo sit intellectus agens, cuius
+                of<lb ed="#D" n="47" break="no"/>ficium sit ab hac &amp; ab illa quidditate immateriali
+                <lb ed="#D" n="48"/>abstrahere quidditatem in communi secundum
+                <lb ed="#D" n="49"/>communem rationem obiecti. Etenim a parte rel
+                <lb ed="#D" n="50"/>non inuenitur quidditas in communi.
+              </p>
+              <p xml:id="dbzsth-a3j00n-d1e1101">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Intellectus agens in nobis non
+                <lb ed="#D" n="52"/>solum est necessarius ad illustrandum phantasmata
+                <lb ed="#D" n="53"/>&amp; abstrahendum species a phantasmatibus, sed
+                e<lb ed="#D" n="54" break="no"/>tiam vt sit lumen, in cuius virtute possibilis
+                intelle<lb ed="#D" n="55" break="no"/>ctus iudicet de veritate rerum.
+              </p>
+              <p xml:id="dbzsth-a3j00n-d1e1116">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> In hac difficultate Scotus in 2. Sententiarum
+                di<lb ed="#D" n="57" break="no"/>stin. 11. q. 3. asserit in angelo ponendum esse
+                intel<lb ed="#D" n="58" break="no"/>lectum agentem &amp; possibilem. Sed eius sententia
+                <lb ed="#D" n="59"/>ab omnibus tanquam falsa reijcitur, &amp;
+                conuinci<lb ed="#D" n="60" break="no"/>tur rationibus, quibus D. Tho. probat suam
+                con<lb ed="#D" n="61" break="no"/>clusionem.
+              </p>
+              <p xml:id="dbzsth-a3j00n-d1e1133">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur primo.
+                <lb ed="#D" n="63"/>Quod intellectus angeli semper est in actu vltimo
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="64"/>¡per actualem cognitionem obiecti formalis &amp;
+                pro<lb ed="#D" n="65" break="no"/>portionati sui intellectus, quae est essentia ipsius
+                <lb ed="#D" n="66"/>angeli, &amp; idcirco nunquam potest proprie
+                appel<lb ed="#D" n="67" break="no"/>lari intellectus eius possibilis. Respondetur
+                secan<lb ed="#D" n="68" break="no"/>do, vt responsum est inter arguendum. Ad
+                repli<lb ed="#D" n="69" break="no"/>cam dicitur, quod humanus intellectus in
+                quocun<lb ed="#D" n="70" break="no"/>que indiuiduo etiam in Adam, quantum est ex
+                <lb ed="#D" n="71"/>parte sua, est tanquam tabula rasa, in qua nibil est
+                <lb ed="#D" n="72"/>depictum. Vnde, per se loquendo &amp; naturaliter
+                in<lb ed="#D" n="73" break="no"/>diget speciebus abstractis a phantasmatibus,
+                virtu<lb ed="#D" n="74" break="no"/>te intellectus agentis. Caeterum species
+                intelligibi<lb ed="#D" n="75" break="no"/>les &amp; habitus scientifici quos habuit Adam in
+                in<lb ed="#D" n="76" break="no"/>stanti suae creationis, dicuntur per accidens infusi.
+                <lb ed="#D" n="77"/>Et praeterea est differentia, quod in Adam
+                intelle<lb ed="#D" n="78" break="no"/>ctus agens adhuc seruiebat ad intelligendum per
+                <lb ed="#D" n="79"/>conuersionem ad phantasmata, sine qua
+                conuer<lb ed="#D" n="80" break="no"/>sione in hac vita nemo potest quidquam
+                intelli<lb ed="#D" n="81" break="no"/>gere.
+              </p>
+              <p xml:id="dbzsth-a3j00n-d1e1182">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod obiectum
+                <lb ed="#D" n="83"/>primarium &amp; formale angeli est propria &amp;
+                singu<lb ed="#D" n="84" break="no"/>laris essentia, quae habet rationem obiecti quasi
+                <lb ed="#D" n="85"/>motiui, sicut quidditas rei materialis habet
+                ratio<lb ed="#D" n="86" break="no"/>nem obiecti motiui respectu humani intellectus.
+              </p>
+              <p xml:id="dbzsth-a3j00n-d1e1196">
+                <lb ed="#D" n="87"/>Verum est tamen, quod in angelo non est
+                obie<lb ed="#D" n="88" break="no"/>ctum proprie motiuum, quoniam non recipit
+                spe<lb ed="#D" n="89" break="no"/>ciem ab obiecto, sed diximus quasi motiuum, quia
+                <lb ed="#D" n="90"/>essentia angeli est obiectum proportionatum
+                ma<lb ed="#D" n="91" break="no"/>gis intellectui angelico cuius cognitio est
+                connatu<lb ed="#D" n="92" break="no"/>ralis, &amp; ea mediante quodammodo cognoscit
+                om<lb ed="#D" n="93" break="no"/>nia alia, vt explicat D. Thom. q. sequenti art. 1. ad
+                <lb ed="#D" n="94"/>3 Respondetur secundo, quod sicut obiectum
+                mo<lb ed="#D" n="95" break="no"/>tiuum &amp; proportionatum humani intellectus est
+                <lb ed="#D" n="96"/>quidditas rei materialis in communi, ira etiam
+                ob<lb ed="#D" n="97" break="no"/>iectum proportionatum &amp; quasi motiuum
+                intel<lb ed="#D" n="98" break="no"/>lectus angelici est quidditas rei spiritualis creatae &amp;
+                <lb ed="#D" n="99"/>in communi, Et ad replicam ibi factam:
+              </p>
+              <p xml:id="dbzsth-a3j00n-d1e1227">
+                Respon<lb ed="#D" n="100" break="no"/>detur, quod quia ipse angelus habet species sibi
+                <lb ed="#D" n="101"/>congenitas, quae quidditatem rei spiritualis
+                reprae<lb ed="#D" n="102" break="no"/>sentant in communi, idcirco non indiget intellectu
+                <lb ed="#D" n="103"/>agente.
+              </p>
+              <p xml:id="dbzsth-a3j00n-d1e1238">
+                Item potest responderi, quod non
+                quae<lb ed="#D" n="104" break="no"/>cunque abstractio est propria intellectus agentis,
+                <lb ed="#D" n="105"/>sed illa tantum qua abstrahuntur species
+                intelligi<lb ed="#D" n="106" break="no"/>biles vniuersales ab ipsis phantasmatibus per quam
+                <lb ed="#D" n="107"/>abstractionem obiectum fit intelligibile in actu, &amp;
+                <lb ed="#D" n="108"/>intellectus possibilis fit intellectiuus in actu. Et
+                de<lb ed="#D" n="109" break="no"/>nique aduerte, quod non quaelibet singularitas
+                ob<lb ed="#D" n="110" break="no"/>iecti impedit cognitionem aliorum, sed illa quae
+                <lb ed="#D" n="111"/>est materialis, impedit, quominus per
+                cognitio<lb ed="#D" n="112" break="no"/>nem illius obiecti singularis possit perueniri ad
+                a<lb ed="#D" n="113" break="no"/>liorum cognitionem.
+              </p>
+              <p xml:id="dbzsth-a3j00n-d1e1263">
+                At vero sicut ipse Deus per
+                <lb ed="#D" n="114"/>cognitionem singularissimae essentiae cognoscit
+                <lb ed="#D" n="115"/>omnia alia singularia &amp; in communi, similiter
+                pro<lb ed="#D" n="116" break="no"/>portionabiliter intellectus angeli, ex eo quod
+                ha<lb ed="#D" n="117" break="no"/>bet pro obiecto formali proportionato propriam
+                <lb ed="#D" n="118"/>essentiam singularem, non impeditur, imo iuuatur,
+                <lb ed="#D" n="119"/>vt alia possit cognoscere, quae sunt entia creata
+                ma<lb ed="#D" n="120" break="no"/>terialia, vel immaterialia, in singulari, vel in
+                com<lb ed="#D" n="121" break="no"/>muni.
+              </p>
+              <p xml:id="dbzsth-a3j00n-d1e1283">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur. Quidquid sit de
+                hu<lb ed="#D" n="123" break="no"/>mano intellectu, vtrum lumine intellectus agentis
+                <lb ed="#D" n="124"/>iudicet vel non. An potius necessarium sit ponere
+                <lb ed="#D" n="125"/>aliud lumen quod est habitus primorum
+                princi<lb ed="#D" n="126" break="no"/>piorum, (de qua re dicetur infra q. 79.) tamen
+                in<lb ed="#D" n="127" break="no"/>tellectus angelicus speciebus congeniris &amp;
+                habiti<lb ed="#D" n="128" break="no"/>bus scientificis naturaliter ornatus sufficienter est
+                <lb ed="#D" n="129"/>illustratus, vt possit iudicare.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3j00n-Dd1e1307">
+          <head xml:id="dbzsth-a3j00n-Hd1e1309">Articulus 5</head>
+          <head xml:id="dbzsth-a3j00n-Hd1e1311" type="question-title">Utrum in angelis sit sola intellectiva cognitio</head>
+          <p xml:id="dbzsth-a3j00n-d1e1314">
+            <pb ed="#D" n="498"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="2"/>Vtrum in Angelis sit sola intellectiua egnitio?
+          </p>
+          <div xml:id="dbzsth-a3j00n-Dd1e1325">
+            <head xml:id="dbzsth-a3j00n-Hd1e1327">Summa textus</head>
+            <p xml:id="dbzsth-a3j00n-d1e1329">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3j00n-d1e1334">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affrmatiua. Ratio est. Quia Angeli
+              <lb ed="#D" n="5"/>carent omnino corpore, quod est necessarium ad
+              co<lb ed="#D" n="6" break="no"/>gnitionem sensitiuam. De quo vide literam D.
+              <lb ed="#D" n="7"/>Thom. in hoc art.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

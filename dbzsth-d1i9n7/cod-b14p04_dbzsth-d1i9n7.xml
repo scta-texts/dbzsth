@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Prologus</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Prologus</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p04">Douai, 1615, Vol. 4</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="1"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-d1i9n7"><!-- p2p2q57prol -->
+        <head xml:id="dbzsth-d1i9n7-Hd1e101">Prologus</head>
+        <p xml:id="dbzsth-d1i9n7-d1e103">
+          <pb ed="#D" n="1"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>LOMMENTARII
+          <lb ed="#D" n="2"/>FR DOMINICI BANES
+          <lb ed="#D" n="3"/>SVPER SECVNDAM SECVNDAE S. THOMAE.
+        </p>
+        <p xml:id="dbzsth-d1i9n7-d1e116">
+          <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="centred"/> Quaestio Quinquagesimaseptima, DE IVRE.
+        </p>
+        <p xml:id="dbzsth-d1i9n7-d1e122">
+          <lb ed="#D" n="5"/>Prologus Auctoris.
+        </p>
+        <p xml:id="dbzsth-d1i9n7-d1e127">
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="initial"/>CONSIDERATIO
+          <lb ed="#D" n="7"/>de Iure &amp; Iustitia
+          om<lb ed="#D" n="8" break="no"/>nibus, qui grauiora
+          <lb ed="#D" n="9"/>tractant studia,
+          com<lb ed="#D" n="10" break="no"/>munis est. Philosophi
+          <lb ed="#D" n="11"/>quidem morales eam
+          <lb ed="#D" n="12"/>sibi propriam
+          arbi<lb ed="#D" n="13" break="no"/>trantur. Inter quos
+          <lb ed="#D" n="14"/>Princeps Aristoteles
+          <lb ed="#D" n="15"/>libro 5. Ethicorum
+          <lb ed="#D" n="16"/>exactissime illam
+          pro<lb ed="#D" n="17" break="no"/>sequitur. Ibidemque eiusdem interpretes, similiter
+          <lb ed="#D" n="18"/>vtriusque Iurisconsulti titulos de Iustitia &amp; Iure
+          <lb ed="#D" n="19"/>designarunt, vt patet. ff. de iustitia &amp; iure.
+        </p>
+        <p xml:id="dbzsth-d1i9n7-d1e164">
+          Item
+          <lb ed="#D" n="20"/>Gratianus quatuor primas decreti distinctiones de
+          <lb ed="#D" n="21"/>iure &amp; Iuris differentia disposuit? atque in eisdem
+          <lb ed="#D" n="22"/>locis omnis vtriusque Iurisperitorum multitudo de
+          <lb ed="#D" n="23"/>Iure &amp; iustitia sermonem facit.
+        </p>
+        <p xml:id="dbzsth-d1i9n7-d1e175">
+          At vero sacra
+          no<lb ed="#D" n="24" break="no"/>stra Theologia, quae omnibus scientijs
+          praedomina<lb ed="#D" n="25" break="no"/>tur, &amp; de omnibus, quantum ad finem aeternae
+          vi<lb ed="#D" n="26" break="no"/>tae attinet, iudex est: hanc etiam tractationem de
+          <lb ed="#D" n="27"/>Iustitia &amp; iure, vt hominum saluti consulat, sibi
+          <lb ed="#D" n="28"/>legitime asscribit. Nam, vt ait Apostolus ad Titum.
+          <lb ed="#D" n="29"/>2. Apparuit gratia Dei Saluatoris nostri omnibus
+          <lb ed="#D" n="30"/>hominibus erudiens nos vt abnegantes impietatem
+          <lb ed="#D" n="31"/>&amp; saecularia desideria sobrie &amp; iuste &amp; pie viuamus
+          <lb ed="#D" n="32"/>in hoc saeculo. Sobrie quidem, erga nos ipsos. Iuste
+          <lb ed="#D" n="33"/>ad proximos. Pie erga Deum. Theologi itaque
+          <lb ed="#D" n="34"/>munus est de iustitia &amp; iure, quatenus ad
+          spiritua<lb ed="#D" n="35" break="no"/>lem vitam attinet, dubitationes dissoluere.
+          Qua<lb ed="#D" n="36" break="no"/>propter inter Theologos D. Isidorus lib. 5.
+          Etymo<lb ed="#D" n="37" break="no"/>logiarum per multa capita singularem tractatum
+          <lb ed="#D" n="38"/>edidit: ex quo Gratianus vbi supra fere omnia
+          de<lb ed="#D" n="39" break="no"/>sumpsit. Magister autem Sententiarum pauca
+          qui<lb ed="#D" n="40" break="no"/>dem, nec satis opportune de Iustitia &amp; Iure
+          colle<lb ed="#D" n="41" break="no"/>git. Nam in 3. Sententiarum dist. 37. agens de
+          prae<lb ed="#D" n="42" break="no"/>ceptis secundae tabulae, quaedam circa quintum &amp;
+          <lb ed="#D" n="43"/>septimum mandatum de pertinentibus ad iustitiam
+          <lb ed="#D" n="44"/>profert, &amp; iterum in 4. Sententiarum dist. 15. dum
+          <lb ed="#D" n="45"/>de tertia parte poenitentiae ageret, scilicet, de
+          satis<lb ed="#D" n="46" break="no"/>factione, quaedam miscet quae ad iustitiam attinent,
+          <lb ed="#D" n="47"/>scilicet, de restitutione. Vnus autem D. Thom.
+          in<lb ed="#D" n="48" break="no"/>ter omnes scholasticos, quicquid ad iustitiam
+          atti<lb ed="#D" n="49" break="no"/>nens a Theologo cognoscendum erat, suis numeris
+          <lb ed="#D" n="50"/>absolutum dedit, ab ista Quaest. 57. vsque ad 122.
+          <lb ed="#D" n="51"/>disserens etiam de partibus potentialibus virtutis
+          <lb ed="#D" n="52"/>iustitiae. Sed nos in hoc opere duntaxat quae ad
+          par<lb ed="#D" n="53" break="no"/>tes subiectiuas pertinent, quae proprie sub iustitia
+          <lb ed="#D" n="54"/>continentur disseremus, vsque ad Quaest. 18.
+        </p>
+        <div xml:id="dbzsth-d1i9n7-Dd1e245">
+          <head xml:id="dbzsth-d1i9n7-Hd1e247">Dubium 1</head>
+          <head xml:id="dbzsth-d1i9n7-Hd1e249" type="question-title">Cuiusnam facultatis sit magis proprium de iure et iustitia disserere</head>
+          <p xml:id="dbzsth-d1i9n7-d1e252">
+            <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur ante omnia in hoc prooemio
+            cuius<lb ed="#D" n="56" break="no"/>nam facultatis sit magis proprium de iure &amp;
+            <lb ed="#D" n="57"/>iustitia disserere? Num Philosophia moralis; An
+            sa<lb ed="#D" n="58" break="no"/>cta Theologia; An vero vtriusque iuris peritia
+            pri<cb ed="#D" n="c"/><lb ed="#D" n="59" break="no"/>mas tenere debeat in hoc munere praestando? Ad
+            <lb ed="#D" n="60"/>hoc respondetur, &amp; sit
+          </p>
+          <p xml:id="dbzsth-d1i9n7-d1e270">
+            <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+          </p>
+          <p xml:id="dbzsth-d1i9n7-d1e276">
+            <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Ad moralem Philosophiam proprie &amp; directe
+            <lb ed="#D" n="63"/>spectat de iure &amp; iustitia quaestiones definire
+            qua<lb ed="#D" n="64" break="no"/>tenus homo ordinatur ad conuictum politicum
+            <lb ed="#D" n="65"/>&amp; finem naturalem. Ratio est, quoniam ad
+            philoso<lb ed="#D" n="66" break="no"/>phiam moralem spectat de humanis actibus
+            iudica<lb ed="#D" n="67" break="no"/>re, in quibus reperitur ratio virtutis &amp; vitij, at vero
+            <lb ed="#D" n="68"/>iustitia post prudentiam primum locum inter
+            vir<lb ed="#D" n="69" break="no"/>tutes obtinet, ergo.
+          </p>
+          <p xml:id="dbzsth-d1i9n7-d1e298">
+            <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+            <lb ed="#D" n="71"/>Sub eadem fere ratione pertinet ad Iuris ciuilis
+            <lb ed="#D" n="72"/>peritos, quos vulgo Legistas vocamus, definire de
+            <lb ed="#D" n="73"/>quaestionibus Iustitiae, &amp; iuris iuxta normam
+            huma<lb ed="#D" n="74" break="no"/>narum legum. Haec conclusio magis indiget
+            expli<lb ed="#D" n="75" break="no"/>catione quam probatione. Dixi enim sub eadem
+            <lb ed="#D" n="76"/>fere ratione, hoc est respectu eiudem finis moralis
+            <lb ed="#D" n="77"/>philosophi. Caeterum peritia illorum qui Iuri
+            ciui<lb ed="#D" n="78" break="no"/>li operam dant, non erit scientifica nisi rationes
+            hu<lb ed="#D" n="79" break="no"/>manarum legum ex philosophia deduxerint, &amp;
+            <lb ed="#D" n="80"/>tunc exercent illi officium moralium philosopho
+            <lb ed="#D" n="81"/>¡rum: &amp; reuera sunt philosophi morales ex parte,
+            <lb ed="#D" n="82"/>¡scilicet, ex materia iustitiae, &amp; adhuc imperfecti
+            <lb ed="#D" n="83"/>¡nisi fuerint dialectici.
+          </p>
+          <p xml:id="dbzsth-d1i9n7-d1e332">
+            <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+          </p>
+          <p xml:id="dbzsth-d1i9n7-d1e338">
+            <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Ad sacram Theologiam maxime pertinet de
+            <lb ed="#D" n="86"/>Iure perscrutari vsque ad minima respectu boni
+            spi<lb ed="#D" n="87" break="no"/>ritualis &amp; finis supernaturalis. Prorcuius
+            intelligen<lb ed="#D" n="88" break="no"/>tia. Nota quod sicut gratia dicitur perficere
+            natu<lb ed="#D" n="89" break="no"/>ram non solum in seipsa, sed etiam eleuans illam ad
+            <lb ed="#D" n="90"/>aliquid altius &amp; diuinius: Ita sacra Theologia
+            quan<lb ed="#D" n="91" break="no"/>do conuenit cum aliqua scientia in obiecto
+            mate<lb ed="#D" n="92" break="no"/>riali, non solum perficit illam scientiam intra suos
+            <lb ed="#D" n="93"/>limites &amp; in seipsa, sed etiam eleuat obiectum
+            il<lb ed="#D" n="94" break="no"/>lius, ad suam rationem formalem eminentiorem.
+            <lb ed="#D" n="95"/>v. g. metaphysicus considerat de Deo, de illius
+            v<lb ed="#D" n="96" break="no"/>nitate, immutabilitate, aeternitate, &amp;
+            omnipoten<lb ed="#D" n="97" break="no"/>tia. Sed haec omnia attributa Theologus
+            profun<lb ed="#D" n="98" break="no"/>dius attingit: &amp; destinctius cognoscit, vt videre est
+            <lb ed="#D" n="99"/>apud Diuum Dionysium in tractatibus de diuinis
+            <lb ed="#D" n="100"/>nominibus, de mystica Theologia, &amp; de coelesti
+            <lb ed="#D" n="101"/>hierarchia. Vbi cadem, quae alias
+            metaphysici<lb ed="#D" n="102" break="no"/>contemplantur, multo diuinius ipse distinguit.
+            <lb ed="#D" n="103"/>Ad hunc itaque modum sacra Theologia cum
+            <lb ed="#D" n="104"/>sit practica saltem eminenter, considerat omnia,
+            <lb ed="#D" n="105"/>quae philosophus moralis multo altius &amp; diuinius
+            <lb ed="#D" n="106"/>quam ille.
+          </p>
+          <p xml:id="dbzsth-d1i9n7-d1e389">
+            Confirmatur ex illo Sapien. 8. Vbi
+            <pb ed="#D" n="2"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>dicitur de diuina sapientia. Sobrietatem enim &amp;t
+            <lb ed="#D" n="2"/>prudentiam, &amp; iustitiam &amp; virtutem docet. Vbi fit
+            <lb ed="#D" n="3"/>mentio quatuor virtutum Cardinalium. Nam per
+            <lb ed="#D" n="4"/>sobrietatem intelligitur omnis temperantia: per
+            <lb ed="#D" n="5"/>virtutem autem fortitudo. Vbi obiter obserua quare
+            <lb ed="#D" n="6"/>primo loco posuit sobrietatem, cum tamen
+            pruden<lb ed="#D" n="7" break="no"/>tia sit prima omnium, virtutum. Ratio huius est,
+            <lb ed="#D" n="8"/>quoniam in natura corrupta ad acquirendam
+            pru<lb ed="#D" n="9" break="no"/>dentiam, necessarium est exercitium temperantiae,
+            <lb ed="#D" n="10"/>quam vocat sobrictatem: nihil enim magis impedit
+            <lb ed="#D" n="11"/>iudicium prudentiale quam vitia carnalia quae
+            cau<lb ed="#D" n="12" break="no"/>sa sunt hebetudinis &amp; caecitatis mentis. Sit
+          </p>
+          <p xml:id="dbzsth-d1i9n7-d1e422">
+            <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="initial"/> QVARTA CONCLVSIO.
+            <lb ed="#D" n="14"/>Ad Iuris Canonici peritos pertinet canones
+            <lb ed="#D" n="15"/>ecclesiasticos discere: praesertim illos qui
+            accom<lb ed="#D" n="16" break="no"/>modantur ad causas fori exterioris decidendas. Si
+            <lb ed="#D" n="17"/>quid vero aliud considerant, mutuatum accipiunt
+            <lb ed="#D" n="18"/>partim a Theologis, partim a Iure ciuili. Probatur
+            <lb ed="#D" n="19"/>&amp; explicatur ista conclosio, quoniam in toto
+            cor<lb ed="#D" n="20" break="no"/>pore Iuris canonici continetur triplex differentia
+            <lb ed="#D" n="21"/>canonum: quidam enim desumpti sunt ex sacris
+            li<lb ed="#D" n="22" break="no"/>teris, aliquando ex definitionibus Conciliorum
+            cir<lb ed="#D" n="23" break="no"/>ca fidem vel circa sacramenta. Haec omnia constat,
+            <lb ed="#D" n="24"/>quod legitime pertineant ad Theologiam sacram.
+            <lb ed="#D" n="25"/>Sunt alij Canones propositi vt regulae ad
+            deciden<lb ed="#D" n="26" break="no"/>das lites ecclesia licas Et isti vt plurimum habent
+            <lb ed="#D" n="27"/>suam rationem &amp; fundamentum in Iure ciuili.
+          </p>
+          <p xml:id="dbzsth-d1i9n7-d1e458">
+            Ita<lb ed="#D" n="28" break="no"/>que si a iure canonico auferantur, quae pertinent
+            <lb ed="#D" n="29"/>ad Theologiam &amp; ad ius ciuile fere nihil
+            remane<lb ed="#D" n="30" break="no"/>bit, nisi quaedam caeremo alia. Et confirmatur
+            to<lb ed="#D" n="31" break="no"/>ta doctrina praecedens, quoniam supra scientias
+            <lb ed="#D" n="32"/>quas naturali ratione cognouit Arist non est
+            intro<lb ed="#D" n="33" break="no"/>ducta alia scientia in mudo nisi illa quae deducta
+            <lb ed="#D" n="34"/>est ex fide reuelata. Haec autem est sacra
+            Theolo<lb ed="#D" n="35" break="no"/>gia, ergo necesse est, quod Iuris canonici peritiam
+            <lb ed="#D" n="36"/>reducamus vel ad sacram Theologiam, vel ad
+            mo<lb ed="#D" n="37" break="no"/>ralem philosophiam, sicut &amp; Iuris ciuilis
+            reduxi<lb ed="#D" n="38" break="no"/>mus peritiam. Nihilominus ex praedictis
+            deduca<lb ed="#D" n="39" break="no"/>mus vnum corollarium, videlicet, quod prudens
+            <lb ed="#D" n="40"/>Theologus, quoties occurrerit aliquis casus
+            con<lb ed="#D" n="41" break="no"/>scientiae dicidendus, de quo decernunt leges siue
+            <lb ed="#D" n="42"/>ecclesiasticae, sine ciuiles debet consulere
+            Iurisperi<lb ed="#D" n="43" break="no"/>tos, nisi alias ipse cognouerit illas leges sufficienter.
+            <lb ed="#D" n="44"/>Ratio huius est, quoniam Theologo satis est nosse
+            <lb ed="#D" n="45"/>legem naturalem, &amp; diuinam, &amp; quamuis non erat
+            <lb ed="#D" n="46"/>alienum ab illo scire omnes leges ecclesiasticas:
+            ta<lb ed="#D" n="47" break="no"/>men quia Theologus diuinis intendens rebus quae
+            <lb ed="#D" n="48"/>plurimae sunt &amp; multam habent subtilitatem, non
+            <lb ed="#D" n="49"/>valebat tantam sarcinam legum memoria tenere:
+            <lb ed="#D" n="50"/>idcirco accepit diuina prouidentia sui laboris
+            au<lb ed="#D" n="51" break="no"/>xiliatores dominos Canonistas quemadmodum in
+            <lb ed="#D" n="52"/>lege veteri, vt habetur Numerorum cap. 34. erant
+            <lb ed="#D" n="53"/>quidam Leuitae inferioris classis: quorum officium
+            <lb ed="#D" n="54"/>solummodo erat portare vasa &amp; ornamenta
+            inuo<lb ed="#D" n="55" break="no"/>luta tabernaculi: qua sacerdotes superioris ordinis
+            <lb ed="#D" n="56"/>tangebant &amp; disponebant intra tabernaculum: ita
+            <lb ed="#D" n="57"/>se habent Canonistae &amp; Theologi, quod Theologi
+            <lb ed="#D" n="58"/>intrant tabernaculum &amp; facultatem habent
+            disse<lb ed="#D" n="59" break="no"/>rendi de quidditate &amp; effectibus sacramentorum
+            <lb ed="#D" n="60"/>&amp; aliorum instrumentorum fidei &amp; religionis. At
+            <lb ed="#D" n="61"/>vero Iuris canonici periti solum debent curare
+            fi<lb ed="#D" n="62" break="no"/>deliter memoria tenere quae in sacris Canonibus
+            <lb ed="#D" n="63"/>continentur cum literali intelligentia, ad obsequium
+            <lb ed="#D" n="64"/>Theologorum. Interdum ctiam opus habent ex
+            <lb ed="#D" n="65"/>Iure ciudli rationes acquirere ad decidendas causas
+            <lb ed="#D" n="66"/>ecclesiasticas, vt melius munus suum possint per
+            fi<lb ed="#D" n="67" break="no"/>cere. Atque mn hoc ius iuris Canonici periti nostri
+            <lb ed="#D" n="68"/>temporis excellendiam habent.
+          </p>
+          <p xml:id="dbzsth-d1i9n7-d1e550">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> DIVISIO HUIUS TRAC.
+            <lb ed="#D" n="70"/>tatus de Iustitia &amp; iure.
+          </p>
+          <p xml:id="dbzsth-d1i9n7-d1e560">
+            <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="initial"/> VNIVERSAM considerationem de
+            Iusti<lb ed="#D" n="72" break="no"/>tia &amp;iure in quatuor partes diuidit
+            qui<lb ed="#D" n="73" break="no"/>dem D. Thom. In prima parte agitur
+            <lb ed="#D" n="74"/>de Iustitia. In secunda parte de
+            parti<lb ed="#D" n="75" break="no"/>bus illius. In tertia parte, de dono
+            Spi<lb ed="#D" n="76" break="no"/>ritus sancti correspondenti sibi: quod est pietas. In
+            <lb ed="#D" n="77"/>quarta parte, de praeceptis Iustitiae. Duae priores
+            <lb ed="#D" n="78"/>partes magnum negotium nobis in hoc opere
+            fa<lb ed="#D" n="79" break="no"/>cessunt: praesertim ab ista q. 57. vsque ad 78. Aliae
+            <lb ed="#D" n="80"/>vero posteriores breuissime expediuntur aD. Tho.
+            <lb ed="#D" n="81"/>in q. 121. &amp; 122 Iam vero illa pars de iustitia
+            rur<lb ed="#D" n="82" break="no"/>sus diuiditur in quatuor partes. Primo quidem
+            dis<lb ed="#D" n="83" break="no"/>putatur de iure, quod est obiectum iustitiae.
+            Secun<lb ed="#D" n="84" break="no"/>do de ipsa iustitia. Tertio de iniustitia. Quarto de
+            <lb ed="#D" n="85"/>iudicio.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

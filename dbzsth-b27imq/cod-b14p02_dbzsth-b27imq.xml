@@ -1,0 +1,915 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 81</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 81</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="338"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b27imq"><!-- p1q81 -->
+        <head xml:id="dbzsth-b27imq-Hd1e101">Quaestio 81</head>
+        <head xml:id="dbzsth-b27imq-Hd1e103" type="question-title">De sensualitate</head>
+        <p xml:id="dbzsth-b27imq-d1e106">
+          <lb ed="#D" n="22"/>QVAESTIO LXXXI.
+          <lb ed="#D" n="23"/>De sensualitate.
+        </p>
+        <p xml:id="dbzsth-b27imq-d1e113">
+          <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Deinde considerandum est de sensualitate.
+        </p>
+        <div xml:id="dbzsth-b27imq-Dd1e119">
+          <head xml:id="dbzsth-b27imq-Hd1e121">Articulus 1</head>
+          <head xml:id="dbzsth-b27imq-Hd1e123" type="question-title">Utrum sensualitas solum sit appetitiva</head>
+          <p xml:id="dbzsth-b27imq-d1e126">
+            <lb ed="#D" n="25"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="26"/>Ftrum sensualitas solum sit appetitiua.
+          </p>
+          <div xml:id="dbzsth-b27imq-Dd1e133">
+            <head xml:id="dbzsth-b27imq-Hd1e135">Summa textus</head>
+            <p xml:id="dbzsth-b27imq-d1e137">
+              <lb ed="#D" n="27"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b27imq-d1e142">
+              <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio. Sensualitas est nomen appetitus
+              sen<lb ed="#D" n="29" break="no"/>sitiui. Ratio, per motum sensualem intelligi.
+              <lb ed="#D" n="30"/>tur motus appetitus sensitiui, ergo sensualitas
+              <lb ed="#D" n="31"/>est nomen appetitus sensitiui. Probatur
+              conse<lb ed="#D" n="32" break="no"/>quentia, quia sensualitatis nomen a motu sensuali
+              sum<lb ed="#D" n="33" break="no"/>ptum videtur, sicut ab actu sumitur nomen potentiae, vt a
+              <lb ed="#D" n="34"/>visione visus.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b27imq-Dd1e162">
+            <head xml:id="dbzsth-b27imq-Hd1e164">Commentarium</head>
+            <p xml:id="dbzsth-b27imq-d1e166">
+              <lb ed="#D" n="35"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b27imq-d1e171">
+              <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="initial"/> Notandum est in hoc articulo, quod
+              sensuali<lb ed="#D" n="37" break="no"/>tas eadem est secundum rem cum appetitu
+              <lb ed="#D" n="38"/>sensitiuo; differt tamen ab illo secundum rationem.
+              <lb ed="#D" n="39"/>Nam sicut adnotauit D. Tho, in 2. d. 24. q. 2. art. 1.
+              <lb ed="#D" n="40"/>adae &amp; Duran. ea. d. q. 5. appetitus sensitiuus
+              signifi<lb ed="#D" n="41" break="no"/>cat absolute potentiam sensitiuam, cui competit
+              in<lb ed="#D" n="42" break="no"/>clinatio ad bonum sensibile; sensualitas vero
+              im<lb ed="#D" n="43" break="no"/>portat eundem appetitum connotando, quod
+              prae<lb ed="#D" n="44" break="no"/>ueniat perfectum vsum rationis, aut non sequatur
+              <lb ed="#D" n="45"/>rationem. In qua significatione agit de sensualitate
+              <lb ed="#D" n="46"/>D. Tho. 1. 2. q. 7 4. art. 3. &amp; 4. Et propter hanc
+              di<lb ed="#D" n="47" break="no"/>stinctionem rationis, quaedam proprietates solent
+              <lb ed="#D" n="48"/>tribui sensualitati, quae non tribuuntur appetitui
+              <lb ed="#D" n="49"/>sensitiuo absolute considerato, v. gratia. quod
+              sensua<lb ed="#D" n="50" break="no"/>litas, vt sic, non est capax habitus virtutis, &amp; quod
+              <lb ed="#D" n="51"/>sensualitas semper instigat ad malum, &amp; propterea
+              <lb ed="#D" n="52"/>significatur per serpentem, vt dicitur in artic. ad3.
+              <lb ed="#D" n="53"/>&amp; quod sensualitas est perpetuae corruptionis.
+              Pro<lb ed="#D" n="54" break="no"/>pter quam causam D. Thom. 3. par. q. 18. arti-a in
+              <lb ed="#D" n="55"/>corpore, &amp; ad secundum docet optime, quod in
+              <lb ed="#D" n="56"/>Christo quamuis fuerit sensualitas, quantum ad
+              na<lb ed="#D" n="57" break="no"/>turam appetitus sensitiui, non tamen fuit in illo
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="58"/>quantum ad corruptionis connotationem. Vemum
+              <lb ed="#D" n="59"/>est tamen, quod frequenter sensualitas solet
+              vsurpa<lb ed="#D" n="60" break="no"/>ri pro ipso appetitu sensitiuo, non connotando illam
+              <lb ed="#D" n="61"/>corruptionem, &amp; in hoc sensu vsurpat Diu. Thom
+              <lb ed="#D" n="62"/>hoc nomen in hac quaest. ex D. Augu enim de
+              Trin<lb ed="#D" n="63" break="no"/>c. 12. &amp;13.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b27imq-Dd1e240">
+          <head xml:id="dbzsth-b27imq-Hd1e242">Articulus 2</head>
+          <head xml:id="dbzsth-b27imq-Hd1e244" type="question-title">Utrum appetitus sensitivus distinguatur in irascibilem et concupiscibilem, sicut in potentias diversas</head>
+          <p xml:id="dbzsth-b27imq-d1e247">
+            <lb ed="#D" n="64"/>ARTICVLVS SECVNDVS
+            <lb ed="#D" n="65"/>Vtrum appetitus sensitiuus distinguatur in
+            irasci<lb ed="#D" n="66" break="no"/>bilem &amp; concupiscibilem, sicut in
+            poten<lb ed="#D" n="67" break="no"/>tias diuersas.
+          </p>
+          <div xml:id="dbzsth-b27imq-Dd1e258">
+            <head xml:id="dbzsth-b27imq-Hd1e260">Summa textus</head>
+            <p xml:id="dbzsth-b27imq-d1e262">
+              <lb ed="#D" n="68"/>SVMMA TEXTVS
+            </p>
+            <p xml:id="dbzsth-b27imq-d1e267">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="initial"/> Anima conclusio est affirmatiua, s. Appetitus
+              sut<lb ed="#D" n="70" break="no"/>tiuus est vna potentia genere, distinguitur dutim in
+              <lb ed="#D" n="71"/>irascibilem, &amp; concupiscibilem tanquam in speciu
+              <lb ed="#D" n="72"/>Secunda concl. Concupiscibilis est potentid, per qum
+              <lb ed="#D" n="73"/>animal concupiscit conuenientia sibi secundum sensum, &amp;
+              <lb ed="#D" n="74"/>fugit disconuenientia: irascibilis Vero est potentia, perquin
+              <lb ed="#D" n="75"/>animal resistit insurgentibus ad impediendum consequutu.
+              <lb ed="#D" n="76"/>nem boni sensibilis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b27imq-Dd1e289">
+            <head xml:id="dbzsth-b27imq-Hd1e291">Commentarium</head>
+            <p xml:id="dbzsth-b27imq-d1e293">
+              <lb ed="#D" n="77"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b27imq-Dd1e298">
+              <head xml:id="dbzsth-b27imq-Hd1e300">Dubium 1</head>
+              <head xml:id="dbzsth-b27imq-Hd1e302" type="question-title">An irascibilis et concupiscibilis sint diversae potentiae realiter inter se distinctae</head>
+              <p xml:id="dbzsth-b27imq-d1e305">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur primo circa primam conclusionem
+                <lb ed="#D" n="79"/>An irascibilis, &amp; concupiscibilis sint diuersa
+                <lb ed="#D" n="80"/>potentiae realiter inter se distinctae.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e315">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Videtur quod non, primo. Voluntas non
+                distin<lb ed="#D" n="82" break="no"/>guitur in irascibilem, &amp; concupiscibilem,
+                ergone<lb ed="#D" n="83" break="no"/>que appetitus inferior. Antecedens probabitur
+                <lb ed="#D" n="84"/>quaest. seq art. 5. &amp; consequentia probatur, quiasi
+                <lb ed="#D" n="85"/>bonum sensibile arduum requirit aliam potentiam,
+                <lb ed="#D" n="86"/>sequitur quod bonum apprehensum per
+                intelle<lb ed="#D" n="87" break="no"/>ctum arduum requirat aliam potentiam.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e334">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Obiectum irascibilis, &amp;
+                <lb ed="#D" n="89"/>concupiscibilis est bonum sensibile, ergo
+                habenti<lb ed="#D" n="90" break="no"/>dem obiectum formale, &amp; ex consequenti non
+                di<lb ed="#D" n="91" break="no"/>stinguuntur realiter. Consequentia patet ex dictis
+                <lb ed="#D" n="92"/>supra q. 77. ar. 2. quod identitas, vel distindtio
+                po<lb ed="#D" n="93" break="no"/>tentiarum attenditur penes obiecta formalia. Quod
+                <lb ed="#D" n="94"/>si quis respondeat, quod obiectum concupiscibilis
+                <lb ed="#D" n="95"/>est bonum delectabile secundum sensum;
+                obie<lb ed="#D" n="96" break="no"/>ctum vero irascibilis est bonum sensibile arduum.
+                <lb ed="#D" n="97"/>Contra. Bonum, &amp; bonum arduum non sufficiunt
+                <lb ed="#D" n="98"/>variare potentias, alias enim in voluntate variarent
+                <lb ed="#D" n="99"/>illas, ergo ex hac parte non distinguuntur.
+                Confir<lb ed="#D" n="100" break="no"/>matur. Bonum arduum supra bonum non addit
+                a<lb ed="#D" n="101" break="no"/>liquam rationem boni, sed potius mali est enim
+                ma<lb ed="#D" n="102" break="no"/>Ium, quod bonum, &amp; conueniens sit impeditum,
+                er<lb ed="#D" n="103" break="no"/>go bonum arduum non requirit aliam potentiam,
+                <lb ed="#D" n="104"/>quam bonum.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e375">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. In naturalibus rebus per
+                can<lb ed="#D" n="106" break="no"/>dem virtutem mouentur corpora ad suum locum,
+                <lb ed="#D" n="107"/>&amp; remouent prohibens, vt lapis suo pondere fertur
+                <lb ed="#D" n="108"/>deorsum, &amp; frangit trabem impedientem, &amp; ignis
+                <lb ed="#D" n="109"/>cadem virtute scilicet calore prosequitur suum bonum,
+                <lb ed="#D" n="110"/>&amp; refugit malum contrarium, &amp; resistit illi, atque
+                <lb ed="#D" n="111"/>superat ipsum. Nam eodem calore aquam calefacit,
+                <lb ed="#D" n="112"/>&amp; resistit frigiditati, atque cam expellit, ergo etiam
+                <lb ed="#D" n="113"/>animalia eodem appetitu mouentur in bonum, &amp;
+                <lb ed="#D" n="114"/>remouent inconuenientia. Confirmatur. Nam D.
+                <lb ed="#D" n="115"/>Tho. in articulo, ex proportione virtutis, quae fe
+                <lb ed="#D" n="116"/>petitur in rebus naturalibus ad consequenda
+                con<lb ed="#D" n="117" break="no"/>uenientia, &amp; refugienda nociua, &amp; resistendum
+                <lb ed="#D" n="118"/>corrumpentibus, &amp; contrarijs, colligit etiam in
+                a<lb ed="#D" n="119" break="no"/>nimalibus huiusmodi virtutem reperiri deberci
+                <lb ed="#D" n="120"/>sed, vr dudum probatum est, in naturalibus ad haec
+                <pb ed="#D" n="339"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>omnia vnica virtus, &amp; potentia sufficit, ergo &amp; in,
+                <lb ed="#D" n="2"/>animalibus, ac per consequens concupiscibilis
+                <lb ed="#D" n="3"/>&amp; irascibilis non erunt duae potentiae specie
+                di<lb ed="#D" n="4" break="no"/>stinctae.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e426">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto, &amp; probatur quod irascibilis
+                <lb ed="#D" n="6"/>non distinguatur a concupiscibili per hoc, quod
+                <lb ed="#D" n="7"/>obiectum irascibilis sit bonum arduum. Quoniam
+                <lb ed="#D" n="8"/>nomine ardui vel intelligimus bonum absens quod
+                <lb ed="#D" n="9"/>excedit omnia alia bona, vel bonum, quod superat
+                <lb ed="#D" n="10"/>vires nostras: sed nullum istorum potest dici, ergo.
+                <lb ed="#D" n="11"/>Probatur minor, &amp; quod non bonum absens, patet.
+                <lb ed="#D" n="12"/>Nam bonum arduum, quod pertinet ad speciem,
+                <lb ed="#D" n="13"/>manebit in patria, &amp; tenebimus illud, siue
+                compre<lb ed="#D" n="14" break="no"/>hendemus, quod tamen non erit absens. Praeterea,
+                <lb ed="#D" n="15"/>quod non sit bonum excedens omnia alia bona.
+                <lb ed="#D" n="16"/>Quoniam multa naturalia assequimur per
+                irascibi<lb ed="#D" n="17" break="no"/>lem, quae tamen non excedunt omnia bona.
+                Deni<lb ed="#D" n="18" break="no"/>que, quod non sit bonum superans vires nostras,
+                <lb ed="#D" n="19"/>quoniam per irascibilem sumimus vindictam de
+                <lb ed="#D" n="20"/>his, quae sunt nobis nociua: hoc autem non superat
+                <lb ed="#D" n="21"/>vires nostras, ergo. Confirmatur. Actus
+                adaequa<lb ed="#D" n="22" break="no"/>tus irascibilis est irasci, sicut actus adaequatus
+                intel<lb ed="#D" n="23" break="no"/>lectus est intelligere, ergo obiectum eius non est
+                <lb ed="#D" n="24"/>bonum arduum. Probatur consequentia, quoniam
+                <lb ed="#D" n="25"/>irasci non est aliquid arduum. Nam sicut docet D.
+                <lb ed="#D" n="26"/>Aug. lib. 2, confess. c. 6. &amp; 14. de ciuit. cap. 15, imo
+                <lb ed="#D" n="27"/>&amp; colligitur ex Aristotele 2. Ethic. c. 2. &amp; sequentibus,
+                <lb ed="#D" n="28"/>irasci nihil aliud est, quam appetere vindictam, siue
+                <lb ed="#D" n="29"/>punitionem, hoc autem nihil habet arduitatis,
+                <lb ed="#D" n="30"/>ergo.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e486">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="initial"/> Scotus inz. d. 26, quaest vnica negat, quod
+                bo<lb ed="#D" n="32" break="no"/>num arduum possit esse obiectum irascibilis,
+                <lb ed="#D" n="33"/>quem sequutus est Gabr. ea. di. &amp; q. articu. 3. dub.
+                <lb ed="#D" n="34"/>1. vbi etiam opinatur, quod irascibilis, &amp;
+                concupis<lb ed="#D" n="35" break="no"/>cibilis non sunt duae potentiae realiter inter se
+                di<lb ed="#D" n="36" break="no"/>stinctae, sed sola ratione per ordinem ad diuersos
+                a<lb ed="#D" n="37" break="no"/>ctus, sicut D. Th. dixit quaest. 79. art. 11. quod
+                intel<lb ed="#D" n="38" break="no"/>lectus practicus, &amp; speculatiuus sola ratione
+                diffe<lb ed="#D" n="39" break="no"/>runt per ordinem ad diuersos actus, &amp; hanc
+                senten<lb ed="#D" n="40" break="no"/>tiam eligit inter alias Nauarro in Manuali praeludio
+                <lb ed="#D" n="41"/>3. nu. 8.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e513">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e519">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Irascibilis, &amp; concupiscibilis sunt potentiae
+                rea<lb ed="#D" n="44" break="no"/>liter distinctae. Haec conclusio est fere communis
+                <lb ed="#D" n="45"/>inter omnes Theologos, &amp; Philosophos, est enim
+                do<lb ed="#D" n="46" break="no"/>ctrina expressa Philosophi, quoniam in 5. de ani. c.
+                <lb ed="#D" n="47"/>9. rex 42. dicit, quod in parte appetitiua irrationali
+                <lb ed="#D" n="48"/>est concupiscentia, &amp; ira, &amp; in 1. lib, magn. moral.
+                <lb ed="#D" n="49"/>cap. 13. docet appetitum esse triplicem scilicet
+                concupis<lb ed="#D" n="50" break="no"/>cibilem, irascibilem, &amp; rationalem. Et D. Tho. in
+                <lb ed="#D" n="51"/>art. adducit Damasce. in lib. 2. de fide orthodo. cap.
+                <lb ed="#D" n="52"/>112. &amp; Gregor. Nissenum in libro 4. Philosophiae
+                <lb ed="#D" n="53"/>cap. 8. &amp; 9. In quibus locis hi sancti Patres
+                expres<lb ed="#D" n="54" break="no"/>se diuidunt appetitum in irascibilem, &amp;
+                concupis<lb ed="#D" n="55" break="no"/>cibilem. Tenet etiam hanc conclusionem
+                Henri<lb ed="#D" n="56" break="no"/>cus quodlibus8. quaest 15. &amp; D. Bonauen. in 3. dist. 33.
+                <lb ed="#D" n="57"/>art. 1. quaest. 3. &amp; Albertus Magnus in 3. de Anima
+                <lb ed="#D" n="58"/>tractatu. A. capite 2. &amp; in summa de homine tracta.
+                <lb ed="#D" n="59"/>de irascibili quaest. 2. Eandem tenet D. Thom.
+                vbi<lb ed="#D" n="60" break="no"/>cunque de hac re loquitur, praecipue videndus est
+                <lb ed="#D" n="61"/>quaest. 25. de veritate articu. 2. Et probatur primo
+                <lb ed="#D" n="62"/>ratione sumpta ex isto loco. Quia recipere, &amp; agere
+                <lb ed="#D" n="63"/>ad diuersas potentias, &amp; principia referuntur, vt
+                i<lb ed="#D" n="64" break="no"/>gnis per leuitatem fertur sursum, &amp; per calorem
+                <lb ed="#D" n="65"/>contraria corrumpit: sed concupiscibilis est
+                ordina<lb ed="#D" n="66" break="no"/>ta ad recipiendum (appetit enim vt ei suum
+                obie<lb ed="#D" n="67" break="no"/>ctum coniungatur) irascibilis vero est ordinata ad
+                <lb ed="#D" n="68"/>agendum, quia per actionem aliquam superat id,
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>quod est contrariuin ponens se in quadam
+                altitudi<lb ed="#D" n="70" break="no"/>ne victoriae super ipsum, ergo.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e585">
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra hanc rationem D. Tho. est
+                argu<lb ed="#D" n="72" break="no"/>mentum. Haec est differentia inter potentias
+                appe<lb ed="#D" n="73" break="no"/>titiuas, &amp; cognoscitiuas, quod illae feruntur extra
+                <lb ed="#D" n="74"/>se, neque sunt receptiuae obiectorum: cognoscitiuae
+                <lb ed="#D" n="75"/>vero cognoscunt, apprehendentes in se, male ergo
+                <lb ed="#D" n="76"/>sumitur ad probandam distinctionem, irascibilis a
+                <lb ed="#D" n="77"/>concupiscibili, quod concupiscibilis est receptiua,
+                <lb ed="#D" n="78"/>irascibilis autem actiua. Ad hoc respondetur quod
+                <lb ed="#D" n="79"/>S. Thom, non intelligit ipsam potentiam
+                concu<lb ed="#D" n="80" break="no"/>piscibilem esse receptiuam in se, sed quod appetit
+                <lb ed="#D" n="81"/>aliquid, vt recipiatur in ipso animalis sensu, yt
+                ap<lb ed="#D" n="82" break="no"/>petimus vinum ad gustandum; irascibilis autem
+                <lb ed="#D" n="83"/>contendit, vt obiectum vincatur per aliquam
+                ope<lb ed="#D" n="84" break="no"/>rationem ipsius animalis, vt quod percutiatur, &amp;
+                <lb ed="#D" n="85"/>occidatur inimicus, &amp; sic intellecta haec ratio,
+                quam<lb ed="#D" n="86" break="no"/>uis non sit demonstratio, est tamen congruens.
+                Se<lb ed="#D" n="87" break="no"/>cundo solet probari conclusio ab aliquibus hac
+                ra<lb ed="#D" n="88" break="no"/>tione. Passiones irascibilis &amp; concupiscibilis mutuo
+                <lb ed="#D" n="89"/>sibi pugnant, &amp; se impediunt, ergo signum est,
+                <lb ed="#D" n="90"/>quod non sunt in eadem potentia, Antecedens
+                do<lb ed="#D" n="91" break="no"/>cet D. Thom. hic, vbi asserit, quod ira minuit
+                con<lb ed="#D" n="92" break="no"/>cupiscentiam, &amp; concupiscentia minuit iram. Hoc
+                <lb ed="#D" n="93"/>tamen argumentum tanquam probabile habendum
+                <lb ed="#D" n="94"/>est, non vero vt conueniens, quoniam, vt docet
+                Phi<lb ed="#D" n="95" break="no"/>losophus in 10. Ethic. cap. 5. &amp; D. Tho. in 1 2. quaest.
+                <lb ed="#D" n="96"/>31. arti. 8. etiam inter delectationes, quae sunt in
+                <lb ed="#D" n="97"/>concupiscibili, est pugna &amp; contrarietas, &amp;
+                aliquan<lb ed="#D" n="98" break="no"/>do vna delectatio impedit, vel minuit aliam, &amp;
+                ta<lb ed="#D" n="99" break="no"/>men omnes sunt in cadem potentia. Quare
+                proba<lb ed="#D" n="100" break="no"/>tur tertio nostra conclusio ratione euidenti. Nam
+                ira<lb ed="#D" n="101" break="no"/>scibilis &amp; concupiscibilis respiciunt diuersa obiecta
+                <lb ed="#D" n="102"/>formalia, ergo sunt diuersae potentiae. Antecedens
+                <lb ed="#D" n="103"/>probatur, quia obiectum concupiscibilis est bonum
+                <lb ed="#D" n="104"/>delectabile secundum sensum, obiectum vero
+                iras<lb ed="#D" n="105" break="no"/>cibilis est bonum arduum conueniens animali
+                se<lb ed="#D" n="106" break="no"/>cundum alias commoditates, licet non sit
+                delecta<lb ed="#D" n="107" break="no"/>bile secundum sensum. Appetit enim irascibilis ea,
+                <lb ed="#D" n="108"/>quae conducunt ad conseruationem, &amp;
+                defensio<lb ed="#D" n="109" break="no"/>nem animalis, licet non sint delectabilia.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e674">
+                Praeterea
+                <lb ed="#D" n="110"/>irascibilis respicit ea, quae impediunt bonum
+                sensi<lb ed="#D" n="111" break="no"/>bile, non quidem fugiendo ea, ad hoc enim sufficit
+                <lb ed="#D" n="112"/>concupiscibilis, vt dicitur ad primum, sed potius
+                re<lb ed="#D" n="113" break="no"/>sistendo illis, &amp; contranitendo, vnde respicit illa
+                im<lb ed="#D" n="114" break="no"/>pedimenta tanquam mala, quae sunt impugnanda
+                <lb ed="#D" n="115"/>&amp; vincenda, &amp; hac ratione respicit illa tanquam
+                ar<lb ed="#D" n="116" break="no"/>dua, &amp; difficilia. Et quoniam impugnare, &amp;
+                vince<lb ed="#D" n="117" break="no"/>re huiusmodi impedimenta habet rationem boni,
+                <lb ed="#D" n="118"/>idcirco absolute dicimus, quod irascibilis habet
+                <lb ed="#D" n="119"/>pro obiecto bonum arduum, &amp; per hoc
+                distingui<lb ed="#D" n="120" break="no"/>tur a concupiscibili.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e700">
+                Praeterea. Est aliud discrimen,
+                <lb ed="#D" n="121"/>quod D. Thom. docet, &amp; Caiet. explicat hic ad
+                <lb ed="#D" n="122"/>secundum, quod concupiscibilis ex sua natura
+                ha<lb ed="#D" n="123" break="no"/>bet ferri in bonum sensatum per sensus exteriores;
+                <lb ed="#D" n="124"/>at vero irascibilis non fertur in hoc bonum
+                sensa<lb ed="#D" n="125" break="no"/>tum, sed potius in bonum non sensatum per sensus
+                <lb ed="#D" n="126"/>exteriores, sed apprehensum per aestimatiuam, in
+                <lb ed="#D" n="127"/>qua sunt species non sensatae.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e718">
+                <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="indent"/> Quod si quis roget, quodnam sit proprium
+                sub<lb ed="#D" n="129" break="no"/>iectum, siue organum irascibilis, &amp; concupiscibilis?
+                <lb ed="#D" n="130"/>Quidam enim existimant esse cerebrum, alijvero
+                <lb ed="#D" n="131"/>opinantur esse ipsum cor.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e730">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondetur, &amp; sit secunda conclusio.
+                <lb ed="#D" n="133"/>In animalibus imperfectis, in quibus est tantum
+                <lb ed="#D" n="134"/>sensus tactus, qui diffunditur per totum corpus,
+                e<lb ed="#D" n="135" break="no"/>tiam appetitus diffusus est per totum corpus: in
+                a<lb ed="#D" n="136" break="no"/>nimalibus autem perfectis, probabilior sententia
+                <lb ed="#D" n="137"/>est appetitum sensitiuum subie ctari in corde. Prima
+                <lb ed="#D" n="138"/>pars huius conclusionis est communis sententia
+                <pb ed="#D" n="340"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>omnium; secundam autem insinuat D. Thom.
+                su<lb ed="#D" n="2" break="no"/>pra quaeste 20. arti. 1 ad primum, &amp; in 1. 2. quaest.
+                <lb ed="#D" n="3"/>22. art. 2. ad tertium, licet non aperte eam doceat.
+                <lb ed="#D" n="4"/>Caeterum in quaest. 26. de verit. artic. 3. eam aperte
+                <lb ed="#D" n="5"/>docet, &amp; est communior sententia. Et probatur hac
+                <lb ed="#D" n="6"/>ratione. Experientia constat, quod insurgentibus
+                <lb ed="#D" n="7"/>passionibus appetitus sensitiui, statim concitatur
+                <lb ed="#D" n="8"/>cor &amp; alteratur; ergo signum est quod ibi residet
+                <lb ed="#D" n="9"/>appetitus. Antecedens patet in passionibus irae &amp;
+                <lb ed="#D" n="10"/>delectationis. Vbi obseruandum est, quod sicut
+                di<lb ed="#D" n="11" break="no"/>ximus q. 7 a ar. a. in cerebro sunt diuersa organa
+                se<lb ed="#D" n="12" break="no"/>cundum diuersas dispositiones, apta ad diuersos
+                <lb ed="#D" n="13"/>sensus interiores, ita et iam modo dicendum est, quod
+                <lb ed="#D" n="14"/>in corde sunt duo organa per varias dispositiones
+                <lb ed="#D" n="15"/>proportionata ad has duas potentias, irascibilem,
+                <lb ed="#D" n="16"/>&amp; concupiscibilem.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e788">
+                <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra hanc doctrinam est argumentum.
+                <lb ed="#D" n="18"/>Nam dolor subiectatur in appetitu sensitiuo,
+                secun<lb ed="#D" n="19" break="no"/>dum D. Tho. in 1. 2. q. 35. art. 1. &amp; 2. sed sicut
+                do<lb ed="#D" n="20" break="no"/>cet D. Tho. q. 26. de veri. art. a. ad quartum.
+                Do<lb ed="#D" n="21" break="no"/>lor immediate recipitur in corpore, vbi est sensus
+                <lb ed="#D" n="22"/>tactus, ergo &amp; ipse appetitus immediate subiectatur
+                <lb ed="#D" n="23"/>m 'ipso corpore. Ad hoc argumentum
+                responde<lb ed="#D" n="24" break="no"/>tur primo, quod Diu. Thom. irilla q. 26. de verit.
+                <lb ed="#D" n="25"/>non est sequutus veram sententiam; quam tamen
+                <lb ed="#D" n="26"/>postea sequutus est in i. 2 quaest. citata.
+                Responde<lb ed="#D" n="27" break="no"/>tur secundo, quod dolor subiectiue quidem est in
+                <lb ed="#D" n="28"/>appetitu sensitiuo &amp; in corde, at vero in corpore
+                di<lb ed="#D" n="29" break="no"/>citur esse non subiectiue, sed causaliter tantum,
+                pro<lb ed="#D" n="30" break="no"/>pterea quod in corpore est laesio, ex qua causatur
+                <lb ed="#D" n="31"/>dolor cordis in appetitu. Quae solutio est expressa a
+                <lb ed="#D" n="32"/>D. Tho. in illa q. citata 35. art. 1. ad primum.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e826">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Ex his colligendum est, quod cum appetitiuum,
+                <lb ed="#D" n="34"/>&amp; secundum locum motiuum non distinguantur
+                <lb ed="#D" n="35"/>realiter, sed tantum ratione, vt probatum est q. 78.
+                <lb ed="#D" n="36"/>art. I. consequenter dicendum est, quod
+                orga<lb ed="#D" n="37" break="no"/>num potentiae motiuae in animalibus non est
+                cere<lb ed="#D" n="38" break="no"/>brum, vt existimabat Galenus, &amp; eius sectatores,
+                <lb ed="#D" n="39"/>quibos videtur fauere Gregorius Nissenus lib. 4.
+                <lb ed="#D" n="40"/>de viribus animae cap. 16. &amp; infra, sed eius organum
+                <lb ed="#D" n="41"/>est ipsum cor, quod dicimus esse organum
+                appeti<lb ed="#D" n="42" break="no"/>tus sensitiui, &amp; ita tenent vniuersi sectatores
+                Ari<lb ed="#D" n="43" break="no"/>stote. &amp; videntur sibi colligere hanc sententiam ex
+                <lb ed="#D" n="44"/>Arist. 3e de Anima c. 10. text. 55. &amp; lib 2. de
+                parti<lb ed="#D" n="45" break="no"/>bus animalium capit. 7. Quam sententiam etiam
+                se<lb ed="#D" n="46" break="no"/>quutus est Auicenna in 6. naturali. par. 5. c. 8. &amp; D.
+                <lb ed="#D" n="47"/>Tho. eam docet supra q. 20. art. 1. ad primum.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e863">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="49"/>sicut quaest. 77. &amp; 78. dictum est de
+                cognos<lb ed="#D" n="50" break="no"/>citiuis potentijs, quod stat optime multiplicari
+                po<lb ed="#D" n="51" break="no"/>tentias, quae in organo corporeo recipiuntur, non
+                <lb ed="#D" n="52"/>multiplicata potentia intellectiua, quae immediate
+                <lb ed="#D" n="53"/>recipitur in anima: eo quod potentia intellectiua
+                <lb ed="#D" n="54"/>respicit obiectum commune, &amp; vniuersale, quod
+                <lb ed="#D" n="55"/>sub se continet plures rationes particulares:
+                poten<lb ed="#D" n="56" break="no"/>tiae vero, quae subiectantur in organo corporeo,
+                <lb ed="#D" n="57"/>respiciunt obiecta magis particularia, &amp;
+                determi<lb ed="#D" n="58" break="no"/>nata. Similiter philosophandum est hic de potentijs
+                <lb ed="#D" n="59"/>appetitiuis, quod stat optime eas multiplicari, quae
+                <lb ed="#D" n="60"/>subiectantur in organo corporeo, non
+                multiplica<lb ed="#D" n="61" break="no"/>ta voluntate, quae immediate recipitur in anima, eo
+                <lb ed="#D" n="62"/>quod voluntas, quae immediate sequitur
+                appre<lb ed="#D" n="63" break="no"/>hensionem intellectus; respicit bonum sub ratione
+                <lb ed="#D" n="64"/>communi, &amp; vniuersali, quae continet sub se
+                par<lb ed="#D" n="65" break="no"/>ticulares rationes boni, quas respiciunt potentiae
+                <lb ed="#D" n="66"/>interiores sub rationibus magis determinatis. Quod
+                <lb ed="#D" n="67"/>docet etiam D. Thom. supra quaest. 59. articulo 4.
+                <lb ed="#D" n="68"/>&amp; infra quaestione 82. articul. J. &amp; in 3. de Anima
+                <lb ed="#D" n="69"/>lect. 14.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e914">
+                <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum, &amp; replicam eius, patet quid sit
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>dicendum ex dictis praecipue in tertia probatione
+                <lb ed="#D" n="72"/>primae conclusionis. Ad confirmatione m
+                responde<lb ed="#D" n="73" break="no"/>tur, quod bonum sensibile, vt est obiectum
+                concu<lb ed="#D" n="74" break="no"/>piscibilis, est bonum delectabile secundum
+                sen<lb ed="#D" n="75" break="no"/>sum, &amp; huius contrarium fugit concupiscibilis,
+                si<lb ed="#D" n="76" break="no"/>cut eadem virtute ascendit ignis sursum, &amp;
+                disce<lb ed="#D" n="77" break="no"/>dit ab inferiori loco. Bonum autem, quod ponitur
+                <lb ed="#D" n="78"/>obiectum irascibilis, non est bonum delectabile
+                se<lb ed="#D" n="79" break="no"/>cundum sensum, sed habet rationem boni vtilis,
+                <lb ed="#D" n="80"/>quia ordinatur ad bonum concupiscibilis futurum,
+                <lb ed="#D" n="81"/>Cum ergo dicimus, quod bonum arduum est
+                obie<lb ed="#D" n="82" break="no"/>ctum irascibilis, non est quia irascibilis appetat
+                dif<lb ed="#D" n="83" break="no"/>ficultate, &amp; sed quia mouetur ad propellendam
+                dif<lb ed="#D" n="84" break="no"/>ficultatem, impedimentum, &amp; sub hae ratione
+                bo<lb ed="#D" n="85" break="no"/>num arduum addit aliquam rationem bonitatis
+                <lb ed="#D" n="86"/>quae concupiscibili non competit, feilicet,
+                propul<lb ed="#D" n="87" break="no"/>sare incommoda. Respicit itaque irascibilis malum
+                <lb ed="#D" n="88"/>&amp; difficile, &amp; arduum vt propulsabile, &amp; sic bonum
+                <lb ed="#D" n="89"/>est. Ipsa autem concupiscibilis respicit bonum
+                sen<lb ed="#D" n="90" break="no"/>sibile vr acceptabile, malum atstem vt
+                fugien<lb ed="#D" n="91" break="no"/>dum: No para acometer y vencer, fieut respicit
+                <lb ed="#D" n="92"/>irascibilis.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e970">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Ex quibus patet quid sit dicendum ad tertium.
+                <lb ed="#D" n="94"/>Nam irascibilis non ponitur ad fugiendum malum,
+                <lb ed="#D" n="95"/>quod opponitur bono delectabili; ad hoc enim
+                suf<lb ed="#D" n="96" break="no"/>ficit concupiscibilis; sed ponitur ad resistendum
+                <lb ed="#D" n="97"/>impedimentis insurgentibus circa illud bonum, &amp;
+                <lb ed="#D" n="98"/>ad vincendum ea, ad quod bonum non sufficit
+                ap<lb ed="#D" n="99" break="no"/>pecitds concupiscibilis, sicut Theologi docent,
+                <lb ed="#D" n="100"/>quod charitas, quae amat bonum diuinum,
+                suffe<lb ed="#D" n="101" break="no"/>cit ad fugam, &amp; odium peccati. At vero ad
+                dete<lb ed="#D" n="102" break="no"/>stationem peccati, &amp; eius impugnationem, &amp; ad
+                <lb ed="#D" n="103"/>sumendam vindictam de illo per ordinem ad
+                satis<lb ed="#D" n="104" break="no"/>factionem, quae debetur diuinae iustitiae, non
+                suffi<lb ed="#D" n="105" break="no"/>cit charitas; sed requiritur alia distincta virtus, quae
+                <lb ed="#D" n="106"/>dicitur poenitentia, &amp; quodammodo pertinet ad
+                <lb ed="#D" n="107"/>iustitiam vindicatiuam. Ita docet D. Thom. in5
+                <lb ed="#D" n="108"/>par. quaest. 85. art. 2. ad primum. Eodem ergo
+                mo<lb ed="#D" n="109" break="no"/>do philosophandum est hic de fuga, &amp; detestatione
+                <lb ed="#D" n="110"/>mali sensibilis; quod alio modo refertur ad
+                irasci<lb ed="#D" n="111" break="no"/>bilem, &amp; alio modo ad concupiscibilem tanquam
+                <lb ed="#D" n="112"/>ad diuersas potentias.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1017">
+                Ad confirmationem
+                respon<lb ed="#D" n="113" break="no"/>detur, quod res naturales inanimatae non habent
+                <lb ed="#D" n="114"/>omnem modum perfectionis, quem habent
+                viuen<lb ed="#D" n="115" break="no"/>tes, sed ea perfectio, quae reperitur in non
+                viuenti<lb ed="#D" n="116" break="no"/>bus, debet reperiri etiam in viuentibus. Vnde
+                be<lb ed="#D" n="117" break="no"/>ne arguit S. Tho. ex co quod in quibusdam non
+                <lb ed="#D" n="118"/>viuentibus reperitur, vt quandam virtutem habeant
+                <lb ed="#D" n="119"/>ad corrumpendum contraria, &amp; alteram ad suos
+                <lb ed="#D" n="120"/>fines, vt hoc melius reperiatur in animalibus. Iten
+                <lb ed="#D" n="121"/>in plantis alia est virtus conuersiua, alia
+                ex<lb ed="#D" n="122" break="no"/>pulfina.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1041">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum patet ex dictis etiam. Nam bonum
+                <lb ed="#D" n="124"/>arduum non importat aliquod genus boni ex
+                infi<lb ed="#D" n="125" break="no"/>nuatis in argumento, sed importat bonum
+                quod<lb ed="#D" n="126" break="no"/>dam difficile, quoniam superare illa, quae impediunt
+                <lb ed="#D" n="127"/>consequutionem boni concupiscibilis, sine dubio
+                <lb ed="#D" n="128"/>habet rationem boni ardui: &amp; hoc bonum respicit
+                <lb ed="#D" n="129"/>irascibilis tanquam proprium obiectum, vt ian
+                <lb ed="#D" n="130"/>saepe dictum est.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1062">
+                Ad confirmationem negatur
+                an<lb ed="#D" n="131" break="no"/>tecedens. Quoniam etiam secundum Scotum in
+                <lb ed="#D" n="132"/>3. dist. 34. quaestione vnica, fortitudo, &amp; audacia
+                <lb ed="#D" n="133"/>pertinent ad irascibilem, imo vero illud docet
+                ex<lb ed="#D" n="134" break="no"/>presse Philosophus in 3. Ethic. cap. 10. quare
+                ar<lb ed="#D" n="135" break="no"/>gumentum, nullum est, Vnde Gabr. in illo artic. i
+                <lb ed="#D" n="136"/>dub. 1. licet teneat sententiam Scoti, non tamen vult
+                <lb ed="#D" n="137"/>concedere, quod irasci sit actus adaequatus
+                irascibi<lb ed="#D" n="138" break="no"/>lis, sed quod sit actus principalis illius
+              </p>
+            </div>
+            <div xml:id="dbzsth-b27imq-Dd1e1083">
+              <head xml:id="dbzsth-b27imq-Hd1e1085">Dubium 2</head>
+              <head xml:id="dbzsth-b27imq-Hd1e1087" type="question-title">Utra potentiarum, irascibilis an concupiscibilis, sit altera praestantior</head>
+              <p xml:id="dbzsth-b27imq-d1e1090">
+                <lb ed="#D" n="139"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo supposito quod
+                irascibi<lb ed="#D" n="140" break="no"/>lis, &amp; concupiscibilis distinguuntur tanquau
+                <pb ed="#D" n="341"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>duae potentiae realiter distinctae, quae illarum sit
+                al<lb ed="#D" n="2" break="no"/>tera praestantior?
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1107">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Et videtur quod concupiscibilis sit praestantior
+                <lb ed="#D" n="4"/>irascibili. Primo. Operatio concupiscibilis est
+                prae<lb ed="#D" n="5" break="no"/>stantior operatione irascibilis, ergo. Probatur
+                <lb ed="#D" n="6"/>consequentia ex dictis quaest 77. quod potentiae
+                <lb ed="#D" n="7"/>constituuntur, &amp; distinguuntur per ordinem ad
+                o<lb ed="#D" n="8" break="no"/>perationes &amp; obiecta. Antecedens vero probatur,
+                <lb ed="#D" n="9"/>quoniam operatio irascibilis est propter
+                operatio<lb ed="#D" n="10" break="no"/>nem concupiscibilis tanquam propter finem;
+                cer<lb ed="#D" n="11" break="no"/>tum est autem quod finis est praestantior his, quae
+                <lb ed="#D" n="12"/>sunt ad finem. Vnde D. Tho. refert hic ex
+                Philoso<lb ed="#D" n="13" break="no"/>pho. 8. de animalibus c. 1 quod animalia
+                irascun<lb ed="#D" n="14" break="no"/>tur &amp; pugnant propter concupiscibilia.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1137">
+                <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Secundo D. Thom. docet hic, &amp; 1. 2. q. 2r. ar.
+                <lb ed="#D" n="16"/>1. quod operationes irascibilis &amp; similiter
+                passio<lb ed="#D" n="17" break="no"/>nes incipiunt a passionibus concupiscibilis &amp; ad
+                ip<lb ed="#D" n="18" break="no"/>sas terminantur, ergo concupiscibilis se habet vt
+                fi<lb ed="#D" n="19" break="no"/>nis ad irascibilem, &amp; ex consequenti est praestantior.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1152">
+                <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Tertio, Concupiscibilis per se &amp; immediate
+                <lb ed="#D" n="21"/>respicit ea, quae sunt conseruatiua animalis
+                secun<lb ed="#D" n="22" break="no"/>dum indiuiduum, &amp; secundum speciem; bonum
+                <lb ed="#D" n="23"/>vero, quod respicit irascibilis, non est per se &amp;
+                im<lb ed="#D" n="24" break="no"/>mediate conseruatiuum animalis, sed potius se
+                ha<lb ed="#D" n="25" break="no"/>bet quasi remouens prohibentia conseruationem
+                <lb ed="#D" n="26"/>illam, ergo concupiscibilis praestat irascibili.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1171">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Sed ex alia parte non desunt etiam argumenta
+                <lb ed="#D" n="28"/>non contemnenda ad probandum, quod
+                irascibi<lb ed="#D" n="29" break="no"/>lis sit excellentior potentia, quam concupiscibilis,
+                <lb ed="#D" n="30"/>Primo. Irascibilis magis participat rationem quam
+                <lb ed="#D" n="31"/>concupiscibilis, ergo est praestantior. Antecedens
+                <lb ed="#D" n="32"/>docet expresse Philosophus in 2. Ethic. capit, 6. &amp;
+                <lb ed="#D" n="33"/>explicat illum D. Thom. in. 1. 2. quaest. 46. art. 4.
+                <lb ed="#D" n="34"/>Consequentia vero probatur. Quoniam inter
+                po<lb ed="#D" n="35" break="no"/>tentias sensitiuas illa est praestantior, quae magis
+                par<lb ed="#D" n="36" break="no"/>ticipat rationem &amp; illi coniungitur.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1196">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Philosophus docet 7. Ethico. capite
+                <lb ed="#D" n="38"/>6. quod ira est magis naturalis homini, quam
+                con<lb ed="#D" n="39" break="no"/>cupiscentia. Et D. Tho. 1. 2. quaest. 46. art. f.
+                expo<lb ed="#D" n="40" break="no"/>nit, quod si consideretur homo ex parte speciei, &amp;
+                <lb ed="#D" n="41"/>secundum quod naturalis est; sic magis naturalis
+                <lb ed="#D" n="42"/>est ira quam concupiscentia, sed praestantius est
+                il<lb ed="#D" n="43" break="no"/>lud, quod conuenit homini secundum rationem
+                <lb ed="#D" n="44"/>speciei, quam quod conuenit eidem secundum
+                ra<lb ed="#D" n="45" break="no"/>tionem generis, ergo.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1219">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Fortitudo, quae est virtus irascibilis, est
+                <lb ed="#D" n="47"/>perfectior, quam temperantia, quae est virtus
+                con<lb ed="#D" n="48" break="no"/>cupiscibilis, ergo irascibilis est praestantior.
+                Con<lb ed="#D" n="49" break="no"/>sequentia probatur. Quoniam nobiliori virtuti
+                cae<lb ed="#D" n="50" break="no"/>teris paribus debetur nobilius subiectum.
+                Antece<lb ed="#D" n="51" break="no"/>dens vero docet expresse D. Tho. 1. 2. quaest. 66. ar.
+                <lb ed="#D" n="52"/>1. &amp; 4-&amp; in 2. 2. q. 123. art. 12.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1238">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="initial"/> In hac quaestione sunt diuersae sententiae. Henri.
+                <lb ed="#D" n="54"/>enim in quodlibus 8. quae. 15. docet, quod
+                concu<lb ed="#D" n="55" break="no"/>piscibilis est praestantior potentia; irascibilis vero
+                <lb ed="#D" n="56"/>est quaedam virtus illi adiuncta &amp; quasi eius
+                mini<lb ed="#D" n="57" break="no"/>stra. At vero D. Tho. in quaest. 25. de verit. 2. in
+                <lb ed="#D" n="58"/>fine corp. expresse videtur tenere oppositum. Dicit
+                <lb ed="#D" n="59"/>enim ibi, quod irascibilis iuuat concupiscibilem,
+                <lb ed="#D" n="60"/>&amp; est superior, &amp; dignior illa, sicut ae stimatina est
+                <lb ed="#D" n="61"/>dignior inter potentias sensitiuas apprehensiuas.
+                <lb ed="#D" n="62"/>Additque propter hoc, quod incontinens irae
+                mi<lb ed="#D" n="63" break="no"/>nus turpis est, quam incontinens concupiscentiae,
+                <lb ed="#D" n="64"/>vtpote minus priuatus ratione, vt dicit
+                Philoso<lb ed="#D" n="65" break="no"/>phus 2. AEthic.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1270">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Pro solutione huius notandum est contingere
+                <lb ed="#D" n="67"/>duas potentias, vel duas virtutes ita se habere, quod
+                <lb ed="#D" n="68"/>vna sit dignior ex parte obiecti, &amp; altera sit dignior
+                <lb ed="#D" n="69"/>ex parte modi operandi, ver. gratia D. Thom.
+                do<lb ed="#D" n="70" break="no"/>cet q. sequenti art. 3. quod ex parte obiecti
+                intel<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>lectus est dignior voluntate, at vero ex modo
+                ope<lb ed="#D" n="72" break="no"/>randi, &amp; per ordinem ad exercitium voluntas est
+                <lb ed="#D" n="73"/>dignior intellectu. Praeterea, D. Tho. docet, 1. 2.
+                <lb ed="#D" n="74"/>quaestio, 6. art. 3. quod ex parte obiecti
+                intelle<lb ed="#D" n="75" break="no"/>ctuales virtutes sunt excellentiores moralibus; at
+                <lb ed="#D" n="76"/>vero ex parte modi operandi &amp;per ordinem ad
+                ex<lb ed="#D" n="77" break="no"/>ercitium, virtutes morales sunt praestantiores
+                in<lb ed="#D" n="78" break="no"/>te llectualibus; quoniam vt ipsemet D. Tho.
+                expli<lb ed="#D" n="79" break="no"/>cuerat in 1. 2. q. 57. ar. 1. virtutes intellectuales
+                prae<lb ed="#D" n="80" break="no"/>stant quidem facultatem bene operandi, non
+                ta<lb ed="#D" n="81" break="no"/>men rectum vsum, at vero virtutes morales
+                vtrum<lb ed="#D" n="82" break="no"/>que praestant. Similiter scientiae Mathematicae sunt
+                <lb ed="#D" n="83"/>dignissimae quantum ad modum procedendi;
+                Me<lb ed="#D" n="84" break="no"/>taphysicae tamen ex obiecto, &amp; scientia de anima,
+                <lb ed="#D" n="85"/>sunt eis digniores, de quo solet agi in c. de Ani.
+                <lb ed="#D" n="86"/>Hoc posito fundamento est.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1321">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="initial"/> PRRIMA CONCLVSIO.
+                <lb ed="#D" n="88"/>Simpliciter loquendo, ex parte scilicet
+                obie<lb ed="#D" n="89" break="no"/>cti, concupiscibilis est praestandior, quam
+                irascibi<lb ed="#D" n="90" break="no"/>lis Hanc conclusionem probant argumenta primo
+                <lb ed="#D" n="91"/>loco facta, quibus possumus addere. Primo.
+                Vo<lb ed="#D" n="92" break="no"/>litio finis immediata praestantior est, quam
+                voli<lb ed="#D" n="93" break="no"/>tio mediorum, ergo potentia, quae immediatius
+                or<lb ed="#D" n="94" break="no"/>dinatur ad finem, praestantior est; talis autem est
+                <lb ed="#D" n="95"/>concupiscibilis respectu irascibilis, ergo.
+                Confir<lb ed="#D" n="96" break="no"/>matur. Assensus praemissarum praestantior est, quam
+                <lb ed="#D" n="97"/>conclusionum, ex eo, quod ex illis infertur
+                con<lb ed="#D" n="98" break="no"/>clusio, &amp; ad illas resoluitur, ergo pari modo
+                ap<lb ed="#D" n="99" break="no"/>petitus concupiscibilis erit praestantior, a quo
+                in<lb ed="#D" n="100" break="no"/>cipit operatio irascibilis, &amp; ad quem terminatur.
+                <lb ed="#D" n="101"/>Secundo quasi a posteriori. Licet in voluntate non
+                <lb ed="#D" n="102"/>sit distinctio irascibilis &amp;concupiscibilis secundum
+                <lb ed="#D" n="103"/>rem, sed tantum secundum rationem, vt
+                ostende<lb ed="#D" n="104" break="no"/>mus quaest. sequen, artic. 5. tamen virtus
+                charita<lb ed="#D" n="105" break="no"/>tis dicitur pertinere ad concupiscibilem, virtus
+                <lb ed="#D" n="106"/>vero spei ad irascibilem, sed absque dubio
+                chari<lb ed="#D" n="107" break="no"/>tas est praestantior virtus quam spes, ergo
+                concu<lb ed="#D" n="108" break="no"/>piscibilis, vt sic, est praestantior quam irascibilis.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1372">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="110"/>Si considerentur istae duae potentiae vt sunt
+                <lb ed="#D" n="111"/>hominis, &amp; non tantum vt animalis, &amp;
+                quan<lb ed="#D" n="112" break="no"/>tum ad modum operationis, ipsa irascibilis habet
+                <lb ed="#D" n="113"/>excellentiam supra concupiscibilem. Hanc
+                con<lb ed="#D" n="114" break="no"/>clusionem probant argumenta secundo loco facta
+                <lb ed="#D" n="115"/>quibus addimus alia. Primo, quia in modo
+                ope<lb ed="#D" n="116" break="no"/>rationis sequitur apprehensionem boni vtilis, quae
+                <lb ed="#D" n="117"/>quidem apprehensio est similior rationi, quae
+                ordi<lb ed="#D" n="118" break="no"/>nat media in finem. Et haec ratio probat, quod enam
+                <lb ed="#D" n="119"/>quodammodo in animalibus sit perfectior
+                irasci<lb ed="#D" n="120" break="no"/>bilis scilicet quantum ad modum operandi, licet non
+                <lb ed="#D" n="121"/>quantum ad obiectum &amp; finem. Secundo. Quia in
+                <lb ed="#D" n="122"/>homine non ita impeditur ratio passionis irae, sicut
+                <lb ed="#D" n="123"/>concupiscentiae quantum ad exercitium: quod
+                no<lb ed="#D" n="124" break="no"/>tanter addiderim, quia profecto is, qui irascitur,
+                <lb ed="#D" n="125"/>tametsi opera rationis exerceat, tamen vehementer
+                <lb ed="#D" n="126"/>errat in illis. Quare difficile est eiusmodi ad rectam
+                <lb ed="#D" n="127"/>rationem reducere, tantoque periculosius errant,
+                quan<lb ed="#D" n="128" break="no"/>to sibi magis cum ratione irasci videntur. Illi vero,
+                <lb ed="#D" n="129"/>qui incontinentis sunt concupiscentiae, quamuis
+                <lb ed="#D" n="130"/>non valeant exercere opera rationis, &amp; ideo
+                turpi<lb ed="#D" n="131" break="no"/>ter peccent, tamen ex hoc citius resipiscunt, quod
+                <lb ed="#D" n="132"/>se turpiter egisse recedente passione facile
+                a<lb ed="#D" n="133" break="no"/>gnoscunt.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1430">
+                <lb ed="#D" n="134"/><milestone ed="#D" unit="p" rend="indent"/> Ex dictis facile conciliari possunt illae duae
+                sen<lb ed="#D" n="135" break="no"/>tentiae a principio dubij propositae. Prima enim
+                <lb ed="#D" n="136"/>debet intelligi, quod ex parte obiecti, vel finis
+                <pb ed="#D" n="342"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>dignior est concupiscibilis. Secunda vero, quod ex!
+                <lb ed="#D" n="2"/>parte modi operandi dignior est irascibilis.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b27imq-Dd1e1452">
+          <head xml:id="dbzsth-b27imq-Hd1e1454">Articulus 3</head>
+          <head xml:id="dbzsth-b27imq-Hd1e1456" type="question-title">Utrum irascibilis et concupiscibilis obediant rationi</head>
+          <p xml:id="dbzsth-b27imq-d1e1459">
+            <lb ed="#D" n="3"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="4"/>Vtrum irascibilis &amp; concupiscibilis obediant rationi?
+          </p>
+          <div xml:id="dbzsth-b27imq-Dd1e1466">
+            <head xml:id="dbzsth-b27imq-Hd1e1468">Summa textus</head>
+            <p xml:id="dbzsth-b27imq-d1e1470">
+              <lb ed="#D" n="5"/>SVMMA TEXTVS,
+            </p>
+            <p xml:id="dbzsth-b27imq-d1e1475">
+              <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Irascibilis &amp; concupiscibilis obe.
+              <lb ed="#D" n="7"/>diunt intellectui &amp; rationi. Ratio prima. Appetitus
+              <lb ed="#D" n="8"/>sensitiuus dirigitur in homine ab aestimatiua, quae
+              <lb ed="#D" n="9"/>est ratio particularis collatiua intentionum indiuiduat ium,
+              <lb ed="#D" n="10"/>sed haec ratis particularis apta nata est moueri &amp; dirigi in
+              <lb ed="#D" n="11"/>homine secundum rationem vniuersalem, ergo &amp; ipse
+              appe<lb ed="#D" n="12" break="no"/>titus, qui distinguitur per concupiscibilem &amp; irascibilem,
+              <lb ed="#D" n="13"/>dirigitur a ratione vniuersali, ac per consequens ei obediens.
+              <lb ed="#D" n="14"/>Maior probatur. Quia appetitus sensitiuus in alijs
+              animali<lb ed="#D" n="15" break="no"/>bus mouetur ab aestimatiua virtute, sicut ouis extimens
+              <lb ed="#D" n="16"/>Iupum inimicum timet, sed in homine loco aestimatiuae est
+              <lb ed="#D" n="17"/>cogitatiua, ergo. Minor probatur. Quia conclusiones
+              singula<lb ed="#D" n="18" break="no"/>res concluduntur ex vniuersalibus propositionibus. Rantio
+              se<lb ed="#D" n="19" break="no"/>cunda desumitur ab experientia, per quam constat
+              appli<lb ed="#D" n="20" break="no"/>cando aliquas rationes vniuersales mitigari iram, aut
+              timo<lb ed="#D" n="21" break="no"/>rem, aut aliquid huiusmodi, aut etiam instigari.
+            </p>
+            <p xml:id="dbzsth-b27imq-d1e1513">
+              <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Irascibilis &amp; concupiscibilis magis
+              <lb ed="#D" n="23"/>dicuntur obedire rationi, quam intellectui. Licet enim ratio
+              <lb ed="#D" n="24"/>&amp; intellectus sint eadem potentia realiter, quia tamen
+              de<lb ed="#D" n="25" break="no"/>ducere vniuersalia principia in conclusiones singulares, non
+              <lb ed="#D" n="26"/>estopus intellectus, cuius proprius actus est simplex
+              appre<lb ed="#D" n="27" break="no"/>hensio sed rationis, ideo ei dicuntur magis obedire.
+            </p>
+            <p xml:id="dbzsth-b27imq-d1e1530">
+              <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Tertia condlusio. Appetitus etiam obedit voluntati
+              <lb ed="#D" n="29"/>quantum ad erequutionem, quae fit per vim motiuam.
+              Ra<lb ed="#D" n="30" break="no"/>tio prima. Homo non statim mouetur secundum appetitum
+              <lb ed="#D" n="31"/>sensitiuum, sed expectatur imperium voluntatis, quae est
+              <lb ed="#D" n="32"/>appetitus superior, ergo. Antecedens patet ex differentia,
+              <lb ed="#D" n="33"/>quae est inter alia anmalia &amp; hominem mn hoc quod est
+              <lb ed="#D" n="34"/>moueri localiter. Secunda ratio. In omnibus potentijs
+              me<lb ed="#D" n="35" break="no"/>tiuisordinatis secundum mouens non mouet nisi in virtute
+              <lb ed="#D" n="36"/>primi mouentis, ergo appetitus inferior non sufficit mouere,
+              <lb ed="#D" n="37"/>nisi appetitus superior consentiat. Vnde opuime dixit Arist.
+              <lb ed="#D" n="38"/>3. de Anima, quod appetitus superior mouet infenerem,
+              si<lb ed="#D" n="39" break="no"/>cut sphaera superior inferiorem.
+            </p>
+            <p xml:id="dbzsth-b27imq-d1e1561">
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio ad secundum. Hoc imperium ratio,
+              <lb ed="#D" n="41"/>nis, &amp; intellectus respectu concupiscibilis, &amp; irascibilis
+              <lb ed="#D" n="42"/>non est imperium despoticum, sed politicum. Ratio. Quia
+              <lb ed="#D" n="43"/>appetitus sensitiuus habet aliquid proprium, vnde possit
+              <lb ed="#D" n="44"/>reniti tali imperio.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b27imq-Dd1e1576">
+            <head xml:id="dbzsth-b27imq-Hd1e1578">Commentarium</head>
+            <p xml:id="dbzsth-b27imq-d1e1580">
+              <lb ed="#D" n="45"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b27imq-d1e1585">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="initial"/> Circa quaestionem huius articuli nulla est
+              pacu<lb ed="#D" n="47" break="no"/>liaris dubitatio, quoniam ipse D. Thomas hic,
+              <lb ed="#D" n="48"/>&amp;1. 2. quaest. 17. art. 7. probat conclusiones locis
+              <lb ed="#D" n="49"/>Sanctorum &amp; Philosophi, simulque optimis
+              ratio<lb ed="#D" n="50" break="no"/>nibus. Vbi aduerte, certum esse secundum fidem,
+              <lb ed="#D" n="51"/>appetitum inferiorem esse nobis subiectum
+              quan<lb ed="#D" n="52" break="no"/>tum ad hoc, quod appetitus superior possit
+              conti<lb ed="#D" n="53" break="no"/>nere illum, ne homo prosequatur bona sensibilia,
+              <lb ed="#D" n="54"/>ad quae appetitus inferior inclinat. Quod probatur.
+              <lb ed="#D" n="55"/>Hominem esse liberi arbitrij est certum secundum
+              <lb ed="#D" n="56"/>fidem: sed non esset liberi arbitrij compos, nisi
+              pos<lb ed="#D" n="57" break="no"/>set sensum inferiorem, &amp; appetitum mutare in
+              op<lb ed="#D" n="58" break="no"/>positum, ergo. Solet etiam hoc idem probari ex
+              <lb ed="#D" n="59"/>illo Genes. 4. Subter te erit appetitus eius, &amp; tu
+              do<lb ed="#D" n="60" break="no"/>minaberis illius. Ex quo loco D. Gregor. 4. moral.
+              <lb ed="#D" n="61"/>cap. 22. &amp; D. Bernardus sermone 5. in Quadra.
+              <lb ed="#D" n="62"/>colligunt appetitum sensitiuum posse fraenari a
+              ra<lb ed="#D" n="63" break="no"/>tione, &amp; contineri sub eius obedientia: ita quod!
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="64"/>nunquam imputetur homini peccatum, nin ratis
+              <lb ed="#D" n="65"/>&amp; voluntas consentiat. Et licet Diu. Chrysosto
+              <lb ed="#D" n="66"/>ito. 1. hom. 18. super Genes. in fi. hom. &amp; tomoz
+              <lb ed="#D" n="67"/>oratione 5. contra Iudaeos explicuit hunc locum in
+              <lb ed="#D" n="68"/>alio sensu longe diuerso scilicet de dominio
+              primogeni<lb ed="#D" n="69" break="no"/>turae Caim per fratrem Abel: tamen D. August. lib
+              <lb ed="#D" n="70"/>15. de Ciuit. cap. 7. expresse reijcit hanc
+              intelligen<lb ed="#D" n="71" break="no"/>tiam, &amp; explicat locum in sensu D. Gregor. &amp; b.
+              <lb ed="#D" n="72"/>Bernar. locis citatis, quae explicatio est fere com.
+              <lb ed="#D" n="73"/>munis, vnde maxime facit iste locus pro
+              conclusio<lb ed="#D" n="74" break="no"/>ne D. Thomae.
+            </p>
+            <div xml:id="dbzsth-b27imq-Dd1e1654">
+              <head xml:id="dbzsth-b27imq-Hd1e1656">Dubium 1</head>
+              <head xml:id="dbzsth-b27imq-Hd1e1658" type="question-title">Utrum appetitus sensitivus in homine non possit movere sine motione appetitus superioris</head>
+              <p xml:id="dbzsth-b27imq-d1e1661">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur cum Caieta. circa rationem, qua D
+                <lb ed="#D" n="76"/>Thom. probat tertiam conclusionem, ybi
+                <lb ed="#D" n="77"/>supponit appetitum sensitiuum in homine non
+                pos<lb ed="#D" n="78" break="no"/>se mouere sine motione appetitus superioris. Vtrum
+                <lb ed="#D" n="79"/>hoc habeat verum? Et videtur quod non. Primo
+                <lb ed="#D" n="80"/>Quoniam appetitus hominis multo perfectior ent
+                <lb ed="#D" n="81"/>appetitu brutorum; sed in brutis appetitus mouet
+                <lb ed="#D" n="82"/>absque aliqua motione voluntatis, ergo &amp; in
+                ho<lb ed="#D" n="83" break="no"/>mine.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1684">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Quoniam in pueris &amp; amentibus, &amp;
+                <lb ed="#D" n="85"/>in hominibus, qui ex sola imaginatione habenta
+                <lb ed="#D" n="86"/>ctus indeliberatos, &amp; in quibusdam etiam
+                mem<lb ed="#D" n="87" break="no"/>bris ex solo appetitu renitente voluntate, est motus,
+                <lb ed="#D" n="88"/>vt docet D. August. 14. de Ciui. cap. 16, ergo.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1698">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondetur breuiter, &amp; dicimus pri.
+                <lb ed="#D" n="90"/>mo, quod non est huius loci explicare ad vnguem,
+                <lb ed="#D" n="91"/>quo pacto appetitus sensitiuus obediat rationi, &amp;
+                <lb ed="#D" n="92"/>aliae potentiae, vel membra hominis obediant, vel
+                <lb ed="#D" n="93"/>non obediant imperio rationis. Hoc enim
+                explica<lb ed="#D" n="94" break="no"/>tur ex professo in 1. 2. q. 17. art. 7. &amp; seq. &amp; in q. 50.
+                <lb ed="#D" n="95"/>art. 3. &amp; q. /6. art. 4.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1718">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Dicimus secundo, quod haec proposinio D.
+                <lb ed="#D" n="97"/>Tho. sic intelligenda est, quod appetitus sensitiuus
+                <lb ed="#D" n="98"/>in homine deductis omnibus impedimentis tam
+                <lb ed="#D" n="99"/>ex parte corporis, quam ex defectu vsus rationis,
+                <lb ed="#D" n="100"/>&amp; quantum est ex parte sua, nunquam mouet nist
+                <lb ed="#D" n="101"/>mouente etiam appetitu superiori aut formalitei,
+                <lb ed="#D" n="102"/>aut saltem virtualiter siue interpretatiue. Nam alias
+                <lb ed="#D" n="103"/>experientia nos docet, quod inuitis nobis solent
+                <lb ed="#D" n="104"/>perseuerare aliqui motus ex appetitu sensitiuo
+                cau<lb ed="#D" n="105" break="no"/>sati. Item ex subito appetitu vindictae sine
+                aliqua<lb ed="#D" n="106" break="no"/>deliberatione potest quis mouere brachium ad
+                <lb ed="#D" n="107"/>percussionem inimici. Et quod haec propositiosie
+                <lb ed="#D" n="108"/>intellecta sit vera. Probatur. Transgressio
+                appeti<lb ed="#D" n="109" break="no"/>tus, semotis omnibus impedimentis, est culpabilis
+                <lb ed="#D" n="110"/>&amp; voluntaria, ergo ibi interuenit motio voluntatis
+                <lb ed="#D" n="111"/>vel formalis vel interpretatiua, &amp; propterea alij
+                in<lb ed="#D" n="112" break="no"/>terpretantur hanc propositionem aliter, scilicet,
+                <lb ed="#D" n="113"/>quod D. Thom. loquitur de actibus humanis, qui
+                <lb ed="#D" n="114"/>procedunt ex deliberatione rationis, &amp; voluntatis,
+                <lb ed="#D" n="115"/>aut formaliter, aut virtualiter, in quo sensu
+                certissi<lb ed="#D" n="116" break="no"/>ma est propositio D. Tho. Potest etiam explicari ex
+                <lb ed="#D" n="117"/>solutione ad secundum, quod quamuis in alique
+                <lb ed="#D" n="118"/>&amp; aliquando non obediat, tamen obedit in multis
+                <lb ed="#D" n="119"/>alijs, &amp; ita est verum, quod appetitus non sufficit
+                <lb ed="#D" n="120"/>mouere, quia si per se sufficeret, semper moueret
+                <lb ed="#D" n="121"/>sicut in brutis.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1778">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum argumentum negatur
+                consequen<lb ed="#D" n="123" break="no"/>tia, imo vero ex eo quod appetitus homini
+                <lb ed="#D" n="124"/>est perfectior, quam appetitus brutorum conuenit
+                <lb ed="#D" n="125"/>illi, quod agat ex imperio rationis, &amp; voluntatis,
+                <lb ed="#D" n="126"/>&amp; consequenter, quod sit capax virtutis aut vitil,
+                <lb ed="#D" n="127"/>Vnde &amp; Philosophus 1. Polit. c. 3. dicit, quod
+                ap<lb ed="#D" n="128" break="no"/>petitus efficitur melioris conditionis ex co quot
+                <lb ed="#D" n="129"/>coniungitur meliori se. Quod Caiet. in art
+                expli<lb ed="#D" n="130" break="no"/>cat optime quibusdam exemplis, quibus potest ad
+                <lb ed="#D" n="131"/>di aliud exemplum desumptum ex dictis quaest. 79.
+                <lb ed="#D" n="132"/>art. primo ad tertium, vbi D. Tho. dicit multo
+                no<lb ed="#D" n="133" break="no"/>bilius esse pati a nobiliori, quam agere in inferiord.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1808">
+                <pb ed="#D" n="343"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="initial"/> Circa solutionem ad primum nota literam D.
+                <lb ed="#D" n="2"/>Thom. esse maxime vitiatam. Nam vbi
+                dici<lb ed="#D" n="3" break="no"/>tur; Irascibilis, &amp; concupiscibilis magis nominant
+                <lb ed="#D" n="4"/>sensitiuum quam appetitiuum ex parte actus, ad
+                <lb ed="#D" n="5"/>quem ex ratione ordinatur, legendum est:
+                Irasci<lb ed="#D" n="6" break="no"/>bilis, &amp; concupiscibilis magis nominant sensitiuum
+                <lb ed="#D" n="7"/>appetitum ex parte actus, ad quem ex ratione
+                or<lb ed="#D" n="8" break="no"/>dinatur. Ita corrigitut haec lectio in quodam
+                libel<lb ed="#D" n="9" break="no"/>lo, qui circumfertur de emendatione locorum, quae
+                <lb ed="#D" n="10"/>sunt errata in summa D. Thom. &amp; hoc modo
+                ex<lb ed="#D" n="11" break="no"/>presse legitur in prima parte manu scripta, quae
+                ha<lb ed="#D" n="12" break="no"/>betur in bibliotheca celeberrimi, &amp; toto orbe
+                no<lb ed="#D" n="13" break="no"/>minatissimi collegij Di. Gregorij Vallisoletani: vbi
+                <lb ed="#D" n="14"/>per quatuor annos lectoris &amp; Regentis studij
+                offi<lb ed="#D" n="15" break="no"/>cio functus sum. Et quod ita sit legendum, patet.
+                <lb ed="#D" n="16"/>Nam prima lectio nullum sesum efficit nisi falsum:
+                <lb ed="#D" n="17"/>secundae autem sensus est, quod sensitiuus
+                appeti<lb ed="#D" n="18" break="no"/>tus, si consideretur secundum ea, quae sibi sunt
+                pro<lb ed="#D" n="19" break="no"/>pria, non habet vnde obediat rationi. Si vero
+                con<lb ed="#D" n="20" break="no"/>sideretur ex ea parte, qua potest moueri a ratione;
+                <lb ed="#D" n="21"/>inde habet, quod possit obedire rationi: &amp; quoniam
+                <lb ed="#D" n="22"/>irascibilis, &amp; concupiscibilis magis nominant
+                ap<lb ed="#D" n="23" break="no"/>petitum sensitiuum ex parte actus, ad quem ex
+                ra<lb ed="#D" n="24" break="no"/>tione ordinari possunt, idcirco dicitur, quod
+                iras<lb ed="#D" n="25" break="no"/>cibilis, &amp; concupiscibilis obediunt rationi.
+              </p>
+              <p xml:id="dbzsth-b27imq-d1e1870">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad secundum aduerte;
+                quo<lb ed="#D" n="27" break="no"/>modo imaginatiua iudicet secundum sententiam S.
+                <lb ed="#D" n="28"/>Thomae, siquidem mouetur appetitus ad
+                appre<lb ed="#D" n="29" break="no"/>hensionem eius, &amp; non tantum ad apprehensionem
+                <lb ed="#D" n="30"/>aestimatiuae.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

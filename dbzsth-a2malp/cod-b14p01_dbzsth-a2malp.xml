@@ -1,0 +1,713 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 25</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 25</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="312"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2malp"><!-- p1q25 -->
+        <head xml:id="dbzsth-a2malp-Hd1e101">Quaestio 25</head>
+        <head xml:id="dbzsth-a2malp-Hd1e103" type="question-title">De potentia Dei</head>
+        <p xml:id="dbzsth-a2malp-d1e106">
+          <lb ed="#D" n="49"/>QVAESTIO XXV.
+          <lb ed="#D" n="50"/>De potentia Dei.
+        </p>
+        <div xml:id="dbzsth-a2malp-Dd1e113">
+          <head xml:id="dbzsth-a2malp-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a2malp-Hd1e117" type="question-title">Utrum in Deo sit potentia</head>
+          <p xml:id="dbzsth-a2malp-d1e120">
+            <lb ed="#D" n="51"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="52"/>Vtrum in Deo sit potentia?
+          </p>
+          <div xml:id="dbzsth-a2malp-Dd1e127">
+            <head xml:id="dbzsth-a2malp-Hd1e129">Summa textus</head>
+            <p xml:id="dbzsth-a2malp-d1e131">
+              <lb ed="#D" n="53"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e136">
+              <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Arma concusio. In Des non est potentia passiua.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e142">
+              <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. In Deo est maxime potentia
+              <lb ed="#D" n="56"/>actiua.
+              <lb ed="#D" n="57"/>Ratio vtriusque conclusionis est. Quia Deus est purus
+              <lb ed="#D" n="58"/>actus, &amp; maxime perfectus.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2malp-Dd1e155">
+            <head xml:id="dbzsth-a2malp-Hd1e157">Commentarium</head>
+            <p xml:id="dbzsth-a2malp-d1e159">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="59"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e166">
+              <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="initial"/> De hac materia disputant scholastici in 1. dist.
+              <lb ed="#D" n="61"/>42, &amp; 45. &amp; D. Thom. edidit speciales
+              quae<lb ed="#D" n="62" break="no"/>stiones de potentia in disputatis. Vide illum. 2.
+              <lb ed="#D" n="63"/>cont, gen. c. 7, &amp; 10.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e178">
+              <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est in hoc articulo, quod D. Tho.
+              <lb ed="#D" n="65"/>hic non accipit potentiam pro potestate dominij,
+              <lb ed="#D" n="66"/>sed pro virtute &amp; vi connaturali ad productio nem
+              <lb ed="#D" n="67"/>effectuum.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e190">
+              <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Secundo est notandum quod quemadmodum
+              <lb ed="#D" n="69"/>actus est duplex, alter secundus, qui est rei
+              opera<lb ed="#D" n="70" break="no"/>tio, qui proprijssime dicitur actus, alter est actus
+              <lb ed="#D" n="71"/>primus qui est forma dans esse rei, &amp; proprius
+              dici<lb ed="#D" n="72" break="no"/>tur forma quam actus. Ita similiter gemina est
+              po<lb ed="#D" n="73" break="no"/>tentia altera in ordine ad actum secundum &amp; haec
+              <lb ed="#D" n="74"/>est potentia actiua, altera vero in ordine ad actum
+              <lb ed="#D" n="75"/>primum &amp; haec dicitur potentia passiua. Videndus
+              <lb ed="#D" n="76"/>est D. Tho-q. 1. de potentia art. 1.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e214">
+              <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est tertio, quod de ratione potentit
+              <lb ed="#D" n="78"/>actiuae est quod sit principium alicuius rei, siue
+              ip<lb ed="#D" n="79" break="no"/>sius actus secundi, scilicet, operationis vel alicuius
+              <lb ed="#D" n="80"/>effectus, qui per operationem producitur. Est
+              au<lb ed="#D" n="81" break="no"/>tem de ratione principij, quod distinguatur ab eo
+              <lb ed="#D" n="82"/>cuius est principium, quod producitur per ipsam
+              <lb ed="#D" n="83"/>potentiam, ita D. Tho, infra q. 41. art. 4. ad 3. ex
+              <lb ed="#D" n="84"/>quo sequitur, quod in Deo proprie loquendo
+              in<lb ed="#D" n="85" break="no"/>tellectus &amp; voluntas non dicuntur potentiae in
+              or<lb ed="#D" n="86" break="no"/>dine ad intellectionem &amp; volitionem, quoniam iste
+              <lb ed="#D" n="87"/>operationes non distinguuntur realiter ab
+              intelle<lb ed="#D" n="88" break="no"/>ctu &amp; voluntate.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e244">
+              <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Secundo sequitur quod in Deo proprie est
+              po<lb ed="#D" n="90" break="no"/>tentia actiua per ordinem ad creaturas, quas
+              pro<lb ed="#D" n="91" break="no"/>ducit, quia realiter distinguuntur ab ea. An vero in
+              <lb ed="#D" n="92"/>Deo sit proprie potentia actiua in ordine ad
+              pro<lb ed="#D" n="93" break="no"/>ductionem personarum diuinarum examinabitur
+              <lb ed="#D" n="94"/>infra q. 41. Conclusio ergo D. Thom. habenda est
+              <lb ed="#D" n="95"/>tanquam certissima eadem certitudine, qua
+              tene<lb ed="#D" n="96" break="no"/>mus Deum esse purum actum, de qua re supra
+              qi<lb ed="#D" n="97" break="no"/>Secunda vero conclusio est etiam certissima &amp;
+              <lb ed="#D" n="98"/>habenda tanquam fides, patet ex psal. 18. potens es
+              <lb ed="#D" n="99"/>domine, &amp;c. Denique tota sacra pagina plena est
+              <lb ed="#D" n="100"/>testimonijs asserentibus esse potentiam imo
+              omni<lb ed="#D" n="101" break="no"/>potentiam in Deo.
+            </p>
+            <div xml:id="dbzsth-a2malp-Dd1e276">
+              <head xml:id="dbzsth-a2malp-Hd1e278">Dubium 1</head>
+              <head xml:id="dbzsth-a2malp-Hd1e280" type="question-title">An ratio qua D. Thomas probat secundam conclusionem sit bona</head>
+              <p xml:id="dbzsth-a2malp-d1e283">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est circa rationem, qua D. Thom.
+                <lb ed="#D" n="103"/>probat secundam conclusionem, quae ratio
+                <lb ed="#D" n="104"/>est huiusmodi. Deus est maxime ens in actu, ergo
+                <lb ed="#D" n="105"/>maxime habet potentiam actiuam. Contra hanc
+                <lb ed="#D" n="106"/>rationem arguitur. Lapis est ens in actu, &amp; tamen
+                <lb ed="#D" n="107"/>non habet aliquam potentiam actiuam, ergo ex
+                <lb ed="#D" n="108"/>hoc quod aliquid sit ens in actu, non potest colligi,
+                <lb ed="#D" n="109"/>quod habeat potentiam actiuam, atque adeo ex eo
+                <lb ed="#D" n="110"/>quod Deus est maxime ens in actu, non licet
+                colli<lb ed="#D" n="111" break="no"/>gere quod maxime potentiam actiuam habeat.
+                <lb ed="#D" n="112"/>Probatur minor. Grauitas quae est in lapide, est
+                po<lb ed="#D" n="113" break="no"/>tentia passiua &amp; non actiua, ergo.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e313">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Secundo Siccitas, humiditas, albedo, nigredo,
+                <lb ed="#D" n="115"/>&amp;c. sunt qualitates in actu, &amp; tamen non habent
+                <lb ed="#D" n="116"/>potentiam actiuam cum sint passiuae qualitates,
+                <lb ed="#D" n="117"/>ergo
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e325">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur, quod D. Thomas non fundauit
+                <lb ed="#D" n="119"/>rationem suam super hoc tantum, quod Deus est
+                <lb ed="#D" n="120"/>maxime in actu, sed etiam super hoc, quod Deus
+                <lb ed="#D" n="121"/>est maxime perfectus. Ex quo bene colligitur quod
+                <lb ed="#D" n="122"/>maxime habeat potentiam actiuam, nam potentia
+                <lb ed="#D" n="123"/>actiua sequitur perfectionem rei, nec res aliqua
+                di<lb ed="#D" n="124" break="no"/>ci potest summe perfecta, si desit illi haec perfectio,
+                <lb ed="#D" n="125"/>quae est habere potentiam actiuam. Iuxta istam
+                ex<lb ed="#D" n="126" break="no"/>plicationem D. Th. argumenta facta non procedunt
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e349">
+                <pb ed="#D" n="313"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Secundo respondetur admittendo illam pro
+                <lb ed="#D" n="2"/>positionem cui videtur inniti tota ratio D. Thom.
+                <lb ed="#D" n="3"/>Videlicet, quod quaelibet res secundum quod est
+                <lb ed="#D" n="4"/>in actu habet potentiam actiuam.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e366">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Et ad primum respondetur quod grauitas
+                la<lb ed="#D" n="6" break="no"/>pidis in ordine ad motum deorsum habet
+                quo<lb ed="#D" n="7" break="no"/>dammodo rationem actiuae potentiae, quia ille
+                <lb ed="#D" n="8"/>motus sequitur grauitatem per quandam
+                resul<lb ed="#D" n="9" break="no"/>tantiam naturalem, quae quaedam efficientia est,
+                li<lb ed="#D" n="10" break="no"/>cet non perfecta.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e383">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Secundo respondetur quod grauitas est
+                simplici<lb ed="#D" n="12" break="no"/>ter potentia actiua ad mouendum aliud extrinsecum.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e391">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur quod illae
+                qualita<lb ed="#D" n="14" break="no"/>tes ctiam actiuam habent potentiam, nam albedo
+                <lb ed="#D" n="15"/>&amp; nigredo possunt emittere species visibiles in
+                po<lb ed="#D" n="16" break="no"/>tentiam visiuam, aliae vero possunt efficere
+                gu<lb ed="#D" n="17" break="no"/>stum, tactum, &amp;c. vide alias rationes pro hac
+                con<lb ed="#D" n="18" break="no"/>clusione 2. contra gentes c. 7.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e408">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Notanda est solutio secundi argumenti, in qua
+                <lb ed="#D" n="20"/>docet D. Thom. quod quando actus est aliud a
+                <lb ed="#D" n="21"/>potentia, perfectior est ipsa potentia; quae
+                propo<lb ed="#D" n="22" break="no"/>sitio cum moderamine intelligenda est. Nam si
+                <lb ed="#D" n="23"/>actus consideretur secundum quod est effectus
+                <lb ed="#D" n="24"/>ipsius potentiae, perfectior est ipsa potentia,
+                si<lb ed="#D" n="25" break="no"/>cut in vniuersum omnis causa perfectior est suo
+                <lb ed="#D" n="26"/>effectu. Intelligitur ergo sententia D. Thom. si
+                <lb ed="#D" n="27"/>consideretur actus secundum quod est finis &amp;
+                <lb ed="#D" n="28"/>complementum potentiae. Praeterea potest
+                intelli<lb ed="#D" n="29" break="no"/>gi D. Thom. de quocunque actu particulari, nam
+                <lb ed="#D" n="30"/>cum quilibet actus facile transeat, potentia vero
+                <lb ed="#D" n="31"/>sit quid permanens, &amp; contineat intra suam
+                virtu<lb ed="#D" n="32" break="no"/>tem non solum vnum actum sed plures, perfectior
+                <lb ed="#D" n="33"/>apparet potentia quam quiuis actus singularis
+                il<lb ed="#D" n="34" break="no"/>lius: Vnde intelligenda est D. Thom. sententia
+                <lb ed="#D" n="35"/>vel de actu congenito cum potentia, qui ab illa
+                <lb ed="#D" n="36"/>nequit separari, cuiusmodi est cognitio, qua
+                An<lb ed="#D" n="37" break="no"/>gelus seipsum cognoscit, vel melius potest
+                intelli<lb ed="#D" n="38" break="no"/>gi quod loquatur D. Thom, de potentiae
+                operatio<lb ed="#D" n="39" break="no"/>ne in communi, ita quod comparet omnem actum
+                <lb ed="#D" n="40"/>possibilem alicui potentiae ad ipsam potentiam, &amp;
+                <lb ed="#D" n="41"/>in hoc sensu actus &amp; operatio potentiae perfectior
+                <lb ed="#D" n="42"/>est ipsa potentiam.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e464">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Nota solutionem ad tertium &amp; differentiam,
+                <lb ed="#D" n="44"/>quam ibi. D. Tho. assignat inter potentiam
+                crea<lb ed="#D" n="45" break="no"/>tam &amp; diuinam.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e475">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad secundum &amp; tertium
+                <lb ed="#D" n="47"/>disputat Dominus Caietanus, Vtrum actio
+                tran<lb ed="#D" n="48" break="no"/>siens sit in agente an potius in passo? sed quoniam
+                <lb ed="#D" n="49"/>quaestio haec physica est consulto a nobis
+                praeter<lb ed="#D" n="50" break="no"/>mittenda est.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2malp-Dd1e492">
+          <head xml:id="dbzsth-a2malp-Hd1e494">Articulus 2</head>
+          <head xml:id="dbzsth-a2malp-Hd1e496" type="question-title">Utrum potentia Dei sit infinita</head>
+          <p xml:id="dbzsth-a2malp-d1e499">
+            <lb ed="#D" n="51"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="52"/>Vtrum potentia Dei sit infinita?
+          </p>
+          <div xml:id="dbzsth-a2malp-Dd1e506">
+            <head xml:id="dbzsth-a2malp-Hd1e508">Summa textus</head>
+            <p xml:id="dbzsth-a2malp-d1e510">
+              <lb ed="#D" n="53"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e515">
+              <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est, quia esse Dei
+              in<lb ed="#D" n="55" break="no"/>finitum est.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2malp-Dd1e524">
+            <head xml:id="dbzsth-a2malp-Hd1e526">Commentarium</head>
+            <p xml:id="dbzsth-a2malp-d1e528">
+              <lb ed="#D" n="56"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e533">
+              <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="initial"/> Nota, quod licet haec conclusio in sacris
+              lit<lb ed="#D" n="58" break="no"/>teris non habeatur expresse, nihilominus est
+              <lb ed="#D" n="59"/>habenda tanquam certissima fides, &amp; probatur
+              se<lb ed="#D" n="60" break="no"/>cundum fidem, Deus est omnipotens, vt artic. 3.
+              <lb ed="#D" n="61"/>probabitur, at si Deus non habet infinitam
+              poten<lb ed="#D" n="62" break="no"/>tiam, non est omnipotens, nam potentia finita non
+              <lb ed="#D" n="63"/>potest omnia, sed aliqua finite, ergo. Secundo
+              se<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>cundum fidem potentia Dei est ipse Deus, nam
+              <lb ed="#D" n="65"/>quicquid est in Deo, est Deus. vt quaest. 3. dictum
+              <lb ed="#D" n="66"/>est, sed Deus est infinitus, ergo. Confirmatur,
+              <lb ed="#D" n="67"/>nam Christus Dominus appellatur in sacra
+              scri<lb ed="#D" n="68" break="no"/>ptura Virtus &amp; potentia Dei, sed Christus est
+              in<lb ed="#D" n="69" break="no"/>finitus, ergo potentia Dei est infinita, &amp; ita
+              redu<lb ed="#D" n="70" break="no"/>citur ista veritas ad articulum, quo fatemur Deum
+              <lb ed="#D" n="71"/>omnipotentem.
+            </p>
+            <div xml:id="dbzsth-a2malp-Dd1e570">
+              <head xml:id="dbzsth-a2malp-Hd1e572">Dubium 1</head>
+              <head xml:id="dbzsth-a2malp-Hd1e574" type="question-title">Utrum haec conclusio probari possit naturali ratione</head>
+              <p xml:id="dbzsth-a2malp-d1e577">
+                <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est, vtrum haec conclusio probari
+                pos<lb ed="#D" n="73" break="no"/>sit naturali ratione?
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e585">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Marsilius in 1. quaest. 42. art. 2. dicit, quod
+                nul<lb ed="#D" n="75" break="no"/>la ratione efficaci ostendi potest Deum habere
+                in<lb ed="#D" n="76" break="no"/>finitam potentiam, &amp; probat. Nam si posset
+                colli<lb ed="#D" n="77" break="no"/>gi infinitas diuinae potentiae per aliquam rationem
+                <lb ed="#D" n="78"/>naturalem maxime ex creatione, sed ex illa non
+                <lb ed="#D" n="79"/>potest probari, ergo: minor patet; quoniam creatio
+                <lb ed="#D" n="80"/>non cognoscitur lumine naturae, ergo.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e604">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Secundo ex effectibus creatis, quos naturali
+                lu<lb ed="#D" n="82" break="no"/>mine cognoscimus, solum possumus colligere,
+                <lb ed="#D" n="83"/>quod diuina potentia infinita est sy
+                neathegorema<lb ed="#D" n="84" break="no"/>tice, ergo. Probatur antecedens. Nam omnes
+                effe<lb ed="#D" n="85" break="no"/>ctus, quos Deus producit, sunt simpliciter finiti,
+                <lb ed="#D" n="86"/>nec esse potest, quod Deus producat effectus
+                sim<lb ed="#D" n="87" break="no"/>pliciter infinitos nisi tantum syncathegorematice,
+                <lb ed="#D" n="88"/>ergo. Confirmatur. Nam ex hoc quod noster
+                in<lb ed="#D" n="89" break="no"/>tellectus potest cognoscere non tot quin plura,
+                <lb ed="#D" n="90"/>non colligitur habere virtutem infinitam
+                simpli<lb ed="#D" n="91" break="no"/>citer sed syncathegorematice tantum, ergo ex hoc
+                <lb ed="#D" n="92"/>quod Deus potest producere effectus non tot quin
+                <lb ed="#D" n="93"/>plures, solum colligitur potentia infinita
+                synca<lb ed="#D" n="94" break="no"/>thegorematice.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e639">
+                <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum respondetur quod cum creatio
+                <lb ed="#D" n="96"/>sit actio primae causae totius naturae, naturalis est,
+                <lb ed="#D" n="97"/>&amp; cognoscibilis lumine naturae, imo existimo quod
+                <lb ed="#D" n="98"/>ratione naturali demonstratur vniuersum non
+                a<lb ed="#D" n="99" break="no"/>liter potuisse a Deo procedere nisi per
+                creatio<lb ed="#D" n="100" break="no"/>nem. Aliqui tamen ex schola D. Thom. putant
+                <lb ed="#D" n="101"/>creationem esse actionem supernaturalem, &amp; non
+                <lb ed="#D" n="102"/>cognoscibilem lumine naturae; Cuius sententiae
+                <lb ed="#D" n="103"/>nulla alia ratio esse potest, nisi quod creatio
+                ex<lb ed="#D" n="104" break="no"/>cedit vires cuiuscunque alterius causae ab ipso
+                <lb ed="#D" n="105"/>Deo, &amp; requirit virtutem infinitam in sua causa:
+                <lb ed="#D" n="106"/>Sed ista ratio est omnino inefficax, nam licet
+                <lb ed="#D" n="107"/>creatio causis particularibus non competat, cum
+                <lb ed="#D" n="108"/>tamen competat causae primae naturali, nempe
+                <lb ed="#D" n="109"/>Deo vt est auctor nature, ex necessitate censeri
+                <lb ed="#D" n="110"/>debet naturalis, &amp; hoc apparet clare in
+                creatio<lb ed="#D" n="111" break="no"/>ne animae rationalis; nam quis potest dicere quod
+                <lb ed="#D" n="112"/>creatio animae rationalis, quae necessaria est ad
+                <lb ed="#D" n="113"/>cuiuscunque hominis generationem, sit actio
+                su<lb ed="#D" n="114" break="no"/>pernaturalis exiens a toto ordine naturae. Igitur
+                <lb ed="#D" n="115"/>ad argumentum dico, quod ex creatione potest
+                <lb ed="#D" n="116"/>euidenter colligi naturali lumine Deum habere
+                <lb ed="#D" n="117"/>potentiam infinitam.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e692">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur quod
+                <lb ed="#D" n="119"/>ex co quod Deus potest producere infinitas
+                per<lb ed="#D" n="120" break="no"/>fectiones formaliter distinctas infinitas quidem
+                <lb ed="#D" n="121"/>syncategorematice, id est, non tot quin plures,
+                <lb ed="#D" n="122"/>euidenter colligitur quod Dei potentia est
+                infi<lb ed="#D" n="123" break="no"/>nita simpliciter, quoniam ad hoc quod Deus
+                <lb ed="#D" n="124"/>habeat potentiam ad producendas infinitas
+                per<lb ed="#D" n="125" break="no"/>fectiones isto modo, oportet quod illi nulla
+                de<lb ed="#D" n="126" break="no"/>sit perfectio, nam si Deus aliqua careret
+                perfe<lb ed="#D" n="127" break="no"/>ctione, iam possem signare aliquam
+                perfectio<lb ed="#D" n="128" break="no"/>nem, quam Deus non posset creare nec
+                com<lb ed="#D" n="129" break="no"/>municare creaturis, cum illam in se non
+                praeha<lb ed="#D" n="130" break="no"/>beret, ex quo fit, quod ad producendos
+                infini<lb ed="#D" n="131" break="no"/>tos effectus syncategorematice, requiritur
+                simpli<lb ed="#D" n="132" break="no"/>citer virtus infinita.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e728">
+                Ad confirmationem
+                responde<lb ed="#D" n="133" break="no"/>tur quod noster intellectus potest habere infinitas
+                <pb ed="#D" n="314"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>intellectiones syncategorematice ex naturali
+                vir<lb ed="#D" n="2" break="no"/>tute sua, sed illae non different nisi numerice &amp;
+                ma<lb ed="#D" n="3" break="no"/>terialiter; ex numerica autem &amp; materiali
+                multi<lb ed="#D" n="4" break="no"/>plicatione effectuum non potest colligi infinita
+                <lb ed="#D" n="5"/>perfectio in potentia nam ignis per calorem
+                fini<lb ed="#D" n="6" break="no"/>tum, quem habet, potest comburere infinita
+                com<lb ed="#D" n="7" break="no"/>bustibilia, si applicentur illis infinitas ergo alicuius
+                <lb ed="#D" n="8"/>potentiae debet pensari ex infinitis effectibus for.
+                <lb ed="#D" n="9"/>maliter diuersis, infinitis saltim
+                syncategoremati<lb ed="#D" n="10" break="no"/>ce, at noster intellectus non potest habere infinitas
+                <lb ed="#D" n="11"/>intellectiones etiam syncategoremance, quae
+                diffe<lb ed="#D" n="12" break="no"/>rant formaliter, ergo.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e763">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Sed dices, noster intellectus potest cognoscere
+                <lb ed="#D" n="14"/>vnam perfectionem diuinam &amp; aliam &amp; sic in
+                in<lb ed="#D" n="15" break="no"/>finitum: sed istae perfectiones in ordine ad
+                no<lb ed="#D" n="16" break="no"/>strum intellectum differunt non solum
+                materiali<lb ed="#D" n="17" break="no"/>ter sed etiam ratione, &amp; ex consequenti
+                intelle<lb ed="#D" n="18" break="no"/>ctiones, quibus intelligit perfectiones istas, si
+                seor<lb ed="#D" n="19" break="no"/>sum considerentur, formaliter different ergo
+                ha<lb ed="#D" n="20" break="no"/>bet infinitam virtutem.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e784">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur quod intellectus noster si
+                consi<lb ed="#D" n="22" break="no"/>deretur tantum secundum vires sibi connaturales
+                <lb ed="#D" n="23"/>non potest infinitas Dei perfectiones cognoscere
+                <lb ed="#D" n="24"/>etiam syncategorematice, sed perfectiones
+                limita<lb ed="#D" n="25" break="no"/>tas quas potest colligere per effectus creatos. Quod
+                <lb ed="#D" n="26"/>si cognoscere potest infinitas Dei perfectiones,
+                <lb ed="#D" n="27"/>illud est per lumen fidei supernaturale, suae naturae
+                <lb ed="#D" n="28"/>superadditum. Secundo respondetur quod ex eo
+                <lb ed="#D" n="29"/>quod potentia effectiua potest producere
+                infini<lb ed="#D" n="30" break="no"/>tos effectus syncategorematice bene colligitur
+                <lb ed="#D" n="31"/>quod sit infinita simpliciter; nam quod non
+                pro<lb ed="#D" n="32" break="no"/>ducat vnum effectum infinitum simpliciter,
+                il<lb ed="#D" n="33" break="no"/>lud prouenit, quia repugnat a parte rei, quod
+                <lb ed="#D" n="34"/>sit aliquis effectus infinitus, at ex co solum quod
+                <lb ed="#D" n="35"/>intellectus possit cognoscere infinitas
+                perfectio<lb ed="#D" n="36" break="no"/>nes syncategorematice non colligitur inde
+                infi<lb ed="#D" n="37" break="no"/>nita perfectio simpliciter, nisi cognoscat
+                infini<lb ed="#D" n="38" break="no"/>ta simul, nam cum huiusmodi cognitio non
+                re<lb ed="#D" n="39" break="no"/>pugnet secundum se, vt in Deo patet, qui habet
+                <lb ed="#D" n="40"/>illam comprehendendo seipsum, si intellectus non
+                <lb ed="#D" n="41"/>potest habere huiusmodi cognitionem, illud
+                pro<lb ed="#D" n="42" break="no"/>uenit ex co quod non est potentia simpliciter
+                in<lb ed="#D" n="43" break="no"/>finita.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2malp-Dd1e841">
+          <head xml:id="dbzsth-a2malp-Hd1e843">Articulus 3</head>
+          <head xml:id="dbzsth-a2malp-Hd1e845" type="question-title">Utrum Deus sit omnipotens</head>
+          <p xml:id="dbzsth-a2malp-d1e848">
+            <lb ed="#D" n="44"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="45"/>Vtrum Deus sit omnipotens?
+          </p>
+          <div xml:id="dbzsth-a2malp-Dd1e855">
+            <head xml:id="dbzsth-a2malp-Hd1e857">Commentarium</head>
+            <p xml:id="dbzsth-a2malp-d1e859">
+              <lb ed="#D" n="46"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e864">
+              <lb ed="#D" n="47"/>Conclusio est affirmatiua &amp; de fide. Patet
+              <lb ed="#D" n="48"/>Exodi. 15. omnipotens nomen eius, &amp;
+              Eccle<lb ed="#D" n="49" break="no"/>siast. 45. ipse est omnipotens super omnia opera
+              <lb ed="#D" n="50"/>sua. Idem habetur Iob. 22. Apocalip. primo. Matth.
+              <lb ed="#D" n="51"/>decimo nono. Apud Deum omnia sunt possibilia.
+              <lb ed="#D" n="52"/>Ad Ephesios primo. Quae sit supereminens
+              ma<lb ed="#D" n="53" break="no"/>gnitudo virtutis eius, idest, omnipotentiae eius.
+              <lb ed="#D" n="54"/>Item Lucae primo, non erit impossibile apud
+              <lb ed="#D" n="55"/>Deum omne verbum. Praeterea ex symbolo
+              Apo<lb ed="#D" n="56" break="no"/>stolorum Nicaeno vbi Deum confitemur
+              omnipo<lb ed="#D" n="57" break="no"/>tentem.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e890">
+              <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Nota, quod ex doctrina D. Thomae hic
+              colle<lb ed="#D" n="59" break="no"/>gerunt Theologi quod vt aliquid dicatur
+              impossi<lb ed="#D" n="60" break="no"/>bile secundum se necesse est, quod inuoluat in se
+              <lb ed="#D" n="61"/>contradictionem, ita quod illo dato sequantur due
+              <lb ed="#D" n="62"/>contradictoriae.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e904">
+              <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Alij Theologi inter quos est Soto, tertio
+              Phy<lb ed="#D" n="64" break="no"/>sic. dicunt, quod vt aliquid sit Deo impossibile
+              <lb ed="#D" n="65"/>non est necesse quod ex illo sequantur duae
+              con<cb ed="#D" n="b"/><lb ed="#D" n="66" break="no"/>tradictoriae, sed satis fuerit quod sequantur tot
+              <lb ed="#D" n="67"/>tantaque inconuenientia, vt intellectus non possit
+              <lb ed="#D" n="68"/>illa capere. Caeterum ista sententia, vt vera sit, &amp;
+              <lb ed="#D" n="69"/>non repugnet Diui Thomae doctrinae hoc in loco,
+              <lb ed="#D" n="70"/>ita debet intelligi, quod quando apparent tanta
+              <lb ed="#D" n="71"/>huiusmodi inconuenientia, existimare debemus,
+              <lb ed="#D" n="72"/>quod quamuis non sciamus colligere duas
+              contra<lb ed="#D" n="73" break="no"/>dictorias, tamen reuera a parte rei dantur, nam
+              <lb ed="#D" n="74"/>certe si non sit huiusmodi contradictio
+              improba<lb ed="#D" n="75" break="no"/>bile est omnino asserere quod aliquid non
+              subij<lb ed="#D" n="76" break="no"/>ciatur Dei potentiae quaecunque sequantur
+              incon<lb ed="#D" n="77" break="no"/>uenientia. Nam si non sequuntur duae
+              contradi<lb ed="#D" n="78" break="no"/>ctoriae illud habet rationem entis, atque adeo
+              sub<lb ed="#D" n="79" break="no"/>ijcitur potentiae diuinae.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e947">
+              <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Tertio notandum est, quod cum D. Thomas
+              <lb ed="#D" n="81"/>docet, quod id, quod implicat contradictionem,
+              <lb ed="#D" n="82"/>non potest ab intellectu concipi, non loquitur
+              Di<lb ed="#D" n="83" break="no"/>uus Thomas de conceptione apprehensiua. Nam
+              <lb ed="#D" n="84"/>certum est, quod possumus concipere simplici
+              ap<lb ed="#D" n="85" break="no"/>prehensione duas contradictorias simul, sed
+              Di<lb ed="#D" n="86" break="no"/>uus Thomas loquitur de conceptione iudicatiua,
+              <lb ed="#D" n="87"/>itaque dicit quod non possum assentiri simul
+              dua<lb ed="#D" n="88" break="no"/>bus contradictorijs. Vide Diuum Thomam
+              quod<lb ed="#D" n="89" break="no"/>libet. 9. art. 1. ad vltimum.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2malp-Dd1e974">
+          <head xml:id="dbzsth-a2malp-Hd1e976">Articulus 4</head>
+          <head xml:id="dbzsth-a2malp-Hd1e978" type="question-title">Utrum Deus possit facere quod praeterita non fuerint</head>
+          <p xml:id="dbzsth-a2malp-d1e981">
+            <lb ed="#D" n="90"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="91"/>Vtrum Deus possit facere quod praeterita
+            <lb ed="#D" n="92"/>non fuerint?
+          </p>
+          <div xml:id="dbzsth-a2malp-Dd1e990">
+            <head xml:id="dbzsth-a2malp-Hd1e992">Summa textus</head>
+            <p xml:id="dbzsth-a2malp-d1e994">
+              <lb ed="#D" n="93"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e999">
+              <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est negatiua. Natio est. Quis praeterita nen
+              <lb ed="#D" n="95"/>fuisse, contradictionem implicat.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2malp-Dd1e1008">
+            <head xml:id="dbzsth-a2malp-Hd1e1010">Commentarium</head>
+            <p xml:id="dbzsth-a2malp-d1e1012">
+              <lb ed="#D" n="96"/>C. OMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e1017">
+              <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="initial"/> Nota quod haec conclusio receptissima est ab
+              <lb ed="#D" n="98"/>omnibus tam antiquis philosophis quam
+              <lb ed="#D" n="99"/>Theologis, vno excepto Gregorio Ariminensi in
+              <lb ed="#D" n="100"/>primo. d. 42. qu. 1. art. 2. Concl. S. Tho. est D.
+              <lb ed="#D" n="101"/>Aug. lib. 26. contra Faustum. c. 5. &amp; D.
+              Hierony<lb ed="#D" n="102" break="no"/>mi. epist. ad Eustochium cuius sententia refertur
+              <lb ed="#D" n="103"/>in decreto. 32. qu. 5. c. si Paulus.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e1036">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Gregorius Ariminensis arguit contra istam
+              con<lb ed="#D" n="105" break="no"/>clusionem &amp; quaedam eius argumenta conantur
+              <lb ed="#D" n="106"/>ostendere, quod Deus potest non sciuisse &amp; non
+              <lb ed="#D" n="107"/>voluisse contingentia futura, quae voluit &amp; sciuit,
+              <lb ed="#D" n="108"/>verbi gratia Antichristum. Sed de hac re supra
+              di<lb ed="#D" n="109" break="no"/>ctum est quaestione decima quarta articulo octauo.
+              <lb ed="#D" n="110"/>Alia argumenta sumuntur ex hoc quod potentia
+              <lb ed="#D" n="111"/>Dei non est diminuta, &amp; ex consequenti si Deus
+              <lb ed="#D" n="112"/>potuit facere antequam Adam fuisset quod non
+              <lb ed="#D" n="113"/>fuerit, ita etiam post quam Adam fuit poterit
+              fa<lb ed="#D" n="114" break="no"/>cere, quod non fuerit. De hoc tamen in articulo
+              <lb ed="#D" n="115"/>decimo tertio citato circa solutionem ad
+              secun<lb ed="#D" n="116" break="no"/>dum diximus satis.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e1068">
+              <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tamen contra conclusionem primo. Si
+              <lb ed="#D" n="118"/>non esset potentia in Deo ad praeteritum, ideo
+              es<lb ed="#D" n="119" break="no"/>set quia praeteritum &amp; non praeteritum habent
+              <lb ed="#D" n="120"/>conditiones repugnantes, sed etiam futurum &amp; non
+              <lb ed="#D" n="121"/>futurum habent conditiones repugnantes &amp;
+              ta<lb ed="#D" n="122" break="no"/>men potest Deus facere quod futura non sint
+              futu<lb ed="#D" n="123" break="no"/>ra, ergo etiam quod praeteritum non sit praeteritum.
+              <lb ed="#D" n="124"/>Respondetur, cum Diuo Thoma supra
+              quaestio<lb ed="#D" n="125" break="no"/>ne decima articulo quinto ad tertium, negando
+              <lb ed="#D" n="126"/>consequentiam &amp; differentia est quod
+              praeteri<lb ed="#D" n="127" break="no"/>tum supponitur positum in rerum natura &amp; quo
+              <lb ed="#D" n="128"/>ad materiale &amp; quo ad formale, verbi gratia,
+              <pb ed="#D" n="315"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>si Adam fuit, &amp; ponitur fuisse &amp; in tempore
+              prae<lb ed="#D" n="2" break="no"/>terito; vnde ex connexione terminorum
+              intrinse<lb ed="#D" n="3" break="no"/>ca non absolute, sed quia subiectum materiale iam
+              <lb ed="#D" n="4"/>transit repugnat praeteritum non fuisse. At
+              fu<lb ed="#D" n="5" break="no"/>turum &amp; non futurum licet importent
+              forma<lb ed="#D" n="6" break="no"/>liter conditiones repugnantes, quia tamen
+              ma<lb ed="#D" n="7" break="no"/>teriale futuri non est positum in rerum natura,
+              <lb ed="#D" n="8"/>ideo non repugnat, quod futurum quoad
+              mate<lb ed="#D" n="9" break="no"/>riale non eueniat. Concedendum tamen est, quod
+              <lb ed="#D" n="10"/>formaliter loquendo contradictionem inuoluit,
+              <lb ed="#D" n="11"/>quod futurum non sit futurum, sed materialiter
+              <lb ed="#D" n="12"/>nihil repugnat.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e1129">
+              <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Sequeretur eadem ratione
+              <lb ed="#D" n="14"/>quod non sit potentia in Deo ad hoc quod id quod
+              <lb ed="#D" n="15"/>est praesens, non sit, consequens est falsum, ergo.
+              <lb ed="#D" n="16"/>Probatur sequela. Quia est similis contradictio;
+              <lb ed="#D" n="17"/>sequitur enim quod res sit, &amp; non sit. Ad hoc
+              res<lb ed="#D" n="18" break="no"/>pondetur quod satis probabiliter dicitur, quod ad
+              <lb ed="#D" n="19"/>prasens non sit potentia vt non sit. Nam res dum
+              <lb ed="#D" n="20"/>est, necesse est quod sit, &amp; ex consequenti dum
+              <lb ed="#D" n="21"/>est, impossibile est quod non sit. Respondetur
+              se<lb ed="#D" n="22" break="no"/>cundo quod est discrimen inter praeteritum &amp;
+              prae<lb ed="#D" n="23" break="no"/>sens, quod id quod fit de praesenti a causa libera
+              <lb ed="#D" n="24"/>&amp; contingenti libere &amp; contingenter producitur,
+              <lb ed="#D" n="25"/>quoniam causa libera tunc vtitur sua libertate &amp;
+              <lb ed="#D" n="26"/>refundit in effectum quando actum illum
+              produ<lb ed="#D" n="27" break="no"/>cit, atque adeo in illo instanti in quo causa
+              pro<lb ed="#D" n="28" break="no"/>ducit effectum, posset non producere. At
+              praete<lb ed="#D" n="29" break="no"/>ritum cum sit positum in esse, non pendet aliquo
+              <lb ed="#D" n="30"/>modo ex libertate, vel contingentia causae.
+              Vn<lb ed="#D" n="31" break="no"/>de ad argumentum neganda sequela. Et ad
+              pro<lb ed="#D" n="32" break="no"/>bationem dico quod repugnantia est, quod res sit
+              <lb ed="#D" n="33"/>&amp; non sit &amp; ad hoc non est in Deo potentia. At
+              <lb ed="#D" n="34"/>non est aliqua implicatio, quod effectus qui
+              pro<lb ed="#D" n="35" break="no"/>ducitur in hoc instanti, non producatur in eodem
+              <lb ed="#D" n="36"/>instanti, nam tunc non est concedendum, quod
+              <lb ed="#D" n="37"/>effectus sit &amp; non sit, sed tantum conceditur quod
+              <lb ed="#D" n="38"/>non sit.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2malp-Dd1e1191">
+          <head xml:id="dbzsth-a2malp-Hd1e1193">Articulus 5</head>
+          <head xml:id="dbzsth-a2malp-Hd1e1195" type="question-title">Utrum Deus possit facere quae non facit</head>
+          <p xml:id="dbzsth-a2malp-d1e1198">
+            <lb ed="#D" n="39"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="40"/>Vtrum Deus possit facere, quae non facit?
+          </p>
+          <div xml:id="dbzsth-a2malp-Dd1e1205">
+            <head xml:id="dbzsth-a2malp-Hd1e1207">Summa textus</head>
+            <p xml:id="dbzsth-a2malp-d1e1209">
+              <lb ed="#D" n="41"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e1214">
+              <lb ed="#D" n="42"/>Conclusio est affirmatiua.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2malp-Dd1e1221">
+          <head xml:id="dbzsth-a2malp-Hd1e1223">Articulus 6</head>
+          <head xml:id="dbzsth-a2malp-Hd1e1225" type="question-title">Utrum Deus possit facere meliora ea quae facit</head>
+          <p xml:id="dbzsth-a2malp-d1e1228">
+            <lb ed="#D" n="43"/>ARTICVLVS SEXTVS.
+            <lb ed="#D" n="44"/>Vtrum Deus possit facere meliora ea, quae facit?
+          </p>
+          <div xml:id="dbzsth-a2malp-Dd1e1235">
+            <head xml:id="dbzsth-a2malp-Hd1e1237">Summa textus</head>
+            <p xml:id="dbzsth-a2malp-d1e1239">
+              <lb ed="#D" n="45"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e1244">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Deus potest facere res alias meliores
+              <lb ed="#D" n="47"/>&amp; substantialiter &amp; accidentaliter quam sint res
+              <lb ed="#D" n="48"/>factae ab ipso.
+              <lb ed="#D" n="49"/>Secunda conclusio. Deus facere posset ea quae facit
+              melio<lb ed="#D" n="50" break="no"/>ra accidentaliter.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e1258">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Deus non posset facere ea quae facit
+              me<lb ed="#D" n="52" break="no"/>liora essentialiter.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2malp-Dd1e1267">
+            <head xml:id="dbzsth-a2malp-Hd1e1269">Commentarium</head>
+            <p xml:id="dbzsth-a2malp-d1e1271">
+              <lb ed="#D" n="53"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e1276">
+              <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="initial"/> Nota quod haereticus Wirclef tenuit hunc
+              er<lb ed="#D" n="55" break="no"/>rorem, quod diuina potentia adaequatur his
+              <lb ed="#D" n="56"/>effectibus, quos fecit, ita vt nec posset alios
+              effe<lb ed="#D" n="57" break="no"/>ctus facere nec meliores. Petrus Abylardus
+              sequu<lb ed="#D" n="58" break="no"/>tus est hunc errorem, contra quem errorem
+              dis<cb ed="#D" n="b"/><lb ed="#D" n="59" break="no"/>putat Thomas Vualdensis in doctrinali fidei anti.
+              <lb ed="#D" n="60"/>quae a capite. 10. vsque ad 19.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e1296">
+              <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo quod conclusio D. Tho. articuli
+              <lb ed="#D" n="62"/>quinti, &amp; nart. 6. sunt de fide &amp; conclusio artic. 5.
+              <lb ed="#D" n="63"/>adeo est certa, vt oppositum sit haeresis manifesta.
+              <lb ed="#D" n="64"/>Illam probat D. Augustinus in libro de spiritu &amp;
+              <lb ed="#D" n="65"/>litera capite. 1. vbi in confirmationem eius adducit
+              <lb ed="#D" n="66"/>testimonium scripturae Mat. 19. apud homines
+              im<lb ed="#D" n="67" break="no"/>possibile est, apud Deum autem omnia sunt
+              possi<lb ed="#D" n="68" break="no"/>bilia. Item Matth. 26. qui est locus adductus aD.
+              <lb ed="#D" n="69"/>Tho. in argumento sed contra, articuli quinti.
+              Ra<lb ed="#D" n="70" break="no"/>tione probatur. Quoniam alias sequeretur, quod
+              <lb ed="#D" n="71"/>Deus non esset omnipotens &amp; eius potentia non esset
+              <lb ed="#D" n="72"/>infinita. Consequens aduersatur fidei, ergo. Hoc
+              <lb ed="#D" n="73"/>argumentum probat conclusionem tertij articuli.
+              <lb ed="#D" n="74"/>Quoniam si Deus non posset producere effectus
+              <lb ed="#D" n="75"/>perfectiores eius potentia limitaretur. Nam
+              daren<lb ed="#D" n="76" break="no"/>tur effectus perfectissimi, quibus perfectiores Deus
+              <lb ed="#D" n="77"/>non posset producere. Praeterea, absurdum est
+              di<lb ed="#D" n="78" break="no"/>cere, quod Deus non potest saluare omnes
+              homi<lb ed="#D" n="79" break="no"/>nes &amp; quod non potest eripere a poenis inferni
+              <lb ed="#D" n="80"/>homines damnatos, ergo fateri oportet quod
+              po<lb ed="#D" n="81" break="no"/>test Deus facere alios effectus praeter factos,
+              perfe<lb ed="#D" n="82" break="no"/>ctiores etiam in ordine gratiae. Fundamentum
+              er<lb ed="#D" n="83" break="no"/>roris Vuitclef fuit quia putauit ille, quod Deus non
+              <lb ed="#D" n="84"/>operabatur libere, sed necessitate naturae. Et ita
+              col<lb ed="#D" n="85" break="no"/>ligebat, quod erat determinatus ad producendum
+              <lb ed="#D" n="86"/>effectus quos produxit. Istud tamen fundamentum
+              <lb ed="#D" n="87"/>est haereticum.
+            </p>
+            <p xml:id="dbzsth-a2malp-d1e1358">
+              <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Notandum tertio circa solutionem ad primum
+              <lb ed="#D" n="89"/>quod Theologi solent distinguere in Deo
+              dupli<lb ed="#D" n="90" break="no"/>cem potentiam alteram absolutam, alteram
+              ordi<lb ed="#D" n="91" break="no"/>nariam seu ordinatam, absoluta dicitur illa
+              secun<lb ed="#D" n="92" break="no"/>dum quam potest Deus facere quicquid non
+              im<lb ed="#D" n="93" break="no"/>plicat contradictionem.
+            </p>
+            <div xml:id="dbzsth-a2malp-Dd1e1376">
+              <head xml:id="dbzsth-a2malp-Hd1e1378">Dubium 1</head>
+              <head xml:id="dbzsth-a2malp-Hd1e1380" type="question-title">Quid sit potentia ordinaria</head>
+              <p xml:id="dbzsth-a2malp-d1e1383">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est tamen, quid sit potentia
+                ordina<lb ed="#D" n="95" break="no"/>ria? Nam Diuus Thomas in solutione hac
+                vi<lb ed="#D" n="96" break="no"/>detur appellare potentiam ordinatam illam, quae
+                <lb ed="#D" n="97"/>est respectu eorum tantum quae Deus sciuit, voluit,
+                <lb ed="#D" n="98"/>ordinauit, quae sententia videtur falsa. Nam ego
+                <lb ed="#D" n="99"/>modo de potentia ordinaria possem non legere &amp;
+                <lb ed="#D" n="100"/>tamen Deus sciuit &amp; voluit oppositum, ergo.
+                Prae<lb ed="#D" n="101" break="no"/>terea secundum potentiam ordinatam quilibet
+                <lb ed="#D" n="102"/>peccator potest agere poenitentiam, dum est in hac
+                <lb ed="#D" n="103"/>vita, &amp; tamen oppositum Deus sciuit de multis
+                <lb ed="#D" n="104"/>peccatoribus, ergo.
+              </p>
+              <p xml:id="dbzsth-a2malp-d1e1410">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur ad hoc, quod potentia ordinaria
+                <lb ed="#D" n="106"/>illa vocatur, quae est secundum ordinem diuinum
+                <lb ed="#D" n="107"/>aliqua lege praefixum. Et ita dicendum est, quod
+                <lb ed="#D" n="108"/>secundum potentiam ordinariam, non potest
+                <lb ed="#D" n="109"/>damnatus saluari, quia lex diuina illud statuit. At
+                <lb ed="#D" n="110"/>vero viatores quantum ad omnia opera sua, etiam
+                <lb ed="#D" n="111"/>circa negotium salutis sunt liberi ad opposita
+                se<lb ed="#D" n="112" break="no"/>cundum potentiam ordinariam. Itaque licet Deus
+                <lb ed="#D" n="113"/>praesciuerit peccatum Iudae, &amp; statuerit eius
+                dam<lb ed="#D" n="114" break="no"/>nationem, ille nihilominus secundum ordinariam
+                <lb ed="#D" n="115"/>potentiam poterat &amp; non peccare, &amp; non
+                dam<lb ed="#D" n="116" break="no"/>nati, quia non erat lex communis diuina decernens
+                <lb ed="#D" n="117"/>oppositum.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

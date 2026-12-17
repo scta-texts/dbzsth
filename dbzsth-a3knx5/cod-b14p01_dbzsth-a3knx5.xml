@@ -1,0 +1,2243 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 55</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 55</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="498"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a3knx5"><!-- p1q55 -->
+        <head xml:id="dbzsth-a3knx5-Hd1e101">Quaestio 55</head>
+        <head xml:id="dbzsth-a3knx5-Hd1e103" type="question-title">De medio cognitionis angelicae</head>
+        <p xml:id="dbzsth-a3knx5-d1e106">
+          <lb ed="#D" n="8"/>QVAESTIO. LV.
+          <lb ed="#D" n="9"/>De medio cognitionis Angelicae.
+        </p>
+        <div xml:id="dbzsth-a3knx5-Dd1e113">
+          <head xml:id="dbzsth-a3knx5-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a3knx5-Hd1e117" type="question-title">Utrum angeli cognoscant omnia per suam substantiam</head>
+          <p xml:id="dbzsth-a3knx5-d1e120">
+            <lb ed="#D" n="10"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="11"/>Vpum Angeli cognoscant omnia per
+            <lb ed="#D" n="12"/>suam substantiam?
+          </p>
+          <div xml:id="dbzsth-a3knx5-Dd1e129">
+            <head xml:id="dbzsth-a3knx5-Hd1e131">Summa textus</head>
+            <p xml:id="dbzsth-a3knx5-d1e133">
+              <lb ed="#D" n="13"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e138">
+              <lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="initial"/> Condusio est. Solus Deus cognoscit omnia
+              <lb ed="#D" n="15"/>per suam essentiam. Ratio est. Quia sola
+              <lb ed="#D" n="16"/>Aessentia diuina in se simpliciter omnia
+              per<lb ed="#D" n="17" break="no"/>fecte comprehendit: essentia autem
+              Ange<lb ed="#D" n="18" break="no"/>li non comprehendit omnia, quia est
+              defer<lb ed="#D" n="19" break="no"/>minata ad certum genus &amp; speciem, ergo.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e155">
+              <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Secunda condlusio ad tertium. Angelus per suam
+              essen<lb ed="#D" n="21" break="no"/>tiam cognoscit omnia imperfecte secundum rationem
+              com<lb ed="#D" n="22" break="no"/>munem. Ratio est. Quia omnia quae sunt supra &amp; infra
+              <lb ed="#D" n="23"/>Angelum, sunt in substantia Angeli non secundum
+              pro<lb ed="#D" n="24" break="no"/>prias rationes, sed secundum rationem communem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3knx5-Dd1e170">
+            <head xml:id="dbzsth-a3knx5-Hd1e172">Commentarium</head>
+            <p xml:id="dbzsth-a3knx5-d1e174">
+              <lb ed="#D" n="25"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e179">
+              <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="initial"/> De materia huius quaestionis disputat schola
+              <lb ed="#D" n="27"/>cum Magistro in 2. distin. 5. Ante omnia in
+              <lb ed="#D" n="28"/>hoc articulo supponendum est tanquam
+              certissi<lb ed="#D" n="29" break="no"/>mum inueniri species intentionales sensibiles &amp;
+              <lb ed="#D" n="30"/>intelligibiles, quae sunt principia cognitionis
+              sensi<lb ed="#D" n="31" break="no"/>tiuae &amp; intellectiuae. Oppositum docuerunt
+              qui<lb ed="#D" n="32" break="no"/>dam Theologi Gregorius, Gabriel, Durandus &amp;
+              <lb ed="#D" n="33"/>alij in dist. citata. De qua re infra in q. 84.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e200">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo. Primam conclusionem articul,
+              <lb ed="#D" n="35"/>esse intelligendam de cognitione perfecta &amp;
+              di<lb ed="#D" n="36" break="no"/>stincta, vt patet ex secunda conclusione ad tertium.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e210">
+              <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Sed est argumentum contra rationem primae
+              <lb ed="#D" n="38"/>conclusionis. Essentia Angeli continet perfecte in
+              <lb ed="#D" n="39"/>esse intelligibili omnia quae possunt cadere in eius
+              <lb ed="#D" n="40"/>cognitionem, ergo per suam essentiam omnia
+              per<lb ed="#D" n="41" break="no"/>fecte cognoscit. Probatur antecedens. Ex ipsa
+              es<lb ed="#D" n="42" break="no"/>sentia Angeli tanquam ex radice dimanant quasi
+              <lb ed="#D" n="43"/>propriae passiones naturali resultantia species intel.
+              <lb ed="#D" n="44"/>ligibiles omnium creaturarum pertinentium ad
+              na<lb ed="#D" n="45" break="no"/>turae ordinem, ergo essentia angeli in sua virtute
+              e<lb ed="#D" n="46" break="no"/>minenti continet omnes creaturas in esse
+              intelligi<lb ed="#D" n="47" break="no"/>bili. Patet consequentia. Quia nihil potest
+              conti<lb ed="#D" n="48" break="no"/>neri in propria passione, quod non contineatur
+              e<lb ed="#D" n="49" break="no"/>minentius in ipsa substantia. Confirmatur. Diuina
+              <lb ed="#D" n="50"/>essentia eo quod est forma eminenter continens in
+              <lb ed="#D" n="51"/>esse intelligibili, omnes creaturas possibiles, est
+              ad<lb ed="#D" n="52" break="no"/>aequata forma diuini intellectus ad cognoscendum
+              <lb ed="#D" n="53"/>omnia, ergo si essentia angeli continet eminenter
+              <lb ed="#D" n="54"/>in esse intelligibili omnes creaturas, erit forma
+              <lb ed="#D" n="55"/>adaequata angelici intellectus.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e256">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur, quod difficultas huius
+              argumen<lb ed="#D" n="57" break="no"/>ti explicanda est articu. sequenti. Sed quod attinet
+              <lb ed="#D" n="58"/>ad praesens dicimus, non satis esse, vt angelus
+              intel<lb ed="#D" n="59" break="no"/>ligat omnia per suam essentiam, quod sua essentia
+              <lb ed="#D" n="60"/>contineat eminenter omnia in esse intelligibili, sed
+              <lb ed="#D" n="61"/>necessarium erat, vt contineret formaliter omnia
+              <lb ed="#D" n="62"/>in esse intelligibili. Id est, quod esset similitudo
+              <lb ed="#D" n="63"/>formalis rerum cognoscibilium ita vt seipsa &amp; non
+              <lb ed="#D" n="64"/>alia specie mediante esset principium formale
+              co<lb ed="#D" n="65" break="no"/>gnitionis. Vnde negatur consequentia, si
+              conse<lb ed="#D" n="66" break="no"/>quens intelligatur in prima acceptione. Quia
+              de<lb ed="#D" n="67" break="no"/>berent contineri formaliter.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e288">
+              <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem negatur antecedens, imo
+              <lb ed="#D" n="69"/>diuina essentia licet in esse entitatiuo non
+              formali<lb ed="#D" n="70" break="no"/>ter contineat omnia, sed eminenter: tamen in esse
+              <lb ed="#D" n="71"/>intelligibili omnia continet formaliter eminenter,
+              <lb ed="#D" n="72"/>eo quod ipsa diuina essentia est similitudo
+              exactissi<lb ed="#D" n="73" break="no"/>ma repraesentans omnia formaliter, atque ita non
+              <lb ed="#D" n="74"/>solum habet esse principium productiuum rerum
+              <lb ed="#D" n="75"/>omnium &amp; ipsarum specierum intelligibilium, sed
+              <lb ed="#D" n="76"/>etiam ipsamet essentia, est species intelligibilis
+              for<lb ed="#D" n="77" break="no"/>malis rerum omnium.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3knx5-Dd1e315">
+          <head xml:id="dbzsth-a3knx5-Hd1e317">Articulus 2</head>
+          <head xml:id="dbzsth-a3knx5-Hd1e319" type="question-title">Utrum angeli intelligant per species a rebus acceptas</head>
+          <p xml:id="dbzsth-a3knx5-d1e322">
+            <lb ed="#D" n="78"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="79"/>Vtrum Angeli intelligant per species
+            <lb ed="#D" n="80"/>a rebus acceptas?
+          </p>
+          <div xml:id="dbzsth-a3knx5-Dd1e331">
+            <head xml:id="dbzsth-a3knx5-Hd1e333">Summa textus</head>
+            <p xml:id="dbzsth-a3knx5-d1e335">
+              <lb ed="#D" n="81"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e340">
+              <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Angelus intelligit per species sibi
+              conna<lb ed="#D" n="83" break="no"/>turales neque a rebus acceptas. Prima ratio est. Quia!
+              <lb ed="#D" n="84"/>potentia intellectiua in substantys spiritualibus &amp;
+              <lb ed="#D" n="85"/>superioribus debet esse completa, quemadmodum suprema
+              cor<lb ed="#D" n="86" break="no"/>pora caelestia habent potentiam totaliter perfectam per formam.
+              <lb ed="#D" n="87"/>Secunda ratio procedit ex modo essendi. Quia Angeli sunt
+              <lb ed="#D" n="88"/>naturaliter a corporibus abstracti totaliter, ergo ad
+              operatio<lb ed="#D" n="89" break="no"/>nem intelligendi non recipiunt formas intelligibiles ab ipsis
+              <lb ed="#D" n="90"/>corporibus.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3knx5-Dd1e364">
+            <head xml:id="dbzsth-a3knx5-Hd1e366">Commentarium</head>
+            <p xml:id="dbzsth-a3knx5-d1e368">
+              <lb ed="#D" n="91"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e373">
+              <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="initial"/> Contra conclusionem articuli tenent multi
+              <lb ed="#D" n="93"/>Theologi. Durandus in 2. senten. dist. 3. q
+              <lb ed="#D" n="94"/>6. docet angelum non intelligere per species
+              intel<lb ed="#D" n="95" break="no"/>ligibiles sibi connaturales, neque acceptas a rebus.
+              <lb ed="#D" n="96"/>Existimat enim merum esse figmentum ponere
+              in<lb ed="#D" n="97" break="no"/>tentionales species, siue in nobis, siue in angelis,
+              <lb ed="#D" n="98"/>Vnde inquit, quod cognitio tam nostra quam
+              an<lb ed="#D" n="99" break="no"/>gelica sit per praesentialitatem obiecti, siue in
+              seip<lb ed="#D" n="100" break="no"/>so, siue in sua causa. Hanc sententiam docuit
+              Hen<lb ed="#D" n="101" break="no"/>ricus quodlibus 5. art. 13. sed nos infra q. 84.
+              osten<lb ed="#D" n="102" break="no"/>demus esse maius figmentum negare huiusmodi
+              <lb ed="#D" n="103"/>species intentionales esse principium cognitionis.
+              <lb ed="#D" n="104"/>Haec sententia Durandi multum deficit in eo quod
+              <lb ed="#D" n="105"/>non explicat, quomodo obiectum sua
+              praesentiali<lb ed="#D" n="106" break="no"/>tate concurrat ad angelicam cognitionem:
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e409">
+              <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Scotus in 2. sent. 3. d. quaestio. 10. dicit tria.
+              Pri<lb ed="#D" n="108" break="no"/>mum est, quod angelus recipit species sibi
+              con<lb ed="#D" n="109" break="no"/>creatas a Deo, repraesentantes substantias
+              spiritua<lb ed="#D" n="110" break="no"/>les &amp; quidditates rerum materialium genericas &amp;
+              <lb ed="#D" n="111"/>specificas. Probatur. Nam pertinebat ad
+              prima<lb ed="#D" n="112" break="no"/>riam angeli perfectionem, harum rerum cognitio,
+              <lb ed="#D" n="113"/>ergo ad autorem naturae angelicae spectabat, quod
+              <lb ed="#D" n="114"/>conferret angelo has species, quae essent principia
+              <lb ed="#D" n="115"/>huiusmodi cognitionis. Dicit secundo, quod si
+              an<lb ed="#D" n="116" break="no"/>gelo non essent concreatae huiusmodi species,
+              po<lb ed="#D" n="117" break="no"/>terat ipse virtute naturali a rebus colligere. Et
+              pro<lb ed="#D" n="118" break="no"/>bat, quia quaelibet natura quando est extra suam
+              <pb ed="#D" n="499"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>perfectionem, potest proprijs viribus se reducere
+              <lb ed="#D" n="2"/>ad suam perfectionem, ergo si angelus careret
+              spe<lb ed="#D" n="3" break="no"/>ciebus intelligibilibus, poterat eas propria virtute
+              <lb ed="#D" n="4"/>acquirere. Confirmatur. Si Deus modo crearet
+              ali<lb ed="#D" n="5" break="no"/>quam nouam creaturam, cuius angelus non
+              acce<lb ed="#D" n="6" break="no"/>pit species in sui creatione, nihilominus Angelus
+              <lb ed="#D" n="7"/>poterat illam cognoscere, ergo posset colligere
+              <lb ed="#D" n="8"/>speciem intelligibilem ab ipsamet creatura.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e460">
+              <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> In his duobus dictis conuenit etiam D.
+              Bona<lb ed="#D" n="10" break="no"/>uentura, eadem dist. q. 2. Dicit tertio Scotus,
+              An<lb ed="#D" n="11" break="no"/>gelus a principio suae productionis non accepit
+              <lb ed="#D" n="12"/>species repraesentantes indiuidua materialia, &amp; ea
+              <lb ed="#D" n="13"/>quae contingenter veniunt, &amp; futura contingentia,
+              <lb ed="#D" n="14"/>&amp; ea quae pendent ex libero arbitrio, sed omnium
+              <lb ed="#D" n="15"/>horum species intelligibiles colligit ab ipsis rebus.
+              <lb ed="#D" n="16"/>In hoc tertio dicto conuenit Richardus in eadem
+              <lb ed="#D" n="17"/>distin. q. 6. Aureolus apud Capreolum in eadem
+              <lb ed="#D" n="18"/>distin. q. 2. &amp; alij nonnulli ibi.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e486">
+              <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Et probatur haec sententia, quia si angelus
+              ac<lb ed="#D" n="20" break="no"/>cepit omnium rerum singularium species sibi
+              con<lb ed="#D" n="21" break="no"/>genitas: sequitur, quod huiusmodi species
+              intelli<lb ed="#D" n="22" break="no"/>gibiles sint infinitae. Consequens est falsum, ergo.
+              <lb ed="#D" n="23"/>Sequela probatur. Singularia &amp; indiuidua
+              materia<lb ed="#D" n="24" break="no"/>lia nullam habent determinationem in aliquo
+              nu<lb ed="#D" n="25" break="no"/>mero determinato, ergo species intelligibiles quae
+              <lb ed="#D" n="26"/>deberent esse in angelo paratae ad cognitionem
+              sin<lb ed="#D" n="27" break="no"/>gularium, deberent esse infinitae.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e509">
+              <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Intellectus angelicus ad cognitionem
+              <lb ed="#D" n="29"/>intuitiuam habendam cuiusuis rei singularis,
+              pen<lb ed="#D" n="30" break="no"/>det necessario ex praesentialitate rei, ergo accipit
+              a<lb ed="#D" n="31" break="no"/>liquam immutationem a re singulari praesenti sed
+              <lb ed="#D" n="32"/>haec immutatio non potest aliter fieri, quam per
+              <lb ed="#D" n="33"/>speciem causatam ab ipsa re in intellectu angelico,
+              <lb ed="#D" n="34"/>ergo.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e528">
+              <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Tertio probatur. Quia ex opposita sententia
+              se<lb ed="#D" n="36" break="no"/>quitur, quod angelus virtute naturali potest
+              co<lb ed="#D" n="37" break="no"/>gnoscere futura contingentia. Consequens est
+              fal<lb ed="#D" n="38" break="no"/>sum. Quia eiusmodi cognitio est propria Deo, vt
+              <lb ed="#D" n="39"/>docet Damascenus lib. 2. de fide. Probatur
+              seque<lb ed="#D" n="40" break="no"/>la. Quia angelus iuxta oppositam sententiam habet
+              <lb ed="#D" n="41"/>species sibi connaturales, quae repraesentant futura
+              <lb ed="#D" n="42"/>contingentia v. g. habet speciem Antichristi, qui est
+              <lb ed="#D" n="43"/>futurus, ergo per illam speciem poterit angelus iam
+              <lb ed="#D" n="44"/>nunc cognoscere Antichristum futurum.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e553">
+              <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Quando aliquis effectus naturalis est
+              <lb ed="#D" n="46"/>producibilis per aliquam causam mediam, non
+              con<lb ed="#D" n="47" break="no"/>sueuit Deus illum se solo producere, quia in hoc
+              <lb ed="#D" n="48"/>voluit dignificare creaturas, vt mediante illarum
+              o<lb ed="#D" n="49" break="no"/>peratione producat tales effectus Deus: sed species
+              <lb ed="#D" n="50"/>intelligibiles repraesentantes res singulares sunt
+              <lb ed="#D" n="51"/>producibiles mediantibus ipsis rebus singularibus,
+              <lb ed="#D" n="52"/>ergo non est credibile, quod a solo Deo sint creatae
+              <lb ed="#D" n="53"/>&amp; productae in intellectu angelico. Confirmatur,
+              <lb ed="#D" n="54"/>&amp; simul impugnatur prima ratio D. Thom.
+              Com<lb ed="#D" n="55" break="no"/>plementum corporum caelestium non est causabile
+              <lb ed="#D" n="56"/>mediante actione alicuius inferioris creaturae, quia
+              <lb ed="#D" n="57"/>talia corpora non recipiunt impressionem
+              inferio<lb ed="#D" n="58" break="no"/>ris causae: at vero complementum potentiae
+              intel<lb ed="#D" n="59" break="no"/>lectiuae angelicae communicabile est ab inferiori
+              <lb ed="#D" n="60"/>causa, quoniam species intelligibiles
+              communica<lb ed="#D" n="61" break="no"/>biles sunt a proprijs obiectis, ergo non est aequa
+              ra<lb ed="#D" n="62" break="no"/>tio de complemento angeli &amp; caelestis corporis.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e596">
+              <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Quinto arguitur argumento Durandi. Nam
+              <lb ed="#D" n="64"/>Diuus Thomas loquitur in illa ratione de
+              comple<lb ed="#D" n="65" break="no"/>mento substantiali, vel accidentali, si primum, non
+              <lb ed="#D" n="66"/>est ad propositum, quoniam complementum
+              sub<lb ed="#D" n="67" break="no"/>stantiale non fit in angelis per species intelligibiles,
+              <lb ed="#D" n="68"/>sed per substantiam suam: si secundum, tunc sic
+              <lb ed="#D" n="69"/>argumentor. Primo, Nam D. Thom. assumit
+              fal<lb ed="#D" n="70" break="no"/>sum, quoniam corpora caelestia non habent in
+              pri<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>ma sua creatione totum accidentarium
+              comple<lb ed="#D" n="72" break="no"/>mentum: etenim luna &amp; stellae varijs modis
+              illu<lb ed="#D" n="73" break="no"/>minantur a sole accidentarie secundum diuersos.
+              <lb ed="#D" n="74"/>aspectus ad solem. Irem ex ista ratione probaret
+              <lb ed="#D" n="75"/>Diuus Thomas Angelum simul cum natura
+              rece<lb ed="#D" n="76" break="no"/>pisse omnem perfectionem accidentariam quam
+              <lb ed="#D" n="77"/>potest habere v. g. actualem cognitionem omnium
+              <lb ed="#D" n="78"/>rerum ab ipso cognoscibilium, hoc autem est
+              fal<lb ed="#D" n="79" break="no"/>sum, ergo. Sequela probatur. Quia haec cognitio
+              <lb ed="#D" n="80"/>est complementum accidentarium angelicae
+              na<lb ed="#D" n="81" break="no"/>turae.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e642">
+              <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Sexto arguitur ex Diuo Aug. lib. 12. de
+              Trini<lb ed="#D" n="83" break="no"/>tate c. 7. vbi ait, Quod ex nouitate rerum quae
+              ten<lb ed="#D" n="84" break="no"/>pore contingunt, afficiuntur carnales sensus
+              homi<lb ed="#D" n="85" break="no"/>num &amp; reliquorum animalium, &amp; etiam caelestes
+              <lb ed="#D" n="86"/>sensus angelorum: sed eiusmodi affectio ex istis
+              re<lb ed="#D" n="87" break="no"/>bus proueniens in sensibus angelicis non fit aliter
+              <lb ed="#D" n="88"/>quam per nouam receptionem specierum, ergo.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e662">
+              <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Denique arguitur. Si omnes species rerum
+              co<lb ed="#D" n="90" break="no"/>gnoscibilium sunt angelo connaturales &amp;
+              conge<lb ed="#D" n="91" break="no"/>nitae, sequitur, quod tot essent propriae passiones
+              <lb ed="#D" n="92"/>illius quod videtur repugnare simplicitati
+              ange<lb ed="#D" n="93" break="no"/>licae naturae.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e676">
+              <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> His tamen non obstantibus respondetur, quod
+              <lb ed="#D" n="95"/>sententia D. Thom. est multo probabilior, in qua
+              <lb ed="#D" n="96"/>conueniunt plurimi Theologi, scilicet, Albertus
+              <lb ed="#D" n="97"/>Magnus in 2. dist. 3. artic. 15. Marsilius in 2. quaest.
+              <lb ed="#D" n="98"/>7. articul. 1. conclusione 6. Maioris in 2.
+              Senten<lb ed="#D" n="99" break="no"/>tiarum dist. 3. quaest. 3. D. Bonauentura vbi supra,
+              <lb ed="#D" n="100"/>qui licet de possibili putet angelum posse colligere
+              <lb ed="#D" n="101"/>species a rebus, tamen de facto ait accepisse simul
+              <lb ed="#D" n="102"/>cum natura omnium rerum intelligibiles species.
+              <lb ed="#D" n="103"/>Denique tota schola discipulorum D. Thom.
+              se<lb ed="#D" n="104" break="no"/>quitur hanc sententiam. Et probatur primo ex D.
+              <lb ed="#D" n="105"/>August. lib. 1. super Genes. ad literam, cap. 8. cuius
+              <lb ed="#D" n="106"/>verba referuntur in corpore articuli, &amp; in solutio.
+              <lb ed="#D" n="107"/>ne ad primum.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e710">
+              Item ex D. Dionys. citato in
+              argu<lb ed="#D" n="108" break="no"/>mento sed contra. Secundo probatur. Quia ex
+              op<lb ed="#D" n="109" break="no"/>posita sententia sequitur quod angelus in primo
+              <lb ed="#D" n="110"/>instanti suae creationis non fuerit perfecte sapiens,
+              <lb ed="#D" n="111"/>imo quod habuerit ignorantiam congenitam.
+              Pro<lb ed="#D" n="112" break="no"/>batur sequela, maxime si dicatur angelum nullam
+              <lb ed="#D" n="113"/>accepisse intelligibilem speciem simul cum natura,
+              <lb ed="#D" n="114"/>sed omnes acquisiuisse propria operatione, vt
+              pu<lb ed="#D" n="115" break="no"/>tat Alexander Alens. in 2. parte quaest. 24. membro
+              <lb ed="#D" n="116"/>2. &amp; 3. Falsitas vero consequentis probatur ex illo
+              <lb ed="#D" n="117"/>Ezech. 28, vbi dicitur in figura Regis Babylonis
+              <lb ed="#D" n="118"/>supremo angelo, tu Cherub signaculum
+              similitu<lb ed="#D" n="119" break="no"/>dinis plenus sapientia &amp;c. vsque ad illud perfectus
+              <lb ed="#D" n="120"/>in vijs tuis a die conditionis tuae, haec autem
+              perfe<lb ed="#D" n="121" break="no"/>ctio in angelo non est alia quam cognitionis &amp;
+              vo<lb ed="#D" n="122" break="no"/>luntatis.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e745">
+              Tertio probatur. Res corporales, non
+              pos<lb ed="#D" n="123" break="no"/>sunt propria virtute agere in spiritum, &amp; multo
+              <lb ed="#D" n="124"/>minus qualitatem aliquam spiritualem producere,
+              <lb ed="#D" n="125"/>ergo non possunt producere speciem
+              intelligibi<lb ed="#D" n="126" break="no"/>lem in intellectu angelico.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e756">
+              Confirmatur. Species
+              <lb ed="#D" n="127"/>producta a corpore necessario debet esse extensa,
+              <lb ed="#D" n="128"/>ira vt vna pars respondeat parti corporis
+              produ<lb ed="#D" n="129" break="no"/>centis illam, &amp; alia alij, sed huiusmodi species
+              im<lb ed="#D" n="130" break="no"/>mediate producta a corpore repugnat intellectui
+              <lb ed="#D" n="131"/>angelico quia intellectus angelicus est omnino
+              in<lb ed="#D" n="132" break="no"/>diuisibilis, ergo. Quod si quis dicat hoc
+              argumen<lb ed="#D" n="133" break="no"/>tum conuincere quod res corporea non possit
+              pro<lb ed="#D" n="134" break="no"/>ducere speciem intelligibilem in intellectu
+              angeli<lb ed="#D" n="135" break="no"/>co propria virtute, tamen non probat, quod
+              intel<lb ed="#D" n="136" break="no"/>lectus angelicus non possit propria virtute
+              collige<lb ed="#D" n="137" break="no"/>re species a rebus corporalibus, quemadmodum
+              <lb ed="#D" n="138"/>nos virtute intellectus agentis colligimus species
+              <lb ed="#D" n="139"/>intelligibiles a phantasmatibus.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e787">
+              <lb ed="#D" n="140"/><milestone ed="#D" unit="p" rend="indent"/> Tunc arguitur quarto. Si angelus non habet
+              <pb ed="#D" n="500"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>species rerum naturalium sibi concreatas, non
+              po<lb ed="#D" n="2" break="no"/>terit applicare suam virtutem ad ipsas res
+              materia<lb ed="#D" n="3" break="no"/>les, ergo neque etiam poterit actione propria ab.
+              <lb ed="#D" n="4"/>strahere species ab ipsis rebus. Consequentia
+              pro<lb ed="#D" n="5" break="no"/>batur. Quoniam angelus non poterit gperari circa
+              <lb ed="#D" n="6"/>illud obiectum, cui non habet applicatam suam
+              vir<lb ed="#D" n="7" break="no"/>tutem. Antecedens probatur. Quia angelus non
+              <lb ed="#D" n="8"/>potest applicare suam virtutem applicatione
+              yo<lb ed="#D" n="9" break="no"/>luntaria ad subiectam incognitum, quoniam
+              vo<lb ed="#D" n="10" break="no"/>luntas non operatur nisi praesupposita cognitione
+              <lb ed="#D" n="11"/>rei, circa quam homo vult operari, ergo angelus
+              <lb ed="#D" n="12"/>ad singularia, sibi omnino incognita, non poterit
+              ap<lb ed="#D" n="13" break="no"/>plicare suam virtutem vt inde abstrahat species
+              in<lb ed="#D" n="14" break="no"/>telligibiles.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e828">
+              Confirmatur. Quoniam sequeretur
+              an<lb ed="#D" n="15" break="no"/>gelum non posse cognoscere singularia distantia
+              se<lb ed="#D" n="16" break="no"/>cundum locum. Consequens videtur falsum, licet
+              <lb ed="#D" n="17"/>concedatur ab Scoto, quia multum derogat
+              perfe<lb ed="#D" n="18" break="no"/>ctioni angelicae cognitionis. Sequela probatur
+              quo<lb ed="#D" n="19" break="no"/>niam angelus non potest operari circa rem
+              distan<lb ed="#D" n="20" break="no"/>tem secundum locum, ergo non poterit operari
+              o<lb ed="#D" n="21" break="no"/>peratione realiter abstractiua specierum, a
+              singula<lb ed="#D" n="22" break="no"/>ribus distantibus secundum locum. Et denique
+              con<lb ed="#D" n="23" break="no"/>clusio D. Tho. probatur ratione, quae colligitur in
+              <lb ed="#D" n="24"/>solutione ad secundum. Non potest fieri transitus
+              <lb ed="#D" n="25"/>ab extremo, ad extremum nisi per medium, sed esse,
+              <lb ed="#D" n="26"/>quod habet forma in re pure materiali, &amp; esse, quod
+              <lb ed="#D" n="27"/>habet in intellectu sunt duo extrema, quorum
+              me<lb ed="#D" n="28" break="no"/>dium est, esse quod habet in imaginatiua &amp;
+              phan<lb ed="#D" n="29" break="no"/>tasia, ergo cum intellectus angeli formam pure
+              ma<lb ed="#D" n="30" break="no"/>terialem non possit deducere per hoc medium, quia
+              <lb ed="#D" n="31"/>non habet imaginatiuam potentiam, non poterit
+              <lb ed="#D" n="32"/>eam perducere ad esse immateriale, quod habet in
+              <lb ed="#D" n="33"/>intellectu.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e872">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Sed arguit Scotus contra hanc rationem, esse
+              <lb ed="#D" n="35"/>quod habet forma in imaginatione, vel est medium
+              <lb ed="#D" n="36"/>ex parte obiecti cognoscibilis, vel ex parte potentiae
+              <lb ed="#D" n="37"/>cognoscitiuae. Primum dici non potest, quia alias
+              <lb ed="#D" n="38"/>nullus intellectus etiam diuinus posset cognoscere
+              <lb ed="#D" n="39"/>rem singularem, nisi prius illam deduceret, ad hoc
+              <lb ed="#D" n="40"/>medium: secundum vero siue verum sit fiue
+              fal<lb ed="#D" n="41" break="no"/>sum, est impertinens, quoniam id quod est
+              me<lb ed="#D" n="42" break="no"/>dium respectu debilioris potentiae, non est
+              necessa<lb ed="#D" n="43" break="no"/>rium respectu potentiae superioris &amp; efficacioris v.
+              <lb ed="#D" n="44"/>quod. Calor vt quatuor est medium ad calorem vt
+              o<lb ed="#D" n="45" break="no"/>cto respectu potentiae calefactiuae imperfectae,
+              <lb ed="#D" n="46"/>quae non potest subito, sed paulatim perducere
+              <lb ed="#D" n="47"/>passum ad calorem vt octo: at vero respectu
+              po<lb ed="#D" n="48" break="no"/>tentiae calefactiuae perfectae independentis a
+              tem<lb ed="#D" n="49" break="no"/>pore non est medium necessarium calor vt
+              qua<lb ed="#D" n="50" break="no"/>tuor ad calorem vt octo, sed subito simul talis
+              po<lb ed="#D" n="51" break="no"/>tentia producit calorem vt octo, ergo
+              proportiona<lb ed="#D" n="52" break="no"/>biliter quamuis esse in imaginatione sit medium
+              res<lb ed="#D" n="53" break="no"/>pectu intellectiue potentiae imperfecte, qualis est
+              no<lb ed="#D" n="54" break="no"/>ster intellectus, non tamen inde colligitur quod sit
+              <lb ed="#D" n="55"/>medium necessarium respectu angelici intellectus.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e923">
+              <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur cum Caietano, quod esse in
+              ima<lb ed="#D" n="57" break="no"/>ginatione est medium necessarium, non solum ex
+              <lb ed="#D" n="58"/>parte obiecti, sed ex parte potentiae, non quidem
+              <lb ed="#D" n="59"/>obiecti terminatiui, quod conuincit argumentum
+              <lb ed="#D" n="60"/>Scoti, sed ex parte obiecti motiui, vbi opus fuerit,
+              <lb ed="#D" n="61"/>quod obiectum materiale sit obiectum motiuum
+              <lb ed="#D" n="62"/>intellectus. Quapropter ratio D. Tho. ad hoc
+              redu<lb ed="#D" n="63" break="no"/>citur, quod res pure materialis non potest mouere
+              <lb ed="#D" n="64"/>immediate potentiam intellectiuam, sed
+              necessa<lb ed="#D" n="65" break="no"/>rium est, vt prius sit in imaginatione. Ratio est,
+              <lb ed="#D" n="66"/>quia iuxta sententiam Dionys. cap. 7. de diuinis
+              <lb ed="#D" n="67"/>nominibus, supremum infimi attingit infimum
+              su<lb ed="#D" n="68" break="no"/>premi, hinc ergo prouenit, quod iste ordo praefixus
+              <lb ed="#D" n="69"/>sit a natura, vt res inferioris ordinis, non
+              attin<lb ed="#D" n="70" break="no"/>gat rem superioris ordinis, nisi prius
+              constitua<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>tur in supremo gradu sui ordinis: tunc enim habet
+              <lb ed="#D" n="72"/>aliqualem proportionem cum re superioris
+              ordi<lb ed="#D" n="73" break="no"/>nis. Et ita videmus, quod natura elementalis non
+              <lb ed="#D" n="74"/>attingit corpora caelestia nisi secundum partem
+              su<lb ed="#D" n="75" break="no"/>premam sui ordinis, quae est ignis. Ita in praesenti
+              <lb ed="#D" n="76"/>res materialis nequit mouere potentiam
+              intellecti<lb ed="#D" n="77" break="no"/>uam ad cognitionem sui, nisi prius fuerit constituta
+              <lb ed="#D" n="78"/>in imaginatiua, quod est supremum esse in ordine
+              <lb ed="#D" n="79"/>naturae materialis. Haec ratio sic explicata
+              sufficien<lb ed="#D" n="80" break="no"/>ter probat rationem D. Thom.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e982">
+              <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Quod siquis obijciat, satis esse vt angelus possit
+              <lb ed="#D" n="82"/>colligere species a rebus materialibus, quod res
+              ma<lb ed="#D" n="83" break="no"/>terialis habeat esse eleuatum in suo ordine in
+              ima<lb ed="#D" n="84" break="no"/>ginatiua hominis. Respondetur, quod intellectus
+              <lb ed="#D" n="85"/>angeli non habet vnionem cum imaginatiua
+              homi<lb ed="#D" n="86" break="no"/>nis in illo ordine naturae intellectualis, cum
+              natu<lb ed="#D" n="87" break="no"/>ra materiali, quia angelus non est infimum
+              supre<lb ed="#D" n="88" break="no"/>mi, sed anima rationalis est infimum naturae
+              intelle<lb ed="#D" n="89" break="no"/>ctualis, &amp; ita habet naturalem vnionem cum
+              orga<lb ed="#D" n="90" break="no"/>no corporeo, in quo natura corporalis est in
+              supre<lb ed="#D" n="91" break="no"/>mo sui ordinis.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e1009">
+              <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumentum pro secundo dicto Scoti
+              nega<lb ed="#D" n="93" break="no"/>tur antecedens. Instantia est manifesta in motu
+              <lb ed="#D" n="94"/>corporum caelestium, qui pertinet ad eorum
+              natu<lb ed="#D" n="95" break="no"/>ralem perfectionem, &amp; tamen si caelum quiesceret,
+              <lb ed="#D" n="96"/>non poterit propria virtute seipsum reducere ad
+              <lb ed="#D" n="97"/>motum. Item, si Deus crearet hominem sine
+              ocu<lb ed="#D" n="98" break="no"/>lis, non poterit ille propria virtute acquirere
+              po<lb ed="#D" n="99" break="no"/>tentiam videndi.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e1030">
+              Ad confirmationem dicitur, quod
+              <lb ed="#D" n="100"/>in illo casu angelus non posset cognoscere illam
+              <lb ed="#D" n="101"/>substantiam nisi noua species illi infunderetur a
+              <lb ed="#D" n="102"/>Deo: tunc vero pertineret ad ipsum Deum
+              con<lb ed="#D" n="103" break="no"/>ferre angelo nouam speciem. An vero illa
+              spe<lb ed="#D" n="104" break="no"/>cies esset debita ab ipso Deo, vt autore naturae, an
+              <lb ed="#D" n="105"/>potius esset infusio supernaturalis supra ordinem
+              <lb ed="#D" n="106"/>naturae. dubitari merito potest. Nam videtur,
+              <lb ed="#D" n="107"/>quod esset debita angelicae naturae huiusmodi
+              spe<lb ed="#D" n="108" break="no"/>cies, quia quamuis productio illius nouae
+              substan<lb ed="#D" n="109" break="no"/>tiae, esset supra ordinem naturae iam
+              constitu<lb ed="#D" n="110" break="no"/>tum a Deo, tamen creatura producta pertinebat
+              <lb ed="#D" n="111"/>ad ordinem vniuersi: esset enim ens limitatum ad
+              <lb ed="#D" n="112"/>genus &amp; speciem substantiae, &amp; haberet realem
+              <lb ed="#D" n="113"/>habitudinem ad alias creaturas, ergo ad
+              auto<lb ed="#D" n="114" break="no"/>rem vniuersi pertinebat, vt huiusmodi creatura
+              <lb ed="#D" n="115"/>non esset incognita angelo iam creato, quoniam
+              <lb ed="#D" n="116"/>haberet ignorantiam vniuersi, non cognoscens
+              <lb ed="#D" n="117"/>optimam partem illius. Nihilominus pro altera
+              <lb ed="#D" n="118"/>parte est argumentum. quoniam natura
+              supre<lb ed="#D" n="119" break="no"/>mi angeli qui creatus est a Deo, finita est non
+              <lb ed="#D" n="120"/>solum in sua quidditate &amp; esse, sed etiam in
+              <lb ed="#D" n="121"/>propria operatione, quae proficiscitur ex principijs
+              <lb ed="#D" n="122"/>&amp; potentijs operatiuis naturaliter sibi debitis,
+              er<lb ed="#D" n="123" break="no"/>go autor naturae vt sic non confert maiorem aliam
+              <lb ed="#D" n="124"/>perfectionem quam sit illa quae ex proprijs &amp; ex
+              <lb ed="#D" n="125"/>quidditate proficiscitur: sed illa species quae
+              infun<lb ed="#D" n="126" break="no"/>deretur a Deo de nouo, non esset propria passio
+              <lb ed="#D" n="127"/>angeli, alias modo deficeret ei aliqua propria
+              pas<lb ed="#D" n="128" break="no"/>sio.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e1096">
+              <lb ed="#D" n="129"/><milestone ed="#D" unit="p" rend="indent"/> Propter haec argumenta, problematice vtraque
+              <lb ed="#D" n="130"/>pars poterit sustineri. Ad argumentum prioris
+              <lb ed="#D" n="131"/>partis dicitur, quod illa creatura de nouo creata
+              <lb ed="#D" n="132"/>a Deo est supra ordinem istius vniuersi, neque
+              ha<lb ed="#D" n="133" break="no"/>beret commercium cum isto vniuerso in sua
+              ope<lb ed="#D" n="134" break="no"/>ratione. Neque obstat metaphysice loquendo,
+              <lb ed="#D" n="135"/>quod conueniret cum hoc vniuerso in genere
+              sub<lb ed="#D" n="136" break="no"/>stantiae, &amp; cum angelis in genere substantiae
+              intel<lb ed="#D" n="137" break="no"/>lectualis, quoniam hoc vniuersum perfectissimum
+              <lb ed="#D" n="138"/>est in ordine ad finem naturalem, vnde quidquid
+              <lb ed="#D" n="139"/>superaddatur supra naturam est. Ad
+              argumen<lb ed="#D" n="140" break="no"/>tum vero pro altera parte potest dici, quod
+              quem<pb ed="#D" n="501"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>admodum aqua, vel lapis ascendit sursum
+              quam<lb ed="#D" n="2" break="no"/>uis secundum propriam speciem non habeat
+              prin<lb ed="#D" n="3" break="no"/>cipium naturale ad talem motum, nihilominus
+              <lb ed="#D" n="4"/>ille motus non dicitur supernaturalis, quando est
+              <lb ed="#D" n="5"/>necessarius ad supplendum vacuum, imo
+              simplici<lb ed="#D" n="6" break="no"/>ter est naturalissimus, quia conuenit aquae in
+              quan<lb ed="#D" n="7" break="no"/>tum est pars vniuersi, vt moueatur sursum,
+              quan<lb ed="#D" n="8" break="no"/>do opus fuerit propter bonum vniuersi: ita in illo
+              <lb ed="#D" n="9"/>casu potest dici, quod pertinebat ad ipsum Deum
+              <lb ed="#D" n="10"/>vt autorem totius naturae aliquam speciem
+              confer<lb ed="#D" n="11" break="no"/>re angelis olim creatis, qua possent cognoscere
+              no<lb ed="#D" n="12" break="no"/>uam illam substantiam: &amp; quamuis illa species
+              in<lb ed="#D" n="13" break="no"/>telligibilis non pertineret ad propriam naturam
+              <lb ed="#D" n="14"/>singulorum, pertinebat tamen quatenus erant
+              par<lb ed="#D" n="15" break="no"/>tes totius vniuersi, in quo iam includebatur noua
+              <lb ed="#D" n="16"/>&amp; suprema creatura.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e1162">
+              <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta facta, pro tertio dicto Scoti.
+              <lb ed="#D" n="18"/>Respondetur ad tria priora, quod vt infra quaest.
+              <lb ed="#D" n="19"/>56. ostendemus ex D. Tho. angelus non cognoscit
+              <lb ed="#D" n="20"/>singularia per proprias species adequatas
+              singulari<lb ed="#D" n="21" break="no"/>bus, sed per species vniuersales quae inadaequate
+              <lb ed="#D" n="22"/>repraesentant ipsa singularia, quare non egent in
+              <lb ed="#D" n="23"/>finitis speciebus singularium.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e1181">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod
+              complemen<lb ed="#D" n="25" break="no"/>tum intellectus angeli non est causabile ab
+              ali<lb ed="#D" n="26" break="no"/>qua creatura. Ad probationem dicitur, quod
+              spe<lb ed="#D" n="27" break="no"/>cies intelligibiles in abstractione ab hoc vel illo
+              <lb ed="#D" n="28"/>obiecto singulari, causantur quidem in intellectu
+              <lb ed="#D" n="29"/>humano ab obiecto &amp; lumine intellectus agentis
+              <lb ed="#D" n="30"/>illustrante. Caeterum huiusmodi species non sunt
+              <lb ed="#D" n="31"/>causabiles in intellectu angeli propter
+              impropor<lb ed="#D" n="32" break="no"/>tionem, quam habent res inferiores cum
+              intelle<lb ed="#D" n="33" break="no"/>ctu angeli &amp; propter magnam angeli
+              perfectio<lb ed="#D" n="34" break="no"/>nem, ratione cuius species intelligibiles omnium
+              <lb ed="#D" n="35"/>rerum sunt connaturales intellectui angelico.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e1211">
+              <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum argumentum Durandi respondet
+              <lb ed="#D" n="37"/>Caietan. hic, quod D. Thom. loquitur de
+              com<lb ed="#D" n="38" break="no"/>plemento essentiali: vocat autem Caietanus
+              com<lb ed="#D" n="39" break="no"/>plementum essentiale omnem illam perfectionem,
+              <lb ed="#D" n="40"/>per quam potentia constituitur in actu primo,
+              <lb ed="#D" n="41"/>cuius virtute se potest reducere ad actum
+              secun<lb ed="#D" n="42" break="no"/>dum. Vnde dicit, quod cum res caret actu primo,
+              <lb ed="#D" n="43"/>dicitur esse in potentia essentiali. v. g. cum
+              intel<lb ed="#D" n="44" break="no"/>lectus caret habitu scientifico dicitur esse in
+              po<lb ed="#D" n="45" break="no"/>tentia essentiali ad sciendum, quando vero habet
+              <lb ed="#D" n="46"/>habitum &amp; non vtitur illo dicitur esse in potentia
+              <lb ed="#D" n="47"/>accidentali ad actum secundum. Haec doctrina
+              <lb ed="#D" n="48"/>Caietani vera est &amp; consentanea modo loquendi
+              <lb ed="#D" n="49"/>Philosophorum, &amp; ratio eius consistit in hoc,
+              quo<lb ed="#D" n="50" break="no"/>niam actus primus est essentialiter praerequisitus
+              <lb ed="#D" n="51"/>ad actum secundum, qui est vltima perfectio
+              po<lb ed="#D" n="52" break="no"/>tentiae. Vnde potentia carens actu primo dicitur
+              <lb ed="#D" n="53"/>carere complemento essentiali: constituta vero in
+              <lb ed="#D" n="54"/>actu primo per accidens est, quod non reducatur
+              <lb ed="#D" n="55"/>ad actum secundum, cum habeat sufficiens
+              princi<lb ed="#D" n="56" break="no"/>pium ad illum actum. Vnde cum caret actu
+              secun<lb ed="#D" n="57" break="no"/>do, merito dicitur esse in potentia accidentali, Sed
+              <lb ed="#D" n="58"/>haec doctrina Caietani fortassis non est ad mentem
+              <lb ed="#D" n="59"/>Durandi cuius erat argumentum, &amp; nomine
+              com<lb ed="#D" n="60" break="no"/>plementi substantialis intelligit complementum
+              <lb ed="#D" n="61"/>intrinsecum substantiae angeli, prout distinguitur
+              <lb ed="#D" n="62"/>ab accidenti. Et in hoc sensu ad argumentum
+              res<lb ed="#D" n="63" break="no"/>pondetur, quod D. Thom. iuxta subiectam
+              ma<lb ed="#D" n="64" break="no"/>teriam loquitur de complemento accidentali, sed
+              <lb ed="#D" n="65"/>sed non de quolibet, sed de illo qui est actus
+              pri<lb ed="#D" n="66" break="no"/>mus, cuius virtute, potentia seipsum potest
+              redu<lb ed="#D" n="67" break="no"/>cere ad actum secundum. Vnde non sequitur ex
+              ra<lb ed="#D" n="68" break="no"/>tione D. Thom. quod angelus acceperit simul cum
+              <lb ed="#D" n="69"/>natura, actualem cognitionem rerum omnium,
+              <lb ed="#D" n="70"/>quam potest habere, sed quod acceperit omnes
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>species intelligibiles, quae sunt principia sufficientia
+              <lb ed="#D" n="72"/>lad cognoscendum omnia, quae naturaliter potest
+              <lb ed="#D" n="73"/>cognoscere, imo vero non loquitur D. Thom. de
+              <lb ed="#D" n="74"/>omni complemento accidientali, qui est actus
+              pri<lb ed="#D" n="75" break="no"/>mus, sed de illo tantum qui est connaturale &amp;
+              pro<lb ed="#D" n="76" break="no"/>prium per se conueniens subiecto, vt sunt species
+              <lb ed="#D" n="77"/>intelligibiles angelicae. Vnde ad illud de lumine
+              <lb ed="#D" n="78"/>stellarum &amp; lunae respondetur, Quod lumen illud
+              <lb ed="#D" n="79"/>non est perfectio connaturalis per se conueniens
+              <lb ed="#D" n="80"/>subiecto, &amp; ita potest illis aduenire ab extrinseco.
+              <lb ed="#D" n="81"/>Multa alia dicit Caietanus quae vide in eius
+              com<lb ed="#D" n="82" break="no"/>mentario.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e1319">
+              <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum argumentum respondetur, quod ex
+              <lb ed="#D" n="84"/>nouitate rerum quae apud nos generantur, mentes
+              <lb ed="#D" n="85"/>angelicae dicuntur affici, non quia recipiant nouas
+              <lb ed="#D" n="86"/>species, sed quia habent nouas intellectiones.
+              An<lb ed="#D" n="87" break="no"/>gelus enim rem, quae de nouo efficitur de nouo
+              <lb ed="#D" n="88"/>cognoscit, in quoD. August. loco citato discernit
+              <lb ed="#D" n="89"/>intellectum diuinum ab angelico vbi supra. Nam
+              <lb ed="#D" n="90"/>Deus multa cognoscit antequam fiant
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e1340">
+              <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum dicitur, quod species
+              intelligibi<lb ed="#D" n="92" break="no"/>les angelicae sunt propriae passiones ipsorum, sed
+              <lb ed="#D" n="93"/>non opus est, vt sint totidem species, quot sunt
+              <lb ed="#D" n="94"/>singularia cognoscibilia, quia per speciem
+              intelli<lb ed="#D" n="95" break="no"/>gibilem vnius naturae cognoscit omnia singularia
+              <lb ed="#D" n="96"/>ipsius, vt postea explicabimus. Huius argumenti
+              <lb ed="#D" n="97"/>&amp; solutionis occasione
+            </p>
+            <div xml:id="dbzsth-a3knx5-Dd1e1360">
+              <head xml:id="dbzsth-a3knx5-Hd1e1362">Dubium 2</head>
+              <head xml:id="dbzsth-a3knx5-Hd1e1364" type="question-title">Utrum species intelligibiles sint propriae passiones dimanantes ab essentia angeli</head>
+              <p xml:id="dbzsth-a3knx5-d1e1367">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo. Vtrum reuera species
+                in<lb ed="#D" n="99" break="no"/>telligibiles sint propriae passiones dimanantes
+                <lb ed="#D" n="100"/>ab essentia angeli? Ad hoc Ferrar. lib. 2. cont. gent.
+                <lb ed="#D" n="101"/>cap. 98. arbitratur species intelligibiles non fluere
+                <lb ed="#D" n="102"/>ab essentia angeli vt fluit ipse intellectus, sed noua
+                <lb ed="#D" n="103"/>quadam actione produci in intellectu angelico ab
+                ip<lb ed="#D" n="104" break="no"/>so Deo autore nature. Haec sententia placet
+                quibus<lb ed="#D" n="105" break="no"/>dam Theologis etiam Tho mistis nostri temporis.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1388">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Et argumentor primo pro hac sententia,
+                Na<lb ed="#D" n="107" break="no"/>tura quae determinata est per certum genus &amp;
+                cer<lb ed="#D" n="108" break="no"/>tam differentiam, per quam distinguitur ab alijs
+                <lb ed="#D" n="109"/>naturis, non potest esse similitudo perfecta neque
+                <lb ed="#D" n="110"/>formaliter neque radicaliter aliarum
+                substantia<lb ed="#D" n="111" break="no"/>rum: sed natura angeli est determinata per certam
+                <lb ed="#D" n="112"/>differentiam, per quam essentialiter distinguitur ab
+                <lb ed="#D" n="113"/>alijs naturis, ergo. Maior probatur. Quia repugnat
+                <lb ed="#D" n="114"/>quod aliqua natura sit similitudo alterius etiam
+                ra<lb ed="#D" n="115" break="no"/>dicaliter in eo per quod essentialiter distinguitur
+                <lb ed="#D" n="116"/>ab alia.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1415">
+                <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Et confirmatur, ex opposita sententia sequitur,
+                <lb ed="#D" n="118"/>quod essentia angeli virtualiter &amp; eminenter
+                con<lb ed="#D" n="119" break="no"/>tineat omnes substantias creatas tam in esse
+                intelli<lb ed="#D" n="120" break="no"/>gibili quam in esse entitatiuo: consequens non est
+                <lb ed="#D" n="121"/>admittendum, quia haec videtur propria perfectio
+                <lb ed="#D" n="122"/>esse diuinae essentiae, continere omnia in se
+                emi<lb ed="#D" n="123" break="no"/>nenter. Probatur sequela. Primo in esse
+                intelligi<lb ed="#D" n="124" break="no"/>bili, totum quod in effectu formaliter reperitur,
+                <lb ed="#D" n="125"/>necesse est vt praehabeatur in causa, vel formaliter,
+                <lb ed="#D" n="126"/>vel virtualiter eminenter, sed species intelligibiles
+                <lb ed="#D" n="127"/>quae sunt in intellectu angelico, sunt formaliter
+                <lb ed="#D" n="128"/>omnis substantia creata in esse intelligibili ergo si
+                <lb ed="#D" n="129"/>iste species fluunt ab essentia angeli, bene sequitur,
+                <lb ed="#D" n="130"/>quod omnis substantia creata prahabeatur in illa
+                <lb ed="#D" n="131"/>effentia angeli saltem virtualiter eminenter in esse
+                <lb ed="#D" n="132"/>intelligibili. Confirmatur. Nam esto aliqua
+                ratio<lb ed="#D" n="133" break="no"/>ne possit defendi, substantiam angeli continere
+                vir<lb ed="#D" n="134" break="no"/>tualiter in esse intelligibili omnes substantias
+                crea<lb ed="#D" n="135" break="no"/>tas inferiores sibi, tamen non est vero simile, quou
+                <lb ed="#D" n="136"/>contineat eminenter in esse intelligibil substantias
+                <lb ed="#D" n="137"/>sibi superiores, ergo saltem angelus inferior non
+                <lb ed="#D" n="138"/>prahabet in sua virtute species intelligibiles
+                supe<lb ed="#D" n="139" break="no"/>riorum angelorum: sed opus est, vt ab extrinseco
+                <lb ed="#D" n="140"/>sibi conferantur a Deo.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1472">
+                <pb ed="#D" n="502"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio, &amp; probatur, quod idem
+                incon<lb ed="#D" n="2" break="no"/>ueniens sequatur in esse entitatiuo. Nam esse
+                intel<lb ed="#D" n="3" break="no"/>ligibile concomitatur esse entitatiuum ergo si in
+                <lb ed="#D" n="4"/>esse intelligibili substantia angelica continet alias
+                <lb ed="#D" n="5"/>omnes substantias creatas continebit etiam in esse
+                <lb ed="#D" n="6"/>entitatiuo.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1493">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Si Deus ab aeterno
+                decreuis<lb ed="#D" n="8" break="no"/>set, non producere creaturas quas de facto
+                produ<lb ed="#D" n="9" break="no"/>xit sed alias, tunc non fluerent ab essentia istius
+                an<lb ed="#D" n="10" break="no"/>geli in intellectu illius species intelligibiles, quas
+                <lb ed="#D" n="11"/>modo habet, sed alie quae repraesentarent illas
+                crea<lb ed="#D" n="12" break="no"/>turas, ergo istae species, quibus modo perficitur
+                in<lb ed="#D" n="13" break="no"/>tellectus angelicus, non sunt propriae passiones
+                <lb ed="#D" n="14"/>dimanantes ab eius essentia. Consequentia videtur
+                <lb ed="#D" n="15"/>bona, quoniam propriae passiones semper fluunt
+                <lb ed="#D" n="16"/>ab essentia quandiu permanet essentia. Antecedens
+                <lb ed="#D" n="17"/>probatur. Angelo non debentur species aliarum
+                <lb ed="#D" n="18"/>rerum quae non pertinent ad ordinem vniuersi: sed
+                <lb ed="#D" n="19"/>facta hypotesi plurimae substantiae quae modo sunt,
+                <lb ed="#D" n="20"/>non pertinent ad ordinem vniuersi, ergo angelus
+                <lb ed="#D" n="21"/>non haberet earum species.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1529">
+                Confirmatur. Illa
+                per<lb ed="#D" n="22" break="no"/>fectio quae procedit per modum naturae ab aliquo
+                <lb ed="#D" n="23"/>subiecto est determinata ad aliquid vnum: sed
+                spe<lb ed="#D" n="24" break="no"/>cies intelligibiles angeli simpliciter loquendo non
+                <lb ed="#D" n="25"/>sunt determinatae ad vnum nec ad certum
+                nume<lb ed="#D" n="26" break="no"/>rum, ergo. Maior probatur. Si Deus modo de
+                cre<lb ed="#D" n="27" break="no"/>uisset producere aliam nouam creaturam in
+                vni<lb ed="#D" n="28" break="no"/>uerso, infunderet angelo nouam speciem
+                intelli<lb ed="#D" n="29" break="no"/>gibilem, vt docet D. Thom. q. sequenti artic. 2. ad
+                <lb ed="#D" n="30"/>quartum, ergo species intelligibiles angeli non
+                <lb ed="#D" n="31"/>sunt determinatae ex natura sua, sed determinantur
+                <lb ed="#D" n="32"/>a Deo in ordine ad vniuersum plures vel
+                paucio<lb ed="#D" n="33" break="no"/>res.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1558">
+                Confirmatur secundo. Quia si Deus a
+                princi<lb ed="#D" n="34" break="no"/>pio mundi plures, vel pauciores rerum naturas
+                <lb ed="#D" n="35"/>produceret, plures etiam, vel pauciores species
+                <lb ed="#D" n="36"/>angelis imprimeret, ergo species intelligibiles
+                an<lb ed="#D" n="37" break="no"/>geli non sunt determinatae ex natura sua &amp;
+                sub<lb ed="#D" n="38" break="no"/>iecti.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1571">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quinto. Ex opposita sententia
+                sequi<lb ed="#D" n="40" break="no"/>tur, quod essentia angeli habet virtutem simpliciter
+                <lb ed="#D" n="41"/>infinitam categorematice. Probatur sequela. Tot
+                <lb ed="#D" n="42"/>species intelligibiles possunt dimanare ab essentia
+                <lb ed="#D" n="43"/>angeli, iuxta oppositam sententiam, quot Deus
+                <lb ed="#D" n="44"/>substantias rerum potest producere: sed Deus
+                po<lb ed="#D" n="45" break="no"/>test producere infinitas substantias, ergo possunt
+                <lb ed="#D" n="46"/>dimanare infinitae species intelligibiles ab essentia
+                <lb ed="#D" n="47"/>angeli, ac per consequens, habet virtutem
+                infini<lb ed="#D" n="48" break="no"/>tam. Nec valet respondere, quod non sunt
+                produ<lb ed="#D" n="49" break="no"/>cibiles infinitae substantiae in actu, quamuis possint
+                <lb ed="#D" n="50"/>produci plures &amp; plures in infinitum
+                syncategore<lb ed="#D" n="51" break="no"/>matice, atque ita in intellectu angelico nunquam
+                <lb ed="#D" n="52"/>erunt infinitae species angelicae in actu, &amp; ad hoc
+                <lb ed="#D" n="53"/>non requiritur infinita virtus essentiae. Contra, Ad
+                <lb ed="#D" n="54"/>hoc quod producantur in infinitum effectus
+                di<lb ed="#D" n="55" break="no"/>stincti essentialiter, requiritur infinita virtus
+                sim<lb ed="#D" n="56" break="no"/>pliciter ipsius causae, ergo si essentia angeli potest
+                <lb ed="#D" n="57"/>producere in infinitum plures species intelligibiles
+                <lb ed="#D" n="58"/>distinctas essentialiter, necesse est, quod in ipsa sit
+                <lb ed="#D" n="59"/>infinita virtus simpliciter. Antecedens probatur.
+                <lb ed="#D" n="60"/>Quia inde colligimus virtutem infinitam diuinae
+                es<lb ed="#D" n="61" break="no"/>sentiae, quia potest in infinitum plures rerum
+                sub<lb ed="#D" n="62" break="no"/>stantias essentialiter distinctas producere.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1627">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Denique arguitur. Nam D. Tho. vbicunque
+                <lb ed="#D" n="64"/>loquitur de hac re, quamuis dicat species
+                intelligi<lb ed="#D" n="65" break="no"/>biles rerum esse connaturales angelo, nusquam
+                ta<lb ed="#D" n="66" break="no"/>men dicit illas dimanare ab essentia angeli, sed
+                po<lb ed="#D" n="67" break="no"/>tius quod Deus imprimit illas in angelo, vt patet
+                <lb ed="#D" n="68"/>loco supra citato ad quartum argumentum, &amp; in
+                <lb ed="#D" n="69"/>2. dist. 3. qu 2. artic. 1.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1647">
+                <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> His ita suppositis qui ira opinantur, vt
+                respon<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>deant ad argumenta contrariae sententiae, notant
+                <lb ed="#D" n="72"/>ex D. Tho. 1. 2. q. 6. att. 5. ad 2. &amp; q. 5. de potentia
+                <lb ed="#D" n="73"/>artic. 5. quod dupliciter aliquid potest esse
+                conna<lb ed="#D" n="74" break="no"/>turale alicui. Vno modo ex parte principij actiui,
+                <lb ed="#D" n="75"/>vt calefacere dicitur igni conpaturale: alio modo
+                <lb ed="#D" n="76"/>ex parte principij passiui vt calefieri dicitur
+                conna<lb ed="#D" n="77" break="no"/>turale ligno vel aquae, &amp; motus circularis dicitur
+                <lb ed="#D" n="78"/>connaturalis caelo, quamuis prouenit ab
+                extrinse<lb ed="#D" n="79" break="no"/>co motore. Tunc dicunt, quod cum D. Thomas
+                <lb ed="#D" n="80"/>&amp; reliqui Theologi aiunt species intelligibiles esse
+                <lb ed="#D" n="81"/>connaturales angelo, intelligunt de
+                connaturalita<lb ed="#D" n="82" break="no"/>te secundo modo ex parte principij passiui. Vnde
+                <lb ed="#D" n="83"/>non colligitur, quod sint propriae passiones angeli,
+                <lb ed="#D" n="84"/>quoniam propriae passiones dimanant a subiecto
+                <lb ed="#D" n="85"/>quodammodo in ratione principij actiui, vt docet
+                <lb ed="#D" n="86"/>D. Thom. infra q. 77. Dicunt ergo summatim,
+                <lb ed="#D" n="87"/>quod tripliciter species intelligibiles sunt
+                connatu<lb ed="#D" n="88" break="no"/>rales angelo. Primo quia receperunt illas simul
+                <lb ed="#D" n="89"/>cum esse naturae, quamuis per aliam actionem
+                di<lb ed="#D" n="90" break="no"/>stinctam a creatione, qua creatus est angelus in
+                es<lb ed="#D" n="91" break="no"/>se naturali, iuxta quem modum, iustitia originalis
+                <lb ed="#D" n="92"/>esset connaturalis hominibus, si Adam non
+                pec<lb ed="#D" n="93" break="no"/>casset. Secundo dicuntur connaturales propter
+                po<lb ed="#D" n="94" break="no"/>tentiam &amp; aptitudinem passiuam, quam habet
+                an<lb ed="#D" n="95" break="no"/>gelus ad recipiendas has species, per quas
+                perfici<lb ed="#D" n="96" break="no"/>tur, sicut diaphanum perficitur per lucis
+                receptio<lb ed="#D" n="97" break="no"/>nem a sole. Tertio dicuntur connaturales,
+                propte<lb ed="#D" n="98" break="no"/>rea quod angelus est in summo gradu creaturae
+                <lb ed="#D" n="99"/>spiritualis, &amp; idcirco debitae sunt illi species intel.
+                <lb ed="#D" n="100"/>ligibiles, per quas possit cognoscere potentia
+                pro<lb ed="#D" n="101" break="no"/>xima vniuer sas rerum naturas &amp; ordinem vniuersi.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1721">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Sed nihilominus opposita sententia quam tenet
+                <lb ed="#D" n="103"/>Capreolus vbi supra ad octauum argumentum
+                <lb ed="#D" n="104"/>contra secundam conclusionem magis nobis
+                pla<lb ed="#D" n="105" break="no"/>cet. Et probatur primo ex D. Tho. supra q. 54. art.
+                <lb ed="#D" n="106"/>4. ad primum, vbi ait, quod in angelo non
+                gene<lb ed="#D" n="107" break="no"/>ratur scientia sed naturaliter adest. Et ideo non
+                o<lb ed="#D" n="108" break="no"/>portet, quod habeat intellectum agentem &amp;
+                pos<lb ed="#D" n="109" break="no"/>sibilem.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1742">
+                At vero fi speciali actione, quae non est
+                <lb ed="#D" n="110"/>ipsa creatio angeli, imprimit Deus in intellectu
+                an<lb ed="#D" n="111" break="no"/>geli species intelligibiles, non verificabitur, quod
+                <lb ed="#D" n="112"/>non generatur scientia in angelo, &amp; quod
+                natura<lb ed="#D" n="113" break="no"/>liter adest illi, ergo.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1753">
+                Confirmatur. Ex eodem D. Th.
+                <lb ed="#D" n="114"/>in articulo sequenti huius quaestio. ad primum, vbi
+                <lb ed="#D" n="115"/>ait, quod prius ordine naturae vniuersales rerum
+                <lb ed="#D" n="116"/>rationes sunt in intellectu angelico quam in ipsis
+                <lb ed="#D" n="117"/>rebus: at vero si species intelligibiles quae dicuntur
+                <lb ed="#D" n="118"/>vniuersales rerum rationes, non sunt propriae
+                pas<lb ed="#D" n="119" break="no"/>siones ab intrinseco dimanantes in intellectu
+                an<lb ed="#D" n="120" break="no"/>geli, non erunt prius ordine naturae quam rationes
+                <lb ed="#D" n="121"/>aliarum rerum in ipsis rebus. v. g. species
+                intelligi<lb ed="#D" n="122" break="no"/>bilis per quam repraesentatur ratio hominis aut
+                <lb ed="#D" n="123"/>caeli, non erit prius ordine naturae in intellectu
+                an<lb ed="#D" n="124" break="no"/>gelico, quam ratio hominis in ipso homine.
+                Proba<lb ed="#D" n="125" break="no"/>tur. Quia ordine naturae prius est, quod alicui
+                con<lb ed="#D" n="126" break="no"/>uenit ex proprijs principijs, quam quod alteri
+                con<lb ed="#D" n="127" break="no"/>uenit omnino ab extrinseco &amp; per accidens: sed si
+                <lb ed="#D" n="128"/>species intelligibilis angeli non dimanat ex
+                pro<lb ed="#D" n="129" break="no"/>prijs principijs, non poterit habere prioritatem
+                or<lb ed="#D" n="130" break="no"/>dine naturae respectu rationis hominis &amp;
+                proprie<lb ed="#D" n="131" break="no"/>tatum eius, ergo.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1795">
+                Confirmatur. Quia secundum
+                <lb ed="#D" n="132"/>contrariam opinionem species intelligibilis datur
+                <lb ed="#D" n="133"/>angelo non propter seipsum, sed in ordine ad
+                vni<lb ed="#D" n="134" break="no"/>uersum, vt cognoscat res alias creatas, ita quod si
+                <lb ed="#D" n="135"/>res aliae non essent futurae, non darentur angelo
+                il<lb ed="#D" n="136" break="no"/>lae species, ergo prius est ordine naturae, quod res
+                <lb ed="#D" n="137"/>aliae habent suas proprietates &amp; rationes reales,
+                <lb ed="#D" n="138"/>quam quod angelus habeat species intelligibiles.
+                <lb ed="#D" n="139"/>Si autem sequamur sententiam Capreoli prius or.
+                <lb ed="#D" n="140"/>I dine naturae habent angeli suas proprietates, cum
+                <pb ed="#D" n="503"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Iint enna perfectissima quam aliae res inferiores
+                <lb ed="#D" n="2"/>habeant suas proprietates.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1826">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Quia ex opposita sententia
+                <lb ed="#D" n="4"/>sequitur, quod per se loquendo homo est
+                perfe<lb ed="#D" n="5" break="no"/>ctioris naturae intellectualis quam angelus.
+                Seque<lb ed="#D" n="6" break="no"/>la probatur. Quia iam conuenirent homo &amp; an
+                <lb ed="#D" n="7"/>gelas in hoc quod species intelligibiles pon
+                dima<lb ed="#D" n="8" break="no"/>nant a propria essentia in intellectu, sed vterque
+                <lb ed="#D" n="9"/>est in potentia ad illas recipiendas: sed differrent
+                <lb ed="#D" n="10"/>in hoc, quod actus ille primus intellectus, scilicet,
+                <lb ed="#D" n="11"/>species intelligibilis respectu angeli esset omnino
+                <lb ed="#D" n="12"/>ab extrinseco, ipso mere passiue se habente in
+                ac<lb ed="#D" n="13" break="no"/>quisitione specierum: at vero homo propria
+                virtu<lb ed="#D" n="14" break="no"/>te actiua intellectus agentis seipsum reducit in
+                <lb ed="#D" n="15"/>actum primum acquirendo species intelligibiles,
+                <lb ed="#D" n="16"/>ergo homo per se loquendo ex proprijs est magis in
+                <lb ed="#D" n="17"/>potentia proxima ad intelligendas alias res quam
+                <lb ed="#D" n="18"/>angelus. Confirmatur &amp; explicatur haec ratio: Si
+                <lb ed="#D" n="19"/>Deus crearet vnum angelum in puris naturalibus,
+                <lb ed="#D" n="20"/>scilicet, cum propria essentia &amp; proprietatibus
+                <lb ed="#D" n="21"/>quae ab illa dimanant, sequitur, quod angelus erit
+                <lb ed="#D" n="22"/>ineptior ad cognitionem rerum quam homo
+                crea<lb ed="#D" n="23" break="no"/>tus in puris naturalibus. Sequela probatur. Quia
+                <lb ed="#D" n="24"/>homo per suas vires naturales posset acquirere
+                <lb ed="#D" n="25"/>scientiam, angelus vero relictus suae naturae,
+                ne<lb ed="#D" n="26" break="no"/>quaquam, nisi forte sequamur sententiam Scoti
+                <lb ed="#D" n="27"/>iam reiectam.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1885">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Siquis cognosceret distincte
+                <lb ed="#D" n="29"/>quidditatem angeli, cognosceret consequenter
+                <lb ed="#D" n="30"/>quod est naturae intellectiuae aliarum rerum in
+                po<lb ed="#D" n="31" break="no"/>tentia, ergo ex natura sua habet principia
+                necessa<lb ed="#D" n="32" break="no"/>ria &amp; sufficientia ad cognitionem rerum, alias esset
+                <lb ed="#D" n="33"/>in potentia remota, quod est falsum.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1902">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Ex duobus corporibus
+                dia<lb ed="#D" n="35" break="no"/>phanis illud est perfectius, quod habuerit a seipso
+                <lb ed="#D" n="36"/>lucem, quam alterum quod mendicat lucem ab
+                <lb ed="#D" n="37"/>extrinseco, sicut sol est perfectior omnibus stellis
+                <lb ed="#D" n="38"/>&amp; caelestibus corporibus, quoniam a semetipso
+                <lb ed="#D" n="39"/>habet lucem tanquam proprietatem, ergo cum
+                an<lb ed="#D" n="40" break="no"/>geli sint naturae spiritualis &amp; lucidae, ita vt quando
+                <lb ed="#D" n="41"/>Deus dixit, fiat lux, intelligantur angeli creati,
+                vide<lb ed="#D" n="42" break="no"/>tur absurdum negare eas proprietates angelicas
+                <lb ed="#D" n="43"/>ab intrinseco conuenire, quae necessariae sunt, vt
+                spi<lb ed="#D" n="44" break="no"/>ritualiter luceant intelligendo vniuersitates rerum.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1929">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quinto. Quia sequitur ex opposita
+                sen<lb ed="#D" n="46" break="no"/>tentia quod si Deus crearet vnicum angelum, &amp; nihil
+                <lb ed="#D" n="47"/>aliud, non ci imprimeret aliquam speciem
+                intelli<lb ed="#D" n="48" break="no"/>gibilem. Probatur sequela. Quia secundum
+                oppo<lb ed="#D" n="49" break="no"/>sitam sententiam, non datur angelo species, nisi ad
+                <lb ed="#D" n="50"/>cognitionem aliarum rerum quae sunt in vniuerso.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1946">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Denique arguitur. Quia ratio D. Th. qua probat
+                <lb ed="#D" n="52"/>conclusionem primam, multum deficeret, nam
+                <lb ed="#D" n="53"/>tunc non verificaretur, quod sicut suprema
+                corpo<lb ed="#D" n="54" break="no"/>ra habent potentiam in sui natura totaliter
+                perfe<lb ed="#D" n="55" break="no"/>ctam per formam, ira potentia intellectiua in
+                sub<lb ed="#D" n="56" break="no"/>stantijs intellectualibus superioribus naturaliter
+                <lb ed="#D" n="57"/>completa est per species intelligibiles connaturales
+                <lb ed="#D" n="58"/>ad intelligenda omnia quae naturaliter cognoscere
+                <lb ed="#D" n="59"/>possunt. Haec D. Thom. Tunc est argumentum.
+                <lb ed="#D" n="60"/>Si potentia intellectiua angeli de se non est
+                com<lb ed="#D" n="61" break="no"/>pleta per istas species magis quam per alias nec de
+                <lb ed="#D" n="62"/>se habet maiorem vnionem cum istis, quam cum alijs,
+                <lb ed="#D" n="63"/>ergo eius naturalis potentialitas non est completa
+                <lb ed="#D" n="64"/>per istas species, quas modo habet. Confirmatur.
+                <lb ed="#D" n="65"/>Quia alias non poterit bene dissolui argumentum
+                <lb ed="#D" n="66"/>quintum Durandi in dubio praecedenti positum: in
+                <lb ed="#D" n="67"/>cuius solutione dictum est quod lux quae recipitur
+                <lb ed="#D" n="68"/>in stellis, &amp; luna non erat complementum, de quo
+                <lb ed="#D" n="69"/>loquebatur D. Tho. quoniam non erat proprietas
+                <lb ed="#D" n="70"/>dimanans ab ipsis stellis, sed ab extrinseco.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e1993">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>Ad argumenta primae sententiae respondetur Ad
+                <lb ed="#D" n="72"/>primum dicitur quod quamuis natura angelica sit
+                <lb ed="#D" n="73"/>determinata per certam differentiam, per quam
+                <lb ed="#D" n="74"/>essentialiter differt ab omnibus alijs naturis, non
+                <lb ed="#D" n="75"/>tamen repugnat quod contineat radicaliter
+                simili<lb ed="#D" n="76" break="no"/>tudines aliarum rerum in esse intelligibili. Non
+                <lb ed="#D" n="77"/>enim dicimus, quod essentia vnius angeli sit
+                forma<lb ed="#D" n="78" break="no"/>liter similitudo alterius in esse intelligibili, sed quoe
+                <lb ed="#D" n="79"/>sit radix vnde oritur species intelligibilis
+                repraesen<lb ed="#D" n="80" break="no"/>tatiua alterius. Et ita intelligitur quod D. Th. docet
+                <lb ed="#D" n="81"/>art. 1. huius quae arg. 3. quod inferiora in entibus, sunt
+                <lb ed="#D" n="82"/>lin superioribus essentialiter: superiora vero sunt
+                <lb ed="#D" n="83"/>in inferioribus participatiue. In cuius solutione
+                <lb ed="#D" n="84"/>dixit D Thom. quod ea quae sunt supra &amp; infra
+                an<lb ed="#D" n="85" break="no"/>gelos, sunt quodammodo in substantia angelorum,
+                <lb ed="#D" n="86"/>non perfecte, sed secundum quandam rationem
+                <lb ed="#D" n="87"/>communem. Cum hac tamen doctrina bene stat in
+                <lb ed="#D" n="88"/>veritate, quod ipsa essentia angeli sit naturalis
+                ra<lb ed="#D" n="89" break="no"/>dix quarundam intelligibilium specierum, quibus
+                <lb ed="#D" n="90"/>formaliter repraesententur aliae quaedam creaturae
+                <lb ed="#D" n="91"/>a quibus differt essentialiter.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2043">
+                <lb ed="#D" n="92"/>Ad secundum argumentum respondetur
+                negan<lb ed="#D" n="93" break="no"/>do sequelam. Si fiat sermo de continentia formali,
+                <lb ed="#D" n="94"/>qua ipsamet essentia continet alia. Sic enim nec in
+                <lb ed="#D" n="95"/>esse intelligibili, neque in esse entitatiuo essentia
+                <lb ed="#D" n="96"/>angeli continet alias creaturas distincte. Et ad
+                pro<lb ed="#D" n="97" break="no"/>bationem, conceditur, quod quidquid perfectionis
+                <lb ed="#D" n="98"/>est in speciebus intelligibilibus formaliter,
+                prae<lb ed="#D" n="99" break="no"/>habetur in angeli essentia virtualiter &amp; radicaliter.
+                <lb ed="#D" n="100"/>Neque hoc reputamus inconueniens Nam etiam
+                <lb ed="#D" n="101"/>risibile. v. g. quod importat potentiam ad actum
+                <lb ed="#D" n="102"/>ridendi, radicaliter est in essentia hominis &amp; tamen
+                <lb ed="#D" n="103"/>homo non potest exercere actum ridendi, nisi
+                perfi<lb ed="#D" n="104" break="no"/>ciatur per illam potentiam superadditam essentiae
+                <lb ed="#D" n="105"/>ab autore naturae, qui simul cum forma dat
+                conse<lb ed="#D" n="106" break="no"/>quentia ad formam.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2079">
+                Caeterum essentia ipsa non est
+                <lb ed="#D" n="107"/>proprie causa efficiens suarum passionum, sed
+                so<lb ed="#D" n="108" break="no"/>lum per quandam naturalem resultantiam
+                sequun<lb ed="#D" n="109" break="no"/>tur proprie passiones ab essentia, quae constuitur in
+                <lb ed="#D" n="110"/>esse ab autore naturae, vel a generante. Ita etiam
+                opor<lb ed="#D" n="111" break="no"/>stet intelligere, quod sicut homo in sua essentia
+                ha<lb ed="#D" n="112" break="no"/>bet radicaliter quatenus ab illa dimanat intellectus
+                <lb ed="#D" n="113"/>agens, omnes substantias materiales in esse
+                intelli<lb ed="#D" n="114" break="no"/>gibili, quatenus ipse potest per species
+                abstra<lb ed="#D" n="115" break="no"/>ctas a rebus, vel a phantasmatibus, tales
+                sub<lb ed="#D" n="116" break="no"/>stantias cognoscere (sic enim verificatur commune
+                <lb ed="#D" n="117"/>proloquium Philosophorum, quod anima nostra
+                <lb ed="#D" n="118"/>per intellectum possibilem potest omnia fieri &amp;
+                <lb ed="#D" n="119"/>mediante intellectu agente omnia facere, scilicet in
+                <lb ed="#D" n="120"/>esse intelligibili) sic etiam &amp; multo magis debemus
+                <lb ed="#D" n="121"/>intelligere quod angelus in sua substantia continet
+                <lb ed="#D" n="122"/>radicaliter omnes alias creaturas huius vniuersi in
+                <lb ed="#D" n="123"/>esse intelligibili, quatenus ab ipsa essentia dimanat
+                <lb ed="#D" n="124"/>intellectus multo perfectior quam humanus, quia
+                <lb ed="#D" n="125"/>naturaliter est praeditus speciebus intelligibilibus,
+                <lb ed="#D" n="126"/>atque ita poterit procedere ad actum secundum
+                <lb ed="#D" n="127"/>intelligendi omnia, ad quae se extendunt suae
+                spe<lb ed="#D" n="128" break="no"/>cies intelligibiles.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2129">
+                <lb ed="#D" n="129"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem dicitur, quod non solum
+                <lb ed="#D" n="130"/>est verosimile, sed etiam verum, quod angelus
+                in<lb ed="#D" n="131" break="no"/>ferior continet radicaliter in esse intelligibili in sua
+                <lb ed="#D" n="132"/>propria substantia angelos superiores, quamuis
+                <lb ed="#D" n="133"/>non ita perfecte sicut superiores continent
+                inferio<lb ed="#D" n="134" break="no"/>res, quos illuminant &amp; perficiunt ad intelligentiam
+                <lb ed="#D" n="135"/>superiorum magis distinctam.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2148">
+                <lb ed="#D" n="136"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod esse intelligibile
+                <lb ed="#D" n="137"/>comitatur esse entitatiuum non quantum ad
+                om<lb ed="#D" n="138" break="no"/>nem modum essendi &amp; intelligendi. Potest enim
+                <lb ed="#D" n="139"/>aliquid contineri in alio formaliter in esse
+                intelli<lb ed="#D" n="140" break="no"/>gibili &amp; non in esse entitatiuo, sicut lapis
+                contine<pb ed="#D" n="504"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>tur in hominis intellecta. Irem supra docuit D. Th.
+                <lb ed="#D" n="2"/>qu. sa. ar. 2. quod intelligere habet se ad omnia, esse
+                <lb ed="#D" n="3"/>autem cuiuslibet creaturae est determinatum ad
+                v<lb ed="#D" n="4" break="no"/>num genus &amp; speciem vnam. Ecce quomodo esse
+                <lb ed="#D" n="5"/>itelligibile non concomitatur esse entitatiuum
+                <lb ed="#D" n="6"/>quantum ad omnia: sed hoc verificatur quantum
+                <lb ed="#D" n="7"/>ad distinctionem graduum essendi &amp; intelligendi.
+                <lb ed="#D" n="8"/>Nam quod est intellectiuum &amp; ex propria essentia
+                <lb ed="#D" n="9"/>est compositum ex materia non potest se
+                extende<lb ed="#D" n="10" break="no"/>re ad cognoscendum distincte, nisi quidditatem
+                <lb ed="#D" n="11"/>rei materialis qualis est homo. Intellectiuum
+                au<lb ed="#D" n="12" break="no"/>tem separatum a materia corporea, cuius tamen
+                <lb ed="#D" n="13"/>esse est receptum &amp; limitatum in essentia finita,
+                <lb ed="#D" n="14"/>potest naturaliter intelligere omnia quae habent
+                <lb ed="#D" n="15"/>istum gradum essendi: &amp; ita quilibet angelus potest
+                <lb ed="#D" n="16"/>naturaliter cognoscere &amp; distincte quemlibet
+                an<lb ed="#D" n="17" break="no"/>gelum creatum eorum, qui pertinent ad ordinem
+                <lb ed="#D" n="18"/>huius vniuersi, ipsum autem Deum cuius esse non
+                <lb ed="#D" n="19"/>est receptum nec limitatum, nulla creatura etiam
+                <lb ed="#D" n="20"/>possibilis creari, potest distincte cognoscere
+                natu<lb ed="#D" n="21" break="no"/>raliter, sed solus ipse naturaliter se videt. Et ita
+                ve<lb ed="#D" n="22" break="no"/>rificatur illud Apostoli. 1. ad Timot. 6. Lucem
+                ha<lb ed="#D" n="23" break="no"/>bitat inaccessibilem, quem nullus hominum vidit,
+                <lb ed="#D" n="24"/>sed neque videre potest. Et profecto idem dixisset
+                <lb ed="#D" n="25"/>Apostolus de angelis, nullus angelus vidit, neque
+                <lb ed="#D" n="26"/>videre potest, scilicet, viribus naturae. Alias si
+                ali<lb ed="#D" n="27" break="no"/>quis angelus posset creari, qui per suam naturam
+                <lb ed="#D" n="28"/>posset Deum videre, non diceretur iple Deus
+                sim<lb ed="#D" n="29" break="no"/>pliciter loquendo habitare lucem inaccessibilem,
+                <lb ed="#D" n="30"/>sed secundum quid respectu istorum angelorum
+                <lb ed="#D" n="31"/>creatorum.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2232">
+                <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod iuxta
+                senten<lb ed="#D" n="33" break="no"/>tiam quam defendimus dicendum est. Quod etiam
+                <lb ed="#D" n="34"/>si Deus non produceret creaturas quas modo
+                pro<lb ed="#D" n="35" break="no"/>duxit in hoc vniuerso, dimanarent nihilominus
+                eo<lb ed="#D" n="36" break="no"/>dem species intelligibiles in intellectu istius
+                ange<lb ed="#D" n="37" break="no"/>li, si esset creatus tunc, &amp; per illas species poterat
+                <lb ed="#D" n="38"/>cognoscere cognitione quadam confusa gradus
+                es<lb ed="#D" n="39" break="no"/>sendi. Potuisset etiam cognoscere cognitione
+                di<lb ed="#D" n="40" break="no"/>stincta quasdam creaturas quae continentur in
+                eo<lb ed="#D" n="41" break="no"/>dem genere subalterno, cuius generis angelus
+                mo<lb ed="#D" n="42" break="no"/>do habet cognitionem distinctam etiam
+                compre<lb ed="#D" n="43" break="no"/>hensiuam. v. g. si continerentut sub genere animalis
+                <lb ed="#D" n="44"/>aut plantae.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2264">
+                Caeterum si Deus vellet etiam modo
+                <lb ed="#D" n="45"/>creare aliquam creaturam spiritualem tam
+                supere<lb ed="#D" n="46" break="no"/>minentem, vt excederet rationem similitudinis
+                spe<lb ed="#D" n="47" break="no"/>cierum intelligibilium quae modo sunt in angelis, tunc
+                <lb ed="#D" n="48"/>angeli de facto non possent distincte cognoscere
+                <lb ed="#D" n="49"/>nouam illam creaturam, nisi daretur sibi noua
+                spe<lb ed="#D" n="50" break="no"/>cies intelligibilis. Bene tamen possent cognoscere
+                <lb ed="#D" n="51"/>cognitione confusa, secundum quandam rationem
+                <lb ed="#D" n="52"/>communem per prooriam essentiam tanquam per
+                <lb ed="#D" n="53"/>speciem intelligibilem. Et ratio est, quia illa noua
+                <lb ed="#D" n="54"/>creatura quantumlibet excellens contineretur in
+                <lb ed="#D" n="55"/>illo gradu essendi secundum quem esse recipitur
+                <lb ed="#D" n="56"/>in essentia materiali, sed limitata a certo genere &amp;
+                <lb ed="#D" n="57"/>specie. De huiusmodi creatura est intelligendum
+                <lb ed="#D" n="58"/>quod De Thoma dicit in solutione ad quartum
+                argu<lb ed="#D" n="59" break="no"/>mentum in quaestione sequente artic. 3. dum
+                in<lb ed="#D" n="60" break="no"/>quit, quod si Deus aliquam nouam creaturam
+                pro<lb ed="#D" n="61" break="no"/>duceret, impressisset etiam in angelico intellectu
+                <lb ed="#D" n="62"/>nouam speciem intelligibilem, scilicet. ad
+                distin<lb ed="#D" n="63" break="no"/>ctam illius cognitionem necessariam. Nos ergo
+                ne<lb ed="#D" n="64" break="no"/>gamus illas species superadditas istis angelis esse
+                <lb ed="#D" n="65"/>naturales, sed ab extrinseco prouenientes a Deo
+                <lb ed="#D" n="66"/>vt operante supra ordinem vniuersi istius. Et per
+                <lb ed="#D" n="67"/>hoc patet ad confirmationes quarti argumenti.
+                Di<lb ed="#D" n="68" break="no"/>cimus enim quod species intelligibiles quae sunt
+                <lb ed="#D" n="69"/>proprie passiones ab essentia angeli dimanantes,
+                fi<lb ed="#D" n="70" break="no"/>nitae sunt &amp; numero &amp; perfectione
+                repraesentati<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>ua. Aliae vero species intelligibiles quas Deus
+                po<lb ed="#D" n="72" break="no"/>test superaddere ad intelligentiam nouarum
+                crea<lb ed="#D" n="73" break="no"/>turarum distinctam, quas ipsemet supra ordinem
+                <lb ed="#D" n="74"/>istius vniuersi potest producere, fatemur quod non
+                <lb ed="#D" n="75"/>sunt determinatae in numero aut in potentia
+                repre<lb ed="#D" n="76" break="no"/>sentatiua, sed sequuntur omnipotentiam Dei
+                in<lb ed="#D" n="77" break="no"/>finitam, quae potest non tot quin plores
+                perfectio<lb ed="#D" n="78" break="no"/>res creaturas producere, &amp; consequenter species
+                <lb ed="#D" n="79"/>intelligibiles illarum. Et per hoc patet ad quintum
+                <lb ed="#D" n="80"/>argumentum cum replica, procedit enim contra
+                <lb ed="#D" n="81"/>nostram sententiam quasi nos affirmaremus ab
+                es<lb ed="#D" n="82" break="no"/>sentia angeli dimanare species intelligibiles, tot,
+                <lb ed="#D" n="83"/>quot potest Deus creaturas producere.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2352">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum argumentum respondetur, quod
+                <lb ed="#D" n="85"/>D. Thom. nusquam dixit species intelligibiles
+                spe<lb ed="#D" n="86" break="no"/>ciali actione praeter creationem, collatas fuisse
+                an<lb ed="#D" n="87" break="no"/>gelis a Deo. Nos autem dicimus quod sicut risibile
+                <lb ed="#D" n="88"/>est propria passio quae fluit ab essentia hominis, quae
+                <lb ed="#D" n="89"/>non est simpliciter principium actiuum, sed
+                quodam<lb ed="#D" n="90" break="no"/>modo per quandam simplicem dimanationem: sic
+                <lb ed="#D" n="91"/>etiam dimanat ab essentia angeli principium
+                intel<lb ed="#D" n="92" break="no"/>lectiuum perfectum in actu primo, quod quidem
+                <lb ed="#D" n="93"/>esse non potest nisi per species intelligibiles
+                na<lb ed="#D" n="94" break="no"/>turaliter sibi vnitas, vel actuantes intellectum
+                an<lb ed="#D" n="95" break="no"/>gelicum.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2383">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Circa secundam rationem articuli &amp;
+                solutio<lb ed="#D" n="97" break="no"/>nem ad secundum argumentum multa dicit
+                Caie<lb ed="#D" n="98" break="no"/>tanus quae pertinent ad quaestionem 76. &amp; 84. vbi
+                <lb ed="#D" n="99"/>nos dicemus late de illis.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3knx5-Dd1e2399">
+          <head xml:id="dbzsth-a3knx5-Hd1e2401">Articulus 3</head>
+          <head xml:id="dbzsth-a3knx5-Hd1e2403" type="question-title">Utrum superiores angeli intelligant per species magis universales quam inferiores</head>
+          <p xml:id="dbzsth-a3knx5-d1e2406">
+            <lb ed="#D" n="100"/>ARTICVLVS TERTIVS,
+            <lb ed="#D" n="101"/>Vtrum superiores Angeli intelligant per species
+            <lb ed="#D" n="102"/>magit vniuersales quam inferiores?
+          </p>
+          <div xml:id="dbzsth-a3knx5-Dd1e2415">
+            <head xml:id="dbzsth-a3knx5-Hd1e2417">Summa textus</head>
+            <p xml:id="dbzsth-a3knx5-d1e2419">
+              <lb ed="#D" n="103"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e2424">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio prima. Quanto Angelus fuerit superior,
+              <lb ed="#D" n="105"/>tanto per pauciores species &amp; vniuersaliores
+              intel<lb ed="#D" n="106" break="no"/>liget. Ratio est. Quia quanto Angelus est superior,
+              <lb ed="#D" n="107"/>tanto est fimiliar &amp; propinquior Dec, in cuius vnica &amp;ae
+              <lb ed="#D" n="108"/>simplicissima essentia omnis plenitudo cognitionis continetur.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e2438">
+              <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio ad primam. Vniuersales rerum
+              ra<lb ed="#D" n="110" break="no"/>tiones, quae sunt in Angelis, sunt praeexistentes ante res,
+              <lb ed="#D" n="111"/>saltem ordine naturae.
+            </p>
+            <p xml:id="dbzsth-a3knx5-d1e2448">
+              <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio ad secundum. Cognoscere aliquid in
+              <lb ed="#D" n="113"/>vniuersali ex parte rei cognitae est imperfecte cognoscere, sed
+              <lb ed="#D" n="114"/>cognoscere in vniuersali ex parte medij cognoscendi est
+              <lb ed="#D" n="115"/>perfectius cognoscere, &amp; sic cognoscunt Angeli per species
+              <lb ed="#D" n="116"/>vniuersales,
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3knx5-Dd1e2463">
+            <head xml:id="dbzsth-a3knx5-Hd1e2465">Commentarium</head>
+            <p xml:id="dbzsth-a3knx5-d1e2467">
+              <lb ed="#D" n="117"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a3knx5-Dd1e2472">
+              <head xml:id="dbzsth-a3knx5-Hd1e2474">Dubium 1</head>
+              <head xml:id="dbzsth-a3knx5-Hd1e2476" type="question-title">An conclusio principalis sit vera</head>
+              <p xml:id="dbzsth-a3knx5-d1e2479">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo graue dubium est de veritate
+                <lb ed="#D" n="119"/>conclusionis principalis. Arguitur contra illam
+                <lb ed="#D" n="120"/>Primo, Cuicunque speciei intelligibili respondet
+                <lb ed="#D" n="121"/>ex parte obiecti vnica ratio formalis &amp; adaequata
+                <lb ed="#D" n="122"/>sed speciei illi, vniuersali, quae est in angelo
+                reprae<lb ed="#D" n="123" break="no"/>sentauti multas specificas creaturas. v. g hominem
+                <lb ed="#D" n="124"/>&amp; equum &amp;c, non potest respondere vnica ratio
+                <lb ed="#D" n="125"/>formalis adaequata ex parte obiecti, ergo non datur
+                <lb ed="#D" n="126"/>huiusmodi (pecies yniuersalis in angelo. Maior
+                <lb ed="#D" n="127"/>probatur. Tam quia vnitas speciei intelligibilis ex
+                <lb ed="#D" n="128"/>vnitate formali obiecti desumitur, tum etiam quia
+                <lb ed="#D" n="129"/>dias species esset similitudo plurium vt plura sunt
+                <lb ed="#D" n="130"/>&amp; ex consequenti similitudo formalis esset
+                aequi<lb ed="#D" n="131" break="no"/>uoca. Minor probatur. Quoniam si illi speciei
+                vni<lb ed="#D" n="132" break="no"/>uersali responderet vnica ratio formalis adaequata,
+                <lb ed="#D" n="133"/>ex parte obiecti, illa esset generica. V. quod. ratio
+                ani<pb ed="#D" n="505"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>malis, siquidem alia non est assignanda, hoc autem
+                <lb ed="#D" n="2"/>falsum est, quia si species angelica repraesentaret
+                <lb ed="#D" n="3"/>hominem &amp; leonem, prout conueniunt in
+                ratio<lb ed="#D" n="4" break="no"/>ne communi animalis, repraesentatio esset confusa
+                <lb ed="#D" n="5"/>&amp; indistincta, quod in angelis non est
+                admitten<lb ed="#D" n="6" break="no"/>dum, quia species angelica repraesentat hominem
+                <lb ed="#D" n="7"/>&amp; leonem, non solum prout conueniunt in
+                gene<lb ed="#D" n="8" break="no"/>re animalis, sed prout differunt proprijs
+                differen<lb ed="#D" n="9" break="no"/>tijs essentialibus.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2539">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc argumentum solet responderi, quod
+                <lb ed="#D" n="11"/>species vniuersales angeli sunt participationes
+                di<lb ed="#D" n="12" break="no"/>manantes ab essentia diuina, quae est similitudo
+                ex<lb ed="#D" n="13" break="no"/>plicata rerum omnium, &amp; ita licet immediate
+                re<lb ed="#D" n="14" break="no"/>praesentet vnicam rationem communem animalis,
+                <lb ed="#D" n="15"/>mediate tamen repraesentat distincte hominem &amp;
+                <lb ed="#D" n="16"/>equum cum suis proprietatibus.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2558">
+                <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="indent"/> Contra hanc solutionem est secundum
+                argu<lb ed="#D" n="18" break="no"/>mentum. Essentia diuina idcirco repraesentat
+                me<lb ed="#D" n="19" break="no"/>diate explicite tamen &amp; distincte omnes creaturas,
+                <lb ed="#D" n="20"/>quia immediate &amp; primario repraesentat seipsam,
+                <lb ed="#D" n="21"/>in qua distinctissime continentur omnes creaturae
+                <lb ed="#D" n="22"/>tanquam in causa &amp; exemplari eminentissimo,
+                <lb ed="#D" n="23"/>at vero non est assignabilis aliqua ratio immediate
+                <lb ed="#D" n="24"/>repraesentata per speciem angelicam quae explicite
+                <lb ed="#D" n="25"/>&amp; distincte contineat eminenter plures naturas
+                <lb ed="#D" n="26"/>specificas, sed in potentia tantum, sicut animal
+                <lb ed="#D" n="27"/>continet species animalis, ergo ex eo quod species
+                <lb ed="#D" n="28"/>angelica sit participatio diuinae essentiae, non potest
+                <lb ed="#D" n="29"/>colligi, quod detur vna species ita vniuersalis, quod
+                <lb ed="#D" n="30"/>repraesentet perfecte &amp; distincte plura essentialiter
+                <lb ed="#D" n="31"/>differentia.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2595">
+                <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Non est dabilis aliqua quidditas
+                na<lb ed="#D" n="33" break="no"/>turalis &amp; creata, quae in esse naturali sit plures
+                quid<lb ed="#D" n="34" break="no"/>ditates formaliter, vel eminenter, ergo neque
+                da<lb ed="#D" n="35" break="no"/>bilis est aliqua vna quidditas intelligibilis, quae in
+                <lb ed="#D" n="36"/>esse intelligibili sit plures quidditates. Ac per
+                con<lb ed="#D" n="37" break="no"/>sequens non erit dabilis aliqua species
+                intelligibi<lb ed="#D" n="38" break="no"/>lis, quae formaliter, vel eminenter sit plures species
+                <lb ed="#D" n="39"/>repraesentatiuae diuersarum rerum. Etenim species
+                <lb ed="#D" n="40"/>intelligibilis nihil aliud est quam ipsa quidditas rei
+                <lb ed="#D" n="41"/>repraesentare in esse intelligibili constituta.
+                Antece<lb ed="#D" n="42" break="no"/>dens patet. Quia omnis quidditas naturalis est
+                de<lb ed="#D" n="43" break="no"/>terminata ad certum genus &amp; certam speciem.
+                Con<lb ed="#D" n="44" break="no"/>sequentia patet ex paritate rationis, quoniam tam
+                <lb ed="#D" n="45"/>determinata est quidditas intelligibilis in esse
+                intel<lb ed="#D" n="46" break="no"/>ligibili, quam quidditas naturalis in esse
+                entita<lb ed="#D" n="47" break="no"/>tiuo.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2633">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. Si daretur species vniuersalis
+                <lb ed="#D" n="49"/>in intellectu angeli quae distincte representaret
+                plu<lb ed="#D" n="50" break="no"/>ra quantum ad omnia, in quibus conueniunt, &amp;
+                <lb ed="#D" n="51"/>differunt, sequitur, quod daretur vnus conceptus
+                <lb ed="#D" n="52"/>in intellectu angeli, qui illa plura distincte
+                reprae<lb ed="#D" n="53" break="no"/>sentet, consequens, est falsum, ergo, sequela
+                pro<lb ed="#D" n="54" break="no"/>batur. Quoniam angelus vnico conceptu potest
+                <lb ed="#D" n="55"/>omnia cognoscere, quae illi repraesentantur per
+                <lb ed="#D" n="56"/>vnicam speciem. Minor probatur. Quia ille
+                con<lb ed="#D" n="57" break="no"/>ceptus repraesentaret plura per modum plurium,
+                <lb ed="#D" n="58"/>scilicet, vnumquodque secundum differentiam, qua
+                <lb ed="#D" n="59"/>differt ab alio, &amp; sic daretur aequiuocatio in mente.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2663">
+                <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Quinto arguitur. Si angelus quo superior est,
+                <lb ed="#D" n="61"/>eo paucioribus speciebus intelligit, sequitur, quod
+                <lb ed="#D" n="62"/>angelus superior &amp; supremus cognoscat omnia
+                sal<lb ed="#D" n="63" break="no"/>tem per vnicam simplicissimam speciem
+                vniuersa<lb ed="#D" n="64" break="no"/>lissimam, &amp; quod infimus intelligat per infinitas
+                <lb ed="#D" n="65"/>fere species intelligibiles. Sequela patet. Quoniam
+                <lb ed="#D" n="66"/>supremus angelus non potest per essentiam suam
+                <lb ed="#D" n="67"/>alia cognoscere, &amp; rursus numerus angelorum est
+                <lb ed="#D" n="68"/>immensus, ergo supremus debet habere saltem
+                <lb ed="#D" n="69"/>vnam speciem intelligibilem &amp; infimus tantam
+                <lb ed="#D" n="70"/>multitudinem specierum, quanta est multitudo
+                an<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>gelorum, &amp; rursus quanta est multitudo specierum
+                <lb ed="#D" n="72"/>inferiorum rerum corporalium.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2696">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Confirmatur. Quia sequitur, quod Deus possit
+                <lb ed="#D" n="74"/>creare angelum qui cognosceret omnia per suam
+                <lb ed="#D" n="75"/>essentiam. Probatur sequela. Angelus qui modo
+                <lb ed="#D" n="76"/>est superior cognoscit omnia per vnam speciem,
+                <lb ed="#D" n="77"/>vel per duas, vel tres: sed potest Deus creare alios
+                <lb ed="#D" n="78"/>angelos superiores in multo maiori numero, quam
+                <lb ed="#D" n="79"/>sit numerus istarum specierum intelligibilium,
+                er<lb ed="#D" n="80" break="no"/>go supremus ex illis nouiter creatis intelliget sine
+                <lb ed="#D" n="81"/>specie intelligibili.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2719">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Haec difficultas satis implexa est, tum propter
+                <lb ed="#D" n="83"/>difficultatem rei, tum etiam propter varietatem
+                <lb ed="#D" n="84"/>opinionum. Nam Scotus vbi supra q. 10. &amp;
+                Au<lb ed="#D" n="85" break="no"/>reolus apud Capreolum loco citato supra, &amp;
+                om<lb ed="#D" n="86" break="no"/>nes Theologi, qui tenent Angelos cognoscere per
+                <lb ed="#D" n="87"/>species acceptas a rebus, consequenter dicunt, esse
+                <lb ed="#D" n="88"/>impossibile, quod detur species intelligibilis
+                vni<lb ed="#D" n="89" break="no"/>uersalis distincte repraesentans plures quidditates
+                <lb ed="#D" n="90"/>rerum: vnde colligunt, quod angelus quantumlibet
+                <lb ed="#D" n="91"/>perfectus non cognoscit per vnam speciem
+                vniuer<lb ed="#D" n="92" break="no"/>salem plures naturas rerum distincte, sed per singulas
+                <lb ed="#D" n="93"/>species adaequatas singulis quidditatibus rerum.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2749">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Inter Thomistas etiam est magna differentia.
+                <lb ed="#D" n="95"/>Nam quidam grauissimi nostri temporis,
+                doctri<lb ed="#D" n="96" break="no"/>nam D. Th. esse inexplicabilem asserebant, si
+                dica<lb ed="#D" n="97" break="no"/>mus, quod est formaliter repraesentatiua species
+                in<lb ed="#D" n="98" break="no"/>telligibilis. Vnde dicunt, quod propterea potest
+                <lb ed="#D" n="99"/>dari species vniuersalis plurium quidditatum
+                sub<lb ed="#D" n="100" break="no"/>stantialium, quoniam species intelligibilis non
+                re<lb ed="#D" n="101" break="no"/>praesentat formaliter sicut conceptus, sed
+                causali<lb ed="#D" n="102" break="no"/>ter tantum, quatenus est principium effectiuum
+                co<lb ed="#D" n="103" break="no"/>gnitionis rei &amp; ipsius conceptus mentalis, qui est
+                <lb ed="#D" n="104"/>expressa similitudo rei, Afferunt exemplum sicut
+                <lb ed="#D" n="105"/>semen dicitur similitudo foetus generandi, non
+                <lb ed="#D" n="106"/>formalis similitudo, sed causaliter, ita species
+                intel<lb ed="#D" n="107" break="no"/>ligibilis dicitur similitudo obiecti non formaliter,
+                <lb ed="#D" n="108"/>sed causaliter, quia est seminale principium
+                conce<lb ed="#D" n="109" break="no"/>ptus &amp; verbi, in quo est expressa similitudo rei,
+                <lb ed="#D" n="110"/>Hoc supposito, dicunt, quod sicut non inconuenit
+                <lb ed="#D" n="111"/>dari in esse naturali aliquam vnam causam aequi.
+                <lb ed="#D" n="112"/>uocam, quae sit productiua plurium rerum, vt
+                plu<lb ed="#D" n="113" break="no"/>ra sunt, vt patet in luce solis, cuius virtute
+                produ<lb ed="#D" n="114" break="no"/>cuntur vniuersa haec inferiora quae generantur, ita
+                <lb ed="#D" n="115"/>in esse intelligibili detur vna species aequiuoca,
+                <lb ed="#D" n="116"/>quae ad modum explicatum repraesentet plura vt
+                <lb ed="#D" n="117"/>plura sunt non concurrendo simul vnica actione
+                <lb ed="#D" n="118"/>ad intelligendum plura vt plura sunt, sed sigillatim
+                <lb ed="#D" n="119"/>nunc ad intelligendam istam quidditatem, nunc ad
+                <lb ed="#D" n="120"/>illam, &amp; hoc praesertim in intellectu angelico
+                pro<lb ed="#D" n="121" break="no"/>pter suam eminentiam. Ita aiebant sapientissimi
+                <lb ed="#D" n="122"/>Cano, Soto, &amp; Soto maior.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2816">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> Caeterum alijs Thomistis visum est statuere,
+                <lb ed="#D" n="124"/>species intelligibiles esse formales similitudines
+                <lb ed="#D" n="125"/>obiectorum, &amp; ita docent in angelis reperiri
+                spe<lb ed="#D" n="126" break="no"/>cies vniuersales, quae formaliter repraesentent plures
+                <lb ed="#D" n="127"/>quidditates substantiales distincte &amp; perfecte. Ira
+                <lb ed="#D" n="128"/>tenet Caietanus hic. Ferr. 2. contra gentes cap. 98.
+                <lb ed="#D" n="129"/>&amp; quidam alij ex iunioribus, &amp; certe loquuntur
+                ma<lb ed="#D" n="130" break="no"/>gis ad mentem D. Th. qui vt videbimus q. 58. dicit,
+                <lb ed="#D" n="131"/>conceptum vniuersalem in ipsis angelis repraesentare
+                <lb ed="#D" n="132"/>formaliter &amp; distincte &amp; plures quidditates
+                quan<lb ed="#D" n="133" break="no"/>tum ad omnia, in quibus conueniunt, &amp; differunt.
+                <lb ed="#D" n="134"/>Et certum est, quod in conceptu non oportet
+                recurre<lb ed="#D" n="135" break="no"/>re ad repraesentationem effectiuam, quia conceptus
+                <lb ed="#D" n="136"/>in omni opinione repraesentat formaliter, ergo
+                ea<lb ed="#D" n="137" break="no"/>dem est ratio de repraesentatione speciei
+                intelligi<lb ed="#D" n="138" break="no"/>bilis quae, quamuis sit alioquin principiunleffectiuum
+                <lb ed="#D" n="139"/>intellectionis, sane formaliter se habet ad
+                facien<lb ed="#D" n="140" break="no"/>dam vnionem obiecti cum potentia in ratione
+                <pb ed="#D" n="506"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Intelligibilis, quod est potissimum officium speciei
+                <lb ed="#D" n="2"/>intelligibilis, vt per eam qui intelligit, fiat formaliter
+                <lb ed="#D" n="3"/>res intellecta in esse intelligibili. Pro decisione sit.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2869">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="5"/>Nulla species intelligibilis a rebus abstracta
+                es<lb ed="#D" n="6" break="no"/>se potest ita vniuersalis, vt repraesentet plures
+                quid<lb ed="#D" n="7" break="no"/>ditates rerum, sed de necessitate debet esse
+                reprae<lb ed="#D" n="8" break="no"/>sentatiua determinate illius quidditatis a cuius
+                in<lb ed="#D" n="9" break="no"/>diuiduis est abstracta. Probatur, effectus non
+                po<lb ed="#D" n="10" break="no"/>test excedere virtutem causae, sed huiusmodi
+                spe<lb ed="#D" n="11" break="no"/>cies effectus particularis quidditatis est, ergo.
+                Con<lb ed="#D" n="12" break="no"/>firmatur, species ita se habet in esse intelligibili,
+                <lb ed="#D" n="13"/>sicut semen in esse naturali: sed semen ab
+                anima<lb ed="#D" n="14" break="no"/>li decisum tantum est productiuum similis
+                anima<lb ed="#D" n="15" break="no"/>lis ei a quo decisum est, ergo species accepta a
+                <lb ed="#D" n="16"/>particulari quidditate tantum repraesentabit illam
+                <lb ed="#D" n="17"/>quidditatem, atque ita in humano intellectu
+                prae<lb ed="#D" n="18" break="no"/>cipue verificatur haec conclusio quantum ad
+                spe<lb ed="#D" n="19" break="no"/>cies acceptas a rebus. Et secundum Scotum &amp;
+                a<lb ed="#D" n="20" break="no"/>lios, qui tenent, quod Angeli accipiunt species a
+                re<lb ed="#D" n="21" break="no"/>bus, consequenter dicendum est, quod non possunt
+                <lb ed="#D" n="22"/>esse species vniuersales. Hanc conclusionem tenet
+                <lb ed="#D" n="23"/>D. Th. de veritate q. S. art. 10. ad tertium.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2916">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2922">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Possibile est, quod detur species vniuersalis non
+                <lb ed="#D" n="26"/>quidem a rebus accepta, sed a Deo causata
+                imme<lb ed="#D" n="27" break="no"/>diate, vel creatione simul cum natura intellectuali,
+                <lb ed="#D" n="28"/>vel ab extrinseca omnino speciali actione. Haec
+                con<lb ed="#D" n="29" break="no"/>clusio videtur expressa D. Th. hic, quam sequuntur
+                <lb ed="#D" n="30"/>fere omnes Thomistae, &amp; AEgidius Romanus
+                tra<lb ed="#D" n="31" break="no"/>ctatu de Angelis q. 10. Et probatur. primo. Quia vt
+                <lb ed="#D" n="32"/>constabit ex solutionibus argumentorum nulla est
+                <lb ed="#D" n="33"/>repugnantia, propter quam negetur huiusmodi
+                spe<lb ed="#D" n="34" break="no"/>cies possibilis. Secundo probatur. Possibile est, quod
+                <lb ed="#D" n="35"/>virtutes diuersae inferiorum causarum vniantur in
+                <lb ed="#D" n="36"/>vna virtute causae superioris, sed species sunt
+                quae<lb ed="#D" n="37" break="no"/>dam virtutes &amp; principia, quae complent
+                actiuita<lb ed="#D" n="38" break="no"/>tem potentiae intellectiuae, ergo possibile est quod
+                <lb ed="#D" n="39"/>inferiores species vniantur in vna specie superiori
+                <lb ed="#D" n="40"/>habente perfectius esse &amp; perfectiorem modum
+                re<lb ed="#D" n="41" break="no"/>praesentandi, ita vt ea omnia, quae per inferiores
+                spe<lb ed="#D" n="42" break="no"/>cies repraesentantur distincte, repraesententur per
+                <lb ed="#D" n="43"/>illam. Exemplum est in sensibus. Nam exteriores
+                <lb ed="#D" n="44"/>sensus per proprias species distinctas cognoscunt
+                <lb ed="#D" n="45"/>propria obiecta distincta, &amp; nihilominus haec
+                om<lb ed="#D" n="46" break="no"/>nia obiecta, sensus communis potest cognoscere per
+                <lb ed="#D" n="47"/>vnicam speciem perfectius repraesentatiuam, quam
+                <lb ed="#D" n="48"/>species sensuum exteriorum. Haec ratio colligitur
+                <lb ed="#D" n="49"/>ex D. Tho. in solutione ad tertium, quam explicat
+                <lb ed="#D" n="50"/>Caietanus hic, &amp; Ferrariensis vbi supra.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e2982">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Probatur tertio. Diuina essentia simplicissima
+                <lb ed="#D" n="52"/>cum sit, repraesentat distincte &amp; expresse omnes res
+                <lb ed="#D" n="53"/>creabiles per modum speciei intelligibilis &amp;
+                exem<lb ed="#D" n="54" break="no"/>plaris, ergo nihil vetat quod aliqua species
+                intelli<lb ed="#D" n="55" break="no"/>gibilis creata prout est participatio diuinae essentiae,
+                <lb ed="#D" n="56"/>participet hanc eminentiam, quod vna cum sit
+                re<lb ed="#D" n="57" break="no"/>praesentet distincte aliquas quidditates. Sed ad hoc
+                <lb ed="#D" n="58"/>argumentum aliqui dicunt, quod species
+                intelligi<lb ed="#D" n="59" break="no"/>biles creatae procedunt a Diuina essentia,
+                quate<lb ed="#D" n="60" break="no"/>nus diuina essentia habet rationem plurium
+                idea<lb ed="#D" n="61" break="no"/>rum. Et ita sicut ponimus in diuina essentia
+                distin<lb ed="#D" n="62" break="no"/>ctam ideam respectu cuiuslibet distinctae
+                quiddita<lb ed="#D" n="63" break="no"/>tis: ita oportet ponere distinctam speciem creatam
+                <lb ed="#D" n="64"/>respectu cuiuslibet quidditatis repraesentandae. Sed
+                <lb ed="#D" n="65"/>profecto haec solutio non placet, quia sicut causa
+                <lb ed="#D" n="66"/>aequiuoca, quae simplicior est, &amp; productiua
+                plu<cb ed="#D" n="b"/><lb ed="#D" n="67" break="no"/>rium effectuum, v. g. Sol, hapet vnicam lucam in
+                <lb ed="#D" n="68"/>mente diuina, per quam cognoscitur &amp;
+                produci<lb ed="#D" n="69" break="no"/>tur: ita species vniuersalis plurium quidditatum
+                <lb ed="#D" n="70"/>repraesentatiua habebit vnicam ideam in mente
+                <lb ed="#D" n="71"/>diuina sibi adaequatam, per quam cognoscitur &amp;
+                <lb ed="#D" n="72"/>producitur. Atque ita huiusmodi species
+                intelligi<lb ed="#D" n="73" break="no"/>bilis non correspondet ideae alicuius quidditatis
+                <lb ed="#D" n="74"/>particularis, sed ideae propriae ipsius speciei
+                intel<lb ed="#D" n="75" break="no"/>ligibilis.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3041">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3048">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> De facto in Angelis reperiuntur species
+                vniuer<lb ed="#D" n="78" break="no"/>sales, &amp; quo Angelus est superior, co per
+                vniuer<lb ed="#D" n="79" break="no"/>saliores species intelligit. Prima pars probatur. In
+                <lb ed="#D" n="80"/>potentia intellectiua perfectiori constituendae sunt
+                <lb ed="#D" n="81"/>species perfectiores ex illis quae pertinent ad
+                ordi<lb ed="#D" n="82" break="no"/>nem naturae, sed potentia intellectiua Angeli est
+                <lb ed="#D" n="83"/>valee perfecta, &amp; ex alia parte species vniuersales
+                <lb ed="#D" n="84"/>sunt possibiles secundum ordinem naturae, ergo in
+                <lb ed="#D" n="85"/>Angelis reperiuntur. Probatur secundo: Angelus
+                <lb ed="#D" n="86"/>cognoscit omnes species figurarum &amp; numerorum
+                <lb ed="#D" n="87"/>possibilium, vt colligitur ex D. Tho. in disp. q. de
+                <lb ed="#D" n="88"/>anima art. 18. ad 5. &amp; q. 20. de veritate art. 4. ad
+                <lb ed="#D" n="89"/>primum &amp; secundum: sed non cognoscit singulas
+                <lb ed="#D" n="90"/>illas differentias singulis speciebus intelligibilibus,
+                <lb ed="#D" n="91"/>alias essent in Angelo infinitae in actu, ergo
+                cognos<lb ed="#D" n="92" break="no"/>cit per species vniuersales, per quas comprehendit
+                <lb ed="#D" n="93"/>quicquid continetur in genere numeri.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3088">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Confirmatur. Angelus cognoscit per vnam
+                <lb ed="#D" n="95"/>speciem, naturam humanam, &amp; omnia
+                indi<lb ed="#D" n="96" break="no"/>uidua, vt probat Diuus Tho. q. 57. art. 2. ad
+                quar<lb ed="#D" n="97" break="no"/>tum. ergo saltem species intelligibilis angeli est
+                v<lb ed="#D" n="98" break="no"/>niuersalis respectu indiuiduorum, &amp; sufficiens ad
+                <lb ed="#D" n="99"/>distinctam singulorum cognitionem.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3105">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Secunda pars conclusionis probatur primo
+                au<lb ed="#D" n="101" break="no"/>toritate D. Diony. citata in argumento. Sed
+                con<lb ed="#D" n="102" break="no"/>tra. Probatur secundo. Quia ea quae sunt diuisa in
+                <lb ed="#D" n="103"/>inferioribus adunantur in superioribus, ergo illa
+                <lb ed="#D" n="104"/>omnia, quae inferior angelus cognoscit pluribus &amp;
+                <lb ed="#D" n="105"/>limitatioribus speciebus, cognoscet superior
+                pau<lb ed="#D" n="106" break="no"/>cioribus &amp; vniuersalioribus. Antecedens patet
+                in<lb ed="#D" n="107" break="no"/>ductiue: primo in exemplo supra posito, nam omnia
+                <lb ed="#D" n="108"/>obiecta sensibilia, quae faciunt differentiam
+                speci<lb ed="#D" n="109" break="no"/>ficam in quinque sensibus exterioribus &amp;
+                inferio<lb ed="#D" n="110" break="no"/>ribus, percipiuntur ab vno sensu communi sub vna
+                <lb ed="#D" n="111"/>ratione specifica obiecti.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3135">
+                <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Item omnia quae percipiunt diuisim plures
+                sen<lb ed="#D" n="113" break="no"/>sus interiores, cognoscit vnicus intellectus, multo
+                <lb ed="#D" n="114"/>perfectius sub ratione vniuersaliori entis.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3145">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Praeterea in causis naturalibus hoc ipsum patet.
+                <lb ed="#D" n="116"/>Nam quanto causa est superior, tanto sim pliciori
+                <lb ed="#D" n="117"/>virtute operatur omnes illos effectus, quos causae
+                <lb ed="#D" n="118"/>inferiores plures producunt, vt patet in sole, qui
+                <lb ed="#D" n="119"/>per simplicem lucem multifarios producit effectus.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3159">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Item in artificialibus superior ars
+                architectoni<lb ed="#D" n="121" break="no"/>ca attingit perfectius omnia illa, quae artes
+                infe<lb ed="#D" n="122" break="no"/>riores minus perfecte attingunt sub quadam
+                limi<lb ed="#D" n="123" break="no"/>tata ratione.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3172">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Confirmatur. Nam superior artifex format in
+                <lb ed="#D" n="125"/>mente sua vnicam ideam vniuersaliter
+                repraesen<lb ed="#D" n="126" break="no"/>tantem totum aedificium, inferiores vero artifices
+                <lb ed="#D" n="127"/>particulares concipiunt ideas &amp; magis limitatas, in
+                <lb ed="#D" n="128"/>quibus singulae partes repraesententur, ergo
+                intelle<lb ed="#D" n="129" break="no"/>ctus superior poterit per simplicem speciem &amp;
+                v<lb ed="#D" n="130" break="no"/>niuersaliorem cognoscere distincte omnia illa, quae
+                <lb ed="#D" n="131"/>inferior intellectus per plures species minus
+                vni<lb ed="#D" n="132" break="no"/>uersales intelligit.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3195">
+                <lb ed="#D" n="133"/><milestone ed="#D" unit="p" rend="indent"/> Probatur tertio. Angelus quo superior est, eo
+                <lb ed="#D" n="134"/>est simplicior &amp; actualior, &amp; ex cosequenti
+                mino<pb ed="#D" n="507"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>rem admittit compositionem, ergo paucioribus
+                <lb ed="#D" n="2"/>speciebus intelligit. Antecedens patet. Quia
+                sim<lb ed="#D" n="3" break="no"/>plicitas &amp; actualitas sunt perfectiones potiores, in
+                <lb ed="#D" n="4"/>quibus substantiae superiores excedunt inferiores.
+                <lb ed="#D" n="5"/>Probatur consequentia. Quia species intelligibilis
+                <lb ed="#D" n="6"/>compositionem facit cum intellectu, ergo
+                intelle<lb ed="#D" n="7" break="no"/>ctus minorem compositionem admittentis
+                natu<lb ed="#D" n="8" break="no"/>rae, paucioribus speciebus debet intelligere.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3222">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Confirmatur. Nam virtus vnita fortior est
+                se<lb ed="#D" n="10" break="no"/>ipsa dispersa, ergo intellectus, qui est maioris
+                virtu<lb ed="#D" n="11" break="no"/>tis magis habet vnitam facultatem intelligendi, &amp;
+                <lb ed="#D" n="12"/>ex consequenti paucioribus speciebus intelliget. Et
+                <lb ed="#D" n="13"/>denique probatur ratione D. Tho. in art. quae
+                ra<lb ed="#D" n="14" break="no"/>tio non placet Scoto. Dicit enim, vbi supra, quod vt
+                <lb ed="#D" n="15"/>Angelus superior imitetur perfectionem diuinae
+                <lb ed="#D" n="16"/>cognitionis, non est necesse quod imitetur
+                simpli<lb ed="#D" n="17" break="no"/>citatem: quia non potest conuenire creaturae, sed
+                <lb ed="#D" n="18"/>sufficit quod imitetur diuinam cognitionem in
+                clarita<lb ed="#D" n="19" break="no"/>te cognitionis, ita vt angelus superior clarius &amp;
+                pe<lb ed="#D" n="20" break="no"/>netrabilius intelligat omnia, quae inferior intelligit.
+                <lb ed="#D" n="21"/>Et hoc probat D. Th. exemplo de homine ibi
+                addu<lb ed="#D" n="22" break="no"/>cto, qui perfectius intelligit aliquid quam alius, &amp;
+                <lb ed="#D" n="23"/>tamen constat quod per easdem species intelligit.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3258">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Ad obiectionem Scoti respondetur cum Caie.
+                <lb ed="#D" n="25"/>in hoc loco, quod cum in Deo sit non solum
+                cla<lb ed="#D" n="26" break="no"/>rissima rerum omnium cognitio, sed etiam in ipsa
+                <lb ed="#D" n="27"/>cognitione summa simplicitas, irrationabiliter
+                Sco<lb ed="#D" n="28" break="no"/>tus asserit. Angelum assimilari Deo, quantum ad
+                <lb ed="#D" n="29"/>claritatem, non autem quantum ad
+                simplicita<lb ed="#D" n="30" break="no"/>tem cognitionis, siquidem vtraque assimilatio
+                pos<lb ed="#D" n="31" break="no"/>sibilis est, vt patet ex inductione facta, vbi
+                osten<lb ed="#D" n="32" break="no"/>dimus, quod superiora in vnoquoque genere
+                sim<lb ed="#D" n="33" break="no"/>plicius operantur. Caeterum exemplum quod
+                af<lb ed="#D" n="34" break="no"/>fert D. Tho. de homine, non oportet, quod
+                verifi<lb ed="#D" n="35" break="no"/>cetur quantum ad omnia: sed similitudo consistit
+                <lb ed="#D" n="36"/>in hoc, quod sicut homo acutioris ingenij per
+                v<lb ed="#D" n="37" break="no"/>num vniuersale principium plura cognoscit, quam
+                <lb ed="#D" n="38"/>homo tardioris ingenij, qui indiget pluribus
+                prin<lb ed="#D" n="39" break="no"/>cipijs particularibus: sic Angelus quanto perfectior
+                <lb ed="#D" n="40"/>fuerit. tanto paucioribus speciebus intelligit.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3298">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro maiori huius sententiae intelligentia &amp;
+                <lb ed="#D" n="42"/>argumentorum solutione oportet explicare,
+                quo<lb ed="#D" n="43" break="no"/>modo species Angelicae intelligibiles sint
+                vniuer<lb ed="#D" n="44" break="no"/>sales. Nunquid, quia plura indiuidua repraesentant
+                <lb ed="#D" n="45"/>eiusdem naturae? An vero, quia repraesentant
+                plu<lb ed="#D" n="46" break="no"/>res quidditates specie differentes? De qua re sunt
+                <lb ed="#D" n="47"/>variae sententiae.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3317">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Prima est AEgidij Romani vbi supra asserentis,
+                <lb ed="#D" n="49"/>nullam speciem esse in angelis, quae non
+                repraesen<lb ed="#D" n="50" break="no"/>tet saltem duas, vel tres quidditates rerum.
+                Proba<lb ed="#D" n="51" break="no"/>tur. Quia species angeli ctiam infimi vniuersalior.
+                <lb ed="#D" n="52"/>est quam species humani intellectus, sed species
+                <lb ed="#D" n="53"/>humani intellectus repraesentat saltem vnam
+                quid<lb ed="#D" n="54" break="no"/>ditatem, ergo angeli species repraesentabit duas.
+                <lb ed="#D" n="55"/>Minor probatur. Quia humanus intellectus
+                intel<lb ed="#D" n="56" break="no"/>ligit omnia singularia naturae specificae per speciem
+                <lb ed="#D" n="57"/>intelligibilem illius naturae, &amp; conuersionem ad
+                <lb ed="#D" n="58"/>phantasma singulare. Et hoc argumentum habet
+                <lb ed="#D" n="59"/>maiores vires, si procedat de speciebus
+                intelligibi<lb ed="#D" n="60" break="no"/>libus, quae infunduntur animae separatae alicuius
+                <lb ed="#D" n="61"/>infantis, quae quidem species repraesentant saltem
+                <lb ed="#D" n="62"/>vnam quidditatem, ergo species angeli plures
+                de<lb ed="#D" n="63" break="no"/>bent repraesentare.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3356">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Alij Theologi sunt in alio extremo asserentes,
+                <lb ed="#D" n="65"/>quod omnes species quae reperiuntur in angelis
+                in<lb ed="#D" n="66" break="no"/>fimae hierarchiae repraesentant vnam naturam. Sed
+                <lb ed="#D" n="67"/>attenditur maior, vel minor vniuersalitas illarum
+                <lb ed="#D" n="68"/>specierum, ex eo quod species, quae sunt in
+                an<lb ed="#D" n="69" break="no"/>gelis superioribus infimae hierarchiae repraesentant
+                <lb ed="#D" n="70"/>plura indiuidua. Haec sententia non aliter probatur,
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>nisi quia per hanc viam satis exponitur maior
+                vni<lb ed="#D" n="72" break="no"/>uersalitas, quae reperitur in speciebus
+                intelligibili<lb ed="#D" n="73" break="no"/>bus angelorum superiorum. Alij Theologi dicunt,
+                <lb ed="#D" n="74"/>quod ad maiorem vniuersalitatem specierum in
+                an<lb ed="#D" n="75" break="no"/>gelis superioribus non est necesse, quod species
+                an<lb ed="#D" n="76" break="no"/>geli superioris representet plura indiuidua, vel
+                plu<lb ed="#D" n="77" break="no"/>res quidditates, sed satis est, quod repraesentet plures
+                <lb ed="#D" n="78"/>rationes, vel plures modos intelligibiles circa eandem
+                <lb ed="#D" n="79"/>rem v. g. bene potest esse, quod species angeli
+                superio<lb ed="#D" n="80" break="no"/>ris vel inferioris repraesentet tantum vnam naturam,
+                <lb ed="#D" n="81"/>&amp; nihilominus species angeli superioris sit
+                vniuer<lb ed="#D" n="82" break="no"/>salior, quia repraesentabit circa illam naturam
+                plu<lb ed="#D" n="83" break="no"/>res modos, vel plures rationes intelligibiles. Haec
+                <lb ed="#D" n="84"/>sententia videtur colligi ex Diuo Thoma. q 8. de
+                <lb ed="#D" n="85"/>veritate art. 10. ad secundum, vbi ait, quod species
+                <lb ed="#D" n="86"/>angeli superioris praeterquam quod repraesentat
+                <lb ed="#D" n="87"/>plures quidditates, repraesentat etiam plures
+                ratio<lb ed="#D" n="88" break="no"/>nes intelligibiles de eisdem rebus. Hanc
+                senten<lb ed="#D" n="89" break="no"/>tiam sequitur Capreol. vbi supra, in solutione ad
+                <lb ed="#D" n="90"/>quartum Aureoli contra septimam conclusionem.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3420">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Quarta &amp; vltima sententia est, quorundam
+                as<lb ed="#D" n="92" break="no"/>serentium, quod maior vniuersalitas potest
+                atten<lb ed="#D" n="93" break="no"/>di ex eo, quod species superiores angeli non solum
+                <lb ed="#D" n="94"/>representat quidditates, quae sunt in rerum natura
+                <lb ed="#D" n="95"/>de facto, quas etiam repraesentat species inferioris
+                <lb ed="#D" n="96"/>angeli, sed etiam repraesentat aliquas possibiles
+                <lb ed="#D" n="97"/>quidditates, quae nunquam erunt &amp; quanto species
+                <lb ed="#D" n="98"/>fuerit vniuersalior, eo plures quidditates possibiles
+                <lb ed="#D" n="99"/>repraesentabit.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3443">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> De hac difficultate &amp; opinionum varietate
+                <lb ed="#D" n="101"/>quid nobis probabilius videatur, sequentibus
+                con<lb ed="#D" n="102" break="no"/>clusionibus explicandum est. Sit ergo
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3453">
+                <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> QVARTA CONCLVSIO.
+                <lb ed="#D" n="104"/>In ordine decisionis quaest. Species infimi angeli
+                <lb ed="#D" n="105"/>non repraesentat duas vel plures quidditates, sed
+                <lb ed="#D" n="106"/>singulae species eius repraesentant singulas naturas
+                <lb ed="#D" n="107"/>&amp; quidditates cum omnibus suis indiuiduis. Haec
+                <lb ed="#D" n="108"/>conclusio est contra AEgidium, sed est valde
+                com<lb ed="#D" n="109" break="no"/>munis inter Theologos, tametsi infra in solutione
+                <lb ed="#D" n="110"/>ad quintum argumentum ostendemus sententiam
+                <lb ed="#D" n="111"/>AEgidij fortassis pensatis omnibus esse
+                probabilio<lb ed="#D" n="112" break="no"/>rem. Et probatur, Cognitio infimi angeli habet
+                <lb ed="#D" n="113"/>infimum gradum vniuersalitatis, qui potest
+                com<lb ed="#D" n="114" break="no"/>petere angelis, ergo fit per species quae sunt in
+                in<lb ed="#D" n="115" break="no"/>fimo gradu vniuersalitatis, qui potest
+                compete<lb ed="#D" n="116" break="no"/>re angelis, sed huiusmodi species sunt illae, quae
+                <lb ed="#D" n="117"/>adaequate repraesentant naturam specificam &amp;
+                om<lb ed="#D" n="118" break="no"/>nia illius indiuidua, ergo. Diximus autem, quod
+                <lb ed="#D" n="119"/>habent infimum gradum vniuersalitatis, qui
+                po<lb ed="#D" n="120" break="no"/>test competere angelicae naturae, quia alius est
+                gra<lb ed="#D" n="121" break="no"/>dus vniuersalitatis inferior, qui est proprius
+                huma<lb ed="#D" n="122" break="no"/>nae cognitioni, vt statim dicemus contra AEgidium.
+                <lb ed="#D" n="123"/>Ad cuius argumentum obiter respondetur, quod
+                <lb ed="#D" n="124"/>species intellectus humani habet modum
+                quen<lb ed="#D" n="125" break="no"/>dam confusum repraesentandi vniuersaliter &amp; hoc
+                <lb ed="#D" n="126"/>quidem in speciebus abstractis a rebus ipsis
+                claris<lb ed="#D" n="127" break="no"/>simum est; quia non possunt repraesentare
+                indiui<lb ed="#D" n="128" break="no"/>dua, a quibus sunt abstractae, nisi per
+                conuersio<lb ed="#D" n="129" break="no"/>nem &amp; determinationem ad phantasmata:
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3515">
+                At vero
+                <lb ed="#D" n="130"/>in speciebus infusis animae separatae ab autore
+                na<lb ed="#D" n="131" break="no"/>turae, non ita apparet manifestum, eo quod non
+                <lb ed="#D" n="132"/>habet phantasmata, ad quɇ conuertatur. Sed
+                ni<lb ed="#D" n="133" break="no"/>hilominus dicendum est cum D. Th. infra q. 89. art. 6.
+                <lb ed="#D" n="134"/>quod illae species non repraesentant aliquod
+                indiui<lb ed="#D" n="135" break="no"/>duum determinatum nisi supposita aliqua
+                deter<lb ed="#D" n="136" break="no"/>minatione, vel in ipsis speciebus, vel in subiecto
+                <lb ed="#D" n="137"/>illarum.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3535">
+                Caeterum species angeli etiam infimi ex
+                <lb ed="#D" n="138"/>sua natura determinatae sunt ad repraesentandum
+                <pb ed="#D" n="508"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>distincte, &amp; quidditatem &amp; omnia eius indiuidua
+                <lb ed="#D" n="2"/>existentia. Hinc ergo sumitur argumentum ad
+                con<lb ed="#D" n="3" break="no"/>firmandum nostram conclusionem. Quia in
+                ange<lb ed="#D" n="4" break="no"/>lis inferioribus etiam in infimo satisfuerit ponere
+                <lb ed="#D" n="5"/>species, quae sua natura sunt vniuersaliores
+                specie<lb ed="#D" n="6" break="no"/>bus intelligibilibus, quae sunt in humano intelle.
+                <lb ed="#D" n="7"/>ctu: sed species quae repraesentant adaequate
+                ali<lb ed="#D" n="8" break="no"/>quam naturam specificam &amp; omnia eius indiuidua
+                <lb ed="#D" n="9"/>existentia distincte, ex sua natura sunt
+                vniuersalio<lb ed="#D" n="10" break="no"/>res speciebus humanis intelligibilibus, ergo
+                suffici<lb ed="#D" n="11" break="no"/>cit eas tales species in infimo angelo ponere,
+                <lb ed="#D" n="12"/>atque ita supremum infimi attinget infimum
+                su<lb ed="#D" n="13" break="no"/>premi.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3573">
+                <lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="indent"/> QVINTA CONCLVSIO.
+                <lb ed="#D" n="15"/>Vniuersalitas specierum, quae sunt in angelis
+                infi<lb ed="#D" n="16" break="no"/>mae hierarchiae non attenditur ex repraesentatione
+                <lb ed="#D" n="17"/>plurium, vel pauciorum singularium. Haec est contra
+                <lb ed="#D" n="18"/>secundam sententiam, sed probatur. Omnes angeli
+                <lb ed="#D" n="19"/>etiam infimi per species representantes quidditates
+                <lb ed="#D" n="20"/>rerum specificas cognoscunt omnia singularia
+                exi<lb ed="#D" n="21" break="no"/>stentia cuiuscunque naturae, nullus autem angelus
+                <lb ed="#D" n="22"/>cognoscit aliqua singularia quae nunquam
+                extite<lb ed="#D" n="23" break="no"/>runt, ergo omnes species angelorum aequalem
+                ha<lb ed="#D" n="24" break="no"/>bent vniuersalitatem, quantum attinet ad
+                reprae<lb ed="#D" n="25" break="no"/>sentandum singularia, &amp; ex consequenti maior &amp;
+                <lb ed="#D" n="26"/>minor vniuersalitas illarum aliunde consideranda
+                <lb ed="#D" n="27"/>est. Minor patet infra qu 58. artic. 2. Maior
+                proba<lb ed="#D" n="28" break="no"/>tur. Nam quicunque angelus etiam minimus potest
+                <lb ed="#D" n="29"/>naturaliter cognoscere quodlibet indiuiduum
+                exi<lb ed="#D" n="30" break="no"/>stens cuiuslibet naturae, sed non cognoscit per
+                spe<lb ed="#D" n="31" break="no"/>ciem adaequatam ipsi singulari, ergo per speciem
+                <lb ed="#D" n="32"/>repraesentantem naturam specificam.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3618">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> SEXTA CONCLVSIO.
+                <lb ed="#D" n="34"/>Maior vel minor vniuersalitas speciei angelicae non
+                <lb ed="#D" n="35"/>est attendenda penes hoc quod plures, vel
+                paucio<lb ed="#D" n="36" break="no"/>res de eadem re representet. Haec conclusio probabilis
+                <lb ed="#D" n="37"/>est &amp; contra Capreolum Sed probatur, quia vel istae
+                <lb ed="#D" n="38"/>rationes sunt ordinis naturalis, vel supernaturalis: si
+                <lb ed="#D" n="39"/>detur secundum, non repraesentantur per aliquam
+                <lb ed="#D" n="40"/>speciem angeli naturalem: si autem detur primum,
+                <lb ed="#D" n="41"/>tunc si tales rationes de facto conueniant
+                quiddi<lb ed="#D" n="42" break="no"/>tatibus naturalibus existentibus, citra dubium
+                re<lb ed="#D" n="43" break="no"/>praesentantur omnes per quamcunque speciem
+                an<lb ed="#D" n="44" break="no"/>geli repraesentatiuam quidditatis. Si vero istae
+                ra<lb ed="#D" n="45" break="no"/>tiones tantum conueniant de possibili, certe
+                repre<lb ed="#D" n="46" break="no"/>sentantur per quamlibet speciem eo modo, quo
+                <lb ed="#D" n="47"/>possunt naturaliter repraesentari, ergo omnes
+                spe<lb ed="#D" n="48" break="no"/>cies angelorum easdem rationes repraesentant in
+                <lb ed="#D" n="49"/>qualibet quidditate repraesentata.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3658">
+                Confirmatur.
+                <lb ed="#D" n="50"/>Nam D. Th. infra q. 109. ar. 3. ad secundum ait, quod
+                <lb ed="#D" n="51"/>angeli superiores non illuminant inferiores de his
+                <lb ed="#D" n="52"/>quae pertinent ad ordinem naturae quia omnes
+                an<lb ed="#D" n="53" break="no"/>geli a principio sue creationis acceperunt
+                cognitio<lb ed="#D" n="54" break="no"/>nem rerum omnium, quae spectant ad naturae
+                ordi<lb ed="#D" n="55" break="no"/>nem, ergo iuxta mentem D. Thom. omnes angeli
+                <lb ed="#D" n="56"/>naturaliter cognoscunt omnes rationes
+                intelligibi<lb ed="#D" n="57" break="no"/>les rerum pertinentes ad ordinem vniuersi, alias
+                <lb ed="#D" n="58"/>angeli superiores de eiusmodi rationibus illuminarent
+                <lb ed="#D" n="59"/>inferiores. Nihilominus potest sustineri contraria
+                <lb ed="#D" n="60"/>sententia de speciebus intelligibilibus inferiorum
+                <lb ed="#D" n="61"/>angelorum repraesentantibus angelos superiores.
+                <lb ed="#D" n="62"/>Et ratio est. Quoniam probabile est, quod angelus
+                <lb ed="#D" n="63"/>inferior non comprehendit angelos superiores,
+                <lb ed="#D" n="64"/>quamuis cognoscat illorum quidditates, praesertim
+                <lb ed="#D" n="65"/>si fuerint superioris Hierarchiae. Vnde consequenter
+                <lb ed="#D" n="66"/>dici potest, quod species superioris angeli infimae
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="67"/>Hierarchiae plures rationes intelligibiles
+                repraesen<lb ed="#D" n="68" break="no"/>tat in angelo superioris Hierarchiae, quam species
+                <lb ed="#D" n="69"/>inferioris infimae Hierarchiae, quia supposito quod
+                <lb ed="#D" n="70"/>angelus infimae Hierarchiae non comprehendat
+                an<lb ed="#D" n="71" break="no"/>angelum superioris Hierarchiae, satis verosimiliter
+                <lb ed="#D" n="72"/>dicitur, quod inter angelos infimae Hierarchiae,
+                il<lb ed="#D" n="73" break="no"/>le qui superior est perfectius cognoscit angelos
+                su<lb ed="#D" n="74" break="no"/>pertoris Hierarchiae, atque adeo plures rationes
+                in<lb ed="#D" n="75" break="no"/>telligibilitatis in illis considerat.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3719">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Caeterum ad testimonium Capreoli ex D. Tho.
+                <lb ed="#D" n="77"/>respondetur, quod D. Tho. ibi aperte docet quod
+                <lb ed="#D" n="78"/>species angeli superioris &amp; inferioris non habent
+                <lb ed="#D" n="79"/>maiorem, vel minorem vniuersalitatem ex eo
+                so<lb ed="#D" n="80" break="no"/>lum, quod species superioris angeli repraesentant
+                <lb ed="#D" n="81"/>plures rationes intelligibiles de eadem re, nam
+                di<lb ed="#D" n="82" break="no"/>cit, quod debet repraesentare plures quidditates.
+                <lb ed="#D" n="83"/>Praeterea D. Th. non dicit, quod species angeli
+                su<lb ed="#D" n="84" break="no"/>perioris debet repraesentare plures rationes de
+                eis<lb ed="#D" n="85" break="no"/>dem rebus, sed quod angelus cognoscit plures
+                ra<lb ed="#D" n="86" break="no"/>tiones de eisdem rebus. Et potest hoc explicari de
+                ra<lb ed="#D" n="87" break="no"/>tionibus supernaturalibus, de quibus. superiores angeli
+                <lb ed="#D" n="88"/>maiorem habent notitiam &amp; inferiores illuminant.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3751">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> VLTIMA CONCLVSIO.
+                <lb ed="#D" n="90"/>Maior vel minor vniuersalitas in speciebus. angeli.
+                <lb ed="#D" n="91"/>cis, non est attendenda de facto penes
+                representatio<lb ed="#D" n="92" break="no"/>nem plurium, vel pauciorum quidditatum
+                possibi<lb ed="#D" n="93" break="no"/>lium. Probatur quia nulli angelo creato debentur
+                <lb ed="#D" n="94"/>naturaliter species representantes quidditates
+                possi<lb ed="#D" n="95" break="no"/>biles: nam tota perfectio naturae angelicae &amp;
+                cogni<lb ed="#D" n="96" break="no"/>tionis illius consummatur in intelligentia quid
+                dita<lb ed="#D" n="97" break="no"/>cum pertinentium ad ordinem huius vniuersi,
+                er<lb ed="#D" n="98" break="no"/>go maior, vel minor vniuersalitas specierum
+                intel<lb ed="#D" n="99" break="no"/>ligibilium cum sit naturalis perfectio tantum est
+                <lb ed="#D" n="100"/>pensanda penes repraesentationem quidditatum
+                <lb ed="#D" n="101"/>creatarum &amp; non possibilium. Hactenus dictum est
+                <lb ed="#D" n="102"/>in quo non consistit vniuersalitas specierum
+                intel<lb ed="#D" n="103" break="no"/>ligibilium intellectus angelici, reliquum est
+                expli<lb ed="#D" n="104" break="no"/>care in quo consistat. Hoc autem commodius
+                <lb ed="#D" n="105"/>fiet in solutionibus argumentorum quae a
+                prin<lb ed="#D" n="106" break="no"/>cipio sunt posita.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3794">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum ergo argumentum multiplex
+                mo<lb ed="#D" n="108" break="no"/>dus dicendi est Quidam enim dicunt, quod species
+                <lb ed="#D" n="109"/>vniuersalis angelica quaecunque, repraesentans
+                plu<lb ed="#D" n="110" break="no"/>res quidditates, repraesentat immediate &amp; primario
+                <lb ed="#D" n="111"/>vnam rationem genericam communem illis
+                quid<lb ed="#D" n="112" break="no"/>ditatibus. Huic sententiae fauet Caietanus hic in
+                <lb ed="#D" n="113"/>solutione ad primum Scoti &amp; Ferrariensis vbi
+                su<lb ed="#D" n="114" break="no"/>pra. Et probatur, quia vnitas speciei intelligibilis
+                <lb ed="#D" n="115"/>requirit vnitatem formalem obiecti saltem
+                im<lb ed="#D" n="116" break="no"/>mediati &amp; primarij. Alij dicunt in alio extremo
+                <lb ed="#D" n="117"/>quod nulla species angelica repraesentat
+                imme<lb ed="#D" n="118" break="no"/>diate &amp; primario aliquam vnam rationem
+                generi<lb ed="#D" n="119" break="no"/>cam. Probatur quia talis species repraesentaret
+                infi<lb ed="#D" n="120" break="no"/>nitas naturas specificas sub illo genere, ergo non
+                <lb ed="#D" n="121"/>datur talis species intelligibilis. Probatur
+                antece<lb ed="#D" n="122" break="no"/>dens, Quia sub quacunque ratione generica
+                conti<lb ed="#D" n="123" break="no"/>nentur infinitae species possibiles: sed species quae
+                <lb ed="#D" n="124"/>repraesentaret immediate naturam genericam
+                ne<lb ed="#D" n="125" break="no"/>cessum erat vt repraesentaret mediate omnes
+                speci<lb ed="#D" n="126" break="no"/>ficas naturas sub illa ratione generica contentas,
+                <lb ed="#D" n="127"/>ergo.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3844">
+                Confirmatur. Si illa species repraesentaret
+                <lb ed="#D" n="128"/>duas, vel tres naturas specificas, ex eo quod
+                conti<lb ed="#D" n="129" break="no"/>nerentur sub illa ratione generica, ergo pari
+                ratio<lb ed="#D" n="130" break="no"/>ne repraesentaret omnes naturas sub illa ratione
+                <lb ed="#D" n="131"/>contentas quae quidem infinitae sunt.
+                <lb ed="#D" n="132"/>Aliorum sententia est, quod huiusmodi species
+                v<lb ed="#D" n="133" break="no"/>niuersalis angelica potest quidem repraesentare
+                ra<lb ed="#D" n="134" break="no"/>tionem aliquam communem pluribus quidditatibus
+                <pb ed="#D" n="509"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>tamen non est necessarium quod semper isto modo
+                <lb ed="#D" n="2"/>representet quidditates specificas: poterit enim
+                spe<lb ed="#D" n="3" break="no"/>cies vniuersalis repraesentare immediate singulas
+                <lb ed="#D" n="4"/>naturas specificas v. g. humanam, equinam &amp;c.
+                <lb ed="#D" n="5"/>Hanc sententiam docet Capreolus vbi supra in
+                so<lb ed="#D" n="6" break="no"/>lutione ad 2. Aureoli. contra septimam
+                conclusio<lb ed="#D" n="7" break="no"/>nem &amp; Sonc lib. 12. metaph. q. 60. in solutione ad
+                <lb ed="#D" n="8"/>ad tertium. Et ratio huius sententiae est, quia nulla
+                <lb ed="#D" n="9"/>est implicatio, quod Deus accommodet &amp; appro.
+                <lb ed="#D" n="10"/>priet speciem intelligibilem angeli immediate ad
+                <lb ed="#D" n="11"/>singulas quidditatesc nulla presupposita quidditate
+                <lb ed="#D" n="12"/>communi, ad quam immediatius accommodetur.
+                <lb ed="#D" n="13"/>Explicatur quod hoc non sit impossibile.
+                Quo<lb ed="#D" n="14" break="no"/>niam species vniuersalis angeli non habet quod
+                <lb ed="#D" n="15"/>distincte repraesentet hominem, vel equum ex eo
+                <lb ed="#D" n="16"/>quod immediate repraesentet animal, siquidem
+                ho<lb ed="#D" n="17" break="no"/>mo &amp; equus non continentur distincte in ratione
+                <lb ed="#D" n="18"/>animalis, ergo ex sola accommodatione ab ipso
+                <lb ed="#D" n="19"/>Deo facta habet quod distincte repraesentet
+                homi<lb ed="#D" n="20" break="no"/>nem &amp; equum.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3909">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Quarta denique sententia est, necessarium esse
+                <lb ed="#D" n="22"/>vt species vniuersalis repraesentans plures
+                quiddi<lb ed="#D" n="23" break="no"/>tates rerum, respiciat immediate vnam rationem
+                <lb ed="#D" n="24"/>communem illis quidditatibus, sed tamen non est
+                <lb ed="#D" n="25"/>necessarium quod illa ratio communis quam
+                respi<lb ed="#D" n="26" break="no"/>cit species intelligibilis immediate sit ratio quae
+                <lb ed="#D" n="27"/>scilicet attingitur, sed sat est, quod sit ratio sub qua
+                <lb ed="#D" n="28"/>attinguntur plures quidditates. Quemadmodum
+                <lb ed="#D" n="29"/>vnica scientia specifica considerat plures res
+                diuer<lb ed="#D" n="30" break="no"/>sarum specierum &amp; generum prout conueniunt in
+                <lb ed="#D" n="31"/>vnica ratione scibilis, quae est ratio sub qua
+                attingi<lb ed="#D" n="32" break="no"/>tur obiectum quamuis non conueniant in aliqua
+                <lb ed="#D" n="33"/>ratione specifica aut generica, quae sit ratio quam
+                <lb ed="#D" n="34"/>scientia immediate considerat in ipsis rebus. Ex quo
+                <lb ed="#D" n="35"/>sequitur primo quod si duae quidditates specificae
+                <lb ed="#D" n="36"/>conueniant in aliqua ratione, vel immaterialitatis,
+                <lb ed="#D" n="37"/>vel tepraesentabilitatis, vel in qualibet alia, possunt
+                <lb ed="#D" n="38"/>repraesentari distincte per speciem angeli vniuersalem,
+                <lb ed="#D" n="39"/>licet ipsa species non repraesentet immediate
+                ratio<lb ed="#D" n="40" break="no"/>nem genericam in esse rei in qua illae quidditates
+                <lb ed="#D" n="41"/>conueniant. Secundo sequitur, quod species
+                vhiuer<lb ed="#D" n="42" break="no"/>salis angeli potest immediate repraesentare plures
+                <lb ed="#D" n="43"/>quidditates vt plures sunt, si attendamus ad
+                ratio<lb ed="#D" n="44" break="no"/>nes repraesentatas &amp; cognitas, dum tamen
+                reprae<lb ed="#D" n="45" break="no"/>sentet illas prout conueniunt in aliqua ratione
+                <lb ed="#D" n="46"/>communi sub qua repraesentantur.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3969">
+                <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> De his opinionibus ita videtur nobis
+                censen<lb ed="#D" n="48" break="no"/>dum, quod prima opinio est valde probabilis quam
+                <lb ed="#D" n="49"/>communiter sequuntur iuniores Thomistae.
+                Quar<lb ed="#D" n="50" break="no"/>ta etiam opinio videtur etiam multo probabilior,
+                <lb ed="#D" n="51"/>quia propter eminentiam specierum vniuersalium
+                <lb ed="#D" n="52"/>angelorum non requiritur vna ratio quae, ex parte
+                <lb ed="#D" n="53"/>obiecti quod attingitur, sed satisfuerit vna ratio sub
+                <lb ed="#D" n="54"/>qua. Et per hoc soluitur argumentum primae
+                sen<lb ed="#D" n="55" break="no"/>tentiae.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e3992">
+                At vero secunda sententia falsa est &amp;
+                <lb ed="#D" n="56"/>contra communem opinionem Theologorum;
+                <lb ed="#D" n="57"/>omnes enim docent quod vnica species vniuersalis
+                <lb ed="#D" n="58"/>angeli superioris immediate repraesentat naturam
+                <lb ed="#D" n="59"/>genericam animalis, mediate vero quidditates
+                spe<lb ed="#D" n="60" break="no"/>cificas sub animali contentas. De quo vide D. Tho.
+                <lb ed="#D" n="61"/>de veritate q. 8. art. 1. ad 2.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4008">
+                Caeterum ad
+                argumen<lb ed="#D" n="62" break="no"/>tum illius secundae sententiae respondetur primo
+                <lb ed="#D" n="63"/>quod illud vt plurimum probat speciem immediate
+                <lb ed="#D" n="64"/>repraesentantem naturam animalis repraesentare
+                <lb ed="#D" n="65"/>mediate omnes quidditates specificas quae
+                actuali<lb ed="#D" n="66" break="no"/>ter reperiuntur in vniuerso, quae quidem finitae
+                <lb ed="#D" n="67"/>sunt. Nam de, possibilibus creaturis, quas potest
+                <lb ed="#D" n="68"/>Deus facere sub illo genere, nihil probat
+                argumen<lb ed="#D" n="69" break="no"/>tum: est enim conditio necessaria ad obiectum
+                re<lb ed="#D" n="70" break="no"/>prae sentatum per speciem angelicam, quod actu
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>pertineat ad ordinem vniuersi saltem in suis causis
+                <lb ed="#D" n="72"/>naturalibus &amp; necessarijs. Sed respondetur
+                secun<lb ed="#D" n="73" break="no"/>do quod species vniuersalis immediate repraesentans
+                <lb ed="#D" n="74"/>naturam animalis ex se seipsa est repraesentatiua
+                <lb ed="#D" n="75"/>omnium quidditatum possibilium sub genere
+                ani<lb ed="#D" n="76" break="no"/>malis &amp; quidem si actu extiterint repraesentat illas in
+                <lb ed="#D" n="77"/>actu. Et ad illud, quod esset infinita virtus talis
+                spe<lb ed="#D" n="78" break="no"/>ciei, respondetur primo quod fortassis non est ita
+                cer<lb ed="#D" n="79" break="no"/>tum quod infinitae species contineantur sub
+                gene<lb ed="#D" n="80" break="no"/>re animalis: posset enim quis asserere, quod homo
+                <lb ed="#D" n="81"/>est perfectissima species animalis possibilis inter
+                <lb ed="#D" n="82"/>omnes, &amp; quod ita potest dari infima species &amp;
+                <lb ed="#D" n="83"/>fortassis data est.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4060">
+                Secundo respondetur quod
+                quam<lb ed="#D" n="84" break="no"/>uis in aliquo genere contineantur infinitae species
+                <lb ed="#D" n="85"/>in potentia, non sequitur quod species
+                intelligibi<lb ed="#D" n="86" break="no"/>lis repraesentatiua illarum sit infinitae virtutis
+                sim<lb ed="#D" n="87" break="no"/>pliciter, sed solum secundum quid. Nunquam enim
+                <lb ed="#D" n="88"/>actu repraesentabit infinitas species ipsi angelo,
+                si<lb ed="#D" n="89" break="no"/>cut essentia diuina actualiter repraesentat infinitas
+                <lb ed="#D" n="90"/>species &amp; quidditates rerum possibilium. Potest
+                <lb ed="#D" n="91"/>etiam dici quod illa species est infinita in ratione
+                <lb ed="#D" n="92"/>representandi sub aliquo genere determinate &amp; non
+                <lb ed="#D" n="93"/>simpliciter, scilicet sub genere animalis, &amp; hoc non
+                <lb ed="#D" n="94"/>est inconueniens.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4087">
+                Imo vero neque hoc ipsum
+                se<lb ed="#D" n="95" break="no"/>quitur, sed solum sequitur quod illa species sit
+                al<lb ed="#D" n="96" break="no"/>tioris ordinis quam totum genus animalis. Et ita
+                <lb ed="#D" n="97"/>res superioris ordinis finita, potest continere
+                <lb ed="#D" n="98"/>eminenter in esse intelligibili omnem
+                perfectio<lb ed="#D" n="99" break="no"/>nem quae reperitur in infinitis rebus inferioris
+                or<lb ed="#D" n="100" break="no"/>dinis dispersa. Haec est solutio Caieta. infra q. 57.
+                <lb ed="#D" n="101"/>art. 1. &amp; in 3. parte q. 10 ar. 3. in solutione secundi.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4105">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Tandem dicimus tertiam sententiam esse
+                fal<lb ed="#D" n="103" break="no"/>sam &amp; improbabilem, praesertim si teneamus quod
+                <lb ed="#D" n="104"/>species est formalis similitudo sui subiecti. Tunc
+                <lb ed="#D" n="105"/>enim sequitur quod talis species esset aequiuoca,
+                <lb ed="#D" n="106"/>quia representaret plura per modum plurium sine
+                ali<lb ed="#D" n="107" break="no"/>qua ratione vnitatis, &amp; consequenter daretur etiam
+                <lb ed="#D" n="108"/>conceptus angeli qui est similitudo expressa,
+                aequi<lb ed="#D" n="109" break="no"/>uocus. Probatur sequela. Quoniam, vt infra
+                dice<lb ed="#D" n="110" break="no"/>mus, omnia quae angelo per vnicam speciem
+                repre<lb ed="#D" n="111" break="no"/>sentantur, potest simul vnico conceptu cognoscere,
+                <lb ed="#D" n="112"/>ergo si species est aequiuoca necesse erat quod etiam
+                <lb ed="#D" n="113"/>conceptus esset aequiuocus. Neque ratio tertiae
+                sen<lb ed="#D" n="114" break="no"/>tentie aliquid valet. Respondetur enim quod signo
+                <lb ed="#D" n="115"/>formali repugnat esse immediate repraesentatiuum
+                <lb ed="#D" n="116"/>plurium per modum plurium. Et ex consequenti
+                <lb ed="#D" n="117"/>repugnat quod accommodetur ad
+                reptesentandum<lb ed="#D" n="118" break="no"/>immmediate &amp; sigillatim plures quidditates, sed
+                <lb ed="#D" n="119"/>necessario requiritur quod si debet repraesentare
+                <lb ed="#D" n="120"/>plures quidditates, repraesentet illas sub aliqua
+                ra<lb ed="#D" n="121" break="no"/>tione formali vnitatis &amp; conuenientiae.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4152">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum principale ex dictis
+                <lb ed="#D" n="123"/>potest solutio colligi. Concedimus enim quod
+                spe<lb ed="#D" n="124" break="no"/>cies vniuersalis per se primo respicit aliquam vnam
+                <lb ed="#D" n="125"/>rationem communem siue fit ratio, quae. siue sub
+                <lb ed="#D" n="126"/>qua, non tamen est necesse quod illa ratio sit
+                gene<lb ed="#D" n="127" break="no"/>rica formaliter loquendo nisi forte vt materialiter
+                <lb ed="#D" n="128"/>cognita sed satisfuerit quod sit quaecunque ratio
+                <lb ed="#D" n="129"/>specifica conuenientiae in ratione repraesentabilis, eo
+                <lb ed="#D" n="130"/>quod species repraesentans per se primo naturam
+                <lb ed="#D" n="131"/>animalis ipsi angelo neque repraesentat illam vt
+                ab<lb ed="#D" n="132" break="no"/>strahit a quidditatibus specificis, neque vt est
+                deter<lb ed="#D" n="133" break="no"/>minata in ipsis quidditatibus per vltimas
+                differen<lb ed="#D" n="134" break="no"/>tias specificas, sed absolute vr est natura animalis
+                <lb ed="#D" n="135"/>Quemadmodum D Tho. opusculo de ente &amp;
+                es<lb ed="#D" n="136" break="no"/>sentia dicit, quod animal secundum se neque est
+                <lb ed="#D" n="137"/>vnum neque plura. Sed est viuens sensibile, &amp; vt
+                ibi<lb ed="#D" n="138" break="no"/>dem exponit Caie. est vnum formaliter id est,
+                indi<lb ed="#D" n="139" break="no"/>uisum per principia formalia &amp; essentialia
+                anima<lb ed="#D" n="140" break="no"/>lis. Tunc ergo dicimus quod species vniuersalis
+                re<pb ed="#D" n="510"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>praesentans immediate naturam animalis, repraesentat,
+                <lb ed="#D" n="2"/>mediante &amp; explicite omnes differentias
+                formali<lb ed="#D" n="3" break="no"/>ter constituentes quidditates animalium, eo quod
+                <lb ed="#D" n="4"/>huiusmodi differentiae pertinent ad naturalem
+                per<lb ed="#D" n="5" break="no"/>fectionem totius naturae animalis secundum totam
+                <lb ed="#D" n="6"/>suam latitudinem: scilicet prout est totum
+                diuisi<lb ed="#D" n="7" break="no"/>bile &amp; participabile in multis, &amp; ex consequenti
+                <lb ed="#D" n="8"/>species angeli vt perfecte repraesentet naturam
+                ani<lb ed="#D" n="9" break="no"/>malis, necesse est vt explicite repraesentet
+                huius<lb ed="#D" n="10" break="no"/>modi differentias sub vna ratione specifica
+                reprae<lb ed="#D" n="11" break="no"/>sentabilis obiecti.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4223">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum dicitur quod
+                so<lb ed="#D" n="13" break="no"/>lutio ibi assignata bona est, &amp; tunc dicimus quod
+                <lb ed="#D" n="14"/>licet essentia diuina nostro modo intelligendi
+                ha<lb ed="#D" n="15" break="no"/>beat quod sit repraesentatiua distincte omnium
+                re<lb ed="#D" n="16" break="no"/>rum possibilium, tamen nulla est repugnantia quod
+                <lb ed="#D" n="17"/>speciei intelligibili creatae communicetur perfectio
+                <lb ed="#D" n="18"/>repraesentatiua, ita vt possit plures quidditates
+                re<lb ed="#D" n="19" break="no"/>praesentare, licet non communicetur illi perfectio
+                <lb ed="#D" n="20"/>entitatiua vt eminenter contineat easdem
+                quid<lb ed="#D" n="21" break="no"/>ditates. Nam cum intelligamus in diuina essentia
+                <lb ed="#D" n="22"/>duas perfectiones, alteram in esse entitatiuo
+                qua<lb ed="#D" n="23" break="no"/>tenus omnia continet in se formaliter, vel
+                eminen<lb ed="#D" n="24" break="no"/>ter, alteram in esse intelligibili, vel repraesentatiuo
+                <lb ed="#D" n="25"/>quatenus in illo continentur omnia formaliter, nihil
+                <lb ed="#D" n="26"/>vetat quo minus altera perfectio communicetur
+                fi<lb ed="#D" n="27" break="no"/>nito modo alicui speciei creatae, &amp; non
+                communi<lb ed="#D" n="28" break="no"/>cetur altera.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4263">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur nego
+                <lb ed="#D" n="30"/>consequentiam. Et ratio discriminis est quia non
+                <lb ed="#D" n="31"/>potest dari vna quidditas naturalis &amp; entitatiua,
+                <lb ed="#D" n="32"/>quae sit altioris ordinis quam aliae quidditates
+                na<lb ed="#D" n="33" break="no"/>turales, potest autem dari vna quidditas in esse
+                in<lb ed="#D" n="34" break="no"/>telligibili seur epraesentatiuo, quae sit altioris
+                ordi<lb ed="#D" n="35" break="no"/>nis quam aliae quidditates intelligibiles inferiores,
+                <lb ed="#D" n="36"/>&amp; huiusmodi est species intelligibilis angeli, quae
+                <lb ed="#D" n="37"/>non accipitur a rebus, sed est quaedam impressio &amp;
+                <lb ed="#D" n="38"/>participatio diuinae speciei.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4288">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum conceditur quod speciei
+                vniuer<lb ed="#D" n="40" break="no"/>sali angelicae correspondet conceptus vniuersalis
+                <lb ed="#D" n="41"/>adaequatus illi, &amp; similiter correspondet adaequata
+                <lb ed="#D" n="42"/>cognitio omnium quae repraesentantur per illam
+                <lb ed="#D" n="43"/>speciem: neque ideo est aequiuocatio in mente
+                an<lb ed="#D" n="44" break="no"/>gelica, quia illa plura conueniunt in ratione
+                obie<lb ed="#D" n="45" break="no"/>cti repraesentabilis respectu cognitionis angelicae,
+                <lb ed="#D" n="46"/>siue illa sit ratio quae, siue ratio sub qua. De quo
+                am<lb ed="#D" n="47" break="no"/>plius in quaest. 57. &amp; 58.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4312">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum argumentum in quo quaerebatur
+                <lb ed="#D" n="49"/>explicatio conclusionis Diu. Thom multi sunt
+                <lb ed="#D" n="50"/>modi dicendi inter Thomistas. Caietanus quem
+                se<lb ed="#D" n="51" break="no"/>quuntur multi iuniores ita intelligit conclusionem
+                <lb ed="#D" n="52"/>D. Thom. scilicet quod angelus quo superior est
+                <lb ed="#D" n="53"/>secundum perfectionem specificam &amp;
+                quidditati<lb ed="#D" n="54" break="no"/>uam, eo vniuersalioribus &amp; paucioribus perficitur
+                <lb ed="#D" n="55"/>speciebus intelligibilibus. Ferrar. vbi supra cuius
+                <lb ed="#D" n="56"/>sententia placet AEgidio Romano vbi supra &amp;
+                ma<lb ed="#D" n="57" break="no"/>gistro Cano: Dicit quod non satis est maior
+                perfe<lb ed="#D" n="58" break="no"/>ctio quidditatiua, in angelo vt in illo
+                collocemus<lb ed="#D" n="59" break="no"/>vniuersaliores &amp; perfectiores species &amp; pauciores,
+                <lb ed="#D" n="60"/>sed requiritur superioritas in angelo secundum
+                <lb ed="#D" n="61"/>hierarchiam, (sunt enim tres hierarchiae &amp; nouem
+                <lb ed="#D" n="62"/>ordines angelorum) arbitratur enim ille quod
+                om<lb ed="#D" n="63" break="no"/>nes angeli eiusdem hierarchiae intelligunt per spe.
+                <lb ed="#D" n="64"/>cies aeque vniuersales, &amp; in numero aequales. At
+                <lb ed="#D" n="65"/>vero alij dicunt quod sufficit superioritas in angelo
+                <lb ed="#D" n="66"/>secundum ordinem vt in illo constituamus species
+                <lb ed="#D" n="67"/>vniuersaliores, ita sane quod omnes angeli eiusdem
+                <lb ed="#D" n="68"/>ordinis sint praediti speciebus intelligibilibus aeque
+                <lb ed="#D" n="69"/>vniuersalibus: veruntamen quo angelus superior
+                <lb ed="#D" n="70"/>est in sua quidditate specifica, eo distinctius &amp;
+                cla<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>rius per candem speciem cognoscit cadem obiecta
+                <lb ed="#D" n="72"/>quae inferior angelus eiusdem ordinis cognoscit.
+                <lb ed="#D" n="73"/>Explicat autem suam doctrinam his exemplis.
+                <lb ed="#D" n="74"/>Nam omnia animalia quamuis differant
+                spe<lb ed="#D" n="75" break="no"/>cie, cognoscunt per easdem potentias &amp;
+                virtu<lb ed="#D" n="76" break="no"/>tes, &amp; non constituimus vniuersaliores species
+                sen<lb ed="#D" n="77" break="no"/>sitiuas in animali perfectiori, quam in animali
+                im<lb ed="#D" n="78" break="no"/>perfectiori, quamuis concedamus quod differant
+                <lb ed="#D" n="79"/>quidditate &amp; specifice: ita non reputabitur
+                incon<lb ed="#D" n="80" break="no"/>ueniens quod in angelis distinctarum quidditatum,
+                <lb ed="#D" n="81"/>sit species eiusdem rationis, &amp; cognitio eiusdem
+                <lb ed="#D" n="82"/>rationis, quamuis in superioribus angelis magis
+                di<lb ed="#D" n="83" break="no"/>stincta cognitio sit, sicut etiam in perfectiori
+                ani<lb ed="#D" n="84" break="no"/>mali est sensatio magis distincta.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4397">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Nobis vero non satisfacit sententia Ferrarien.
+                <lb ed="#D" n="86"/>quantum ad hoc quod in angelis eiusdem ordinis,
+                <lb ed="#D" n="87"/>vel hierarchiae non constituit species intelligibiles
+                <lb ed="#D" n="88"/>differentes specifice. Et ratio quae me mouet ea est.
+                <lb ed="#D" n="89"/>Quia est impossibile quod duae substantiae differant
+                <lb ed="#D" n="90"/>specie, &amp; quod non habeant proprias operationes
+                <lb ed="#D" n="91"/>distinctas specie. Id quod verificamus nos in
+                exem<lb ed="#D" n="92" break="no"/>plo adducto a Ferrar. Nam equus &amp; leo differunt
+                <lb ed="#D" n="93"/>specie quidditatiue, differunt etiam specifice in
+                o<lb ed="#D" n="94" break="no"/>peratione propria &amp; specifica, scilicet in
+                operatio<lb ed="#D" n="95" break="no"/>ne extimatiua leonis, alia est enim specie
+                exti<lb ed="#D" n="96" break="no"/>matiua leonis, &amp; alia equi, &amp; similiter habent
+                spe<lb ed="#D" n="97" break="no"/>cies sensitiuas eiusmodi potentiae differentes
+                quid<lb ed="#D" n="98" break="no"/>ditatiue: ita etiam in angelis eiusdem ordinis
+                diffe<lb ed="#D" n="99" break="no"/>rentibus specie quidditatiue oportet constituere
+                <lb ed="#D" n="100"/>proprias operationes &amp; propria principia ipsarum,
+                <lb ed="#D" n="101"/>quae differant specie quidditatiue quoniam
+                vnum<lb ed="#D" n="102" break="no"/>quodque ex propria operatione cognoscitur
+                &amp;dif<lb ed="#D" n="103" break="no"/>finitur. Sententia item Caiet. non etiam placet,
+                ne<lb ed="#D" n="104" break="no"/>que enim soluit argumentum vltimo loco a nobis
+                <lb ed="#D" n="105"/>positum, sed euidenter concluditur, quod infimus
+                <lb ed="#D" n="106"/>angelus infinitis fere speciebus sit exornatus, quod
+                <lb ed="#D" n="107"/>videtur repugnare perfectioni &amp; simplicitati
+                natu<lb ed="#D" n="108" break="no"/>rae angelicae. Quapropter videtur nobis
+                verosimi<lb ed="#D" n="109" break="no"/>liter asserendum esse partim cum Caiet. partim
+                <lb ed="#D" n="110"/>cum Ferrar. Cum Caiet. quidem dicimus, quod
+                <lb ed="#D" n="111"/>quanto angelus est superior, tanto species
+                intelli<lb ed="#D" n="112" break="no"/>gibilis est in illo vniuersalior, non tamen necesse
+                <lb ed="#D" n="113"/>est, quod quanto est superior secundum rationem
+                <lb ed="#D" n="114"/>quidditatis specificae, tanto paucioribus speciebus
+                <lb ed="#D" n="115"/>intelligat: sed bene potest esse cum speciebus
+                nu<lb ed="#D" n="116" break="no"/>mero aequalibus quod superior angelus intelligat
+                <lb ed="#D" n="117"/>perfectius perfectione vniuersalitatis sub ratione
+                <lb ed="#D" n="118"/>simpliciori easdem res quas intelligit angelus
+                infe<lb ed="#D" n="119" break="no"/>rior. Sicut sensus communis per vnam speciem
+                <lb ed="#D" n="120"/>sentit albedinem &amp; visus etiam per vnicam speciem
+                <lb ed="#D" n="121"/>sentit albedinem, &amp; tamen species sensus
+                commu<lb ed="#D" n="122" break="no"/>nis simplicior est &amp; vniuersalior specie visus.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4483">
+                Cae<lb ed="#D" n="123" break="no"/>terum de sententia Ferrar. eligamus illud quod
+                sen<lb ed="#D" n="124" break="no"/>tentia D. Tho. quantum ad hoc quod dicit, quo
+                <lb ed="#D" n="125"/>angelus est superior, co paucioribus speciebus
+                in<lb ed="#D" n="126" break="no"/>telligit, explicanda sit de superioritate saltim
+                se<lb ed="#D" n="127" break="no"/>cundum ordinem, vel hierarchiam. Et per hoc
+                res<lb ed="#D" n="128" break="no"/>pondetur facile ad vltimum argumentum: non
+                <lb ed="#D" n="129"/>enim oportet esse tantam multitudinem specierum
+                <lb ed="#D" n="130"/>intelligibilium in infimo angelo, quanta est
+                multi<lb ed="#D" n="131" break="no"/>tudo Angelorum.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4505">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> Sed obserua, quod si modus hic dicendi placet,
+                <lb ed="#D" n="133"/>probabilior erit, imo &amp; sustinenda sententia
+                AEgi<lb ed="#D" n="134" break="no"/>dij Romani, quam im probauimus in quarta
+                con<lb ed="#D" n="135" break="no"/>clusione.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4517">
+                <lb ed="#D" n="136"/><milestone ed="#D" unit="p" rend="indent"/> Sed adhuc potest aliquis instare contra nostrum
+                <lb ed="#D" n="137"/>modum procedendi, &amp; dicere, quod sufficit ad
+                <lb ed="#D" n="138"/>distinctionem specificam vnius angeli ab alio
+                <lb ed="#D" n="139"/>quod propria &amp; prima operatio quae est cognitio
+                <lb ed="#D" n="140"/>sui ipsius naturalis &amp; necessaria differat specie a
+                <pb ed="#D" n="511"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>cognittone alterius angeli, atque ita verificatur,
+                <lb ed="#D" n="2"/>quod vnumquodque ex propria operatione
+                cog<lb ed="#D" n="3" break="no"/>noscitur.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4542">
+                Respondetur, quod nos non putamus
+                <lb ed="#D" n="4"/>demonstrare quod diximus, &amp; ita fatemur quod
+                <lb ed="#D" n="5"/>haec est bona ratio pro contraria sententia,
+                praeser<lb ed="#D" n="6" break="no"/>tim si quis sequatur sententiam Ferrar. asserentis,
+                <lb ed="#D" n="7"/>quod species intelligibiles inditae angelis non
+                di<lb ed="#D" n="8" break="no"/>manant a propria essentia, sed omnino ab
+                extrin<lb ed="#D" n="9" break="no"/>seco sibi sunt collatae tot &amp; tales, quot &amp; quales
+                <lb ed="#D" n="10"/>oportebat angelos habere ad cognitionem huius
+                <lb ed="#D" n="11"/>vniuersi. Sed tamen nos asserimus nostram
+                senten<lb ed="#D" n="12" break="no"/>tiam esse probabiliorem, praesertim quia secuti
+                fu<lb ed="#D" n="13" break="no"/>mus sententiam Capreoli asserentis, quod species
+                <lb ed="#D" n="14"/>intelligibiles sunt propriae passiones dimanantes ab
+                <lb ed="#D" n="15"/>essentia angelica. Hinc ergo sumimus nos
+                argumen<lb ed="#D" n="16" break="no"/>tum. Quando aliquae duae substantiae differunt
+                spe<lb ed="#D" n="17" break="no"/>cie, necesse est, vt habeant proprias passiones
+                diffe<lb ed="#D" n="18" break="no"/>rentes specie &amp; proprias operationes differentes
+                <lb ed="#D" n="19"/>specie, quae sequuntur ipsas passiones, idque
+                indu<lb ed="#D" n="20" break="no"/>ctiue facile probabitur, ergo si quilibet angelus
+                <lb ed="#D" n="21"/>specie differt ab alio, necesse est, vt praeter
+                essen<lb ed="#D" n="22" break="no"/>tiam, quae se habet in ratione speciei intelligibilis
+                <lb ed="#D" n="23"/>ad cognitionem sui, dimanent ab angelo aliquae
+                <lb ed="#D" n="24"/>aliae species intelligibiles ad cognitionem aliarum
+                <lb ed="#D" n="25"/>rerum sibi proportionatam conformiter ad suam
+                <lb ed="#D" n="26"/>naturam specificam.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4595">
+                Confirmatur. Nam si cognitio
+                <lb ed="#D" n="27"/>naturalis suiipsius differt specie a cognitione sui,
+                <lb ed="#D" n="28"/>quam habet alius angelus, ergo ctiam cognitio
+                <lb ed="#D" n="29"/>aliarum rerum differt specie a cognitione, quam
+                <lb ed="#D" n="30"/>habet alius angelus. Probatur consequentia. Nam
+                <lb ed="#D" n="31"/>cognitio sui se habet vt radix cognitionis aliarum
+                <lb ed="#D" n="32"/>rerum, si ergo radix differt specie a radice,
+                conse<lb ed="#D" n="33" break="no"/>quens est, vt fructus a fructu differat etiam specie.
+                <lb ed="#D" n="34"/>Sicut esset impossibile, quod si cognitio
+                principio<lb ed="#D" n="35" break="no"/>rum differret specie, assensus conclusionum esset
+                <lb ed="#D" n="36"/>eiusdem speciei.
+              </p>
+              <p xml:id="dbzsth-a3knx5-d1e4619">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem argumenti respondetur,
+                <lb ed="#D" n="38"/>quod iuxta sententiam Caietani concludit
+                argu<lb ed="#D" n="39" break="no"/>mentum. Nam angelus modo supremus si habet
+                <lb ed="#D" n="40"/>duas, vel tres species, &amp; Deus creet centum
+                ange<lb ed="#D" n="41" break="no"/>los superiores illo, quomodo verificabitur, quod
+                <lb ed="#D" n="42"/>quanto angelus est superior in quidditate, tanto
+                <lb ed="#D" n="43"/>paucioribus speciebus intelligit? nisi forte aliquis
+                <lb ed="#D" n="44"/>dicat, quod Deus supplebit quod angeli superiores
+                <lb ed="#D" n="45"/>intelligerent alias res per aliquam speciem infusam
+                <lb ed="#D" n="46"/>nam seipsos per proprias essentias cognoscerent.
+                <lb ed="#D" n="47"/>Sed sequendo nostram sententiam facile
+                respon<lb ed="#D" n="48" break="no"/>detur quod ille angelus de nouo creatus
+                intellige<lb ed="#D" n="49" break="no"/>ret per speciem vniuersaliorem, quam modo
+                intel<lb ed="#D" n="50" break="no"/>ligat supremus angelus. Existimo enim quod ille
+                <lb ed="#D" n="51"/>angelus de nouo creatus quantumlibet esset
+                excel<lb ed="#D" n="52" break="no"/>lens non pertineret ad nouam hierarchiam. Etenim
+                <lb ed="#D" n="53"/>(quod satis vero simile est) sicut in genere
+                substan<lb ed="#D" n="54" break="no"/>tiae corporeae viuentis, creauit Deus omnes gradus
+                <lb ed="#D" n="55"/>vitae possibiles in substantia corporea nimirum
+                sen<lb ed="#D" n="56" break="no"/>sitiuum, vegetatiuum, rationale, ita etiam in
+                gene<lb ed="#D" n="57" break="no"/>re substantiae incorporeae viuentis, creauit omnes
+                <lb ed="#D" n="58"/>gradus vitae possibiles in illo genere, quamuis
+                <lb ed="#D" n="59"/>possit adhuc creare multo plures angelos specie
+                <lb ed="#D" n="60"/>differentes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

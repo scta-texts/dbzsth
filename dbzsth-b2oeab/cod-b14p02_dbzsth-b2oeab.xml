@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 99</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 99</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="493"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2oeab"><!-- p1q99 -->
+        <head xml:id="dbzsth-b2oeab-Hd1e101">Quaestio 99</head>
+        <head xml:id="dbzsth-b2oeab-Hd1e103" type="question-title">De conditione prolis generandae quoad corpus</head>
+        <p xml:id="dbzsth-b2oeab-d1e106">
+          <lb ed="#D" n="38"/>QVAESTIO XCIX.
+          <lb ed="#D" n="39"/>De conditione prolis
+          gene<lb ed="#D" n="40" break="no"/>randae quoad corpus.
+        </p>
+        <div xml:id="dbzsth-b2oeab-Dd1e115">
+          <head xml:id="dbzsth-b2oeab-Hd1e117">Expositio quaestionis</head>
+          <p xml:id="dbzsth-b2oeab-d1e119">
+            <lb ed="#D" n="41"/>Expositio Quaestionis.
+          </p>
+          <p xml:id="dbzsth-b2oeab-d1e124">
+            <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="initial"/> Circa istos articulos notandum est primo, quod
+            <lb ed="#D" n="43"/>sicut refert Castro lib. 2. contra haeres. titulo
+          </p>
+          <p xml:id="dbzsth-b2oeab-d1e132">
+            <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Adam haeres. 5. inter alios errores, quos habuit ille
+            <lb ed="#D" n="45"/>impius Almarieus, vnus fuit, quod in statu
+            inno<lb ed="#D" n="46" break="no"/>centiae nulla esset futura differentia sexus. Sed hic
+            <lb ed="#D" n="47"/>error conuincitur sufficienter ex Sacra scriptura
+            <lb ed="#D" n="48"/>Gen. 1. &amp; 2. &amp; Matth. 19. Ex quibus locis habetur,
+            <lb ed="#D" n="49"/>quod Deus creauit a principio homines masculum
+            <lb ed="#D" n="50"/>&amp; foeminam.
+          </p>
+          <p xml:id="dbzsth-b2oeab-d1e151">
+            <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est, quod D. Thom art. 2.
+            <lb ed="#D" n="52"/>huius quaestionis ad tertium docet, quod in statu
+            <lb ed="#D" n="53"/>innocentiae viri &amp; foeminae generentur in aequali
+            <lb ed="#D" n="54"/>numero. De qua re plurimi Doctores Scholastici
+            <lb ed="#D" n="55"/>mouent quaestionem in illa dist. 20. D. Bonauent.
+            <lb ed="#D" n="56"/>art. 1. q. 6. &amp; Richardus artic. 2. q. 1. &amp; AEgid.
+            <lb ed="#D" n="57"/>artic. 2. quaest. 1. &amp; Durandus eadem dist. q. 3. qui
+            <lb ed="#D" n="58"/>omnes tenent sententiam D. Thom. tanquam
+            pro<lb ed="#D" n="59" break="no"/>babiliorem, quamuis Scotus aliter sentiat.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

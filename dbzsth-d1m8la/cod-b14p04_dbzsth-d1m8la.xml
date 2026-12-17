@@ -1,0 +1,697 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 59</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 59</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p04">Douai, 1615, Vol. 4</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="29"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-d1m8la"><!-- p2p2q59 -->
+        <head xml:id="dbzsth-d1m8la-Hd1e101">Quaestio 59</head>
+        <head xml:id="dbzsth-d1m8la-Hd1e103" type="question-title">De iniustitia</head>
+        <p xml:id="dbzsth-d1m8la-d1e106">
+          <lb ed="#D" n="22"/>QUAESTIO LIX.
+          <lb ed="#D" n="23"/>De Iniustitia.
+        </p>
+        <p xml:id="dbzsth-d1m8la-d1e113">
+          <lb ed="#D" n="24"/>Deinde considerandum est de iniustitia. Et
+          cir<lb ed="#D" n="25" break="no"/>ca hoc quaeruntur quatuor.
+        </p>
+        <div xml:id="dbzsth-d1m8la-Dd1e120">
+          <head xml:id="dbzsth-d1m8la-Hd1e122">Articulus 1</head>
+          <head xml:id="dbzsth-d1m8la-Hd1e124" type="question-title">Utrum iniustitia sit vitium speciale</head>
+          <p xml:id="dbzsth-d1m8la-d1e127">
+            <lb ed="#D" n="26"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="27"/>Vtrism iniustitia sit vitium speciale?
+          </p>
+          <div xml:id="dbzsth-d1m8la-Dd1e134">
+            <head xml:id="dbzsth-d1m8la-Hd1e136">Summa textus</head>
+            <p xml:id="dbzsth-d1m8la-d1e138">
+              <lb ed="#D" n="28"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e143">
+              <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="initial"/> Anima conclusio. Iniustitia illegalis est speciale vitium
+              <lb ed="#D" n="30"/>secundum essentiam, sed generale secundum
+              intentio<lb ed="#D" n="31" break="no"/>nem &amp; imperium.
+              <lb ed="#D" n="32"/>Secunda conclusio. Iniustitia particularis habet
+              particu<lb ed="#D" n="33" break="no"/>larem materiam, &amp; est specialius vicium.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1m8la-Dd1e158">
+            <head xml:id="dbzsth-d1m8la-Hd1e160">Commentarium</head>
+            <p xml:id="dbzsth-d1m8la-d1e162">
+              <lb ed="#D" n="34"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e167">
+              <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo hoc solum obseruandum est,
+              <lb ed="#D" n="36"/>quod cum opposita moltiplicentur tot modis
+              <lb ed="#D" n="37"/>vnum, quot &amp; alterum: easdem omnino diuisiones
+              <lb ed="#D" n="38"/>quas tribuimus iustitiae, consequenter debemus
+              fa<lb ed="#D" n="39" break="no"/>cere respectu iniustitiae. Rursus eadem omnino
+              ma<lb ed="#D" n="40" break="no"/>teria circa quam versatur iustitia est materia circa
+              <lb ed="#D" n="41"/>quam versatur iniustitia: quamuis ratio formalis
+              <lb ed="#D" n="42"/>obiecti debeat esse differens. De hac re videatur
+              A<lb ed="#D" n="43" break="no"/>rist. lib. 5. Ethic. C. 2.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1m8la-Dd1e193">
+          <head xml:id="dbzsth-d1m8la-Hd1e195">Articulus 2</head>
+          <head xml:id="dbzsth-d1m8la-Hd1e197" type="question-title">Utrum aliquis dicatur iniustus ex hoc, quod facit iniustum</head>
+          <p xml:id="dbzsth-d1m8la-d1e200">
+            <lb ed="#D" n="44"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="45"/>Vtrum aliquis dicatur iniustus ex hoc, quod
+            <lb ed="#D" n="46"/>facit iniustum?
+          </p>
+          <div xml:id="dbzsth-d1m8la-Dd1e209">
+            <head xml:id="dbzsth-d1m8la-Hd1e211">Summa textus</head>
+            <p xml:id="dbzsth-d1m8la-d1e213">
+              <lb ed="#D" n="47"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e218">
+              <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Duobus modis potest contingere, quod
+              <lb ed="#D" n="49"/>aliquis faciat iniustum, &amp; non sic iniustus secundum
+              <lb ed="#D" n="50"/>quod iniustus dicitur ab habitu iniustitiae. Primo
+              <lb ed="#D" n="51"/>quidem si faciat iniustum praeter intentionem. Secundo si
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="52"/>faciat iniustum ex aliqua passione.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e235">
+              <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Facere intustam ex intentione &amp;
+              <lb ed="#D" n="54"/>electione est proprium iniusti secundum quod iniustus dici.
+              <lb ed="#D" n="55"/>tur ab habitu imastitiae.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1m8la-Dd1e246">
+            <head xml:id="dbzsth-d1m8la-Hd1e248">Commentarium</head>
+            <p xml:id="dbzsth-d1m8la-d1e250">
+              <lb ed="#D" n="56"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-d1m8la-Dd1e255">
+              <head xml:id="dbzsth-d1m8la-Hd1e257">Dubium 1</head>
+              <head xml:id="dbzsth-d1m8la-Hd1e259" type="question-title">An conclusiones D. Thomae sint verae</head>
+              <p xml:id="dbzsth-d1m8la-d1e262">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur in hoc articulo circa conclusiones
+                <lb ed="#D" n="58"/>Diu. Thom. Videntur enim falsae Primo
+                qui<lb ed="#D" n="59" break="no"/>dem, quoniam actio miuriosa furti facta ex
+                passio<lb ed="#D" n="60" break="no"/>ne formaliter est actus iniustitiae, ergo facit
+                homi<lb ed="#D" n="61" break="no"/>nem miustum formaliter. Quemadmodum etiam
+                <lb ed="#D" n="62"/>qui fornicatur in loco sacro, quamuis fornicetur
+                <lb ed="#D" n="63"/>ex passione, &amp; nollet cum muliere esse ibi
+                nihilo<lb ed="#D" n="64" break="no"/>minus facit formaliter sacrilegium, &amp; ipse est
+                sacri<lb ed="#D" n="65" break="no"/>legus, engo impertinens est quod aliquis peccet ex
+                <lb ed="#D" n="66"/>passione, ad hoc, quod non sit formaliter vitium
+                <lb ed="#D" n="67"/>talis speciei.
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e289">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Omnis actus iniquus siue ex
+                <lb ed="#D" n="69"/>ignorantia, siue ex passione, siue ex intentione,
+                con<lb ed="#D" n="70" break="no"/>trariatur iustitiae &amp; corrumpit illam, ergo poterit
+                <lb ed="#D" n="71"/>generare habitum contrarium iniustitiae si saepius
+                <lb ed="#D" n="72"/>multiplicetur.
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e303">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Omnis actio iniuriosa, sine ex
+                <lb ed="#D" n="74"/>ignorantia, siue ex passione, siue ex intentione fiat, si
+                <lb ed="#D" n="75"/>peccatum mortale est, auertit hominem a Deo, &amp;
+                <lb ed="#D" n="76"/>corrumpit omnes virtutes infusas, immo enam
+                auer<lb ed="#D" n="77" break="no"/>tit hominem a Deo vt autore naturae, &amp; manet
+                om<lb ed="#D" n="78" break="no"/>nino miser, ergo ille est iniustus.
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e321">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Denique arguitur. Si doctrina D. Thomae vera
+                <lb ed="#D" n="80"/>est, sequitur quod habeat verum in alijs vitijs
+                con<lb ed="#D" n="81" break="no"/>trarijs alijs virtutibus moralibus: Consequens
+                ta<lb ed="#D" n="82" break="no"/>men est falsum, ergo, &amp;c. Probatur sequela quoniam
+                <lb ed="#D" n="83"/>rationes Diu. Thomae in articulo aequaliter
+                proce<lb ed="#D" n="84" break="no"/>dunt de omnibus vitijs. Minor autem probatum ex
+                <lb ed="#D" n="85"/>doctrina D. Th. in solutione ad tertium. Vbi docet,
+                <lb ed="#D" n="86"/>differentiam inter iniustitiam &amp; alia vitia: sicut est
+                <lb ed="#D" n="87"/>differentia inter iustitiam &amp; alias virtutes secundum
+                <lb ed="#D" n="88"/>comparationem ad obiectum.
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e346">
+                In oppositum tamen
+                <lb ed="#D" n="89"/>est doctrina Aristotelis lib. 5. Ethic. cap 8 quam
+                expli<lb ed="#D" n="90" break="no"/>cat Diu. Thom. in articul. Pro decisione
+                difficul<lb ed="#D" n="91" break="no"/>tatis sit
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e355">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e361">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Redte &amp; vere Arist, &amp; morales Philosophi
+                il<lb ed="#D" n="94" break="no"/>lum sequuti attribuunt soli actioni iniustiuae ex
+                m<lb ed="#D" n="95" break="no"/>tentione &amp; electione factae, vt sit propria hominis
+                <lb ed="#D" n="96"/>iniusti faciatque iniustum.
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e373">
+                <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Pro intelligentia huius conclusionis.
+                Notan<lb ed="#D" n="98" break="no"/>dum est, quod in duplici sensu potest verificari &amp;
+                <lb ed="#D" n="99"/>probari. Vno modo, vt iniustus accipiatur pro
+                ho<lb ed="#D" n="100" break="no"/>mine iniusto secundum habitum iniustitiae. Alio
+                mo<lb ed="#D" n="101" break="no"/>do vt proprium accipiatur pro eo quod alicui
+                conue<lb ed="#D" n="102" break="no"/>nit primo &amp; per se &amp; maxime formaliter. Probatur
+                <lb ed="#D" n="103"/>ergo conclusio in priori sensu: quoniam quamuis sit
+                <lb ed="#D" n="104"/>verum, quod attenta facultate liberi at bitrij possit
+                <lb ed="#D" n="105"/>aliquis homo prorumpere prima vice in actum
+                in<lb ed="#D" n="106" break="no"/>iustitiae ex electione &amp; intentione factum: tamen
+                mo<lb ed="#D" n="107" break="no"/>raliter loquendo hoc non contingit. Nemo enim
+                re<lb ed="#D" n="108" break="no"/>pente fit summus neque in virtute, neque in vitio: Est
+                <lb ed="#D" n="109"/>igitur argumentum Actus iniustitiae ex electione &amp;
+                <lb ed="#D" n="110"/>intentione, est summus actus in illo genere actus, &amp;
+                <lb ed="#D" n="111"/>vitij, ergo qui illum exercet habet habitum
+                iniusti<lb ed="#D" n="112" break="no"/>tiae. Et confirmatur, quoniam sicut virtus est
+                dispo<lb ed="#D" n="113" break="no"/>sitio perfecti ad optimum: ita vitium vt dicitur 7.
+                <lb ed="#D" n="114"/>'hysico. est dispositio imperfecti ad peslimum. Sed
+                <lb ed="#D" n="115"/>naec dispositio non acquiritur quolibet actu
+                imper<lb ed="#D" n="116" break="no"/>fecto; sed necesse est per increm enta procedere, siue
+                <lb ed="#D" n="117"/>lin bono, siue in malo, ergo qui iam peccat ex inten
+                <pb ed="#D" n="30"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Irione &amp; electione circa tale obiectum habituatus!
+                <lb ed="#D" n="2"/>est respectu illius.
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e431">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Deinde probatur conclusio in alio sensu. Iniu.
+                <lb ed="#D" n="4"/>istum non ex intentione &amp; electione volitum,
+                quam<lb ed="#D" n="5" break="no"/>uis sit praeuisum &amp; cognitum: non est per se primo
+                <lb ed="#D" n="6"/>volitum licet possit dici, per se secundo volitum.
+                Si<lb ed="#D" n="7" break="no"/>militer iniustum ex ignorantia &amp; passione volitum
+                <lb ed="#D" n="8"/>non est per se &amp; directe volitum, sed indirecte vel
+                <lb ed="#D" n="9"/>interpretatiue, ergo sola actio iniusta ex
+                intentio<lb ed="#D" n="10" break="no"/>ne &amp; electione habet quod sit propria primo &amp; per
+                <lb ed="#D" n="11"/>se hominis miusti. Reliquae vero actiones etiam
+                in<lb ed="#D" n="12" break="no"/>iustae non habent hoc primo &amp; per se &amp;
+                formali<lb ed="#D" n="13" break="no"/>ter, sed per se secundo, vel mdirecte vel per
+                acci<lb ed="#D" n="14" break="no"/>dens &amp; interpretatiue. Antecedens probatur,
+                quo<lb ed="#D" n="15" break="no"/>niam in moralibus finis expresse intentus specificat
+                <lb ed="#D" n="16"/>actum formalissime: sicut in numeris vltima
+                vni<lb ed="#D" n="17" break="no"/>tas superueniens dat speciem numero, ergo actus
+                <lb ed="#D" n="18"/>iniustitiae exercitus ex intentione &amp; electione
+                ta<lb ed="#D" n="19" break="no"/>lis finis, est proprius &amp; formalissimus iniustitiae
+                <lb ed="#D" n="20"/>habitus.
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e475">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="22"/>Doctrina D. Thom. et iam habet verum in
+                vni<lb ed="#D" n="23" break="no"/>uersis vitijs, vt rationes factae probant: sed quoniam
+                <lb ed="#D" n="24"/>alia vitia praeter iniustitiam, versantur circa
+                passio<lb ed="#D" n="25" break="no"/>nes, visum est aliquibus quod illa operatio in alijs
+                <lb ed="#D" n="26"/>vitijs dicatur fieri ex passione, quae sit ex passione
+                <lb ed="#D" n="27"/>circa aliam materiam, non circa propriam illius
+                <lb ed="#D" n="28"/>vitij. Quoniam alias omnis actio vitiosa esset ex
+                pas<lb ed="#D" n="29" break="no"/>sione in illis vitijs. Nobis tamen non placet haec
+                in<lb ed="#D" n="30" break="no"/>telligentia. Est enim differentia inter
+                incontinen<lb ed="#D" n="31" break="no"/>tem &amp; intemperatum, quod quamuis vterque se
+                <lb ed="#D" n="32"/>exerceat circa passiones non moderando illas:
+                ta<lb ed="#D" n="33" break="no"/>men incontinens dicitur peccare ex passione:
+                in<lb ed="#D" n="34" break="no"/>temperatus autem ex habitu &amp; electione. Ratio est
+                <lb ed="#D" n="35"/>huius differentiae, quoniam ille dicitur peccare ex
+                <lb ed="#D" n="36"/>passione, qui praeuenitur ab aliqua passione ab
+                ea<lb ed="#D" n="37" break="no"/>que irritatur, quae non est sibi voluntaria vel non
+                <lb ed="#D" n="38"/>omnino voluntaria. At vero quando aliquis iam
+                <lb ed="#D" n="39"/>habet habitum intemperantiae, iam ipsae passiones
+                <lb ed="#D" n="40"/>voluntariae sunt, &amp; aliquando, imo &amp; saepe
+                volunta<lb ed="#D" n="41" break="no"/>rie incitantur atque irritantur. Atque hoc pacto
+                et<lb ed="#D" n="42" break="no"/>iam in materia intemperantiae inuenietur aliquis
+                <lb ed="#D" n="43"/>qui non peccet ex passione, sed ex habitu, &amp;
+                inten<lb ed="#D" n="44" break="no"/>tione, &amp; electione.
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e531">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumentum in oppositum respondetur.
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e537">
+                <lb ed="#D" n="46"/>Ad primum quod actio iniustitiae facta ex passione
+                <lb ed="#D" n="47"/>a sciente &amp; vidente, quod est iniustitiae actio, magis
+                <lb ed="#D" n="48"/>accedit ad formalitatem vitij iniustitiae, quam ca,
+                <lb ed="#D" n="49"/>quae fit ex ignorantia Vtraque tamen non est per se
+                <lb ed="#D" n="50"/>primo actio iniustitiae; sed per accidens intenta vel
+                <lb ed="#D" n="51"/>per se secundo.
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e553">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, solam actionem,
+                <lb ed="#D" n="53"/>quae fit per se primo ex intentione &amp; electione,
+                con<lb ed="#D" n="54" break="no"/>trariari per se primo virtuti iustitiae: &amp; praesupponit
+                <lb ed="#D" n="55"/>moraliter loquendo habitum iniustitiae.
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e565">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod non solum apud
+                <lb ed="#D" n="57"/>Theologos; sed etiam apud l'hilosophos morales
+                <lb ed="#D" n="58"/>verum est quod vnicus actus iniustitiae, qui est
+                pec<lb ed="#D" n="59" break="no"/>catum mortale, corrumpit omnes infusas virtutes:
+                <lb ed="#D" n="60"/>sed tamen ex virtutibus acquisitis semper manet
+                <lb ed="#D" n="61"/>quaedam habitualis dispositio virtutis ad bonum:
+                ne<lb ed="#D" n="62" break="no"/>que statim vnico actu generatur habitus vitij.
+              </p>
+              <p xml:id="dbzsth-d1m8la-d1e584">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum, ex doctrina D. Thom.
+                responde<lb ed="#D" n="64" break="no"/>tur, quod potius inde colligitur nostra secunda
+                con<lb ed="#D" n="65" break="no"/>clusio. Quamuis aliqualis differentia assignetur a
+                <lb ed="#D" n="66"/>D. Thom. inter iustitiam &amp; alias virtutes: &amp;
+                conse<lb ed="#D" n="67" break="no"/>quenter inter actionem intustitiae &amp; actionem
+                alio<lb ed="#D" n="68" break="no"/>rum vitiorum
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1m8la-Dd1e604">
+          <head xml:id="dbzsth-d1m8la-Hd1e606">Articulus 3</head>
+          <head xml:id="dbzsth-d1m8la-Hd1e608" type="question-title">Utrum aliquis possit pati iniustum, volens</head>
+          <p xml:id="dbzsth-d1m8la-d1e611">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="69"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="70"/>Ftrum aliquis possit pati iniustum,
+            <lb ed="#D" n="71"/>volens?
+          </p>
+          <div xml:id="dbzsth-d1m8la-Dd1e622">
+            <head xml:id="dbzsth-d1m8la-Hd1e624">Summa textus</head>
+            <p xml:id="dbzsth-d1m8la-d1e626">
+              <lb ed="#D" n="72"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e631">
+              <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Per se &amp; formaliter nullus potest
+              in<lb ed="#D" n="74" break="no"/>iustum vel facere nolens, vel pati volens.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e639">
+              <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Per accidens vel quasi
+              ma<lb ed="#D" n="76" break="no"/>terialiter potest aliquis iniustum vel nolens facere vel
+              vo<lb ed="#D" n="77" break="no"/>lens pati.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e649">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Vtraque conclusio huius articuli desumpta est ex
+              do<lb ed="#D" n="79" break="no"/>ctrina Aristot. libr. 5. Ethicorum capit. 9. Et quidem
+              pri<lb ed="#D" n="80" break="no"/>ma conclusio habetur expressa in illa regula iuris: scienti
+              <lb ed="#D" n="81"/>&amp; consentienti non fit iniuria. libr. 6. regula. 27. &amp;
+              de<lb ed="#D" n="82" break="no"/>sumpta est haec regula ex lege nemo. ff. de regulis iuris.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1m8la-Dd1e664">
+            <head xml:id="dbzsth-d1m8la-Hd1e666">Commentarium</head>
+            <p xml:id="dbzsth-d1m8la-d1e668">
+              <lb ed="#D" n="83"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e673">
+              <lb ed="#D" n="84"/>Notandum est circa primam conclusionem &amp;
+              <lb ed="#D" n="85"/>illam regulam iuris. Primo quod consensus
+              <lb ed="#D" n="86"/>&amp; voluntas eius, qui patitur iniustum non debet
+              <lb ed="#D" n="87"/>oriri ex ignorantia: quia talis consensus ex
+              ignoran<lb ed="#D" n="88" break="no"/>tia ortus censetur inuoluntarius: quoniam
+              igno<lb ed="#D" n="89" break="no"/>rantia inuoluntarium causat. 1. 2. quaestion. 76.
+              <lb ed="#D" n="90"/>Quocirca talis consensus non tollit rationem
+              for<lb ed="#D" n="91" break="no"/>malem iniusti. Et ita regula citata inquit,
+              Scien<lb ed="#D" n="92" break="no"/>ti &amp; consentienti. Secundo, quod consensus
+              pa<lb ed="#D" n="93" break="no"/>tientis iniustum non debet oriri ex iniustitia aut
+              <lb ed="#D" n="94"/>violentia inferentis iniustum, sed ex libera &amp;
+              spon<lb ed="#D" n="95" break="no"/>tanea volantate ipsius patientis. Nam alias non
+              <lb ed="#D" n="96"/>erit consensus liber &amp; voluntarius sed habebit
+              ali<lb ed="#D" n="97" break="no"/>quid admixtum inuoluntarij. Consensus autem
+              <lb ed="#D" n="98"/>mixtus ex voluntario &amp; inuoluntario non aufert
+              <lb ed="#D" n="99"/>rationem formalem iniusti: vt colligitur ex his quae
+              <lb ed="#D" n="100"/>dici solent. 1. 2. quaestion. 6. verbi gratia. Si quis
+              <lb ed="#D" n="101"/>latroni minanti mortem, voluntario actu offerat
+              <lb ed="#D" n="102"/>pecuniam, vt saluet vitam: reuera patitur iniustum
+              <lb ed="#D" n="103"/>a latrone suscipiente pecuniam: quoniam illa
+              vo<lb ed="#D" n="104" break="no"/>luntaria oblatio pecuniae non est pura, sed
+              mix<lb ed="#D" n="105" break="no"/>ta ex voluntario &amp; inuoluntario: trahit enim
+              origi<lb ed="#D" n="106" break="no"/>nem ex violentia a latrone illata. Similiter qui
+              foe<lb ed="#D" n="107" break="no"/>neratori soluit vsuras iniustum patitur formaliter
+              <lb ed="#D" n="108"/>quia voluntas soluendi vsuras dimanauit ex
+              iniusti<lb ed="#D" n="109" break="no"/>tia foeneratos exigentis vsuras: atque adeo est
+              vo<lb ed="#D" n="110" break="no"/>luntas mixta.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e734">
+              <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Tertio notandum est, quod in casu primae
+              con<lb ed="#D" n="112" break="no"/>clusionis, Is qui infert iniustum, postquam illi
+              con<lb ed="#D" n="113" break="no"/>stiterit de libero consensu patientis, ad nullam
+              tene<lb ed="#D" n="114" break="no"/>tur illi compensationem autrestitutionem facienda:
+              <lb ed="#D" n="115"/>quia reuera ille patiens non fuit passus iniustum. v.
+              <lb ed="#D" n="116"/>quod. qui existimans se furari centum, postea certo
+              cog<lb ed="#D" n="117" break="no"/>nouerit, Petrum libere consensisse in ablatione
+              illo<lb ed="#D" n="118" break="no"/>rum centum, non tenetur ei aliquid restituere.
+              Con<lb ed="#D" n="119" break="no"/>sulto dixi quod ipsi patienti iniustum non tenetur
+              <lb ed="#D" n="120"/>satisfacere: quoniam poterit contingere quod licet
+              <lb ed="#D" n="121"/>non teneatur satisfacere ipsi patienti, teneatur
+              ta<lb ed="#D" n="122" break="no"/>men alteri qui passus est iniustitiam formalem. V. quod
+              <lb ed="#D" n="123"/>Si quis prodigus habens vxorem &amp; filios
+              erogauc<lb ed="#D" n="124" break="no"/>rit prodige Petro omnem suam substantiam: Petrus
+              <lb ed="#D" n="125"/>nullam tenebitur facere restitutionem ipsi prodigo:
+              <lb ed="#D" n="126"/>tenetur tamen vxori &amp; filijs, qui habent ius vt ex
+              il<lb ed="#D" n="127" break="no"/>lis bonis alantur: cui iuri isti non cesserunt.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e774">
+              <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="indent"/> Sed his suppositis arguitur contra primam
+              con<lb ed="#D" n="129" break="no"/>clusionem praesertim contra secundam partem.
+              <lb ed="#D" n="130"/>Primo qui libero consensu semetipsum alteri
+              tra<lb ed="#D" n="131" break="no"/>dit, vt interficiatur, aut vulneretur patitur
+              formali<pb ed="#D" n="31"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>ter infustum, fi occidatur aut vulncretur: &amp; tamen
+              <lb ed="#D" n="2"/>supponimus illum simpliciter esse volentem ergo,
+              <lb ed="#D" n="3"/>&amp;c.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e796">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Si pater filiam virginem
+              vo<lb ed="#D" n="5" break="no"/>luntarie tradat alicui, vt abutatur illa: &amp; similiter
+              <lb ed="#D" n="6"/>maritus tradat vxorem alicui; formaliter patiuntur
+              <lb ed="#D" n="7"/>iniuriam ab illo qui vitiat virginem &amp; vxore aliepa
+              <lb ed="#D" n="8"/>vtitur, ergo. Probatur antecedens. Nam qui in illo
+              <lb ed="#D" n="9"/>casu virgmem deflorauerit, committit vitium
+              stu<lb ed="#D" n="10" break="no"/>pri. Similiter qui vxore illa vtitur, committit
+              adulte<lb ed="#D" n="11" break="no"/>rium, Sed in his duobus vitijs praesertim in
+              adulte<lb ed="#D" n="12" break="no"/>rio intrinsece clauditur ratio iniustitiae, secundum
+              <lb ed="#D" n="13"/>communem opinionem.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e821">
+              <lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="indent"/> Ad haec argumenta interpretes D. Tho.
+              respon<lb ed="#D" n="15" break="no"/>dent, quod bona quibus homo vtitur sunt in
+              dupli<lb ed="#D" n="16" break="no"/>ci differentia, quaedam pertinent ad nostrum
+              domi<lb ed="#D" n="17" break="no"/>nium perfecte, ita vt per facultatem arbitrij possemus
+              <lb ed="#D" n="18"/>illis libere vti. Huiusmodi sunt bona externa: vt
+              pe<lb ed="#D" n="19" break="no"/>cunia, &amp; alia, quae pecunijs comparantur.
+              Quae<lb ed="#D" n="20" break="no"/>dam vero bona sunt, quibus non vtimur per
+              ple<lb ed="#D" n="21" break="no"/>num dominium: sunt tamen a natura nobis
+              conces<lb ed="#D" n="22" break="no"/>sa &amp; tradita in nostram tutelam &amp; custodiam: ita
+              <lb ed="#D" n="23"/>quod potius sumus custodes illorum, quam domini.
+              <lb ed="#D" n="24"/>Huiusmodi sunt illa omnia bona de quibus
+              proce<lb ed="#D" n="25" break="no"/>dunt duo argumenta facta. Etenim vita &amp;
+              mem<lb ed="#D" n="26" break="no"/>bra nostra quamuis illis vtamur, non tamen plenum
+              <lb ed="#D" n="27"/>eorum dominium habemus. Habemus tamen ius
+              <lb ed="#D" n="28"/>custodiendi &amp; seruandi huiusmodi bona nobis
+              con<lb ed="#D" n="29" break="no"/>cessum a natura. Imo &amp; stricta obligatione
+              natura<lb ed="#D" n="30" break="no"/>rali custodire tenemur huiusmodi bona.
+              Simili<lb ed="#D" n="31" break="no"/>ter pater iure naturae est custos virginitatis filiae,
+              <lb ed="#D" n="32"/>quam tenetur custodire naturali obligatione: sicut
+              <lb ed="#D" n="33"/>tenetur vir vxoris corpus custodire. Hac ergo
+              super<lb ed="#D" n="34" break="no"/>posita distinctione dicitur, quod prima conclusio
+              <lb ed="#D" n="35"/>Diui Thomae limitanda est ad bona primi generis:
+              <lb ed="#D" n="36"/>in quibus vniuersaliter est verum nullum posse
+              in<lb ed="#D" n="37" break="no"/>iustum pati, si ipse fuerit spontaneus &amp; voluntarius.
+              <lb ed="#D" n="38"/>Quoniam eiusmodi bona plenarie dominio
+              subij<lb ed="#D" n="39" break="no"/>ciuntur nostrae voluntati. Secus est autem in bonis
+              <lb ed="#D" n="40"/>secundi generis, quorum homo non tam est
+              domi<lb ed="#D" n="41" break="no"/>nus, qua n custos a natura designatus. Ista solutio&amp;
+              <lb ed="#D" n="42"/>limitatio conclusionis secundae colligitur aperte ex
+              <lb ed="#D" n="43"/>solutione ad primum huius articuli.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e890">Contra istam
+              ta<lb ed="#D" n="44" break="no"/>men solutione est argumentum: si custos vinearum
+              con<lb ed="#D" n="45" break="no"/>sentiat libere alique deuastare vineam: deuastator ille
+              <lb ed="#D" n="46"/>licet iniustum faciat contra verum dominum vinee:
+              <lb ed="#D" n="47"/>nullam tamen iniustitiam facit ipsi custodi. Et non
+              <lb ed="#D" n="48"/>alia ratione, nisi quia libere consentit ipse custos,
+              <lb ed="#D" n="49"/>ergo quamuis homo non sit dominus suorum
+              mem<lb ed="#D" n="50" break="no"/>brorum: sed tantum custos, nihilominus si ipse
+              <lb ed="#D" n="51"/>consentiat liberrime in abscissionem alicuius
+              mem<lb ed="#D" n="52" break="no"/>bri, nullam patietur iniuriam. Sic dicunt ex
+              men<lb ed="#D" n="53" break="no"/>te domini Caietani infra quaest. 154. art. 6. circa
+              <lb ed="#D" n="54"/>primum dubium. Quod homo nullum habet ius
+              <lb ed="#D" n="55"/>aut dominij aut custodiae supra membra corporis
+              <lb ed="#D" n="56"/>sui, quod habeat ortum ex eius libera voluntate.
+              <lb ed="#D" n="57"/>Sed totum homini ius originatum est a natura &amp; a
+              <lb ed="#D" n="58"/>naturae autore: quocirca homo per liberam
+              volun<lb ed="#D" n="59" break="no"/>tatem non potest cedere iuri quod habet ad
+              custo<lb ed="#D" n="60" break="no"/>diendum membra sua, atque adeo qui ipsa laeserit
+              <lb ed="#D" n="61"/>lae det similiter hoc ius custodiae, &amp; ex consequenti
+              <lb ed="#D" n="62"/>irrogabit iniuriam ipsi homini, qui est custos.
+              Se<lb ed="#D" n="63" break="no"/>cus autem est in custode vinearum aut aliarum
+              hu<lb ed="#D" n="64" break="no"/>iusmodi rerum, cui competit ius custodiendi non
+              <lb ed="#D" n="65"/>ab autore naturae: sed ex libera cius voluntate
+              ac<lb ed="#D" n="66" break="no"/>ceptante hoc ius custodiae. Contra hanc tamen
+              so<lb ed="#D" n="67" break="no"/>lutionem replicatur. Primo supponamus aliquem
+              <lb ed="#D" n="68"/>custodem vinearum aut agrorum non propria
+              vo<lb ed="#D" n="69" break="no"/>luntate acquisisse ius &amp; obligationem custodiendi
+              <lb ed="#D" n="70"/>vineas &amp; alia bona huiusmodi: sed ex imperio legis
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>aut superioris iudicis compellentis ipsum edsm
+              re<lb ed="#D" n="72" break="no"/>pugnantem. Tunc ius quod iste habet custodiendi,
+              <lb ed="#D" n="73"/>non pendet ab eius voluntate, &amp; ex consequenti
+              <lb ed="#D" n="74"/>neque potest ipse pro sua voluntate &amp; libertate
+              ce<lb ed="#D" n="75" break="no"/>dere huic muri neque excutere a se obligationem
+              <lb ed="#D" n="76"/>custodiendi. Et nihilominus si ipse consentiat
+              libe<lb ed="#D" n="77" break="no"/>re in deuastatione vineae, nulla illi fit iniuria:
+              quam<lb ed="#D" n="78" break="no"/>uis ipsemet consentiens, &amp; deuastator vineae
+              iniu<lb ed="#D" n="79" break="no"/>stitiam faciant domino vineae, ergo cadem ratione
+              <lb ed="#D" n="80"/>quamuis homo non possit pro sua voluntate cedere
+              <lb ed="#D" n="81"/>iuri sibi tradito a natura custodiendi membra: si
+              ta<lb ed="#D" n="82" break="no"/>men libere consenserit in laesionem sui corporis,
+              <lb ed="#D" n="83"/>nullam iniustitiam patietur.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e981">
+              Et confirmatur, quod
+              <lb ed="#D" n="84"/>quis ex praecepto naturae ius habeat &amp;
+              obligatio<lb ed="#D" n="85" break="no"/>nem custodiendi aliqua bona, aut vero ex
+              praece<lb ed="#D" n="86" break="no"/>pto legis positiuae, nihil aliud refert nisi quod ille,
+              <lb ed="#D" n="87"/>si non custodiat, violabit ius &amp; legem naturae. Iste
+              <lb ed="#D" n="88"/>vero violabir ius positiuum &amp; legem humanam:
+              <lb ed="#D" n="89"/>quod erit leuius peccatum, ergo nihil refert ad
+              no<lb ed="#D" n="90" break="no"/>strum propositum quod aliquis ex lege naturae sit
+              <lb ed="#D" n="91"/>custos aut vero ex lege positiua.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e1001">
+              <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Secundo implicat contradictionem, quod
+              ali<lb ed="#D" n="93" break="no"/>quis patiatur iniustum formaliter in eo, in quo est
+              <lb ed="#D" n="94"/>spontaneus, &amp; voluntarius absque vlla
+              inuolunta<lb ed="#D" n="95" break="no"/>rij admixtione, ergo est impossibile, quod quis
+              vo<lb ed="#D" n="96" break="no"/>lens &amp; sciens consentiat in laesionem sui corporis,
+              <lb ed="#D" n="97"/>&amp; quod in tali lesione iniustum formaliter patiatur,
+              <lb ed="#D" n="98"/>vndecunque illi competat ius custodiendi corpus
+              <lb ed="#D" n="99"/>suum. Probatur antecedens ex ratione D. Tho. in
+              <lb ed="#D" n="100"/>hoc articulo. Nam is qui est volens &amp; consentiens,
+              <lb ed="#D" n="101"/>non est patiens, sed potius agens moraliter
+              loquen<lb ed="#D" n="102" break="no"/>do respectu eius, quod vult, ergo sicuti est
+              impossi<lb ed="#D" n="103" break="no"/>bile quod quis sibi ipsi faciat iniustitiam: ita est
+              im<lb ed="#D" n="104" break="no"/>possibile quod in eo, in quo est volens &amp;
+              consen<lb ed="#D" n="105" break="no"/>tiens, iniustum formaliter patiatur. Nam in tali
+              ca<lb ed="#D" n="106" break="no"/>su potius sibi ipsi iniustitiam faceret, quam illam
+              <lb ed="#D" n="107"/>ab alio pateretur. Quia vt dicit D. Tho. ille potius
+              <lb ed="#D" n="108"/>est agens quam patiens.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e1041">
+              <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Ad haec argumenta viri docti vt respondeant, ita
+              <lb ed="#D" n="110"/>meditantur, quod in homine distinguenda est
+              se<lb ed="#D" n="111" break="no"/>cundum ratione duplex voluntas. Altera est
+              volun<lb ed="#D" n="112" break="no"/>tas naturae &amp; est illa quae conformatur naturali
+              in<lb ed="#D" n="113" break="no"/>clinationi, &amp; quae regulatur non per discursum
+              ra<lb ed="#D" n="114" break="no"/>tionis; sed per iudicium insitum &amp; praescriptum a
+              <lb ed="#D" n="115"/>natura mensuratur. Huiusmodi est voluntas, qua
+              <lb ed="#D" n="116"/>appetimus esse, viuere, &amp; alia huiusmodi bona nobis
+              <lb ed="#D" n="117"/>omnino connaturalia. Altera est voluntas rationalis
+              <lb ed="#D" n="118"/>quae non oritur totaliter ex naturali inclinatione,
+              <lb ed="#D" n="119"/>neque regulatur per iudicium insitum a natura: sed
+              <lb ed="#D" n="120"/>per discursum rationis, &amp; per rationes excogitatas
+              <lb ed="#D" n="121"/>ab intellectu. Vt est voluntas, qua quis vult
+              compa<lb ed="#D" n="122" break="no"/>rare diuitias. Haec distinctio colligitur ex doctrina
+              <lb ed="#D" n="123"/>D. Tho. &amp; Caietani 1. 2, quaestione 30. articulo 3.
+              <lb ed="#D" n="124"/>Per quam distinctionem non intendimus
+              distin<lb ed="#D" n="125" break="no"/>guere duas potentias in homine: sed vnam &amp;
+              ean<lb ed="#D" n="126" break="no"/>dem potentiam voluntatis comparamus ad diuersa
+              <lb ed="#D" n="127"/>obiecta &amp; ad distinctas ipsius operationes.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e1087">
+              <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum, quod ius illud &amp; illa
+              obli<lb ed="#D" n="129" break="no"/>gatio, quae reperiuntur in homine ad custodiendum
+              <lb ed="#D" n="130"/>quae retulimus in duobus argumentis bona, per se
+              <lb ed="#D" n="131"/>primo non pertinent ad voluntatem rationalem
+              <lb ed="#D" n="132"/>sed ad voluntatem naturae, eo quod habent
+              omni<lb ed="#D" n="133" break="no"/>modam connaturalitatem cum humana natura:
+              <lb ed="#D" n="134"/>quamuis verum sit quod voluntas rationalis
+              tene<lb ed="#D" n="135" break="no"/>tur se conformare in hac parte cumvoluntate
+              natu<lb ed="#D" n="136" break="no"/>rae, quod si non fecerit, peccabit mortaliter.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e1110">
+              <lb ed="#D" n="137"/><milestone ed="#D" unit="p" rend="indent"/> His suppositis, ad propositam dubitationem
+              di<lb ed="#D" n="138" break="no"/>cunt: quod is qui voluntarius consentit in laesionem
+              <lb ed="#D" n="139"/>membrorum sui corporis, est quidem voluntarius
+              <lb ed="#D" n="140"/>voluntate rationali, dissentit tamen &amp; repugnat
+              vir<pb ed="#D" n="32"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>Iualiter per voluntatem naturae. Quocirca
+              (imolicr<lb ed="#D" n="2" break="no"/>rer patitur iniustum formaliter: quoniam dissentit
+              <lb ed="#D" n="3"/>&amp; repugnat laesioni per illam voluntatem naturae,
+              <lb ed="#D" n="4"/>ad quam per se primo spectant ius &amp; obligatio
+              cu<lb ed="#D" n="5" break="no"/>stodiendi illesa membra omnia sui corporis. Ex quo
+              <lb ed="#D" n="6"/>sequitur. quod si quando libere contigerit, vt homo
+              <lb ed="#D" n="7"/>libere consentiat in laesionem sui corporis, non solum
+              <lb ed="#D" n="8"/>per voluntatem rationalem, verumetiam per
+              volun<lb ed="#D" n="9" break="no"/>tatem naturae; qui ita cousenserit, non patietur
+              for<lb ed="#D" n="10" break="no"/>maliter iniustum. Verbi gratia, si quispiam offerat
+              <lb ed="#D" n="11"/>brachium veneno infectum, vt scindatur propter
+              <lb ed="#D" n="12"/>bonum totius suppositi, quod est praestantius, quam
+              <lb ed="#D" n="13"/>bonum vniuscuiusque membri, quorum quodlibet
+              <lb ed="#D" n="14"/>ordinatur ad bonum totius, &amp; propter illud
+              natu<lb ed="#D" n="15" break="no"/>raliter se exponit periculo, nullam patietur
+              iniusti<lb ed="#D" n="16" break="no"/>tiam ab eo, qui secuerit brachium, eo quod non
+              so<lb ed="#D" n="17" break="no"/>lum voluntate rationali; sed etiam voluntate
+              natu<lb ed="#D" n="18" break="no"/>rae, quae inclinat magis ad bonum totius suppositi,
+              <lb ed="#D" n="19"/>quam particularis membri, consentit libere in
+              se<lb ed="#D" n="20" break="no"/>ctione brachij. Ex his putant soluta duo illa priora
+              <lb ed="#D" n="21"/>argumenta contra primam conclusionem.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e1170">
+              <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Caeterum ad replicas duas contra solutionem
+              <lb ed="#D" n="23"/>desumptam ex Caietano quaestione 154.
+              Respon<lb ed="#D" n="24" break="no"/>dent ad primam negando consequentiam. Ratio
+              <lb ed="#D" n="25"/>diseriminis est, quoniam illud ius seu obligatio
+              cu<lb ed="#D" n="26" break="no"/>stodiendi quae oritur ex lege positiua siue ex
+              praece<lb ed="#D" n="27" break="no"/>pto superioris, non pertinet per se primo ad
+              volun<lb ed="#D" n="28" break="no"/>tatem naturalem sed ad voluntatem rationalem,
+              <lb ed="#D" n="29"/>per quam tenemur subijcere nos legi, &amp; superioris
+              <lb ed="#D" n="30"/>praecepto. Vnde qui per voluntatem rationalem
+              <lb ed="#D" n="31"/>consenserit, si pliciter consentit in his, quae
+              perti<lb ed="#D" n="32" break="no"/>nent ad huiusmodi leges, atque adeo nullum
+              pati<lb ed="#D" n="33" break="no"/>tur iniustum. Secus est autem in illo iure naturali
+              <lb ed="#D" n="34"/>quod nobis competit ex ipsa natura. Ad
+              confirma<lb ed="#D" n="35" break="no"/>tionem respondetur, quod praeter illud discrimen
+              <lb ed="#D" n="36"/>assignatum in ipsa confirmatione, reperitur aliud
+              <lb ed="#D" n="37"/>affignatumibidem.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e1208">
+              <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundam replicam respondetur
+              conuince<lb ed="#D" n="39" break="no"/>re quod qui offert membrum corporis laesioni non
+              <lb ed="#D" n="40"/>patitur iniustum, si attendamus voluntatem
+              ratio<lb ed="#D" n="41" break="no"/>nalem per quam consentit laesioni. Secus est autem
+              <lb ed="#D" n="42"/>si attendamus voluntatem naturae, quia per illam
+              <lb ed="#D" n="43"/>non consentit: quin potius repugnat &amp; ex
+              conse<lb ed="#D" n="44" break="no"/>quenti patitur iniustum. Sed nos in materia de
+              ho<lb ed="#D" n="45" break="no"/>micidio aliter philosophabimur. Nunc autem
+              se<lb ed="#D" n="46" break="no"/>quomut hanc sententiam. Ex qua sequitur quod
+              <lb ed="#D" n="47"/>qui infert iniustum in illis tribus casibus
+              proposi<lb ed="#D" n="48" break="no"/>tis in duobus argumentis contra primam
+              conclu<lb ed="#D" n="49" break="no"/>sionem, si materia sit apta reparari satisfactione vel
+              <lb ed="#D" n="50"/>restituuone, tenetur homo satisfacere &amp; restituere
+              <lb ed="#D" n="51"/>damnum illatum in illis bonis, quantumcunque
+              pa<lb ed="#D" n="52" break="no"/>tiens consenserit: Patet ex dictis, quia omne
+              dam<lb ed="#D" n="53" break="no"/>numi per iniustitiam illatum reparandum est
+              secun<lb ed="#D" n="54" break="no"/>dum legem iustitiae, si fuerit illatum in materia
+              re<lb ed="#D" n="55" break="no"/>parabili. An vero materia horum bonorum in
+              qui<lb ed="#D" n="56" break="no"/>bus infertur detrimentum volenti, sit reparabilis
+              <lb ed="#D" n="57"/>necne, alibi est explicandum, quoniam non est
+              hu<lb ed="#D" n="58" break="no"/>ius loci.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e1257">
+              <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Circa vtramque conclusionem articuli
+              notan<lb ed="#D" n="60" break="no"/>dum est, quod vt liber consensus patientis tollat
+              <lb ed="#D" n="61"/>formalem rationem iniusti: non satisfuerit, quod
+              <lb ed="#D" n="62"/>vtcunque sit liber consensus: sed necesse est, vt
+              res<lb ed="#D" n="63" break="no"/>pectu inferentis iniustum sit simpliciter liber
+              con<lb ed="#D" n="64" break="no"/>sensus absque vlla inuoluntarij admixtione v. g.
+              <lb ed="#D" n="65"/>cum Christus patiebatur mortem, simpliciter erat
+              <lb ed="#D" n="66"/>voluntarius: oblatus enim est quia ipse voluit. Et,
+              <lb ed="#D" n="67"/>nihilominus consensus eius voluntarius non
+              abstu<lb ed="#D" n="68" break="no"/>lit rationem formalem iniustitiae a morte illata a
+              <lb ed="#D" n="69"/>Iudaeis: quoniam ille consensus Christi oriebatur
+              <lb ed="#D" n="70"/>ex charitate Patris, &amp; ex charitate, qua homines
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>diligebat: tuxta illud quod ipse dixie Ioan. 18 Ve
+              <lb ed="#D" n="72"/>cognoscat mundus quia diligo Patrem, &amp; sicut
+              <lb ed="#D" n="73"/>mandatum dedit mihi Pater fic facio: Surgite
+              ca<lb ed="#D" n="74" break="no"/>mus hinc, scilicet, ad fubeundam mortem.
+              Respe<lb ed="#D" n="75" break="no"/>ctu tamen eorum, qui vitam ab illo auferebant
+              <lb ed="#D" n="76"/>nullum habuit consensum: sed patientissimam
+              tan<lb ed="#D" n="77" break="no"/>tum tolerantiam: atque adeo simpliciter patiebatur
+              <lb ed="#D" n="78"/>iniustum ab illis, Proportionabiliter dicendum de
+              <lb ed="#D" n="79"/>martyribus.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e1308">
+              <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad secundum notandum est
+              <lb ed="#D" n="81"/>quod cum docet Diuus Thomas, quod is qui se
+              in<lb ed="#D" n="82" break="no"/>terficit si consideretur vt priuata persona
+              commit<lb ed="#D" n="83" break="no"/>tit vitium intemperantiae, non loquitur generaliter:
+              <lb ed="#D" n="84"/>sed de illo tantum qui se interficit per
+              immodera<lb ed="#D" n="85" break="no"/>tum vsum cibi aut potus. Maiorem autem habet
+              <lb ed="#D" n="86"/>difficultatem id quod asserit D. Thomas, quod qui
+              <lb ed="#D" n="87"/>se imerimit peccat peaecato imprudentiae: quoniam
+              <lb ed="#D" n="88"/>vix potest contingere quod aliquis peccet contra
+              <lb ed="#D" n="89"/>prudentiam, quin simul delinquat aduersus aliam
+              <lb ed="#D" n="90"/>peculiarem virtutem. Non ergo fecit satis D. Tho.
+              <lb ed="#D" n="91"/>assignando vitium imprudentiae: sed oportebat
+              ex<lb ed="#D" n="92" break="no"/>plicare aliud peculiare vitium.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e1341">
+              <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur, quod qui seipsum interficit per
+              <lb ed="#D" n="94"/>se primo peccat contra propriam charitatem, qua
+              <lb ed="#D" n="95"/>naturaliter seipsum tenetur diligere. Haec autem
+              <lb ed="#D" n="96"/>charitas non est aliqua specialis virtus: sed potius est
+              <lb ed="#D" n="97"/>inclinatio naturalis, quae est radix aliarum virtutum
+              <lb ed="#D" n="98"/>moralium. Quocirca vt D. Tho. assignaret
+              virtu<lb ed="#D" n="99" break="no"/>tem aliquam moralem contra quam delinquit is, qui
+              <lb ed="#D" n="100"/>se interimit, confugit ad prudentiam quae est virtus
+              <lb ed="#D" n="101"/>quae generaliter violatur in omni opere vitioso: sed
+              <lb ed="#D" n="102"/>specialiori quadam ratione violantur per
+              huiusmo<lb ed="#D" n="103" break="no"/>di interfectionem: imprudentissimus enim
+              reputa<lb ed="#D" n="104" break="no"/>tur ille, qui seipsum interficit.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1m8la-Dd1e1373">
+          <head xml:id="dbzsth-d1m8la-Hd1e1375">Articulus 4</head>
+          <head xml:id="dbzsth-d1m8la-Hd1e1377" type="question-title">Utrum quicumque facit iniustum, peccet mortaliter</head>
+          <p xml:id="dbzsth-d1m8la-d1e1380">
+            <lb ed="#D" n="105"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="106"/>Vtrum quicunque facit iniustum, peccet
+            <lb ed="#D" n="107"/>mortaliter?
+          </p>
+          <div xml:id="dbzsth-d1m8la-Dd1e1389">
+            <head xml:id="dbzsth-d1m8la-Hd1e1391">Summa textus</head>
+            <p xml:id="dbzsth-d1m8la-d1e1393">
+              <lb ed="#D" n="108"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e1398">
+              <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Omnis qui facit iniustum peuat
+              <lb ed="#D" n="110"/>mortaliter ex genere suo
+            </p>
+            <p xml:id="dbzsth-d1m8la-d1e1406">
+              <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Ex leuitate materiae potest
+              <lb ed="#D" n="112"/>contingere quod tantum peccet venialiter: imo &amp; quod
+              <lb ed="#D" n="113"/>nullam peccatum committat: quia qui patitur censetur
+              <lb ed="#D" n="114"/>voluntarius.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

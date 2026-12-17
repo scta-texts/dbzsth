@@ -1,0 +1,1430 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 86</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 86</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="400"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2ejae"><!-- p1q86 -->
+        <head xml:id="dbzsth-b2ejae-Hd1e101">Quaestio 86</head>
+        <head xml:id="dbzsth-b2ejae-Hd1e103" type="question-title">Quid intellectus noster in rebus materialibus cognoscat</head>
+        <p xml:id="dbzsth-b2ejae-d1e106">
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="58"/>QVAESTIO LXXXVI.
+          <lb ed="#D" n="59"/>Quid intellectus noster in rebus
+          <lb ed="#D" n="60"/>materialibus cognoscat.
+        </p>
+        <p xml:id="dbzsth-b2ejae-d1e117">
+          <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> Deinde considerandum est quid intellectus
+          <lb ed="#D" n="62"/>noster in rebus materialibus cognoscat.
+        </p>
+        <div xml:id="dbzsth-b2ejae-Dd1e125">
+          <head xml:id="dbzsth-b2ejae-Hd1e127">Articulus 1</head>
+          <head xml:id="dbzsth-b2ejae-Hd1e129" type="question-title">Utrum intellectus noster cognoscat singularia</head>
+          <p xml:id="dbzsth-b2ejae-d1e132">
+            <lb ed="#D" n="63"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="64"/>Verum intellectus noster cognoscat simpularie?
+          </p>
+          <div xml:id="dbzsth-b2ejae-Dd1e139">
+            <head xml:id="dbzsth-b2ejae-Hd1e141">Summa textus</head>
+            <p xml:id="dbzsth-b2ejae-d1e143">
+              <lb ed="#D" n="65"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e148">
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2ejae-Dd1e155">
+            <head xml:id="dbzsth-b2ejae-Hd1e157">Commentarium</head>
+            <p xml:id="dbzsth-b2ejae-d1e159">
+              <lb ed="#D" n="67"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2ejae-Dd1e164">
+              <head xml:id="dbzsth-b2ejae-Hd1e166">Dubium 1</head>
+              <head xml:id="dbzsth-b2ejae-Hd1e168" type="question-title">Utrum intellectus noster directe possit cognoscere singularia</head>
+              <p xml:id="dbzsth-b2ejae-d1e171">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur primo in hoc articulo circa eiu
+                <lb ed="#D" n="69"/>conclusionem. Vtrum intellectus noster
+                dire<lb ed="#D" n="70" break="no"/>cte possit cognoscere singularia.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e181">
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Pro parte affirmatiua arguitur primo. Intelle.
+                <lb ed="#D" n="72"/>ctus incipit cognoscere, vbi desinit sensus; sed
+                sen<lb ed="#D" n="73" break="no"/>sus desinit in cognitione rei singularis, ergo. Maior
+                <lb ed="#D" n="74"/>probatur. Quoniam alias potentia intellectiua &amp;
+                <lb ed="#D" n="75"/>sensitiua non continuarentur, si non daretur
+                ali<lb ed="#D" n="76" break="no"/>quod obiectum commune vtrique, quemadmodum
+                <lb ed="#D" n="77"/>partes lineae non continuarentur, si non
+                termina<lb ed="#D" n="78" break="no"/>rentur eodem puncto.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e202">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Singulare mouet intellectum primo
+                <lb ed="#D" n="80"/>&amp; per se, ergo primo &amp; per se intelligitur.
+                Antece<lb ed="#D" n="81" break="no"/>dens probatur. Quoniam omnes actiones sunt
+                sin<lb ed="#D" n="82" break="no"/>gularium &amp; non vniuersalium. Vt docet Aristoteles 7.
+                <lb ed="#D" n="83"/>Met. tex. 26.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e217">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Obiectum intellectus necessario
+                pra<lb ed="#D" n="85" break="no"/>cedit actum eius, sed ante operationem intellectus
+                <lb ed="#D" n="86"/>nihil est in rebus nisi singulare, ergo primo
+                intelli<lb ed="#D" n="87" break="no"/>gitur. Minor patet ex Ari. de ani. tex. 8. vbidocet,
+                <lb ed="#D" n="88"/>quod vniuersale aut nihil est aut posterius est.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e231">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Intellectus abstrahit vniuersale a
+                sin<lb ed="#D" n="90" break="no"/>gularibus, ergo primo cognoscit singulare. Quie
+                <lb ed="#D" n="91"/>non abstrahit vniuersale ab his, quae non
+                co<lb ed="#D" n="92" break="no"/>gnoscit.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e243">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Quinto. Species intelligibilis prius
+                repraesen<lb ed="#D" n="94" break="no"/>tat singulare, quam vniuersale, ergo primo
+                cognos<lb ed="#D" n="95" break="no"/>cit singulare directe. Consequentia est nota. Et
+                an<lb ed="#D" n="96" break="no"/>tecedens probatur. Effectus primo &amp; per se
+                reprae<lb ed="#D" n="97" break="no"/>sentat suam causam, sed phantasmata sunt causa
+                <lb ed="#D" n="98"/>speciei intelligibilis, vt explicatum est q. 79. artic
+                <lb ed="#D" n="99"/>3. ergo.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e262">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Sexto. Sequitur, quod nulla potentia
+                cogno<lb ed="#D" n="101" break="no"/>scat singulare per se: consequens est falsum, ergo
+                <lb ed="#D" n="102"/>Probatur sequela. Potentia sensitiua non cognosci
+                <lb ed="#D" n="103"/>nisi sola accidentia, vt D. Tho. fatetur super. q. 57
+                <lb ed="#D" n="104"/>art. 1. ad 2. ergo si intellectus non cognoscit perle
+                <lb ed="#D" n="105"/>hanc substantiam singularem, nulla potentia illam
+                <lb ed="#D" n="106"/>iam cognoscit.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e281">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Septimo. Intellectus noster cognoscit &amp;
+                iudi<lb ed="#D" n="108" break="no"/>cat differentiam inter Petrum &amp; hominem, ergo
+                <lb ed="#D" n="109"/>vtrumque cognoscit per se. Probatur consequene
+                <lb ed="#D" n="110"/>tia. Quoniam ideo Aristoteles in 2. de Anima tex. 145.
+                <lb ed="#D" n="111"/>&amp;246. docet, quod sensus communis, qui iudica
+                <lb ed="#D" n="112"/>differentiam albi &amp; dulcis, necessario debet
+                cogno<lb ed="#D" n="113" break="no"/>scere vtrumque. Et confirmatur. Intellectus corrigi
+                <lb ed="#D" n="114"/>sensum circa singularia, ergo per se &amp; directe co
+                <pb ed="#D" n="401"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>gnoscit illa. Antecedens patet. Quoniam visus
+                <lb ed="#D" n="2"/>iudicat solem habere quantitatem pedalem;
+                intel<lb ed="#D" n="3" break="no"/>lectus vero corrigens iudicat esse maiorem tota
+                <lb ed="#D" n="4"/>terra.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e315">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Octauo, Intellectus practicus, &amp; prudentia, &amp;
+                <lb ed="#D" n="6"/>ars, quae sunt habitus ipsius, versantur circa
+                singu<lb ed="#D" n="7" break="no"/>laria, ergo signum est, quodint ellectus per se
+                co<lb ed="#D" n="8" break="no"/>gnoscit singulare tanquam obiectum suum. Hoc
+                <lb ed="#D" n="9"/>argumento maxime trahuntur ad asserendum
+                <lb ed="#D" n="10"/>contra Diuum Thomam quidam iuniores, inter
+                <lb ed="#D" n="11"/>quos aliqui tenent mediam quandam opinionem.
+                <lb ed="#D" n="12"/>Distinguunt enim de intellectu speculatiuo &amp;
+                pra<lb ed="#D" n="13" break="no"/>ctico, &amp; de intellectu speculatiuo fatentur cum
+                <lb ed="#D" n="14"/>D. Thom quod intelligit vniuersale directe,
+                sin<lb ed="#D" n="15" break="no"/>gulare vero indirecte: at vero de intellectu
+                pra<lb ed="#D" n="16" break="no"/>cico tenet contra D. Tho. quod intelligit singulare
+                <lb ed="#D" n="17"/>directe.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e348">
+                <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> In hac quaestione Durand in prima distinctio.
+                <lb ed="#D" n="19"/>3. parte 2, quaestione quinta &amp; apertius in 2.
+                <lb ed="#D" n="20"/>distinct. 3. quaestione 7. sicut negat intellectum
+                <lb ed="#D" n="21"/>agentem, &amp; species intelligibiles, ita etiam tenet,
+                <lb ed="#D" n="22"/>quod phantasmata immediate mouent
+                intelle<lb ed="#D" n="23" break="no"/>ctum, ac subinde quod intellectus immediate
+                pri<lb ed="#D" n="24" break="no"/>mo &amp; directe cognoscit singularia. Scotus in hat
+                <lb ed="#D" n="25"/>re lubrice loquitur Nam in primum distinct. 3.
+                quae<lb ed="#D" n="26" break="no"/>stio. 7. sub dubio loquitur; caeterum in quarta
+                <lb ed="#D" n="27"/>distinct. 45 quaest 6. articu. 2 aperte docet, quod
+                <lb ed="#D" n="28"/>intellectus cognoscit directe singularia: quamuis
+                <lb ed="#D" n="29"/>in7. Metaph. quaestione is expresse tenet, quod
+                <lb ed="#D" n="30"/>intellectus noster cognoscit singularia per
+                refle<lb ed="#D" n="31" break="no"/>xionem. Gregorius vero Ariminensis in primo
+                <lb ed="#D" n="32"/>distinct. 2. quaestio. 3. articu. 2. &amp; 2 expresse
+                te<lb ed="#D" n="33" break="no"/>nety quod intellectus noster directe cognoscit
+                sin<lb ed="#D" n="34" break="no"/>gularia Idem ctiam tenet Gabriel. in eadem
+                di<lb ed="#D" n="35" break="no"/>stinct. 3 quaest. 2 sententiam D. Thomae quam
+                <lb ed="#D" n="36"/>docet in hoc articulo &amp; aliis locis, quae postea
+                ci<lb ed="#D" n="37" break="no"/>tabimus; quud intellectus noster pro isto statu non
+                <lb ed="#D" n="38"/>cognoscit directe nisi vniuersalia, singularia vero
+                <lb ed="#D" n="39"/>tantum per reflexionem; docuit etiam Henricus
+                <lb ed="#D" n="40"/>quodlibeto quarto quaestione n. &amp; AEgidius in 2.
+                <lb ed="#D" n="41"/>distinctione i. in tractatu de cognitione
+                angelo<lb ed="#D" n="42" break="no"/>rum quaestione quarta: &amp; in alio speciali tractatu
+                <lb ed="#D" n="43"/>de cognitione angelorum quaestione 9. &amp; Abulen.
+                <lb ed="#D" n="44"/>super Matth, capi. 2y quaestione 617. &amp; vniuersa
+                <lb ed="#D" n="45"/>Schola discipulorum D. Thomae, inter quos
+                Ca<lb ed="#D" n="46" break="no"/>preolus in primo distinctione 3, quaestione 2 arti.
+                <lb ed="#D" n="47"/>primo contra quartam conclusionem, &amp; in
+                secun<lb ed="#D" n="48" break="no"/>do distinctio z quaest, 2. contra octauam,
+                conclu<lb ed="#D" n="49" break="no"/>sionem, adducit plura argumenta aduersariorum
+                <lb ed="#D" n="50"/>&amp; soluit. Ad huius dubij explicationem sit.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e423">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO,
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e429">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Nullo modo potest negari, quod intellectus
+                <lb ed="#D" n="53"/>noster cognoscat singularia per suam
+                intellectio<lb ed="#D" n="54" break="no"/>nem, siue illa cognoscat directe siue reflexe. Ista
+                <lb ed="#D" n="55"/>conclusio asseritur contra quosdam autores, qui
+                ne<lb ed="#D" n="56" break="no"/>gant intellectum nostrum attingere singularia per
+                <lb ed="#D" n="57"/>suam propriam actionem, sed per actionem
+                po<lb ed="#D" n="58" break="no"/>tentiae sensitiuae, a qua sententia, vt quibusdam
+                <lb ed="#D" n="59"/>placet, non longe discedit Caietanus. Sed nostra
+                <lb ed="#D" n="60"/>conclusio.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e452">
+                Probatur primo ex communi fere
+                om<lb ed="#D" n="61" break="no"/>nium sententia qui ita sentiunt, quod intellectus
+                <lb ed="#D" n="62"/>sua actione cognoscit singularia, quamuis in modo
+                <lb ed="#D" n="63"/>explicandi non omnes conueniant. Secundo
+                pro<lb ed="#D" n="64" break="no"/>batur. Sicut D. Thomas concedit in hoc articulo,
+                <lb ed="#D" n="65"/>intellectus format hanc propositionem, Socrates
+                <lb ed="#D" n="66"/>non est Plato, ergo distincte cognoscit illa
+                singu<lb ed="#D" n="67" break="no"/>laria, Probatur consequentia. Quoniam si
+                intelle<lb ed="#D" n="68" break="no"/>ctus non cognosceret distincte illa singularia,
+                aper<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>te sequitur, quod illa propositio mentalis non
+                <lb ed="#D" n="70"/>esset singularis.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e477">
+                Tertio probatur. Intellectus
+                im<lb ed="#D" n="71" break="no"/>ponit nomina propria &amp; distincta singularibus
+                re<lb ed="#D" n="72" break="no"/>bus, sicut Genes. 2. constat fecisse primum
+                homi<lb ed="#D" n="73" break="no"/>nem, qui imposuit nomina rebus, hoc autem non
+                <lb ed="#D" n="74"/>potest fieri per potentiam sensitiuam, ergo
+                intelle<lb ed="#D" n="75" break="no"/>ctus distincte cognoscit singularia. Quarto
+                proba<lb ed="#D" n="76" break="no"/>tur. Actus potentiae cogitatiuae est quoddam
+                sin<lb ed="#D" n="77" break="no"/>gulare, &amp; pluries cognoscitur ab intellectu,
+                quan<lb ed="#D" n="78" break="no"/>do aduertit homo se cogitare, ergo. Probatur
+                <lb ed="#D" n="79"/>antecedens. Quoniam cogitatiua, cum sit
+                poten<lb ed="#D" n="80" break="no"/>tia sensitiua, non potest reflecti supra seipsam, vt
+                <lb ed="#D" n="81"/>cognoscat suum actum, vt diximus quaestio 78.
+                <lb ed="#D" n="82"/>artic. 4
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e506">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Quod si quis obijciat contra hanc
+                conclusio<lb ed="#D" n="84" break="no"/>nem Aristotelem in 1. Physicorum cas. text 59 &amp;
+                <lb ed="#D" n="85"/>in 2. de Anima c. 5. text. 60. vbi docet, quod
+                sen<lb ed="#D" n="86" break="no"/>sus est singularium, intellectus vero &amp; scientia est
+                <lb ed="#D" n="87"/>vniuersalium, ergo sentit Aristoteles, quod
+                singu<lb ed="#D" n="88" break="no"/>laria solo sensu attinguntur. Ad hoc respondetur
+                <lb ed="#D" n="89"/>dupliciter. Primo, quod Aristoteles loquebatur de
+                <lb ed="#D" n="90"/>cognitione directa &amp; immediata, sic enim sensus
+                <lb ed="#D" n="91"/>fertur in singularia: intellectus vero fertur solum
+                <lb ed="#D" n="92"/>in vniuersalia. Quoniam singulare est obiectum
+                <lb ed="#D" n="93"/>proprium, &amp; proportionatum potentiae sensitiuae,
+                <lb ed="#D" n="94"/>vniuersale vero est obiectum proprium &amp;
+                propor<lb ed="#D" n="95" break="no"/>tionatum intellectus: quaelibet autem potentia
+                fer<lb ed="#D" n="96" break="no"/>tur directe in suum proprium
+                obiectum<lb ed="#D" n="97" break="no"/>Secundo respondetur, quod Aristoteles in illis
+                <lb ed="#D" n="98"/>locis voluit assignare discrimen inter intellectum,
+                <lb ed="#D" n="99"/>&amp; sensum, quod sensus versatur circa singulare, ita
+                <lb ed="#D" n="100"/>quod non attingit vniuersale, intellectus vero
+                at<lb ed="#D" n="101" break="no"/>tingit vniuersale, nunquam tamen negat
+                Aristote<lb ed="#D" n="102" break="no"/>les quod etiam attingat singula ria. Et haec secunda
+                <lb ed="#D" n="103"/>solutio placet multis viris doctis, inter quos est
+                v<lb ed="#D" n="104" break="no"/>nus D. Bonauentura in 2. d. 3. par. 1. art. 2. q. 2.
+                <lb ed="#D" n="105"/>ad penultimum argumentum
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e560">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="107"/>Intellectus noster pro isto statu non potest
+                di<lb ed="#D" n="108" break="no"/>recte intelligere singularia. Ista conclusio asseritur
+                <lb ed="#D" n="109"/>contra omnes autores primae scientiae, &amp; probatur
+                <lb ed="#D" n="110"/>primo ratione D. Tho. in articulo, quae est omnium
+                <lb ed="#D" n="111"/>optima: Intellectus noster intelligit per species
+                <lb ed="#D" n="112"/>abstractas a singularibus, vt ostensum est quaest 85.
+                <lb ed="#D" n="113"/>art. 1. ergo per illas species non potest directe
+                co<lb ed="#D" n="114" break="no"/>gnoscere singulare. Probatur consequentia.
+                Quo<lb ed="#D" n="115" break="no"/>niam illae species, abstractae non repraesentant
+                sin<lb ed="#D" n="116" break="no"/>gularia, sed solum naturas vniuersales Quod
+                au<lb ed="#D" n="117" break="no"/>tem intellectus noster non possit intelligere per
+                <lb ed="#D" n="118"/>species singulares in ipso receptas, vt quidam
+                <lb ed="#D" n="119"/>opinantur, ostendemus manifeste dubio 3:
+                se<lb ed="#D" n="120" break="no"/>quenti:
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e596">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probatur. Obiectum proprium &amp;
+                <lb ed="#D" n="122"/>immediatum intellectus nostri est quidditas rei
+                <lb ed="#D" n="123"/>materialis, vr probatum est q 84. art. 2. dubio1.
+                <lb ed="#D" n="124"/>sed potentia nihil cognoscit directe nisi
+                continea<lb ed="#D" n="125" break="no"/>tur sub obiecto suo immediato, ergo intellectus
+                <lb ed="#D" n="126"/>non cognoscit, &amp;c.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e613">
+                <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Tertio probatur. Singulare materiale non
+                po<lb ed="#D" n="128" break="no"/>test immediate mouere intellectum &amp; directe, ergo
+                <lb ed="#D" n="129"/>nec potest directe intelligi. Probatur
+                consequen<lb ed="#D" n="130" break="no"/>tia. Quoniam illud, quod directe intelligitur,
+                di<lb ed="#D" n="131" break="no"/>recte etiam mouet intellectum: vt ipse Durandus
+                <lb ed="#D" n="132"/>fatetur. Antecedens vero probatur. Singulare
+                ma<lb ed="#D" n="133" break="no"/>teriale non potest habere propriam speciem in
+                in<lb ed="#D" n="134" break="no"/>tellectu possibili, vt ostendemus dub. 3. ergo nec
+                <lb ed="#D" n="135"/>potest directe mouere intellectum.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e636">
+                <lb ed="#D" n="136"/><milestone ed="#D" unit="p" rend="indent"/> Quarto probatur ex illis locis Aristot. antea
+                <pb ed="#D" n="402"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>citatis y. Physic, &amp; 2. de Anima vbi asserit
+                intelle<lb ed="#D" n="2" break="no"/>ctum esse vniuersalium, sensum vero singularium:
+                <lb ed="#D" n="3"/>quorum legitimam intelligentiam esse dicimus
+                re<lb ed="#D" n="4" break="no"/>ferendo illa ad cognitionem directam, &amp;
+                imme<lb ed="#D" n="5" break="no"/>diatam.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e657">
+                <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e663">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Intellectus noster cognoscit singularia
+                indire<lb ed="#D" n="8" break="no"/>cte, &amp; per quandam reflexionem. Probatur primo
+                <lb ed="#D" n="9"/>a sufficienti diuisione. Intellectus noster cognoscit
+                <lb ed="#D" n="10"/>singularia, vt patet ex prima conclusione, &amp; non
+                <lb ed="#D" n="11"/>cognoscit illa directe, vt patet ex secunda
+                conclu<lb ed="#D" n="12" break="no"/>sione; ergo cognoscit illa indirecte, &amp; reflexe.
+                Pro<lb ed="#D" n="13" break="no"/>batur consequentia. Quoniam non datur alius
+                mo<lb ed="#D" n="14" break="no"/>dus cognoscendi obiectum nisi aut directe aut
+                in<lb ed="#D" n="15" break="no"/>directe. Secundo probatur. Sicut docet D. Thom.
+                <lb ed="#D" n="16"/>in 1. cont. gent. c. 48. &amp; explicat optime Ferr.
+                in<lb ed="#D" n="17" break="no"/>tellectus non potest cognoscere directe nisi illud;
+                <lb ed="#D" n="18"/>quod directe repraesentatur per speciem, quam in
+                <lb ed="#D" n="19"/>se habet, lsed species mtelligibilis, quae est in
+                intel<lb ed="#D" n="20" break="no"/>lectu possibili, non potest directe repraesentare
+                sin<lb ed="#D" n="21" break="no"/>gularia, ergo. Probatur minor. Quoniam illa
+                spe<lb ed="#D" n="22" break="no"/>cies estsabstracta siue denudata a singularibus, ac
+                <lb ed="#D" n="23"/>subinde non potest directe repraesentare alia.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e704">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Tertio probatur ex Aristotele 3. de Anima capite 4.
+                <lb ed="#D" n="25"/>2x. 10. vbi docet, quod intellectus cognoscit
+                quid<lb ed="#D" n="26" break="no"/>ditatem carnis in indiuiduo existentem reflexiont
+                <lb ed="#D" n="27"/>quadam supra seipsum, sicut quando linea fuerit
+                <lb ed="#D" n="28"/>flexa supra seipsam: ex quo loco grauissimi
+                interpre<lb ed="#D" n="29" break="no"/>tes Arist. colligunt hanc conclusionem. In primis
+                <lb ed="#D" n="30"/>colligit D. Tho. super illum locum lectione 8. &amp;
+                <lb ed="#D" n="31"/>AEgy lius in dubio quodam circa text. 10. &amp; ante
+                <lb ed="#D" n="32"/>illos Albertus Magnus 3. de Anima tract. 2. c. 16.
+                <lb ed="#D" n="33"/>&amp; plures alij ex recentioribus: imo uero ipse Scotus
+                <lb ed="#D" n="34"/>in 7. Metaphy. quaestio. 15. expresse docet ex hoc
+                <lb ed="#D" n="35"/>textu colligi, quod intellectus cognoscit singularia
+                <lb ed="#D" n="36"/>per reflexionem. Verum est tamen, quod Gregorius
+                <lb ed="#D" n="37"/>Ariminentis in illa quaest. z. citata articulo 2. &amp;
+                qui<lb ed="#D" n="38" break="no"/>dam alij sectatores primae opinionis non admittunt
+                <lb ed="#D" n="39"/>hanc interpretationem Aristotelis, sed tamen non
+                <lb ed="#D" n="40"/>sunt nobis omnia in certamen vocanda.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e744">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="initial"/> Sed difficultas est non parua inter discipulos D.
+                <lb ed="#D" n="42"/>Tho. quid sit intellectum cognoscere singularia
+                <lb ed="#D" n="43"/>per, reflexionem? Sunt enim yarij modi
+                explican<lb ed="#D" n="44" break="no"/>dido Tho. primus est, quem adhibet Caietanus in
+                <lb ed="#D" n="45"/>articulo. Qui docet, quod idcirco singulare
+                cognos<lb ed="#D" n="46" break="no"/>citur indirecte, &amp; per reflexionem; quoniam
+                co<lb ed="#D" n="47" break="no"/>gnoscitur non per proprium conceptum, sed
+                me<lb ed="#D" n="48" break="no"/>diante conceptu naturae specificae, &amp;
+                argumentati<lb ed="#D" n="49" break="no"/>ue. Sed haec doctrina disserenda, est a nobis postea
+                <lb ed="#D" n="50"/>dub. 2. an habeat aliquid veritatis.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e769">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Secundus modus est; quem insinuat Magister
+                <lb ed="#D" n="52"/>Soto in1. Physi. q. 2. ar. 2. ad argumenta Durandi,
+                <lb ed="#D" n="53"/>quod intellectus cognoscit singulare indirecte &amp;
+                <lb ed="#D" n="54"/>per reflexionem, quoniam cognoscit illud non per
+                <lb ed="#D" n="55"/>propriam speciem, sed per speciem naturae
+                vniuer<lb ed="#D" n="56" break="no"/>salis, quae species determinatur a phantasmate ad
+                <lb ed="#D" n="57"/>repraesentandum hoc singulare, quod est
+                repraesen<lb ed="#D" n="58" break="no"/>tare illud per reflexionem quandam intellectus
+                su<lb ed="#D" n="59" break="no"/>pra ipsum phantasma, inquo phantasmate,
+                intelle<lb ed="#D" n="60" break="no"/>ctus contemplatur ipsum singulare. Et hic modus
+                <lb ed="#D" n="61"/>explicandi videtur consonus eum D. Tho. inchoc
+                <lb ed="#D" n="62"/>articulo, qui solum per conuersionem ad
+                phantas<lb ed="#D" n="63" break="no"/>mata explicat reflexionem istam, &amp; placet hic
+                mo<lb ed="#D" n="64" break="no"/>dus explicandi alijs recentioribus.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e803">
+                <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Tertius modus explicandi est, quem habet
+                Ca<lb ed="#D" n="66" break="no"/>preolus in primo vbi supra ex doctrina D. Thomae
+                <lb ed="#D" n="67"/>de veritate quaest. 10. ar. 5. quod quaest. de Anima
+                <lb ed="#D" n="68"/>artezo. in solutione ad primum secundo locosquod
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>ista reflexio fir hoc pacto. Intellectus noster prima
+                <lb ed="#D" n="70"/>cognoscit directe naturam vniuersalem
+                repraesenta<lb ed="#D" n="71" break="no"/>tam per speciem, quam in se habet. Secundo
+                refle<lb ed="#D" n="72" break="no"/>ctitur supra se &amp; cognoscit actum suum. Tertio
+                <lb ed="#D" n="73"/>Cognoscit speciem intelligibilem, quae est
+                princi<lb ed="#D" n="74" break="no"/>pium illius actus. Quarto. Cognoscit phantasma, a
+                <lb ed="#D" n="75"/>quo accipit illam per speciem; quinto denique
+                co<lb ed="#D" n="76" break="no"/>gnoscit singulare, a quo illud phantasma causatum
+                <lb ed="#D" n="77"/>est, quae omnia cognoscit noster intellectus per
+                v<lb ed="#D" n="78" break="no"/>nam speciem conuertendo se ad phantasmata. Istas
+                <lb ed="#D" n="79"/>reflexiones, quoniam pauci intelligunt in suis
+                adi<lb ed="#D" n="80" break="no"/>bus, non bene percipiunt hanc doctrinam. D. Th.
+                <lb ed="#D" n="81"/>Quam tamen non solus Capreolus adhibet,
+                sede<lb ed="#D" n="82" break="no"/>tiam Ferrar. in 1. cont. gent. C. 65. circa octauam
+                <lb ed="#D" n="83"/>rationem in responsione ad tertium dubium, &amp;
+                ia<lb ed="#D" n="84" break="no"/>uellus 7. Metaphysi. q. 16. qui adducit alterum lo.
+                <lb ed="#D" n="85"/>cum expressum D. Tho. in q. 2. de verit. ar. 6.
+                Exi<lb ed="#D" n="86" break="no"/>stimo autem ego hunc tertium modum dicendi
+                ad<lb ed="#D" n="87" break="no"/>uersari secundo; sed potius esse explicationem
+                ill<lb ed="#D" n="88" break="no"/>ius.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e861">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="initial"/> Vnde ad primum argumentum respondetur
+                <lb ed="#D" n="90"/>primo, quod intellectus possibilis non incipi
+                <lb ed="#D" n="91"/>ab eodem, in quo desinit sensus; sed a quodam illi
+                <lb ed="#D" n="92"/>proximo, nempe, ab vniuersali abstracto a
+                sensibili<lb ed="#D" n="93" break="no"/>bus. Et ad probationem respondetur, quod
+                adcon<lb ed="#D" n="94" break="no"/>tinuationem potentiae intellectiuae cum sensitiua,
+                <lb ed="#D" n="95"/>satis est cuod inter vniuersale &amp; singulare nullum
+                <lb ed="#D" n="96"/>sit aliud medium cognoscibile, quapropter
+                exem<lb ed="#D" n="97" break="no"/>plum de continuitate lineae non est omnino simile.
+                <lb ed="#D" n="98"/>Secundo respondetur, quod actio intellectus
+                agen<lb ed="#D" n="99" break="no"/>tis incipit ab eo, in quo desinit sensus &amp; terminatur
+                <lb ed="#D" n="100"/>in abstractione speciei intelligibilis, a qua specie
+                in<lb ed="#D" n="101" break="no"/>cipit intellectus possibilis; &amp; in hoc sensu saluatur
+                <lb ed="#D" n="102"/>continuatio inter intellectum &amp; sensum.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e895">
+                <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod mouere
+                po<lb ed="#D" n="104" break="no"/>tentias contingit dupliciter (sicut D. Thom. docet
+                <lb ed="#D" n="105"/>quaest. 82. art. 4. &amp; latius explicatum est a nobis
+                <lb ed="#D" n="106"/>quaest. 80. art. 2.) aut effectiue aut obiectiue. Et
+                <lb ed="#D" n="107"/>quidem species intelligibilis &amp; intellectus agens,
+                <lb ed="#D" n="108"/>quae sunt singularia in essendo, mouent effectiue
+                in<lb ed="#D" n="109" break="no"/>tellectum possibilem, sed ista non sunt quae primo
+                <lb ed="#D" n="110"/>&amp; per se cognoscuntur ab intellectu, sed
+                perrefte<lb ed="#D" n="111" break="no"/>xionenn vt supra diximus. At vero obiectum
+                intel<lb ed="#D" n="112" break="no"/>lectus, quod est vniuersale, mouet ipsum
+                intelle<lb ed="#D" n="113" break="no"/>ctum obiectiue &amp; formaliter, ac subinde istud
+                <lb ed="#D" n="114"/>obiectum est, quod primo &amp; per se inellectus
+                in<lb ed="#D" n="115" break="no"/>telligit, quod non oportet vt fit singulare, quin
+                po<lb ed="#D" n="116" break="no"/>tius debet esse vniuersale, vt sit proportio inter
+                spe<lb ed="#D" n="117" break="no"/>ciem intellectus &amp;obiectum. Propositio vero Arist.
+                <lb ed="#D" n="118"/>adducta ex 7. Metaphysic. solum habet verum in
+                <lb ed="#D" n="119"/>his, quae mouent effectiue, non autem in his, quae
+                <lb ed="#D" n="120"/>mouent obiectiue.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e939">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur, quod
+                <lb ed="#D" n="122"/>obiectum potest comparari, &amp; ad potentiam
+                acti<lb ed="#D" n="123" break="no"/>uam &amp; ad potentiam passiuam. Si comparetur ad
+                <lb ed="#D" n="124"/>potentiam actiuam; falsum est, quod obiectum
+                prae<lb ed="#D" n="125" break="no"/>cedat actum potentiae; artificiatum enim quod est
+                <lb ed="#D" n="126"/>obiectum artis non praecedit operationem artificis,
+                <lb ed="#D" n="127"/>sed potius per illamffabricatur. Si vero comparetur
+                <lb ed="#D" n="128"/>ad potentiam passiuam, ita res habet,
+                quodobic<lb ed="#D" n="129" break="no"/>ctum praecedit actum potentiae saltem prioritate
+                <lb ed="#D" n="130"/>naturae. Sicut color praecedit actum potentiae vist
+                <lb ed="#D" n="131"/>uae. In proposito autem nostro, sicut ostensumelt
+                <lb ed="#D" n="132"/>qu79. art. 2. &amp; qpintellectus agens est potentia
+                acti<lb ed="#D" n="133" break="no"/>ua cuius proprius actus est efficere vniuersale
+                obie<lb ed="#D" n="134" break="no"/>ctiue in actu, producendo speciem intelligibilem
+                <lb ed="#D" n="135"/>in intellectu possibili, qui est potentia passiua, &amp;
+                il<lb ed="#D" n="136" break="no"/>lud vniuersale in actu fit per intellectum agentem,
+                <lb ed="#D" n="137"/>quod est proprium obiectum ingellectus possibilis
+                <lb ed="#D" n="138"/>&amp; praecedit operationem ipsius. Vnde ad
+                argumen<pb ed="#D" n="403"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>tum Duran. in forma respondetur, quod obiectum
+                <lb ed="#D" n="2"/>intellectus possibilis est vniuersale in actu
+                fabrica<lb ed="#D" n="3" break="no"/>tum per intellectum agentem, quod semper
+                praece<lb ed="#D" n="4" break="no"/>dit operationem ipfins intellectus possibilis, &amp; illud
+                <lb ed="#D" n="5"/>est quod primo &amp; directe cognoscitur. Fauet huic
+                <lb ed="#D" n="6"/>solutioni Capreolus in z. vbi supra, &amp; Caiet. libro
+                <lb ed="#D" n="7"/>de ente &amp; essentia cap. 4. quaest. 7. ad secundum
+                <lb ed="#D" n="8"/>Scoti. Durandus vero lapsus est &amp; deceptus hoc
+                ar<lb ed="#D" n="9" break="no"/>gumento, quoniam negauit intellectum agentem.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1003">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum argumentum respondetur
+                negan<lb ed="#D" n="11" break="no"/>do consequentiam, Nam oportet, vt qui per
+                cogni<lb ed="#D" n="12" break="no"/>tionem abstrahit vnum ab altero, cognoscat illud,
+                <lb ed="#D" n="13"/>a quo abstrahit ipsum cognitum, sicut visus
+                abstra<lb ed="#D" n="14" break="no"/>hit colorem lactis a dulcedine ipsius, &amp; tamen non
+                <lb ed="#D" n="15"/>cognoscit dulcedinem, &amp; cogitatiua abstrahit
+                spe<lb ed="#D" n="16" break="no"/>cies non senfatas a sensatis speciebus, &amp; tamen non
+                <lb ed="#D" n="17"/>oportet quod semper cognoscat ipsas intentiones
+                <lb ed="#D" n="18"/>fenfatas, imo vero si recte consideretur quid est
+                ab<lb ed="#D" n="19" break="no"/>strahere vnum ab alterque per simplicem
+                cognitio<lb ed="#D" n="20" break="no"/>nem, nihil aliud est quam considerare vnum non
+                <lb ed="#D" n="21"/>considerando alterum, &amp; huic solutioni fauet
+                aper<lb ed="#D" n="22" break="no"/>te D. Tho. in quaest. So. articul. 1. in solutione ad
+                <lb ed="#D" n="23"/>primum.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1037">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum argumentum respondetur primo,
+                <lb ed="#D" n="25"/>quod quando effectus productus ab aliqua causa
+                <lb ed="#D" n="26"/>est institutus sua natura ad repraesentandum aliud
+                <lb ed="#D" n="27"/>tanquam propria imago vel similitudo ipsius, non
+                <lb ed="#D" n="28"/>oportet, quod prius repraesentet suam causam
+                <lb ed="#D" n="29"/>quam illud alterum quod est imago, v. g. imago
+                re<lb ed="#D" n="30" break="no"/>gis producta ab artifice, prius repraesentat ipsum
+                <lb ed="#D" n="31"/>regem cuius est imago, quam artificem a quo
+                pro<lb ed="#D" n="32" break="no"/>ducta est, similiter conceptus mentis qui est imago
+                <lb ed="#D" n="33"/>naturae humanae, prius repraesentat ipsam naturam
+                <lb ed="#D" n="34"/>humanam quam intellectum a quo productus est.
+                <lb ed="#D" n="35"/>Eodem pacto dicimus, quod quamuis phantasma
+                <lb ed="#D" n="36"/>singulare produxerit speciem intelligibilem in
+                in<lb ed="#D" n="37" break="no"/>tellectu possibili, illa species prius repraesentat
+                na<lb ed="#D" n="38" break="no"/>turam cuius est imago impressa, quam ipsum
+                phan<lb ed="#D" n="39" break="no"/>tasma a quo producta est.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1075">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Secundo respondetur, quod quamuis D. Tho.
+                <lb ed="#D" n="41"/>&amp; omnes Philosophi asserunt, quod effectus
+                reprae<lb ed="#D" n="42" break="no"/>sentat suam causam, hoc debet intelligi de causa
+                <lb ed="#D" n="43"/>principali, quae operatur per propriam formam, &amp;
+                <lb ed="#D" n="44"/>virtutem', non autem de causa instrumentali quae
+                <lb ed="#D" n="45"/>agit solum virtute, &amp; motione principalis agentis.
+                <lb ed="#D" n="46"/>Ostensum est autem in illa q. 79. ar. 5. quod in
+                pro<lb ed="#D" n="47" break="no"/>ductione speciei intelligibilis intellectus agens est
+                <lb ed="#D" n="48"/>causa principalis; phantasma yero solum est causa
+                <lb ed="#D" n="49"/>instrumentalis, concurrens ad productionem illius
+                <lb ed="#D" n="50"/>Ipeciei virtute intellectus agentis. Quapropter si
+                <lb ed="#D" n="51"/>quid probat argumentum, tantum probat, quod
+                <lb ed="#D" n="52"/>illa species representat ipsum intellectum agentem,
+                <lb ed="#D" n="53"/>sicut effectus suam causam, Non autem probat
+                <lb ed="#D" n="54"/>quend repraesentet prius ipsum phantasma.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1111">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum argumentum respondetur primo,
+                <lb ed="#D" n="56"/>quod sicut Caiet, concedit in honc articu. &amp; Ferrar.
+                <lb ed="#D" n="57"/>in I. cont. gent. ca. 65. cogitatiua hommis sufficiens
+                <lb ed="#D" n="58"/>est ad cognoscendum hanc substantiam in
+                particu<lb ed="#D" n="59" break="no"/>lari, &amp; secundum quod haec substantia est. Et ad
+                <lb ed="#D" n="60"/>probationem respondetur, quod quando D. Th.
+                <lb ed="#D" n="61"/>dixit quod potentia sensitiua solum attingit
+                acci<lb ed="#D" n="62" break="no"/>dentia, debet intelligi de potentia pure sensitiua.
+                <lb ed="#D" n="63"/>Caeterum cogitatiua hominis vt explicatum, est
+                <lb ed="#D" n="64"/>quaest. 78. articu. 4. participat aliquid rationis &amp;
+                <lb ed="#D" n="65"/>eleuatur ad operationem altiorem quam non
+                attin<lb ed="#D" n="66" break="no"/>git extimariua brutorum, quapropter solet vocari
+                <lb ed="#D" n="67"/>ratio particularis.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1143">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Secundo respondetur, quod etiam si
+                admitta<lb ed="#D" n="69" break="no"/>mus cogitatiuam hominis non cognoscere
+                distin<lb ed="#D" n="70" break="no"/>cte hanc substantiam secundum quod haec
+                substan<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>tia est, satis est quod intellectus noster per actionem
+                <lb ed="#D" n="72"/>reflexam, cognoscat illam distincte. Multa enim sunt
+                <lb ed="#D" n="73"/>alia quae noster intellectus secundum praesentem
+                <lb ed="#D" n="74"/>statum non potest distincte cognoscere nisi per
+                a<lb ed="#D" n="75" break="no"/>ctum reflexum vt ostendemus questio 78.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1166">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Ad septimum respondetur, quod vt intellectus
+                <lb ed="#D" n="77"/>noster cognoscat differentiam quae versatur inter
+                <lb ed="#D" n="78"/>vniuersale &amp; particulare, satis est quod cognoscat
+                <lb ed="#D" n="79"/>vniuersale directe &amp; singulare reflexe, &amp; in hoc
+                <lb ed="#D" n="80"/>sensu habet vim argumentum quod desumitur ex
+                <lb ed="#D" n="81"/>illo exemplo Arist. alias autem non currit illa
+                simili<lb ed="#D" n="82" break="no"/>tudo. Quoniam sensus communis habet pro obiecto
+                <lb ed="#D" n="83"/>proprio &amp; immediato ipsa sensibilia particularia,
+                <lb ed="#D" n="84"/>intellectus vero non habet pro obiecto proprio &amp;
+                <lb ed="#D" n="85"/>immedianto singulare sed vniuersale. Eodem modo
+                <lb ed="#D" n="86"/>respondetur ad confirmationem, quod vt
+                intelle<lb ed="#D" n="87" break="no"/>ctus corrigat sensum circa cognitionem singularis,
+                <lb ed="#D" n="88"/>satis est quod singulare cognoscatur ab intellectu
+                <lb ed="#D" n="89"/>per reflexionem quamuis a sensu cognoscatur
+                di<lb ed="#D" n="90" break="no"/>recte.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1202">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Ad octauum argumentum respondetur, quod
+                <lb ed="#D" n="92"/>autores illius opinionis, debuissent attente
+                conside<lb ed="#D" n="93" break="no"/>rare solutionem illius quaestionis quam adhibet Di.
+                <lb ed="#D" n="94"/>Tho. in hoc art. ad 2. &amp; in 2. 2. q. 47. art. 3. ad
+                pri<lb ed="#D" n="95" break="no"/>mum, ex quibus locis intelligitur, quod etiam
+                in<lb ed="#D" n="96" break="no"/>tellectus practicus directe tantum cognoscit
+                vni<lb ed="#D" n="97" break="no"/>uersalia, particularia vero cognoscit per quandam
+                <lb ed="#D" n="98"/>applicationem vel reflexionem aut ministerio
+                vir<lb ed="#D" n="99" break="no"/>tutis cogitatiuae. Vnde in cadem. 2. 2. q. 49. arti. 2.
+                <lb ed="#D" n="100"/>ad primum docet, quod ratio prudentiae procedit
+                <lb ed="#D" n="101"/>ex duplici intellectum, quorum vnus est
+                cognosciti<lb ed="#D" n="102" break="no"/>uus vniuersalium, qui est virtus intellectualis, alius
+                <lb ed="#D" n="103"/>vero cognoscitiuus particularium qui dicitur
+                cogi<lb ed="#D" n="104" break="no"/>tatiua, vel ratio particularis, iuxta quam doctrinam
+                <lb ed="#D" n="105"/>non habet probabilitatem illa opinio media quam
+                <lb ed="#D" n="106"/>supra retulimus quod intellectus speculatiuus non
+                <lb ed="#D" n="107"/>cognoscit directe particularia, intellectus vero
+                pra<lb ed="#D" n="108" break="no"/>cticus directe illa cognoscit. Nam intellectus
+                spe<lb ed="#D" n="109" break="no"/>culatiuus &amp; practicus eadem omnino potentia sunt
+                <lb ed="#D" n="110"/>realiter, vt ostensum est quaest. 79. art. 11. ergo si
+                ob<lb ed="#D" n="111" break="no"/>iectum proprium &amp; immediatum speculatiui
+                intel<lb ed="#D" n="112" break="no"/>lectus est vniuersale, idem est etiam obiectum
+                intel<lb ed="#D" n="113" break="no"/>lectus practici, &amp; ex consequenti in modo
+                cognos<lb ed="#D" n="114" break="no"/>cendi directe aut reflexe non differunt.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b2ejae-Dd1e1259">
+              <head xml:id="dbzsth-b2ejae-Hd1e1261">Dubium 2</head>
+              <head xml:id="dbzsth-b2ejae-Hd1e1263" type="question-title">Utrum intellectus quando cognoscit singulare per reflexionem formet proprium et distinctum conceptum ipsius</head>
+              <p xml:id="dbzsth-b2ejae-d1e1266">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo. Vtrum intellectus quando
+                <lb ed="#D" n="116"/>cognoscit singulare per reflexionem, ita
+                co<lb ed="#D" n="117" break="no"/>gnoscat illud vt formet proprium &amp; distinctum
+                <lb ed="#D" n="118"/>conceptumipsius.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1278">
+                <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Pro parte negatiua arguitur primo, Conceptus
+                <lb ed="#D" n="120"/>proprius &amp; distinctus alicuius rei, petit etiam
+                spe<lb ed="#D" n="121" break="no"/>ciem propriam illius. Nam species necessaria est ad
+                <lb ed="#D" n="122"/>formandum conceptum, sed in intellectu non
+                po<lb ed="#D" n="123" break="no"/>test esse propria species rei singularis, vt patebit
+                du<lb ed="#D" n="124" break="no"/>bio;. ergo neque conceptus. Probatur
+                consequen<lb ed="#D" n="125" break="no"/>tia. Quoniam aequa ratio videtur esse de specie &amp;
+                <lb ed="#D" n="126"/>de conceptu.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1299">
+                <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Cogitatiua sufficienter
+                co<lb ed="#D" n="128" break="no"/>gnoscit res singulares cum sit quaedam ratio
+                parti<lb ed="#D" n="129" break="no"/>cularis, ergo superflue poneretur in intellectu
+                pro<lb ed="#D" n="130" break="no"/>prius conceptus rei singularis. Et confirmatur.
+                Pro<lb ed="#D" n="131" break="no"/>pterea dictum est quee 84. arti. 7. quod intellectus
+                in<lb ed="#D" n="132" break="no"/>diget connuersione ad phantasmata, quia non potest
+                <lb ed="#D" n="133"/>per se ipsum cognoscere rem singularem, ergo
+                ne<lb ed="#D" n="134" break="no"/>que habet proprium conceptum illius.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1321">
+                <lb ed="#D" n="135"/><milestone ed="#D" unit="p" rend="indent"/> Tertio D. Tho. in arti, ad tertium, insmnuat,
+                <lb ed="#D" n="136"/>quod singulare materiale solum cognoscitur per
+                <lb ed="#D" n="137"/>sensum, &amp; deinde in solutione ad quartum, quod
+                <lb ed="#D" n="138"/>intellectus cognoscit singularia altiori modo,
+                vide<lb ed="#D" n="139" break="no"/>licet, cognoscendo naturam vniuersalem, &amp; in
+                plu<lb ed="#D" n="140" break="no"/>ribus alijs locis ex super. citatis absolute docet, quod
+                <pb ed="#D" n="404"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>intellectus noster non cognoscit singularia, ergo
+                in<lb ed="#D" n="2" break="no"/>telligit quod non habet proprium actum &amp;
+                conce<lb ed="#D" n="3" break="no"/>ptum illorum.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1348">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Vltimo. Nulla potentia cognoscitiua habet
+                <lb ed="#D" n="5"/>proprium actum conceptum nisi illus, quod
+                <lb ed="#D" n="6"/>continesur in obiecto immediato ipsius; sed
+                singu<lb ed="#D" n="7" break="no"/>lare non pertinet ad proprium, &amp; immediatum
+                <lb ed="#D" n="8"/>obiectum intellectus, quod est quidditas rei
+                mate<lb ed="#D" n="9" break="no"/>rialis, ergo.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1365">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio Caieta in hoc artic. &amp; supra quaest.
+                <lb ed="#D" n="11"/>So. artic. 2. habet sententiam particularem, &amp;
+                <lb ed="#D" n="12"/>dicit duo. Primo dicit, quod intellectus noster
+                <lb ed="#D" n="13"/>nunquam habet conceptum proprium &amp;
+                distin<lb ed="#D" n="14" break="no"/>ctum rei singularis materialis. Secunda dicit, quod
+                <lb ed="#D" n="15"/>intellectus noster cognoscit singulare in confuso &amp;
+                <lb ed="#D" n="16"/>arguitiue, sicut nos cognoscimus sapientiam
+                diui<lb ed="#D" n="17" break="no"/>nam, non per propriam speciem &amp; conceptum,
+                co<lb ed="#D" n="18" break="no"/>gnoscendo quid sit, sed cognoscendo quod sit,
+                ar<lb ed="#D" n="19" break="no"/>guitiue iudicamus ex sensibilibus Dei sapientiam.
+                <lb ed="#D" n="20"/>Probat hoc Caiet. Quoniam D. Tho. docet, quod
+                <lb ed="#D" n="21"/>intellectus cognoscit singulare, sed non cognoscit
+                <lb ed="#D" n="22"/>illud proprio conceptu. vt probatum est, ergo
+                co<lb ed="#D" n="23" break="no"/>gnoscit illud in conceptu alterius.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1399">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Ex his infert Caietan. quod per istam
+                cognitio<lb ed="#D" n="25" break="no"/>nem format noster intellectus hanc
+                propositio<lb ed="#D" n="26" break="no"/>nem; Socrates est homo, &amp; potest iudicare &amp;
+                assi<lb ed="#D" n="27" break="no"/>gnare differentiam inter vniuersale &amp; singulare.
+                <lb ed="#D" n="28"/>Hanc doctrinam Caietani sequuti sunt quidam alij
+                <lb ed="#D" n="29"/>ex recentioribus: imo vero Capreolus in 1. d. 35 q.
+                <lb ed="#D" n="30"/>2. ad argumenta contra quartam conclusionem,
+                <lb ed="#D" n="31"/>quamuis admittat vt probabile, quod intellectus
+                <lb ed="#D" n="32"/>habeat proprium actum circa singulare (nihil
+                ta<lb ed="#D" n="33" break="no"/>men asserendo de proprio conceptu) probabilius
+                <lb ed="#D" n="34"/>existimat, quod intellectus non attingit singulare
+                <lb ed="#D" n="35"/>per proprium actum, sed illud attingitur a
+                poten<lb ed="#D" n="36" break="no"/>tia cogitatiua.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1431">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Oppositam tamen sententiam tenent plurimi
+                <lb ed="#D" n="38"/>autores ex supra citatis dubioi. non solum qui
+                te<lb ed="#D" n="39" break="no"/>nent, quod intellectus directe cognoscit singulare,
+                <lb ed="#D" n="40"/>sed etiam qui sequu tur D. Tho. quod solum per
+                <lb ed="#D" n="41"/>reflexionem cognoscit singulare. Inter quos vnus
+                <lb ed="#D" n="42"/>est Ferrar 1. contra gent. c. 65. circa octauam
+                ratio<lb ed="#D" n="43" break="no"/>nem in solutione ad tertium dubium.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1450">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Iuxta quam sententiam ad hoc dubium est
+                <lb ed="#D" n="45"/>vnica conclusio. Intellectus noster quando
+                re<lb ed="#D" n="46" break="no"/>flexe cognoscit singulare, format conceptum
+                pro<lb ed="#D" n="47" break="no"/>prium &amp; distinctum illius.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1463">
+                Probatur primo
+                argu<lb ed="#D" n="48" break="no"/>mento, quod supra fecimus. Intellectus iudicat
+                <lb ed="#D" n="49"/>differentiam, quae versatur inter hominem &amp;
+                Pe<lb ed="#D" n="50" break="no"/>trum; ergo distindte cognoscit illud singulare per
+                <lb ed="#D" n="51"/>reflexionem, sicut distincte cognoscit hominem
+                di<lb ed="#D" n="52" break="no"/>recte. Probatur consequentiam. Quoniam sensus
+                <lb ed="#D" n="53"/>communis, qui cognoscit differentiam albi &amp;
+                <lb ed="#D" n="54"/>dulcis, necessario debet cognoscere vtrumque
+                di<lb ed="#D" n="55" break="no"/>stincte. Neque valet solutio Caietani, quod illa
+                <lb ed="#D" n="56"/>cognitio rei singularis est in confuso &amp; in alio, &amp;
+                <lb ed="#D" n="57"/>non per proprium conceptum. Nam sicut docuit
+                <lb ed="#D" n="58"/>Diu. Thom. supra quaest. 84. artic. 8. ad recte
+                iu<lb ed="#D" n="59" break="no"/>dicandum de re aliqua, necessaria est non
+                quaecun<lb ed="#D" n="60" break="no"/>que cogninio, sed cognitio propria &amp; distincta.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1494">
+                <lb ed="#D" n="61"/>Verum est tamen quod Diuus Thom. in
+                quaestio<lb ed="#D" n="62" break="no"/>ne secunda. de veritate articulo sexto ad tertium,
+                <lb ed="#D" n="63"/>respondens huic argumento, dicit satis esse ad
+                <lb ed="#D" n="64"/>hoc, quod intellectus iudicet illam differentiam,
+                <lb ed="#D" n="65"/>quod ipse homo per intellectum cognoscat
+                vni<lb ed="#D" n="66" break="no"/>uersale &amp; per cogitatiuam singulare. Nam proprie
+                <lb ed="#D" n="67"/>loquendo non est ipse intellectus, qui iudicat
+                il<lb ed="#D" n="68" break="no"/>lam differentiam, sed homo. Quo testimonio
+                ma<lb ed="#D" n="69" break="no"/>xime ducitur Capreolus in suam sententiam. Sed
+                <lb ed="#D" n="70"/>haec solutio est difficilis intellectu, &amp; iuxta illam
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>Inon haberet efficaciam illa analogia Aristote d
+                <lb ed="#D" n="72"/>iudicio sensus communis, qui iudicat differentiam
+                <lb ed="#D" n="73"/>inter sensibilia exteriora. Quapropter ipse
+                Diu<lb ed="#D" n="74" break="no"/>Thom. postea quaestio. 10. de verit artic. 5.
+                adter<lb ed="#D" n="75" break="no"/>tium, &amp; in hoc argumento expresse docet, quod
+                <lb ed="#D" n="76"/>illam propositionem. Socrates est homo, forma
+                <lb ed="#D" n="77"/>ipse intellectus per actum proprium reflexum,
+                er<lb ed="#D" n="78" break="no"/>go per illum actum format conceptum rei
+                sin<lb ed="#D" n="79" break="no"/>gularis.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1540">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probatur specialiter contra Caietan
+                <lb ed="#D" n="81"/>Intellectus noster per proprium actum (quamuis
+                <lb ed="#D" n="82"/>reflexe) cognoscit ipsum singulare, ergo format
+                <lb ed="#D" n="83"/>proprium conceptum illius per talem actum.
+                Ante<lb ed="#D" n="84" break="no"/>cedens concedit ipse Caiet. &amp; probatum est dubio
+                <lb ed="#D" n="85"/>primo. Consequentia vero probatur. Quoniamte
+                <lb ed="#D" n="86"/>cundum doctrinam Diui Thomae non datur aliqua
+                <lb ed="#D" n="87"/>intellectio circa obiecta exteriora, quae non
+                pro<lb ed="#D" n="88" break="no"/>ducat verbum, quod sit proprius terminus illius
+                <lb ed="#D" n="89"/>intellectionis, vt probatum est quaestio. 27.
+                ati<lb ed="#D" n="90" break="no"/>culo1.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1567">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Tertio probatur. Intellectus practicus est ope.
+                <lb ed="#D" n="92"/>ratiuus rei singularis distincte, &amp; perfecte, vt patet
+                <lb ed="#D" n="93"/>in artificiatis, ergo etiam distincte, &amp; exacte illud
+                <lb ed="#D" n="94"/>cognoscit. Probatur consequentia. Quoniam
+                intel<lb ed="#D" n="95" break="no"/>lectus practicus non potest distincte operari, quod
+                <lb ed="#D" n="96"/>non cognoscit distincte Et confirmatur.
+                Pruden<lb ed="#D" n="97" break="no"/>tia est virtus in intellectu practico, quae proprie
+                <lb ed="#D" n="98"/>versatur circa singularia contingentia, ergo
+                distin<lb ed="#D" n="99" break="no"/>cte cognoscit illa, quamuis per reflexionem
+                intelle<lb ed="#D" n="100" break="no"/>ctus. Probatur consequentia. Quoniam quaelibet
+                <lb ed="#D" n="101"/>virtus intellectualis distincte attingu ila obiecta,
+                <lb ed="#D" n="102"/>circa quae proprie versatur.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1597">
+                <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Quarto probat Ferr. loco citato D Thom. in
+                <lb ed="#D" n="104"/>hoc articul non loquitur de cognitione confuta
+                <lb ed="#D" n="105"/>singularium, sed de cognitione distincta, &amp;
+                perfe<lb ed="#D" n="106" break="no"/>cta, &amp; hanc dicit fieri per reflexionem intellectus,
+                <lb ed="#D" n="107"/>ergo non est explicandus de cognitione confusa. Et
+                <lb ed="#D" n="108"/>confirmatur D. Tho. in hoc artic. concedit, quod
+                <lb ed="#D" n="109"/>illa cognitione reflexa format intellectus hanc
+                pro<lb ed="#D" n="110" break="no"/>positionem, Socrates est homo: sed illa cognitione
+                <lb ed="#D" n="111"/>confusa, quam assignat Caietanus non cognosceret
+                <lb ed="#D" n="112"/>intellectus, quod Socrates quatenus Socrates est
+                <lb ed="#D" n="113"/>homo, sed quoddam indiuiduum indistincte, &amp;
+                <lb ed="#D" n="114"/>vage, ergo si debet cognosci Socrates, vt Socrates
+                <lb ed="#D" n="115"/>est, &amp; in sua singularitate, oportet, vt cognoscatur
+                <lb ed="#D" n="116"/>distincte, &amp; ex consequenti per proprium
+                con<lb ed="#D" n="117" break="no"/>ceptum.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1633">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="initial"/> Sed pro solutione argumentorum Caiet.
+                notan<lb ed="#D" n="119" break="no"/>dum est primo, quod quamuis intellectus noster
+                <lb ed="#D" n="120"/>non possit in se habere speciem propriam rei
+                singu<lb ed="#D" n="121" break="no"/>laris materialis, vt amplius patebit dubio;
+                pro<lb ed="#D" n="122" break="no"/>pterea quod vt D. Tho. dixit quaest. 8. art. I.
+                spe<lb ed="#D" n="123" break="no"/>cies, quae recipiuntur in intellectu nostro, omnes
+                <lb ed="#D" n="124"/>sunt abstractae a singularibus; non tamen repugnat
+                <lb ed="#D" n="125"/>intellectui nostro habere conceptum proprium res
+                <lb ed="#D" n="126"/>singularis. Cuius ratio est. Quoniam ea quae
+                co<lb ed="#D" n="127" break="no"/>gnoscit per reflexionem, non oportet vt
+                abstrahan<lb ed="#D" n="128" break="no"/>tur ab hic &amp; nunc &amp; caeteris conditionibus
+                singula<lb ed="#D" n="129" break="no"/>ribus, &amp; ex consequenti conceptus proprius, quo
+                <lb ed="#D" n="130"/>illa cognoscit, potest immediate repraesentare illas
+                <lb ed="#D" n="131"/>conditiones singulares.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1668">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est, quod quamuis
+                intelle<lb ed="#D" n="133" break="no"/>ctus noster sit immaterialis, non ideo excludit a
+                <lb ed="#D" n="134"/>seipso conceptum proprium rei singularis,
+                quo<lb ed="#D" n="135" break="no"/>niam eiusmodi conceptus est etiam immaterialis
+                <lb ed="#D" n="136"/>in essendo: &amp; quamuis repraesentet conditiones
+                <lb ed="#D" n="137"/>materiales, tamen repraesentat illas
+                immateriali<lb ed="#D" n="138" break="no"/>ter. Sicut species quae est in intellectu angelico
+                <lb ed="#D" n="139"/>&amp; conceptus quem format de aliqua quidditate
+                <lb ed="#D" n="140"/>materiali, non solum repraesentat ipsam
+                quiddi<pb ed="#D" n="405"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>tatem, sed etiam singularia materialia, quamuis
+                im<lb ed="#D" n="2" break="no"/>materialiter, vt explicatum est q. 57. ar. 2.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1698">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum argumentum respondetur
+                negan<lb ed="#D" n="4" break="no"/>do maiorem. Nam conceptus proprius
+                obie<lb ed="#D" n="5" break="no"/>cti non semper postulat propriam speciem illius
+                ni<lb ed="#D" n="6" break="no"/>si quando est conceptus quidditatiuus eiusdem
+                ob<lb ed="#D" n="7" break="no"/>iecti, vt patebit in 3. dubio, &amp; amplius patebit in
+                <lb ed="#D" n="8"/>quaest. 88. vbi ostendemus, quod per species rerum
+                <lb ed="#D" n="9"/>sensibilium formamus conceptus proprios
+                substan<lb ed="#D" n="10" break="no"/>tiarum separatarum, quamuis non quidditatiuos.
+                <lb ed="#D" n="11"/>Vnde colligitur quod non est par ratio de propria
+                <lb ed="#D" n="12"/>specie &amp; de proprio conceptu.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1723">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum cum
+                confirmatio<lb ed="#D" n="14" break="no"/>ne respondetur, quod cogitatiua cognoscit directe
+                <lb ed="#D" n="15"/>singularia, intellectus vero non cognoscit illa per
+                <lb ed="#D" n="16"/>actum directum distincte. Caeterum per actum
+                re<lb ed="#D" n="17" break="no"/>flexum distincte illa cognoscit; quamuis ista
+                cogni<lb ed="#D" n="18" break="no"/>tio non possit esse completa &amp; perfecta nisi adsit
+                si<lb ed="#D" n="19" break="no"/>mul conuersio ad ipsa phantasmata, quod D. Tho.
+                <lb ed="#D" n="20"/>fatetur in hoc articul &amp; in locis citatis ex
+                quaestio<lb ed="#D" n="21" break="no"/>nibus de veritate.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1746">
+                <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur quod D.
+                <lb ed="#D" n="23"/>Thom. tam in solutione ad tertium, quam ad
+                quar<lb ed="#D" n="24" break="no"/>tum, aperte loquitur de cognitione directa
+                intelle<lb ed="#D" n="25" break="no"/>ctus nostri, sic n. tantum terminatur eius cognitio
+                <lb ed="#D" n="26"/>ad vniuersale. Quemadmodum ipse D. Tho. (sicut
+                <lb ed="#D" n="27"/>notauimus dubio1) explicuit Aristo. quando
+                di<lb ed="#D" n="28" break="no"/>xit, intellectum vniuersalium, sensum vero
+                singu<lb ed="#D" n="29" break="no"/>larium, quod loquitur de cognitione directa, non
+                <lb ed="#D" n="30"/>tamen idcirco negat Arist. aut D. Thom. quod
+                co<lb ed="#D" n="31" break="no"/>gnitione reflexa attingat intellectus ipsa singularia
+                <lb ed="#D" n="32"/>distincte.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1773">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur sicut ad tertium, quod
+                <lb ed="#D" n="34"/>conuincit de cognitione directa intellectus nostri.
+                <lb ed="#D" n="35"/>Caeterum de cognitione reflexa nihil probat.
+                Quo<lb ed="#D" n="36" break="no"/>niam per hanc cognitionem extendit se intellectus
+                <lb ed="#D" n="37"/>noster ad ea quae non continentur sub obiecto suo
+                <lb ed="#D" n="38"/>immediato.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b2ejae-Dd1e1791">
+              <head xml:id="dbzsth-b2ejae-Hd1e1793">Dubium 3</head>
+              <head xml:id="dbzsth-b2ejae-Hd1e1795" type="question-title">Utrum sicut admittimus in intellectu possibili conceptus rerum singularium, possimus etiam admittere species proprias et adaequatas ipsarum</head>
+              <p xml:id="dbzsth-b2ejae-d1e1798">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur tertio. Vtrum sicut admittimus in
+                <lb ed="#D" n="40"/>intellectu possibili conceptus rerum
+                singula<lb ed="#D" n="41" break="no"/>rium; possimus etiam admittere species proprias &amp;
+                <lb ed="#D" n="42"/>adaequatas ipsarum;
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1810">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Pro parte affirmatiua arguitur primo. In
+                intel<lb ed="#D" n="44" break="no"/>lectu ponitur conceptus proprius &amp; distinctus rei
+                <lb ed="#D" n="45"/>singularis, vt patet dubio secundo, ergo debet poni
+                <lb ed="#D" n="46"/>propria species Probatur consequentia. Quoniam
+                <lb ed="#D" n="47"/>species est forma qua producitur conceptus, &amp; ex
+                <lb ed="#D" n="48"/>consequenti erit par ratio de conceptu &amp; de specie.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1827">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Si non datur propria species
+                <lb ed="#D" n="50"/>rei singularis, illud erit, vel quia singularis, vel quia
+                <lb ed="#D" n="51"/>materialis est. Non potest dici primum. Nam
+                sin<lb ed="#D" n="52" break="no"/>gulare potest directe cognosci per propriam
+                spe<lb ed="#D" n="53" break="no"/>ciem, vt patet in cognitione angelorum. Nec potest
+                <lb ed="#D" n="54"/>dici secundum. Quoniam si hoc esset verum, neque
+                <lb ed="#D" n="55"/>ipsa quidditas materialis posset cognosci per
+                pro<lb ed="#D" n="56" break="no"/>priam speciem. Quoniam secundum doctrinam D.
+                <lb ed="#D" n="57"/>Thom. &amp; veritatem, includit materiam essentialiter
+                <lb ed="#D" n="58"/>partem sui, ergo.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1853">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Species vniuersalis quae
+                re<lb ed="#D" n="60" break="no"/>praesentat quidditatem materialem non sufficit sola
+                <lb ed="#D" n="61"/>ad producendum conceptum proprium rei
+                singu<lb ed="#D" n="62" break="no"/>laris &amp; distinctum, ergo debet admitti alia species
+                <lb ed="#D" n="63"/>propria rei singularis. Consequentia videtur nota,
+                <lb ed="#D" n="64"/>&amp; antecedens probatur. Quoniam forma
+                vniuersa<lb ed="#D" n="65" break="no"/>lis nunquam sufficit ad effectum particularem nisi
+                <lb ed="#D" n="66"/>concurrat simul alia particularis forma quae
+                deter<lb ed="#D" n="67" break="no"/>minet ipsa formam vniuersalem ad illum effectum, vt
+                <lb ed="#D" n="68"/>manifeste constat exemplis desumptis ex naturali
+                <lb ed="#D" n="69"/>Philosophia. Sol enim sine homine non potest
+                ge<lb ed="#D" n="70" break="no"/>nerare hominem. Quod si quis respondeat, quod
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>ille conceptus re singularis producitur non solum
+                <lb ed="#D" n="72"/>mediante specie vniuersali, sed etiam concurrente
+                <lb ed="#D" n="73"/>proprio phantasmate illius singularis quod
+                conci<lb ed="#D" n="74" break="no"/>pitur proprio conceptu.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1893">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Contra hanc solutionem (quae vera est)
+                argui<lb ed="#D" n="76" break="no"/>tur quarto. Illud phantasma est causa formalis
+                re<lb ed="#D" n="77" break="no"/>mota, &amp; extrinseca per comparationem ad
+                intelle<lb ed="#D" n="78" break="no"/>ctum, ergo debet poni alia causa formalis in
+                intel<lb ed="#D" n="79" break="no"/>lectu quae sit proxima, &amp; intrinseca, &amp; quae primo
+                <lb ed="#D" n="80"/>repraesentet ipsum singulare. Haec autem
+                necessa<lb ed="#D" n="81" break="no"/>rio debet esse propria species ipsius singularis, ergo.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1912">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio fere omnes Theologi quos dubio
+                <lb ed="#D" n="83"/>primo diximus, opinantur contra D. Tho. quod
+                <lb ed="#D" n="84"/>intellectus noster cognoscit directe singularia. Et
+                <lb ed="#D" n="85"/>consequenter opinantur, quod illa cognoscit per
+                <lb ed="#D" n="86"/>proprias, &amp; adaequatas species receptas in ipso
+                in<lb ed="#D" n="87" break="no"/>tellectu. Et in hoc sine dubio loquuntur
+                conse<lb ed="#D" n="88" break="no"/>quenter. Et quemadmodum de alijs quibusdam
+                <lb ed="#D" n="89"/>Philosophis errantibus, &amp; ex vno errore alterum
+                <lb ed="#D" n="90"/>colligentibus dixit Arist. 5. Physic. cap. 7. text 64.
+                <lb ed="#D" n="91"/>quod linum lino copulabant, sic etiam isti autores
+                <lb ed="#D" n="92"/>ex primo errore consequenter colligunt istum
+                se<lb ed="#D" n="93" break="no"/>cundum. Diximus autem fere omnes, quoniam
+                <lb ed="#D" n="94"/>quidam ipsorum quamuis opinentur, quod
+                intelle<lb ed="#D" n="95" break="no"/>ctus cognoscit directe singularia: negant tamen
+                om<lb ed="#D" n="96" break="no"/>nes species, aut intelligibiles, aut sensibiles, de
+                quo<lb ed="#D" n="97" break="no"/>rum numero sunt Durandus in 2. distinct. 3. quaest.
+                <lb ed="#D" n="98"/>6. &amp; Gabriel. quaest. 2.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1952">
+                <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Oppositam sententiam cum D. Tho. tenent
+                <lb ed="#D" n="100"/>omnes viri doctissimi, tam veteres Philosophi
+                <lb ed="#D" n="101"/>quam recentiores, praeter illos citatos in dubio I.
+                <lb ed="#D" n="102"/>Et in schola D. Tho. est haec doctrina indubitata
+                <lb ed="#D" n="103"/>apud omnes, est etiam absque dubio vera, &amp;
+                tenen<lb ed="#D" n="104" break="no"/>da. Probatur primo ex doctrina tradita supra q. 57.
+                <lb ed="#D" n="105"/>art. 2. vbi confutata est falsa opinio illorum
+                Theo<lb ed="#D" n="106" break="no"/>logorum qui asserebant angelos cognoscere
+                singu<lb ed="#D" n="107" break="no"/>laria materialia per species proprias, &amp; adae quatas
+                <lb ed="#D" n="108"/>ipsorum singularium receptas in intellectu, ex qua
+                <lb ed="#D" n="109"/>confutatione manifeste consequitur, quod neque
+                <lb ed="#D" n="110"/>in nostro sunt admittendae.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e1982">
+                <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probatur ex contrario fundamento
+                <lb ed="#D" n="112"/>ad opinionem illorum. Intellectus noster non
+                po<lb ed="#D" n="113" break="no"/>test cognoscere singularia materialia directe sed per
+                <lb ed="#D" n="114"/>reflexionem, vt satis probatum est dubio i ergo
+                <lb ed="#D" n="115"/>non habet proprias species illorum singularium.
+                <lb ed="#D" n="116"/>Probatur consequentia. Quoniam secundum
+                om<lb ed="#D" n="117" break="no"/>nium opiniones, si intellectus noster per proprias
+                <lb ed="#D" n="118"/>species cognosceret singularia, euidens est, quod
+                <lb ed="#D" n="119"/>directe illa cognosceret.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2005">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Tertio probatur. Intellectus noster secundum
+                <lb ed="#D" n="121"/>doctrinam D. Tho. est quasi medius inter
+                intelle<lb ed="#D" n="122" break="no"/>ctum angelicum, &amp; sensitiuas potentias: sed species
+                <lb ed="#D" n="123"/>quae sunt in intellectu angelico, repraesentant, non
+                <lb ed="#D" n="124"/>solum vniuersalia, sed etiam singularia: vt ostensum
+                <lb ed="#D" n="125"/>est quaest. fj. art. 2. &amp; 3. species vero quae sunt in
+                <lb ed="#D" n="126"/>sensu siue interiori siue exteriori, repraesentant
+                tan<lb ed="#D" n="127" break="no"/>tum singularia, vt probatum est quaest. 78. art. 3. &amp;
+                <lb ed="#D" n="128"/>4. ergo species quae sunt in intellectu nostro solum
+                <lb ed="#D" n="129"/>debent repraesentare naturas vniuersales. Probatur
+                <lb ed="#D" n="130"/>consequentia. Quoniam hoc pacto, sicut ipse
+                intel<lb ed="#D" n="131" break="no"/>lectus est medius inter intellectum angelicum, &amp;
+                <lb ed="#D" n="132"/>sensum: ita etiam species nostri intellectus erit
+                me<lb ed="#D" n="133" break="no"/>dia inter species angelicas, &amp; species sensibiles, in
+                <lb ed="#D" n="134"/>esse reprae sentatiuo.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2042">
+                <lb ed="#D" n="135"/><milestone ed="#D" unit="p" rend="indent"/> Quarto probatur. Res materiales non sunt actu
+                <lb ed="#D" n="136"/>intelligibiles sed potentia, nisi quando per
+                abstra<lb ed="#D" n="137" break="no"/>ctionem a materia fiunt actu intelligibiles, vt Aristoteles.
+                <lb ed="#D" n="138"/>expresse docet in;. de Anima c. 4. tex. 16. &amp;
+                osten<lb ed="#D" n="139" break="no"/>sum est quaest. 70. artic. 2. &amp; 3. Sed haec abstractio
+                <lb ed="#D" n="140"/>debet esse a materia singulari, quoniam in Physiciz
+                <pb ed="#D" n="406"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>pon est abstractio a materia in communi, ergo
+                im<lb ed="#D" n="2" break="no"/>possibile est, quod in intellectu nostro sint propriae
+                <lb ed="#D" n="3"/>species rerum singularium. Probatur consequentia.
+                <lb ed="#D" n="4"/>Quoniam alias res materiales absque vlla
+                abstra<lb ed="#D" n="5" break="no"/>ctione a conditionibus singularibus essent actu
+                in<lb ed="#D" n="6" break="no"/>telligibiles, quod tamen Aristoteles negat.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2076">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro solutione argumentorum contrarie
+                sen<lb ed="#D" n="8" break="no"/>tentiae supponendum est primo cum Ferrar. I.
+                <lb ed="#D" n="9"/>cont. gent. cap. 65. circa octauam rationem, quod
+                <lb ed="#D" n="10"/>quando intellectus noster venit in cognitionem
+                <lb ed="#D" n="11"/>vnius, ex praeuia cognitione alterius: non semper
+                <lb ed="#D" n="12"/>requiritur, quod habeat propriam speciem illius,
+                <lb ed="#D" n="13"/>quod secundo loco cognoscit: sed per speciem illam,
+                <lb ed="#D" n="14"/>qua cognoscit primum, potest deuenire in
+                cogni<lb ed="#D" n="15" break="no"/>tionem secundi. Quae species in eo casu, quamuis sit
+                <lb ed="#D" n="16"/>immediata &amp; propria illius primo cogniti, tamen
+                <lb ed="#D" n="17"/>quodammodo est species, &amp; similitudo alterius
+                se<lb ed="#D" n="18" break="no"/>cundi. Quemadmodum media specie rei sensibilis
+                <lb ed="#D" n="19"/>cognoscimus substantiam separatam, &amp; formamus
+                <lb ed="#D" n="20"/>conceptum proprium &amp; distinctum illius, a
+                con<lb ed="#D" n="21" break="no"/>ceptu rei sensibilis, quamuis, vt supra diximus, non
+                <lb ed="#D" n="22"/>sit ita proprius, vt sit quidditatiuus, cum non sit
+                <lb ed="#D" n="23"/>per propriam &amp; adaequatam speciem, vt
+                explicabi<lb ed="#D" n="24" break="no"/>tur q 88. Eodem modo dicimus in praesenti, quod
+                <lb ed="#D" n="25"/>intellectus noster media specie naturae vniuersalis
+                <lb ed="#D" n="26"/>&amp; per reflexionem ad phantasmata, format
+                conce<lb ed="#D" n="27" break="no"/>ptum proprium rei singularis, &amp; distinctum a
+                con<lb ed="#D" n="28" break="no"/>ceptu naturae communis, atque adeo cognoscit
+                sin<lb ed="#D" n="29" break="no"/>gulare in seipso, &amp; non tantum in altero, vt
+                Caie<lb ed="#D" n="30" break="no"/>tan. dicebat.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2132">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Secundo supponendum est, quod cum
+                intelle<lb ed="#D" n="32" break="no"/>ctus noster intelligit singulare, tunc per se opus est
+                <lb ed="#D" n="33"/>concursu phantasmatis. Ratio est. Quoniam cum
+                <lb ed="#D" n="34"/>species intelligibilis sit abstracta ab omnibus
+                singu<lb ed="#D" n="35" break="no"/>laribus, &amp; ex consequenti nullum singulare
+                reprae<lb ed="#D" n="36" break="no"/>sentet, necessum est, vt haec repraesentatio
+                singula<lb ed="#D" n="37" break="no"/>rium suppleatur adminiculo ipsorum
+                phantasma<lb ed="#D" n="38" break="no"/>tum, quae sunt velut formae suo modo intellectui
+                <lb ed="#D" n="39"/>coniunctae ad formandos conceptus rerum
+                singu<lb ed="#D" n="40" break="no"/>larium, &amp; tanquam supplementa specierum
+                intel<lb ed="#D" n="41" break="no"/>ligibilium, quamuis non sint formae inhaerentes ipsi
+                <lb ed="#D" n="42"/>intellectui; sed potius illi extrinsecae, receptae in
+                <lb ed="#D" n="43"/>organo corporeo.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2164">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="initial"/> His suppositis ad primum argumentum prima
+                <lb ed="#D" n="45"/>solutio est, quam dedimus dubio 2. in quo
+                <lb ed="#D" n="46"/>assignauimus causas propter quas non est eadem
+                ra<lb ed="#D" n="47" break="no"/>tio, quod in intellectu admittatur conceptus
+                pro<lb ed="#D" n="48" break="no"/>prius rei singularis, &amp; quod admittatur propria
+                <lb ed="#D" n="49"/>species.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2181">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Secunda solutio fit ex his quae diximus in hoc
+                <lb ed="#D" n="51"/>dubio, negando illam consequentiam, &amp; ratio est,
+                <lb ed="#D" n="52"/>Quoniam ad formandum conceptum specialem rei
+                <lb ed="#D" n="53"/>singularis per reflexionem, sufficit ipsa species
+                na<lb ed="#D" n="54" break="no"/>turae vniuersalis simul cum conuersione ad
+                phan<lb ed="#D" n="55" break="no"/>tasmata. Eo modo quo explicatum est in
+                funda<lb ed="#D" n="56" break="no"/>mentis huius dubij, &amp; praecedentis.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2200">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum sine dubio
+                respon<lb ed="#D" n="58" break="no"/>det D. Tho. in hoc artic. in solutione ad tertium,
+                <lb ed="#D" n="59"/>&amp; apertius supra quaest. 56. artic. 1. ad secundum.
+                <lb ed="#D" n="60"/>Quod non repugnat intelligi directe ipsum
+                singu<lb ed="#D" n="61" break="no"/>lare, propterea quod singulare est, sed propterea
+                <lb ed="#D" n="62"/>quod materiale est, materia signata, quae est
+                prin<lb ed="#D" n="63" break="no"/>cipium indiuiduationis: eodem modo nos dicimus
+                <lb ed="#D" n="64"/>de specie, quod repugnat esse in intellectu, ex co
+                <lb ed="#D" n="65"/>quod directe, &amp; immediate repraesentat hanc
+                ma<lb ed="#D" n="66" break="no"/>teriam: atque adeo non potest abstrahi ab hac
+                ma<lb ed="#D" n="67" break="no"/>teria signata. In intellectu autem cuius omnes
+                spe<lb ed="#D" n="68" break="no"/>cies sunt abstractae a singularibus, &amp; cuius
+                pro<lb ed="#D" n="69" break="no"/>prium, &amp; immediatum obiectum est vniuersale,
+                re<lb ed="#D" n="70" break="no"/>pugnat, quod sit species, quae immediate &amp; directe
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>repraesentet hoc singulare materiale. Er ad
+                probo<lb ed="#D" n="72" break="no"/>tionem in contrarium respondetur, quod D.
+                Tho<lb ed="#D" n="73" break="no"/>nunqnam docuit materiam in communi esse
+                impe<lb ed="#D" n="74" break="no"/>diment um intelligibilitatis, aut speciei
+                intelligibi<lb ed="#D" n="75" break="no"/>lis, sed solam materiam signatam,
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2248">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Secundo respondetur, quod etiam ratione
+                sin<lb ed="#D" n="77" break="no"/>gularitatis, non inconuenit speciem propriam rei
+                <lb ed="#D" n="78"/>singularis inueniri in intellectu, si proprium
+                obie<lb ed="#D" n="79" break="no"/>ctum, &amp; in quod directe, &amp; primo fertur, est
+                vniuer<lb ed="#D" n="80" break="no"/>sale, vnde etiam in angelis non admittimus species
+                <lb ed="#D" n="81"/>ladaequatas &amp; proprias rerum singularium: sed illae
+                <lb ed="#D" n="82"/>species primo repraesentant naturam specificam.
+                <lb ed="#D" n="83"/>quamuis consequenter repraesentent ipsa singularia,
+                <lb ed="#D" n="84"/>proptere quod sunt superioris ordinis.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2271">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur, quod
+                <lb ed="#D" n="86"/>solutio ibi data est legitima &amp; vera, &amp; consona cum
+                <lb ed="#D" n="87"/>his, quae diximus in primo &amp; secundo fundamento
+                <lb ed="#D" n="88"/>huius dubij.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2283">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum argumentum respondetur etiam
+                <lb ed="#D" n="90"/>ex eisdem fundamentis, quod vt intellectus noster
+                <lb ed="#D" n="91"/>intelligat singularia per reflexionem, &amp; formet
+                <lb ed="#D" n="92"/>proprios conceptus illorum, sufficiunt species
+                vni<lb ed="#D" n="93" break="no"/>uersales quae sunt in intellectu, si aliunde
+                concur<lb ed="#D" n="94" break="no"/>rant phantasmata ipsorum singularium ad
+                determi<lb ed="#D" n="95" break="no"/>nandas species intelligibiles, &amp; ad supplendam
+                re<lb ed="#D" n="96" break="no"/>praesentationem singularium, quae illis deficit.
+                Ne<lb ed="#D" n="97" break="no"/>que oportet ponere in ipso intellectu formam
+                in<lb ed="#D" n="98" break="no"/>trinsecam, quae sit adaequata, &amp; immediata ipsorum
+                <lb ed="#D" n="99"/>singularium.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2ejae-Dd1e2314">
+          <head xml:id="dbzsth-b2ejae-Hd1e2316">Articulus 2</head>
+          <head xml:id="dbzsth-b2ejae-Hd1e2318" type="question-title">Utrum intellectus noster possit cognoscere infinita</head>
+          <p xml:id="dbzsth-b2ejae-d1e2321">
+            <lb ed="#D" n="100"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="101"/>Vtrum intellectus noster possit cognoscere infimnita?
+          </p>
+          <div xml:id="dbzsth-b2ejae-Dd1e2328">
+            <head xml:id="dbzsth-b2ejae-Hd1e2330">Summa textus</head>
+            <p xml:id="dbzsth-b2ejae-d1e2332">
+              <lb ed="#D" n="102"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2337">
+              <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Intellestus noslerperes agnescuirf.
+              <lb ed="#D" n="104"/>nita in potentia, id est, non tot quin plura
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2345">
+              <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Intellectus noster, neque actu,
+              <lb ed="#D" n="106"/>neque habitu potest cognoscere infinita.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2ejae-Dd1e2354">
+            <head xml:id="dbzsth-b2ejae-Hd1e2356">Commentarium</head>
+            <p xml:id="dbzsth-b2ejae-d1e2358">
+              <lb ed="#D" n="107"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2363">
+              <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="initial"/> Circa literam articuli, Caietanus explicat docte
+              <lb ed="#D" n="109"/>&amp; clare, si quid est difficultatis. Loquitur enim
+              <lb ed="#D" n="110"/>in his conclusionibus D. Tho. non de infinito
+              se<lb ed="#D" n="111" break="no"/>cundum essentiam, sed de infinito secundum
+              quan<lb ed="#D" n="112" break="no"/>titatem, quod reperitur in rebus materialibus, sicut
+              <lb ed="#D" n="113"/>patet in corpore articuli, &amp; in solutione ad primum.
+              <lb ed="#D" n="114"/>Praeterea loquitur de cognitione naturali
+              intelle<lb ed="#D" n="115" break="no"/>ctus nostri, pro isto statu, in quo omnia cognoscit
+              <lb ed="#D" n="116"/>per species abstractas a rebus singularibus: sicut
+              con<lb ed="#D" n="117" break="no"/>stat ex solutionibus ad primum, &amp; ad secundum, &amp;
+              <lb ed="#D" n="118"/>ad quartum. In quo sensu conclusiones articuli non
+              <lb ed="#D" n="119"/>habent difficultatem.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2393">
+              <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Ad pleniorem tamen intelligentiam eorum
+              vi<lb ed="#D" n="121" break="no"/>denda sunt quae tractat super. q. 14. art. 12. vbi
+              expli<lb ed="#D" n="122" break="no"/>catur quo pacto conueniat Deo cognoscere infinita
+              <lb ed="#D" n="123"/>Et in 3. par quaest. 10. art. 2. ad secundum, quo
+              pa<lb ed="#D" n="124" break="no"/>cto anima Christi possit cognoscere in Verbo. Et
+              vi<lb ed="#D" n="125" break="no"/>denda sunt quae tract at Sonci. 12. Metap. q. 61. vbi
+              <lb ed="#D" n="126"/>explicat; An alicui intelligentiae possit competere,
+              <lb ed="#D" n="127"/>quod cognoscat infinitas species? Specialiter autem
+              <lb ed="#D" n="128"/>circa solutionem ad primum D. Tho. Quo pace
+              <lb ed="#D" n="129"/>intellectus beati quocammodo cognoscat infinita in
+              <lb ed="#D" n="130"/>verbo, videnda sunt supra dicta. q. 12. articu 6. 7. &amp;
+              <lb ed="#D" n="131"/>8. &amp; quae de omnibus his docet Ferra. lib. 1. contra
+              <lb ed="#D" n="132"/>gent. c. 69. &amp; lib. j. c. 60.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2ejae-Dd1e2427">
+          <head xml:id="dbzsth-b2ejae-Hd1e2429">Articulus 3</head>
+          <head xml:id="dbzsth-b2ejae-Hd1e2431" type="question-title">Utrum intellectus sit cognoscitivus contingentium</head>
+          <p xml:id="dbzsth-b2ejae-d1e2434">
+            <pb ed="#D" n="407"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="2"/>Vtrum intellectus sit cognoscitiaus contingentium.
+          </p>
+          <div xml:id="dbzsth-b2ejae-Dd1e2445">
+            <head xml:id="dbzsth-b2ejae-Hd1e2447">Summa textus</head>
+            <p xml:id="dbzsth-b2ejae-d1e2449">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2454">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Contingentia yt contingentia sunt,
+              <lb ed="#D" n="5"/>cognoscuntur per se, &amp; directe per sensum, indirecte
+              <lb ed="#D" n="6"/>autem ab ingellectu.
+              <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio Contingentia, secundum quod
+              pecessa<lb ed="#D" n="8" break="no"/>ria sunt, a solo intellecta cognoscuntur.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2470">
+              <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Ratio scibilis in rebus sensibilibus
+              sem<lb ed="#D" n="10" break="no"/>per est necessaria, quamuis ipsae res quae cognoscantur,
+              ali<lb ed="#D" n="11" break="no"/>quando sint topuingeptes, aliquando necessaria.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2ejae-Dd1e2481">
+            <head xml:id="dbzsth-b2ejae-Hd1e2483">Commentarium</head>
+            <p xml:id="dbzsth-b2ejae-d1e2485">
+              <lb ed="#D" n="12"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2ejae-Dd1e2490">
+              <head xml:id="dbzsth-b2ejae-Hd1e2492">Dubium 1</head>
+              <head xml:id="dbzsth-b2ejae-Hd1e2494" type="question-title">An doctrina D. Thomae sit vera</head>
+              <p xml:id="dbzsth-b2ejae-d1e2497">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est circa doctrinam D. Thomae, An
+                <lb ed="#D" n="14"/>sit veraz contra quam arguitur primo. Aut
+                <lb ed="#D" n="15"/>sermo Diui Thomae est de cognitione rei
+                singula<lb ed="#D" n="16" break="no"/>ris, quae dicitur neaeessaria vel contingens, aut
+                ser<lb ed="#D" n="17" break="no"/>mo est de ipsa contingentia, vel necessitate
+                vbicun<lb ed="#D" n="18" break="no"/>que reperiatur. Si primo modo loquitur, certum
+                <lb ed="#D" n="19"/>est, quod a sensu cognoscitur, tam singulare
+                neces<lb ed="#D" n="20" break="no"/>sarium, vr sol, quam singulare contingens. vt
+                Pe<lb ed="#D" n="21" break="no"/>trus: Si autem secundo modo: Certum est etiam,
+                <lb ed="#D" n="22"/>quod tam necessitas, quam contingentia
+                cognosci<lb ed="#D" n="23" break="no"/>tur ab intellectu componente, &amp; diuidente, in quo
+                <lb ed="#D" n="24"/>sunt veritates contingentes, &amp; necessariae, ergo.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2527">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Solus intellectus cognoscit rationem
+                <lb ed="#D" n="26"/>actus, &amp; potentiae; sed necessitas consequitur
+                a<lb ed="#D" n="27" break="no"/>ctum, &amp; contingentia consequitur potentiam: vt
+                <lb ed="#D" n="28"/>D. Tho, docet in articulo, ergo intellectus
+                cognos<lb ed="#D" n="29" break="no"/>citproprie vtrumque. Maior probatur. Quoniam
+                <lb ed="#D" n="30"/>obiectum proprium intellectus est ens, quod
+                diui<lb ed="#D" n="31" break="no"/>ditur in actum &amp; potentiam, vt constat 9. Metaph.
+                <lb ed="#D" n="32"/>cap. 1. text. I.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2548">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur contra fundamentum D. Tho.
+                <lb ed="#D" n="34"/>Aliqua sunt, quae consequuntur formam, quae
+                ta<lb ed="#D" n="35" break="no"/>men sunt contingentia. v. g. quod Petrus rideat,
+                <lb ed="#D" n="36"/>quod ignis actu calefaciat: aliqua vero sunt quae
+                <lb ed="#D" n="37"/>consequuntur materiam, quae tamen sunt
+                neaeessa<lb ed="#D" n="38" break="no"/>ria, sicut corruptio aut mors, ergo.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2566">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="initial"/> Adhoc dubium multa respondet Caietanus
+                <lb ed="#D" n="40"/>doctissime: nos tamen breuiter dicemus
+                super<lb ed="#D" n="41" break="no"/>positis his, quae de rerum contingentia in-
+                superio<lb ed="#D" n="42" break="no"/>ribus sunt explicata in quaestione 14. articulo 13. &amp;
+                <lb ed="#D" n="43"/>quaestione 19. articulo 8. Et notandum est primo,
+                <lb ed="#D" n="44"/>quod contingentia proprie importat
+                mutabilita<lb ed="#D" n="45" break="no"/>tem quandam in ordine ad esse, &amp; non esse, vt
+                pa<lb ed="#D" n="46" break="no"/>tet ex definitione rei contingentis, quam Diuus
+                <lb ed="#D" n="47"/>Thomas tradit in hoc articulo. Mutabilitas vero
+                <lb ed="#D" n="48"/>consequitur ad potentiam passiuam: quapropter
+                <lb ed="#D" n="49"/>quanto aliquid fuerit magis admixtum potentiae
+                <lb ed="#D" n="50"/>passiuae, tanto magis erit contingens. E conuerso
+                au<lb ed="#D" n="51" break="no"/>tem necessitas importat quandam
+                immutabilita<lb ed="#D" n="52" break="no"/>tem essendi, quae immutabilitas consequitur actum
+                <lb ed="#D" n="53"/>impermixtum potentiae; quapropter quanto
+                ali<lb ed="#D" n="54" break="no"/>quid fuerit magis elongatum a potentia passiua,
+                <lb ed="#D" n="55"/>tanto magis erit necessarium. Vnde &amp; ipse Deus,
+                <lb ed="#D" n="56"/>qui est purus actus, nullam in se contingentiam
+                ad<lb ed="#D" n="57" break="no"/>mittit aut mutabilitatem: sed omnino immutabilis
+                <lb ed="#D" n="58"/>est, sicut D. Tho. ex hoc fundamento egregie
+                osten<lb ed="#D" n="59" break="no"/>dit supra quaest. 9. art. 1., &amp; 2. Ex hoc sequitur, quod
+                <lb ed="#D" n="60"/>neaeessitas vel contingentia radicaliter &amp;
+                fundamen<lb ed="#D" n="61" break="no"/>taliter primo conuenit ipsis rebus, quibus etiam
+                <lb ed="#D" n="62"/>primo conuenit illud esse mutabile aut
+                immutabi<lb ed="#D" n="63" break="no"/>e, &amp; ex rsbus ipsis noscitur, quod veritas
+                composi<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>tionis aut diuisionis sit mutabilis aut immutabilis,
+                <lb ed="#D" n="65"/>&amp; ex consequenti necessaria vel contingens.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2629">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est, quod cum materia
+                <lb ed="#D" n="67"/>corporalis sit pura potentia, vt constat ex1.
+                Physi<lb ed="#D" n="68" break="no"/>co. quanto res aliqua magis subiacet materialibus
+                <lb ed="#D" n="69"/>conditionibus, tanto est magis contingens; quanto
+                <lb ed="#D" n="70"/>vero magis elongatur ab his conditionibus, tanto
+                <lb ed="#D" n="71"/>magis accedit ad necessitatem. Ex quo colligitur,
+                <lb ed="#D" n="72"/>quod inter singularia materialia, illa quae sunt
+                cor<lb ed="#D" n="73" break="no"/>ruptibilia &amp; subiacent multis conditionibus
+                mate<lb ed="#D" n="74" break="no"/>rialibus, sunt maxime contingentia: Singularia
+                ve<lb ed="#D" n="75" break="no"/>ro incorruptibilia, vr corpora caelestia (propterea
+                <lb ed="#D" n="76"/>quod omnino subsunt formae) minimum habent
+                <lb ed="#D" n="77"/>contingentiae. Nihilominus tamen certum est
+                e<lb ed="#D" n="78" break="no"/>tiam, quod ab ijs singularibus contingentibus
+                po<lb ed="#D" n="79" break="no"/>test abstrahi aliqua ratio vniuersalis, cui competat
+                <lb ed="#D" n="80"/>necessitas, &amp; quanto magis fuerit eleuata a
+                mate<lb ed="#D" n="81" break="no"/>ria, tanto minus in particulari existit. Et quamuis
+                <lb ed="#D" n="82"/>non omni vniuersali conueniat necessitas (haec enim
+                <lb ed="#D" n="83"/>est contingens propositio, Homo est albus, aut
+                om<lb ed="#D" n="84" break="no"/>nis homo est albus) tamen ex hoc ipso, quod
+                ab<lb ed="#D" n="85" break="no"/>strahitur a materia singulari, eleuatur a
+                contingen<lb ed="#D" n="86" break="no"/>tidn &amp; accedit ad necessitatem.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2678">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Ad dubium ergo respondetur, mentem D.
+                <lb ed="#D" n="88"/>Tho. in articu. esse, quod rationem
+                contifigentix<lb ed="#D" n="89" break="no"/>yel necessitatis solus intellectus percipit, sicut &amp;
+                ra<lb ed="#D" n="90" break="no"/>tionem vniuersalis &amp; particularis. Nihilominus
+                ta<lb ed="#D" n="91" break="no"/>men sensus dicitur cognoscere per se contingentia,
+                <lb ed="#D" n="92"/>quoniam ille est, qui directe percipit singularia
+                cor<lb ed="#D" n="93" break="no"/>ruptibilia secundum, quod substant materialibus
+                <lb ed="#D" n="94"/>conditionibus, ex quibus prouenit contingentia.
+                <lb ed="#D" n="95"/>Intellectus vero, quoniam abstrahit ab eiusmodi
+                <lb ed="#D" n="96"/>conditionibus, dicitur per se cognoscere illa
+                contin<lb ed="#D" n="97" break="no"/>gentia, secundom quod inducunt rationem
+                necessi<lb ed="#D" n="98" break="no"/>tatis, &amp; recedunt a contingentia, quemadmodum
+                <lb ed="#D" n="99"/>bene explicat Caiet. in solutione ad primum
+                du<lb ed="#D" n="100" break="no"/>bium.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2712">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta in oppositum respondetur. Ad
+                <lb ed="#D" n="102"/>primum dicimus, quod sensus D. Th. est de
+                sin<lb ed="#D" n="103" break="no"/>gularibus corruptibilibus, quibus primo
+                attribui<lb ed="#D" n="104" break="no"/>tur contingentia: &amp; haec sunt, quae directe percipit
+                <lb ed="#D" n="105"/>sensus. Ad probationem vero respondetur, quod
+                <lb ed="#D" n="106"/>quamuis quaedam singularia materialia, quae sunt
+                in<lb ed="#D" n="107" break="no"/>corruptibilia, etiam directe percipiantur sensu,
+                pro<lb ed="#D" n="108" break="no"/>pterea quod singularia sunt materialia, tamen ex ca
+                <lb ed="#D" n="109"/>parte, qua necessaria sunt, non repugnant
+                intelligi<lb ed="#D" n="110" break="no"/>bilitati, cui tamen repugnant singularia
+                contingen<lb ed="#D" n="111" break="no"/>tia quatenus contingentia sunt, &amp; hoc voluit
+                doce<lb ed="#D" n="112" break="no"/>re D. Tho.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2742">
+                <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur concedendo, quod
+                <lb ed="#D" n="114"/>solus intellectus cognoscit rationem necessitatis
+                <lb ed="#D" n="115"/>aut contingentig, vt diximus. Hoc tamen non
+                im<lb ed="#D" n="116" break="no"/>pedit, quin sensus directe respiciat ipsa singularia
+                <lb ed="#D" n="117"/>contingentia rerum materialiums sicut D. Tho.
+                do<lb ed="#D" n="118" break="no"/>cet in hoc artic. &amp; in art. 1.
+              </p>
+              <p xml:id="dbzsth-b2ejae-d1e2759">
+                <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondet optime Caiet. in
+                solutio<lb ed="#D" n="120" break="no"/>ne ad secundum dubium, quod sermo D. Th. est
+                <lb ed="#D" n="121"/>formalis quando dicit: quod necessaria
+                consequun<lb ed="#D" n="122" break="no"/>tur formam, contingentia vero consequuntur
+                ma<lb ed="#D" n="123" break="no"/>teriam. Loquitur n. de forma secundum quod
+                ha<lb ed="#D" n="124" break="no"/>bet rationem formae &amp; actus, &amp; de materia
+                secun<lb ed="#D" n="125" break="no"/>dum quod habet rationem potentiae. Et ad
+                proba<lb ed="#D" n="126" break="no"/>tionem respondetur, quod quando aliquod
+                con<lb ed="#D" n="127" break="no"/>tingens consequitur formam, vt in exemplis
+                argu<lb ed="#D" n="128" break="no"/>menti, semper sequitur illam secundum quod
+                com<lb ed="#D" n="129" break="no"/>plectitur in se aliquam rationem potentiae.
+                Quan<lb ed="#D" n="130" break="no"/>do vero aliquod necessarium consequitur
+                mate<lb ed="#D" n="131" break="no"/>riam, semper sequitur illam, vt habet aliquo modo
+                <lb ed="#D" n="132"/>rationem actus.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2ejae-Dd1e2796">
+          <head xml:id="dbzsth-b2ejae-Hd1e2798">Articulus 4</head>
+          <head xml:id="dbzsth-b2ejae-Hd1e2800" type="question-title">Utrum intellectus noster cognoscat futura</head>
+          <p xml:id="dbzsth-b2ejae-d1e2803">
+            <pb ed="#D" n="408"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="2"/>Ptrum intellectus noster cognoscat futura?
+          </p>
+          <div xml:id="dbzsth-b2ejae-Dd1e2814">
+            <head xml:id="dbzsth-b2ejae-Hd1e2816">Summa textus</head>
+            <p xml:id="dbzsth-b2ejae-d1e2818">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2823">
+              <lb ed="#D" n="4"/>Prima conclusio. Si futura sumantur secundum quod
+              <lb ed="#D" n="5"/>cadunt sub aliquo tempore, intellectus non cognoscit
+              <lb ed="#D" n="6"/>illa directe, sed perreflexionem. Hanc probat, quia
+              <lb ed="#D" n="7"/>sub hac ratione cognoscit illa, vt singularia &amp;
+              contingen<lb ed="#D" n="8" break="no"/>tia, sed singularia cognoscit per reflexionem. ergo.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2836">
+              <lb ed="#D" n="9"/>Secunda conclusio. Nationes futurorum directe percipiuntur
+              <lb ed="#D" n="10"/>ab intellectu nostro. Ratio. Quoniam rationes futurorum
+              <lb ed="#D" n="11"/>sunt vniuersales, ergo de illis potest esse scientia, ergo possunt
+              <lb ed="#D" n="12"/>ab intellectu directe cognosci. In his duabus conclusionibus
+              <lb ed="#D" n="13"/>Di. Thom dicit philosophandum esse eodem mode, quo arti.
+              <lb ed="#D" n="14"/>cu. 3. philosophati sumus de cognitione contingentium, quod
+              <lb ed="#D" n="15"/>ipsa contingentia cognoscit intellectus non directe, sed per
+              <lb ed="#D" n="16"/>reflexionem, rationes verb conringencium cognoscit
+              di<lb ed="#D" n="17" break="no"/>recte.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2858">
+              <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Futura in seipsis sumpta, solus Deus
+              <lb ed="#D" n="19"/>potest cognoscere. Ratio. Quia soli Deo, qui intueturomnia
+              <lb ed="#D" n="20"/>in sua aeternitate, sunt praesentia.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2869">
+              <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio. Intellectus noster potest cognoscere
+              alr<lb ed="#D" n="22" break="no"/>qua futura in suis causis
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2877">
+              <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Quinta conclusio. Si illa futura proueniant ex suis
+              cau<lb ed="#D" n="24" break="no"/>Ss ex neresssitate naturae: poffunt cognosci ab intellectu
+              no<lb ed="#D" n="25" break="no"/>Stro per certitudinem scientiae, sicut astrologus scit eclypsim
+              <lb ed="#D" n="26"/>futuram.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2889">
+              <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Sexta conclusi. Si vero illi effectus non proueniant ex
+              <lb ed="#D" n="28"/>suis causis ex necessitate, sed proueniant fleqaenter,
+              intelle<lb ed="#D" n="29" break="no"/>ctus noster potest illos cognoscere per coniecturas magis vel
+              <lb ed="#D" n="30"/>minus certas, secundum diuersam inclinationem causarum
+              <lb ed="#D" n="31"/>ad illos effectus.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2903">
+              <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Septima conclusio ad secundum. Anima nostra a
+              sen<lb ed="#D" n="33" break="no"/>sibus alienata potest cognoscere aliqua futura ex impressione
+              <lb ed="#D" n="34"/>causarum superiorum.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2913">
+              <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Octaua conclusio ad tertium. Ex motibus aut voribus
+              <lb ed="#D" n="36"/>quorundam animalium cognosci possunt aliqua futura,
+              ver<lb ed="#D" n="37" break="no"/>bi gratia, plauia, vel serenitas futura.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2ejae-Dd1e2924">
+            <head xml:id="dbzsth-b2ejae-Hd1e2926">Commentarium</head>
+            <p xml:id="dbzsth-b2ejae-d1e2928">
+              <lb ed="#D" n="38"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2ejae-d1e2933">
+              <lb ed="#D" n="39"/>De cognitione futurorum tam in se ipsis, quam
+              <lb ed="#D" n="40"/>in suis causis videnda sunt quae supra diximus
+              <lb ed="#D" n="41"/>quaestio. 14. artic. 15 &amp; quaest. 57. artic. 3. in
+              qui<lb ed="#D" n="42" break="no"/>bus locis explicatum est, quomodo conueniat Deo
+              <lb ed="#D" n="43"/>cogfoscere futurae &amp; quomodo angeli &amp; daemones
+              <lb ed="#D" n="44"/>possunt cognoscere &amp; praenuntiare futura.
+              Caete<lb ed="#D" n="45" break="no"/>rum circa quartam conclusionem, &amp; sequentes
+              <lb ed="#D" n="46"/>dubitari poterat de Astrologia iudiciaria ad quae se
+              <lb ed="#D" n="47"/>possit extendere? Quoniam astrologi iudiciarij ex
+              <lb ed="#D" n="48"/>cognitione corporum caelestium, &amp; motuum
+              ipso<lb ed="#D" n="49" break="no"/>rum, audent praedicere effectus futuros non solum
+              <lb ed="#D" n="50"/>necessarios, sed etiam contingentes &amp; liberos. Sed
+              <lb ed="#D" n="51"/>hoc opportunius examinabitur infra in quaestio. 115.
+              <lb ed="#D" n="52"/>articu. quarto, vbi D. Thom, quaerit; Vtrum
+              cor<lb ed="#D" n="53" break="no"/>pora caelestia imponant necessitatem actibus
+              hu<lb ed="#D" n="54" break="no"/>manis? vide illic quaestionem singularem.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 20</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 20</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="257"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2h6w7"><!-- p1q20 -->
+        <head xml:id="dbzsth-a2h6w7-Hd1e101">Quaestio 20</head>
+        <head xml:id="dbzsth-a2h6w7-Hd1e103" type="question-title">De amore Dei</head>
+        <p xml:id="dbzsth-a2h6w7-d1e106">
+          <lb ed="#D" n="95"/>QVAESTIO XX.
+          <lb ed="#D" n="96"/>De amore
+          Dei
+        </p>
+        <div xml:id="dbzsth-a2h6w7-Dd1e113">
+          <head xml:id="dbzsth-a2h6w7-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a2h6w7-Hd1e117" type="question-title">Utrum amor sit in Deo</head>
+          <p xml:id="dbzsth-a2h6w7-d1e120">
+            <lb ed="#D" n="97"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="98"/>Vtrum amir fit in Deo?
+          </p>
+          <div xml:id="dbzsth-a2h6w7-Dd1e127">
+            <head xml:id="dbzsth-a2h6w7-Hd1e129">Summa textus</head>
+            <p xml:id="dbzsth-a2h6w7-d1e131">
+              <lb ed="#D" n="99"/>SVMMA TEXTVS
+            </p>
+            <p xml:id="dbzsth-a2h6w7-d1e136">
+              <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua, &amp; certa secundum
+              <lb ed="#D" n="101"/>fidem, ot patet ex plurimis restimonijs
+              scri<lb ed="#D" n="102" break="no"/>pturae. Sed ratio est euidens, Quia in Deo est
+              <lb ed="#D" n="103"/>valuntas, ergo &amp; amor Hanc consequentiam
+              <lb ed="#D" n="104"/>probat D. Tho. in art. eleganti discursu. Vide literam
+              arti<lb ed="#D" n="105" break="no"/>culi.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2h6w7-Dd1e154">
+            <head xml:id="dbzsth-a2h6w7-Hd1e156">Commentarium</head>
+            <p xml:id="dbzsth-a2h6w7-d1e158">
+              <lb ed="#D" n="106"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2h6w7-d1e163">
+              <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="initial"/> Notandum est in hoc articulo, quod nomen
+              <lb ed="#D" n="108"/>amor siue amare proprie dicitur de Deo.
+              <lb ed="#D" n="109"/>Nam quamuis a principio huiusmodi voces sint
+              <lb ed="#D" n="110"/>imposite ad significandam passionem appetitus
+              sen<lb ed="#D" n="111" break="no"/>sitiui, tamen iam vsu sapientum translatae sunt istae
+              <lb ed="#D" n="112"/>voces ad significandum actum voluntatis primum.
+              <lb ed="#D" n="113"/>&amp; immediatum, quo adaptatur suo obiecto, &amp; sic
+              <lb ed="#D" n="114"/>proprie inuenitur in angelis, &amp; in Deo. Vide D.
+              <lb ed="#D" n="115"/>Dion. 4. c. de diui. nom. &amp; D. Th. 1. 2. q. 25. 26.
+              <lb ed="#D" n="116"/>27. &amp; Platonem in Dialogo, cuius titulus est
+              Sym<lb ed="#D" n="117" break="no"/>posium, seu conuiuium.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2h6w7-Dd1e192">
+          <head xml:id="dbzsth-a2h6w7-Hd1e194">Articulus 2</head>
+          <head xml:id="dbzsth-a2h6w7-Hd1e196" type="question-title">Utrum Deus omnia amet</head>
+          <p xml:id="dbzsth-a2h6w7-d1e199">
+            <pb ed="#D" n="258"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS SECVNDVS
+            <lb ed="#D" n="2"/>Vtrum Deus omnia amet?
+          </p>
+          <div xml:id="dbzsth-a2h6w7-Dd1e210">
+            <head xml:id="dbzsth-a2h6w7-Hd1e212">Summa textus</head>
+            <p xml:id="dbzsth-a2h6w7-d1e214">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2h6w7-d1e219">
+              <lb ed="#D" n="4"/>Prima ronclusio est affirmatiua, &amp; certa ex sacris
+              li<lb ed="#D" n="5" break="no"/>teris. Sapien. 11. Diligis omnia quae sunt &amp; nihil
+              <lb ed="#D" n="6"/>odisti eorum, quae fecisti. Et ratio est. Quia voluntas
+              <lb ed="#D" n="7"/>Dei est causa omnium existentium, ergo omnibus
+              communi<lb ed="#D" n="8" break="no"/>cat aliquod bonum, &amp; hoc est amare.
+            </p>
+            <p xml:id="dbzsth-a2h6w7-d1e232">
+              <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Nihil prohibet vnum &amp; idem
+              se<lb ed="#D" n="10" break="no"/>cundum aliquid amari, &amp; secundum aliquid odio haberi,
+              <lb ed="#D" n="11"/>&amp; sic Deus amat peccatorem secundum naturam, &amp; odio
+              <lb ed="#D" n="12"/>habet peccatum eius, vt dicitur Sapien. 14. odio sunt Deo
+              <lb ed="#D" n="13"/>mpius, &amp; impietas eius.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2h6w7-Dd1e249">
+          <head xml:id="dbzsth-a2h6w7-Hd1e251">Articulus 3</head>
+          <head xml:id="dbzsth-a2h6w7-Hd1e253" type="question-title">Utrum Deus aequaliter diligat omnia</head>
+          <p xml:id="dbzsth-a2h6w7-d1e256">
+            <lb ed="#D" n="14"/>ARTICVLVS TERTIVS
+            <lb ed="#D" n="15"/>Vtrum Deus aequaliter diligat omnia?
+          </p>
+          <div xml:id="dbzsth-a2h6w7-Dd1e263">
+            <head xml:id="dbzsth-a2h6w7-Hd1e265">Summa textus</head>
+            <p xml:id="dbzsth-a2h6w7-d1e267">
+              <lb ed="#D" n="16"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2h6w7-d1e272">
+              <lb ed="#D" n="17"/>Prima conclusio. Ex parte actus diuinae volantatis
+              <lb ed="#D" n="18"/>non magis, idest, intensiue quaedam amat quam alia.
+              <lb ed="#D" n="19"/>Ratio est. Quia vno simplicissimo actu diligit omnia.
+            </p>
+            <p xml:id="dbzsth-a2h6w7-d1e281">
+              <lb ed="#D" n="20"/>Secunda conclusio. Ex parte boni, quod aliquis vult
+              <lb ed="#D" n="21"/>amato, Deus quaedam magis amat, quam alia, inquantum
+              <lb ed="#D" n="22"/>vult vni maius bonum, quam alteri.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2h6w7-Dd1e291">
+            <head xml:id="dbzsth-a2h6w7-Hd1e293">Commentarium</head>
+            <p xml:id="dbzsth-a2h6w7-d1e295">
+              <lb ed="#D" n="23"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2h6w7-d1e300">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="initial"/> Vtraque conclusio certissima est secundum
+              fi<lb ed="#D" n="25" break="no"/>dem. Sicut certum est, quod Deus sit purus
+              <lb ed="#D" n="26"/>actus, &amp; quod creaturae non sunt aequaliter bonae
+              <lb ed="#D" n="27"/>maxime in esse gratiae, secundum quod non omnes
+              <lb ed="#D" n="28"/>sunt ae qualiter iusti, vt aiebat pessimus Lutherus,
+              <lb ed="#D" n="29"/>neque ad aequalem gloriam sunt praedestinati.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2h6w7-Dd1e319">
+          <head xml:id="dbzsth-a2h6w7-Hd1e321">Articulus 4</head>
+          <head xml:id="dbzsth-a2h6w7-Hd1e323" type="question-title">Utrum semper Deus magis diligat meliora</head>
+          <p xml:id="dbzsth-a2h6w7-d1e326">
+            <lb ed="#D" n="30"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="31"/>Vtrum semper Deus magis diligat meliora?
+          </p>
+          <div xml:id="dbzsth-a2h6w7-Dd1e333">
+            <head xml:id="dbzsth-a2h6w7-Hd1e335">Summa textus</head>
+            <p xml:id="dbzsth-a2h6w7-d1e337">
+              <lb ed="#D" n="32"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2h6w7-d1e342">
+              <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmans. Ratio est. Quia Deum
+              dilige<lb ed="#D" n="34" break="no"/>re magis aliquid nihil aliud est, quam ei maius
+              bo<lb ed="#D" n="35" break="no"/>num velle, cum ergo voluntas Dei sit causa bonitatis in
+              re<lb ed="#D" n="36" break="no"/>bus, sequitur, quod meliora magis diligit, quatenus sua
+              di<lb ed="#D" n="37" break="no"/>lectione facit ea meliora.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2h6w7-Dd1e357">
+            <head xml:id="dbzsth-a2h6w7-Hd1e359">Commentarium</head>
+            <p xml:id="dbzsth-a2h6w7-d1e361">
+              <lb ed="#D" n="38"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2h6w7-d1e366">
+              <lb ed="#D" n="39"/>Circa solutionem ad primum aduertendum est,
+              <lb ed="#D" n="40"/>quod quamuis Christum dominum dilexerit
+              <lb ed="#D" n="41"/>Deus plus quam totum vniuersum, &amp; vitam etiam
+              <lb ed="#D" n="42"/>Christi magis amaret, quam totum vniuer sum
+              pro<lb ed="#D" n="43" break="no"/>pter vnionem humanitatis ad verbum: nihilominus
+              <lb ed="#D" n="44"/>dedit illi mortem pro salute humani generis. Quia
+              <lb ed="#D" n="45"/>ex hoc ipso maiorem gloriam, &amp; honorem sibi
+              ac<lb ed="#D" n="46" break="no"/>quisiuit Christus, non quidem apud Deum, apud
+              <lb ed="#D" n="47"/>quem semper fuit aequaliter beatus, &amp; aequali
+              ho<lb ed="#D" n="48" break="no"/>nore habitus, sed apud creaturas intellectuales,
+              <lb ed="#D" n="49"/>quatenus meruit, vt cognosceretur eius nomen,
+              <lb ed="#D" n="50"/>quod est super omne nomen, vt in nomine Iesu
+              <lb ed="#D" n="51"/>omne genu flectatur. Ex quo sequitur, quod
+              prae<cb ed="#D" n="b"/><lb ed="#D" n="52" break="no"/>destinatio Christi non solum respicit medium, per
+              <lb ed="#D" n="53"/>quod eleuandus erat homo ad hoc, quod esset filius
+              <lb ed="#D" n="54"/>Dei, &amp; ad fruitionem Dei excellentissimam, sed
+              <lb ed="#D" n="55"/>etiam praedestinatio ipsius fuit praeparatio
+              medio<lb ed="#D" n="56" break="no"/>rum omnium, per quae futurus erat victor
+              glorio<lb ed="#D" n="57" break="no"/>sus, &amp; redemptor humani generis per sacrificium
+              <lb ed="#D" n="58"/>corporis sui Deo acceptissimum. Ex quo rursus
+              se<lb ed="#D" n="59" break="no"/>quitur, quod si Adam non peccasset, non esset talis
+              <lb ed="#D" n="60"/>praedestinatio Christi, quin potius permissio illius
+              <lb ed="#D" n="61"/>peccati fuit effectus praedestinationis Christi. Et ita
+              <lb ed="#D" n="62"/>intelligitur illud D. Greg. in benedictione
+              caerei<lb ed="#D" n="63" break="no"/>pascalis. O vere necessarium Adae peccatum, quod
+              <lb ed="#D" n="64"/>Christi morte delendum erat, hoc est, necessaria
+              <lb ed="#D" n="65"/>fuit, &amp; bona permissio peccati, vt Christus
+              Domi<lb ed="#D" n="66" break="no"/>nus esset redemptor. Ad quod officium
+              praedesti<lb ed="#D" n="67" break="no"/>natus erat per certa media ab aeterno destinata,
+              <lb ed="#D" n="68"/>quorum vnum fuit permissio peccati Adae.
+            </p>
+            <p xml:id="dbzsth-a2h6w7-d1e435">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Notanda est solutio ad tertium vbi Diuus
+              <lb ed="#D" n="70"/>Thomas modestissime soluit dubitationem, an
+              <lb ed="#D" n="71"/>Petrus fuerit sanctior Ioanne Euangelista, &amp;
+              tan<lb ed="#D" n="72" break="no"/>dem concludit praesumptuosum videri hoc velle
+              <lb ed="#D" n="73"/>dijudicare. Quia vt dicitur Prouerb. 16. Spirituum
+              <lb ed="#D" n="74"/>ponderator est Dominus.
+            </p>
+            <p xml:id="dbzsth-a2h6w7-d1e452">
+              <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est circa solutionem ad quartum
+              <lb ed="#D" n="76"/>egregiam esse doctrinam D. Tho. an Deus plus
+              di<lb ed="#D" n="77" break="no"/>ligat innocentes, quam poenitentes. Et respondet,
+              <lb ed="#D" n="78"/>quod siue sint innocentes, siue poenitentes illi sunt
+              <lb ed="#D" n="79"/>meliores, &amp; mogis dilecti, qui plus habent de
+              <lb ed="#D" n="80"/>gratia, &amp; charitate. Sed caeteris paribus innocentia
+              <lb ed="#D" n="81"/>dignior est, &amp; magis dilecta, quam poenitentia. De
+              <lb ed="#D" n="82"/>qua re vide latius D. Tho. in tertium distindtione
+              <lb ed="#D" n="83"/>vigesima tertia, quaestione prima, articulo. 5.
+            </p>
+            <div xml:id="dbzsth-a2h6w7-Dd1e476">
+              <head xml:id="dbzsth-a2h6w7-Hd1e478">Dubium 1</head>
+              <head xml:id="dbzsth-a2h6w7-Hd1e480" type="question-title">An Deus plus diligat praescitum iustum quam peccatorem praedestinatum</head>
+              <p xml:id="dbzsth-a2h6w7-d1e483">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad quintum dubitatur, an
+                <lb ed="#D" n="85"/>Deus plus diligat, praescitum iustum, quam
+                pecca<lb ed="#D" n="86" break="no"/>torem praedestinatum.
+              </p>
+              <p xml:id="dbzsth-a2h6w7-d1e493">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo, &amp; probatur, quod Deus plus
+                <lb ed="#D" n="88"/>diligat peccatorem praedestinatum, quam iustum
+                <lb ed="#D" n="89"/>praescitum, Deus magis diligit omnem
+                praedestina<lb ed="#D" n="90" break="no"/>tum, quam non praedestinatum, seu praescitum, sed
+                <lb ed="#D" n="91"/>iste peccator est praedestinatus, ergo Deus magis
+                di<lb ed="#D" n="92" break="no"/>ligit istum peccatorem praedestinatum, quam
+                iu<lb ed="#D" n="93" break="no"/>stum praescitum.
+              </p>
+              <p xml:id="dbzsth-a2h6w7-d1e512">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Deus vult maius bonum
+                <lb ed="#D" n="95"/>huic peccatori praedestinato, quam iusto praescito,
+                <lb ed="#D" n="96"/>ergo magis illum diligit. Consequentia patet ex
+                ar<lb ed="#D" n="97" break="no"/>ticulo tertio, antecedens probatur. Quia vult illi
+                <lb ed="#D" n="98"/>beatitudinem, quae est maximum bonum.
+              </p>
+              <p xml:id="dbzsth-a2h6w7-d1e527">
+                <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro altera parte arguitur primo ex illo
+                <lb ed="#D" n="100"/>Prouerb. 8. Ego diligentes me diligo: sed hic
+                pecca<lb ed="#D" n="101" break="no"/>tor non amat Deum ergo non diligitur a Deo.
+              </p>
+              <p xml:id="dbzsth-a2h6w7-d1e537">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Peccatori de facto non
+                com<lb ed="#D" n="103" break="no"/>municatur aliquod bonum gratiae, sed solum
+                do<lb ed="#D" n="104" break="no"/>num naturae (ponamus enim, quod sit peccator
+                in<lb ed="#D" n="105" break="no"/>fidelis) at vero in homine iusto de facto, &amp; est
+                bo<lb ed="#D" n="106" break="no"/>num naturae &amp; bonum gratiae, ergo maius bonum
+                <lb ed="#D" n="107"/>communicatur illi a Deo, ac per consequens
+                ma<lb ed="#D" n="108" break="no"/>gis diligitur a Deo.
+              </p>
+              <p xml:id="dbzsth-a2h6w7-d1e556">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio Iustus simpliciter loquendo
+                ma<lb ed="#D" n="110" break="no"/>gis diligit Deum, quam peccator quantumlibet
+                <lb ed="#D" n="111"/>praedestinatus sit ergo Deus magis diligit hominem
+                <lb ed="#D" n="112"/>iustum, quam omnem peccatorem. Et confirmatur.
+                <lb ed="#D" n="113"/>Quia iustus per gratiam quam habet est filius Dei
+                <lb ed="#D" n="114"/>adoptiuus, &amp; consors diuinae naturae, peccator
+                au<lb ed="#D" n="115" break="no"/>tem est filius diaboli per imitationem simpliciter
+                <lb ed="#D" n="116"/>loquendo, ergo Deus magis diligit iustum non
+                ob<lb ed="#D" n="117" break="no"/>stante quod sit praescitus, quam peccatorem non
+                <lb ed="#D" n="118"/>obstante quod sit praedestinatus.
+              </p>
+              <p xml:id="dbzsth-a2h6w7-d1e581">
+                <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Pro solutione huius difficultatis notandum est
+                <lb ed="#D" n="120"/>ex D. August. tract. no. super Ioan. circa illud, &amp;
+                <lb ed="#D" n="121"/>dilexisti enos sicut &amp; me dilexisti. Vbi ait, quod
+                in<pb ed="#D" n="259"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>comprehensibilis est dilectio, qua diligit Deus,
+                ne<lb ed="#D" n="2" break="no"/>que mutabilis. Non enim ex quo ei reconciliati su.
+                <lb ed="#D" n="3"/>mus per sanguinem filij eius nos coepit diligere, sed
+                <lb ed="#D" n="4"/>ante mundi constitutionem dilexit, vt cum eius
+                v<lb ed="#D" n="5" break="no"/>nigenito etiam nos filij eius essemus.
+              </p>
+              <p xml:id="dbzsth-a2h6w7-d1e604">
+                <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est secundo, quod quamuis ista
+                di<lb ed="#D" n="7" break="no"/>lectio Dei sit aeterna, &amp; immutabilis, tamen
+                bo<lb ed="#D" n="8" break="no"/>num, quod per illam communicatur creaturae, in
+                <lb ed="#D" n="9"/>tempore communicatur, &amp; mutabile est secundum
+                <lb ed="#D" n="10"/>esse, &amp; non esse magis, &amp; minus. Ex quo sequitur,
+                <lb ed="#D" n="11"/>quod cum maior, aut minor dilectio Dei respiciat
+                <lb ed="#D" n="12"/>maius aut minus bonum, quod creaturae
+                commu<lb ed="#D" n="13" break="no"/>nicatur, necesse est, quod respiciat etiam tempus,
+                <lb ed="#D" n="14"/>quando illud bonum communicandum est:
+                siqui<lb ed="#D" n="15" break="no"/>dem non est ab aeterno neque semper
+                immutabili<lb ed="#D" n="16" break="no"/>ter communicatur, &amp; hoc est quod docet D. Tho.
+                <lb ed="#D" n="17"/>expresse in hoc articulo in solutione ad 5.
+              </p>
+              <p xml:id="dbzsth-a2h6w7-d1e634">
+                <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> His positis est prima conclusio. Absolute, &amp;
+                <lb ed="#D" n="19"/>simpliciter loquendo haec vera est, Deus magis
+                di<lb ed="#D" n="20" break="no"/>ligit quemlibet praedestinatum, quam quemlibet
+                <lb ed="#D" n="21"/>non praedestinatum. Ratio est. Quia in hac
+                propo<lb ed="#D" n="22" break="no"/>sitione significatur, quod Deus sua dilectione
+                re<lb ed="#D" n="23" break="no"/>spicit bonum, quod in tempore communicatur
+                <lb ed="#D" n="24"/>praedestinato, scilicet perseuerantiam in gratia vsque
+                <lb ed="#D" n="25"/>in finem, &amp; hoc bonum respectu boni quod alijs
+                <lb ed="#D" n="26"/>non praedestinatis communicatur semper est maius.
+                <lb ed="#D" n="27"/>Vnde absolute loquendo magis diligit
+                praedestina<lb ed="#D" n="28" break="no"/>tum, quam non praedestinatum.
+              </p>
+              <p xml:id="dbzsth-a2h6w7-d1e662">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Absolute etiam &amp;
+                simpli<lb ed="#D" n="30" break="no"/>citer haec est vera, Deus magis diligit quemlibet
+                iu<lb ed="#D" n="31" break="no"/>stum, quam quemlibet peccatorem. Et probatur.
+                <lb ed="#D" n="32"/>Nam absolute loquendo significatur in illa
+                propo<lb ed="#D" n="33" break="no"/>sitione quod Deus sua dilectione respicit iustum
+                <lb ed="#D" n="34"/>pro illo tempore quo iustus est, &amp; peccatorem pro
+                <lb ed="#D" n="35"/>illo tempore quo peccator est, &amp; pro tunc potius
+                <lb ed="#D" n="36"/>odio habet peccatorem, quam diligat. Vnde
+                abu<lb ed="#D" n="37" break="no"/>sina locutio est dicere, Deus magis diligit iustum
+                <lb ed="#D" n="38"/>quam peccatorem, sicut dicimus, Deus est melior
+                <lb ed="#D" n="39"/>diabolo. Et hanc conclusionem probant argumenta
+                <lb ed="#D" n="40"/>facta pro altera parte: &amp; oppositum huius
+                conclu<lb ed="#D" n="41" break="no"/>sionis videtur sapere errorem condemnatum in
+                <lb ed="#D" n="42"/>concilio Constantiensi sessione decimaquinta, quod
+                <lb ed="#D" n="43"/>praedestinatus nunquam est membrum diaboli.
+                <lb ed="#D" n="44"/>Cum igitur vere sit inimicus, &amp; inuisus Deo, dum
+                <lb ed="#D" n="45"/>est in peccato mortali, sequitur, quod pro tunc
+                <lb ed="#D" n="46"/>non magis diligitur, quam iustus, qui alias est
+                prae<lb ed="#D" n="47" break="no"/>seitus.
+              </p>
+              <p xml:id="dbzsth-a2h6w7-d1e707">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Haec propositio Deus magis
+                <lb ed="#D" n="49"/>diligit peccatorem praedestinatum, quam iustum
+                <lb ed="#D" n="50"/>praescitum, non est absque distinctione
+                conceden<lb ed="#D" n="51" break="no"/>da. Nam si in illa significetur, quod amor Dei
+                re<lb ed="#D" n="52" break="no"/>feratur ad tempus, quo aliquis est iustus, etiamsi
+                <lb ed="#D" n="53"/>alias sit praescitus, &amp; ad tempus, quo alius est
+                pec<lb ed="#D" n="54" break="no"/>cator, etiam si alias sit praedestinatus, falsa est, &amp;
+                <lb ed="#D" n="55"/>erronea illa propositio, quia pro tunc est
+                mem<lb ed="#D" n="56" break="no"/>brum Christi viuum ille qui iustus est, &amp; alter est
+                <lb ed="#D" n="57"/>membrum diaboli.
+              </p>
+              <p xml:id="dbzsth-a2h6w7-d1e732">
+                At vero si amor diuinus
+                refera<lb ed="#D" n="58" break="no"/>tur ad vltimum terminum vitae ipsius praedestinati,
+                <lb ed="#D" n="59"/>etiamsi modo sit peccator, vera propositio est.
+                <lb ed="#D" n="60"/>Quia diuina voluntas maius bonum facit pro illo
+                <lb ed="#D" n="61"/>tempore peccatori praestinato quam iusto
+                praesci<lb ed="#D" n="62" break="no"/>to.
+              </p>
+              <p xml:id="dbzsth-a2h6w7-d1e745">
+                At vero quia secundum formam illius
+                propo<lb ed="#D" n="63" break="no"/>sitionis videtur, quod illud verbum (magis diligat)
+                <lb ed="#D" n="64"/>feratur supra peccatorem, quasi quod pro tunc
+                di<lb ed="#D" n="65" break="no"/>ligatur magis, ideo videtur mihi potius neganda
+                <lb ed="#D" n="66"/>quam distinguenda. Neque reputo tutum esse
+                ta<lb ed="#D" n="67" break="no"/>lem propositionem coram populo proferre, quia
+                <lb ed="#D" n="68"/>statim scandalizantur putantes, quod
+                praedestina<lb ed="#D" n="69" break="no"/>tus quicquid fecerit nunquam cadit a gratia.
+                Prae<lb ed="#D" n="70" break="no"/>sertim si adhibeatur tale exemplum. Quod sicut
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>I mater plus diligit proprium filium vestimentis sor.
+                <lb ed="#D" n="72"/>didis indutum, quam filium ancillae eleganter, &amp;
+                <lb ed="#D" n="73"/>pulchre indutum atque vestitum: ita Deus semper
+                <lb ed="#D" n="74"/>plus diligit praedestinatos quantumlibet peccatis
+                <lb ed="#D" n="75"/>sordidos, &amp; immundos quam praescitos
+                quantum<lb ed="#D" n="76" break="no"/>libet iustos. Quod quidem exemplum multum
+                sa<lb ed="#D" n="77" break="no"/>pit haeresim condemnatam in Concilio
+                Constan<lb ed="#D" n="78" break="no"/>tiensi vbi supra.
+              </p>
+              <p xml:id="dbzsth-a2h6w7-d1e784">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta pro priore parte respondetur,
+                <lb ed="#D" n="80"/>quod non probant nisi primam conclusionem.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

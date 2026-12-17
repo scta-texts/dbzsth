@@ -1,0 +1,653 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 33</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 33</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="370"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2sjhd"><!-- p1q33 -->
+        <head xml:id="dbzsth-a2sjhd-Hd1e101">Quaestio 33</head>
+        <head xml:id="dbzsth-a2sjhd-Hd1e103" type="question-title">De personis in speciali</head>
+        <p xml:id="dbzsth-a2sjhd-d1e106">
+          <lb ed="#D" n="84"/>QVAESTIO XXXIII.
+          <lb ed="#D" n="85"/>De personis in speciali.
+        </p>
+        <div xml:id="dbzsth-a2sjhd-Dd1e113">
+          <head xml:id="dbzsth-a2sjhd-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a2sjhd-Hd1e117" type="question-title">Utrum competat Patri esse principium</head>
+          <p xml:id="dbzsth-a2sjhd-d1e120">
+            <lb ed="#D" n="86"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="87"/>Vtrum competat Patri esse principium?
+          </p>
+          <div xml:id="dbzsth-a2sjhd-Dd1e127">
+            <head xml:id="dbzsth-a2sjhd-Hd1e129">Summa textus</head>
+            <p xml:id="dbzsth-a2sjhd-d1e131">
+              <lb ed="#D" n="88"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e136">
+              <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio est affirmatiua. Et ratioest
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e142">
+              <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="centred"/> Quia a patre aliquis procedit.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e148">
+              <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Secunda condufio ad primum. Pater
+              <lb ed="#D" n="92"/>non debet dici causa Filij. Ratio quia
+              no<lb ed="#D" n="93" break="no"/>mine causae importatur diuersitas
+              substan<lb ed="#D" n="94" break="no"/>tiae, &amp;sdependentia alicuius ab aliquo,
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e161">
+              <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusso ad secundum. Non est in vusu doctorum
+              <lb ed="#D" n="96"/>nostrorum dicere filium esse principiatum a Patre vel
+              spiri<lb ed="#D" n="97" break="no"/>tum sanctum a Patre &amp; Filio principiatum esse Ratis est
+              <lb ed="#D" n="98"/>Quia hoc nomen videtur significare aliquid ad subiectionem
+              <lb ed="#D" n="99"/>vel minorationem pertinens.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e175">
+              <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio ad tertium. Per hoc quod Ruter dititar
+              <lb ed="#D" n="101"/>principium Filij &amp; Pater &amp; Filius dicuntur principiam
+              <lb ed="#D" n="102"/>Spiritus sancti, non denotatur aliqua prioritas, sed solum
+              <lb ed="#D" n="103"/>origo vnius ab alio.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2sjhd-Dd1e188">
+            <head xml:id="dbzsth-a2sjhd-Hd1e190">Commentarium</head>
+            <p xml:id="dbzsth-a2sjhd-d1e192">
+              <lb ed="#D" n="104"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e197">
+              <lb ed="#D" n="105"/>Nota in hoc articulo, certum esse secundum
+              <lb ed="#D" n="106"/>fidem, Patrem esse non solum principium
+              te<lb ed="#D" n="107" break="no"/>rum omnium ad extra (sic enim vnum principium
+              <lb ed="#D" n="108"/>est Pater &amp; Filius &amp; Spiritus sanctus) sed etiam esse
+              <lb ed="#D" n="109"/>principium ad intra, a quo procedunt aliae personae.
+              <lb ed="#D" n="110"/>Probatur ex-capit, vnico de summa Trinitate &amp;
+              <lb ed="#D" n="111"/>fide catholica in sexto, quod desumptum est ex
+              <lb ed="#D" n="112"/>concilio generali Lugdunensi, vbi definitur quod
+              <lb ed="#D" n="113"/>Pater &amp; Filius sunt vnum principium Spiritus
+              san<lb ed="#D" n="114" break="no"/>cti &amp; idem in Concilio Floren. de finitum est. Item
+              <lb ed="#D" n="115"/>in concilio Sirmiensi can. 23. damnatur qui dixerit
+              <lb ed="#D" n="116"/>Filium esse sine principio, &amp; definitur, quod Pater
+              <pb ed="#D" n="371"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>est caput Christi, idest, principium. Item de fide
+              <lb ed="#D" n="2"/>est Filium &amp; Spiritum sanctum procedere a Patre,
+              <lb ed="#D" n="3"/>sed principium est aliquid a quo aliquid procedit,
+              <lb ed="#D" n="4"/>ergo Pater est principium aliarum personarum. Et
+              <lb ed="#D" n="5"/>ita explicat D. August. lib. 6. de trin cap. 2. illud
+              <lb ed="#D" n="6"/>Ioan. 1. In principio erat verbum, idest, in Patre,
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e243">
+              <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Aduerte secundo quod modus ille loquendi
+              <lb ed="#D" n="8"/>desumptus ex Augustino lib. 4. de trin. cap. 20. scilicet,
+              <lb ed="#D" n="9"/>patrem esse principium totius deitatis, quamuis
+              <lb ed="#D" n="10"/>etiam fuerit receptus iste modus loquendi in
+              con<lb ed="#D" n="11" break="no"/>cilio 6. Toletano, tamen si in rigore accipiatur est
+              <lb ed="#D" n="12"/>improprius &amp; falsus. Nam ex illo sequeretur, quod
+              <lb ed="#D" n="13"/>deitas esset genita vel spirata, consequens est
+              haere<lb ed="#D" n="14" break="no"/>sis damnata in concilio;. Lateran. &amp; habetur in
+              <lb ed="#D" n="15"/>cap. Damnamus. extra de summa trin. vbi definitur,
+              <lb ed="#D" n="16"/>quod essentia diuina neque est generans, neque
+              <lb ed="#D" n="17"/>genita, neque procedens. Sequela probatur. Nam
+              <lb ed="#D" n="18"/>si Pater est principium deitatis, ergo vel est
+              princi<lb ed="#D" n="19" break="no"/>pium deitatis, per generationem vel per
+              spiratio<lb ed="#D" n="20" break="no"/>nem &amp; ex consequenti deitas vel est genita vel
+              spi<lb ed="#D" n="21" break="no"/>rata. Praeterea. Si pater est principium totius
+              dei<lb ed="#D" n="22" break="no"/>tatis sequitur quod sit principium omnium
+              perso<lb ed="#D" n="23" break="no"/>narum diuinarum, atque adeo sui ipsius quod est
+              <lb ed="#D" n="24"/>absurdum dictu, igitur ille modus loquendi pie
+              de<lb ed="#D" n="25" break="no"/>bet explicari &amp; potest accipi in hoc sensu, videlicet,
+              <lb ed="#D" n="26"/>quod pater est principium filij &amp; Spiritus sancti in
+              <lb ed="#D" n="27"/>quibus est tota deitas. Haec explicatio est Magistri
+              <lb ed="#D" n="28"/>in 1. dist. 29. a principio. Alius sensus esse potest
+              <lb ed="#D" n="29"/>videlicet, quod nulla persona diuina procedit in
+              <lb ed="#D" n="30"/>diuinis, cuius pater non sit principium.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e299">
+              <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur contra primam conclusionem. Si
+              pa<lb ed="#D" n="32" break="no"/>ter est principium filij, eo quod producit filium,
+              se<lb ed="#D" n="33" break="no"/>quitur, quod vel producit eius essentiam, vel
+              rela<lb ed="#D" n="34" break="no"/>tionem. Essentiam non producit, quia diuina
+              es<lb ed="#D" n="35" break="no"/>sentia, neque est genita, nec producta, vt diximus.
+              <lb ed="#D" n="36"/>Neque etiam producit relationem. Quia ad
+              rela<lb ed="#D" n="37" break="no"/>tionem autore Arist. 9. physic. non est per se
+              mo<lb ed="#D" n="38" break="no"/>tus, idest, relatio non producitur, nec desinit esse
+              <lb ed="#D" n="39"/>per se, ergo.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e323">
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Secundo relatio paternitatis non est forma
+              a<lb ed="#D" n="41" break="no"/>ctiua vt diximus supra, ergo pater non est
+              princi<lb ed="#D" n="42" break="no"/>pium productiuum filij.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e333">
+              <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Si pater producit filium, ergo vel
+              pro<lb ed="#D" n="44" break="no"/>ducit filium iam existentem, vel non existentem.
+              <lb ed="#D" n="45"/>Primum nequit intelligi Quia id, quod iam existit,
+              <lb ed="#D" n="46"/>non eget productione. Neque potest dici
+              secun<lb ed="#D" n="47" break="no"/>dum. Quia tunc sequeretur, quod filius esset
+              pro<lb ed="#D" n="48" break="no"/>ductus ex non existentibus, quae erat sententia
+              hae<lb ed="#D" n="49" break="no"/>retica Arianorum, ergo.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e352">
+              <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Si pater est principium filij, ergo vel
+              <lb ed="#D" n="51"/>desijt iam esse principium eius. Et hoc esse non
+              po<lb ed="#D" n="52" break="no"/>test, quia in aeternis nequit esse successio, &amp;
+              desi<lb ed="#D" n="53" break="no"/>tio. Vel semper est principium filij, &amp; hoc apparet
+              <lb ed="#D" n="54"/>falsum. Quia sequeretur, quod productio filij nunquam
+              <lb ed="#D" n="55"/>esset completa &amp; perfecta, quod est falsum, ergo.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e369">
+              <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur ad primum, quod licet
+              conce<lb ed="#D" n="57" break="no"/>dendum sit quod pater per generationem
+              commu<lb ed="#D" n="58" break="no"/>nicat filio essentiam, non tamen debet concedi,
+              <lb ed="#D" n="59"/>quod generat aut producit essentiam. Neque
+              de<lb ed="#D" n="60" break="no"/>bet concedi, quod producit relationem eius scilicet
+              fi<lb ed="#D" n="61" break="no"/>liationem. Sed dicendum est, quod producit
+              per<lb ed="#D" n="62" break="no"/>sonam filij, &amp; filium. Et licet filiatio sit formaliter
+              <lb ed="#D" n="63"/>filius, tamen quia non significatur per modum
+              per<lb ed="#D" n="64" break="no"/>sonae subsistentis, sed per modum personalis
+              pro<lb ed="#D" n="65" break="no"/>prietatis, non debet concedi, quod generetur, aut
+              <lb ed="#D" n="66"/>producatur, quia hoc est proprium personae
+              subsi<lb ed="#D" n="67" break="no"/>stentis. Vnde neganda est haec propositio sumpta
+              <lb ed="#D" n="68"/>formaliter, pater generat filiationem: in sensu
+              ta<lb ed="#D" n="69" break="no"/>men materiali sumpta, concedenda est. Et quidem
+              <lb ed="#D" n="70"/>relatione creata produci potest &amp; generari.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e405">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Notandum tamen est, quod haec propositio
+              pa<lb ed="#D" n="72" break="no"/>ter producit essentiam adeo falsa est, vt qui illam
+              <lb ed="#D" n="73"/>admitteret esset haereticus. Haec autem, pater pro
+              <lb ed="#D" n="74"/>ducit filiationem, quamuis meo iudicio sit falsa, &amp;
+              <lb ed="#D" n="75"/>secundum omnium sententiam est impropria,
+              ta<lb ed="#D" n="76" break="no"/>men absque aliquo errore posset quis asserere
+              il<lb ed="#D" n="77" break="no"/>lam esse veram. Itaque eodem modo debemus
+              lo<lb ed="#D" n="78" break="no"/>qui de hac propositione sicut supra locuti sumus
+              <lb ed="#D" n="79"/>de illa propositione, paternitas generat.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e430">
+              <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod pater non
+              ge<lb ed="#D" n="81" break="no"/>nerat per paternitatem tanquam per principium a
+              <lb ed="#D" n="82"/>ctiuum, sed generat per potentiam generatiuam,
+              <lb ed="#D" n="83"/>quae est ipsa d'uina essentia cum relatione ad filium,
+              <lb ed="#D" n="84"/>vt inf. q. 41. art. 5.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e445">
+              <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium, respondetur quod pater producit
+              <lb ed="#D" n="86"/>filium, neque prius non existentem, neque prius
+              <lb ed="#D" n="87"/>existentem, sed existentem simul cum ipsa
+              produ<lb ed="#D" n="88" break="no"/>ctione. Et quia productio est aeterna filius etiam est
+              <lb ed="#D" n="89"/>aeternus, &amp; nunquam fuit non existens. Et ideo
+              <lb ed="#D" n="90"/>pater non producit filium ex non existentibus, vt
+              <lb ed="#D" n="91"/>dicebat Arius. Praeterea etiam non producit illum
+              <lb ed="#D" n="92"/>ex non existentia, quia non producit ex nihilo,
+              <lb ed="#D" n="93"/>sed ex sua substantia.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e468">
+              <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur quod genera tio filij
+              <lb ed="#D" n="95"/>nunquam desinit, sicut nec incepit, neque desinet
+              <lb ed="#D" n="96"/>esse. Neque ex hoc sequitur illam esse imperfectam
+              <lb ed="#D" n="97"/>quoniam non idcirco non desinit, quia non est
+              <lb ed="#D" n="98"/>consummata &amp; perfecta omnibus modis, sed
+              po<lb ed="#D" n="99" break="no"/>tius propter maximam eius perfectionem,
+              videli<lb ed="#D" n="100" break="no"/>cet quia est tota simul aeterna &amp; inuariabilis.
+              <lb ed="#D" n="101"/>Circa solutionem ad primam &amp; secundam
+              con<lb ed="#D" n="102" break="no"/>clusionem vide D. Tho. opusculo primo contra
+              <lb ed="#D" n="103"/>errores Graecorum cap. 2. vbi affert testimonia
+              do<lb ed="#D" n="104" break="no"/>ctorum graecorum, qui docent, patrem esse causam
+              <lb ed="#D" n="105"/>filij &amp; Spiritus sancti. Praeter illos autores vide D.
+              <lb ed="#D" n="106"/>ioan. Damas. lib. 1. cap. 8. &amp; 10. &amp; Gregorium Nazi.
+              <lb ed="#D" n="107"/>lib. 3. suae Theologiae statim a principio. Rationes
+              <lb ed="#D" n="108"/>autem latinorum doctorum, qui negant patrem
+              <lb ed="#D" n="109"/>esse causam filij adducit ibi D. Thom. quarum
+              po<lb ed="#D" n="110" break="no"/>nssima insinuatur hic ad primum.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e508">
+              <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Sed notandum est quod si quando apud autores
+              <lb ed="#D" n="112"/>latinos reperimus assertum quod pater sit causa ad
+              <lb ed="#D" n="113"/>intra, vt habetur in D. August. lib. 7. de trin cap. 1.
+              <lb ed="#D" n="114"/>&amp; lib. 85. quaestionum quaestione. 16. vbi dicit quod
+              <lb ed="#D" n="115"/>pater est causa sapientiae suae. Et D. Hiero. ad Ephes.
+              <lb ed="#D" n="116"/>3. versans illud. Ex quo omnis paternitas &amp;c. dicit
+              <lb ed="#D" n="117"/>quod pater sui origo est, suaeque causa substantiae,
+              <lb ed="#D" n="118"/>in his inquam locis &amp; alijs similibus sancti non
+              di<lb ed="#D" n="119" break="no"/>cunt quod pater sit causa filij, aut Spiritus sancti
+              <lb ed="#D" n="120"/>sed quod est causa suarum perfectionum
+              essentia<lb ed="#D" n="121" break="no"/>lium, vnde accipiunt causam non in prima eius
+              ac<lb ed="#D" n="122" break="no"/>ceptione. Quoniam si ita acciperetur falso dicerent
+              <lb ed="#D" n="123"/>isti sancti quod pater sit causa sapientiae suae.
+              Acci<lb ed="#D" n="124" break="no"/>piunt ergo causam in amplissima quadam
+              acce<lb ed="#D" n="125" break="no"/>ptione, vt idem sit quod ratio. In quo sensu
+              dice<lb ed="#D" n="126" break="no"/>bamus supra, quod vna perfectio diuina est ratio
+              <lb ed="#D" n="127"/>alterius, verbi gratia immutabilitas in Deo, est
+              ra<lb ed="#D" n="128" break="no"/>tio aeternitatis. At D. Thomas in praesenti non
+              lo<lb ed="#D" n="129" break="no"/>quitur de causa in hac acceptione, sed secundum
+              <lb ed="#D" n="130"/>acceptionem strictam. Ista explicatio est domini
+              <lb ed="#D" n="131"/>Caietani. Sed quantum ego coniector Sancti
+              Pa<lb ed="#D" n="132" break="no"/>tres citati, non accipiunt causam etiam in hac
+              ac<lb ed="#D" n="133" break="no"/>ceptione. Quoniam etiam in ista acceptione non
+              <lb ed="#D" n="134"/>potest proprie dici quod pater sit causa, idest, ratio
+              <lb ed="#D" n="135"/>sui ipsius, &amp; suae substantiae quamuis inter ipsas
+              <lb ed="#D" n="136"/>perfectiones diuinas vna perfectio possit dici ratio
+              <lb ed="#D" n="137"/>alterius. Sancti ergo isti possunt explicari negatiue.
+              <lb ed="#D" n="138"/>Itaque pater dicitur origo sui &amp; causa suae
+              substan<lb ed="#D" n="139" break="no"/>tiae, ex co quod non est ab alio, &amp; ex eo quod non
+              <lb ed="#D" n="140"/>habet aliquam causam sui neque originem.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e577">
+              <pb ed="#D" n="372"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est praeterea, quod Arst. quinto
+              <lb ed="#D" n="2"/>metaph. statim a principio aperte distinguit
+              prin<lb ed="#D" n="3" break="no"/>cipium a causa, tanquam magis commune a minus
+              <lb ed="#D" n="4"/>communi. Quocirca cum in 4. met. tex. 3. ad
+              <lb ed="#D" n="5"/>quem locum alludit D. Thom. in primo
+              argumen<lb ed="#D" n="6" break="no"/>to dicit Aristoteles quod ens &amp; vnum conuertuntur,
+              si<lb ed="#D" n="7" break="no"/>cut principium &amp; causa, fortassis loquitur Arist.
+              <lb ed="#D" n="8"/>ex sententia illorum autorum graecorum, qui
+              opi<lb ed="#D" n="9" break="no"/>nabantur, causam conuerti cum principio, non
+              <lb ed="#D" n="10"/>ex propria sententia. Vel potest dici quod
+              exem<lb ed="#D" n="11" break="no"/>plorum non requiritur veritas.
+            </p>
+            <div xml:id="dbzsth-a2sjhd-Dd1e609">
+              <head xml:id="dbzsth-a2sjhd-Hd1e611">Dubium 1</head>
+              <head xml:id="dbzsth-a2sjhd-Hd1e613" type="question-title">Utrum, sicut conceditur Patrem esse auctorem Filii, ita possit concedi Filium esse auctorem Spiritus Sancti</head>
+              <p xml:id="dbzsth-a2sjhd-d1e616">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Circa eandem solutionem dubium est, vtrum
+                <lb ed="#D" n="13"/>sicut conceditur aD. Hil. li. 4. de trin a principio,
+                <lb ed="#D" n="14"/>patrem esse autorem filij, ita possit concedi
+                fi<lb ed="#D" n="15" break="no"/>lium esse autorem Spiritus sancti. Ad hoc D.
+                <lb ed="#D" n="16"/>Thom. in 1. dist. 29. q. 1. art. I. quem sequitur
+                Do<lb ed="#D" n="17" break="no"/>minus Caietanus, hic, existimat, quod autot addit
+                <lb ed="#D" n="18"/>supra rationem principij hoc, quod est non esse ab
+                <lb ed="#D" n="19"/>alio. Ex quo colligit, filium non esse autorem
+                Spi<lb ed="#D" n="20" break="no"/>ritus sancti. Quia filius est ab alio. s a patre.
+                Caete<lb ed="#D" n="21" break="no"/>rum alij graues autores filium appellant autorem
+                <lb ed="#D" n="22"/>Spiritus sancti, &amp; ratio eorum est opposita rationi
+                <lb ed="#D" n="23"/>D. Thom. Quoniam pater meus proprie dicitur
+                <lb ed="#D" n="24"/>meus autor, etiam si habuerit esse ab alio, ergo
+                au<lb ed="#D" n="25" break="no"/>tor non addit supra rationem principij hoc, quod
+                <lb ed="#D" n="26"/>est non esse ab alio. Praeterea D. Hila. lib. 2. de
+                tri<lb ed="#D" n="27" break="no"/>nitate dicit, quod a patre &amp; filio autoribus
+                confi<lb ed="#D" n="28" break="no"/>tendus est Spiritus sanctus. Certe ista sententia
+                vi<lb ed="#D" n="29" break="no"/>detur vero similior. Et quidem cum D. Tho. in
+                sum<lb ed="#D" n="30" break="no"/>ma nihil de hac re dixerit, nihil mirum si ab eius
+                <lb ed="#D" n="31"/>sententia discedamus, secuti D. Hila. vbi supra.
+              </p>
+              <p xml:id="dbzsth-a2sjhd-d1e663">
+                <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad secundum notandum est
+                <lb ed="#D" n="33"/>quod si ad rem ipsam attendamus sicut conceditur,
+                <lb ed="#D" n="34"/>patrem esse principium filij, ita debet concedi
+                <lb ed="#D" n="35"/>quod filius est principiatum a patre, quoniam
+                ne<lb ed="#D" n="36" break="no"/>quit intelligi principium sine principiato. At
+                quo<lb ed="#D" n="37" break="no"/>niam principiatum videtur denotare quandam
+                sub<lb ed="#D" n="38" break="no"/>iectionem &amp; minorationem respectu principij,
+                id<lb ed="#D" n="39" break="no"/>circo D. Th. sequutus grauissimos autores latinos,
+                <lb ed="#D" n="40"/>non vult admittere filium esse principiatum, sicut
+                <lb ed="#D" n="41"/>Magister in I. distin. 29. concedit filium esse ex
+                prin<lb ed="#D" n="42" break="no"/>cipio, negat tamen inde sequi, quod filius habeat
+                <lb ed="#D" n="43"/>principium. Quia habere inquit principium
+                vide<lb ed="#D" n="44" break="no"/>tur denotare quod aliquo modo inceperit. Et
+                ta<lb ed="#D" n="45" break="no"/>men secundum rem, negari non potest, quod filius
+                <lb ed="#D" n="46"/>habeat principium, nam esset negare illum habere
+                <lb ed="#D" n="47"/>patrem.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2sjhd-Dd1e704">
+          <head xml:id="dbzsth-a2sjhd-Hd1e706">Articulus 2</head>
+          <head xml:id="dbzsth-a2sjhd-Hd1e708" type="question-title">Utrum hoc nomen Pater sit nomen proprium divinae personae</head>
+          <p xml:id="dbzsth-a2sjhd-d1e711">
+            <lb ed="#D" n="48"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="49"/>Vtrum hoc nomen pater sit nomen proprium
+            <lb ed="#D" n="50"/>diuinae persona?
+          </p>
+          <div xml:id="dbzsth-a2sjhd-Dd1e720">
+            <head xml:id="dbzsth-a2sjhd-Hd1e722">Summa textus</head>
+            <p xml:id="dbzsth-a2sjhd-d1e724">
+              <lb ed="#D" n="51"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e729">
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua, Vide Dominum
+              Caie<lb ed="#D" n="53" break="no"/>tanum. Et nota quod haec nomen pater etiam vf
+              <lb ed="#D" n="54"/>tantum dicitur de patre diuine, ex modo suae
+              si<lb ed="#D" n="55" break="no"/>gnificationis commune est, quia quantum est ex ipsa
+              signi<lb ed="#D" n="56" break="no"/>ficatione, posset supponere pro pluribus patribus diuinis si
+              <lb ed="#D" n="57"/>essent: at ex parte rei significatae est nomen singulare sicut
+              <lb ed="#D" n="58"/>Petrus.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2sjhd-Dd1e751">
+          <head xml:id="dbzsth-a2sjhd-Hd1e753">Articulus 3</head>
+          <head xml:id="dbzsth-a2sjhd-Hd1e755" type="question-title">Utrum hoc nomen Pater per prius in divinis dicatur quatenus dicitur personaliter</head>
+          <p xml:id="dbzsth-a2sjhd-d1e758">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="59"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="60"/>Vtrum hoc nomen pater per prius in diuinis dicatur
+            <lb ed="#D" n="61"/>quatenus dicitur personaliter?
+          </p>
+          <div xml:id="dbzsth-a2sjhd-Dd1e769">
+            <head xml:id="dbzsth-a2sjhd-Hd1e771">Summa textus</head>
+            <p xml:id="dbzsth-a2sjhd-d1e773">
+              <lb ed="#D" n="62"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e778">
+              <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est affirmatiua. Ratio est quia
+              per<lb ed="#D" n="64" break="no"/>fecta ratio paternitatis &amp; filiationis reperitur in
+              di<lb ed="#D" n="65" break="no"/>uinis.
+              <lb ed="#D" n="66"/>Secunda conclusio, Deus dicitur pater essentialiter per
+              <lb ed="#D" n="67"/>respectum ad creaturas quatuor modis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2sjhd-Dd1e793">
+            <head xml:id="dbzsth-a2sjhd-Hd1e795">Commentarium</head>
+            <p xml:id="dbzsth-a2sjhd-d1e797">
+              <lb ed="#D" n="68"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e802">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="initial"/> Notandum est in hoc articulo, quod istud
+              no<lb ed="#D" n="70" break="no"/>men, pater, gemino conceptu dicitur de Deo,
+              <lb ed="#D" n="71"/>personaliter, &amp; essentialiter. Itaque aequiuoce istud
+              <lb ed="#D" n="72"/>nomen pater accipitur secundum quod dicitur de
+              <lb ed="#D" n="73"/>Deo personaliter &amp; essentialiter. Pater secundum
+              <lb ed="#D" n="74"/>quod dicitur de Deo personaliter dicitur proprie,
+              <lb ed="#D" n="75"/>secundum vero quod dicitur essentialiter dicitur de
+              <lb ed="#D" n="76"/>Deo per tropum &amp; metaphoram, ergo dicitur de
+              <lb ed="#D" n="77"/>Deo duplici conceptu. Sicut haec vox homo
+              quate<lb ed="#D" n="78" break="no"/>nus dicitur de homine viuo &amp; de homine picto
+              ae<lb ed="#D" n="79" break="no"/>quiuoce dicitur &amp; habet geminum conceptum
+              <lb ed="#D" n="80"/>propter eandem rationem.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e832">
+              <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad primum notandum est ex
+              <lb ed="#D" n="82"/>D. Tho. in 1. distin. 29. quaest. 1. art. 2. circa finem,
+              <lb ed="#D" n="83"/>quod nomina essentialia, quae dicuntur de Deo per
+              <lb ed="#D" n="84"/>habitudinem ad creaturas vt, verbi gratia,
+              princi<lb ed="#D" n="85" break="no"/>pium, pater, creator &amp;c. possunt dupliciter
+              consi<lb ed="#D" n="86" break="no"/>derari. Altero modo secundum illum respectum
+              <lb ed="#D" n="87"/>rationis, quem formaliter important. Et hoc modo
+              <lb ed="#D" n="88"/>per posterius dicuntur de Deo quam nomina
+              per<lb ed="#D" n="89" break="no"/>sonalia. Altero modo considerari possunt ratione
+              <lb ed="#D" n="90"/>fundamenti, in quo fundatur ille respectus, quae est
+              <lb ed="#D" n="91"/>virtus &amp; potentia diuina, &amp; secundum hanc
+              consi<lb ed="#D" n="92" break="no"/>derationem nomina essentialia prius dicuntur de
+              <lb ed="#D" n="93"/>Deo, quam nomina personalia. Et quidem haec
+              no<lb ed="#D" n="94" break="no"/>mina idcirco dicuntur essentialia, quatenus de
+              ma<lb ed="#D" n="95" break="no"/>teriali important istud fundamentum, quod est
+              es<lb ed="#D" n="96" break="no"/>sentiale ipsi Deo nam si formaliter considerentur
+              <lb ed="#D" n="97"/>haec nomina, cum importent respectum quendam
+              <lb ed="#D" n="98"/>rationis omnino extrinsecum ipsi Deo, neque
+              pos<lb ed="#D" n="99" break="no"/>sunt neque debent appellari nomina essentialia. D.
+              <lb ed="#D" n="100"/>autem Tho. loquitur in hac solutione ad primum
+              <lb ed="#D" n="101"/>de istis nominibus, vt important istos respectus.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e881">
+              <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est cum Domino Caietano,
+              <lb ed="#D" n="103"/>quod nomina, quae important respectum ad
+              creatu<lb ed="#D" n="104" break="no"/>ras, qui respectus non fundatur in aliqua actione
+              <lb ed="#D" n="105"/>Dei ad extra, verbi gratia, in creatione,
+              gubernatio<lb ed="#D" n="106" break="no"/>ne &amp;c. sed in actione pure immanente &amp; aeterna,
+              <lb ed="#D" n="107"/>verbi gratia, in intellectione creaturarum, prius
+              di<lb ed="#D" n="108" break="no"/>cuntur de Deo, quam personalia. Itaque hoc
+              com<lb ed="#D" n="109" break="no"/>plexum, intelligens creaturas, prius dicitur de Deo,
+              <lb ed="#D" n="110"/>quam hoc nomen personale, verbum. Quoniam
+              <lb ed="#D" n="111"/>vt quaestione sequenti articulo i. ad tertium docet
+              <lb ed="#D" n="112"/>D. Tho. Deus producit verbum ex notitia sui &amp;
+              crea<lb ed="#D" n="113" break="no"/>turarum. Et ita nostro modo intelligendi prius
+              con<lb ed="#D" n="114" break="no"/>uenit Deo intelligere creaturas, quam esse verbum.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e914">
+              <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Ista doctrina Domini Caietani est verissima si
+              <lb ed="#D" n="116"/>praecise intelligatur de illis nominibus, quae
+              impor<lb ed="#D" n="117" break="no"/>tant respectum ad creaturas, fundatum in
+              intelle<lb ed="#D" n="118" break="no"/>ctione, quae pertinet ad scientiam simplicis
+              intelli<lb ed="#D" n="119" break="no"/>gentiae, secus autem est, si sermo fiat de nominibus,
+              <lb ed="#D" n="120"/>quae important respectum fundatum in actione
+              vo<lb ed="#D" n="121" break="no"/>luntatis, quae est amor creaturarum, vel etiam in
+              <pb ed="#D" n="373"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>intellectione, quae spectat ad scientiam visionis.
+              <lb ed="#D" n="2"/>Ratio huius differentiae est talis. Quoniam
+              intel<lb ed="#D" n="3" break="no"/>lectio creaturarum pertinens ad scientiam
+              simpli<lb ed="#D" n="4" break="no"/>cis intelligentiae est essentialis Deo &amp; naturalis.
+              <lb ed="#D" n="5"/>Non enim Deus potest carere cognitione hac
+              <lb ed="#D" n="6"/>creaturarum. Caeterum amor creaturarum in Deo
+              <lb ed="#D" n="7"/>est omnino liber. Potuit enim Deus nullam
+              vn<lb ed="#D" n="8" break="no"/>quam creaturarum diligere. Et similiter cognitio
+              <lb ed="#D" n="9"/>scientiae visionis cum praesupponat amorem
+              crea<lb ed="#D" n="10" break="no"/>turarum, est etiam libera actio in Deo. Ex hoc ergo
+              <lb ed="#D" n="11"/>colligitur, quod illa nomina, quae important
+              res<lb ed="#D" n="12" break="no"/>pectum in actione libera Dei fundatum, non
+              pos<lb ed="#D" n="13" break="no"/>sunt dici per prius de Deo, quam nomina
+              persona<lb ed="#D" n="14" break="no"/>lia, quae important respectum realem, qui
+              reperi<lb ed="#D" n="15" break="no"/>tur in ipso Deo necessario.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2sjhd-Dd1e972">
+          <head xml:id="dbzsth-a2sjhd-Hd1e974">Articulus 4</head>
+          <head xml:id="dbzsth-a2sjhd-Hd1e976" type="question-title">Utrum esse ingenitum sit Patri proprium</head>
+          <p xml:id="dbzsth-a2sjhd-d1e979">
+            <lb ed="#D" n="16"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="17"/>Vtrum esse ingenitum sit patri proprium?
+          </p>
+          <div xml:id="dbzsth-a2sjhd-Dd1e986">
+            <head xml:id="dbzsth-a2sjhd-Hd1e988">Summa textus</head>
+            <p xml:id="dbzsth-a2sjhd-d1e990">
+              <lb ed="#D" n="18"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e995">
+              <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio prima est affirmatiua. Ratio est quia solus
+              <lb ed="#D" n="20"/>pater non est ab aliquo.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e1003">
+              <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusso ad secundum. Ad hoc quod
+              <lb ed="#D" n="22"/>esse ingenitum sit proprium patri oportet in nomine ingeniti
+              <lb ed="#D" n="23"/>intelligere quandam priuationem alicuius, quod potest
+              in<lb ed="#D" n="24" break="no"/>ueniri in persona quae sit principium alterius.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e1015">
+              <lb ed="#D" n="25"/>Tertia conclusio ibidem. Aliter potest esse proprium patri
+              <lb ed="#D" n="26"/>esse ingenitum, scilicet vt hoc nomine intelligatur negatio
+              <lb ed="#D" n="27"/>processiones ab alio.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2sjhd-Dd1e1025">
+            <head xml:id="dbzsth-a2sjhd-Hd1e1027">Commentarium</head>
+            <p xml:id="dbzsth-a2sjhd-d1e1029">
+              <lb ed="#D" n="28"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e1034">
+              <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="initial"/> De materia huius articuli disserit Magister &amp;
+              <lb ed="#D" n="30"/>doctores in 1. dist. 28 Notandum est, quod
+              tan<lb ed="#D" n="31" break="no"/>quam fidei dogma habendum est, quod esse
+              ingeni<lb ed="#D" n="32" break="no"/>tum est adeo proprium patri, vt alii personae diuine
+              <lb ed="#D" n="33"/>non conueniat. Itaque solus pater est ingenitus. Et
+              <lb ed="#D" n="34"/>quidem quod pater sit ingenitus, docent
+              commu<lb ed="#D" n="35" break="no"/>niter omnes sancti. D. Hilar. lib. 4 de tri. paulo post
+              <lb ed="#D" n="36"/>principium, D. Aug. lib. 5. de trin. cap. 6. &amp; 7. Item
+              <lb ed="#D" n="37"/>probatur ex concilio Ina Toletano vbi statim a
+              <lb ed="#D" n="38"/>principio, dicitur, patrem quidem non genitum,
+              <lb ed="#D" n="39"/>non creatum, sed ingenitum profitemur.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e1061">
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Praeterea probatur ex illo quod canit Ecclesia.
+              <lb ed="#D" n="41"/>Te Deum patrem ingenitum. Quod vero alia
+              per<lb ed="#D" n="42" break="no"/>sona diuina non dicatur ingenita probatur Et
+              pri<lb ed="#D" n="43" break="no"/>mo de Filio est res certa, quoniam est genitus a
+              <lb ed="#D" n="44"/>Patre. Probatur de Spiritu sancto, de quo est
+              dif<lb ed="#D" n="45" break="no"/>ficultas. Primo ex illo concilio Toletano, cuius
+              <lb ed="#D" n="46"/>verba sunt haec. Hic Spiritus sanctus neque
+              geni<lb ed="#D" n="47" break="no"/>tus, neque ingenitus creditur. Hoc ipsum expresse
+              <lb ed="#D" n="48"/>definit Damasus Papa in suo symbolo fidei, quod
+              <lb ed="#D" n="49"/>habetur inter opera Diui Hieronymi, tom. 4. &amp;
+              <lb ed="#D" n="50"/>D. Athanasius in Epist. ad Serapionem dicit, quod
+              <lb ed="#D" n="51"/>Spiritus sanctus non est ingenitus. Quia
+              imprin<lb ed="#D" n="52" break="no"/>cipiatum esse &amp; ingenitum soli Deo Patri
+              catho<lb ed="#D" n="53" break="no"/>lica Ecclesia congregata apud Nicaenam recte
+              <lb ed="#D" n="54"/>&amp; fideliter, attribuit, &amp; de solo Patre hoc esse
+              <lb ed="#D" n="55"/>credendum &amp; praedicandum toti mundo sub
+              ana<lb ed="#D" n="56" break="no"/>themate mandatur, Ecce vbi Diuus Athanasius
+              <lb ed="#D" n="57"/>hanc veritatem docet ex Nicano concilio ortum
+              <lb ed="#D" n="58"/>habuisse.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e1106">
+              <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tamen contra istam veritatem.
+              Pro<lb ed="#D" n="60" break="no"/>batur, quod Pater diuinus non proprie dicatur
+              in<lb ed="#D" n="61" break="no"/>genitus. Nam Diuus Ambrosius libro de
+              Domini<lb ed="#D" n="62" break="no"/>cae incarnationis Sacramento, capit. octauo &amp;
+              no<lb ed="#D" n="63" break="no"/>no, non vult concedere, quod Pater dicatur
+              inge<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>nitus. Vide sententiam eius apud magi. in 1. duit. 28.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e1125">
+              <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Praeterea arguitur. Si esse ingentum, seu esse
+              <lb ed="#D" n="66"/>innascibilem (quod est idem) est adeo proprium
+              <lb ed="#D" n="67"/>Patri, vt illi duntaxat conueniat, sequitur, quod sit
+              <lb ed="#D" n="68"/>proprietas constitutiua ipsius Patris, consequens
+              <lb ed="#D" n="69"/>est falsum, ergo.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e1139">
+              <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum respondetur, quod Diuus Ambros.
+              <lb ed="#D" n="71"/>ibi respondebat cuidam argumento Arianorum,
+              <lb ed="#D" n="72"/>qui contendebant probare Filium non esse
+              eius<lb ed="#D" n="73" break="no"/>dem substantiae cum Patre hoc argumento.
+              Geni<lb ed="#D" n="74" break="no"/>tum &amp; ingenitum non sunt eiusdem substantiae, sed
+              <lb ed="#D" n="75"/>Pater est ingenitus, Filius vero non est ingenitus,
+              <lb ed="#D" n="76"/>ergo. Respondet Diuus Ambrosius, negando
+              Pa<lb ed="#D" n="77" break="no"/>trem esse ingenitum, &amp; assignat rationem, quia
+              <lb ed="#D" n="78"/>inquit non reperitur expresse in sacra scriptura
+              as<lb ed="#D" n="79" break="no"/>sertum, quod Pater sit ingenitus. Hanc rationem
+              <lb ed="#D" n="80"/>non assignauit Diuus Ambrosius ex propria
+              sen<lb ed="#D" n="81" break="no"/>tentia, sed ad hominem ostendebat argumentum
+              <lb ed="#D" n="82"/>Ananorum nullius esse valoris iuxta eorum
+              sen<lb ed="#D" n="83" break="no"/>tentiam. Nam docebat Arius, quod id quod in
+              scri<lb ed="#D" n="84" break="no"/>ptura non reperiretur expresse, non erat
+              admit<lb ed="#D" n="85" break="no"/>tendum, cum de Deo fiebat sermo. Ex quo Diuus
+              <lb ed="#D" n="86"/>Ambros. colligit, quod iuxta eorum sententiam
+              <lb ed="#D" n="87"/>non debebat admitti, quod Pater sit ingenitus, atque
+              <lb ed="#D" n="88"/>adeo sumebant Ariani antecedens falsum, iuxta
+              <lb ed="#D" n="89"/>eorum sententiam. Respondetur secundo, quod
+              A<lb ed="#D" n="90" break="no"/>riani pro eodem reputabant ingenitum &amp;
+              increa<lb ed="#D" n="91" break="no"/>tum, &amp; similiter genitum &amp; creatum, &amp; in hoc
+              <lb ed="#D" n="92"/>sensu negauit D. Ambros. quod solus Pater sit
+              in<lb ed="#D" n="93" break="no"/>genitus, id est, increatus.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e1195">
+              <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod aliqui
+              Theo<lb ed="#D" n="95" break="no"/>logi, quos refert Durandus, &amp; confutat in primo
+              <lb ed="#D" n="96"/>distin. 28. quaest. z. concedebant sequelam &amp;
+              conse<lb ed="#D" n="97" break="no"/>quens, videlicet, quod esse ingenitum sit proprietas
+              <lb ed="#D" n="98"/>constitutiua Patris. Sed haec sententia falsa est, &amp;
+              <lb ed="#D" n="99"/>probatur. Proprietas constitutiua alicuius personae
+              <lb ed="#D" n="100"/>diuine debet importare aliquid positiuum cum persona
+              <lb ed="#D" n="101"/>diuina sit quid positiuum sed esse ingenitum, vt
+              <lb ed="#D" n="102"/>docet D. Th. in solutione ad primum, formaliter
+              <lb ed="#D" n="103"/>nihil importat positiuum, ergo. Negatur ergo
+              se<lb ed="#D" n="104" break="no"/>quela argumenti propter istam rationem.
+              <lb ed="#D" n="105"/>Circa solutionem ad secundum, &amp; conclusiones
+              <lb ed="#D" n="106"/>quas ibi notauimus, notandum est quod ingenitum
+              <lb ed="#D" n="107"/>tripliciter accipi potest. Primo, vt idem sit quod non
+              <lb ed="#D" n="108"/>ab alio principio, siue per generationem, siue per
+              <lb ed="#D" n="109"/>quamcunque aliam processionem. Et in hoc sensu
+              <lb ed="#D" n="110"/>res apertissima est, quod soli Patri competit esse
+              <lb ed="#D" n="111"/>ingenitum. Etenim solus Pater in diuinis non est
+              <lb ed="#D" n="112"/>ab alio principio. Rationem autem propter quam
+              <lb ed="#D" n="113"/>hoc quod est, non esse ab alio, explicetur per
+              nega<lb ed="#D" n="114" break="no"/>tione generationis passiuae, reddit D. Th. in
+              solutio<lb ed="#D" n="115" break="no"/>ne ad quintum. Secundo modo accipitur vt
+              desi<lb ed="#D" n="116" break="no"/>gnat negationem passiuae generationis non absolute,
+              <lb ed="#D" n="117"/>sed in tali supposito, scilicet, in primo principio.
+            </p>
+            <p xml:id="dbzsth-a2sjhd-d1e1251">
+              <lb ed="#D" n="118"/>Itaque de formali importat negationem solam
+              ge<lb ed="#D" n="119" break="no"/>nerationis, vt dicit D. Th. ad primum: de materiali
+              <lb ed="#D" n="120"/>tamen connotat suppositum diuinum, quod est
+              pri<lb ed="#D" n="121" break="no"/>mum principium. Et in hoc sensu etiam est res
+              <lb ed="#D" n="122"/>constantissima, quod spiritus sanctus non est
+              inge<lb ed="#D" n="123" break="no"/>nitus, sed solus Pater est ingenitus. Quoniam soli
+              <lb ed="#D" n="124"/>Patri competit negatio generationis passiuae
+              tan<lb ed="#D" n="125" break="no"/>quam primo principio. Tertio modo accipitur pro
+              <lb ed="#D" n="126"/>negatione generationis passiuae in se vel in suo
+              prin<lb ed="#D" n="127" break="no"/>cipio, ita vt idem sit ingenitum, atque nec
+              geni<lb ed="#D" n="128" break="no"/>tum, nec procedens a genito, &amp; sic soli Patri
+              con<lb ed="#D" n="129" break="no"/>uenit. Quarto modo potest accipi non
+              concernen<lb ed="#D" n="130" break="no"/>do istud yel illud suppositum, sed absolute, ita
+              <lb ed="#D" n="131"/>quod ingenitum nihil aliud designet, quam non
+              ha<lb ed="#D" n="132" break="no"/>bens esse per generatione. Et in hac acceptione
+              se<lb ed="#D" n="133" break="no"/>cundum fidem debet spiritus sanctus dici ingenitus,
+              <pb ed="#D" n="374"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>id est, non habens esse per generationem, &amp; in hoc
+              <lb ed="#D" n="2"/>sensu explicandi sunt D. Hiero. in regulis
+              definitio<lb ed="#D" n="3" break="no"/>num contra haereticos, qui est locus citatus aD.
+              <lb ed="#D" n="4"/>Thoma hic ad secundum, &amp; D. Gregorius Nazian.
+              <lb ed="#D" n="5"/>in sermone Epiphaniae, qui sancti patres Spiritum
+              <lb ed="#D" n="6"/>sanctum vocant ingenitum. Ita illos explicat Diuus
+              <lb ed="#D" n="7"/>Thom. in hac solutione, &amp; in opusculo 1. contra
+              <lb ed="#D" n="8"/>errores Graecorum cap. 8. Oportet tamen
+              aduer<lb ed="#D" n="9" break="no"/>tere quod non debemus libere vti, &amp; absque
+              di<lb ed="#D" n="10" break="no"/>stinctione hoc nomine, ingenitum, in hac quarta
+              <lb ed="#D" n="11"/>acceptione, eo quod concilia &amp; sancti patres
+              con<lb ed="#D" n="12" break="no"/>sueuerunt vti hac voce ingenitum in altera trium
+              <lb ed="#D" n="13"/>priorum acceptionum, ita vt soli patri competat
+              es<lb ed="#D" n="14" break="no"/>se ingenitum, vt constat ex ijs, quae diximus circa
+              <lb ed="#D" n="15"/>articuli conclusionem. Quocirca absolute &amp; sine
+              <lb ed="#D" n="16"/>distinctione fateri oportet, quod esse ingenitum
+              <lb ed="#D" n="17"/>est proprium personae Patris, ita quod non
+              conue<lb ed="#D" n="18" break="no"/>nit alij diuinae personae.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

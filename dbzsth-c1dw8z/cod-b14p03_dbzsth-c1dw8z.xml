@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 7</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 7</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="237"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c1dw8z"><!-- p2p2q7 -->
+        <head xml:id="dbzsth-c1dw8z-Hd1e101">Quaestio 7</head>
+        <head xml:id="dbzsth-c1dw8z-Hd1e103" type="question-title">De effectibus fidei</head>
+        <p xml:id="dbzsth-c1dw8z-d1e106">
+          <lb ed="#D" n="4"/>QUAESTIO VII.
+          <lb ed="#D" n="5"/>De effectibus Fidei.
+        </p>
+        <p xml:id="dbzsth-c1dw8z-d1e113">
+          <lb ed="#D" n="6"/>Deinde considerandum est de effectibus
+          <lb ed="#D" n="7"/>Fidei.
+        </p>
+        <div xml:id="dbzsth-c1dw8z-Dd1e120">
+          <head xml:id="dbzsth-c1dw8z-Hd1e122">Articulus 1</head>
+          <head xml:id="dbzsth-c1dw8z-Hd1e124" type="question-title">Utrum timor sit effectus fidei</head>
+          <p xml:id="dbzsth-c1dw8z-d1e127">
+            <lb ed="#D" n="8"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="9"/>Vtrum timer sit effectus Fidei.
+          </p>
+          <div xml:id="dbzsth-c1dw8z-Dd1e134">
+            <head xml:id="dbzsth-c1dw8z-Hd1e136">Summa textus</head>
+            <p xml:id="dbzsth-c1dw8z-d1e138">
+              <lb ed="#D" n="10"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1dw8z-d1e143">
+              <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusm. Fides et causa timoris &amp;
+              <lb ed="#D" n="12"/>seruilis &amp; filialis. Ratio. Quia fides
+              cau<lb ed="#D" n="13" break="no"/>sat astimationem mali poenae, &amp; mali
+              <lb ed="#D" n="14"/>culpae.
+            </p>
+            <p xml:id="dbzsth-c1dw8z-d1e155">
+              <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Timor seruilis est
+              <lb ed="#D" n="16"/>effectus fidei informis: sed timor filialis
+              <lb ed="#D" n="17"/>est effectus fidei formata.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1dw8z-Dd1e166">
+            <head xml:id="dbzsth-c1dw8z-Hd1e168">Commentarium</head>
+            <p xml:id="dbzsth-c1dw8z-d1e170">
+              <lb ed="#D" n="18"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c1dw8z-Dd1e175">
+              <head xml:id="dbzsth-c1dw8z-Hd1e177">Dubium 1</head>
+              <head xml:id="dbzsth-c1dw8z-Hd1e179" type="question-title">In quo genere causae dicatur fides causa timoris</head>
+              <p xml:id="dbzsth-c1dw8z-d1e182">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est in hoc articulo, in quo genere
+                cau<lb ed="#D" n="20" break="no"/>sae dicatur fides causa timoris. Ad quod
+                bre<lb ed="#D" n="21" break="no"/>uiter respondetur, fidem dupliciter posse
+                considera<lb ed="#D" n="22" break="no"/>ri. Vno modo secundum quod est habitus
+                specu<lb ed="#D" n="23" break="no"/>latiuus, alio modo, vt est habitus practicus v. g.
+                <lb ed="#D" n="24"/>quando homo credit per fidem, Deum esse trinum
+                <lb ed="#D" n="25"/>&amp; vnum, in seipso speculatur tunc, &amp; consideratur
+                <lb ed="#D" n="26"/>fides, vt quidam habitus speculatiuus. At vero cum
+                <lb ed="#D" n="27"/>homo credit ipsum Deum trinum, &amp; vnum esse
+                ob<lb ed="#D" n="28" break="no"/>iectum suae beatitudinis, &amp; praemium bonorum
+                o<lb ed="#D" n="29" break="no"/>perum, iam tunc talis consideratio pertinet ad
+                pra<lb ed="#D" n="30" break="no"/>xim, quoniam voluntatem allicit, &amp; inuitat ad
+                be<lb ed="#D" n="31" break="no"/>ne operandum. Et similiter dum credit homo, Deum
+                <lb ed="#D" n="32"/>esse iustum non solum in seipso, sed etiam de facto
+                <lb ed="#D" n="33"/>punitorem malorum hominum, iam talis
+                conside<lb ed="#D" n="34" break="no"/>ratio practica est. Sit ergo
+              </p>
+              <p xml:id="dbzsth-c1dw8z-d1e220">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="36"/>Fides est causa timoris, non solum vt est
+                habi<lb ed="#D" n="37" break="no"/>tus quidam speculatiuus seu actus, sed etiam vt
+                <lb ed="#D" n="38"/>practicus.
+              </p>
+              <p xml:id="dbzsth-c1dw8z-d1e232">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="40"/>Habitus fidei siue actus non potest dici causa
+                <lb ed="#D" n="41"/>efficiens timoris, qua ratione causa efficiens
+                accipi<lb ed="#D" n="42" break="no"/>tur, vt distincta a formali, finali, &amp; materiali.
+                Pro<lb ed="#D" n="43" break="no"/>batur hoc. Quia fides per suam operationem non
+                <lb ed="#D" n="44"/>est causa efficiens amoris: ergo nec timoris.
+                Ante<lb ed="#D" n="45" break="no"/>cedens probatur. Quia si fides esset causa efficiens
+                <lb ed="#D" n="46"/>amoris, iustificatio hominis principalius consisteret
+                <lb ed="#D" n="47"/>in fide, quam in amore. Probatur sequela: quoniam
+                <lb ed="#D" n="48"/>causa potior est effectu. Cum igitur homo iustifice
+                <lb ed="#D" n="49"/>tur per fidem, spem, &amp; charitatem principalius
+                iu<lb ed="#D" n="50" break="no"/>stificabitur per id, quod habet rationem causae
+                effi<lb ed="#D" n="51" break="no"/>cientis alterius, quam per illud aliud quod est
+                effe<lb ed="#D" n="52" break="no"/>ctus. Sed probatur secundo ex D. Thom. 1. 2, quaest
+                <lb ed="#D" n="53"/>9. per totam vbi docet, nullam esse causam
+                efficien<cb ed="#D" n="b"/><lb ed="#D" n="54" break="no"/>tem &amp; motiuam actus voluntatis praeter Deum, &amp;
+                <lb ed="#D" n="55"/>ipsammet voluntatem.
+              </p>
+              <p xml:id="dbzsth-c1dw8z-d1e275">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c1dw8z-d1e281">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Fides est causa timoris, vt proponens obiectum.
+                <lb ed="#D" n="58"/>Et ita reduci potest haec causalitas ad finalem
+                cau<lb ed="#D" n="59" break="no"/>sam, aut etiam formalem, aut exemplarem
+                extrin<lb ed="#D" n="60" break="no"/>sece, cui voluntas conformatur, &amp; assimilatur per
+                <lb ed="#D" n="61"/>timorem, vel amorem.
+              </p>
+              <p xml:id="dbzsth-c1dw8z-d1e295">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Sed est argumentum contra secundam D.
+                Tho<lb ed="#D" n="63" break="no"/>mae conclusionem, &amp; contra nostram doctrinam.
+                <lb ed="#D" n="64"/>Fides informis non est practica iuxta illud: Fides
+                <lb ed="#D" n="65"/>per dilectionem operatur, ergo non est causa
+                timo<lb ed="#D" n="66" break="no"/>ris. Respondetur distinguendo antecedens. Aut
+                <lb ed="#D" n="67"/>simpliciter, &amp; perfecte in suo genere: &amp; ita
+                conce<lb ed="#D" n="68" break="no"/>ditur. Nam hoc modo praxis fidei per se ordinatur
+                <lb ed="#D" n="69"/>ad bonum, quod est obiectum supernaturale, ad
+                <lb ed="#D" n="70"/>quod homo efficaciter mouetur per charitatem
+                <lb ed="#D" n="71"/>Aut secundum quid, scilicet, ad fugiendum malum,
+                <lb ed="#D" n="72"/>quatenus est proprium malum: &amp; ita negatur
+                ante<lb ed="#D" n="73" break="no"/>cedens. Quia timor per se respicit malum proprium,
+                <lb ed="#D" n="74"/>quo timore non pertingit ad vltimum finem,
+                quam<lb ed="#D" n="75" break="no"/>uis incipiat mouere quodammodo ad vltimum
+                fi<lb ed="#D" n="76" break="no"/>nem: quia discedit a termino a quo.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c1dw8z-Dd1e332">
+              <head xml:id="dbzsth-c1dw8z-Hd1e334">Dubium 2</head>
+              <head xml:id="dbzsth-c1dw8z-Hd1e336" type="question-title">Quare D. Thomas non quaerat an spes sit effectus fidei</head>
+              <p xml:id="dbzsth-c1dw8z-d1e339">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Sed quaeritur modo, quare Diuus Thomas
+                <lb ed="#D" n="78"/>non vertit in dubium, an spes sit effectus, sicut id
+                <lb ed="#D" n="79"/>quaesiuit de timore. Ad quod respondetur primo,
+                <lb ed="#D" n="80"/>rationem esse: quia iam in definitione fidei dixerat
+                <lb ed="#D" n="81"/>esse substantiam rerum sperandarum. Vbi plane
+                in<lb ed="#D" n="82" break="no"/>telligebatur, fidem esse causam spei: siquidem est
+                <lb ed="#D" n="83"/>illius fundamentum. Respondetur secundo,
+                ratio<lb ed="#D" n="84" break="no"/>nem esse: quia specialis difficultas erat de timore.
+                <lb ed="#D" n="85"/>Nam fides per se primo non respicit malum, sed
+                <lb ed="#D" n="86"/>potius bonum, scilicet, primam veritatem, &amp; ea
+                <lb ed="#D" n="87"/>quae per se cadunt sub prima veritate, quae quidem
+                <lb ed="#D" n="88"/>non videbantur esse causa timoris. Et denique id
+                <lb ed="#D" n="89"/>fecit Diuus Thom. vt ostenderet, quomodo fides
+                <lb ed="#D" n="90"/>informis esset causa timoris seruilis, fides vero
+                for<lb ed="#D" n="91" break="no"/>mata timoris filialis.
+              </p>
+              <p xml:id="dbzsth-c1dw8z-d1e375">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Praeterea circa solutionem ad primum, &amp;
+                ex<lb ed="#D" n="93" break="no"/>plicationem illius testimonij Ecclesiastic. 2. Qui
+                ti<lb ed="#D" n="94" break="no"/>metis Deum, credite illi, &amp; non euacuabitur
+                mer<lb ed="#D" n="95" break="no"/>ces vestra, notandum est, posse testimonium illud
+                <lb ed="#D" n="96"/>explicari, vt extendatur etiam verbum illud
+                (cre<lb ed="#D" n="97" break="no"/>dite) ad hoc, quod dicimus confidite, id est, habere
+                <lb ed="#D" n="98"/>fidem cum fiducia de diuina misericordia, &amp;
+                mer<lb ed="#D" n="99" break="no"/>ces vestra crit abundans. Quibus verbis datur
+                in<lb ed="#D" n="100" break="no"/>telligi, quod fiducia de diuina misericordia debet
+                <lb ed="#D" n="101"/>fundari in timore Dei, alias non erit vera fiducia,
+                <lb ed="#D" n="102"/>sed praesumptio, qualis est fiducia Lutheranorum,
+                <lb ed="#D" n="103"/>qui auferunt omnem timorem, vt iustificetur
+                ho<lb ed="#D" n="104" break="no"/>mo. De hac bona fiducia definitur in Concilio
+                Tri<lb ed="#D" n="105" break="no"/>dentino Sessione 6. C. 16. consulendum esse iam
+                <lb ed="#D" n="106"/>poenitentibus, vt fiduciam habeant. Et affertur
+                il<lb ed="#D" n="107" break="no"/>lud testimonium Apostoli ad Heb. 10. Nolite
+                amit<lb ed="#D" n="108" break="no"/>tere confidentiam vestram, quae magnam habet
+                re<lb ed="#D" n="109" break="no"/>munerationem. Quod certe consonat multum huic
+                <lb ed="#D" n="110"/>testimonio Eccles. 2. Et non euacuabitur merces
+                <lb ed="#D" n="111"/>vestra.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1dw8z-Dd1e426">
+          <head xml:id="dbzsth-c1dw8z-Hd1e428">Articulus 2</head>
+          <head xml:id="dbzsth-c1dw8z-Hd1e430" type="question-title">Utrum purificatio cordis sit effectus fidei</head>
+          <p xml:id="dbzsth-c1dw8z-d1e433">
+            <lb ed="#D" n="112"/>ARTICVLVS RSECVNDVS.
+            <lb ed="#D" n="113"/>Vtrum purificatio cordis sit effectus fidei?
+          </p>
+          <div xml:id="dbzsth-c1dw8z-Dd1e440">
+            <head xml:id="dbzsth-c1dw8z-Hd1e442">Summa textus</head>
+            <p xml:id="dbzsth-c1dw8z-d1e444">
+              <lb ed="#D" n="114"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1dw8z-d1e449">
+              <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> SIT ergo prima conclusio Diui Thomae. Primum
+              prin<lb ed="#D" n="116" break="no"/>cipium purificationis cordis est fides. Ratio est. Quia
+              <pb ed="#D" n="238"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>corpurisicatur, dum tendit in id, quod est supra se, cuiusp
+              <lb ed="#D" n="2"/>motus primum principium est fides.
+            </p>
+            <p xml:id="dbzsth-c1dw8z-d1e466">
+              <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio ad secundum. Fides etiam informis
+              <lb ed="#D" n="4"/>excludit impuritatem erroris.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

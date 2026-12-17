@@ -1,0 +1,556 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 96</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 96</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="482"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2m2ev"><!-- p1q96 -->
+        <head xml:id="dbzsth-b2m2ev-Hd1e101">Quaestio 96</head>
+        <head xml:id="dbzsth-b2m2ev-Hd1e103" type="question-title">De dominio, quod homini in statu innocentiae competebat</head>
+        <p xml:id="dbzsth-b2m2ev-d1e106">
+          <lb ed="#D" n="116"/>QVAESTIO XCVI.
+          <lb ed="#D" n="117"/>De dominio, quod homini in statu
+          <lb ed="#D" n="118"/>innocentiae competebat.
+        </p>
+        <p xml:id="dbzsth-b2m2ev-d1e115">
+          <lb ed="#D" n="119"/>Deinde considerandum est de dominio, quod
+          <lb ed="#D" n="120"/>competebat homini in statu innocentiae.
+        </p>
+        <div xml:id="dbzsth-b2m2ev-Dd1e122">
+          <head xml:id="dbzsth-b2m2ev-Hd1e124">Articulus 1</head>
+          <head xml:id="dbzsth-b2m2ev-Hd1e126" type="question-title">Utrum Adam in statu innocentiae animalibus dominaretur</head>
+          <p xml:id="dbzsth-b2m2ev-d1e129">
+            <lb ed="#D" n="121"/>ARTICVLVS PREMVS.
+            <lb ed="#D" n="122"/>Vtrum Adam in statu innocentiae
+            <lb ed="#D" n="123"/>animalibus dominaretur.
+          </p>
+          <div xml:id="dbzsth-b2m2ev-Dd1e138">
+            <head xml:id="dbzsth-b2m2ev-Hd1e140">Summa textus</head>
+            <p xml:id="dbzsth-b2m2ev-d1e142">
+              <lb ed="#D" n="124"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e147">
+              <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="centred"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2m2ev-Dd1e154">
+            <head xml:id="dbzsth-b2m2ev-Hd1e156">Commentarium</head>
+            <p xml:id="dbzsth-b2m2ev-d1e158">
+              <lb ed="#D" n="126"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e163">
+              <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="initial"/> Notandum est primo conclusionem D. Th.
+              es<lb ed="#D" n="128" break="no"/>se certissimam ex Sacra scriptura &amp; doctrin
+              <pb ed="#D" n="483"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>Sanctorum; Dicitur enim Genes. 1. Dominamini
+              pis<lb ed="#D" n="2" break="no"/>cibus maris, volatilibus caeli, &amp; vniuersis
+              animan<lb ed="#D" n="3" break="no"/>tibus, quae mouentur super terram. Et Ecclesiast.
+              <lb ed="#D" n="4"/>17. Dedit illi potestatem eorum, quae sunt super
+              <lb ed="#D" n="5"/>terram: &amp; posuit timorem eius super omnem
+              car<lb ed="#D" n="6" break="no"/>nem, &amp; dominatus est bestiarum &amp; volatilium. Et
+              <lb ed="#D" n="7"/>Psal. 8. dicitur de homine: Omnia subiecisti sub
+              pe<lb ed="#D" n="8" break="no"/>dibus eius, &amp;c. Et D. Aug. lib. 4. de Ciuita. c. 11.
+              do<lb ed="#D" n="9" break="no"/>cet, quod in Paradiso erant cum homine caetera
+              a<lb ed="#D" n="10" break="no"/>nimalia, &amp; conuersabantur cum illo innoxia &amp;
+              <lb ed="#D" n="11"/>subdita. Et D. Greg. lib. 21. mor. c. 11. docet, quod
+              ho<lb ed="#D" n="12" break="no"/>mo ipsa natura praelatus est caeteris animantibus.
+              <lb ed="#D" n="13"/>Quapropter merito D. Tho, in ar. confirmat suam
+              <lb ed="#D" n="14"/>sententiam testimonio Arist 1 Polit. cap. 5. dicente,
+              <lb ed="#D" n="15"/>venationem animalium syluestrium esse iustam &amp;
+              <lb ed="#D" n="16"/>naturalem, quoniam per eam sibi vendicat homo,
+              <lb ed="#D" n="17"/>quod est naturaliter suum.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e212">
+              <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est circa rationem D. Th.
+              <lb ed="#D" n="19"/>quod subiectio animalium ad hominem, &amp;
+              domi<lb ed="#D" n="20" break="no"/>nium eius supra illa, est naturale &amp; mansit etiam
+              <lb ed="#D" n="21"/>post peccatum: quod colligitur ex illo Genes. 9. Sit
+              <lb ed="#D" n="22"/>terror vester, ac tremor super cuncta animantia
+              <lb ed="#D" n="23"/>terrae. Ex quo testimonio D. Gregor. in 2. par.
+              pa<lb ed="#D" n="24" break="no"/>stor. c. 2. colligit, quod homo cunctis animalibus est
+              <lb ed="#D" n="25"/>praelatus naturaliter. Caeterum obedientia actualis,
+              <lb ed="#D" n="26"/>quae erat in statu innocentiae, non erat pure
+              natura<lb ed="#D" n="27" break="no"/>lis, sed supra naturam, sicut iustitia originalis; &amp;
+              <lb ed="#D" n="28"/>haec amissa est per peccatum hominis. Qua ratione
+              <lb ed="#D" n="29"/>dictum est Ecclesiast. 39. Dentes bestiarum, &amp;
+              scor<lb ed="#D" n="30" break="no"/>pij &amp; serpentes in vindictam creata sunt. Constat
+              <lb ed="#D" n="31"/>enim haec animalia in statu innocentiae non fuisse
+              <lb ed="#D" n="32"/>nociua homini, aut non subiecta, vt docet D. Tho.
+              <lb ed="#D" n="33"/>ad secundum. Voluit ergo D. Tho. docere, vt Caie.
+              <lb ed="#D" n="34"/>inquit, quod subiectio animaliufn ad hominem
+              e<lb ed="#D" n="35" break="no"/>rat naturalis, caeterum ipsa actualis obedientia tunc
+              <lb ed="#D" n="36"/>esset ex ratione status, &amp; dono gratiae Dei. Quam
+              <lb ed="#D" n="37"/>doctrinam alijs verbis docet Abulens. 13. q. 226.
+              vi<lb ed="#D" n="38" break="no"/>delicet, quod dominium hominis super omnia
+              ani<lb ed="#D" n="39" break="no"/>mantia, si consideretur secundum habitum, est
+              qui<lb ed="#D" n="40" break="no"/>dem naturale &amp; mansit post peccatum, si
+              conside<lb ed="#D" n="41" break="no"/>retur secundum actum &amp; in exercitio, erat
+              super<lb ed="#D" n="42" break="no"/>naturale, &amp; amissum est per peccatum.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e270">
+              <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra hanc doctrinam sunt duo
+              argu<lb ed="#D" n="44" break="no"/>menta. Primum est. Actuale dominium est
+              super<lb ed="#D" n="45" break="no"/>naturale, ergo &amp; potentiale, &amp; secundum habitum.
+              <lb ed="#D" n="46"/>Probatur consequentia. Quia potentia ordinatur
+              <lb ed="#D" n="47"/>ad actum, ergo si actus naturaliter haberi non
+              po<lb ed="#D" n="48" break="no"/>test, potentia ad illum actum non erit naturalis.
+              <lb ed="#D" n="49"/>Hac enim ratione potentia solet dici
+              supernatura<lb ed="#D" n="50" break="no"/>lis, quia actus eius per naturam haberi non potest.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e292">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Secundum. In animalibus nihil est perditum
+              <lb ed="#D" n="52"/>per hoc quod homo amisit iustitiam originalem,
+              <lb ed="#D" n="53"/>ergo si antea erant subiecta, &amp; postea.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e302">
+              <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum respondetur, quod actuale
+              domi<lb ed="#D" n="55" break="no"/>nium quantum ad substantiam non erat
+              supernatu<lb ed="#D" n="56" break="no"/>rale, quia id per vires naturae, vel prouidentia Dei
+              <lb ed="#D" n="57"/>naturali effici poterat. At vero quantum ad
+              mo<lb ed="#D" n="58" break="no"/>dum, id est, quod totaliter essent subiecta, erat
+              su<lb ed="#D" n="59" break="no"/>pernaturale.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e319">
+              <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod satis est, quod
+              <lb ed="#D" n="61"/>ex parte hominis fuerit deperdita iustitia
+              origina<lb ed="#D" n="62" break="no"/>lis. Ea enim amissa, amissus est etiam ordo
+              subie<lb ed="#D" n="63" break="no"/>ctionis inter homines &amp; animalia. Irem ex parte
+              a<lb ed="#D" n="64" break="no"/>nimalium defuit prouidentia Dei supernaturalis;
+              <lb ed="#D" n="65"/>quae illa actualiter homini subijciebat, quae quidem
+              <lb ed="#D" n="66"/>prouidentia dum perseucrauit innocentia, erat
+              ve<lb ed="#D" n="67" break="no"/>luti passiue in illis.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2m2ev-Dd1e343">
+          <head xml:id="dbzsth-b2m2ev-Hd1e345">Articulus 2</head>
+          <head xml:id="dbzsth-b2m2ev-Hd1e347" type="question-title">Utrum homo habuisset dominium super omnes alias creaturas</head>
+          <p xml:id="dbzsth-b2m2ev-d1e350">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="68"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="69"/>Vtrum homo habuisset dominiam super
+            <lb ed="#D" n="70"/>omnes alias creaturas.
+          </p>
+          <div xml:id="dbzsth-b2m2ev-Dd1e361">
+            <head xml:id="dbzsth-b2m2ev-Hd1e363">Summa textus</head>
+            <p xml:id="dbzsth-b2m2ev-d1e365">
+              <lb ed="#D" n="71"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e370">
+              <lb ed="#D" n="72"/>Conclusio est. Eomo in illo statu dominaretur omni
+              <lb ed="#D" n="73"/>creaturae, quae non est ad imaginem Dei, vel
+              <lb ed="#D" n="74"/>imperando, vel saltem vtendo illius auxilio
+              abs<lb ed="#D" n="75" break="no"/>que aliquo impedimento. Hanc conclusionem probat D. Tho.
+              <lb ed="#D" n="76"/>ex illo Gene. 1. Et praesit vniuersae creaturae, &amp; deinde
+              ex<lb ed="#D" n="77" break="no"/>plicat exponendo singulas partes illius.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2m2ev-Dd1e387">
+            <head xml:id="dbzsth-b2m2ev-Hd1e389">Commentarium</head>
+            <p xml:id="dbzsth-b2m2ev-d1e391">
+              <lb ed="#D" n="78"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2m2ev-Dd1e396">
+              <head xml:id="dbzsth-b2m2ev-Hd1e398">Dubium 1</head>
+              <head xml:id="dbzsth-b2m2ev-Hd1e400" type="question-title">Utrum conclusio D. Thomae sit vera</head>
+              <p xml:id="dbzsth-b2m2ev-d1e403">
+                <lb ed="#D" n="79"/>Dubitatur, Vtrum conclusio D. Thom. sit
+                ve<lb ed="#D" n="80" break="no"/>ra? Arguitur primo pro parte negatiua Deus
+                <lb ed="#D" n="81"/>absolute est Dominus omnium, potens pro sua
+                vo<lb ed="#D" n="82" break="no"/>luntate de omnibus disponere, ergo homo non est
+                <lb ed="#D" n="83"/>omnium Dominus. Antecedens est certum
+                secun<lb ed="#D" n="84" break="no"/>dom fidem, &amp; patet ex illo Psal. 23. Domini est
+                ter<lb ed="#D" n="85" break="no"/>ra &amp; plenitudo eius, &amp;c. &amp; 2. Mach 14. Tu
+                Domi<lb ed="#D" n="86" break="no"/>ne vniuersorum. Consequentia vero probatur.
+                <lb ed="#D" n="87"/>Nam non possunt esse duo absoluti Domini
+                alicu<lb ed="#D" n="88" break="no"/>ius rei, ita vt quilibet possit pro sua voluntate de ea
+                <lb ed="#D" n="89"/>disponere. Et ita iuristae dicunt, &amp; velut in
+                pro<lb ed="#D" n="90" break="no"/>uerbium est versum inter eos, quod non possunt
+                es<lb ed="#D" n="91" break="no"/>se duo Domini in solidum vnius rei.
+              </p>
+              <p xml:id="dbzsth-b2m2ev-d1e434">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Homo non habebat dominium
+                coe<lb ed="#D" n="93" break="no"/>lorum, &amp; elementorum, ergo non dominabatur in
+                <lb ed="#D" n="94"/>illo statu omni creaturae quae non erat ad imaginem
+                <lb ed="#D" n="95"/>Dei. Antecedens probatur ex illo Ps. IR. Coelum
+                <lb ed="#D" n="96"/>caeli Domino, terram autem dedit filijs hominum.
+                <lb ed="#D" n="97"/>Ac si diceret, Coelum ipsimet Deo, terram autem
+                <lb ed="#D" n="98"/>&amp; ca quae in ea procreantur hominibus contulit,
+                <lb ed="#D" n="99"/>eorumque dominio subdidit. Confirmatur
+                pri<lb ed="#D" n="100" break="no"/>mo. Nam in Sacra scriptura non fit aliqua mentio
+                <lb ed="#D" n="101"/>dominij, quod haberet homo supra orbes
+                coele<lb ed="#D" n="102" break="no"/>stes, ergo. Confirmatur secundo. Vt aliquis sit
+                <lb ed="#D" n="103"/>simpliciter &amp; absolute Dominus, necessarium est,
+                <lb ed="#D" n="104"/>vt habeat propriam facultatem vtendi re in omnem
+                <lb ed="#D" n="105"/>vsum pro sua voluntate &amp; arbitrio, sed hanc non
+                <lb ed="#D" n="106"/>habet homo respectu caelorum, ergo.
+              </p>
+              <p xml:id="dbzsth-b2m2ev-d1e470">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Homo non habebat dominium in illo
+                <lb ed="#D" n="108"/>statu ad edendum de ligno scientiae bont &amp; mali, vt
+                <lb ed="#D" n="109"/>patet Genes. 2. ergo non habebat dominium
+                om<lb ed="#D" n="110" break="no"/>nium plantarum.
+              </p>
+              <p xml:id="dbzsth-b2m2ev-d1e483">
+                <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Quarto contra illud quod dicit D. Tho. quod
+                <lb ed="#D" n="112"/>homo in illo statu non dominabatur angelis,
+                argui<lb ed="#D" n="113" break="no"/>tur ex illo ad Hebr. 1. Nonne omnes sunt
+                admini<lb ed="#D" n="114" break="no"/>Etratorij spiritus in ministerium missi, propter eos
+                <lb ed="#D" n="115"/>qui haereditatem capiunt salutis? vbi loquitur de
+                <lb ed="#D" n="116"/>angelis. Si ergo sunt administratorij spiritus, &amp; in
+                <lb ed="#D" n="117"/>ministerium hominum missi, homines habent
+                do<lb ed="#D" n="118" break="no"/>minium super eos. Confirmatur ex illo Psalm. 8.
+                <lb ed="#D" n="119"/>Omnia subiecisti sub pedibus eius, &amp; c. si ergo
+                om<lb ed="#D" n="120" break="no"/>nia subiecit, etiam angelos subiecit.
+              </p>
+              <p xml:id="dbzsth-b2m2ev-d1e508">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2m2ev-d1e514">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Homo habuit tunc dominium omnium rerum
+                <lb ed="#D" n="123"/>inferiorum se. Haec conclusio quae est D.
+                Thom<lb ed="#D" n="124" break="no"/>in isto art. est certissima, &amp; patet ex multis locis
+                Sa<lb ed="#D" n="125" break="no"/>crae scripturae, quae adduximus artic. praeceden.
+                <lb ed="#D" n="126"/>Et praeterea patet ex illo Sap. 9. Sapientia tua
+                con<lb ed="#D" n="127" break="no"/>stituisti hominem, vt dominaretur creatura, &amp;c.
+                <lb ed="#D" n="128"/>&amp; 1. Cor. 3. dicitur. Nemo itaque glorietur in
+                ho<pb ed="#D" n="484"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>minibus. Omnia vestra sunt siue Apollo, siue
+                Ce<lb ed="#D" n="2" break="no"/>phas, siue mundus, fiue vita, siue mors, &amp;c. patet
+                <lb ed="#D" n="3"/>etiam ratione D. Thom. inart.
+              </p>
+              <p xml:id="dbzsth-b2m2ev-d1e541">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="5"/>Licet homo simpliciter &amp; absolute non habeat
+                <lb ed="#D" n="6"/>dominium supra orbes caelestes, habent tamen
+                il<lb ed="#D" n="7" break="no"/>lud quodammodo: Prima pars huius
+                conclusio<lb ed="#D" n="8" break="no"/>nis sufficienter probatur secundo argumento facto.
+                <lb ed="#D" n="9"/>Secunda vero probatur. Primo quidem omnibus
+                <lb ed="#D" n="10"/>rationibus &amp; locis quibus probari potest prima
+                <lb ed="#D" n="11"/>conclusio. Secundo. Nam Deute. 4. eloquens
+                <lb ed="#D" n="12"/>Moyses de Sole &amp; Luna &amp; astris caeli, inquit: Quae
+                <lb ed="#D" n="13"/>creauit Dominus Deus tuus in ministerium
+                cun<lb ed="#D" n="14" break="no"/>ctis gentibus, quae sub caelo sunt, ergo gentes
+                ha<lb ed="#D" n="15" break="no"/>bent aliquale dominium Solis, Lunae &amp; astrorum,
+                <lb ed="#D" n="16"/>&amp; consequenter orbium caelestium. Confirmatur
+                <lb ed="#D" n="17"/>primo. Nam corpora caelestia sunt a Deo creata
+                tan<lb ed="#D" n="18" break="no"/>quam media necessaria, vt suis motibus &amp;
+                inffuen<lb ed="#D" n="19" break="no"/>rijs conseruent hominum vitam, &amp; alia
+                procreen<lb ed="#D" n="20" break="no"/>tur, quae necessaria sunt ad hominum
+                sustentatio<lb ed="#D" n="21" break="no"/>nem, &amp; ministerium, ergo. Confirmatur secundo.
+                <lb ed="#D" n="22"/>Nam orbes caelestes sunt veluti tecta aedium
+                ipso<lb ed="#D" n="23" break="no"/>rum hominum, &amp; deseruiunt vtilitati hominum
+                il<lb ed="#D" n="24" break="no"/>luminando, &amp; ad rerum productionem
+                concurren<lb ed="#D" n="25" break="no"/>do, ergo.
+              </p>
+              <p xml:id="dbzsth-b2m2ev-d1e592">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> Verum est tamen quod huiusmodi dominium
+                <lb ed="#D" n="27"/>non ita extenditur ad multitudinem vsuum, sicut
+                <lb ed="#D" n="28"/>dominium rerum corruptibilium, quae etiam
+                quan<lb ed="#D" n="29" break="no"/>tum ad earum substantiam subiacent nostris
+                actio<lb ed="#D" n="30" break="no"/>nibus. At caelestia corpora non mouentur cum
+                vo<lb ed="#D" n="31" break="no"/>lumus, nec influunt, vt nobis placet: sed supposito
+                <lb ed="#D" n="32"/>illorum motu vtimur ipsorum influentijs.
+              </p>
+              <p xml:id="dbzsth-b2m2ev-d1e611">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2m2ev-d1e618">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Homo neque in statu innocentiae habuit
+                domi<lb ed="#D" n="35" break="no"/>nium angelorum neque vero modo habet.
+                Pro<lb ed="#D" n="36" break="no"/>batur primo. Nam angeli sunt nobiliores, &amp;
+                perfe<lb ed="#D" n="37" break="no"/>ctiores ipso homine, ergo. Consequentia videtur
+                <lb ed="#D" n="38"/>bona. Nam nobiliora non subduntur his quae
+                mi<lb ed="#D" n="39" break="no"/>nus nobilia sunt per dominium. Secundo. Homo
+                <lb ed="#D" n="40"/>non est dominus actionum angeli, ergo neque a
+                <lb ed="#D" n="41"/>fortiori eiusdem angeli. Antecedens pater. Nam
+                a<lb ed="#D" n="42" break="no"/>ctiones angelicae non subsunt arbitrio, aut
+                volun<lb ed="#D" n="43" break="no"/>tati hominis. Tertio. Cum in sacra scriptura fit
+                <lb ed="#D" n="44"/>mentio de dominio, quod habet homo super alias
+                <lb ed="#D" n="45"/>res, nulla fit mentio de ipsis angelis, ergo.
+              </p>
+              <p xml:id="dbzsth-b2m2ev-d1e648">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum argumentum negatur
+                consequen<lb ed="#D" n="47" break="no"/>tia. Ad probationem dicitur primo, quod
+                si<lb ed="#D" n="48" break="no"/>cut actiones dicuntur simpliciter nostrae, &amp;
+                simili<lb ed="#D" n="49" break="no"/>ter earum effectus, licet prima causa vnit e salis, quae
+                <lb ed="#D" n="50"/>est Deus, concurrat nobiscum ad proprias
+                operatio<lb ed="#D" n="51" break="no"/>nes, &amp; simpliciter ei attribuantur ita in proposito
+                <lb ed="#D" n="52"/>licet Deus fit omnium dominus, non tamen obstat,
+                <lb ed="#D" n="53"/>quo minus homo dicatur simpliciter dominus. Imo
+                <lb ed="#D" n="54"/>dominium hominum pendet a dominio Dei, sicut
+                <lb ed="#D" n="55"/>liberum arbitrium nostrum a Dei libero arbitrio.
+                <lb ed="#D" n="56"/>Et illud dictum iuristarum intelligendum est de
+                <lb ed="#D" n="57"/>dominis particularibus, scilicet, de duobus
+                homi<lb ed="#D" n="58" break="no"/>nibus, quorum vnius dominium absolutum
+                alte<lb ed="#D" n="59" break="no"/>rius dominium impedit:: Deus autem solus est
+                do<lb ed="#D" n="60" break="no"/>minus omnium vniuersalis, quo tamen non
+                ob<lb ed="#D" n="61" break="no"/>stante, adhuc sunt plures domini particulares
+                ha<lb ed="#D" n="62" break="no"/>rum rerum inferiorum. Sicut nec ista duo sibi
+                in<lb ed="#D" n="63" break="no"/>uicem repugnant, quod Deus solus sit causa
+                vni<lb ed="#D" n="64" break="no"/>uersalis omnium, &amp; quod adhuc sint plures causae
+                <lb ed="#D" n="65"/>particulares, causae vniuersali subordinatae.
+              </p>
+              <p xml:id="dbzsth-b2m2ev-d1e695">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum iam respondimus in 2.
+                solutio<cb ed="#D" n="b"/><lb ed="#D" n="67" break="no"/>ne. Pro cuius ampliori explicatione aduerte, quod
+                <lb ed="#D" n="68"/>iuxta verba citata in prima conclusione ex Diuo
+                <lb ed="#D" n="69"/>Paulo, omnia dicuntur nostra: diuersimode tamen;
+                <lb ed="#D" n="70"/>Nam superiora nostra sunt, vt nos perficiant, quo
+                <lb ed="#D" n="71"/>pacto ctiam res dominorum dicuntur famulorum.
+                <lb ed="#D" n="72"/>AEqualia autem dicuntur nostra, ad conuiuendum.
+                <lb ed="#D" n="73"/>Inferiora vero ad ministrandum. Quae quidem
+                om<lb ed="#D" n="74" break="no"/>nia vtilitati nostrae deseruiunt, vt super illum
+                lo<lb ed="#D" n="75" break="no"/>cum ait D. Tho. iuxta illud ad Rom 8.
+                Diligenti<lb ed="#D" n="76" break="no"/>bus Deum omnia cooperantut in bonum. Neque
+                <lb ed="#D" n="77"/>tamen hinc sequitur, quod nos fimus domini
+                islo<lb ed="#D" n="78" break="no"/>tum omnium. Certum est enim, quod neque
+                Pau<lb ed="#D" n="79" break="no"/>li, neque Cephae, neque vitae, neque mortis, &amp;c.
+                <lb ed="#D" n="80"/>erant Corinthij domini, sed dicebantur Apostoli
+                <lb ed="#D" n="81"/>esse Corinthiorum, quia apostolicum ministerium
+                <lb ed="#D" n="82"/>in vtilitatem Corinthiorum cedebat, sicut etiam
+                <lb ed="#D" n="83"/>secundae Corinth. 4. idem Apostolus ait, &amp; caeteros
+                <lb ed="#D" n="84"/>Apostolos esse Corinthiorum seruos: &amp; tamen non
+                <lb ed="#D" n="85"/>propter hoc dicendum est, quod Apostolorum
+                Do<lb ed="#D" n="86" break="no"/>mini erant Corinthij, cum Apostoli potius essent
+                <lb ed="#D" n="87"/>praelati &amp; episcopi, sed propter praedictam
+                vtilita<lb ed="#D" n="88" break="no"/>tem se &amp; alios Apostolos vocabant seruos. Vnde
+                li<lb ed="#D" n="89" break="no"/>cet caeli &amp; angeli ordinentur ad nostram
+                vtilita<lb ed="#D" n="90" break="no"/>tem, non tamen inde colligi debet, quod eorum
+                <lb ed="#D" n="91"/>habeamus proprium dominium.
+              </p>
+              <p xml:id="dbzsth-b2m2ev-d1e756">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, primo, quod poterat
+                <lb ed="#D" n="93"/>"ti illo ligno in alios plures vsus, quamuis non
+                pos<lb ed="#D" n="94" break="no"/>set illo vti in vsum cibi, sicuti &amp; modo videmus
+                <lb ed="#D" n="95"/>homines habere dominium multarum rerum, &amp;
+                <lb ed="#D" n="96"/>posse vti illis in plures vsus, simul autem
+                impedi<lb ed="#D" n="97" break="no"/>ri, ne possint eis vti in certos vsus, sicut qui
+                domi<lb ed="#D" n="98" break="no"/>nio possidet bona maioricatus, potest vti illis in
+                <lb ed="#D" n="99"/>plures vsus, impeditur tamen ne possit ea vendere
+                <lb ed="#D" n="100"/>aut donare, aut alienare, quia illud dominium est
+                <lb ed="#D" n="101"/>impeditum quo ad istos vsus. Respondetur
+                secun<lb ed="#D" n="102" break="no"/>do, quod quamuis homo habuit illius ligni verum
+                <lb ed="#D" n="103"/>dominium, potuit tamen Deus suo praecepto ex
+                iu<lb ed="#D" n="104" break="no"/>sta causa impedire illi esum illius, sicut homines
+                <lb ed="#D" n="105"/>modo habent verum dominium bonorum suorum,
+                <lb ed="#D" n="106"/>qui tamen ex Dei praecepto tenentur non
+                consu<lb ed="#D" n="107" break="no"/>mere illa contra rationem per prodigalitatem, aut
+                <lb ed="#D" n="108"/>cum iniuria proximorum.
+              </p>
+              <p xml:id="dbzsth-b2m2ev-d1e796">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum patet ex dictis in;. conclusione,
+                <lb ed="#D" n="110"/>&amp; ad secundum argumentum. Ad autoritatem
+                A<lb ed="#D" n="111" break="no"/>postoli dicimus, quod non docet nisi quod angeli
+                <lb ed="#D" n="112"/>sunt Dei ministri, iuxta illud iam citatum ex Psal.
+                <lb ed="#D" n="113"/>102. Benedicite Domino on nes virtutes eius,
+                mi<lb ed="#D" n="114" break="no"/>nistri eius, qui facitis voluntatem eius. Et Psalm.
+                <lb ed="#D" n="115"/>103. Qui facis angelos tuos spiritus, &amp; ministros
+                <lb ed="#D" n="116"/>tuos ignem vrentem. Quod si aliquando angeli
+                <lb ed="#D" n="117"/>sunt missi ad homines, sicut ad Abraham, Loth,
+                <lb ed="#D" n="118"/>Daniel, &amp;caet. sunt missi tanquam Dei ministri,
+                <lb ed="#D" n="119"/>non tanquam hominum serui. Quemadmodum
+                <lb ed="#D" n="120"/>si Rex mittat aliquem ad visitandam aliquam
+                pro<lb ed="#D" n="121" break="no"/>uinciam, vel ciuitatem, mittit illum tanquam
+                pro<lb ed="#D" n="122" break="no"/>prium ministrum, non tanquam seruum ciuitatis
+                <lb ed="#D" n="123"/>vel prouinciae. Similiter dicendum in proposito
+                <lb ed="#D" n="124"/>de angelis. Et patet etiam quoniam cum B.
+                Ioan<lb ed="#D" n="125" break="no"/>nes vellet adorare angelum, qui ostendebat
+                ciui<lb ed="#D" n="126" break="no"/>tatem sanctam Hierusalem, yt habetur Apocal. 22.
+                <lb ed="#D" n="127"/>dixit ei angelus; Vide ne feceris conseruus enim
+                <lb ed="#D" n="128"/>tuus sum, &amp; fratrum tuorum prophetarum, &amp;
+                eo<lb ed="#D" n="129" break="no"/>rum qui seruant verba prophetiae libri huius. Ad
+                <lb ed="#D" n="130"/>confirmationem respondetur, quod illa distributio
+                <lb ed="#D" n="131"/>est accommoda, duntaxat distribuens pro
+                inferio<lb ed="#D" n="132" break="no"/>ribus. Et ita super illa verba praecedentia.
+                Con<lb ed="#D" n="133" break="no"/>stituit eum super opera, &amp;c. dicit D. Tho. quod
+                <lb ed="#D" n="134"/>voluit Deus hominem habere dominium super
+                <lb ed="#D" n="135"/>ista inferiora. Et hoc etiam insinuant verba
+                subse<lb ed="#D" n="136" break="no"/>quentia: Ques &amp; boues, &amp;c. vbi nulla fit mentio
+                <pb ed="#D" n="485"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>eque de angelis, neque de caelis. Haec autem
+                di<lb ed="#D" n="2" break="no"/>imus intelligendo illum locum de homine, Nam
+                <lb ed="#D" n="3"/>tiam intelligitur de Christo, sicut intelligit
+                Apo<lb ed="#D" n="4" break="no"/>tolus ad Hebr. 2. &amp; sic nihil excluditur a dominio
+                <lb ed="#D" n="5"/>Christi, praeter eum qui subiecit ei omnia.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2m2ev-Dd1e878">
+          <head xml:id="dbzsth-b2m2ev-Hd1e880">Articulus 3</head>
+          <head xml:id="dbzsth-b2m2ev-Hd1e882" type="question-title">Utrum homines in statu innocentiae fuissent aequales</head>
+          <p xml:id="dbzsth-b2m2ev-d1e885">
+            <lb ed="#D" n="6"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="7"/>Ftrum homines in statu innocentiae fuissent
+            <lb ed="#D" n="8"/>aequales?
+          </p>
+          <div xml:id="dbzsth-b2m2ev-Dd1e894">
+            <head xml:id="dbzsth-b2m2ev-Hd1e896">Summa textus</head>
+            <p xml:id="dbzsth-b2m2ev-d1e898">
+              <lb ed="#D" n="9"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e903">
+              <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. In statu innocentia esfer inaequalitas
+              <lb ed="#D" n="11"/>tam secundum sexum, quam secundum aetatem,
+              <lb ed="#D" n="12"/>&amp; secundum quaedam alia pertinentia ad corpus
+              <lb ed="#D" n="13"/>&amp; ad animam. Hanc conclusionem explicat D. Thom. per
+              <lb ed="#D" n="14"/>singula. De qua in praesenti nihil est disserendum, quia
+              sigil<lb ed="#D" n="15" break="no"/>latim de his omnibus iterum tractat Di. Thom infra
+              quae<lb ed="#D" n="16" break="no"/>stione 99. &amp; quaestione 101.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2m2ev-Dd1e924">
+          <head xml:id="dbzsth-b2m2ev-Hd1e926">Articulus 4</head>
+          <head xml:id="dbzsth-b2m2ev-Hd1e928" type="question-title">Utrum homo in statu innocentiae homini dominaretur</head>
+          <p xml:id="dbzsth-b2m2ev-d1e931">
+            <lb ed="#D" n="17"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="18"/>Vtrum homo in statu innocentiae
+            <lb ed="#D" n="19"/>homini dominaretur,
+          </p>
+          <div xml:id="dbzsth-b2m2ev-Dd1e940">
+            <head xml:id="dbzsth-b2m2ev-Hd1e942">Summa textus</head>
+            <p xml:id="dbzsth-b2m2ev-d1e944">
+              <lb ed="#D" n="20"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e949">
+              <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio prima. Homo in statu innocentiae non
+              do<lb ed="#D" n="22" break="no"/>minaretur homini tanquam seruo. Probatur ex
+              <lb ed="#D" n="23"/>p. August. lib. 19. de Ciuita, capit. 15.
+              Homi<lb ed="#D" n="24" break="no"/>nem rationalem ad imaginem suam factum noluit Deus nisi
+              <lb ed="#D" n="25"/>irrationalibus dominari, non hominem homini, sed
+              homi<lb ed="#D" n="26" break="no"/>nem pecori. Ratio. Illud dominium importat poenam &amp;
+              <lb ed="#D" n="27"/>tristitiam subditorum, ergo.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e968">
+              <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Homo in illo Statu dominaretur
+              ho<lb ed="#D" n="29" break="no"/>mini tanquam subdito in ordine ad debitam
+              gubernatio<lb ed="#D" n="30" break="no"/>nem. Probatur ex Diu. Augafti, libro ¡o. de Ciuira,
+              <lb ed="#D" n="31"/>capit. 14. Iusti non dominandi cupiditate imperant, sed
+              <lb ed="#D" n="32"/>officio consulendi. Hoc naturalis ordo praescribit, ita
+              <lb ed="#D" n="33"/>Deus hominem condidit. Ratio. Homines in illo statu
+              <lb ed="#D" n="34"/>agerent vitam socialem, qua non potest esse, nisi aliquis
+              <lb ed="#D" n="35"/>praesideat, qui intendat ad bonum commune: quia
+              mul<lb ed="#D" n="36" break="no"/>ti per se intendunt ad multas, vnus vero ad vnum,
+              <lb ed="#D" n="37"/>ergo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2m2ev-Dd1e994">
+            <head xml:id="dbzsth-b2m2ev-Hd1e996">Commentarium</head>
+            <p xml:id="dbzsth-b2m2ev-d1e998">
+              <lb ed="#D" n="38"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e1003">
+              <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="initial"/> Doctrina D. Thom. in hoc art. est D. August.
+              <lb ed="#D" n="40"/>in illo lib. de Ciui. cap. 15. vbi docet
+              seruitu<lb ed="#D" n="41" break="no"/>tem hominis non esse a natura; sed ex peccato
+              in<lb ed="#D" n="42" break="no"/>troductam, in cuius confirmationem adducit illud
+              <lb ed="#D" n="43"/>Genes. 9. Maledictus puer Chanaam, seruus erit
+              <lb ed="#D" n="44"/>fratrum suorum. Et D. Gregor. libro 21. moral cap.
+              <lb ed="#D" n="45"/>11. &amp; ih 2. par. pastoral cap. 6. docet, quod homo
+              <lb ed="#D" n="46"/>animalibus irrationalibus, non autem alijs
+              homini<lb ed="#D" n="47" break="no"/>bus natura praelatus est. Quod si quis obijciat
+              Ari<lb ed="#D" n="48" break="no"/>stot. 1. Politic. c. z. &amp; 4, asserentem, homines
+              quos<lb ed="#D" n="49" break="no"/>dam ab ipsa natura habere, vt sint serui.
+              Respon<lb ed="#D" n="50" break="no"/>detur, quod Aristot, intelligitur, quosdam
+              homi<lb ed="#D" n="51" break="no"/>nes quasi a hatura inclinari ad seruiendum alij, qui
+              <lb ed="#D" n="52"/>multo magis vigent prudentia &amp; sensu.
+              Loque<lb ed="#D" n="53" break="no"/>batur autem supposita naturae humanae
+              imbecilli<lb ed="#D" n="54" break="no"/>tate. Similem solutionem adhibet Diu. Thom. 2.
+              <lb ed="#D" n="55"/>2 quaest. 57. art. 3. ad secundum. De qua materia
+              <lb ed="#D" n="56"/>Dominij, consulto pauca diximus, quia de illa
+              mul<lb ed="#D" n="57" break="no"/>ta tractantur 2 2. quaest. 62. art primo vide Soto lib.
+              <lb ed="#D" n="58"/>4. de iustitia &amp; iure per sex quaestiones.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e1050">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra conclusionem D. Thom. est
+              argu<lb ed="#D" n="60" break="no"/>mentum quod secundo loco obijcit D. Tho.
+              Genes<lb ed="#D" n="61" break="no"/>3 dictum est mulieri post peccatum, Sub viri
+              pote<lb ed="#D" n="62" break="no"/>state eris, &amp; ipse dominabitur tui, ergo ante
+              pecca<lb ed="#D" n="63" break="no"/>tum erant omnino aequales. Confirmatur ex D.
+              <lb ed="#D" n="64"/>Chrysostom. homil. 17, super Genes. vbi loquens
+              <lb ed="#D" n="65"/>ad mulierem dicit: Quoniam relicto illo, qui
+              di<lb ed="#D" n="66" break="no"/>gnitate par erat, cum serpente confabulari voluisti,
+              <lb ed="#D" n="67"/>&amp; quia serpenti imperare nescisti, sub viri
+              potesta<lb ed="#D" n="68" break="no"/>te eris, ergo dignitate aequales erant. Propter hoc
+              <lb ed="#D" n="69"/>argumentum aliqui asserebant, quod subiectio
+              <lb ed="#D" n="70"/>mulieris ad virum non erat ante peccatum, sed
+              <lb ed="#D" n="71"/>ambo erant aequales. Haec autem sententia
+              falsissi<lb ed="#D" n="72" break="no"/>ma est. Nam 1. Corinth. vndecimo dicitur; Caput
+              <lb ed="#D" n="73"/>mulieris vir &amp; sermo est secundum ordinem
+              debi<lb ed="#D" n="74" break="no"/>tum legis naturae, ergo subiecta erat mulier viro
+              <lb ed="#D" n="75"/>tanquam capiti. Quapropter ad argumentum
+              res<lb ed="#D" n="76" break="no"/>pondetur cum D. Tho. 2. 2. quaestione 164 arti. 2.
+              <lb ed="#D" n="77"/>ad primum, quod illud testimonium debet
+              intelli<lb ed="#D" n="78" break="no"/>gi, non de subiectione naturali quoad debitam
+              <lb ed="#D" n="79"/>gubernationem, sed de subiectione quadam quasi
+              <lb ed="#D" n="80"/>seruili, quae poenalis est mulieribus, &amp; contra
+              ipsa<lb ed="#D" n="81" break="no"/>rum voluntatem. Haec enim subiectio subsequuta
+              <lb ed="#D" n="82"/>lest post peccatum.
+            </p>
+            <p xml:id="dbzsth-b2m2ev-d1e1108">
+              Ad confirmationem
+              responde<lb ed="#D" n="83" break="no"/>tur, quod ex ipso contextu constat, quod
+              Chryso<lb ed="#D" n="84" break="no"/>stom. appellat parem dignitate: quia erat eiusdem
+              <lb ed="#D" n="85"/>naturae &amp; status, &amp; ambo erant superiores
+              caete<lb ed="#D" n="86" break="no"/>ris animantibus, &amp; imperabant illis, non autem
+              <lb ed="#D" n="87"/>quia mulier non esset subiecta viro subiectione
+              <lb ed="#D" n="88"/>naturali,
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

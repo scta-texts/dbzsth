@@ -1,0 +1,846 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 8</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 8</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="135"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a25tz7"><!-- p1q8 -->
+        <head xml:id="dbzsth-a25tz7-Hd1e101">Quaestio 8</head>
+        <head xml:id="dbzsth-a25tz7-Hd1e103" type="question-title">De existentia Dei in rebus</head>
+        <p xml:id="dbzsth-a25tz7-d1e106">
+          <lb ed="#D" n="26"/>QVAESTIO VIII.
+          <lb ed="#D" n="27"/>De existentia Dei in rebus.
+        </p>
+        <div xml:id="dbzsth-a25tz7-Dd1e113">
+          <head xml:id="dbzsth-a25tz7-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a25tz7-Hd1e117" type="question-title">Utrum Deus sit in omnibus rebus</head>
+          <p xml:id="dbzsth-a25tz7-d1e120">
+            <lb ed="#D" n="28"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="29"/>Ftrum Deus sit in omnibus rebus.
+          </p>
+          <div xml:id="dbzsth-a25tz7-Dd1e127">
+            <head xml:id="dbzsth-a25tz7-Hd1e129">Summa textus</head>
+            <p xml:id="dbzsth-a25tz7-d1e131">
+              <lb ed="#D" n="30"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e136">
+              <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Oportet quod Deus sit in
+              <lb ed="#D" n="32"/>omnibus rebus &amp; intime. Ratio est. Omne
+              <lb ed="#D" n="33"/>agens coniungitur ei in quod immediate
+              <lb ed="#D" n="34"/>agit: sed proprius effectus Dei agentis &amp;
+              <lb ed="#D" n="35"/>conseruantis omnia, est ipsum esse rerum,
+              <lb ed="#D" n="36"/>quod illis est maxime intimum, ergo Deus intime
+              coniungi<lb ed="#D" n="37" break="no"/>tur, &amp; est in omnibus rebus.
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e155">
+              <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio in solutione ad tertium. Res
+              dicun<lb ed="#D" n="39" break="no"/>tur distare a Deo per dissimilitudinem naturae vel gratiae:
+              <lb ed="#D" n="40"/>&amp; isto modo humanitas distat a Christi diuinitate in
+              infi<lb ed="#D" n="41" break="no"/>nitum.
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e167">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio ad quartum. Non est absolute
+              conce<lb ed="#D" n="43" break="no"/>dendum, quod Deus est in daemonibus, sed cum addito vt
+              <lb ed="#D" n="44"/>sunt quaedam res. Ratio est. Quia hoc nomen, daemon,
+              im<lb ed="#D" n="45" break="no"/>portat secundum vsum, culpa deformitatem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a25tz7-Dd1e180">
+            <head xml:id="dbzsth-a25tz7-Hd1e182">Commentarium</head>
+            <p xml:id="dbzsth-a25tz7-d1e184">
+              <lb ed="#D" n="46"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e189">
+              <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio principalis huius articuli catholica
+              <lb ed="#D" n="48"/>est, &amp; ab omnibus scholasticis asseritur in 1.
+              <lb ed="#D" n="49"/>dist. 37. &amp; ab omnibus Doctoribus sacris, quorum
+              <lb ed="#D" n="50"/>testimonia vide illic apud Magistrum, praesertim
+              <lb ed="#D" n="51"/>vide Augustinum lib. 1. confes. c. 2. &amp; 3. Et probatur
+              con<lb ed="#D" n="52" break="no"/>clusio ex scriptura Iere. 23. Caelum &amp;terram ego
+              im<lb ed="#D" n="53" break="no"/>pleo. Sap. 1. Spiritus Domini repleuit orbem
+              ter<lb ed="#D" n="54" break="no"/>rarum, &amp; hoc quod continet omnia scientiam
+              ha<lb ed="#D" n="55" break="no"/>bet vocis. Et potissime in Psalm. 138. Quo ibo a
+              <lb ed="#D" n="56"/>spiritu tuo, &amp; quo a facie tua fugiam? Si ascendero
+              <lb ed="#D" n="57"/>in caelum, tu illic es: si descendero in infernum, ades
+              <lb ed="#D" n="58"/>&amp;c. Et actorum 17. inquit Paulus de ipso Deo, non
+              <lb ed="#D" n="59"/>longe est ab vnoquoque nostrum, in ipso enim
+              viui<lb ed="#D" n="60" break="no"/>mus, mouemur, &amp; sumus. Et ratione probatur
+              con<cb ed="#D" n="b"/><lb ed="#D" n="61" break="no"/>clusio. Quia Deus secundum fidem &amp; rationem
+              na<lb ed="#D" n="62" break="no"/>turalem est immutabilis, ergo est in omnibus rebus
+              <lb ed="#D" n="63"/>creatis. Consequentia probatur. Nam Deus potest
+              <lb ed="#D" n="64"/>esse in aliqua creatura, quae iam est, ergo si modo
+              <lb ed="#D" n="65"/>non est in illa erit mutabilis. Confirmatur. Deus
+              se<lb ed="#D" n="66" break="no"/>cundum rationem naturalem est infinitus per
+              es<lb ed="#D" n="67" break="no"/>sentiam vt probauimus, ergo est in omnibus rebus
+              <lb ed="#D" n="68"/>secundum suam essentiam. Consequentia probatur.
+              <lb ed="#D" n="69"/>Quia si diuina essentia non est vbique &amp; est
+              alicu<lb ed="#D" n="70" break="no"/>bi, non erit infinita, ergo aut negandum est, Deum
+              <lb ed="#D" n="71"/>posse esse in aliqua creatura, aut concedendum,
+              <lb ed="#D" n="72"/>quod est in omnibus. Vide plures rationes apud
+              <lb ed="#D" n="73"/>D. Tho. lib. 5. contra gent. c. 68. Sed potissima
+              ra<lb ed="#D" n="74" break="no"/>tio est, qua D. Tho. vtitur in hoc articulo.
+            </p>
+            <div xml:id="dbzsth-a25tz7-Dd1e254">
+              <head xml:id="dbzsth-a25tz7-Hd1e256">Dubium 1</head>
+              <head xml:id="dbzsth-a25tz7-Hd1e258" type="question-title">An ratio D. Thomae sit sufficiens</head>
+              <p xml:id="dbzsth-a25tz7-d1e261">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro explicatione conclusionis D. Thom.
+                <lb ed="#D" n="76"/>dubitatur, an huiusmodi ratio sit sufficiens?
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e269">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur pro parte negatiua. Primo, Deus
+                po<lb ed="#D" n="78" break="no"/>test operari vbi non est, ergo non est bona
+                conse<lb ed="#D" n="79" break="no"/>quentia, in qua colligitur Deum esse in omnibus
+                <lb ed="#D" n="80"/>rebus, quia in omnibus operatur. Antecedens
+                pro<lb ed="#D" n="81" break="no"/>batur. Quia posset Deus modo producere angelum
+                <lb ed="#D" n="82"/>extra totum vniuersum, vbi prorsus nihil est, ergo
+                <lb ed="#D" n="83"/>Deus operabitur, vbi non est.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e288">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Voluntas Dei aequaliter se habet ad
+                <lb ed="#D" n="85"/>propinquum &amp; remotum, sed Deum operari nihil
+                <lb ed="#D" n="86"/>aliud est, quam Deum velle esse aliquid, ergo Deu
+                <lb ed="#D" n="87"/>operari ita se habet ad remotum, sicut ad
+                propin<lb ed="#D" n="88" break="no"/>quum.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e303">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Prius est creaturam produci a
+                <lb ed="#D" n="90"/>Deo quam quod Deus sit illi praesens, ergo poterit
+                <lb ed="#D" n="91"/>Deus illam producere, &amp; non esse illi praesens.
+                <lb ed="#D" n="92"/>Consequentia probatur quia id quod est prius, non
+                <lb ed="#D" n="93"/>dependet a posteriori, ergo poterit esse sine illo.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e317">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Agentia naturalia non
+                opor<lb ed="#D" n="95" break="no"/>tet, vt sint praesentia in suis effectibus: sed sufficit
+                <lb ed="#D" n="96"/>esse praesentia secundum virtutem, aut contingant,
+                <lb ed="#D" n="97"/>secundum quantitatis coniunctionem. v. g. Sol
+                se<lb ed="#D" n="98" break="no"/>cundum virtutem propriam producit effectum in
+                <lb ed="#D" n="99"/>visceribus terrae, vbi non est secundum
+                substan<lb ed="#D" n="100" break="no"/>tiam. Similiter ignis agit in lignum, in quo non est
+                <lb ed="#D" n="101"/>secundum substantiam, sed est illi propinquus, ergo
+                <lb ed="#D" n="102"/>ex co quod Deus operetur intime in omnibus
+                re<lb ed="#D" n="103" break="no"/>bus, non colligitur sufficienter, quod sit in illis per
+                <lb ed="#D" n="104"/>suam substantiam.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e344">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quinto. Non in omnibus rebus
+                ope<lb ed="#D" n="106" break="no"/>ratur Deus immediatione suppositi, ergo non est
+                <lb ed="#D" n="107"/>in omnibus secundum substantiam. Antecedens
+                <lb ed="#D" n="108"/>multi ex Thomistis concedunt. Et probatur. Quia
+                <lb ed="#D" n="109"/>Deus producit hominem mediante homine, quod
+                <lb ed="#D" n="110"/>est agens particulare, cui assimilatur effectus
+                vni<lb ed="#D" n="111" break="no"/>uoce, ergo in productione hominis immediatum
+                <lb ed="#D" n="112"/>suppositum operans est alius homo, ac per consequens
+                <lb ed="#D" n="113"/>Deus non operatur immediatione suppositi, neque
+                <lb ed="#D" n="114"/>erit immediate in effectu per essentiam suam, siqui.
+                <lb ed="#D" n="115"/>dem in Deo non distinguitur suppositum &amp; natura.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e371">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Sexto arguitur. Esse rerum non est proprius
+                ef<lb ed="#D" n="117" break="no"/>fectus Dei, ita vt vniuersaliter sine media causa
+                <lb ed="#D" n="118"/>Deus sit causa essendi omnis rei, ergo inde non
+                se<lb ed="#D" n="119" break="no"/>quitur, Deum esse intime in omni re immediate.
+                <lb ed="#D" n="120"/>Antecedens probatur primo, quia forma rei est quae
+                <lb ed="#D" n="121"/>dat esse rei. Secundo, quia agens particulare est
+                <lb ed="#D" n="122"/>causa efficiens particularis effectus vt sit, v. g. Ignis
+                <lb ed="#D" n="123"/>facit esse hunc ignem, siquidem generat hunc
+                <lb ed="#D" n="124"/>ignem, ergo non solus Deus est causa essendi per
+                <lb ed="#D" n="125"/>seipsum omnis rei.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e396">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> In hac difficultate Scotus in 1. dist. 37. q. vnica,
+                <lb ed="#D" n="127"/>quamuis conueniat in conclusione, negat tamen
+                <lb ed="#D" n="128"/>sufficientiam rationis D. Thom. propter quaedam
+                <lb ed="#D" n="129"/>ex praedictis argumentis. Et Ioannes de Basolis
+                <lb ed="#D" n="130"/>ibidem affirmat, non posse probari ratione
+                <pb ed="#D" n="136"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>naturali Deum esse in omnibus rebus, sed tantumy
+                <lb ed="#D" n="2"/>auctoritatibus confirmari.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e419">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro huius decisione sit conclusio certa.
+                Suf<lb ed="#D" n="4" break="no"/>ficienter ratione naturali demonstratur Deum esse
+                <lb ed="#D" n="5"/>in omnibus rebus. Probatur ex illo Psal. vbi supra.
+                <lb ed="#D" n="6"/>Etenim illuc manus tua deducet me: &amp; tenebit me
+                <lb ed="#D" n="7"/>dextera tua. vbi propheta rationem reddit, quare
+                <lb ed="#D" n="8"/>non possit fugere &amp; distare a Deo, ex dimina
+                opera<lb ed="#D" n="9" break="no"/>tione circa se ipsum. Item actor. 17. eadem
+                ratio<lb ed="#D" n="10" break="no"/>ne concludit Apostolus Deum non longe esse at
+                <lb ed="#D" n="11"/>vnoquoque nostrum, quia in ipso viuimus,
+                moue<lb ed="#D" n="12" break="no"/>mur, &amp; sumus. Imo etiam Doctores sacri in
+                di<lb ed="#D" n="13" break="no"/>stinctione citata apud magistrum eadem ratione
+                v<lb ed="#D" n="14" break="no"/>tuntur, vt asserant Deum esse vbique. Vide
+                speciali<lb ed="#D" n="15" break="no"/>ter Amb. l. 1. de Spiritu sancto c. 7. Hylar. 1. 8 de trin
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e452">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Pro solutione argumentorum notandum est
+                <lb ed="#D" n="17"/>primo, quod quamuis in agentibus naturalibus
+                <lb ed="#D" n="18"/>non semper sit necesse, quod agens sit praesens
+                se<lb ed="#D" n="19" break="no"/>cundum substantiam in omni re, in qua operatur,
+                <lb ed="#D" n="20"/>sed sufficit secundum virtutem sit praesens v. g Sol
+                <lb ed="#D" n="21"/>sufficit, quod sit praesens virtualiter in
+                mineralibus<lb ed="#D" n="22" break="no"/>productis in visceribus terrae, tamen in ea re, in qua
+                <lb ed="#D" n="23"/>immediate producit effectum, oportet quod agens
+                <lb ed="#D" n="24"/>sit praesens illi secundum substantiam suam, sicut
+                <lb ed="#D" n="25"/>sol secundum suam substantiam est praesens
+                imme<lb ed="#D" n="26" break="no"/>diate orbi, quem immediate illuminat.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e479">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod sicut in rebus
+                corporali<lb ed="#D" n="28" break="no"/>bus agens corporeum sit praesens ipsi passo &amp;
+                effe<lb ed="#D" n="29" break="no"/>ctui per contactum propriae quantitatis, ita agens
+                <lb ed="#D" n="30"/>spirituale fit praesens passo per contactum
+                virtua<lb ed="#D" n="31" break="no"/>lem, vel per applicationem propriae virtutis. Est
+                ta<lb ed="#D" n="32" break="no"/>men differentia inter agentia spiritualia &amp;
+                corpo<lb ed="#D" n="33" break="no"/>ralia, quod haec per coniunctionem quantitatis sunt
+                <lb ed="#D" n="34"/>praesentia ei, in quod agunt, non tamen dicuntur
+                <lb ed="#D" n="35"/>esse in illo, quia quantitas vnius corporis non est
+                in<lb ed="#D" n="36" break="no"/>tra aliud corpus. At spiritualia agentia per
+                virtua<lb ed="#D" n="37" break="no"/>lem contactum sunt praesentia subiecto in quod
+                <lb ed="#D" n="38"/>immediate agunt, ita vt sint in illo. Sicut angelus
+                <lb ed="#D" n="39"/>dicitur esse in orbe caelesti, quem mouet. Ratio
+                hu<lb ed="#D" n="40" break="no"/>ius est, quia contactus virtutis spiritualis intus est,
+                <lb ed="#D" n="41"/>vbi est effectus Virtus autem ipsa, vel est in
+                sub<lb ed="#D" n="42" break="no"/>stantia spirituali, velut in subiecto, vel est ipsa
+                essen<lb ed="#D" n="43" break="no"/>tia &amp; substantia Dei agentis, ergo vbi fuerit talis
+                vir<lb ed="#D" n="44" break="no"/>tus, erit &amp; substantia agentis.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e522">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta respondetur.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e528">
+                <lb ed="#D" n="46"/>Ad primum nego antecedens. Ad probationem
+                <lb ed="#D" n="47"/>concedo antecedens, &amp; nego consequentiam, si
+                <lb ed="#D" n="48"/>consequens intelligatur in sensu composito, scilicet
+                <lb ed="#D" n="49"/>quod Deus operetur aliquid, &amp; non sit in illo quod
+                <lb ed="#D" n="50"/>operatur. Eo enim ipso, quod operatum incipit
+                <lb ed="#D" n="51"/>esse, statim Deus est in illo, bene tamen poterit
+                <lb ed="#D" n="52"/>Deus operari vbi modo non est.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e546">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod respectu Dei
+                <lb ed="#D" n="54"/>nihil est remotum, quantum ad hoc, quod est Deum
+                <lb ed="#D" n="55"/>esse in illo, vt explicat D. Tho. ad tertium. Non
+                <lb ed="#D" n="56"/>enim pertinet ad perfectionem agentis naturalis vr
+                <lb ed="#D" n="57"/>operetur, quod agat in aliquid distans non agendo
+                <lb ed="#D" n="58"/>in medium. Est autem maior virtus, vt agat agens
+                <lb ed="#D" n="59"/>intime in omnibus, &amp; existat in illis iuxta illud
+                <lb ed="#D" n="60"/>Sap. 7. Attingit autem vbique propter suam mundi
+                <lb ed="#D" n="61"/>ciem, id est, simplicitatem. Et c. 8. Attingit a fine
+                <lb ed="#D" n="62"/>vsque ad finem fortiter, &amp; disponit omnia suauiter
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e571">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium, quod est Scoti vbi supra,
+                respon<lb ed="#D" n="64" break="no"/>detur primo. Nego antecedens, imo ratio quare
+                <lb ed="#D" n="65"/>Deus est praesens suae creaturae, est, quia dat esse. &amp;
+                <lb ed="#D" n="66"/>conseruat illud. Secundo respondetur, nego
+                conse<lb ed="#D" n="67" break="no"/>quentiam. Ad probationem dicitur, quod aliqua
+                <lb ed="#D" n="68"/>sunt posteriora, quae necessario sequuntur ex
+                prio<lb ed="#D" n="69" break="no"/>ribus, quamuis priora non dependeant a posterio.
+                <lb ed="#D" n="70"/>ribus. v. g. Prius est auxilium Dei quam motio
+                li<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>beri arbitrij, neque dependet a libero arbitrio, &amp;
+                <lb ed="#D" n="72"/>tame necessario sequitur motio liberi arbitrij ex
+                ta<lb ed="#D" n="73" break="no"/>li auxilio, necessitate consequ. non consequentis.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e601">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum concedo antecedens, &amp; nego
+                con<lb ed="#D" n="75" break="no"/>sequentiam quia naturalia agentia propter suam
+                <lb ed="#D" n="76"/>materialitatem &amp; imperfectionem egent aliquando
+                <lb ed="#D" n="77"/>operari quibusdam mediis, neque possent illabi in
+                <lb ed="#D" n="78"/>tra passum, quamuis quantitate contingant, sed
+                <lb ed="#D" n="79"/>mediante vna parte passi aliam mouent, v. g. ignis
+                <lb ed="#D" n="80"/>calefacit partes ignis remotiores mediantibus
+                pro<lb ed="#D" n="81" break="no"/>pinquioribus: sed quia Deus intime producit, &amp;
+                <lb ed="#D" n="82"/>conseruat esse rei se solo, bene colligitur, quod sit
+                <lb ed="#D" n="83"/>intime in omnibus.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e626">
+                <lb ed="#D" n="84"/>Ad quintum nego antecedens, simpliciter
+                loquen<lb ed="#D" n="85" break="no"/>do Ad probationem dicitur nego consequentiam.
+                <lb ed="#D" n="86"/>Quamuis enim homo sit immediatum suppositum
+                <lb ed="#D" n="87"/>respectu aliorum naturalium agentium &amp;
+                vniuer<lb ed="#D" n="88" break="no"/>salium, tamen respectu Dei non est immediatum, sed
+                <lb ed="#D" n="89"/>ipse Deus est intimius, immediatiusque secundum
+                <lb ed="#D" n="90"/>suam substantiam in omni effectu, quia Deus est
+                <lb ed="#D" n="91"/>causa totius entis &amp; ipsius esse, respectu cuius solus
+                <lb ed="#D" n="92"/>Deus est causa efficiens &amp; conseruans.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e648">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro maiori difficultatis intelligentia, &amp; pro
+                <lb ed="#D" n="94"/>solutione ad sextum argumentum, operaepretium
+                <lb ed="#D" n="95"/>est referre varias sententias Thomistarum in
+                expli<lb ed="#D" n="96" break="no"/>catione huius puncti.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e660">
+                <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Ferrar lib. 3 cont. gent. c. 70. arbitratur colligi
+                <lb ed="#D" n="98"/>ex doctrina D. Tho. illic ad primum argumentum
+                <lb ed="#D" n="99"/>non esse inconueniens vt idem effectus sit
+                imme<lb ed="#D" n="100" break="no"/>diate ab vtroque, scilicet a Deo, &amp; ab agente
+                infe<lb ed="#D" n="101" break="no"/>riore, licet alio &amp; alio modo. A Deo quidem
+                im<lb ed="#D" n="102" break="no"/>mediatione virtutis, ab inferiore autem agente
+                im<lb ed="#D" n="103" break="no"/>mediatione suppositi. Et haec sententia videtur esse
+                <lb ed="#D" n="104"/>D. Tho. illic. Ait enim quod in quolibet agente est
+                <lb ed="#D" n="105"/>duo considerare scilicet rem ipsam qua agit, &amp;
+                vir<lb ed="#D" n="106" break="no"/>tutem quae agit sicut ignis calefacit per calorem.
+                <lb ed="#D" n="107"/>Virtus autem inferioris agentis dependet a virtute
+                <lb ed="#D" n="108"/>superioris agentis, inquantum superius agens dat
+                <lb ed="#D" n="109"/>virtutem ipsam inferiori agenti, per quam agit, vel
+                <lb ed="#D" n="110"/>conseruat eam, vel applicat. Opportet igitur, quod
+                <lb ed="#D" n="111"/>actio inferioris agentis sit ab eo per virtutem
+                pro<lb ed="#D" n="112" break="no"/>priam &amp; per virtutem omnium superiorum
+                agen<lb ed="#D" n="113" break="no"/>tium: agit enim in virtute omnium: &amp; sicut agens
+                <lb ed="#D" n="114"/>infimum inuenitur immediatum actiuum, ita
+                vir<lb ed="#D" n="115" break="no"/>tus primi agentis inuenitur immediata ad
+                produ<lb ed="#D" n="116" break="no"/>cendum effectum, qui a de se est productiua
+                effe<lb ed="#D" n="117" break="no"/>ctus. Hactenus D. Thomas.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e709">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> Caietanus vero media via videtur procedere.
+                <lb ed="#D" n="119"/>Ait enim in hoc at. quod conclusio D. Th. non
+                in<lb ed="#D" n="120" break="no"/>telligitur solum de immediatione virtutis, sed de
+                <lb ed="#D" n="121"/>ipso Deo secundum seipsum, ita, vt sit in omnibus
+                <lb ed="#D" n="122"/>agens immediate suppositaliter, id est, proximum
+                <lb ed="#D" n="123"/>&amp; propinquissimum suppositaliter, ita quod inter
+                <lb ed="#D" n="124"/>Deum &amp; quamlibet rem nullum mediet
+                supposi<lb ed="#D" n="125" break="no"/>tum agens illam.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e730">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Dicit secundo quod illud dictum D. Tho quod
+                <lb ed="#D" n="127"/>esse creatum est proprius effectus Dei, dupliciter
+                <lb ed="#D" n="128"/>potest intelligi Vno modo vt proprium
+                distingua<lb ed="#D" n="129" break="no"/>tur contra commune: &amp; sic sensus est, quod esse, est
+                <lb ed="#D" n="130"/>effectus a solo Deo proueniens excludendo
+                om<lb ed="#D" n="131" break="no"/>nem mediam causam effectiuam. Alio modo vt
+                <lb ed="#D" n="132"/>proprium accipiatur vt distinguitur contra alienum,
+                <lb ed="#D" n="133"/>alienum autem in proposito dicit esse, omne quod
+                <lb ed="#D" n="134"/>per aliud inest, etiam si per se insit: &amp; sic proprium
+                <lb ed="#D" n="135"/>idem significat, quod per se primo. Et in hoc
+                secun<lb ed="#D" n="136" break="no"/>do sensu intelligit D. Tho, non autem in primo.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e758">
+                <lb ed="#D" n="137"/><milestone ed="#D" unit="p" rend="indent"/> Dicit tertio quod esse, est proprius seu per sc
+                <lb ed="#D" n="138"/>primo effectus Dei, quia solus Deus potest
+                om<lb ed="#D" n="139" break="no"/>nia facere, quae exiguntur, vt aliquid sit. Vnde
+                <lb ed="#D" n="140"/>colligit, quod cum omnis res fit materialis,
+                <pb ed="#D" n="137"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>vel immaterialis; si materialis est requiritur ad esse
+                <lb ed="#D" n="2"/>eius materia, quae a solo Deo creatur &amp;
+                conserua<lb ed="#D" n="3" break="no"/>tur, si vero immaterialis fuerit, a solo Deo totaliter
+                <lb ed="#D" n="4"/>est, vnde patet, quod in omni re est aliquid produ
+                <lb ed="#D" n="5"/>ctuin &amp; conseruatum a solo Deo proxime &amp; im.
+                <lb ed="#D" n="6"/>mediate mmediatione suppositi: &amp; propterea
+                <lb ed="#D" n="7"/>Deus dicitur agens immediatione etiam suppositi.
+                <lb ed="#D" n="8"/>Nam in rebus materialibus saltim ipsam materiam
+                <lb ed="#D" n="9"/>solus Deus producit &amp; conseruat. Non enim opus
+                <lb ed="#D" n="10"/>est, quod sit Deus immediatum agens omnium
+                <lb ed="#D" n="11"/>quo ad omnia, sed sufficit quo ad aliquid.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e798">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Dicit tandem circa solutionem ad tertium quod
+                <lb ed="#D" n="13"/>educere formam de potentia materiae non facit
+                <lb ed="#D" n="14"/>Deus immediate immediatione suppositi, sed
+                so<lb ed="#D" n="15" break="no"/>lum virtutis.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e810">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Nobis tamen neutra sententia omnino placet
+                <lb ed="#D" n="17"/>Et quidem contra sententiam Ferra, arguit hic Caiet.
+                <lb ed="#D" n="18"/>Primo, quia fi Deus non esset proximum agens, &amp;
+                <lb ed="#D" n="19"/>mouens omnia, non recte subsumeret D. Tho. sub
+                <lb ed="#D" n="20"/>illa maiori, omne agens coniungitur ei in quod
+                <lb ed="#D" n="21"/>immediate agit, ergo intelligit D. Tho se loqui de
+                <lb ed="#D" n="22"/>Deo vt est agens secundum seipsum, existens in
+                re<lb ed="#D" n="23" break="no"/>bus &amp; non secundum virtutem.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e831">
+                Item arguit
+                Caie<lb ed="#D" n="24" break="no"/>tanus, quia ex sola immediatione virtutis non in
+                <lb ed="#D" n="25"/>fertur conclusio D Thom, scilicet, quod Deus
+                se<lb ed="#D" n="26" break="no"/>cundum seipsum sit in omnibus rebus. Nam etiam
+                <lb ed="#D" n="27"/>sol operatur immediatius immediatione
+                virtuti<lb ed="#D" n="28" break="no"/>quam ignis, &amp; tamen secundum seipsum non est
+                <lb ed="#D" n="29"/>immediatius in effectu. Nihilominus dicimus nos
+                <lb ed="#D" n="30"/>illam consequentiam esse materialiter bonam,
+                sci<lb ed="#D" n="31" break="no"/>licet loquendo de ipso Deo. Et ratio est. Quia
+                vir<lb ed="#D" n="32" break="no"/>tus Dei ad agendum est sua ipsius substantia, ergo
+                <lb ed="#D" n="33"/>si immediate agit immediatione virtutis,
+                operabi<lb ed="#D" n="34" break="no"/>tur etiam immediatione propriae substantiae.
+                Pro<lb ed="#D" n="35" break="no"/>pterea, non obstant verba D. Thom. citata pro
+                <lb ed="#D" n="36"/>sententia Ferrariensis, scilicet, quod idem effectus
+                <lb ed="#D" n="37"/>est immediate ab vtroque licet alio &amp; alio modo.
+                <lb ed="#D" n="38"/>Nam modus, quo Deus concurrit immediatione
+                <lb ed="#D" n="39"/>virtutis, non excludit quod concurrat
+                immediatio<lb ed="#D" n="40" break="no"/>ne suppositi: imo, quia virtus immediate
+                concur<lb ed="#D" n="41" break="no"/>rens, est ipse Deus, colligitur, quod Deus
+                imme<lb ed="#D" n="42" break="no"/>diate concurrat secundum seipsum.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e875">
+                Confirmatur
+                <lb ed="#D" n="43"/>Quia si immediatus concursus excluderet alterius
+                <lb ed="#D" n="44"/>rei concursum mediatum, non concurreret Deus
+                <lb ed="#D" n="45"/>immediatione virtutis ad efficiendum calidum,
+                <lb ed="#D" n="46"/>quando mediante igne concurrit, ergo sicut virtus
+                <lb ed="#D" n="47"/>ignis media non excludit immediationem virtutis
+                <lb ed="#D" n="48"/>Dei: ita neque suppositum ignis medium excludit
+                <lb ed="#D" n="49"/>immediationem suppositi Dei. Vt in resolutione
+                <lb ed="#D" n="50"/>quaestionis explicabimus.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e895">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Iam vero contra Caietanum probatur quod
+                so<lb ed="#D" n="52" break="no"/>lus Deus sit causa essendi omnibus rebus non
+                so<lb ed="#D" n="53" break="no"/>lum materialibus, sed etiam immaterialibus, non
+                <lb ed="#D" n="54"/>solum quatenus competit ipsum esse materiae: sed
+                <lb ed="#D" n="55"/>etiam quatenus competit formae, &amp; toti composito
+                <lb ed="#D" n="56"/>subsistenti. Et quidem de immaterialibus Caiet.
+                <lb ed="#D" n="57"/>ipse fatetur, quod solus Deus est causa essendi
+                quan<lb ed="#D" n="58" break="no"/>tum ad omnia. De materialibus vero probatur,
+                <lb ed="#D" n="59"/>quia esse rerum materialium non immediate
+                com<lb ed="#D" n="60" break="no"/>petit materiae: neque enim per se creatur, vel
+                con<lb ed="#D" n="61" break="no"/>seruatur a Deo vt docet D. Thom. 1. p. q. 45. ar. 4.
+                <lb ed="#D" n="62"/>Sed prius competit formae, vel toti composito,
+                er<lb ed="#D" n="63" break="no"/>go cum generatur ignis non potest dici, quod Deus
+                <lb ed="#D" n="64"/>solus est causa esse materiae efficiens, &amp; non ipsius
+                <lb ed="#D" n="65"/>esse formae aut compositi: siquidem est vnicum esse
+                <lb ed="#D" n="66"/>quod per prius recipitur in composito, vel in
+                for<lb ed="#D" n="67" break="no"/>ma quam in materia. Proprie enim creata funt
+                sub<lb ed="#D" n="68" break="no"/>sistentia, vt ait D. Tho. supra.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e939">
+                Item ex sententia
+                <lb ed="#D" n="69"/>Caiet, sequitur, quod Deus intime non sit in leone
+                <lb ed="#D" n="70"/>sicut est in angelo. Probatur sequela. Quoniam
+                se<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>cundum Caiet, non tam intime &amp; immediate
+                ope<lb ed="#D" n="72" break="no"/>ratur in leone, dum generatur, &amp; conseruatur, sicut
+                <lb ed="#D" n="73"/>in angelo dum creatur &amp; conseruatur: quoniam in
+                <lb ed="#D" n="74"/>leone immediate est causa efficiens solius materiae
+                <lb ed="#D" n="75"/>immediatione suppositi, in angelo vero totaliter
+                <lb ed="#D" n="76"/>est causa efficiens, vtroque modo immediatione
+                <lb ed="#D" n="77"/>virtutis &amp; suppositi, ergo non tam intime existit
+                <lb ed="#D" n="78"/>in leone sicut in angelo. Consequenna probatur.
+                <lb ed="#D" n="79"/>Quia ratio existendi in rebus Deo, est ipsa
+                opera<lb ed="#D" n="80" break="no"/>tio. Inde enim probat D. Tho. quod intime est in
+                <lb ed="#D" n="81"/>rebus, quia operatur intime ipsum esse rerum.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e971">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Dicendum est igitur, quod differentia quam D.
+                <lb ed="#D" n="83"/>Tho. assignat inter Deum agentem immediate, &amp;
+                in<lb ed="#D" n="84" break="no"/>ter inferius agens immediate respectu eiusdem
+                ef<lb ed="#D" n="85" break="no"/>fectus, consistit in hoc, quod inferius agens solum
+                <lb ed="#D" n="86"/>concurrit immediate immediatione suppositi.
+                <lb ed="#D" n="87"/>Deus autem concurrit isto modo, &amp; etiam
+                imme<lb ed="#D" n="88" break="no"/>diatione virtutis propriae: imo omni
+                immediatio<lb ed="#D" n="89" break="no"/>ne suppositi, quia immediatione virtutis propriae,
+                <lb ed="#D" n="90"/>quia sua virtus est sua substantia.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e994">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Et si quis obijciat quomodo duo agentia
+                pos<lb ed="#D" n="92" break="no"/>sunt esse immediata immediatione suppositi.
+                Res<lb ed="#D" n="93" break="no"/>pondetur, quia vtrumque seipso vnitur suo modo
+                <lb ed="#D" n="94"/>ad effectum immediatum v. g. corpus corpori
+                vni<lb ed="#D" n="95" break="no"/>tur sua quantitate, spiritus vero sua virtute
+                opera<lb ed="#D" n="96" break="no"/>tiua, imo etiam duo spiritus possunt agere immediate
+                <lb ed="#D" n="97"/>immediatione suppositi maxime si sint
+                subordina<lb ed="#D" n="98" break="no"/>ti. v. g. angelus mouens orbem &amp; Deus sunt in orbe
+                <lb ed="#D" n="99"/>moto immediate immediatione suppositi, angelus
+                <lb ed="#D" n="100"/>autem respectu Dei non agit quidquam immediate
+                <lb ed="#D" n="101"/>immediatione virtutis: quia ipse mouet in Dei
+                vir<lb ed="#D" n="102" break="no"/>tute. Ex quo sequitur, quod simpliciter loquendo
+                so<lb ed="#D" n="103" break="no"/>lus Deus agit immediatione virtutis, alia vero
+                agen<lb ed="#D" n="104" break="no"/>tia dicuntur immediate agere immediatione
+                vir<lb ed="#D" n="105" break="no"/>tutis respectu huius vel alterius agentis &amp; non
+                res<lb ed="#D" n="106" break="no"/>pectu omnium agentium. His suppositis.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1032">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum respondetur nego antecedens. Si
+                lo<lb ed="#D" n="108" break="no"/>quamur de esse absolute inquantum est esse, non
+                <lb ed="#D" n="109"/>inquantum est tale, vel taliter limitatum ad speciem,
+                <lb ed="#D" n="110"/>vel indiuiduum. Ad primam probationem illius
+                <lb ed="#D" n="111"/>antecedentis nego formam per seipsam esse
+                forma<lb ed="#D" n="112" break="no"/>lem causam essendi, idest, existendi, alias substantia
+                <lb ed="#D" n="113"/>per suam essentiam esset, scilicet per partem
+                essen<lb ed="#D" n="114" break="no"/>tiae, quae est forma.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1053">
+                Item nego quod ab ipsa forma
+                <lb ed="#D" n="115"/>substantiali dimanet secundario ipsum esse
+                tan<lb ed="#D" n="116" break="no"/>quam effectus secundarius formalis, hoc enim
+                im<lb ed="#D" n="117" break="no"/>plicat. Probatur. Quia vt forma substantialis esset
+                <lb ed="#D" n="118"/>radix essendi oportebat ipsam esse aliquid
+                perfe<lb ed="#D" n="119" break="no"/>ctius ipso esse dimanante, quod est impossibile,
+                <lb ed="#D" n="120"/>quia esse est prima actualitas omnis formae, &amp;
+                om<lb ed="#D" n="121" break="no"/>nis forma &amp; essentia creata se habet respectu esse,
+                <lb ed="#D" n="122"/>sicut potentia respectu actus, ergo non potest esse
+                <lb ed="#D" n="123"/>perfectius ipso esse, sed tantum erit capax ipsius
+                <lb ed="#D" n="124"/>esse, sicut est materia respectu formae.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1077">
+                Verum est
+                <lb ed="#D" n="125"/>tamen, quod postquam forma intelligitur actuari
+                <lb ed="#D" n="126"/>ipso esse, communicat illud materiae, cuius est
+                for<lb ed="#D" n="127" break="no"/>ma, ipsi vero formae praeter animam rationalem
+                <lb ed="#D" n="128"/>quae fit per creationem, communicatur esse a
+                super<lb ed="#D" n="129" break="no"/>posito, quod est recipiens esse, vt primo
+                subsi<lb ed="#D" n="130" break="no"/>stens. Ad secundam probationem respondetur
+                <lb ed="#D" n="131"/>quod nullum agens praeter Deum est causa ipsius
+                <lb ed="#D" n="132"/>esse, inquantum esse est actualitas entis,
+                in<lb ed="#D" n="133" break="no"/>quantum ens. Probatur. Quia fieri ens
+                inquan<lb ed="#D" n="134" break="no"/>tum ens, non potest, nisi ex non ente
+                simpli<lb ed="#D" n="135" break="no"/>citer, quod solus Deus potest facere. Dicendum
+                <lb ed="#D" n="136"/>ergo, quod solus Deus est causa efficiens entis, in
+                <lb ed="#D" n="137"/>quantum ens, quia solus ex nihilo facit, &amp;
+                con<lb ed="#D" n="138" break="no"/>seruat ens, inquantum ens.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1111">
+                Caeterum agens
+                particu<lb ed="#D" n="139" break="no"/>lare efficit rale ens, imo efficit hoc ens ex non hoc
+                <lb ed="#D" n="140"/>ente. Et nota, quod eo modo quo agentia creata
+                <pb ed="#D" n="138"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>concurrunt ad esse receptum in forma, vel
+                compo<lb ed="#D" n="2" break="no"/>sito scilicet determinando ipsum ad hoc esse in hac
+                <lb ed="#D" n="3"/>specie: ita ad esse, quod recipitur in materia hic &amp;
+                <lb ed="#D" n="4"/>nunc limitatum ab hac forma concurrunt. Et ratio
+                <lb ed="#D" n="5"/>est. Quia in substantia indiuiduali est tantum vnum
+                <lb ed="#D" n="6"/>esse existentiae, quod actuat formam &amp; materiam,
+                <lb ed="#D" n="7"/>&amp; compositum totum.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1137">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> Si quis autem obijciat, quod saltem quantum
+                <lb ed="#D" n="9"/>ad illam determinationem &amp; limitationem ipsius
+                <lb ed="#D" n="10"/>esse, sequitur, quod non concurrat Deus tam
+                im<lb ed="#D" n="11" break="no"/>mediate sicut ad esse simpliciter. Probatur
+                conse<lb ed="#D" n="12" break="no"/>quentia, quia concurrit mediante causa secunda
+                <lb ed="#D" n="13"/>efficiente. Respondetur, nego consequentiam
+                <lb ed="#D" n="14"/>quia ratio concursus pei ad esse causandum est
+                im<lb ed="#D" n="15" break="no"/>materialior &amp; simplicior, quam omnis alia ratio
+                a<lb ed="#D" n="16" break="no"/>gentis inferioris. Vnde attingit vsque ad omnem
+                <lb ed="#D" n="17"/>determinationem effectus magis intime quam
+                que<lb ed="#D" n="18" break="no"/>libet alia causa efficiens. Quemadmodum in
+                ratio<lb ed="#D" n="19" break="no"/>ne cognoscendi, Deus distincte cognoscit diuersas
+                <lb ed="#D" n="20"/>res etiam materiales, &amp; singulares, &amp; hoc ex eo
+                <lb ed="#D" n="21"/>quod cognoscit suam propriam essentiam &amp; suum
+                <lb ed="#D" n="22"/>esse: ita etiam quia per essentiam suam est ipsum
+                <lb ed="#D" n="23"/>esse, habet quod sit causa efficiens, non solum
+                ip<lb ed="#D" n="24" break="no"/>sius esse participati, sed etiam limitationis &amp;
+                sin<lb ed="#D" n="25" break="no"/>gularitatis ipsius tam immediate, atque si solus
+                <lb ed="#D" n="26"/>concurreret. Hoc autem quod diximus non
+                exclu<lb ed="#D" n="27" break="no"/>dit concursum creaturae, quoniam immediate non
+                <lb ed="#D" n="28"/>accipitur exclusiue, sed idem est atque intime &amp;
+                <lb ed="#D" n="29"/>independenter. De hac re vide D. Thom. 2 cont.
+                <lb ed="#D" n="30"/>gent. C. 21. vbi inquit, quod esse est proprius
+                effe<lb ed="#D" n="31" break="no"/>ctus Dei eo quod est vniuersalissimus effectus, &amp;
+                <lb ed="#D" n="32"/>ita debet respondere vniuersalissimae causae tanquam
+                <lb ed="#D" n="33"/>proprius effectus ipsius, de hoc infra erit sermo in
+                <lb ed="#D" n="34"/>q. 45. &amp; q. 104.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a25tz7-Dd1e1202">
+          <head xml:id="dbzsth-a25tz7-Hd1e1204">Articulus 2</head>
+          <head xml:id="dbzsth-a25tz7-Hd1e1206" type="question-title">Utrum Deus sit ubique</head>
+          <p xml:id="dbzsth-a25tz7-d1e1209">
+            <lb ed="#D" n="35"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="36"/>Vtrum Deus sit vbique.
+          </p>
+          <div xml:id="dbzsth-a25tz7-Dd1e1216">
+            <head xml:id="dbzsth-a25tz7-Hd1e1218">Summa textus</head>
+            <p xml:id="dbzsth-a25tz7-d1e1220">
+              <lb ed="#D" n="37"/>SVMMA TEXTVS
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e1225">
+              <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Deus est in loco sicut in omnibus alijs
+              <lb ed="#D" n="39"/>rebus dans illis esse &amp; virtutem lecatiuam.
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Deus est in loco inquantum
+              re<lb ed="#D" n="41" break="no"/>plet locum, non tamen vt corpus.
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e1238">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio ad tertium. Sicut anima est tota in
+              qua<lb ed="#D" n="43" break="no"/>libet parte corporis, ita totus Deus est in omnibus &amp;
+              singu<lb ed="#D" n="44" break="no"/>lis totalitate essentiae.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a25tz7-Dd1e1249">
+            <head xml:id="dbzsth-a25tz7-Hd1e1251">Commentarium</head>
+            <p xml:id="dbzsth-a25tz7-d1e1253">
+              <lb ed="#D" n="45"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e1258">
+              <lb ed="#D" n="46"/>Nota, quod prima conclusio si intelligatur de
+              <lb ed="#D" n="47"/>veris locis &amp; realibus certa est secundum fidem,
+              <lb ed="#D" n="48"/>vt patet ex testimonijs adductis, ar. 1. Secunda vero
+              <lb ed="#D" n="49"/>conclusio non ita est intelligenda, quod Deus
+              re<lb ed="#D" n="50" break="no"/>pleat locum circumscriptiue aut definitiue, sed
+              di<lb ed="#D" n="51" break="no"/>citur replere locum causaliter, non solum, quia dat
+              <lb ed="#D" n="52"/>esse loco &amp; virtutem locatiuam, sed etiam, quia dat
+              <lb ed="#D" n="53"/>esse omnibus contentis in loco, existens in illis &amp;
+              <lb ed="#D" n="54"/>faciens, vt contineantur loco.
+            </p>
+            <div xml:id="dbzsth-a25tz7-Dd1e1280">
+              <head xml:id="dbzsth-a25tz7-Hd1e1282">Dubium 1</head>
+              <head xml:id="dbzsth-a25tz7-Hd1e1284" type="question-title">Utrum Deus dicendus sit esse extra universum in locis imaginariis</head>
+              <p xml:id="dbzsth-a25tz7-d1e1287">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Dubium autem est. Vtrum Deus dicendus sit
+                <lb ed="#D" n="56"/>esse extra vniuersum in locis imaginarijs. Et
+                vide<lb ed="#D" n="57" break="no"/>tur quod sic. Substantia spiritualis dicitur esse in
+                <lb ed="#D" n="58"/>loco, quando ita habet applicatam suam virtutem
+                <lb ed="#D" n="59"/>operatiuam, vt absque sui mutatione possit operari
+                <lb ed="#D" n="60"/>quamuis actu non operetur, sed Deus ita habet
+                <lb ed="#D" n="61"/>suam virtutem extra totum orbem, vt sine
+                muta<lb ed="#D" n="62" break="no"/>tione sui, possit operari illic, ergo est ibi.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1308">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Si Deus non est extra totum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="64"/>mundum, sequitur quod sit in toto mundo
+                diffi<lb ed="#D" n="65" break="no"/>nitiue sicut anima in toto corpore, consequentia
+                <lb ed="#D" n="66"/>probatur. Quia existentia Dei non extenditur
+                vl<lb ed="#D" n="67" break="no"/>tra mundum, si non est extra mundum.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1325">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Si Deus non est extra totum
+                v<lb ed="#D" n="69" break="no"/>niuersum, sequitur quod si Deus moueret totum
+                <lb ed="#D" n="70"/>vniuersum ad alium locum imaginatium sursum,
+                <lb ed="#D" n="71"/>vel deorsum, quod ipsemet Deus moueretur per
+                <lb ed="#D" n="72"/>accidens ad motum vniuersi. Probatur sequentia.
+                <lb ed="#D" n="73"/>Quia Deus per motum illum vniuersi esset in alio
+                <lb ed="#D" n="74"/>loco &amp; discessisset a loco, in quo ante erat,
+                conse<lb ed="#D" n="75" break="no"/>quens est falsum, ergo.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1347">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Deus dicitur fuisse ante omne tempus
+                <lb ed="#D" n="77"/>&amp; extra omne tempus, ergo extra omnem locum
+                <lb ed="#D" n="78"/>dicendus est esse.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1357">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quinto. Ex sacra scriptura sequitur
+                <lb ed="#D" n="80"/>Deum non comprehendi a tota creaturarum
+                ma<lb ed="#D" n="81" break="no"/>china, iuxta illud. 3. Reg. 8 Si enim caelum &amp; cae li
+                <lb ed="#D" n="82"/>caelorum te capere non possunt, quanto magis
+                do<lb ed="#D" n="83" break="no"/>mus haec, quam aedificaui tibi? Et ita videtur
+                sen<lb ed="#D" n="84" break="no"/>tire D. Aug. 1. conf. 2. &amp; 3. c. &amp; lib. 7. C. 5. vbi
+                <lb ed="#D" n="85"/>contemplatur ipsum Deum vt mare infinitum,
+                in<lb ed="#D" n="86" break="no"/>tra quod est spongia, quam penetrat aqua maris,
+                <lb ed="#D" n="87"/>cui spongiae comparatur totus mundus, ergo Deus
+                <lb ed="#D" n="88"/>est extra totum mundum, sicut illud mare esset
+                ex<lb ed="#D" n="89" break="no"/>tra spongiam. Et lib. 11. de ciuitate c. 5. idem
+                vide<lb ed="#D" n="90" break="no"/>tur sentire. Eandem sententiam sequitur Caiet.
+                su<lb ed="#D" n="91" break="no"/>per illud Ioan. 12. Ego lux veni in mundum.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1389">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Sed in oppositum est, quod nulla creatura est
+                <lb ed="#D" n="93"/>extra caelum: sed Deus non est in nihilo, ergo non
+                <lb ed="#D" n="94"/>est extra caelum.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1399">
+                <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="indent"/> Confirmatur. Antequam Deus faceret
+                mun<lb ed="#D" n="96" break="no"/>dum nullibi erat, quia nihil erat vbi esset, ergo pari
+                <lb ed="#D" n="97"/>ratione modo non est extra mundum, quia nihil est
+                <lb ed="#D" n="98"/>extra mundum, vbi sit. Secundo. Deus non est in
+                <lb ed="#D" n="99"/>creaturis possibilibus, ergo multo minus dicetur
+                es<lb ed="#D" n="100" break="no"/>se in imaginarijs.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1416">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dubium Alexan. Alens. 1. p. q. 9.
+                mem<lb ed="#D" n="102" break="no"/>bro. 5. Scotus q. vnica D. Bonauentura, Capreol.
+                <lb ed="#D" n="103"/>in 1. dist. 37. dicunt quod actu non est Deus nisi in
+                <lb ed="#D" n="104"/>veris locis, in imaginarijs vero est in potentia non
+                <lb ed="#D" n="105"/>in actu. Nobis tamen duo videntur dicenda.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1430">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Vnde sit prima conclusio. Deus non est actu in
+                <lb ed="#D" n="107"/>loco extra caelum. Probatur. quia non est locus
+                <lb ed="#D" n="108"/>extra caelum. Item probatur. Quia extra caelum
+                <lb ed="#D" n="109"/>non est per essentiam, praesentiam, &amp; potentiam,
+                <lb ed="#D" n="110"/>ergo nullo modo est. Antecedens probatur ex D.
+                <lb ed="#D" n="111"/>Tho. art. 3. huius quaestionis ex definitione horum
+                <lb ed="#D" n="112"/>trium modorum, quorum nullus verificatur de Deo
+                <lb ed="#D" n="113"/>extra vniuersum.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1452">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Deus est extra caelum, sed
+                <lb ed="#D" n="115"/>non in aliquo alio, quam in seipso, sicut erat ab
+                ae<lb ed="#D" n="116" break="no"/>terno, &amp; sicut dicitur esse ante mundum, ita est
+                ex<lb ed="#D" n="117" break="no"/>tra mundum. Haec conclusio potius indiget
+                expli<lb ed="#D" n="118" break="no"/>catione quam probatione. Nam particula, extra,
+                <lb ed="#D" n="119"/>potest dupliciter accipi. Vno modo vt designet
+                ali<lb ed="#D" n="120" break="no"/>quid reale extra mundum, vbi sit Deus &amp; hoc
+                mo<lb ed="#D" n="121" break="no"/>do Deus non est extra mundum. Alio modo
+                po<lb ed="#D" n="122" break="no"/>test accipi extra, pro hoc, quod est non intra
+                limi<lb ed="#D" n="123" break="no"/>tate: &amp; sic Deus est extra vniuersum, quia excedit
+                <lb ed="#D" n="124"/>ipsum: non enim virtus operatiua Dei limitatur in
+                <lb ed="#D" n="125"/>hoc vniuerso. Et hoc concedimus argumentis
+                fa<lb ed="#D" n="126" break="no"/>ctis pro parte affirmatiua. Nam primum
+                argumen<lb ed="#D" n="127" break="no"/>tum non probat, quod Deus habeat extra
+                mun<lb ed="#D" n="128" break="no"/>dum applicatam virtutem operandi. Secundum
+                <lb ed="#D" n="129"/>vero argumentum facile soluitur. Non enim
+                diffi<lb ed="#D" n="130" break="no"/>nitur Deus in mundo, quia potest esse extra
+                mun<lb ed="#D" n="131" break="no"/>dum.
+              </p>
+              <p xml:id="dbzsth-a25tz7-d1e1495">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> Circa tertium argumentum nota, quod
+                vniuer<lb ed="#D" n="133" break="no"/>sum non potest moueri localiter motu aliquo
+                re<pb ed="#D" n="139"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>cto, nisi Deus crearet spatium reale, vel terminum
+                <lb ed="#D" n="2"/>realem, ad quem moueretur, &amp;oppositum huius est
+                <lb ed="#D" n="3"/>imaginarium. Quia motus localis verus &amp; realis
+                <lb ed="#D" n="4"/>necesse est, vt sit ad terminum realem &amp; verum: sed
+                <lb ed="#D" n="5"/>extra totum vniuersum nullus est terminus realis
+                <lb ed="#D" n="6"/>verus, ad quem moueatur vniuersum, ergo nullus
+                <lb ed="#D" n="7"/>erit motus localis rectus. Caetera autem
+                argumen<lb ed="#D" n="8" break="no"/>ta ex dictis patent.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a25tz7-Dd1e1526">
+          <head xml:id="dbzsth-a25tz7-Hd1e1528">Articulus 3</head>
+          <head xml:id="dbzsth-a25tz7-Hd1e1530" type="question-title">Utrum Deus sit ubique per essentiam, praesentiam et potentiam</head>
+          <p xml:id="dbzsth-a25tz7-d1e1533">
+            <lb ed="#D" n="9"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="10"/>Vtrum Deus sit vbique per essentiam,
+            praesen<lb ed="#D" n="11" break="no"/>tiam, &amp; potentiam.
+          </p>
+          <div xml:id="dbzsth-a25tz7-Dd1e1542">
+            <head xml:id="dbzsth-a25tz7-Hd1e1544">Summa textus</head>
+            <p xml:id="dbzsth-a25tz7-d1e1546">
+              <lb ed="#D" n="12"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e1551">
+              <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Deus speciali modo est in creatura
+              ra<lb ed="#D" n="14" break="no"/>tionali per gratiam.
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e1559">
+              <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. In alijs rebus creatis est Deus
+              <lb ed="#D" n="16"/>per essentiam, praesentiam, &amp; potentiam. Per essentiam
+              <lb ed="#D" n="17"/>quidem quatenus omnibus est causa essendi, per praesentiam
+              <lb ed="#D" n="18"/>vero quatenus omnia sunt praesentia oculis etus: per
+              poten<lb ed="#D" n="19" break="no"/>tiam autem quatenus omnia subduntur diuinae potestati.
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e1573">
+              <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Tertia) conclusio ad quartum. Est alius modus
+              singula<lb ed="#D" n="21" break="no"/>ris essendi Deum in homine, per vnionem, scilicet hyposta.
+              <lb ed="#D" n="22"/>ticam, de quo agitur in 3 p. q. 2.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a25tz7-Dd1e1584">
+            <head xml:id="dbzsth-a25tz7-Hd1e1586">Commentarium</head>
+            <p xml:id="dbzsth-a25tz7-d1e1588">
+              <lb ed="#D" n="23"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e1593">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="initial"/> Circa primam conclusionem nota esse certam
+              <lb ed="#D" n="25"/>secundum fidem, iuxta illud Ioan 15. Manete
+              <lb ed="#D" n="26"/>in me, &amp; ego in vobis. Et illud: Qui manet in
+              cha<lb ed="#D" n="27" break="no"/>ritate, in Deo manet, &amp; Deus in eo. Et Luc. 2.
+              Si<lb ed="#D" n="28" break="no"/>meon iustus &amp; timoratus, &amp; Spiritus sanctus erat
+              <lb ed="#D" n="29"/>in eo. Ex his testimonijs &amp; alijs plurimis sancti
+              pa<lb ed="#D" n="30" break="no"/>tres, vt Augustinus Epist 28. Bernard. super Euangelium:
+              <lb ed="#D" n="31"/>Missus est. in illa verba. Dominus tecum, &amp; Schola.
+              <lb ed="#D" n="32"/>in 1. d. 37. modum istum specialem, quo Deus est in
+              <lb ed="#D" n="33"/>iustis, explicant per hoc, quod Deus operatur in
+              <lb ed="#D" n="34"/>illis gratiam, &amp; virtutes, eleuans illos ad
+              consor<lb ed="#D" n="35" break="no"/>tium diuinae naturae. Sed D. Tho. hic videtur
+              expli<lb ed="#D" n="36" break="no"/>care istum modum existendi, quasi per hoc, quod
+              <lb ed="#D" n="37"/>homines iusti tendunt in ipsum Deum per
+              cogni<lb ed="#D" n="38" break="no"/>tionem &amp; desiderium ipsius Dei, qui est effectus
+              <lb ed="#D" n="39"/>gratiae.
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e1631">
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Nota praeterea, quod habetur certa secundum
+              <lb ed="#D" n="41"/>fidem ex testimonijs citatis, ar. 1. &amp; ex communi
+              <lb ed="#D" n="42"/>sententia sanctorum, scholasticorum in 1. sen. dist.
+              <lb ed="#D" n="43"/>27. quam conclusionem optime explicat hic Caiet.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a25tz7-Dd1e1645">
+          <head xml:id="dbzsth-a25tz7-Hd1e1647">Articulus 4</head>
+          <head xml:id="dbzsth-a25tz7-Hd1e1649" type="question-title">Utrum esse ubique sit proprium Dei</head>
+          <p xml:id="dbzsth-a25tz7-d1e1652">
+            <lb ed="#D" n="44"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="45"/>Vtrum esse vbique fit proprium Dei?
+          </p>
+          <div xml:id="dbzsth-a25tz7-Dd1e1659">
+            <head xml:id="dbzsth-a25tz7-Hd1e1661">Summa textus</head>
+            <p xml:id="dbzsth-a25tz7-d1e1663">
+              <lb ed="#D" n="46"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e1668">
+              <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="initial"/> Conclusin est. Esse vbique primo &amp; per se competit
+              <lb ed="#D" n="48"/>Deo, &amp; est proprium eius. Ratio est. Quia quotcunque,
+              <lb ed="#D" n="49"/>Loca ponantur, oportet, quod in quolibet sit Deus
+              <lb ed="#D" n="50"/>non secundum partem, sed secundum seipsum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a25tz7-Dd1e1681">
+            <head xml:id="dbzsth-a25tz7-Hd1e1683">Commentarium</head>
+            <p xml:id="dbzsth-a25tz7-d1e1685">
+              <lb ed="#D" n="51"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a25tz7-d1e1690">
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="initial"/> Nota circa conclusionem, quod esse vbique,
+              <lb ed="#D" n="53"/>non ita competit Deo per se primo, vt neces.
+              <lb ed="#D" n="54"/>sario ei competat, absolute loquendo. Nam ante.
+              <lb ed="#D" n="55"/>quam mundum faceret, non erat vbique, sed
+              com<lb ed="#D" n="56" break="no"/>petit Deo ex suppositione, supposito quod sit
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="57"/>mundus: vel aliter, quod habere potestatem
+              exi<lb ed="#D" n="58" break="no"/>stendi vbique, quantumcunque loca
+              multiplicen<lb ed="#D" n="59" break="no"/>tur, per se primo &amp; absolute competit Deo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

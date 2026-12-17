@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 20</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 20</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="323"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c1rwlt"><!-- p2p2q20 -->
+        <head xml:id="dbzsth-c1rwlt-Hd1e101">Quaestio 20</head>
+        <head xml:id="dbzsth-c1rwlt-Hd1e103" type="question-title">De desperatione</head>
+        <p xml:id="dbzsth-c1rwlt-d1e106">
+          <lb ed="#D" n="32"/>QUAESTIO XX.
+          <lb ed="#D" n="33"/>De desperatione.
+        </p>
+        <p xml:id="dbzsth-c1rwlt-d1e113">
+          <lb ed="#D" n="34"/>Deinde considerandum est de vitijs oppositis.
+          <lb ed="#D" n="35"/>Et primo de desperatione, secundo de
+          prae<lb ed="#D" n="36" break="no"/>sumptione.
+        </p>
+        <div xml:id="dbzsth-c1rwlt-Dd1e122">
+          <head xml:id="dbzsth-c1rwlt-Hd1e124">Articulus 1</head>
+          <head xml:id="dbzsth-c1rwlt-Hd1e126" type="question-title">Utrum desperatio sit peccatum</head>
+          <p xml:id="dbzsth-c1rwlt-d1e129">
+            <lb ed="#D" n="37"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="38"/>Verum desperatio sit peccatum?
+          </p>
+          <div xml:id="dbzsth-c1rwlt-Dd1e136">
+            <head xml:id="dbzsth-c1rwlt-Hd1e138">Summa textus</head>
+            <p xml:id="dbzsth-c1rwlt-d1e140">
+              <lb ed="#D" n="39"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rwlt-d1e145">
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est. Quia
+              despe<lb ed="#D" n="41" break="no"/>ratio conformiter se habet existimationi falsae
+              <lb ed="#D" n="42"/>de Deo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rwlt-Dd1e156">
+            <head xml:id="dbzsth-c1rwlt-Hd1e158">Commentarium</head>
+            <p xml:id="dbzsth-c1rwlt-d1e160">
+              <lb ed="#D" n="43"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1rwlt-d1e165">
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="initial"/> Nota solutionem ad primum, &amp; vide Caietanum
+              <lb ed="#D" n="45"/>circa illam, &amp; ea quae supra diximus
+              quaestio<lb ed="#D" n="46" break="no"/>ne ro. artic. 3. vbi dicit S. Thomas, quod peccatum
+              <lb ed="#D" n="47"/>omne consistit formaliter in auersione a Deo. Nota
+              <lb ed="#D" n="48"/>vero nunc, quod auersio a bono incommutabili
+              du<lb ed="#D" n="49" break="no"/>pliciter consideratur. Vno modo consideratur in
+              <lb ed="#D" n="50"/>genere, vt communis est omni peccato mortali:
+              al<lb ed="#D" n="51" break="no"/>tero modo vt pertinens ad alicuius peccati
+              obie<cb ed="#D" n="b"/><lb ed="#D" n="52" break="no"/>ctum specificum v. g. odium Dei non solum est
+              a<lb ed="#D" n="53" break="no"/>uersio a Deo, vt furtum: sed etiam respicit Deum
+              <lb ed="#D" n="54"/>ex parte obiecti, vt aduersetur illi, &amp; abominetur.
+              <lb ed="#D" n="55"/>De hac ergo secunda auersione loquitur hic S.
+              <lb ed="#D" n="56"/>Thom. cum ait, peccata opposita virtutibus
+              Theo<lb ed="#D" n="57" break="no"/>logicis principaliter consistere in auersione: quia
+              <lb ed="#D" n="58"/>auersio ista non solum est in termino a quo, sed in
+              <lb ed="#D" n="59"/>termino ad quem. Vocat hanc Caietanus
+              conuer<lb ed="#D" n="60" break="no"/>sionem offensiuam, sicut qui se conuertit ad
+              Pe<lb ed="#D" n="61" break="no"/>trume vt gladio percutiat, quae conuersio in obiecto
+              <lb ed="#D" n="62"/>includit abnegationem &amp; auersionem a Petro.
+              Si<lb ed="#D" n="63" break="no"/>militer distingui potest conuersio ad bonum
+              com<lb ed="#D" n="64" break="no"/>mutabile. Vno modo velut communis est omnibus
+              <lb ed="#D" n="65"/>peccatis: ahio modo specialiter, vt quibusdam est
+              <lb ed="#D" n="66"/>ad bonum commutabile tanquam ad obiectum
+              <lb ed="#D" n="67"/>specificum intentum, v. g. fornicatio est ad
+              delecta<lb ed="#D" n="68" break="no"/>tionem talem: in alijs verom conuersio est ad bonum
+              <lb ed="#D" n="69"/>commutabile, vel secundum communem rationem
+              <lb ed="#D" n="70"/>peccati, quatenus amor sui est ad se conuersio, vel
+              <lb ed="#D" n="71"/>ad bonum commutabile, vt consequenter, vel vt
+              <lb ed="#D" n="72"/>concomitanter, non vt specificans v. g. qui odio
+              <lb ed="#D" n="73"/>habet Deum non habet per se obiectum, ad quod
+              <lb ed="#D" n="74"/>conuertitur specificans odium vt sic, sed vel odio
+              <lb ed="#D" n="75"/>habet; quia prohibet fornicationem, vel quia punit
+              <lb ed="#D" n="76"/>peccata. Obiectum vero per se specificans odium
+              <lb ed="#D" n="77"/>Dei est auersio a bonitate, vt sibi abominabili
+              Pro<lb ed="#D" n="78" break="no"/>portionabiliter est dicendum de infidelitate, &amp;
+              <lb ed="#D" n="79"/>desperatione, quae important auersionem a Deo
+              <lb ed="#D" n="80"/>vero, &amp; misericordia eius.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rwlt-Dd1e253">
+          <head xml:id="dbzsth-c1rwlt-Hd1e255">Articulus 2</head>
+          <head xml:id="dbzsth-c1rwlt-Hd1e257" type="question-title">Utrum desperatio sine infidelitate esse possit</head>
+          <p xml:id="dbzsth-c1rwlt-d1e260">
+            <lb ed="#D" n="81"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="82"/>Vtrum desperatio sine infidelitate esse possit?
+          </p>
+          <div xml:id="dbzsth-c1rwlt-Dd1e267">
+            <head xml:id="dbzsth-c1rwlt-Hd1e269">Summa textus</head>
+            <p xml:id="dbzsth-c1rwlt-d1e271">
+              <lb ed="#D" n="83"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rwlt-d1e276">
+              <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio eius est, quia potest
+              <lb ed="#D" n="85"/>corrumpi aestimatio vera in particulari, non
+              corru<lb ed="#D" n="86" break="no"/>pta vera aestimatione in communi, qualis est
+              <lb ed="#D" n="87"/>fidei astimatio, quod sperandum est in Deo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rwlt-Dd1e289">
+            <head xml:id="dbzsth-c1rwlt-Hd1e291">Commentarium</head>
+            <p xml:id="dbzsth-c1rwlt-d1e293">
+              <lb ed="#D" n="88"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1rwlt-d1e298">
+              <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="initial"/> Primo arguitur contra conclusionem.
+              Volun<lb ed="#D" n="90" break="no"/>tas est appetitus boni etiam in communi, ergo.
+              <lb ed="#D" n="91"/>Respondetur, quod quando fuerit circa
+              particula<lb ed="#D" n="92" break="no"/>re, verificabitur conclusio S. Thomae.
+            </p>
+            <p xml:id="dbzsth-c1rwlt-d1e310">
+              <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur contra conclusionem, &amp;
+              so<lb ed="#D" n="94" break="no"/>lutiones S. Thomae ad argumenta. Haeresis est
+              ne<lb ed="#D" n="95" break="no"/>gare, possibilem esse iustificationem alicuius
+              homi<lb ed="#D" n="96" break="no"/>nis in particulari, v quod. Iudae proditoris, dum
+              viue<lb ed="#D" n="97" break="no"/>ret: sed qui desperat: habet hoc iudicium, sibi non
+              <lb ed="#D" n="98"/>esse possibilem iustificationem, ergo amittit fidem.
+            </p>
+            <p xml:id="dbzsth-c1rwlt-d1e327">
+              <lb ed="#D" n="99"/>Respondetur, quod iudicium in particulari
+              du<lb ed="#D" n="100" break="no"/>pliciter potest esse. Vno modo speculatiue,
+              alte<lb ed="#D" n="101" break="no"/>ro modo practice. Iudicium speculatiuum in
+              par<lb ed="#D" n="102" break="no"/>ticulari est de re secundum se, cuius veritas
+              conti<lb ed="#D" n="103" break="no"/>netur in vniuersali, cui assentitur intellectus. Vnde
+              <lb ed="#D" n="104"/>nemo sciens particulare contineri in tali
+              vniuer<lb ed="#D" n="105" break="no"/>sali poterit oppositum ipsi particulari iudicare
+              <lb ed="#D" n="106"/>nisi consequenter destruat iudicium vniuersale, v.
+              <lb ed="#D" n="107"/>quod. si quis iudicaret speculatiue etiam in particulari,
+              <lb ed="#D" n="108"/>hanc suam fornicationem non esse malam,
+              conse<lb ed="#D" n="109" break="no"/>quenter iudicat nullam fornicationem esse malam,
+              <lb ed="#D" n="110"/>&amp; ita esset infidelis. Practicum vero iudicium in
+              <lb ed="#D" n="111"/>particulari est de re non secundum se, sed in ordine
+              <lb ed="#D" n="112"/>ad appetitum, &amp; affectum operantis. Vnde si quis
+              <lb ed="#D" n="113"/>iudicat sibi sic affecto bonam esse, &amp;
+              conuenien<lb ed="#D" n="114" break="no"/>tem fornicationem, non est haereticus: imo vero
+              <pb ed="#D" n="324"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>illud iudicium speculatiue verum est, quia nemo
+              <lb ed="#D" n="2"/>intendens in malum operatur, sed propter
+              delecta<lb ed="#D" n="3" break="no"/>tionem, quae sibi sic affecto bona est, eligit
+              fornica<lb ed="#D" n="4" break="no"/>ri. Errat autem practice, quia appetitus est
+              diffor<lb ed="#D" n="5" break="no"/>mis rectae rationis practicae, quae prohibet actum
+              <lb ed="#D" n="6"/>illum. Sic ergo qui desperat non necesse est, quod
+              <lb ed="#D" n="7"/>habet-iudicium speculatiue falsum, sed practice:
+              <lb ed="#D" n="8"/>quare non est haereticus. Et per hanc doctrinam
+              <lb ed="#D" n="9"/>explica, quod Diuus Thomas ait articulo 1. in fine
+              <lb ed="#D" n="10"/>quod motus desperationis conformiter se habet
+              <lb ed="#D" n="11"/>existimationi falsae de Deo: intelligit enim de
+              exi<lb ed="#D" n="12" break="no"/>stimatione falsa practice.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rwlt-Dd1e397">
+          <head xml:id="dbzsth-c1rwlt-Hd1e399">Articulus 3</head>
+          <head xml:id="dbzsth-c1rwlt-Hd1e401" type="question-title">Utrum desperatio sit maximum peccatorum</head>
+          <p xml:id="dbzsth-c1rwlt-d1e404">
+            <lb ed="#D" n="13"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="14"/>Vtrum desperatio sit maximum peccatorum?
+          </p>
+          <div xml:id="dbzsth-c1rwlt-Dd1e411">
+            <head xml:id="dbzsth-c1rwlt-Hd1e413">Summa textus</head>
+            <p xml:id="dbzsth-c1rwlt-d1e415">
+              <lb ed="#D" n="15"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rwlt-d1e420">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Infidelitas &amp; odium Dei secundum
+              <lb ed="#D" n="17"/>se sunt grauiora desperatione. Ratio est. Quia
+              infide<lb ed="#D" n="18" break="no"/>litas &amp; odium Dei sunt contra Deum secundum
+              <lb ed="#D" n="19"/>quod in se est verus aut bonus: Desperatio autem secundum
+              <lb ed="#D" n="20"/>quod eius bonum participatur a nobis.
+            </p>
+            <p xml:id="dbzsth-c1rwlt-d1e434">
+              <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Desperatio ex nostra parte est
+              pericu<lb ed="#D" n="22" break="no"/>losior. Ratio est. Quia per spem reuocamur a malis, &amp;
+              in<lb ed="#D" n="23" break="no"/>ducimur ad bona, &amp; ideo sublata spe absque fraeno homines
+              <lb ed="#D" n="24"/>labuntur in vitia.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rwlt-Dd1e447">
+            <head xml:id="dbzsth-c1rwlt-Hd1e449">Commentarium</head>
+            <p xml:id="dbzsth-c1rwlt-d1e451">
+              <lb ed="#D" n="25"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1rwlt-d1e456">
+              <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="initial"/> Arguitur contra secundam conclusionem.
+              In<lb ed="#D" n="27" break="no"/>fidelitas destruit spem, ergo non est minus
+              <lb ed="#D" n="28"/>periculosa. Respondetur, quod non tollit
+              imme<lb ed="#D" n="29" break="no"/>diate &amp; per se, sed ex consequenti; quin haereticus
+              <lb ed="#D" n="30"/>in sua conscientia sperat, &amp; abstinet a quibusdam
+              <lb ed="#D" n="31"/>propter hanc spem.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rwlt-Dd1e475">
+          <head xml:id="dbzsth-c1rwlt-Hd1e477">Articulus 4</head>
+          <head xml:id="dbzsth-c1rwlt-Hd1e479" type="question-title">Utrum desperatio ex acedia oriatur</head>
+          <p xml:id="dbzsth-c1rwlt-d1e482">
+            <lb ed="#D" n="32"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="33"/>Vtrum desperatio ex acedia oriatur?
+          </p>
+          <div xml:id="dbzsth-c1rwlt-Dd1e489">
+            <head xml:id="dbzsth-c1rwlt-Hd1e491">Summa textus</head>
+            <p xml:id="dbzsth-c1rwlt-d1e493">
+              <lb ed="#D" n="34"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rwlt-d1e498">
+              <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est, quod ex luxuria, &amp; etiam ex acedia
+              <lb ed="#D" n="36"/>specialius oritur desperatio.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rwlt-Dd1e507">
+            <head xml:id="dbzsth-c1rwlt-Hd1e509">Commentarium</head>
+            <p xml:id="dbzsth-c1rwlt-d1e511">
+              <lb ed="#D" n="37"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1rwlt-d1e516">
+              <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="initial"/> Ota quare in fundamento ait, vel per se, vel
+              <lb ed="#D" n="39"/>per alium. Vide quaest. 17. artic. 5. ad
+              quar<lb ed="#D" n="40" break="no"/>tum, vt vtramque spem includeret de qua
+              loqui<lb ed="#D" n="41" break="no"/>tur, quaestione 21. artic. 1.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

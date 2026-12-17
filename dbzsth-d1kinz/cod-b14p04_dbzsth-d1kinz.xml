@@ -1,0 +1,2461 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 58</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 58</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p04">Douai, 1615, Vol. 4</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="15"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-d1kinz"><!-- p2p2q58 -->
+        <head xml:id="dbzsth-d1kinz-Hd1e101">Quaestio 58</head>
+        <head xml:id="dbzsth-d1kinz-Hd1e103" type="question-title">De iustitia</head>
+        <p xml:id="dbzsth-d1kinz-d1e106">
+          <lb ed="#D" n="17"/>QUAESTIO LUIII.
+          <lb ed="#D" n="18"/>De Iustitia.
+        </p>
+        <p xml:id="dbzsth-d1kinz-d1e113">
+          <lb ed="#D" n="19"/>Deinde considerandum est de iustitia. Circa
+          <lb ed="#D" n="20"/>quam quaeruntur duodecim.
+        </p>
+        <div xml:id="dbzsth-d1kinz-Dd1e120">
+          <head xml:id="dbzsth-d1kinz-Hd1e122">Articulus 1</head>
+          <head xml:id="dbzsth-d1kinz-Hd1e124" type="question-title">Utrum convenienter definiatur iustitia, quod est perpetua et constans voluntas, ius suum unicuique tribuens</head>
+          <p xml:id="dbzsth-d1kinz-d1e127">
+            <lb ed="#D" n="21"/>ARTICVLVS PRIMVS,
+            <lb ed="#D" n="22"/>Vtrum conuenienter diffiniatur iustitia, quod est
+            <lb ed="#D" n="23"/>perpetua &amp; constans voluntas, ius suum
+            <lb ed="#D" n="24"/>vnicuique tribuens.
+          </p>
+          <div xml:id="dbzsth-d1kinz-Dd1e138">
+            <head xml:id="dbzsth-d1kinz-Hd1e140">Summa textus</head>
+            <p xml:id="dbzsth-d1kinz-d1e142">
+              <lb ed="#D" n="25"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e147">
+              <lb ed="#D" n="26"/>Prima conclusio est affirmatiua.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e152">
+              <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclafo. Hac difnbirio porent
+              <lb ed="#D" n="28"/>reduci ad illam, scilicet, Iustitia est
+              habi<lb ed="#D" n="29" break="no"/>tus secundum quem, constanter quis reddit
+              <lb ed="#D" n="30"/>vnicuique quod saum est.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1kinz-Dd1e165">
+            <head xml:id="dbzsth-d1kinz-Hd1e167">Commentarium</head>
+            <p xml:id="dbzsth-d1kinz-d1e169">
+              <lb ed="#D" n="31"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-d1kinz-Dd1e174">
+              <head xml:id="dbzsth-d1kinz-Hd1e176">Dubium 1</head>
+              <head xml:id="dbzsth-d1kinz-Hd1e178" type="question-title">An prima conclusio sit vera</head>
+              <p xml:id="dbzsth-d1kinz-d1e181">
+                <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est circa primam conclusionem.
+                Vi<lb ed="#D" n="33" break="no"/>detur enim quod non sit vera. Arguitur
+                pri<lb ed="#D" n="34" break="no"/>mo. In illa definitione nullum ponitur genus, ergo
+                <lb ed="#D" n="35"/>non est bona, si dicas subintelligitur habitus.
+                Con<lb ed="#D" n="36" break="no"/>tra. Habitus non est immediatum genus quia inter
+                <lb ed="#D" n="37"/>iustitiam &amp; habitum mediat virtus, tam virtus
+                mo<lb ed="#D" n="38" break="no"/>ralis quam Cardinalis.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e200">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Per charitatem tribuitur suum ius
+                <lb ed="#D" n="40"/>vnicuique, ergo non est proprium iustitiae
+                Proba<lb ed="#D" n="41" break="no"/>tur antecedens. Quia charitas respicit omne
+                bo<lb ed="#D" n="42" break="no"/>num alterius, &amp;fugit omne malum, ergo. &amp;c,
+                Ante<lb ed="#D" n="43" break="no"/>cedens patet 1. ad Corinth. 13. Charitas non
+                in<lb ed="#D" n="44" break="no"/>flatur, non agit perperam, non quaerit quae sua sunt.
+                <lb ed="#D" n="45"/>Et ideo D. August. de moribus ecclesiae dicit, quod
+                <lb ed="#D" n="46"/>iustitia est amor Deo seruiens, Et Arist. 8. Ethicor.
+                <lb ed="#D" n="47"/>cap. 1. dicit, quod si esset amicitia, non
+                requirere<lb ed="#D" n="48" break="no"/>tur iustitia.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e225">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Proprietates illae, quae
+                ponun<lb ed="#D" n="50" break="no"/>tur in definitione iustitiae, videlicet, perpetua
+                co<lb ed="#D" n="51" break="no"/>stansque voluntas, sunt communes omni virtuti,
+                <lb ed="#D" n="52"/>ergo non particulariter debentur iustitiae neque in
+                <lb ed="#D" n="53"/>ea poni debent. Nam ibi non ponuntur tanquam
+                ge<lb ed="#D" n="54" break="no"/>nus: ea subinde deberent esse peculiaris &amp; propriae
+                <lb ed="#D" n="55"/>iustitiae. Confirmatur. Nam D. Thom. dicit ad
+                se<lb ed="#D" n="56" break="no"/>cundum rectitudo quam dicit iustitia non est
+                re<lb ed="#D" n="57" break="no"/>ctitudo voluntatis, ergo male diffinitur per hoc,
+                <lb ed="#D" n="58"/>quod sit constans voluntas.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e251">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. Quoniam iustitiae sunt tres actus
+                <lb ed="#D" n="60"/>necessarij, ergo male diffinitur per vnum.
+                Antece<lb ed="#D" n="61" break="no"/>dens patet. Nam proprius actus illius est honeste
+                <lb ed="#D" n="62"/>viuere, neminem laedere, &amp; ius suum vnicuique
+                tri<lb ed="#D" n="63" break="no"/>buere: vt ait Vlpian. ff. de iust. &amp; iure, in l. iustitia.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e268">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Quinto arguitur. Ius multipliciter diuiditur, imo
+                <lb ed="#D" n="65"/>diuersa ratione vt ex supra dictis patet, ergo non est
+                <lb ed="#D" n="66"/>obiectum iustitiae constituens illam in ratione
+                v<lb ed="#D" n="67" break="no"/>nius virtutis formaliter. Et confirmatur. Nam ius
+                <lb ed="#D" n="68"/>paternum &amp; ius religiosum non exercentur a
+                iusti<lb ed="#D" n="69" break="no"/>tia sed a virtute pietatis &amp; religionis, ergo ius
+                ab<lb ed="#D" n="70" break="no"/>solute non est obiectum iustitiae.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e287">
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Sexto arguitur. Iustitia legalis est simpliciter
+                iu<lb ed="#D" n="72" break="no"/>stitia, &amp; tamen non per se habet tribuere iustum
+                <lb ed="#D" n="73"/>alteri, ergo, &amp;c. Minor probatur. Nam si v. g. ciuis
+                <lb ed="#D" n="74"/>non ita accurate respiciat bonum commune
+                ciui<lb ed="#D" n="75" break="no"/>tatis, ille peccat contra iustitiam legalem: &amp; tamen
+                <lb ed="#D" n="76"/>non tenetur alicui facere restitutionem. Pro
+                deci<lb ed="#D" n="77" break="no"/>sione sit.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e306">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e312">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Praedicta diffinitio optima est. Probatur, quia
+                <lb ed="#D" n="80"/>est communis Theologorum &amp; etiam Iuristarum
+                <lb ed="#D" n="81"/>cum Vlpiano Et etiam Aristoteles 5. Ethicor. cap. 1.
+                <lb ed="#D" n="82"/>Ciceronis lib. 5. de Inuent. c. 5. &amp; lib. z.
+                officio<lb ed="#D" n="83" break="no"/>rum, c. de iustitia. Consimilem ponit D. Ambr.
+                <lb ed="#D" n="84"/>lib. 1. officio. cap. 24. vbi dicit, quod iustitia est
+                <lb ed="#D" n="85"/>virtus ius suum vnicuique tribuens. Idem D.
+                Au<lb ed="#D" n="86" break="no"/>gust. lib. 19. de Ciuit. Dei c. 21. &amp; lib. 1. de liber.
+                <lb ed="#D" n="87"/>arbit. cap. 13. Vnde conclusio debet esse certa,
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e335">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="89"/>Iustitia hic diffinitur non secundum quod est
+                <lb ed="#D" n="90"/>virtus communis omnibus virtutibus idemque
+                <lb ed="#D" n="91"/>cum illis: sed secundum quod est specialis virtus
+                <lb ed="#D" n="92"/>essentialiter distincta ab alijs includens sub se
+                iu<lb ed="#D" n="93" break="no"/>stitiam legalem distributiuam, &amp; commutatiuam.
+                <lb ed="#D" n="94"/>Pro intellectu huius nota. Quod communiter
+                <lb ed="#D" n="95"/>iustitia in vsu Scripturae &amp; Sanctorum accipitur
+                <lb ed="#D" n="96"/>prout nominat omnem virtutem: quia in omni
+                vir<lb ed="#D" n="97" break="no"/>tute est aliqualis ratio debiti. Ita illud intellige.
+                <lb ed="#D" n="98"/>Attendite ne iustitiam vestram faciatis coram
+                ho<lb ed="#D" n="99" break="no"/>minibus, &amp;c. Et illud; Nisi abundauerit iustitia
+                <lb ed="#D" n="100"/>vestra. Alio modo sumitur specialiter a Theologis,
+                <lb ed="#D" n="101"/>prout nominant virtutem quandam residentem in
+                <lb ed="#D" n="102"/>voluntate. Probatur modo conclusio. Nam
+                iusti<lb ed="#D" n="103" break="no"/>tia vt communis est, non habet vllam diffinitionem
+                <lb ed="#D" n="104"/>neque explicat essentiam virtutis: sed quandam
+                <lb ed="#D" n="105"/>rationem ibi consideratam, ergo haec diffinitio non
+                <lb ed="#D" n="106"/>est de iustitia sic accepta. Antecedens patet, quia
+                <lb ed="#D" n="107"/>omnes virtutes in nullo essentialiter conueniunt,
+                <lb ed="#D" n="108"/>praeterquam in ratione generica, ergo iustitia
+                ge<lb ed="#D" n="109" break="no"/>neraliter accepta cum non significet rationem
+                ge<lb ed="#D" n="110" break="no"/>nericam virtutum non diffinietur, neque importat
+                <lb ed="#D" n="111"/>aliquid essentiale illis, sed quandam debiti
+                ratio<lb ed="#D" n="112" break="no"/>nem. Ex quo euidenter, sequitur quod iustitia hic
+                <lb ed="#D" n="113"/>diffinita importat specialem rationem ab alijs
+                vir<lb ed="#D" n="114" break="no"/>tutibus distinctam.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e398">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e404">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Hic sumitur iustitia vt includens sub se non
+                <lb ed="#D" n="117"/>solum tres species commemoratas, verum etiam vt
+                <lb ed="#D" n="118"/>includit omnes partes potentiales iustitiae, quae
+                re<lb ed="#D" n="119" break="no"/>spiciunt debitum simpliciter: vt sunt pietas &amp;
+                reli<lb ed="#D" n="120" break="no"/>gio. Prima pars probatur, quia eam iustitiam
+                de<lb ed="#D" n="121" break="no"/>finit hic D. Thom. de qua in sequentibus disputat
+                <lb ed="#D" n="122"/>de illis tribus speciebus iustitiae. Videlicet legali,
+                di<pb ed="#D" n="16"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>Mtributina, &amp; commutatiua, ergo &amp;caet. Secunda
+                <lb ed="#D" n="2"/>vero pars probatur. Nam ius quod respicitur a
+                <lb ed="#D" n="3"/>iustitia hic definita, non coarctatur ad iustum
+                per<lb ed="#D" n="4" break="no"/>fectum, sed ad iustum verum &amp; simpliciter. Cum
+                <lb ed="#D" n="5"/>ergo iustum verum dicatur de iusto quod
+                atten<lb ed="#D" n="6" break="no"/>dit pietas &amp; religio, consequenter diffinietur
+                iusti<lb ed="#D" n="7" break="no"/>tia, prout communis est etiam his virtutibus. Et
+                con<lb ed="#D" n="8" break="no"/>firmatur. Nam illud est ius quod ponitur in
+                diffini<lb ed="#D" n="9" break="no"/>tione iustitiae, de quo egimus in quaest. praecedenti,
+                <lb ed="#D" n="10"/>sed in illa determinauimus de iusto paterno seruili
+                <lb ed="#D" n="11"/>&amp; vxoris &amp; probauimus esse verum in illis, ergo
+                iu<lb ed="#D" n="12" break="no"/>stitia hic definita includit etiam partes potentiales:
+                <lb ed="#D" n="13"/>quae respiciunt debitum simpliciter. Dixi autem,
+                <lb ed="#D" n="14"/>simpliciter debitum, quia debitum secundum quid,
+                <lb ed="#D" n="15"/>non sufficit, vt aliqua virtus comprehendatur
+                sim<lb ed="#D" n="16" break="no"/>pliciter sub iustitia hic diffinita. Quare liberalitas
+                <lb ed="#D" n="17"/>quae respicit debitum secundum honestatem nec
+                <lb ed="#D" n="18"/>dicitur iustitia nec in hac diffinitione includitur.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e464">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta respondetur. Ad primum
+                argu<lb ed="#D" n="20" break="no"/>mentum respondetur, quod quandoque species
+                <lb ed="#D" n="21"/>qualitatis commode diffiniuntur per genus
+                media<lb ed="#D" n="22" break="no"/>tum qualiter Aristot. definit habitum per
+                dispo<lb ed="#D" n="23" break="no"/>sitionem: &amp; hoc vel maxime fit quando tale genus
+                <lb ed="#D" n="24"/>est receptum ab omnibus &amp; manifestum. Et in
+                pro<lb ed="#D" n="25" break="no"/>posito, quia actus vel habitus secundum omnes est
+                ge<lb ed="#D" n="26" break="no"/>nus manifestum &amp;notum, non vero virtus aut
+                Car<lb ed="#D" n="27" break="no"/>dinalis virtus: optime diffinitur iustitia per habitum.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e487">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur
+                conce<lb ed="#D" n="29" break="no"/>dendo quod charitas respicit omne bonum, non
+                <lb ed="#D" n="30"/>tamen qua ratione est debitum. Vnde oportuit
+                po<lb ed="#D" n="31" break="no"/>nere virtutem specialem, quae respiciat bonum
+                de<lb ed="#D" n="32" break="no"/>bitum vt sic. Licet enim charitas, vt est virtus
+                vni<lb ed="#D" n="33" break="no"/>uersalis &amp; inferens alias virtutes, versetur circa
+                iu<lb ed="#D" n="34" break="no"/>stum debitum simpliciter; non tamen quia illud sit
+                <lb ed="#D" n="35"/>materia propria charitatis: sed quia est materia
+                cha<lb ed="#D" n="36" break="no"/>ritati subiecta, qualiter intelligitur illud Pauli;
+                Cha<lb ed="#D" n="37" break="no"/>ritas non agit perperam. Illud vero D. August. quod
+                <lb ed="#D" n="38"/>iustitia est amor Dei intelligitur causaliter,
+                quate<lb ed="#D" n="39" break="no"/>nus, videlicet, adimpletio cuius vis boni ex
+                amo<lb ed="#D" n="40" break="no"/>re procedit, ad Roman. 13. Qui diligit proximum
+                <lb ed="#D" n="41"/>legem impleuit. Hoc modo multoties nomen
+                vir<lb ed="#D" n="42" break="no"/>tutis imperantis tribuitur actibus imperatis:
+                quali<lb ed="#D" n="43" break="no"/>ter mors pro Christo dicitur maxima charitas. Licet
+                <lb ed="#D" n="44"/>sit actus fortitudinis: &amp; illud. Plenitudo legis est
+                <lb ed="#D" n="45"/>dilectio, &amp; D. Tho. hac quaest. art. 6. omnes actus
+                <lb ed="#D" n="46"/>reliquarum virtutum qui a iustitia diriguntur,
+                iusti<lb ed="#D" n="47" break="no"/>tiam appellat. Ad illud vero Arist. respondetur ex D.
+                <lb ed="#D" n="48"/>Thom. ibi, quod si omnes essemus amici, omnia
+                es<lb ed="#D" n="49" break="no"/>sent communia. Vnde non indigeremus iustitia quae
+                <lb ed="#D" n="50"/>applicat rem vero domino.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e540">
+                <lb ed="#D" n="51"/>Ad tertium, quod illae particulae peculiari
+                ratio<lb ed="#D" n="52" break="no"/>ne ponuntur in definitione iustitiae. Primo ad
+                deno<lb ed="#D" n="53" break="no"/>tandum discrimen iustitiae ab alijs virtutibus: quia sola
+                <lb ed="#D" n="54"/>ipsa in voluntate ponitur. Secundo, quia
+                peculia<lb ed="#D" n="55" break="no"/>ris difficultas est in voluntate ad tribuendum
+                alte<lb ed="#D" n="56" break="no"/>ri ius suum: quae non inuenitur in hoc, quod
+                volun<lb ed="#D" n="57" break="no"/>tas eligit proprium bonum, respectu vero alieni
+                re<lb ed="#D" n="58" break="no"/>tardatur &amp; impeditur voluntas ab vtilitate ipsa
+                pro<lb ed="#D" n="59" break="no"/>prij boni. Quocirca requiritur peculiaris constantia
+                <lb ed="#D" n="60"/>&amp; firmitas in iustitia. Vnde Sapien. 5. dicitur.
+                In<lb ed="#D" n="61" break="no"/>duet pro thorace iustitiam, &amp; accipiet pro galea
+                iu<lb ed="#D" n="62" break="no"/>dicium certum, scutum inexpugnabile aequitatem,
+                <lb ed="#D" n="63"/>quae omnia ponuntur ad denotandam constantiam
+                <lb ed="#D" n="64"/>&amp; firmitatem iustitiae.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e573">
+                Ad confirmationem
+                respon<lb ed="#D" n="65" break="no"/>detur, quod licet omnis virtus suo modo ordinetur
+                <lb ed="#D" n="66"/>ad rectitudinem habentis, vnde dixit Arist. 1.
+                Magno<lb ed="#D" n="67" break="no"/>rum moralium cap. 22. quod virtus est optimus
+                ha<lb ed="#D" n="68" break="no"/>bitus: aliter tamen, &amp; aliter rectificant. Quaedam enim
+                <lb ed="#D" n="69"/>rectitudinem essentialem tribuunt, vt charitas, &amp;
+                <lb ed="#D" n="70"/>gratia. Aliae vero dicuntur rectificare potentiam: qui
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>moderantur passionem illius constituentes medit
+                <lb ed="#D" n="72"/>inter excessum &amp; defectum. Vt temperantia
+                respe<lb ed="#D" n="73" break="no"/>dtu concupiscibilis. Fortitudo respectu irascibilis.
+                <lb ed="#D" n="74"/>Aliae autem rectificant eo solum quia ordinant
+                po<lb ed="#D" n="75" break="no"/>tentiam ad rectum. Et hoc modo iustitia dicetur
+                re<lb ed="#D" n="76" break="no"/>ctitudo voluntatis. Et sic Anselmus in Dialogo de
+                <lb ed="#D" n="77"/>veritate. &amp; cap. 13. dicit enim iustitiam esse
+                rectitu<lb ed="#D" n="78" break="no"/>dinem propter se: loquitur causaliter, quia videlicet
+                <lb ed="#D" n="79"/>causat rectitudinem. Haec amplius explicantur
+                in<lb ed="#D" n="80" break="no"/>fra artic. 9. &amp; 1. 2. quast 60. art. 2. &amp; 3.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e613">
+                <lb ed="#D" n="81"/>Ad quartum respondetur, quod per vnum actum
+                <lb ed="#D" n="82"/>in diffinitione iustitiae positum reliqui actus
+                expli<lb ed="#D" n="83" break="no"/>cantur. Nam eo ipso quod ius alteri tribuimus,
+                ip<lb ed="#D" n="84" break="no"/>sum non laedimus: &amp; in hoc honeste viuimus. Eo vel
+                <lb ed="#D" n="85"/>maxime quod honeste viuere est commune omni
+                <lb ed="#D" n="86"/>virtuti. Arist. vbi supra, ait: virtus est honesti ad
+                <lb ed="#D" n="87"/>honestum. Vnde non debuit poni in definitione
+                spe<lb ed="#D" n="88" break="no"/>cifica virtutis. Et similiter laedere est actus
+                negati<lb ed="#D" n="89" break="no"/>uus: quare non debuit poni in definitione positiui.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e635">
+                <lb ed="#D" n="90"/>Ad quintum, aliqui ex Thomistis dicunt, iustum
+                <lb ed="#D" n="91"/>in definitione positum solum accipi pro iusto
+                per<lb ed="#D" n="92" break="no"/>fecto. Quare ibi non includitur iustum paternum,
+                <lb ed="#D" n="93"/>aut dominatiuum: quod isti appellant secundum
+                <lb ed="#D" n="94"/>quid &amp; improprium. Isti tamen deferuntur: quia
+                <lb ed="#D" n="95"/>Diuus August. lib. 19. de Ciuit. cap. 21. sub hac
+                <lb ed="#D" n="96"/>diffinitione claudit non solum pietatem: sed etiam
+                <lb ed="#D" n="97"/>religionem, &amp; iustum illius. Neque ratio istorum
+                <lb ed="#D" n="98"/>aliquid valet. Nam bene stat quod obiectum
+                alicu<lb ed="#D" n="99" break="no"/>ius potentiae aut habitus sit analogum: &amp; in
+                quibus<lb ed="#D" n="100" break="no"/>dam reperiatur secundum quid: &amp; nihilominus
+                <lb ed="#D" n="101"/>quod specificet &amp; det vnitatem maiorem, quam
+                ha<lb ed="#D" n="102" break="no"/>bet in se. Patet in ente, quod specificat intellectum
+                <lb ed="#D" n="103"/>&amp; habitum scientiae Metaphysicae: tamen dat
+                vni<lb ed="#D" n="104" break="no"/>tatem intellectui. Vnde in nostra sententia
+                respon<lb ed="#D" n="105" break="no"/>detur, quod omne ius verum, etiamsi non sit
+                perfe<lb ed="#D" n="106" break="no"/>ctum, includitur sub obiecto iustitiae: ac subinde
+                <lb ed="#D" n="107"/>sub virtute ipsa.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e677">
+                Ad confirmationem quae difficilis
+                <lb ed="#D" n="108"/>est, respondetur quod idem actus potest pertinere
+                <lb ed="#D" n="109"/>ad diuersas virtutes, a quibus secundum diuer sam
+                <lb ed="#D" n="110"/>rationem producitur: maxime in subordinatis
+                Ex<lb ed="#D" n="111" break="no"/>emplum est in demonstratione physica, quae
+                secun<lb ed="#D" n="112" break="no"/>dum materiam producitur ab habitu physico,
+                secun<lb ed="#D" n="113" break="no"/>dum vero formam, &amp; modum producitur a
+                Diale<lb ed="#D" n="114" break="no"/>ctica. Similiter actus poenitentiae formaliter
+                pro<lb ed="#D" n="115" break="no"/>ducitur a poenitentiae virtute: est tamen ibi dilectio
+                <lb ed="#D" n="116"/>intrinsece respiciens habitum charitatis. Ita in
+                pro<lb ed="#D" n="117" break="no"/>posito formaliter ius paternum exercetur a
+                pie<lb ed="#D" n="118" break="no"/>tate: inuenitur tamen ibi ratio iustitiae secundum
+                <lb ed="#D" n="119"/>quod ius patri tribuitur, vnde etiam respicit
+                iu<lb ed="#D" n="120" break="no"/>stitiam.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e708">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimam respondetur, quod 'inferius
+                pate<lb ed="#D" n="122" break="no"/>bit artic. 5. &amp; infra qualiter laedens iustitiam legale
+                <lb ed="#D" n="123"/>&amp; bonum commune non semper teneatur ad
+                re<lb ed="#D" n="124" break="no"/>stitutionem.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1kinz-Dd1e724">
+          <head xml:id="dbzsth-d1kinz-Hd1e726">Articulus 2</head>
+          <head xml:id="dbzsth-d1kinz-Hd1e728" type="question-title">Utrum iustitia semper sit ad alterum</head>
+          <p xml:id="dbzsth-d1kinz-d1e731">
+            <lb ed="#D" n="125"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="126"/>Verum iustitia semper sit ad alterum?
+          </p>
+          <div xml:id="dbzsth-d1kinz-Dd1e738">
+            <head xml:id="dbzsth-d1kinz-Hd1e740">Summa textus</head>
+            <p xml:id="dbzsth-d1kinz-d1e742">
+              <lb ed="#D" n="127"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e747">
+              <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Affirmatiua de iustitia proprie
+              lo<lb ed="#D" n="129" break="no"/>quendo.
+              <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Inter partes eiusdem hominis
+              <lb ed="#D" n="131"/>&amp; potentias eiusdem animae est iustitia meraphorici.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1kinz-Dd1e761">
+            <head xml:id="dbzsth-d1kinz-Hd1e763">Commentarium</head>
+            <p xml:id="dbzsth-d1kinz-d1e765">
+              <pb ed="#D" n="17"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e774">
+              <lb ed="#D" n="2"/><milestone ed="#D" unit="p" rend="initial"/> Die articulus post illa quae diximus articulo
+              vl<lb ed="#D" n="3" break="no"/>timo praecedentis quaestionis parum habet
+              <lb ed="#D" n="4"/>difficultatis. Intendit enim Diuus Thom. explicate
+              <lb ed="#D" n="5"/>illam particulam, vnicuique: ita sane, vt
+              necessa<lb ed="#D" n="6" break="no"/>rium sit ad iustitiam proprie dictam, quod
+              exer<lb ed="#D" n="7" break="no"/>ceatur circa aliud suppositum. Quae doctrina est
+              <lb ed="#D" n="8"/>Aristot. lib. 5. Ethicorum cap. vltimo.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e793">
+              Imo vero
+              <lb ed="#D" n="9"/>cap. 1. dicit iustitiam solam ex omnibus virtutibus
+              <lb ed="#D" n="10"/>esse bonum alienum, eo quad agit ea, quae
+              confe<lb ed="#D" n="11" break="no"/>runt alteri. Hoc ipsum docet Diuus Hieronymus
+              <lb ed="#D" n="12"/>super Psalmum. 14. Vbi ait omnes alias virtutes
+              de<lb ed="#D" n="13" break="no"/>lectare magis habentem, &amp; ipsi prodesse. Circa quam
+              <lb ed="#D" n="14"/>doctrinam duo breuiter aduerte. Primum est, quod
+              <lb ed="#D" n="15"/>diuersitas suppositorum, quae dicitur necessaria
+              <lb ed="#D" n="16"/>ad rationem iustitiae proprie &amp; stricte dictae,
+              intel<lb ed="#D" n="17" break="no"/>ligenda est secundum ordinem naturae.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e815">
+              Caete<lb ed="#D" n="18" break="no"/>rum si Deus assumeret humanitatem terminatam
+              <lb ed="#D" n="19"/>immediate ad ipsum Deum: nihilominus poterat
+              <lb ed="#D" n="20"/>esse in operationibus illius hominis satisfactio
+              iusti<lb ed="#D" n="21" break="no"/>tiae de condigno: quamuis ipse Deus non esset aliud
+              <lb ed="#D" n="22"/>suppositum a supposito hominis satisfacientis.
+              Suffi<lb ed="#D" n="23" break="no"/>ceret enim, quod illud suppositum, &amp; haberet
+              ra<lb ed="#D" n="24" break="no"/>tionem duorum suppositorum, &amp; duobus modis
+              super<lb ed="#D" n="25" break="no"/>positaret. Quatenus subsisteret in duabus naturis
+              <lb ed="#D" n="26"/>substantialibus &amp; intellectualibus. Et probatur hoc
+              <lb ed="#D" n="27"/>quia ille homo proprie obediret. Obedientia autem
+              <lb ed="#D" n="28"/>proprie dicta debet esse ad alterum Imo vero nunc
+              <lb ed="#D" n="29"/>de facto proprie obediebat sibi Ghristus Dominus,
+              <lb ed="#D" n="30"/>quatenus suppositum filij erat verus homo
+              obedi<lb ed="#D" n="31" break="no"/>ens, &amp; verus Deus cui obediebatur. Neque ratio
+              <lb ed="#D" n="32"/>D. Thom. in articulo oppositum huius concludit.
+              <lb ed="#D" n="33"/>Quoniam omnes Theologi secundum fidem
+              Ca<lb ed="#D" n="34" break="no"/>tholicam asserunt in Christo Domino esse duplicem
+              <lb ed="#D" n="35"/>voluntatem, &amp; duas operationes voluntatum
+              ha<lb ed="#D" n="36" break="no"/>rum satis distinctas. Et nihilominus philosophi
+              di<lb ed="#D" n="37" break="no"/>cunt. Quod voluntas est inclinatio totius suppositi,
+              <lb ed="#D" n="38"/>&amp;quod actio voluntatis sit actio suppositi.
+              Quead<lb ed="#D" n="39" break="no"/>modum ergo non licet inferre ex hoc quod in
+              <lb ed="#D" n="40"/>Christo Domino est duplex voluntas &amp; duplez
+              a<lb ed="#D" n="41" break="no"/>ctio voluntatis, quod sint in eo duo supposita:
+              quam<lb ed="#D" n="42" break="no"/>uis actiones suppositorum sint: pronterea, quod in
+              <lb ed="#D" n="43"/>Christo est maximum mysterium duarum
+              natura<lb ed="#D" n="44" break="no"/>rum in vno supposito: ita, vt in Christo sit vera
+              <lb ed="#D" n="45"/>ratio iustitiae, non licet inferre, quod sunt in eo
+              di<lb ed="#D" n="46" break="no"/>stincta supposita. Alterum satisfaciens, alterum cui
+              <lb ed="#D" n="47"/>fit satisfactio. Sed sufficit, quod sint duae naturae
+              <lb ed="#D" n="48"/>substantiales diuersis rationibus suppositatae in vno
+              <lb ed="#D" n="49"/>supposito: Et profecto si Aristot: cognouisset
+              my<lb ed="#D" n="50" break="no"/>sterium incarnationis, sentiret nobiscum in hac
+              <lb ed="#D" n="51"/>parte. Secundo notandum est, quod iustitia
+              dici<lb ed="#D" n="52" break="no"/>tur specialiter respicere bonum alterius, &amp; alterum
+              <lb ed="#D" n="53"/>delectare: non quia verus iustus non delectetur in
+              <lb ed="#D" n="54"/>opertous iustitiae (est enim de ratione virtutis in
+              <lb ed="#D" n="55"/>communi, quod faciat habentem prompte &amp;
+              de<lb ed="#D" n="56" break="no"/>lectabiliter operari) sed quia iustitia quantum ad
+              <lb ed="#D" n="57"/>effectum pertinentem ad suam speciem,
+              termina<lb ed="#D" n="58" break="no"/>tur ad bonum alterius, neque sistit in propria
+              vti<lb ed="#D" n="59" break="no"/>litate &amp; delectatione operantis: sed extenditur ad
+              <lb ed="#D" n="60"/>delectationem &amp; vtilitatem alterius: propterea ita
+              <lb ed="#D" n="61"/>loquutus est Aristo. &amp; Diuus Hieronymus.
+              Intel<lb ed="#D" n="62" break="no"/>ligimus autem hic nomine iustitiae etiam omnes
+              <lb ed="#D" n="63"/>eius partes potentiales. Omnes enim debent esse
+              <lb ed="#D" n="64"/>ad alterum, &amp; respiciunt bonum alterius.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e920">
+              <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Circa secundam conclusionem videatur Diuus
+              <lb ed="#D" n="66"/>Augustinus libro. 2. de Genes. contra Manichaeos
+              <lb ed="#D" n="67"/>cap. 11. vbi ait iustitiam pertinere ad omnes animae
+              <lb ed="#D" n="68"/>partes. Et libr. 19. de Ciuit. cap. 21. inquit, esse
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="69"/>iustitiam, quod ratio imperet, &amp; appetitus
+              obe<lb ed="#D" n="70" break="no"/>diat. Quae omnia intelligenda sunt de iustitia
+              me<lb ed="#D" n="71" break="no"/>taphorice.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e941">
+              <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Aduerte denique in solutione ad tertium
+              argu<lb ed="#D" n="73" break="no"/>mentum D. Tho. quomodo non requiritur ad hoc,
+              <lb ed="#D" n="74"/>quod iustitia sit in aliquo etiam actualiter, quod
+              <lb ed="#D" n="75"/>alter, ad quem dicitur iustitia, realiter existat.
+              Exem<lb ed="#D" n="76" break="no"/>plum est in diuina iustitia, quae est Dei voluntas
+              aeter<lb ed="#D" n="77" break="no"/>na reddendi vnicuique quod sibi competit
+              secun<lb ed="#D" n="78" break="no"/>dum suam rationem &amp; operationem. At vero
+              crea<lb ed="#D" n="79" break="no"/>turae, circa quas ipsa iustitia diuina effectum erat
+              <lb ed="#D" n="80"/>habitura, fuerunt in tempore. Exemplum etiam esse
+              <lb ed="#D" n="81"/>potest in humanis, tenetur enim aliquis ex iustitia
+              <lb ed="#D" n="82"/>seruare legatum paterni testamenti in fauorem
+              ne<lb ed="#D" n="83" break="no"/>potis, qui nondum natus est.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1kinz-Dd1e973">
+          <head xml:id="dbzsth-d1kinz-Hd1e975">Articulus 3</head>
+          <head xml:id="dbzsth-d1kinz-Hd1e977" type="question-title">Utrum iustitia sit virtus</head>
+          <p xml:id="dbzsth-d1kinz-d1e980">
+            <lb ed="#D" n="84"/>ARTICVLVS TERTIVS,
+            <lb ed="#D" n="85"/>Verum iastitia sit virtus?
+          </p>
+          <div xml:id="dbzsth-d1kinz-Dd1e987">
+            <head xml:id="dbzsth-d1kinz-Hd1e989">Summa textus</head>
+            <p xml:id="dbzsth-d1kinz-d1e991">
+              <lb ed="#D" n="86"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e996">
+              <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua, quia competit ei
+              defini<lb ed="#D" n="88" break="no"/>tio virtutis, quod bonum facit habentem &amp; opus
+              <lb ed="#D" n="89"/>eius bonum reddit.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1kinz-Dd1e1007">
+            <head xml:id="dbzsth-d1kinz-Hd1e1009">Commentarium</head>
+            <p xml:id="dbzsth-d1kinz-d1e1011">
+              <lb ed="#D" n="90"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1016">
+              <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo intendit Diu. Thom. explicare
+              <lb ed="#D" n="92"/>genus immediatum iustitiae, quod est virtus
+              <lb ed="#D" n="93"/>humana siue moralis; quam definiuit Arist. lib. 2.
+              <lb ed="#D" n="94"/>Ethicorum cap. o. quae est, Bonum facit habentem
+              <lb ed="#D" n="95"/>&amp; opus eius bonum reddit. Aduerte secundo,
+              egre<lb ed="#D" n="96" break="no"/>giam doctrinam in solutionibus ad primum, &amp;
+              se<lb ed="#D" n="97" break="no"/>cundum. argumentum aduersus nostri temporis
+              <lb ed="#D" n="98"/>haereticos: qui volunt auferre meritum a vocis
+              mo<lb ed="#D" n="99" break="no"/>nasticis, quasi necessitas praecepti diminuat
+              ratio<lb ed="#D" n="100" break="no"/>nem meriti. Cum tamen reuera non diminuat
+              ratio<lb ed="#D" n="101" break="no"/>nem virtutis, quae ex natura sua habet actum
+              meri<lb ed="#D" n="102" break="no"/>torium. Ex eadem doctrina possumus colligere
+              <lb ed="#D" n="103"/>quam falsa &amp; pericalosa tit opinio eorum, qui
+              ne<lb ed="#D" n="104" break="no"/>gant in Christo Domino obedientiam praecepti
+              <lb ed="#D" n="105"/>moriendi fuisse meritoriam quantum ad
+              subfan<lb ed="#D" n="106" break="no"/>tiam obediendi, &amp; quantum ad speciem. Sed aiunt
+              <lb ed="#D" n="107"/>fuisse meritoriam propter intensionem actus, quae
+              <lb ed="#D" n="108"/>non erat in praecepto. Quae doctrina mihi semper
+              <lb ed="#D" n="109"/>visa est plus, quam periculosa, &amp; nunc videtur
+              <lb ed="#D" n="110"/>quoniam Apostolus ad Philippenses 2.
+              Exaltatio<lb ed="#D" n="111" break="no"/>nem Christi attribuit tanquam praemium
+              humilita<lb ed="#D" n="112" break="no"/>ti &amp; obedientiae Christi vsque ad mortem crucis:
+              <lb ed="#D" n="113"/>non quia libentius, &amp; intensius se humiliauit &amp;
+              obe<lb ed="#D" n="114" break="no"/>diuit, quam tencbatur. Ait enim, humiliauit
+              semet<lb ed="#D" n="115" break="no"/>ipsum Dominus noster Iesus Christus factus
+              obe<lb ed="#D" n="116" break="no"/>diens vsque ad mortem, &amp; c. propter quod
+              exalta<lb ed="#D" n="117" break="no"/>uit illum, &amp;c. Ratio item Philosophica destruit cam
+              <lb ed="#D" n="118"/>opinionem. Quoniam actus obedientiae secundum
+              <lb ed="#D" n="119"/>propriam rationem specificam meritorius est:
+              si<lb ed="#D" n="120" break="no"/>quidem est actus virtutis. Est autem indifferens
+              <lb ed="#D" n="121"/>ad rationem meriti, quod actus virtutis cadat sub
+              <lb ed="#D" n="122"/>praecepto, vel sub consilio. Imo caeteris paribus
+              ma<lb ed="#D" n="123" break="no"/>gis meritorius est actus, qui cadit sab praecepto,
+              <lb ed="#D" n="124"/>quam qui cadit sub consilio tantum. Cum igitur in
+              <lb ed="#D" n="125"/>Christo Domino obedientia praecepti moriendi
+              <lb ed="#D" n="126"/>fuerit actus virtutis proprie: necesse est secundum
+              <lb ed="#D" n="127"/>propriam specient &amp; substantiam fuisse meritorium
+              <lb ed="#D" n="128"/>&amp;non solum propter maiorem intensionem, quam
+              <lb ed="#D" n="129"/>non tenebatur habere. Vnde procedit illa opinio
+              <lb ed="#D" n="130"/>ex mala intelligentia liberi arbitrij definitionis &amp;
+              <pb ed="#D" n="18"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>actionis liberae, putant enim necessitatem praeceptis
+              <lb ed="#D" n="2"/>coniunctam cum efficacia gratiae &amp; cum eius
+              ne<lb ed="#D" n="3" break="no"/>cessitate destruere indifferentiam voluntatis &amp;
+              li<lb ed="#D" n="4" break="no"/>bertatis. Quod demonstrauimus. 1. part. quaest. 19.
+              <lb ed="#D" n="5"/>art. 10. esse plusquam falsum.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1121">
+              <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Rursus nota circa solutionem ad primum, vbi
+              <lb ed="#D" n="7"/>quod ait Diuus Thomas, quod qui facit quod
+              de<lb ed="#D" n="8" break="no"/>bere, non affert vtilitatem lucri. Intellige quod non
+              <lb ed="#D" n="9"/>negat absolute non afferre vtilitatem ei cui soluit.
+              <lb ed="#D" n="10"/>Diximus enim supra quod iustitia hoc habet
+              pecu<lb ed="#D" n="11" break="no"/>liare, quod respicit bonum alterius siue delectabile,
+              <lb ed="#D" n="12"/>siue vtile, siue honorificum. Sed solum intendit D.
+              <lb ed="#D" n="13"/>Thom. negare quod non affert vtilitatem lucri
+              su<lb ed="#D" n="14" break="no"/>pererogationis. Circa solutionem ad tertium
+              argu<lb ed="#D" n="15" break="no"/>mentu. Aduerte, quod facere, etsi proprie &amp;
+              forma<lb ed="#D" n="16" break="no"/>liter loquitur, non refertur ad bonum facientis, sed
+              <lb ed="#D" n="17"/>ad bonum rei factae. Dicitur enim facere proprie
+              <lb ed="#D" n="18"/>de operatione transeunte per quam aliqua res recipit
+              <lb ed="#D" n="19"/>in se formam. Atque ita ars respicit per se loquendo
+              <lb ed="#D" n="20"/>bonum artificiale, &amp; ideo vt sic, non est virtus
+              mo<lb ed="#D" n="21" break="no"/>ralis ad quam pertineat bonum facere habentem.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1159">
+              <lb ed="#D" n="22"/>Caeterum agere, proprie loquendo, dicitur quando
+              <lb ed="#D" n="23"/>ipsa actio ordinatur ad bonum ipsius agentis.
+              Quen<lb ed="#D" n="24" break="no"/>admodum vsus &amp; vti, proprie loquendo
+              ordina<lb ed="#D" n="25" break="no"/>tur ad bonum vrentis Atque ita virtus humana,
+              <lb ed="#D" n="26"/>cuius proprius actus est vsus, facit bonum
+              haben<lb ed="#D" n="27" break="no"/>tem. Similiter agibile vt sic, quod obiectum
+              hu<lb ed="#D" n="28" break="no"/>manae rationis respicit bonum agentis. Huius
+              do<lb ed="#D" n="29" break="no"/>ctrinae sit exemplum Cum statuarius facit
+              imagi<lb ed="#D" n="30" break="no"/>nem propter pretium tunc illa fabricatio, qua
+              ra<lb ed="#D" n="31" break="no"/>tione ordinatur ad statuam sculpendam, dicitur
+              fa<lb ed="#D" n="32" break="no"/>ctio &amp; artis operatio. Sed qua ratione ordinatur ad
+              <lb ed="#D" n="33"/>bonam ipsius fabricantis, videlicet, vt reddat ius
+              <lb ed="#D" n="34"/>debitom ei, qui pretio conduxit illum, dicitur vsus
+              <lb ed="#D" n="35"/>artis habens respectum ad vsum internum
+              volun<lb ed="#D" n="36" break="no"/>tatis mouentis manus artificis ad opus: vt sit iustus
+              <lb ed="#D" n="37"/>in reddendo debitum.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1kinz-Dd1e1198">
+          <head xml:id="dbzsth-d1kinz-Hd1e1200">Articulus 4</head>
+          <head xml:id="dbzsth-d1kinz-Hd1e1202" type="question-title">Utrum iustitia sit in voluntate sicut in subiecto</head>
+          <p xml:id="dbzsth-d1kinz-d1e1205">
+            <lb ed="#D" n="38"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="39"/>Vtrum iustitia sit in voluntate sicut in subiecto?
+          </p>
+          <div xml:id="dbzsth-d1kinz-Dd1e1212">
+            <head xml:id="dbzsth-d1kinz-Hd1e1214">Summa textus</head>
+            <p xml:id="dbzsth-d1kinz-d1e1216">
+              <lb ed="#D" n="40"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1221">
+              <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est iustitia solum est in voluntate tanquam
+              <lb ed="#D" n="42"/>in subiecto.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1kinz-Dd1e1230">
+            <head xml:id="dbzsth-d1kinz-Hd1e1232">Commentarium</head>
+            <p xml:id="dbzsth-d1kinz-d1e1234">
+              <lb ed="#D" n="43"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-d1kinz-Dd1e1239">
+              <head xml:id="dbzsth-d1kinz-Hd1e1241">Dubium 1</head>
+              <head xml:id="dbzsth-d1kinz-Hd1e1243" type="question-title">An conclusio D. Thomae sit vera</head>
+              <p xml:id="dbzsth-d1kinz-d1e1246">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur circa conclusionem D. Thomae, an
+                <lb ed="#D" n="45"/>sit vera Arguitur primo pro parte negatiua.
+                <lb ed="#D" n="46"/>Iudicium est actus iustitiae, vt docet D. Tho. infra
+                <lb ed="#D" n="47"/>quaest. 60 &amp; tamen est actio intellectus, ergo
+                habi<lb ed="#D" n="48" break="no"/>tus iustitiae non est in voluntate: vel saltem non
+                so<lb ed="#D" n="49" break="no"/>lum est in voluntate Probatur consequentia.
+                Quo<lb ed="#D" n="50" break="no"/>niam habitus &amp; actus debent esse in codem
+                sub<lb ed="#D" n="51" break="no"/>iecto.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1267">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Operatio exterior, qualis est
+                <lb ed="#D" n="53"/>solutio debiti, est actio iustitiae, &amp; tamen est
+                subie<lb ed="#D" n="54" break="no"/>ctiue in potentia executiua, ergo iustitia non solum
+                <lb ed="#D" n="55"/>est in volantate.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1279">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Argumentum est Caietani in hoc loco contra
+                <lb ed="#D" n="57"/>illam praemissam Diui Thomae, quod principium
+                <lb ed="#D" n="58"/>proximum actus est vis appetitiui.
+                <lb ed="#D" n="59"/>Tertio arguitur. Voluntas ex natura sua
+                determi<lb ed="#D" n="60" break="no"/>nata est ad bonum secundum rationem
+                prosequen<lb ed="#D" n="61" break="no"/>dum: propterea enim dicitur appetitus rationalis,
+                <lb ed="#D" n="62"/>ergo non indiget habitu iustitiae superaddito.
+                Proba<lb ed="#D" n="63" break="no"/>tur consequentia, quia habitus ponuntur ad
+                deter<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>minandam potentiam Confirmatur primo, quia pitt
+                <lb ed="#D" n="65"/>praeterea voluntas non indiget habitu temperantiae &amp;
+                <lb ed="#D" n="66"/>fortitudinis, quia ex natura sua determinata est ad
+                <lb ed="#D" n="67"/>volendum obiectum harum virtutum tanquam
+                pro<lb ed="#D" n="68" break="no"/>prium bonum, sed ponuntur iste virtutes in
+                appeti<lb ed="#D" n="69" break="no"/>tu sensitiuo, vbi est difficultas propter emergentes
+                <lb ed="#D" n="70"/>passiones inordinatas, ergo voluntas non indiget
+                <lb ed="#D" n="71"/>habitu iustitiae: siquidem est determinata tanquam
+                <lb ed="#D" n="72"/>ad proprium bonum ad bonum rationis.
+                Confir<lb ed="#D" n="73" break="no"/>matur secundo a simili: propterea enim materia
+                pri<lb ed="#D" n="74" break="no"/>ma aequaliter se habet secundum se ad omnes
+                for<lb ed="#D" n="75" break="no"/>mas, quia ex natura sua habet immediatum, &amp;
+                in<lb ed="#D" n="76" break="no"/>trinsecum ordinem ad formam substantialem: sed
+                <lb ed="#D" n="77"/>voluntas cum sit appetitus rationalis ex natura sua
+                <lb ed="#D" n="78"/>habet immediatum ordinem ad bonum rationis,
+                <lb ed="#D" n="79"/>ergo sicut non indiget habitu temperantiae ad
+                vo<lb ed="#D" n="80" break="no"/>lendum obiectum temperantiae, non indigebit
+                ha<lb ed="#D" n="81" break="no"/>bitu iustitiae ad volendum obiectum iustitiae.
+                Vtrum<lb ed="#D" n="82" break="no"/>que enim est bonum rationis.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1343">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> In hac difficultate dissoluenda, nemo negat
+                <lb ed="#D" n="84"/>conclasionem Diui Thomae, quam confirmat
+                defi<lb ed="#D" n="85" break="no"/>nitio iustitiae assignata &amp; Iurisconsulti. Vt in
+                articu<lb ed="#D" n="86" break="no"/>lo primo satis dictum est. Est etiam sententia Aristotelis.
+                <lb ed="#D" n="87"/>lib. 5. Ethicorum cap. 1. Diui Anselmi in Dialogo
+                <lb ed="#D" n="88"/>de verita. cap. 15. quam conclusionem ex Philoso.
+                <lb ed="#D" n="89"/>pho demonstrat D. Tho. 1. 2. q. 56. art. 6. Neque
+                <lb ed="#D" n="90"/>enim est praesentis loci ad vnguem distinguere
+                dif<lb ed="#D" n="91" break="no"/>ferentiam inter iustitiam &amp; alias virtutes ex parte
+                <lb ed="#D" n="92"/>subiecti. Quapropter ad argumenta proposita
+                bre<lb ed="#D" n="93" break="no"/>uiter respondendum est.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1370">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum respondetur. Quod omnes actus,
+                <lb ed="#D" n="95"/>qui versantur ex natura sua circa formale obiectum
+                <lb ed="#D" n="96"/>alicuius virtutis, dicuntur actus proprij &amp; eliciti
+                <lb ed="#D" n="97"/>ab illa virtute vbicunque resideat illa &amp; illi. Ita
+                di<lb ed="#D" n="98" break="no"/>cimus confessionem fidei exteriorem esse actum
+                <lb ed="#D" n="99"/>fidei proprium &amp; elicitum ab illa: vt explicatum est
+                <lb ed="#D" n="100"/>tupra in q 3. art. 1 Similiter oratio ad ipsum Deu
+                <lb ed="#D" n="101"/>estm intellectu, &amp; tamen dicitur actus elicitus a
+                <lb ed="#D" n="102"/>virtute religionis, quae est vt in voluntate. Similiter
+                <lb ed="#D" n="103"/>admonitio fraterna, quamuis sit actus intellectualis,
+                <lb ed="#D" n="104"/>est tamen elicitus a misericordia, quae est in
+                volun<lb ed="#D" n="105" break="no"/>tate. Ad eundem igitur modum non est mirum
+                <lb ed="#D" n="106"/>quod iudicium sit actus elicituns a iustitia quae est in
+                <lb ed="#D" n="107"/>voluntate quamuis illud fit in intellectu. Quoniam
+                <lb ed="#D" n="108"/>ex natura sua iudicium ordinatur ad finem proprium
+                <lb ed="#D" n="109"/>ipsius iustitiae. Caietanus autem super hunc
+                articu<lb ed="#D" n="110" break="no"/>lum tenet operationes exteriores iustitiae non esse
+                <lb ed="#D" n="111"/>elicitas ab ipsa iustitia. Idem videtur sentire de
+                iu<lb ed="#D" n="112" break="no"/>dicio, quod non sit actus elicitus a iustitia.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1415">
+                <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="indent"/> Nobis tamen iuxta doctrinam D. Tho. non
+                vi<lb ed="#D" n="114" break="no"/>detur necessarium quod omnis actus qui dicitur
+                <lb ed="#D" n="115"/>proprius alicuius virtutis, sit in eadem potentia,
+                <lb ed="#D" n="116"/>cum virtute. Sed sufficit, quod secundum se
+                ordi<lb ed="#D" n="117" break="no"/>netur ad finem virtutis. Nam propterea D. Thom.
+                <lb ed="#D" n="118"/>vbi supra q. 3. asseruit confessionem exteriorem
+                fi<lb ed="#D" n="119" break="no"/>dei esse actum proprium fidei. Et non loquitur
+                so<lb ed="#D" n="120" break="no"/>lum de actu imperato, alias enim sequeretur quod
+                <lb ed="#D" n="121"/>actus temperantiae diceretur actus proprius
+                chari<lb ed="#D" n="122" break="no"/>tatis, siquidem imperatur ab illa. Aliquid ergo
+                spe<lb ed="#D" n="123" break="no"/>cialius est in confessione exteriori fidei ad hoc, quod
+                <lb ed="#D" n="124"/>dicatur actus proprius ipsius fidei. Videlicet, quod
+                <lb ed="#D" n="125"/>pertinet ad perfectionem &amp; integritatem actus
+                fi<lb ed="#D" n="126" break="no"/>dei, quae est in hominbus: vt protestatio fidei sit no
+                <lb ed="#D" n="127"/>solum in intellectu, sed etiam in confessione exteriori.
+                <lb ed="#D" n="128"/>Et per hoc patet ad secundum argumentum.
+                Dici<lb ed="#D" n="129" break="no"/>mus enim quod operatio exterior iustitiae, qualis est
+                <lb ed="#D" n="130"/>solutio debiti, est actus elicitus ab ipsa virtute
+                iu<lb ed="#D" n="131" break="no"/>stitiae. Quod autem Diuus Thom. ait in primo
+                ar<lb ed="#D" n="132" break="no"/>ticulo, quod illa potentia est subiectum virtutis, a
+                cu<lb ed="#D" n="133" break="no"/>ius potentiae actu rectificantur virtutes:
+                intelligen<pb ed="#D" n="19"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>dum est de actu principali, &amp; primario ipsius
+                virtu<lb ed="#D" n="2" break="no"/>ris, non autem de alijs actibus secundarijs, qui
+                tan<lb ed="#D" n="3" break="no"/>tum ex natura sua ordinantur ad proprium finem
+                <lb ed="#D" n="4"/>virtutis.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1475">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium iam diximus, quod non est
+                praesen<lb ed="#D" n="6" break="no"/>tis loci omnino distinguere: qua ratione
+                temperan<lb ed="#D" n="7" break="no"/>tia &amp; fortitudo differant a iustitia ex parte subiecti.
+                <lb ed="#D" n="8"/>Nunc autem breuiter respondetur, quod voluntas
+                <lb ed="#D" n="9"/>non est determinata ex natura sua ad quodlibet
+                bo<lb ed="#D" n="10" break="no"/>num rationis, nisi sit proprium. Dicitur enim
+                ama<lb ed="#D" n="11" break="no"/>bile quidem bonum: vnicuique autem proprium.
+                <lb ed="#D" n="12"/>Propterea igitur indiget voluntas speciali habitu
+                <lb ed="#D" n="13"/>determinante ipsam, vt prompte &amp; delectabiliter
+                <lb ed="#D" n="14"/>operetur bonum rationis, quod est ad alterum. At
+                <lb ed="#D" n="15"/>vero ad temperantiae, &amp; fortitudinis bonum
+                agen<lb ed="#D" n="16" break="no"/>dum tota difficultas est in appetitu sensitiuo. Et
+                id<lb ed="#D" n="17" break="no"/>circo in illo solum ponuntur istae duae virtutes,
+                for<lb ed="#D" n="18" break="no"/>titudo &amp; temperantia. Ad primam
+                confirmatio<lb ed="#D" n="19" break="no"/>nem negatur minor. Imo voluntas ex natura sua ad
+                <lb ed="#D" n="20"/>bonum rationis, quod est ad alterum, non est
+                de<lb ed="#D" n="21" break="no"/>terminata.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1515">
+                Ad secundum respondetur, quod
+                po<lb ed="#D" n="22" break="no"/>tius illud simile potest fauere nobis: quia quamuis
+                <lb ed="#D" n="23"/>materia prima fit ex natura sua determinata ad
+                <lb ed="#D" n="24"/>formam substantialem vt sic; non est tamen
+                deter<lb ed="#D" n="25" break="no"/>minata ad quamlibet formam specificam &amp;
+                indi<lb ed="#D" n="26" break="no"/>uidualem: sed necesse est, quod determinetur ab
+                <lb ed="#D" n="27"/>agente mediantibus dispositionibus materialibus.
+                <lb ed="#D" n="28"/>Sic etiam voluntas est determinata ex natura sua
+                <lb ed="#D" n="29"/>ad bonum rationis in communi: verum vel
+                appa<lb ed="#D" n="30" break="no"/>rens bonum: &amp; tamen ad bonum proprium non
+                <lb ed="#D" n="31"/>ponimus aliquas dispositiones &amp; habitus
+                determi<lb ed="#D" n="32" break="no"/>nantes: sed sufficit quod respectu proprij boni, &amp;
+                <lb ed="#D" n="33"/>veri secundum rationem auferatur difficultas, quae
+                <lb ed="#D" n="34"/>est in appetitu sensitiuo, vt statim voluntas
+                inue<lb ed="#D" n="35" break="no"/>niat se facilem &amp; promptam ad operationes
+                tem<lb ed="#D" n="36" break="no"/>perantiae &amp; fortitudinis. Ad operationes vero
+                iu<lb ed="#D" n="37" break="no"/>stitiae necesse habet determinari per habitum, vt
+                <lb ed="#D" n="38"/>prompte &amp; delectabiliter operetur, sicut oportet.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1kinz-Dd1e1557">
+          <head xml:id="dbzsth-d1kinz-Hd1e1559">Articulus 5</head>
+          <head xml:id="dbzsth-d1kinz-Hd1e1561" type="question-title">Utrum iustitia sit virtus generalis</head>
+          <p xml:id="dbzsth-d1kinz-d1e1564">
+            <lb ed="#D" n="39"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="40"/>Prrum iustitia sit vireus generalis?
+          </p>
+          <div xml:id="dbzsth-d1kinz-Dd1e1571">
+            <head xml:id="dbzsth-d1kinz-Hd1e1573">Summa textus</head>
+            <p xml:id="dbzsth-d1kinz-d1e1575">
+              <lb ed="#D" n="41"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1580">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Iustitia dicitur virtus generalis
+              <lb ed="#D" n="43"/>secundum quod ordinat hominem ad bonum
+              com<lb ed="#D" n="44" break="no"/>mune.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1590">
+              <lb ed="#D" n="45"/>Secunda conclusio. Eadem iustitia dicitur merito
+              iu<lb ed="#D" n="46" break="no"/>stitia legalis quatenus per eam homo concordat legi ordinanti
+              <lb ed="#D" n="47"/>actus virtutum ad bonum commune.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1kinz-Dd1e1601">
+          <head xml:id="dbzsth-d1kinz-Hd1e1603">Articulus 6</head>
+          <head xml:id="dbzsth-d1kinz-Hd1e1605" type="question-title">Utrum iustitia, secundum quod est generalis, sit eadem per essentiam cum omni virtute</head>
+          <p xml:id="dbzsth-d1kinz-d1e1608">
+            <lb ed="#D" n="48"/>ARTICVLVS SEXTVS.
+            <lb ed="#D" n="49"/>Vtrum iustitia, secundum quod est generalis, sit eadem
+            <lb ed="#D" n="50"/>per essentiam cum omni virtute?
+          </p>
+          <div xml:id="dbzsth-d1kinz-Dd1e1617">
+            <head xml:id="dbzsth-d1kinz-Hd1e1619">Summa textus</head>
+            <p xml:id="dbzsth-d1kinz-d1e1621">
+              <lb ed="#D" n="51"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1626">
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Iustitia generalis seu legalis, qua
+              <lb ed="#D" n="53"/>respicit bonum commune vt proprium obienctum, est
+              <lb ed="#D" n="54"/>specialis virtus distincta secundum essentiam ab
+              om<lb ed="#D" n="55" break="no"/>nibus alijs virtutibus.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1638">
+              <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Ffuiusmodi iustitia legalis residet
+              <lb ed="#D" n="57"/>principaliter &amp; quasi architectonice in Principe: in
+              sub<lb ed="#D" n="58" break="no"/>ditis vero residet secundario &amp; administratiue. Iustitia
+              <lb ed="#D" n="59"/>legalis quodammodo potest dici eadem per essentiam cum
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="60"/>omnibus virtutibus, distincta tamen secundum
+              ra<lb ed="#D" n="61" break="no"/>tionem.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1kinz-Dd1e1659">
+          <head xml:id="dbzsth-d1kinz-Hd1e1661">Articulus 7</head>
+          <head xml:id="dbzsth-d1kinz-Hd1e1663" type="question-title">Utrum sit aliqua iustitia particularis praeter iustitiam generalem</head>
+          <p xml:id="dbzsth-d1kinz-d1e1666">
+            <lb ed="#D" n="62"/>ARTICVLVS SEPTIMVS.
+            <lb ed="#D" n="63"/>Vtrum sit aliqua iustitia particularis prater
+            <lb ed="#D" n="64"/>iustitiam generalem?
+          </p>
+          <div xml:id="dbzsth-d1kinz-Dd1e1675">
+            <head xml:id="dbzsth-d1kinz-Hd1e1677">Summa textus</head>
+            <p xml:id="dbzsth-d1kinz-d1e1679">
+              <lb ed="#D" n="65"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1684">
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio vnica. Praeter iustitiam legalem oportet
+              <lb ed="#D" n="67"/>esse particularem quandam iustitiam, quae
+              ordi<lb ed="#D" n="68" break="no"/>net hominem ad alteram singularem personam
+              <lb ed="#D" n="69"/>immediate.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1kinz-Dd1e1697">
+            <head xml:id="dbzsth-d1kinz-Hd1e1699">Commentarium</head>
+            <p xml:id="dbzsth-d1kinz-d1e1701">
+              <lb ed="#D" n="70"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1706">
+              <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="initial"/> Mens Diu. Thomae in his tribus articulis ea
+              <lb ed="#D" n="72"/>est, vt ostendat an iustitia sit genus, &amp; an sit
+              <lb ed="#D" n="73"/>tam extensa, quam est virtus humana. An potius
+              <lb ed="#D" n="74"/>sit genus subalternum, &amp; simul species virtutis
+              hu<lb ed="#D" n="75" break="no"/>manae. Possumus autem doctrinam praecedentium
+              <lb ed="#D" n="76"/>articulorum ad tria documenta redigere.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1723">
+              <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Primum documentum sit. Iustitia generalis
+              <lb ed="#D" n="78"/>seu legalis dicitur generalis secundum influentiam
+              <lb ed="#D" n="79"/>&amp; causalitatem, non tamen secundum
+              praedica<lb ed="#D" n="80" break="no"/>tionem.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1735">
+              <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Secundum documentum est. Huiusmodi iustitia
+              <lb ed="#D" n="82"/>non est genus quod cum humana virtute
+              conuer<lb ed="#D" n="83" break="no"/>tatur. Sed est species virtutis distincta secundum
+              es<lb ed="#D" n="84" break="no"/>sentiam a reliquis virtutibus, sicut charitas est
+              spe<lb ed="#D" n="85" break="no"/>cies distincta virtutibus: quamuis sit virtus
+              genera<lb ed="#D" n="86" break="no"/>lissima secundum influentiam.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1753">
+              <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Tertium documentum sit. Iustitia in communi
+              <lb ed="#D" n="88"/>considerata diuiditur in iustitiam generalem seu
+              le<lb ed="#D" n="89" break="no"/>galem, &amp; in iustitiam particularem, sicut genus
+              <lb ed="#D" n="90"/>proximum in suas species.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e1765">
+              <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Pro maiori intelligentia horum
+              documento<lb ed="#D" n="92" break="no"/>rum quatuor sunt a nobis disserenda. Primo
+              qui<lb ed="#D" n="93" break="no"/>dem, quomodo iustitia generalis seu legalis habeat
+              <lb ed="#D" n="94"/>propriam &amp; perfectam rationem iustitiae.
+              Secun<lb ed="#D" n="95" break="no"/>do, quomodo sit eadem per essentiam cum
+              omni<lb ed="#D" n="96" break="no"/>bus virtutibus. Tertio Constituemus seriem quasi
+              <lb ed="#D" n="97"/>praedicamentalem specierum iustitiae, &amp;
+              dubitabi<lb ed="#D" n="98" break="no"/>mus de bonitate diuisionis. Quarto &amp; vltimo
+              disse<lb ed="#D" n="99" break="no"/>remus de iustitia legali. An diuidatur &amp; quomodo
+              <lb ed="#D" n="100"/>diuidatur.
+            </p>
+            <div xml:id="dbzsth-d1kinz-Dd1e1790">
+              <head xml:id="dbzsth-d1kinz-Hd1e1792">Dubium 1</head>
+              <head xml:id="dbzsth-d1kinz-Hd1e1794" type="question-title">Utrum iustitia generalis habeat veram perfectamque rationem iustitiae</head>
+              <p xml:id="dbzsth-d1kinz-d1e1797">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur ergo primo, Vtrum iustitia
+                gene<lb ed="#D" n="102" break="no"/>ralis habeat veram perfectamque rationem
+                <lb ed="#D" n="103"/>iustitiae. Arguitur primo pro parte negatiua.
+                Iusti<lb ed="#D" n="104" break="no"/>tia generalis non magis retinet rationem iustitiae
+                <lb ed="#D" n="105"/>quam liberalitas: sed liberalitas non habet
+                perfe<lb ed="#D" n="106" break="no"/>ctam rationem iustitiae, ergo neque iustitia legalis.
+                <lb ed="#D" n="107"/>Probatur maior, quoniam liberalitas propterea
+                <lb ed="#D" n="108"/>non habet veram &amp; perfectam rationem iustitiae,
+                <lb ed="#D" n="109"/>quia deficit a propria ratione debiti, si quidem
+                li<lb ed="#D" n="110" break="no"/>beralis ex proprijs bonis non alias debitis tribuit
+                <lb ed="#D" n="111"/>alteri: sed similiter iustitia legalis tribuit
+                communi<lb ed="#D" n="112" break="no"/>tati ex proprijs ipsius tribuentis bonis, verbi gratia
+                <lb ed="#D" n="113"/>quando ciuis pro bono publico exponit, periculo
+                <lb ed="#D" n="114"/>fortunas suas propriosque labores &amp; etiam vitam
+                <lb ed="#D" n="115"/>si oportuerit, ergo eadem est vtriusque ratio.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1833">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Vera &amp; propria ratio iustitiae
+                <lb ed="#D" n="117"/>consistit in hoc, quod sit virtus reddens alteri ius
+                <lb ed="#D" n="118"/>suum: sed iustitia legalis non reddit alteri quod
+                <lb ed="#D" n="119"/>suum est, ergo, &amp;c. Probatur minor. Qui peccat
+                con<lb ed="#D" n="120" break="no"/>tra iustitiam legalem, non tenetur ad
+                restitutio<lb ed="#D" n="121" break="no"/>nem, ergo non aufert a republica quod illius est. Et
+                <lb ed="#D" n="122"/>confirmatur. Quoniam qui peccat contra iustitiam
+                <pb ed="#D" n="20"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>commutatiuam, renetus ad restitutionem. Immoy
+                <lb ed="#D" n="2"/>ille qui peccat contra iustitiam distributiuam
+                tene<lb ed="#D" n="3" break="no"/>tur ad restitutionem, vt postea videbitur. At vero
+                <lb ed="#D" n="4"/>qui peccat contra iustitiam legalem non tenetur
+                ali<lb ed="#D" n="5" break="no"/>quid restiguere. v. g. Ciues qui non tribuunt
+                elee<lb ed="#D" n="6" break="no"/>mosynam in communibus necessitatibus, existente
+                <lb ed="#D" n="7"/>mandato Principis praecipientis quod omnes ciues
+                <lb ed="#D" n="8"/>diuites contribuant talibus necessitatibus, peccant
+                <lb ed="#D" n="9"/>contra iustitiam legalem, vt ait D. Thomas infra
+                <lb ed="#D" n="10"/>q. 118. artic. 3. &amp; q. ergo deficit illi propria ratio
+                <lb ed="#D" n="11"/>debiti iustitiae.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1880">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Iustitia legalis ordinat bona
+                <lb ed="#D" n="13"/>singulorum ciuium ad bonum commune tanquam
+                <lb ed="#D" n="14"/>bona partium ad bonum totius: sed inter partes &amp;
+                <lb ed="#D" n="15"/>totum non est perfecta ratio iustitiae, vt patet ex
+                <lb ed="#D" n="16"/>dictis in artic. vltim. quaest. praeced. &amp; in arti. 2.
+                <lb ed="#D" n="17"/>praesentis quaest. ergo iustitia legalis non est
+                perfe<lb ed="#D" n="18" break="no"/>cta iustitia. Probatur maior ex D. Thom. art. 2.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1900">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Denique arguitur. Pietas est virtus per quam
+                <lb ed="#D" n="20"/>reddimus patriae &amp; reipablicae atque parentibus
+                <lb ed="#D" n="21"/>debitum ius: sed pietas non est perfecta iustitia,
+                er<lb ed="#D" n="22" break="no"/>go neque iustitia legalis. Maior probatur ex D.
+                <lb ed="#D" n="23"/>Thom. infra quaest. 101. art. 1. q. 102. art. 2. Et
+                e<lb ed="#D" n="24" break="no"/>tiam ex Tullio lib. de somno Scipionis, &amp; li. 2. de
+                <lb ed="#D" n="25"/>Inuentione. Consequentia vero probatur, quia
+                v<lb ed="#D" n="26" break="no"/>triusque cadem est ratio.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1921">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro altera parte arguitur primo. Iustitia
+                le<lb ed="#D" n="28" break="no"/>galis est praestantior, quam particularis: sed
+                parti<lb ed="#D" n="29" break="no"/>cularis est proprie &amp; perfecte iustitia, ergo legalis.
+                <lb ed="#D" n="30"/>Maior est D. Tho. in artic. 12.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1933">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Arouitur secundo. Si iustitia legalis non esset
+                <lb ed="#D" n="32"/>proprie iustitia: pari ratione neque distributiua
+                es<lb ed="#D" n="33" break="no"/>set perfecte iustitia. Consequens tamen falsum est,
+                <lb ed="#D" n="34"/>quoniam alias sola iustitia commutatiua esset
+                pro<lb ed="#D" n="35" break="no"/>prie iustitia: &amp; sic non essent species iustitiae.
+                Seque<lb ed="#D" n="36" break="no"/>la ero probatur. Quoniam iustitia distributiua
+                or<lb ed="#D" n="37" break="no"/>dinat commune bonum ad bonum singulorum
+                ci<lb ed="#D" n="38" break="no"/>uium: sicut viceuersa iustitia legalis ordinat bonum
+                <lb ed="#D" n="39"/>singulorum ad commune bonum: ergo eadem est
+                <lb ed="#D" n="40"/>vtriusque ratio quantum ad perfectionem iustitiae.
+                <lb ed="#D" n="41"/>Probatur consequentia. Quoniam quando ex vna
+                <lb ed="#D" n="42"/>parte ad alterum extremum, non est perfecta
+                iusti<lb ed="#D" n="43" break="no"/>tia neque ctiam ex parte illius extremi ad illam
+                par<lb ed="#D" n="44" break="no"/>tem non est perfecta iustitia. Vt patet in hoc exem.
+                <lb ed="#D" n="45"/>plo. Nam si filij ad patrem &amp; serui ad dominum
+                <lb ed="#D" n="46"/>non est perfecta iustitia: neque etiam erit perfecta
+                <lb ed="#D" n="47"/>patris ad filium neque domini ad seruum. Pro
+                deci<lb ed="#D" n="48" break="no"/>sione veritatis sit
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1976">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1982">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Iustitia legalis non habet tam exactam
+                ratio<lb ed="#D" n="51" break="no"/>nem iustitiae sicut iustitia particularis ex parte
+                cu<lb ed="#D" n="52" break="no"/>iusdam conditionis, quae ad iustitiam requiritur,
+                <lb ed="#D" n="53"/>scilicet, quod sit ad alterum. In hac enim
+                conditio<lb ed="#D" n="54" break="no"/>ne excedit iuftrtia particularis ipsam legalem.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e1996">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Hanc conclusionem probat tertium &amp; quartum
+                <lb ed="#D" n="56"/>argumentum eorum quae proposita sunt pro parte
+                <lb ed="#D" n="57"/>negatiua. Quoniam profecto ratio alterius, non est
+                <lb ed="#D" n="58"/>tam exacta inter ciuem &amp; rem publicam sicut inter
+                <lb ed="#D" n="59"/>duos ciues. Quapropter ex hac parte perfectior
+                po<lb ed="#D" n="60" break="no"/>test dici iustitia particularis, quam legalis.
+                Nihilo<lb ed="#D" n="61" break="no"/>minus sit
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2016">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="initial"/> SECVN DA CONCLVSIO.
+                <lb ed="#D" n="63"/>Iustitia legalis absolute loquendo habet
+                perfe<lb ed="#D" n="64" break="no"/>ctiorem rationem iustitiae quam iustitia
+                particula<lb ed="#D" n="65" break="no"/>ris. Quemadmodum dicimus quod
+                mathemati<lb ed="#D" n="66" break="no"/>cae sunt perfectiores alijs scientijs quoad
+                clarita<cb ed="#D" n="b"/><lb ed="#D" n="67" break="no"/>tem: &amp; nihilominus simpliciter &amp; absolute loquor
+                <lb ed="#D" n="68"/>do multo perfectior est metaphysica propter
+                digni<lb ed="#D" n="69" break="no"/>tatem obiecti.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2038">
+                Probatur primo conclusio. Quoniam
+                <lb ed="#D" n="70"/>iustitia legalis comparata particulari excedit in
+                ra<lb ed="#D" n="71" break="no"/>tione debiti. Caeterum in ratione aequalitatis, &amp;
+                <lb ed="#D" n="72"/>in ratione ad alterum, habet quantum satis est ad
+                <lb ed="#D" n="73"/>propriam rationem iustitiae, ergo simpliciter &amp;
+                ab<lb ed="#D" n="74" break="no"/>solute loquendo est perfectior. Probatur
+                conse<lb ed="#D" n="75" break="no"/>quentia. Quia ratio debiti est potissima conditio
+                iu<lb ed="#D" n="76" break="no"/>stitiae. Quod autem ex alijs duabus conditionibus
+                <lb ed="#D" n="77"/>habeat quantum satis est ad rationem iustitiae
+                pro<lb ed="#D" n="78" break="no"/>priam; Probatur ex D. Tho. arti. 5. vbi ait esse ad
+                <lb ed="#D" n="79"/>alterum contingit dupliciter, scilicet, ad alterum
+                <lb ed="#D" n="80"/>singulariter consideratum, &amp; ad alterum in
+                com<lb ed="#D" n="81" break="no"/>muni. Ad vtrumque autem, ait, se potest habere
+                iu<lb ed="#D" n="82" break="no"/>stitia secundum propriam rationem iustitiae: atque
+                <lb ed="#D" n="83"/>ira diuisit iustitiam legalem a particulari.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2071">
+                Caeterum
+                <lb ed="#D" n="84"/>ratio aequalitatis proprie &amp; perfecte inuenitur in
+                <lb ed="#D" n="85"/>iustitia legali: siquidem per illam reddit homo
+                <lb ed="#D" n="86"/>quantum debet reddere reipublicae secundum
+                le<lb ed="#D" n="87" break="no"/>gem.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2082">
+                Praeterea D. Tho. in art. 7. ad secundum &amp;
+                <lb ed="#D" n="88"/>tertium intendit ostendere propriam &amp; perfectam
+                <lb ed="#D" n="89"/>rationem iustitiae inueniri in iustitia legali. Ait
+                <lb ed="#D" n="90"/>enim in solutione ad secundum, quod bonum
+                com<lb ed="#D" n="91" break="no"/>mune ciuitatis &amp; bonum singulare vnius personae
+                <lb ed="#D" n="92"/>non differunt tantum secundum multum &amp;
+                pau<lb ed="#D" n="93" break="no"/>cum: sed secundum differentiam formalem. Vbi
+                <lb ed="#D" n="94"/>dat intelligere quod obiectum iustitiae legalis &amp;
+                <lb ed="#D" n="95"/>obiectum iustitiae particularis habent suas
+                differen<lb ed="#D" n="96" break="no"/>tias specificas contrahentes genus iustitiae.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2104">
+                Item D.
+                <lb ed="#D" n="97"/>Tho. in solutione ad tertium argumentum intendit
+                <lb ed="#D" n="98"/>docere, quod iustitia legalis est proprie iustitia: &amp;
+                <lb ed="#D" n="99"/>quod non est eadem ratio de iustitia oeconomica,
+                <lb ed="#D" n="100"/>quae non est simpliciter iustitia.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2115">
+                Praeterea D.
+                Tho<lb ed="#D" n="101" break="no"/>diuisit tractatum istum de iustitia in duas partes. In
+                <lb ed="#D" n="102"/>prima agit de iustitia perfecta &amp; de speciebus illius
+                <lb ed="#D" n="103"/>vsque ad q. 79. In secunda vero parte a quaestione
+                <lb ed="#D" n="104"/>80. &amp; deinceps agit de partibus iustitiae im perfectis,
+                <lb ed="#D" n="105"/>ergo iustitia legalis: de qua agitur in priori parte, est
+                <lb ed="#D" n="106"/>perfecte iustitia. Deinde Arist. 5. Ethicor. c. 1. &amp;
+                <lb ed="#D" n="107"/>2. multa praedicat de iustitia legali, cum quibus non
+                <lb ed="#D" n="108"/>stat illam non esse proprie &amp; perfecte iustitiam.
+                <lb ed="#D" n="109"/>Eandem conclusionem probant illa duo
+                argumen<lb ed="#D" n="110" break="no"/>ta, quae pro altera parte sunt proposita. Et denique
+                <lb ed="#D" n="111"/>probatur conclusio. Quoniam ius circa quod
+                ver<lb ed="#D" n="112" break="no"/>satur iustitia legalis est proprie ius, ergo ipsa
+                iu<lb ed="#D" n="113" break="no"/>stitia est proprie &amp; perfecte iustitia. Probatur
+                <lb ed="#D" n="114"/>antecedens. Quoniam ius illud habet
+                immedia<lb ed="#D" n="115" break="no"/>tum ordinem ad bonum commune in ratione
+                de<lb ed="#D" n="116" break="no"/>biti, ergo est perfectum ius, &amp; multo magis, quam
+                <lb ed="#D" n="117"/>illud quod versatur inter duos ciues particulares.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2155">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta vero in oppositum respondetur.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2161">
+                <lb ed="#D" n="119"/>Ad primum quidem distinguendum est duplex
+                de<lb ed="#D" n="120" break="no"/>bitum, aliud morale aliud legale. Legale quidem
+                il<lb ed="#D" n="121" break="no"/>lud est ad quod soluendum tenetur aliquis ipsa
+                le<lb ed="#D" n="122" break="no"/>ge. Morale autem accipimus non prout significat
+                <lb ed="#D" n="123"/>vniuersaliter omne illud quod ad mores hominum
+                <lb ed="#D" n="124"/>pertinet. Sic enim debitum morale est etiam
+                lega<lb ed="#D" n="125" break="no"/>le, sed debitum morale specialiter dicimus illud ad
+                <lb ed="#D" n="126"/>quod reddendum tenetur aliquis ex morum
+                hone<lb ed="#D" n="127" break="no"/>state. Prioris generis debitum, simpliciter est
+                debi<lb ed="#D" n="128" break="no"/>tum, &amp; tale est quod inuenitur in iustitia legali: si
+                <lb ed="#D" n="129"/>quidem ciues possunt compelli a iudice ad
+                redden<lb ed="#D" n="130" break="no"/>dum tale ius reipublicae. Caeterum morale debitum
+                <lb ed="#D" n="131"/>est duplex. Aliud quod necessario seruandum est ad
+                <lb ed="#D" n="132"/>morum honestatem, etsi nulla lege praecipiatur a
+                <lb ed="#D" n="133"/>republica. Aliud est commodum &amp; vtile ad
+                seruan<lb ed="#D" n="134" break="no"/>dam morum honestatem. Prioris generis debitum
+                <lb ed="#D" n="135"/>inuenitur in ingratitudine, secundi generis debitum
+                <lb ed="#D" n="136"/>in liberalitate &amp; magnificentia quod non est
+                sim<pb ed="#D" n="21"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>pliciter debitum sed secundum quid, &amp; per hoc
+                <lb ed="#D" n="2"/>patet ad primum.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2209">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod iustitia
+                lega<lb ed="#D" n="4" break="no"/>lis tribuit reipublicae debitum &amp; qui illam violat
+                <lb ed="#D" n="5"/>tollit ius &amp; debitum a republica, non tamen
+                tene<lb ed="#D" n="6" break="no"/>tur restituere nisi aliquando interueniat laesio
+                iusti<lb ed="#D" n="7" break="no"/>tiae commutatiuae: &amp; ratio est, quia illud debitum
+                <lb ed="#D" n="8"/>nondum est appropriatum reipublicae, sed adhuc
+                <lb ed="#D" n="9"/>est accommodatum ipsi ciui. Aliquando vero
+                ad<lb ed="#D" n="10" break="no"/>miscetur ratio iustitiae commutatiuae vt in principe
+                <lb ed="#D" n="11"/>&amp; ministris reipublicae qui tenentur ex officio
+                pro<lb ed="#D" n="12" break="no"/>spicere bono reipublicae. Et isti tenentur ad
+                resti<lb ed="#D" n="13" break="no"/>tutionem si illorum negligentia vel malitia aliquod
+                <lb ed="#D" n="14"/>damnum emergit &amp;cessat bonum &amp;lucrum
+                reipu<lb ed="#D" n="15" break="no"/>blicae. Et ratio est, quia huiusmodi ministri
+                tenen<lb ed="#D" n="16" break="no"/>tur ex contractu &amp; promisso prouidere bonum
+                <lb ed="#D" n="17"/>commune sub promisso fidelitatis. Similiter tenentur
+                <lb ed="#D" n="18"/>ad restitutionem qui vsurpant bona iam fisco
+                appro<lb ed="#D" n="19" break="no"/>priata ab ipsismet solutoribus: etiamsi antea non
+                te<lb ed="#D" n="20" break="no"/>nerentur ex iustitia commutatiua appropriare illa.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2252">
+                <lb ed="#D" n="21"/>Ad tertium respondetur, quod partes quae sunt
+                <lb ed="#D" n="22"/>separatae ab ipso toto, sunt in duplici differentia.
+                <lb ed="#D" n="23"/>Quaedam quae necessario, id est, non libere habent
+                <lb ed="#D" n="24"/>ordinem ad totum, &amp; dependent ab illo sicut filius,
+                <lb ed="#D" n="25"/>qui habet necessarium ordinem ad patrem velit
+                <lb ed="#D" n="26"/>nolit, &amp; seruus ad dominum, inter huiusmodi
+                par<lb ed="#D" n="27" break="no"/>tes &amp; totum non potest esse iustum perfectum. Alie
+                <lb ed="#D" n="28"/>vero sunt partes, quae voluntarie &amp; libere habent
+                <lb ed="#D" n="29"/>ordinem ad totum ipsum: sicut ciues habent
+                ordi<lb ed="#D" n="30" break="no"/>nem ad rempublicam, qui absque iniuria
+                reipubli<lb ed="#D" n="31" break="no"/>cae possunt transmigrare ab illa in alteram vel in
+                <lb ed="#D" n="32"/>alterum regnum. Dicimus ergo quod inter
+                huius<lb ed="#D" n="33" break="no"/>modi partes &amp; totum bene potest esse exacte, &amp;
+                <lb ed="#D" n="34"/>perfecte iustitia, siue legalis, siue commutatiua,
+                si<lb ed="#D" n="35" break="no"/>ue distributiua,
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2287">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum respondetur cum D. Tho. infra
+                <lb ed="#D" n="37"/>quaest. 101. art. 3. ad 3. quod patria potest
+                conside<lb ed="#D" n="38" break="no"/>rari dupliciter. Vno modo qua ratione est
+                princi<lb ed="#D" n="39" break="no"/>pium natiuitatis nostrae. Et hoc modo colimus
+                pa<lb ed="#D" n="40" break="no"/>triam virtute pietatis. Sicut enim filij a parentibus
+                <lb ed="#D" n="41"/>dependentsita nos ab illa. Et eadem virtute pietatis
+                <lb ed="#D" n="42"/>quisque debitum cultum reddit. Et isto modo non
+                <lb ed="#D" n="43"/>est perfecta ratio iustitiae inter ciues &amp; patriam,
+                <lb ed="#D" n="44"/>patrem &amp; filium: sed imperfecta. Semper enim
+                ma<lb ed="#D" n="45" break="no"/>nomus debitores &amp; ad patriam &amp; ad patrem. Alio
+                <lb ed="#D" n="46"/>modo consideratur patria, vt est quaedam
+                respubli<lb ed="#D" n="47" break="no"/>ca &amp; locus habitationis multorum ciuium sub vno
+                <lb ed="#D" n="48"/>principe, cui per accidens est quod sit principium
+                <lb ed="#D" n="49"/>natiuitatis eorum. Dicimus ergo quod isto modo
+                <lb ed="#D" n="50"/>respicitur patria a iustitia legali, cuius commune
+                <lb ed="#D" n="51"/>bonum est proprium obiectum illius: &amp; isto modo
+                <lb ed="#D" n="52"/>est propria &amp; perfecta ratio iustitiae inter ciues &amp;
+                <lb ed="#D" n="53"/>patriam, quatenus quaedam respublica est.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2330">
+                <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta vero quae in fauorem partis
+                af<lb ed="#D" n="55" break="no"/>firmatiuae proposita sunt: respondendum est
+                quate<lb ed="#D" n="56" break="no"/>nus militant contra primam conclusionem. Ad
+                pri<lb ed="#D" n="57" break="no"/>mum aliqui dicunt iustitiam legalem esse
+                praestan<lb ed="#D" n="58" break="no"/>tiorem virtutem, non autem perfectiorem iustitiam
+                <lb ed="#D" n="59"/>quam sit iustitia particularis. Quemadmodum D.
+                <lb ed="#D" n="60"/>Thom. 1. 2. q. 66. art. 3. ait, quod ratio virtutis
+                <lb ed="#D" n="61"/>magis competit virtutibus moralibus quam
+                intel<lb ed="#D" n="62" break="no"/>lectualibus: eo quod morales tribuunt vsum &amp;
+                fa<lb ed="#D" n="63" break="no"/>cultatem boni operis: quod non competit
+                virtuti<lb ed="#D" n="64" break="no"/>bus intellectualibus.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2358">
+                At vero in specie &amp; ex parte
+                <lb ed="#D" n="65"/>obiecti praestantiores sunt virtutes intellectuales.
+                <lb ed="#D" n="66"/>Ad eundem modum aiunt philosophandum esse de
+                <lb ed="#D" n="67"/>iustitia legali &amp; particulari: quod iustitia legalis sit
+                <lb ed="#D" n="68"/>perfectior virtus, sed non perfectior iustitia, quam
+                <lb ed="#D" n="69"/>particularis. Et iste modus dicendi non caret sua
+                <lb ed="#D" n="70"/>probabilitate. Et adijciunt rationem, quoniam in
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>rebus respectiuis, quales sunt virtutes, aliunde
+                su<lb ed="#D" n="72" break="no"/>mitur ratio generis, aliunde speciei. Genus
+                quidem<lb ed="#D" n="73" break="no"/>ab intrinseco ex parte modi. Species vero ab
+                extrin<lb ed="#D" n="74" break="no"/>seco ex parte obiecti.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2384">
+                At vero res absolutae, vt aiunt
+                <lb ed="#D" n="75"/>ipsi, omnino ab intrinseco sumunt rationem
+                gene<lb ed="#D" n="76" break="no"/>ris &amp; speciei. Verumtamen probabilior sententia
+                <lb ed="#D" n="77"/>nobis videtur, quod iustitia legalis non solum sit
+                per<lb ed="#D" n="78" break="no"/>fectior virtus, verumetiam perfectior iustitia, quam
+                <lb ed="#D" n="79"/>particularis. Neque enim bene potest intelligi
+                quo<lb ed="#D" n="80" break="no"/>modo absolute loquendo maior perfectio
+                compe<lb ed="#D" n="81" break="no"/>tat generi si species de qua praedicatur sit
+                imperfe<lb ed="#D" n="82" break="no"/>ctio alia specie, quae ad inuicem comparantur sub illo
+                <lb ed="#D" n="83"/>genere.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2406">
+                Imo vero absolute loquendo, maior
+                perfe<lb ed="#D" n="84" break="no"/>ctio generis attenditur quatenus per differentiam
+                <lb ed="#D" n="85"/>perfectiorem contrahitur. Et hoc verificatur tam in
+                <lb ed="#D" n="86"/>genere substantiae, quam in genere qualitatis etiam
+                <lb ed="#D" n="87"/>respectiuis qualitatibus. v quod. Homo absolute
+                loquen<lb ed="#D" n="88" break="no"/>do perfectius animal est, quam leo: quia differentia
+                <lb ed="#D" n="89"/>specifica qua contrahitur animal ad speciem
+                homi<lb ed="#D" n="90" break="no"/>nis, perfectior est. Similiter albedo est
+                perfectissi<lb ed="#D" n="91" break="no"/>mus color propter differentiam specificam
+                determi<lb ed="#D" n="92" break="no"/>nante genus. Deinde metaphysica absolute est
+                per<lb ed="#D" n="93" break="no"/>fectior scientia, quam mathematicae: quamuis istae
+                <lb ed="#D" n="94"/>quoad modum procedendi clariorem habeant, &amp;
+                ma<lb ed="#D" n="95" break="no"/>iorem perfectionem quam metaphysica: tamen quia
+                <lb ed="#D" n="96"/>metaphysica versatur circa nobilius obiectum
+                dici<lb ed="#D" n="97" break="no"/>tur simpliciter perfectissima omnium naturalium
+                <lb ed="#D" n="98"/>scientiarum Ad hunc ergo modum cum ad inuicem
+                <lb ed="#D" n="99"/>comparantur iustitia legalis &amp; particularis sub hoc
+                <lb ed="#D" n="100"/>genere, iustitia non bene intelligitur quomodo
+                ab<lb ed="#D" n="101" break="no"/>solute loquendo legalis sit perfectior virtus, &amp; quod
+                <lb ed="#D" n="102"/>differentia specifica contrahens genus virtutis ad
+                <lb ed="#D" n="103"/>iustitiam legalem non sit perfectior, quam
+                differen<lb ed="#D" n="104" break="no"/>tia specifica iustitiae particularis. Neque doctrina
+                <lb ed="#D" n="105"/>D. Tho. allegata supra contradicit nobis: imo iuuat,
+                <lb ed="#D" n="106"/>quia ille ex parte obiecti contemplatur nobilitatem
+                <lb ed="#D" n="107"/>virtutis. Nos aute intendimus consequenter quod
+                <lb ed="#D" n="108"/>obiectum iustitiae legalis est perfectius obiecto
+                iu<lb ed="#D" n="109" break="no"/>stitiae particularis. Dicendum ergo est ad
+                argumen<lb ed="#D" n="110" break="no"/>tum, quod secundum quid perfectior est iustitia
+                par<lb ed="#D" n="111" break="no"/>ticularis, quam legalis, scilicet, ex parte vnius
+                con<lb ed="#D" n="112" break="no"/>ditionis iustitiae, videlicet quod sit ad alterum. Est
+                <lb ed="#D" n="113"/>enim iustitia particularis magis ad alterum quam
+                <lb ed="#D" n="114"/>legalis.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2476">
+                <lb ed="#D" n="115"/>Ad secundum argumentum negatur quod iustitia
+                <lb ed="#D" n="116"/>legalis non sit perfecte iustitia sicut distributiua.
+                <lb ed="#D" n="117"/>Vtraque enim, vt explicatum est, sufficienter est ad
+                <lb ed="#D" n="118"/>alterum, quantum attinet ad veram &amp; propriam
+                <lb ed="#D" n="119"/>rationem iustitiae.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d1kinz-Dd1e2490">
+              <head xml:id="dbzsth-d1kinz-Hd1e2492">Dubium 2</head>
+              <head xml:id="dbzsth-d1kinz-Hd1e2494" type="question-title">Utrum iustitia legalis distinguatur secundum essentiam ab aliis virtutibus</head>
+              <p xml:id="dbzsth-d1kinz-d1e2497">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo, Vtrum iustitia legalis
+                di<lb ed="#D" n="121" break="no"/>stinguatur secundum essentiam ab alijs
+                virtu<lb ed="#D" n="122" break="no"/>tibus. Arguitur primo pro parte negatiua ex
+                testi<lb ed="#D" n="123" break="no"/>monijs Arist: s. Ethic. c. 1. quae refert D Tho. art. 6.
+                <lb ed="#D" n="124"/>in 1. &amp; 2. argumento Neque solutio D. Tho. videtur
+                <lb ed="#D" n="125"/>satisfacere, scilicet, quod iustitia legalis dicatur ab
+                <lb ed="#D" n="126"/>Aristotele esse eadem per essentiam cum reliquis
+                vir<lb ed="#D" n="127" break="no"/>tutibus: quia iustitia legalis imperat &amp; ordinat, aliae
+                <lb ed="#D" n="128"/>vero virtutes suscipiunt eius imperium. Contra quam
+                <lb ed="#D" n="129"/>solutionem replicatur Imperans &amp; imperatum, mouens
+                <lb ed="#D" n="130"/>&amp; motum secundum Arist lib. 7. &amp;8. Physic.
+                distinguun<lb ed="#D" n="131" break="no"/>tur inter se, ergo non est bona ratio, dicere quod
+                iu<lb ed="#D" n="132" break="no"/>stitia legalis est eadem per essentiam cum reliquis
+                vir<lb ed="#D" n="133" break="no"/>tutibus: quia illa est imperans &amp; aliae imperantur.
+                <lb ed="#D" n="134"/>Imo contrarium videtur colligi, scilicet, quod
+                distin<lb ed="#D" n="135" break="no"/>guatur ab alijs virtutibus. Deinde Arist. in
+                Morali<lb ed="#D" n="136" break="no"/>bus, vt ipse pollicetur. 5. Ethic. Oportet loqui
+                aper<lb ed="#D" n="137" break="no"/>te absque inuolucris verborum &amp; sententiarum: sed
+                <lb ed="#D" n="138"/>ille ait aperte iustitiam legalem esse idem secundum
+                <lb ed="#D" n="139"/>essentiam cum reliquis virtutibus, ergo absque aliqua
+                <lb ed="#D" n="140"/>metaphora in proprio sensu est intelligendus. Irem
+                <pb ed="#D" n="22"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>ipse z. Ethicorum cap. G. tribuit fortitudini
+                secun<lb ed="#D" n="2" break="no"/>dum se quod versetur circa pericula mortis propter
+                <lb ed="#D" n="3"/>bonum commune. Et lib. 4. cap. 2. tribuit
+                magnifi<lb ed="#D" n="4" break="no"/>centiae quod versetur circa magnos sumptus
+                pro<lb ed="#D" n="5" break="no"/>pter bonum commune. Ergo iustitia legalis, quae
+                re<lb ed="#D" n="6" break="no"/>spicit tanquam proprium obiectum bonum commune
+                <lb ed="#D" n="7"/>eadem erit cum magnificentia, &amp; fortitudine
+                secun<lb ed="#D" n="8" break="no"/>dum essentiam. Id ipsum videtur docere D. Tho.
+                <lb ed="#D" n="9"/>1. 2. quaest. 60. art. 3. ad 2.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2570">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo ratione. Omnis virtus
+                secun<lb ed="#D" n="11" break="no"/>dum se est ordinata &amp; determinata ad bonum
+                ce<lb ed="#D" n="12" break="no"/>mune, ergo non opus est ponere specialem
+                virtu<lb ed="#D" n="13" break="no"/>tem iustitiam legalem: vt ordinet actus virtutum ad
+                <lb ed="#D" n="14"/>bonum commune. Antecedens probatur, tum quia
+                <lb ed="#D" n="15"/>omnis virtus est perfectio habentis, quae ordinatur
+                <lb ed="#D" n="16"/>ab bonum commune, sicut bonum partis ad bonum
+                <lb ed="#D" n="17"/>totius: tum etiam quia omnis virtus inclinat ad
+                o<lb ed="#D" n="18" break="no"/>perationem suam cum omnibus circunstantijs debitis
+                <lb ed="#D" n="19"/>actui virtutis, scilicet, vt actus exerceatur quando,
+                <lb ed="#D" n="20"/>&amp; vbi &amp; quomodo &amp; quantum oportet propter
+                <lb ed="#D" n="21"/>bonum finem Est autem bonum commune finis
+                <lb ed="#D" n="22"/>virtutum, ergo ex natura sua habet quaelibent virtus
+                <lb ed="#D" n="23"/>ad bonum commune ordinari.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2604">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Omnis virtus secundum se &amp;
+                <lb ed="#D" n="25"/>ex natura sua est actus iustitiae, non iustitiae
+                particu<lb ed="#D" n="26" break="no"/>laris, ergo iustitiae legalis. Maior probatur. Quia
+                <lb ed="#D" n="27"/>omnis actus virtutis ex natura sua est meritorius,
+                <lb ed="#D" n="28"/>sed omnis actus meritorius est actus cui debetur
+                <lb ed="#D" n="29"/>praemium a gubernatore communi, ergo ordinatur
+                <lb ed="#D" n="30"/>ad bonum commune. Et confirmatur ex Matthaei.
+                <lb ed="#D" n="31"/>7. Attendite ne iustitiam vestram faciatis coram
+                ho<lb ed="#D" n="32" break="no"/>minibus. Et ponit exemplum. Cum ergo facis
+                elee<lb ed="#D" n="33" break="no"/>mosynam, &amp;c. Tu autem cum ieiunas. Ergo
+                elee<lb ed="#D" n="34" break="no"/>mosyna &amp; ieiunium sunt actus iustitiae,
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2632">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur &amp; vltimo. Omnis virtus
+                distin<lb ed="#D" n="36" break="no"/>cta secundum essentiam a reliquis virtutibus,
+                ha<lb ed="#D" n="37" break="no"/>bet actum distinctum ab actibus aliarum virtutum:
+                <lb ed="#D" n="38"/>sed iustitia legalis non habet huiusmodi actum
+                di<lb ed="#D" n="39" break="no"/>stinctum, si quidem semper versatur circa aliarum
+                <lb ed="#D" n="40"/>virtutum actus, referendo illos in bonum
+                commu<lb ed="#D" n="41" break="no"/>ne, ergo non est virtus distincta secundum essentiam
+                <lb ed="#D" n="42"/>ab alijs.
+                <lb ed="#D" n="43"/>De hac difficultate Buridanus lib. 5. Ethicorum
+                <lb ed="#D" n="44"/>quaest. 4. &amp; alij sentiunt iustitiam legalem esse idem
+                <lb ed="#D" n="45"/>per essentiam cum omni virtute. Et allegatur
+                Eusta<lb ed="#D" n="46" break="no"/>chius lib. 5. Ethic. capit. 1. &amp; afferunt simile ad
+                ex<lb ed="#D" n="47" break="no"/>plicandam hanc sententiam. Etenim sanitds non
+                di<lb ed="#D" n="48" break="no"/>stinguitur secundum essentiam ab ipsis humoribus
+                <lb ed="#D" n="49"/>proportionatis. Ad hunc modum aiunt iustitiam
+                le<lb ed="#D" n="50" break="no"/>galem non distingui a reliquis virtutibus. Est enim
+                <lb ed="#D" n="51"/>iustitia ista quasi quaedam sanitas animae, quae
+                con<lb ed="#D" n="52" break="no"/>surgit ex consonantia omnium virtutum.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2675">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Nihilominus opposita sententia multo
+                proba<lb ed="#D" n="54" break="no"/>bilior est &amp; conformior doctrinae Aristote. 5. Ethic.
+                <lb ed="#D" n="55"/>cap. 1. &amp; 2. Vbi ait iustitiam legalem praestantiorem
+                <lb ed="#D" n="56"/>essealijs virtutibus. Quod quidem verificari non
+                <lb ed="#D" n="57"/>posset nisi distingueretur per essentiam ab illis. Et
+                <lb ed="#D" n="58"/>iterum ait. Saepe contingere homines esse bene
+                af<lb ed="#D" n="59" break="no"/>fectos erga priuatum bonum alterius: non tamen
+                <lb ed="#D" n="60"/>erga publicum bonum. Et horsum affert dictum
+                Bi<lb ed="#D" n="61" break="no"/>antis philosophi. Magistratus virum indicat. Et ob
+                <lb ed="#D" n="62"/>hanc rationem distinguit iustitiam legalem, quae
+                ver<lb ed="#D" n="63" break="no"/>satur circa bona &amp; commoda publica a iustitia
+                par<lb ed="#D" n="64" break="no"/>ticulari. Et praeterea ex ipsis rationibus formalibus
+                <lb ed="#D" n="65"/>obiectorum distinguit vtramque iustitiam.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2707">
+                Item
+                <lb ed="#D" n="66"/>lib. 3. Politicorum cap. 10. ait non esse eandem
+                vir<lb ed="#D" n="67" break="no"/>tutem boni viri &amp; boni ciuis, &amp; quod iustitia
+                lega<lb ed="#D" n="68" break="no"/>lis est virtus boni ciuis. Quae omnia verificari non
+                <lb ed="#D" n="69"/>possunt, si iustitia legalis est idem secundum
+                essen<lb ed="#D" n="70" break="no"/>tiam cum reliquis virtutibus moralibus. Huius
+                sen<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>tentiae videtur quibusdam esse Diuus
+                Chrysosto<lb ed="#D" n="72" break="no"/>mus homil. 15. super Matth. in illis verbis, Beati
+                <lb ed="#D" n="73"/>qui esuriunt, &amp; sitiunt iustitiam. Vbi ait: quam
+                ve<lb ed="#D" n="74" break="no"/>ro iustitiam? Vtique rationalem, quae ex aduerso
+                <lb ed="#D" n="75"/>auaritiae opponitur. Et paulo inferius super illud,
+                <lb ed="#D" n="76"/>Beati qui persecutionem patiuntur propter iustitiam:
+                <lb ed="#D" n="77"/>Inquit, pro virtute &amp; pietate &amp; defensione
+                caetero<lb ed="#D" n="78" break="no"/>rum: solent quippe iustitiam omnem prorsus animi
+                <lb ed="#D" n="79"/>appellare virtutem. Haec Chrysostomus. Cuius
+                te<lb ed="#D" n="80" break="no"/>stimonium citat Diuus Thomas in art. 7. in
+                argu<lb ed="#D" n="81" break="no"/>mento in contra. Et in priori loco testimonij
+                intel<lb ed="#D" n="82" break="no"/>ligit iustitiam particularem: in secunda parte,
+                intel<lb ed="#D" n="83" break="no"/>ligit iustitiam legalem. Sed profecto verba
+                Chryso<lb ed="#D" n="84" break="no"/>stomi non multum vrgent.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2752">
+                Imo vero videntur fa.
+                <lb ed="#D" n="85"/>uere sententiae, quae asserit iustitiam legalem hon
+                <lb ed="#D" n="86"/>distingui ab alijs, cum, inquit, solent quippe
+                iusti<lb ed="#D" n="87" break="no"/>tiam omnem animi appellare virtutem. Nisi forte
+                <lb ed="#D" n="88"/>quis velit aliter construere verba Chrysostomi. Vt
+                <lb ed="#D" n="89"/>sit sensus, solent quippe iustitiam omnem, id est
+                com<lb ed="#D" n="90" break="no"/>munem &amp; vniuersalem, appellare virtutem.
+                Scili<lb ed="#D" n="91" break="no"/>cet virtutem quandam. Nostra tamen sententia est
+                <lb ed="#D" n="92"/>Diui Thomae art. 6. &amp; 7. &amp; 1. 2. quaest. 66. art. 3. ad
+                <lb ed="#D" n="93"/>secundum argumentum, &amp; sequuntur illam
+                pluri<lb ed="#D" n="94" break="no"/>mi Theologorum doctissimi. Ratio autem Diui
+                <lb ed="#D" n="95"/>Thomae in articulo vehementer comprobat istam
+                <lb ed="#D" n="96"/>veritatem. Denique probatur optima ratione.
+                Pru<lb ed="#D" n="97" break="no"/>dentia monastica quae versatur circa agibile proprium
+                <lb ed="#D" n="98"/>&amp; particulare, quae distinguitur secundum essentiam
+                <lb ed="#D" n="99"/>a prudentia politica, quae versatur erga agibile
+                po<lb ed="#D" n="100" break="no"/>liticum &amp; commune ciuitatis, ergo virtutes quae
+                <lb ed="#D" n="101"/>versantur erga particularia bona ex parte
+                volunta<lb ed="#D" n="102" break="no"/>tis distinguuntur a iustitia &amp; virtute, quae
+                versa<lb ed="#D" n="103" break="no"/>tur circa publicum &amp; commune bonum.
+                Antece<lb ed="#D" n="104" break="no"/>dens est expresse Arist. lib. 6. Ethicorum cap. 8. &amp;
+                <lb ed="#D" n="105"/>Diui Thomae supra quaest. 45. art. 11 &amp; quaest. 50.
+                <lb ed="#D" n="106"/>art. 1 Consequentia vero probatur, quoniam
+                iusti<lb ed="#D" n="107" break="no"/>tia legalis correspondet ex parte voluntatis
+                prude<lb ed="#D" n="108" break="no"/>tiae politicae quae est in intellectu. Vtraque enim
+                ver<lb ed="#D" n="109" break="no"/>santur erga bonum commune. Prudentia quidem
+                <lb ed="#D" n="110"/>dirigendo: iustitia vero agendo &amp; actum eliciendo.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2811">
+                <lb ed="#D" n="111"/>Et confirmatur, quia facilius multiplicantur &amp;
+                distin<lb ed="#D" n="112" break="no"/>guuntur virtutes, quae sunt in potentijs appetitiuis,
+                <lb ed="#D" n="113"/>quam quae sunt in intellectu; sed prudentia cum sit in
+                <lb ed="#D" n="114"/>intellectu distinguitur alia circa priuata bona, alia
+                <lb ed="#D" n="115"/>circa bona publica: quae distinctio specifica
+                iudica<lb ed="#D" n="116" break="no"/>tur ab omnibus moralibus philosophis, ergo multo
+                <lb ed="#D" n="117"/>magis iustitia multiplicabitur &amp; distinguetur, cum
+                <lb ed="#D" n="118"/>sit in voluntate circa bonum particulare &amp; bonum
+                <lb ed="#D" n="119"/>commune. Maior manifesta est, quoniam vnica
+                tan<lb ed="#D" n="120" break="no"/>tum prudentia monastica versatur circa omne
+                agi<lb ed="#D" n="121" break="no"/>bile propriuntcum tamen circa idem agibile proprium
+                mul<lb ed="#D" n="122" break="no"/>tiplicentur plurime virtutes in potentijs appetitiuis.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2840">
+                <lb ed="#D" n="123"/>Ad argumenta in oppositum respondetur. Et
+                pri<lb ed="#D" n="124" break="no"/>mo ad testimonia Arist. quae adducit D. Thom.
+                ip<lb ed="#D" n="125" break="no"/>semet optime respondet. Ad replicam vero dicitur
+                <lb ed="#D" n="126"/>quod mens Diui Thom. non est docere, quod
+                sim<lb ed="#D" n="127" break="no"/>pliciter loquendo iustitia legalis sit eadem per
+                esse<lb ed="#D" n="128" break="no"/>tiam cum reliquis virtutibus: sed intendit id quod
+                <lb ed="#D" n="129"/>nos in tertia conclusione ipsius notauimus, quod
+                <lb ed="#D" n="130"/>iustitia legalis quodammodo potest dici eadem
+                <lb ed="#D" n="131"/>cum alijs: propterea quod in illis est impressio a
+                <lb ed="#D" n="132"/>iustitia legali per quam ordinantur ad bonum
+                <lb ed="#D" n="133"/>commune. Volumus itaque dicere, quod actus
+                cu<lb ed="#D" n="134" break="no"/>iuslibet virtutis potest quodammodo dici actus
+                iu<lb ed="#D" n="135" break="no"/>stitiae legalis propter illam ordinationem passiuam,
+                <lb ed="#D" n="136"/>qua ordinatur ad bonum commune. Et ita voluit
+                <lb ed="#D" n="137"/>Aristoteli satisfacere D. Thomas.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2876">
+                Caeterum ille
+                <lb ed="#D" n="138"/>habitus iustitiae legalis, quem posuimus in prima
+                <lb ed="#D" n="139"/>conclusione distingui, nunquam est dicendus
+                <lb ed="#D" n="140"/>idem per essentiam cum alijs virtutibus: neque
+                <pb ed="#D" n="23"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>actus proprius qui elicitur ab illo erit actus alterius
+                <lb ed="#D" n="2"/>virtutis. Ad id quod obijciebamus, quia Aristot.
+                <lb ed="#D" n="3"/>deberet loqui clare &amp; aperte in moralibus,
+                responde<lb ed="#D" n="4" break="no"/>tur: quod moraliter loquendo satis apertum est,
+                <lb ed="#D" n="5"/>quod minister accipiat nomen eius cuius minister
+                <lb ed="#D" n="6"/>est. Ita ipsae virtutes morales accipiunt nomen
+                iusti<lb ed="#D" n="7" break="no"/>tiae legalis, quatenus illi ministrant ordinatae ab illa
+                <lb ed="#D" n="8"/>ad bonum commune. Ad alia testimonia
+                responde<lb ed="#D" n="9" break="no"/>tur, quod referri ad bonum commune non
+                compe<lb ed="#D" n="10" break="no"/>tit magnificentiae &amp; fortitudini formaliter ex
+                pro<lb ed="#D" n="11" break="no"/>pria ratione specifica: sed quatenus ordinantur a
+                <lb ed="#D" n="12"/>iustitia legali ad bonum commune, quod est
+                pro<lb ed="#D" n="13" break="no"/>prium obiectum illius. Quemadmodum eisdem
+                vir<lb ed="#D" n="14" break="no"/>tutibus non competit referri in bonum commune
+                <lb ed="#D" n="15"/>ex propria ipsarum ratione: sed quatenus a
+                chari<lb ed="#D" n="16" break="no"/>tate referuntur in illud bonum diuinum quod est
+                <lb ed="#D" n="17"/>proprium illius obiectum.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2926">
+                <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Ad Testimonium D. Tho, respondetur, quod
+                <lb ed="#D" n="19"/>ipse ibi satis se explicat. Ait enim quod virtus quae
+                <lb ed="#D" n="20"/>a iustitia legali imperatur, etiam iustitiae nomen
+                ac<lb ed="#D" n="21" break="no"/>cipit. Et sic illa virtus a iustitia legali in ista
+                accep<lb ed="#D" n="22" break="no"/>tione non differt nisi tantum ratione.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2940">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod quamuis
+                om<lb ed="#D" n="24" break="no"/>nes virtutes habeant ex natura aptitudinem vt
+                pos<lb ed="#D" n="25" break="no"/>sint referri &amp; ordinari ad bonum commune: tamen
+                <lb ed="#D" n="26"/>nunquam ordinantur nisi, vt subsunt imperio
+                lega<lb ed="#D" n="27" break="no"/>lis iustitiae. Caeterum ille finis competit virtutibus.
+                <lb ed="#D" n="28"/>non ex propria specie, sed ex motione superioris
+                <lb ed="#D" n="29"/>virtutis, quae est iustitia legalis.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2959">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod actus cuiuslibet
+                <lb ed="#D" n="31"/>virtutis potest dupliciter accipi. Vno modo vt
+                or<lb ed="#D" n="32" break="no"/>dinatur ad bonum particulare, quod est obiectum
+                <lb ed="#D" n="33"/>proprium cuiuslibet virtutis. Alio modo vt est opus
+                <lb ed="#D" n="34"/>debitum secundum legem, quae lata est de actione
+                <lb ed="#D" n="35"/>virtutis, videlicet, quatenus est actus ciuis, qui est
+                <lb ed="#D" n="36"/>pars communitatis. Si quidem priori modo
+                consi<lb ed="#D" n="37" break="no"/>derentur isti actus: nondum intelligitur esse
+                meri<lb ed="#D" n="38" break="no"/>tum. Sed cum posteriori modo considerantur iam
+                <lb ed="#D" n="39"/>intelliguntur vt ordinantur ad bonum commune.
+                <lb ed="#D" n="40"/>Ac proinde qui est praeses communitatis tribuit
+                <lb ed="#D" n="41"/>praemium studiose operanti: quatenus a iustitia
+                le<lb ed="#D" n="42" break="no"/>gali permouetur ad operandum. Ad
+                confitmatio<lb ed="#D" n="43" break="no"/>nem iam patet ex dictis, quomodo eleemosyna &amp;
+                <lb ed="#D" n="44"/>ieiunium potest dici actus iustitiae legalis.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e2995">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum nego minorem. Imo iustitia
+                lega<lb ed="#D" n="46" break="no"/>lis habet actum proprium &amp; realiter distinctum ab
+                <lb ed="#D" n="47"/>actibus aliarum virtutum. Quod vt in plurimum
+                <lb ed="#D" n="48"/>actus ille inueniatur coniunctus cum actu imperato
+                <lb ed="#D" n="49"/>alterius virtutis: hoc non tollit distinctionem
+                virtu<lb ed="#D" n="50" break="no"/>tis. Quemadmodum actus prudentiae vix poterit
+                in<lb ed="#D" n="51" break="no"/>ueniri nisi circa materiam aliarum virtutum
+                mora<lb ed="#D" n="52" break="no"/>lium, &amp; tamen constat esse virtutem distinctam
+                se<lb ed="#D" n="53" break="no"/>cundum essentiam ab illis. Verum est tamen, quod
+                <lb ed="#D" n="54"/>potest esse actus iustitiae legalis in quodam actuali
+                <lb ed="#D" n="55"/>proposito obseruandi legem in omnibus propter
+                <lb ed="#D" n="56"/>bonum diuinum, vbi nullus actus alterius praeter
+                <lb ed="#D" n="57"/>prudentiam exercetur virtutis.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d1kinz-Dd1e3028">
+              <head xml:id="dbzsth-d1kinz-Hd1e3030">Dubium 3</head>
+              <head xml:id="dbzsth-d1kinz-Hd1e3032" type="question-title">De divisione iustitiae</head>
+              <p xml:id="dbzsth-d1kinz-d1e3035">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur tertio circa diuisionem iustitiae. Sed
+                <lb ed="#D" n="59"/>antequam dubitationcth proponamus,
+                ope<lb ed="#D" n="60" break="no"/>raepretium est obseruare ordinem quem habet
+                iusti<lb ed="#D" n="61" break="no"/>tia legalis ad reliquas iustitiae partes. Quem ordine
+                <lb ed="#D" n="62"/>ostendemus partientes iustitiam vin communi in
+                <lb ed="#D" n="63"/>omnes suas partes. Est enim prima diuisio iustitiae
+                <lb ed="#D" n="64"/>analoga. Alia est enim iustitia vera &amp; propria: Alia
+                <lb ed="#D" n="65"/>metaphorica &amp; similitudinaria,, qualis est eiusdem
+                <lb ed="#D" n="66"/>ad seipsum &amp; inter partes eiusdem suppositi. Quae
+                <lb ed="#D" n="67"/>quidem iustitia in praesenti consideratione seorsum
+                <lb ed="#D" n="68"/>relinquenda est. Agendum est autem nobis de
+                iusti<lb ed="#D" n="69" break="no"/>tia, prout est ad alterum constituens aequalitatem.
+                <lb ed="#D" n="70"/>Et haec rursos diuiditur in iustitiam cardinalem &amp;
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>perfectam, &amp; in iustitiam adiunctam cardinali
+                im<lb ed="#D" n="72" break="no"/>perfectam. Cardinalis &amp; perfecta iustitia est, quae
+                <lb ed="#D" n="73"/>versatur circa ius perfectum. Cardinali vero
+                adiun<lb ed="#D" n="74" break="no"/>cta est, quae versatur circa ius imperfectum habens
+                <lb ed="#D" n="75"/>modum cardinalis virtutis: deficiens tamen ab illius
+                <lb ed="#D" n="76"/>perfectione. Huiusmodi est religio &amp; pietas, de
+                qui<lb ed="#D" n="77" break="no"/>bus agit Diuus Tho. a quaest. 80, &amp; deinceps.
+                Ter<lb ed="#D" n="78" break="no"/>tio diuiditur iustitia cardinalis in iustitiam generalem
+                <lb ed="#D" n="79"/>seu legalem, &amp; in iustitiam particularem. De legali
+                <lb ed="#D" n="80"/>quidem diximus hactenus quid fit, &amp; quodnam sit
+                <lb ed="#D" n="81"/>eius obiectum. Particularem vero iustitiam D.
+                <lb ed="#D" n="82"/>Thom. diuidit infra quaestione 61. art. 1. Legalem
+                <lb ed="#D" n="83"/>vero nos intendimus diuidere in dubio sequenti Sed
+                <lb ed="#D" n="84"/>prius necesse est examinare secundam diuisionem.
+                <lb ed="#D" n="85"/>Arguitur enim contra illam. Perfectum &amp;
+                imper<lb ed="#D" n="86" break="no"/>fectum non multiplicant speciem rerum, ergo illa
+                <lb ed="#D" n="87"/>diuisio non est generis in diuersas species.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3106">
+                Respon<lb ed="#D" n="88" break="no"/>detur distinguo antecedens. Si enim perfectio sit de
+                <lb ed="#D" n="89"/>intrinseca ratione rei, quae dicitur perfecta: &amp;
+                im<lb ed="#D" n="90" break="no"/>perfectio sit de intrinseca ratione rei quae dicitur
+                <lb ed="#D" n="91"/>imperfecta: nego antecedens. Si autem perfectio
+                <lb ed="#D" n="92"/>vel imperfectio non sit de intrinseca ratione rei quae
+                <lb ed="#D" n="93"/>dicitur perfecta vel imperfecta: verum est
+                antece<lb ed="#D" n="94" break="no"/>dens: sed nihil probat contra nos, quoniam in illa
+                <lb ed="#D" n="95"/>diuisione perfectio quae ponitur in definitione
+                vir<lb ed="#D" n="96" break="no"/>tutis cardinalis seu iustitiae cardinalis est de
+                intrin<lb ed="#D" n="97" break="no"/>seca ratione ipsius. Imperfectio vero est de
+                intrinse<lb ed="#D" n="98" break="no"/>ca ratione virtutis quae dicitur cardinali adiuncta,
+                <lb ed="#D" n="99"/>Non quia in ratione virtutis sit imperfecta: sed quia
+                <lb ed="#D" n="100"/>in ratione iustitiae deficit in aliquo necessario ad
+                <lb ed="#D" n="101"/>perfectam rationem iustitiae cardinalis. Est
+                exem<lb ed="#D" n="102" break="no"/>plum ad explicandam istam doctrinam. Visio
+                bea<lb ed="#D" n="103" break="no"/>tifica &amp; fides sunt in genere cognitionis
+                supernatu<lb ed="#D" n="104" break="no"/>ralis tanquam perfectum &amp; imperfectum: sed
+                ta<lb ed="#D" n="105" break="no"/>men quia perfectio est de intrinseca ratione
+                visio<lb ed="#D" n="106" break="no"/>nis beatificae, &amp; imperfectio est de intrinseca
+                ratio<lb ed="#D" n="107" break="no"/>ne cognitionis fidei, differunt isti duo actus
+                plus<lb ed="#D" n="108" break="no"/>quam specie.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3154">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur contra eandem diuisionem.
+                <lb ed="#D" n="110"/>Liberalitas &amp; affabilitas sunt partes potentiales
+                iu<lb ed="#D" n="111" break="no"/>stitiae cardinalis. Et tamen non sunt proprie &amp;
+                ve<lb ed="#D" n="112" break="no"/>re iustitiae, ergo secunda diuisio analoga est: saeut &amp;
+                <lb ed="#D" n="113"/>prima, aut certe membrum diuisum non est iustitia
+                <lb ed="#D" n="114"/>vera &amp; propria. Respondetur, quod nos non
+                asseri<lb ed="#D" n="115" break="no"/>mus omnem partem potentialem iustitiae
+                cardina<lb ed="#D" n="116" break="no"/>lis esse vere &amp; proprie iustitiam: sed veram &amp; propriam
+                <lb ed="#D" n="117"/>iustitiam diuidimus in cardinalem &amp; in cardinali
+                ad<lb ed="#D" n="118" break="no"/>iunctam Itaque ea pars iustitiae cardinalis, quae
+                respi<lb ed="#D" n="119" break="no"/>cit veram ratione debiti legalis, deficit autem, quia non
+                <lb ed="#D" n="120"/>potest aequale reddere, haec est vera &amp; propria
+                iusti<lb ed="#D" n="121" break="no"/>tia: quamuis sit imperfecta qualis est religio &amp; pietas.
+                <lb ed="#D" n="122"/>Illae autem partes potentiales iustitiae, quae deficiunt a
+                <lb ed="#D" n="123"/>perfecta ratione institie, propterea quod non retinent
+                <lb ed="#D" n="124"/>rationem debiti legalis: non habent veram rationem &amp;
+                <lb ed="#D" n="125"/>propriam iustitiae. Huius differentiae ratio a priori
+                <lb ed="#D" n="126"/>potest assignari. Nam inter illa tria quae saepe diximus
+                <lb ed="#D" n="127"/>necessaria ad rationem iuris, videlicet, quod sit ad
+                <lb ed="#D" n="128"/>alterum, item quod importet rationem debiti: &amp;
+                <lb ed="#D" n="129"/>denique rationem aequalitatis. Defectus primae
+                con<lb ed="#D" n="130" break="no"/>ditionis constituit iustitiam metaphoricam: defectus
+                <lb ed="#D" n="131"/>vero secundae constituit rationem iustitiae tantum
+                <lb ed="#D" n="132"/>partis potentialis. Defectus denique tertiae, constituit
+                <lb ed="#D" n="133"/>rationem imperfectae iustitiae, sed veram &amp; propriam.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3213">
+                <lb ed="#D" n="134"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur contra eandem diuisionem &amp;
+                <lb ed="#D" n="135"/>contra tertiam. Religio &amp; pietas sunt
+                excellentio<lb ed="#D" n="136" break="no"/>res quam iustitia particularis, imo religio post
+                vir<lb ed="#D" n="137" break="no"/>tutes Theologales primum dignitatis locum tenet:
+                <lb ed="#D" n="138"/>vt docet Diuus Thomas infra quaest. 81. arti. 6.
+                Er<lb ed="#D" n="139" break="no"/>go sunt perfectiores iustitiae: quam iustitia
+                particu<lb ed="#D" n="140" break="no"/>laris &amp; iustitia legalis. Respondetur religionem
+                <pb ed="#D" n="24"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>&amp; pietatem esse perfectiores virtutes, quam iustitia
+                <lb ed="#D" n="2"/>particularis: imo vero religionem esse
+                praestantio<lb ed="#D" n="3" break="no"/>rem virtutem, quam omnis iustitia legalis: tamen
+                <lb ed="#D" n="4"/>non sunt praestantiores in ratione iustitiae. Haec
+                so<lb ed="#D" n="5" break="no"/>lutio conformis est doctrinae, quam protulimus in
+                <lb ed="#D" n="6"/>hoc artic. dub. 1. circa finem in solutione cuiusdam
+                <lb ed="#D" n="7"/>primi argumenti. Nec tunc est contra secundam
+                <lb ed="#D" n="8"/>solutionem quam illic assignauimus. Vbi diximus
+                <lb ed="#D" n="9"/>quod non bene intelligitur quod iustitia legalis sit
+                <lb ed="#D" n="10"/>perfectior virtus particularis, &amp; quod non sit
+                per<lb ed="#D" n="11" break="no"/>fectior iustitia. Etenim ibi loquebamur de duabus
+                <lb ed="#D" n="12"/>speciebus iustitiae perfectis. At vero religio &amp; pietas
+                <lb ed="#D" n="13"/>non sunt species perfectae iustitiae. Vnde non
+                in<lb ed="#D" n="14" break="no"/>conuenit, quod sint perfectiores virtutes etiam in
+                <lb ed="#D" n="15"/>sua specie, non autem perfectiores iustitiae quam
+                <lb ed="#D" n="16"/>legalis &amp; particularis.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d1kinz-Dd1e3272">
+              <head xml:id="dbzsth-d1kinz-Hd1e3274">Dubium 4</head>
+              <head xml:id="dbzsth-d1kinz-Hd1e3276" type="question-title">Utrum iustitia legalis sit species subalterna vel atoma</head>
+              <p xml:id="dbzsth-d1kinz-d1e3279">
+                <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur vltimo. Vtrum iustitia legalis sit
+                spe<lb ed="#D" n="18" break="no"/>cies subalterna vel atoma. Videtur, quod sit
+                <lb ed="#D" n="19"/>atoma species. Primo quoniam charitas est vna
+                spe<lb ed="#D" n="20" break="no"/>cies atoma, cuiusactus &amp; officium est referte omnes
+                <lb ed="#D" n="21"/>actus aliarum virtutum in bonum diuinum, ergo
+                si<lb ed="#D" n="22" break="no"/>militer iustitia legalis cuius officium est referre
+                om<lb ed="#D" n="23" break="no"/>nes actus virtutum in bonum commune, quod est
+                <lb ed="#D" n="24"/>illius proprium obiectum, erit vna species atoma
+                <lb ed="#D" n="25"/>virtutis. Hoc exemplo vtitur Diuus Thom. arti. 6.
+                <lb ed="#D" n="26"/>vt explicet nobis rationem iustitiae legalis.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3304">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Non possumus nos
+                imagi<lb ed="#D" n="28" break="no"/>nari nisi duas diuisiones iustitiae legalis. Prior
+                qui<lb ed="#D" n="29" break="no"/>dem in qua constituatur quaedam species iustitiae
+                <lb ed="#D" n="30"/>legalis quae dicitur Epicheia. Altera in qua
+                diuida<lb ed="#D" n="31" break="no"/>tur iustitia legalis tanquam genus in species,
+                videli<lb ed="#D" n="32" break="no"/>cet in iustitiam legalem, quae residet in Principe
+                ar<lb ed="#D" n="33" break="no"/>chitectonice, &amp; in iustitiam legalem: quae residet in
+                <lb ed="#D" n="34"/>ministris vel subditis Principi administratiue: sicut
+                <lb ed="#D" n="35"/>dixit Diuus Thomas artic. 6. conclusione secunda.
+                <lb ed="#D" n="36"/>sed neutra istarum diuisionum est generis in species,
+                <lb ed="#D" n="37"/>ergo est species atoma. Probatur minor quantum
+                <lb ed="#D" n="38"/>ad priorem diuisionem. Nam Epicheia est tantum
+                <lb ed="#D" n="39"/>pars potentialis iustitiae, non subiectiua, ergo non est
+                <lb ed="#D" n="40"/>species iustitiae. Probatur antecedens, qui aD. Tho.
+                <lb ed="#D" n="41"/>disserit de Epicheia non in hac priori parte,
+                tracta<lb ed="#D" n="42" break="no"/>tus, de iustitia, sed in posteriori parte scilicet, in q.
+                <lb ed="#D" n="43"/>120. post tractatum omnium partium potentialium
+                <lb ed="#D" n="44"/>iustitiae. Probatur eadem minor, quantum ad
+                secun<lb ed="#D" n="45" break="no"/>dam diuisionem. Idem formaliter est obiectum
+                <lb ed="#D" n="46"/>(scilicet bonum commune) respectu iustitiae legalis
+                <lb ed="#D" n="47"/>quae est in Principe, &amp; quae est in subditis, ergo
+                ea<lb ed="#D" n="48" break="no"/>dem est virtus specifica legalis. Sed pro alia parte
+                <lb ed="#D" n="49"/>est Arist. 5. Ethic. cap. 10. Vbi constituit vnam
+                par<lb ed="#D" n="50" break="no"/>tem iustitiae legalis Epicheiam: quae latine dicitur
+                <lb ed="#D" n="51"/>aequalitas. Item Diuus Tho. loco citato, arti.
+                secun<lb ed="#D" n="52" break="no"/>do. ad primum docet hoc ipsum.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3364">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur, &amp; probatur, quod iustitia
+                <lb ed="#D" n="54"/>legalis quae est in Principe distinguatur specie a
+                iu<lb ed="#D" n="55" break="no"/>stitia legali, quae est in ciue. Quoniam prudentia
+                <lb ed="#D" n="56"/>principalis siue monarchica quae residet in
+                Princi<lb ed="#D" n="57" break="no"/>pe seu Monarcha distinguitur specie a prudentia
+                <lb ed="#D" n="58"/>politica &amp; monastica, quae est in ciuibus, vt docet
+                <lb ed="#D" n="59"/>Diuus Thom, supra quaest. so. art. 2. &amp; Arist. 6.
+                <lb ed="#D" n="60"/>Ethicorum cap. 8. sed iustitia legalis in ipso
+                Princi<lb ed="#D" n="61" break="no"/>pe correspondet ex parte voluntatis prudentiae, quae
+                <lb ed="#D" n="62"/>est in intellectu Principis: iustitia vero legalis, quae
+                <lb ed="#D" n="63"/>residet in ipsis ciuibus, correspondet etiam ex parte
+                <lb ed="#D" n="64"/>voluntatis prudentiae politicae, quae est in intellectibus
+                <lb ed="#D" n="65"/>ipsorum, ergo sicut ipsae prudentiae distinguuntur
+                <lb ed="#D" n="66"/>specie, ita ipsae iustitiae legales debent distingui
+                spe<lb ed="#D" n="67" break="no"/>cie. Et confirmatur quoniam iam diximus supra
+                <lb ed="#D" n="68"/>dub. 2. facilius multiplicantur &amp; distinguuntur
+                vir<lb ed="#D" n="69" break="no"/>tutes morales ex parte appetitus, quam ex parte
+                in<lb ed="#D" n="70" break="no"/>tellectus sed ex parte intellectus distinguuntur
+                spe<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>cie prudentia regnatiua, &amp; prudentia politicasergo
+                <lb ed="#D" n="72"/>iustitiae correspondentes illis distinguuntur specie.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3413">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Denique arguitur. Virtus Architectonica
+                distin<lb ed="#D" n="74" break="no"/>guitur specie a virtute vsuali &amp; administratiua, sed
+                <lb ed="#D" n="75"/>iustitia legalis, quae est in Principe habet se vt virtus
+                <lb ed="#D" n="76"/>Architectonica secundum, quod est in Principe:
+                se<lb ed="#D" n="77" break="no"/>cundum autem, quod est in ciuibus se habet, vt
+                ad<lb ed="#D" n="78" break="no"/>ministratiua, &amp; vsualis, vt docet Diuus Thomas
+                ar<lb ed="#D" n="79" break="no"/>tic. 6. ergo differunt specie. Prom decisione
+                verita<lb ed="#D" n="80" break="no"/>tis sit
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3434">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3440">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Iustitia legalis generaliter dicta diuiditur primum
+                <lb ed="#D" n="83"/>in Epicheiam, &amp; in iustitiam legalem stricte dictam.
+                <lb ed="#D" n="84"/>Pro intelligentia huius conclusionis. Notandum
+                <lb ed="#D" n="85"/>est, quod lex a qua denominatur iustitia legalis,
+                du<lb ed="#D" n="86" break="no"/>plicem finem habet. Alterum intrinsecum &amp;
+                imme<lb ed="#D" n="87" break="no"/>diatum, quem immediate respicit ipse legislator.
+                <lb ed="#D" n="88"/>Alterum extrinsecum &amp; mediatum sed magis
+                prin<lb ed="#D" n="89" break="no"/>cipalem: quem principaliter respicit ipse legislator.
+                <lb ed="#D" n="90"/>Sit exemplum. Est lex de non aperiendis portis
+                ci<lb ed="#D" n="91" break="no"/>uit atis tempore belli: ne hostes ciuitatem occupent
+                <lb ed="#D" n="92"/>finis immediatus &amp; intrinsecus huius legis est ille,
+                <lb ed="#D" n="93"/>quem verba immediate prae se ferunt ne hostes in
+                <lb ed="#D" n="94"/>ciuitatem irruant. Finis vero remotus, sed magis
+                <lb ed="#D" n="95"/>principalis est salus &amp; incolumis status reipublicae.
+                <lb ed="#D" n="96"/>Iustitia igitur legalis in ampla &amp; generali
+                acceptio<lb ed="#D" n="97" break="no"/>ne, respicit vtrumque finem indifferenter. Et
+                secun<lb ed="#D" n="98" break="no"/>dum hanc considerationem accipitur a nobis in
+                <lb ed="#D" n="99"/>praesenti, tanquam genus quod diuiditur in
+                Epiche<lb ed="#D" n="100" break="no"/>iam siue aequitatem, &amp; iustitiam legalem stricte
+                di<lb ed="#D" n="101" break="no"/>ctam: quae quidem respicit tantum finem proximum
+                <lb ed="#D" n="102"/>legis. Epicheia vero seu aequitas respicit tanquam
+                <lb ed="#D" n="103"/>proprium obiectum finem remotum, sed magis
+                in<lb ed="#D" n="104" break="no"/>tentum a legislatore. Et hinc est, quod iustitia
+                lega<lb ed="#D" n="105" break="no"/>lis attendit ipsa verba legalia sicut scripta sunt:
+                ae<lb ed="#D" n="106" break="no"/>quitas vero praetermissis verbis ipsius legis
+                aliqua<lb ed="#D" n="107" break="no"/>do sequitur legem secundum id quod postulat
+                iu<lb ed="#D" n="108" break="no"/>stitiae ratio &amp; communis vtilitas. Accommodatur
+                <lb ed="#D" n="109"/>autem nomen iustitiae legalis propter penuriam
+                <lb ed="#D" n="110"/>nominum iustitiae illi quae respicit verba legis
+                Que<lb ed="#D" n="111" break="no"/>admodum diuidit Arist. dispositionem in habitum
+                <lb ed="#D" n="112"/>&amp; dispositionem: ita vt nomen generis approprietur
+                <lb ed="#D" n="113"/>speciei imperfectiori. Conclusio itaque ad hunc
+                mo<lb ed="#D" n="114" break="no"/>dum explicata habetur ex Aristotele &amp; D. Tho. lociscitatis
+                <lb ed="#D" n="115"/>in primo argumento eorum, quae fecimus pro
+                par<lb ed="#D" n="116" break="no"/>te affirmatiua.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3519">
+                Item habetur apud Aristotelem lib. 1.
+                Rhe<lb ed="#D" n="117" break="no"/>torices. ca. 11. &amp; lib. 2. magnorum moralium cap.
+                <lb ed="#D" n="118"/>1. Probatur autem conclusio praeter argumenta.
+                <lb ed="#D" n="119"/>Primo quoniam vt docet D. Tho. in q. 51. art. 3.
+                <lb ed="#D" n="120"/>&amp; 4. synesis &amp; Gnomi sunt diuersae virtutes partes
+                <lb ed="#D" n="121"/>potentiales prudentiae. Nam synesis iudicat de
+                re<lb ed="#D" n="122" break="no"/>bus agendis secundum regulas communes.
+                Gno<lb ed="#D" n="123" break="no"/>mi vero iudicat de eisdem rebus praeter regulas
+                co<lb ed="#D" n="124" break="no"/>munes: per altiora quaedam &amp; vniuersaliora
+                princi<lb ed="#D" n="125" break="no"/>pia: sed iustitia legalis stricte dicta correspondet ex
+                <lb ed="#D" n="126"/>parte voluntatis iudicio synesis secundum
+                commu<lb ed="#D" n="127" break="no"/>nes regulas. AEquitas vero correspondet iudicio
+                <lb ed="#D" n="128"/>Gnomi praeter regulas communes per altiora
+                princi<lb ed="#D" n="129" break="no"/>pia &amp; vniuersaliorem finem, ergo distinguuntur specie.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3550">
+                <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Obiectum iustitiae legalis
+                spe<lb ed="#D" n="131" break="no"/>cialiter dictae &amp; obiectum aequitatis distinguuntur
+                <lb ed="#D" n="132"/>formaliter: ergo ipsae virtutes sunt distinctae specie.
+                <lb ed="#D" n="133"/>Probatur antecedens: quia regula &amp; regulatum
+                <lb ed="#D" n="134"/>mensura &amp; mensuratum in ratione obiecti virtutis
+                <lb ed="#D" n="135"/>distinguuntur formaliter: sed obiectum aequitatis est
+                <lb ed="#D" n="136"/>ratio &amp; mensura obiecti legalis specialiter dictae
+                <lb ed="#D" n="137"/>iustitiae: ergo distinguuntur formaliter ista obiecta
+                <lb ed="#D" n="138"/>Minor explicatur in exemplo posito in illa lege de
+                <pb ed="#D" n="25"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>non aperiendis portis ciuitatis tempore belli. Vbi
+                <lb ed="#D" n="2"/>manifestum est, quod salus ciuitatis &amp; tranquillitas
+                <lb ed="#D" n="3"/>reipublicae status est regula &amp; mensura, per quam
+                <lb ed="#D" n="4"/>debemus metiri, an illo tempore hostes debeant
+                ar<lb ed="#D" n="5" break="no"/>ceri, an introduci intra ciuitatem, si speratur
+                victo<lb ed="#D" n="6" break="no"/>ria ex ingressu illorum.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3590">
+                Vltimo probatur conclusio.
+                <lb ed="#D" n="7"/>Obiectum aequitatis habet peculiarem
+                difficulta<lb ed="#D" n="8" break="no"/>tem quandam supra obiectum iustitiae legalis
+                spe<lb ed="#D" n="9" break="no"/>cialiter dictae: ergo requiritur specialis virtus ad
+                <lb ed="#D" n="10"/>vincendam illam difficultatem. Antecedes probatur
+                <lb ed="#D" n="11"/>experientia. Videmus enim saepe homines alias
+                do<lb ed="#D" n="12" break="no"/>ctos Iurisque peritos &amp; zelum legis habentes: &amp;
+                <lb ed="#D" n="13"/>tamen vsque adeo scrupulose haerent verbis &amp;
+                lite<lb ed="#D" n="14" break="no"/>ris ipsius legis: vt nulla ratione etiam vtiliori ad
+                bo<lb ed="#D" n="15" break="no"/>num commune permoueantur, vt attendant
+                legis<lb ed="#D" n="16" break="no"/>latoris intentum. Hinc est quod Paulus
+                Iuriscon<lb ed="#D" n="17" break="no"/>sultus aitil. si seruum ff. de verb. obligat. Dicit enim
+                <lb ed="#D" n="18"/>citans Celsum dicentem: quod in corgenere
+                quae<lb ed="#D" n="19" break="no"/>stionis in quo agitur de bono &amp; aequo: plerumque
+                <lb ed="#D" n="20"/>sub authoritate iuris scientiae periculose erratur.
+                Vi<lb ed="#D" n="21" break="no"/>de Diuum Thom. infra quaestion. 60. articul. 5. ad
+                <lb ed="#D" n="22"/>secundum argumentum. Vbi refert aliud dictum
+                <lb ed="#D" n="23"/>Iurisconsulti huic simile.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3630">
+                Item Gicero in Oratione
+                <lb ed="#D" n="24"/>pro Ceciuna, inquit quoties aliqui in iudicio habent
+                <lb ed="#D" n="25"/>causam pro bono &amp; aequo: si contra, literis &amp;
+                ver<lb ed="#D" n="26" break="no"/>bis, &amp; vt dici solet, summo contenditur iure: solent
+                <lb ed="#D" n="27"/>huiusmodi iniquitati ae qui &amp; boni nomen
+                dignita<lb ed="#D" n="28" break="no"/>temque opponere: &amp; dicere, Iurisconsultorum
+                au<lb ed="#D" n="29" break="no"/>thoritati non oportere obedire. Aristot. etiam vbi
+                <lb ed="#D" n="30"/>supra capit. 13. Rhetoricorum inquit. Arbitrium
+                <lb ed="#D" n="31"/>eligi, vt praeualeat bonum aequum: quoniam in foro
+                <lb ed="#D" n="32"/>&amp; apud iudicis tribunal magis praestat iustum
+                lega<lb ed="#D" n="33" break="no"/>le. Hinc etiam illud Prouerbium ortum habuit,
+                <lb ed="#D" n="34"/>summum ius summa iniuria. Etenim summum ius
+                <lb ed="#D" n="35"/>in hoc prouerbio non accipitur pro co quod est
+                ri<lb ed="#D" n="36" break="no"/>gor &amp; seueritas iuris: nunquam enim iuris rigor est
+                <lb ed="#D" n="37"/>iniuria. Sed summum ius idem est, ac si diceretur
+                <lb ed="#D" n="38"/>summitas atque superficies iuris, quod est id quod
+                <lb ed="#D" n="39"/>verba &amp; literae legis sonant. Contingit saepe, quod
+                <lb ed="#D" n="40"/>intus lateat summa iniuria. Tunc autem maxime a
+                <lb ed="#D" n="41"/>vero iure disceditur &amp; fit summa iniuria: cum
+                iu<lb ed="#D" n="42" break="no"/>dex haeret literis &amp; verbis legis: &amp; non attendit
+                vo<lb ed="#D" n="43" break="no"/>luntatem &amp; beneplacitum Jegislatoris.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3676">
+                Caeterum
+                <lb ed="#D" n="44"/>iustitia legalis specialiter dicta ita adhaeret literis
+                <lb ed="#D" n="45"/>verbisque legis, vt parata sit &amp; subordinata
+                limita<lb ed="#D" n="46" break="no"/>ri per beneplacitum &amp; voluntatem legislatoris
+                se<lb ed="#D" n="47" break="no"/>cundum aequitatem iustitiae. Et idcirco Paulus
+                Iu<lb ed="#D" n="48" break="no"/>risconsul. ff. de regulis iuris. asserit hanc regulam in
+                <lb ed="#D" n="49"/>omnibus quidem, maxime tamen in iure, scilicet,
+                <lb ed="#D" n="50"/>aequitatem spectandam esse. Et ob hanc causam
+                as<lb ed="#D" n="51" break="no"/>scripsit sibi aequitas hoc noment, quod videtur
+                ge<lb ed="#D" n="52" break="no"/>nericum omni iustitiae, scilicet per Antonomasiam
+                <lb ed="#D" n="53"/>&amp; excellentiam quandam: co quod iustitia legalis
+                <lb ed="#D" n="54"/>stricte dicta, si comparetur cum aequitate ipsa,
+                qua<lb ed="#D" n="55" break="no"/>si seorsum illi opposita, est iniquitas. Omnis
+                <lb ed="#D" n="56"/>enim aequitas quae in illa inuenitur debet esse
+                sub<lb ed="#D" n="57" break="no"/>ordinata virtuti aequitatis: quae sic dicitur per
+                excel<lb ed="#D" n="58" break="no"/>lentiam.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3711">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="60"/>Iustitia legalis eadem &amp; vna est secundum
+                spe<lb ed="#D" n="61" break="no"/>ciem atomam in principe &amp; subditis. Probatur quia
+                <lb ed="#D" n="62"/>est idem obiectum formale iustitiae legalis, quae est
+                <lb ed="#D" n="63"/>in Principe &amp; subditis. Probatur antecedens.
+                Prin<lb ed="#D" n="64" break="no"/>ceps per aequitatem procurat bonum commune
+                prae<lb ed="#D" n="65" break="no"/>ter leges communes, similiter per iustitiam legalem
+                <lb ed="#D" n="66"/>stricte procurat bonum commune per communes
+                <lb ed="#D" n="67"/>regulas: sed hoc ipsum efficiunt subditi per
+                aequita<lb ed="#D" n="68" break="no"/>tem &amp; per iustitiam legalem stricte dictam, ergo
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>idem est obiectum formale vtriusque. Hanc
+                con<lb ed="#D" n="70" break="no"/>clusionem probant argumenta facta in principio
+                <lb ed="#D" n="71"/>huius dubij, pro parte negatiua, sed necesse est ad
+                <lb ed="#D" n="72"/>illa respondere quatenus militant contra primam
+                <lb ed="#D" n="73"/>conclusionem.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3749">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum respondetur negando conse
+                quen<lb ed="#D" n="75" break="no"/>tiam. Obiectum enim charitatis est vnuni &amp; idem
+                <lb ed="#D" n="76"/>formaliter secundum speciem, neque particularis
+                <lb ed="#D" n="77"/>difficultas est in referendis actibus virtutis omnis
+                <lb ed="#D" n="78"/>in bonum diuinum, praeter illam quae est in
+                diligen<lb ed="#D" n="79" break="no"/>do Deum. Caeterum vt iam ostendimus obiectum
+                <lb ed="#D" n="80"/>iustittae legalis variatur secundum speciem &amp;
+                for<lb ed="#D" n="81" break="no"/>malem rationem obiecti respectu iustitiae legalis,
+                <lb ed="#D" n="82"/>quae dicitur aequitas, &amp; respectu iustitiae legalis
+                spe<lb ed="#D" n="83" break="no"/>cialiter dictae. Item maior difficultas est in procu.
+                <lb ed="#D" n="84"/>rando bono communi praeter regulas communes,
+                <lb ed="#D" n="85"/>quam in procurando illo per communes regulas
+                <lb ed="#D" n="86"/>&amp; leges. Quapropter non est eadem ratio de
+                chari<lb ed="#D" n="87" break="no"/>tate &amp; iustitia legali.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3783">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur,
+                quan<lb ed="#D" n="89" break="no"/>tum ad priorem partem: quod D. Th. in tractatu de
+                <lb ed="#D" n="90"/>aequitate seu Epicheia seruauit ordinem &amp; naturae
+                <lb ed="#D" n="91"/>&amp; discipline. Nature quidem, quoniam processit ab
+                <lb ed="#D" n="92"/>imperfectioribus iustitijs ad aequitatem quae
+                om<lb ed="#D" n="93" break="no"/>nium perfectissima est. Discipline vero, quoniam
+                <lb ed="#D" n="94"/>prius egit de illis iustitijs quae attendunt communes
+                <lb ed="#D" n="95"/>regulas &amp; leges. Reposuit tamen in vltimum locum
+                <lb ed="#D" n="96"/>aequitatem, quae praeter communes regulas iustum
+                <lb ed="#D" n="97"/>operatur, corrigens opera aliarum virtutum
+                iusti<lb ed="#D" n="98" break="no"/>tiae. Altera pars argumenti probat secundam
+                con<lb ed="#D" n="99" break="no"/>clusionem neque obstat primae. Similiter non est
+                sol<lb ed="#D" n="100" break="no"/>uendum primum argumentum in oppofitumf: fauet
+                <lb ed="#D" n="101"/>enim primae conclusione. Neque obitat secundae.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3817">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum vero in oppositum respondetur
+                <lb ed="#D" n="103"/>quatenus militat contra secundam conclusionem.
+                <lb ed="#D" n="104"/>Facilius quidem multiplicari virtutes vt in plurimum
+                <lb ed="#D" n="105"/>in voluntate, quam in intellectu: quoniam
+                intelle<lb ed="#D" n="106" break="no"/>ctus simplicior &amp; perfectior potentia est, quam ipsa
+                <lb ed="#D" n="107"/>voluntas. Ea vero, quae in inferioribus dispersa sunt,
+                <lb ed="#D" n="108"/>solent adunati in superioribus.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3837">
+                Caeterum interdum
+                <lb ed="#D" n="109"/>contingit oppositum, videlicet, quod in intellectu
+                <lb ed="#D" n="110"/>multiplicentur lumina, per quae res illustrantur &amp;
+                <lb ed="#D" n="111"/>perficiuntur: &amp; ex parte voluntatis non
+                multiplice<lb ed="#D" n="112" break="no"/>tur inclinatio &amp; propensio in res ipsas. ¡Ezempli
+                gra<lb ed="#D" n="113" break="no"/>tia in intellectu sunt duo habitus circa prima
+                prin<lb ed="#D" n="114" break="no"/>cipia. Alter qui dicitur intellectus circa speculabilia
+                <lb ed="#D" n="115"/>principia. Alter vero qui dicitur synderesis circa
+                <lb ed="#D" n="116"/>principia practica &amp; moralia. Ex parte vero
+                volunta<lb ed="#D" n="117" break="no"/>tis neque sunt duo habitus, imo neque vnus respectu
+                <lb ed="#D" n="118"/>boni connaturalis quod ostenditur per illa diuersa
+                <lb ed="#D" n="119"/>lumina: sed ipsa voluntas absque habitu
+                superaddi<lb ed="#D" n="120" break="no"/>to, est propensa &amp; inclinaea in huiusmodi bonum:
+                <lb ed="#D" n="121"/>imo voluntas est ipsa propensio &amp; inclinatio.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3868">
+                Item
+                <lb ed="#D" n="122"/>est aliud exemplum. Ex parte intellectus est alius
+                <lb ed="#D" n="123"/>habitus circa prima principia &amp; alius circa
+                conclu<lb ed="#D" n="124" break="no"/>siones in speculabilibus: &amp; tam ex parte voluntatis
+                <lb ed="#D" n="125"/>vnus &amp; idem habitus virtutis est circa media
+                eligi<lb ed="#D" n="126" break="no"/>bilia &amp; circa finem virtutis. V. quod. Vnus habitus
+                tem<lb ed="#D" n="127" break="no"/>perantiae facit bonam intentionem ciraea illam
+                ma<lb ed="#D" n="128" break="no"/>teriam, &amp; bonam electionem mediorum ad finem
+                <lb ed="#D" n="129"/>intentum: cum tamen in intellectu etiam in
+                practi<lb ed="#D" n="130" break="no"/>cis sint quatuor habitus siue virtutes ad operationem
+                <lb ed="#D" n="131"/>virtutis temperantiae &amp; cuiuslibet; scilicet Eubulia
+                <lb ed="#D" n="132"/>&amp; Synesis &amp; Gnomi &amp; prudentia. Ad istum
+                mo<lb ed="#D" n="133" break="no"/>dum dicimus in praesenti, quod cum distinctione
+                <lb ed="#D" n="134"/>prudentiae in monasticam &amp; politicam, potest esse
+                <lb ed="#D" n="135"/>identitas secundum essentiam iustitiae legalis in
+                sub<lb ed="#D" n="136" break="no"/>ditis &amp; Principe.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e3903">
+                <lb ed="#D" n="137"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum negatur minor. Proprie loquendo:
+                <lb ed="#D" n="138"/>Inon enim iustitia legalis in Principe est Architecto
+                <pb ed="#D" n="26"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>nica secundum naturam suam nec respicit secunduml
+                <lb ed="#D" n="2"/>naturam suam nisi eundem finem, quem respicit
+                iu<lb ed="#D" n="3" break="no"/>stitia legalis in subditis, scilicet, bonum commune.
+                <lb ed="#D" n="4"/>Virtus autem Architectonica, id est, superintendens
+                <lb ed="#D" n="5"/>ex natura sua debet habere vniuersaliorem finem.
+                <lb ed="#D" n="6"/>Verum est tamen quod dicit D. Thom. in articul. 6.
+                <lb ed="#D" n="7"/>Iustitia legalis prout residet in Principe est
+                quasiAt<lb ed="#D" n="8" break="no"/>chitectonica, quoniam licet ipsa secundum se non
+                <lb ed="#D" n="9"/>magis habeat Imperare in Principe quam in
+                subdi<lb ed="#D" n="10" break="no"/>tis: tamen ratione subiecti, quod est ipse Princeps,
+                <lb ed="#D" n="11"/>deseruit magis ad imperium: quam prout est in
+                sub<lb ed="#D" n="12" break="no"/>ditis, quorum est obedire Principi ad procurandum
+                <lb ed="#D" n="13"/>bonum commune. Imo vero ad eundem modum
+                <lb ed="#D" n="14"/>omnis virtus quae residet in Principe, potest
+                quo<lb ed="#D" n="15" break="no"/>dam modo dici Architectonica: quae vero residet in
+                <lb ed="#D" n="16"/>subditis vsualis &amp; quasi administratiua. Et ratio est
+                <lb ed="#D" n="17"/>quoniam Princeps imperat omnes actus aliarum
+                <lb ed="#D" n="18"/>virtutum quatenus a iustitia legali ordinantur ad
+                <lb ed="#D" n="19"/>bonum publicum. Subditi vero exequuntur huius.
+                <lb ed="#D" n="20"/>modi actus de quibus imperat Princeps propter
+                <lb ed="#D" n="21"/>eundem finem boni publici.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1kinz-Dd1e3965">
+          <head xml:id="dbzsth-d1kinz-Hd1e3967">Articulus 8</head>
+          <head xml:id="dbzsth-d1kinz-Hd1e3969" type="question-title">Utrum iustitia particularis habeat specialem materiam</head>
+          <p xml:id="dbzsth-d1kinz-d1e3972">
+            <lb ed="#D" n="22"/>ARTICVLVS OCTAVVS.
+            <lb ed="#D" n="23"/>Ftrum iustitia particularis habeat specialem
+            <lb ed="#D" n="24"/>materiam?
+          </p>
+          <div xml:id="dbzsth-d1kinz-Dd1e3981">
+            <head xml:id="dbzsth-d1kinz-Hd1e3983">Summa textus</head>
+            <p xml:id="dbzsth-d1kinz-d1e3985">
+              <lb ed="#D" n="25"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e3990">
+              <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio vnica affirmatiua. Iustitia solum est circa
+              <lb ed="#D" n="27"/>actiones exteriores, &amp; res secundum quandam
+              ob<lb ed="#D" n="28" break="no"/>tecti rationem specialem, scilicet, prout secundum
+              <lb ed="#D" n="29"/>illas vnus homo ordinatur ad alium.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1kinz-Dd1e4004">
+          <head xml:id="dbzsth-d1kinz-Hd1e4006">Articulus 9</head>
+          <head xml:id="dbzsth-d1kinz-Hd1e4008" type="question-title">Utrum iustitia sit circa passiones</head>
+          <p xml:id="dbzsth-d1kinz-d1e4011">
+            <lb ed="#D" n="30"/>ARTICVLVS NONVS.
+            <lb ed="#D" n="31"/>Vtrum iustitia sit circa passiones?
+          </p>
+          <div xml:id="dbzsth-d1kinz-Dd1e4018">
+            <head xml:id="dbzsth-d1kinz-Hd1e4020">Summa textus</head>
+            <p xml:id="dbzsth-d1kinz-d1e4022">
+              <lb ed="#D" n="32"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e4027">
+              <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est negatiua.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e4033">
+              <lb ed="#D" n="34"/>Secunda conclusio in solutione ad primum. Omnis
+              <lb ed="#D" n="35"/>virtus moralis ordinatur ad delectationem &amp;
+              tristi<lb ed="#D" n="36" break="no"/>tiam sicut ad quosdam fines consequendos.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e4042">
+              <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio in solutione ad secundum.
+              Rectificatio<lb ed="#D" n="38" break="no"/>operationam, secundum quod ad exteriorem materiam
+              or<lb ed="#D" n="39" break="no"/>dinatur pertinet ad tustitiam: sed secundum quod a
+              passio<lb ed="#D" n="40" break="no"/>nibus oriuntur, pertinet ad alias virtutes morales, quae fiunt
+              <lb ed="#D" n="41"/>&amp; versantur circa passiones.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e4057">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Vltima conclusio ad tertium. Iustitia legalis magis se
+              <lb ed="#D" n="43"/>potest extendere ad passiones, quam iustitia particularis: sed
+              <lb ed="#D" n="44"/>simpliciter loquendo non est circa passiones, sed circa
+              opera<lb ed="#D" n="45" break="no"/>tiones. Intentio Diu. Thom. in his duobus articulis est
+              inqui<lb ed="#D" n="46" break="no"/>rere differentiam iustitiae, quae desumitur per ordinem ad
+              actio<lb ed="#D" n="47" break="no"/>nem illius: quae est reddere alteri ius suum, &amp; per ordinem
+              <lb ed="#D" n="48"/>ad obiectum, quod est ipsum ius, quod alteri tribuitur
+              A<lb ed="#D" n="49" break="no"/>ctus autem omnu versatur circa materiam aliquam, quae
+              <lb ed="#D" n="50"/>dicitur materia circa quam, quae quidem eadem est cum
+              ob<lb ed="#D" n="51" break="no"/>iecto secundum rem: sed tamen actio virtutis imponit ipsi
+              <lb ed="#D" n="52"/>materiae circa quam versatur, formam: constituens in illa
+              <lb ed="#D" n="53"/>medium quod est obiectum formele quod operatur virtus.
+              <lb ed="#D" n="54"/>Quemadmodam faber lignarius respicit secundum artem
+              <lb ed="#D" n="55"/>suam lignum tanquam materiam circa quam versatur eius
+              <lb ed="#D" n="56"/>ars. Ar vero quatenus imprimit figuram in ipso ligno,
+              in<lb ed="#D" n="57" break="no"/>telligitur ratio obiecti in ligno operato ab arte. In his itaque
+              <lb ed="#D" n="58"/>daobus articulis agit Diu. Thom, de materia circa
+              quamver<lb ed="#D" n="59" break="no"/>jatur iustitia. Pro quorum intelligentia notandum est
+              pri<lb ed="#D" n="60" break="no"/>mo, quod haec vocabula operatio &amp; passio significatione
+              qua<cb ed="#D" n="b"/><lb ed="#D" n="61" break="no"/>dam ampla dicuntur de omnibus actionibus &amp;
+              passimi<lb ed="#D" n="62" break="no"/>bus, siue sint voluntatis siue appetitus sensitiui, siue
+              potent<lb ed="#D" n="63" break="no"/>tiae exterioris executiuae.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e4109">
+              At vero quoniam actio appetimus
+              <lb ed="#D" n="64"/>sensitiui fit quadam cum alteratione physica organt in quu
+              <lb ed="#D" n="65"/>subiectatur appetitus: accommodatum est hoc nomen passio,
+              <lb ed="#D" n="66"/>vt significet tantum actiones appetitus sensitiui. Reliquae
+              <lb ed="#D" n="67"/>vero actiones voluntatis &amp; potentiarum exteriorum
+              reti<lb ed="#D" n="68" break="no"/>nent nomen operationis. Imo quoniam per passiones bene vel
+              <lb ed="#D" n="69"/>male disponitur homo in ordine ad seipsum:
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e4125">
+              At vero per
+              o<lb ed="#D" n="70" break="no"/>perationes disponitur bene vel male in ordine ad aliud, ideo
+              <lb ed="#D" n="71"/>est in vsu loquendi philosophorum moralium, ut illae tantum
+              <lb ed="#D" n="72"/>actiones voluntatis &amp; potentiae exterioris dicantur
+              opera<lb ed="#D" n="73" break="no"/>tiones, per quas homo ordinatur ad alterum: non autem illae,
+              <lb ed="#D" n="74"/>qua ordinantur ad seipsum: etiam si sint sine passione.
+              No<lb ed="#D" n="75" break="no"/>tandum est secundo. Iustitiam legalem aliquo modo non
+              ab<lb ed="#D" n="76" break="no"/>propriare &amp; determinare sibi materiam specialem, sed
+              <lb ed="#D" n="77"/>vniuersalem aliarum virtutum. De qua iustitia potest
+              in<lb ed="#D" n="78" break="no"/>telligi testimonium illud glossae quod citat Diu. Thom. artic.
+              <lb ed="#D" n="79"/>8. argument. 1. Quod quidem est Diu. Augustin. libra. de
+              <lb ed="#D" n="80"/>Genes. contra Manich capit. 10. Intelligi etiam potest
+              alte<lb ed="#D" n="81" break="no"/>rum testimonium quod citatur ibidem argum. 2, ex
+              Au<lb ed="#D" n="82" break="no"/>gustin. lib. 85. quaestio. quaestio. 61. siquidem de legali iustutia
+              <lb ed="#D" n="83"/>maxime verificantur illa testimonia: quamuis Diu. Thom.
+              <lb ed="#D" n="84"/>aliter soluat illa argumenta. Asserit etiam Diu. Thom. hanc
+              <lb ed="#D" n="85"/>explicationem articul. 9. ad tertium. Et ratio eius est
+              mani<lb ed="#D" n="86" break="no"/>festa. Quoniam iustitia legalis ordinat ciues &amp; bona ipsorum
+              <lb ed="#D" n="87"/>ad bonum publicum tanquam bona partium ad bonum
+              to<lb ed="#D" n="88" break="no"/>tius, &amp; tanquam medium ad finem. Passiones autem
+              re<lb ed="#D" n="89" break="no"/>dactae ad medium rationis sunt bona ipsorum ciuium, ergo
+              <lb ed="#D" n="90"/>eas etiam ondinat iustitia legalis ad bonum publicum.
+              No<lb ed="#D" n="91" break="no"/>tandum est tertio, quod si velimus valde proprie &amp;
+              forma<lb ed="#D" n="92" break="no"/>liter loqui, iustitia legalis versatur tantum circa operationet
+              <lb ed="#D" n="93"/>&amp; non circa passiones. Hac doctrina videtur D. Thom.
+              arti<lb ed="#D" n="94" break="no"/>cul. 9. ad tertium. vbi inquit, quod principalius iustitia
+              le<lb ed="#D" n="95" break="no"/>galis versatur circa operationes etiam illarum virtutum,
+              <lb ed="#D" n="96"/>quae respiciunt passiones, verbi gratia fortitudo, nt a iuflitie
+              <lb ed="#D" n="97"/>legali imperatur, principaliter respicit exteriorem actionem
+              <lb ed="#D" n="98"/>sciliret aggressionem in bello aut etiam fugam ipsam
+              quate<lb ed="#D" n="99" break="no"/>nus expedit bono publico. Idipsum infinuauerat D. Tho. is
+              <lb ed="#D" n="100"/>solutione ad tertium: non enim dixit absolute iustitiam
+              le<lb ed="#D" n="101" break="no"/>galem respicere passiones tanquam materia, sed loquitur
+              <lb ed="#D" n="102"/>comparattue, scilicet, quod magis est circa passiones, quam
+              <lb ed="#D" n="103"/>iustitia particularis?
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1kinz-Dd1e4203">
+          <head xml:id="dbzsth-d1kinz-Hd1e4205">Articulus 10</head>
+          <head xml:id="dbzsth-d1kinz-Hd1e4207" type="question-title">Utrum medium iustitiae sit medium rei</head>
+          <p xml:id="dbzsth-d1kinz-d1e4210">
+            <lb ed="#D" n="104"/>ARTICVLVS DECIMVS.
+            <lb ed="#D" n="105"/>Vtrum medium iustitia sit
+            <lb ed="#D" n="106"/>medium rei.
+          </p>
+          <div xml:id="dbzsth-d1kinz-Dd1e4219">
+            <head xml:id="dbzsth-d1kinz-Hd1e4221">Summa textus</head>
+            <p xml:id="dbzsth-d1kinz-d1e4223">
+              <lb ed="#D" n="107"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e4228">
+              <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="initial"/> Cum iustitia versetur circa exteriores operationes, &amp;
+              <lb ed="#D" n="109"/>res, medium in ea est medium rei consistens in
+              qua<lb ed="#D" n="110" break="no"/>dam proportionis aqualitate rei extemoris ad
+              &amp;x<lb ed="#D" n="111" break="no"/>teriorem personam,
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1kinz-Dd1e4241">
+            <head xml:id="dbzsth-d1kinz-Hd1e4243">Commentarium</head>
+            <p xml:id="dbzsth-d1kinz-d1e4245">
+              <lb ed="#D" n="112"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-d1kinz-Dd1e4250">
+              <head xml:id="dbzsth-d1kinz-Hd1e4252">Dubium 1</head>
+              <head xml:id="dbzsth-d1kinz-Hd1e4254" type="question-title">Utrum iustitia saltem particularis versetur tantum circa passiones</head>
+              <p xml:id="dbzsth-d1kinz-d1e4257">
+                <lb ed="#D" n="113"/>Dubitatur circa istos duos articulos; Vtrum
+                iu<lb ed="#D" n="114" break="no"/>stitia saltem particularis versetur tantum
+                cir<lb ed="#D" n="115" break="no"/>ca passiones. Haec dubitatio habet aliam annexam,
+                <lb ed="#D" n="116"/>scilicet, An iustitia sit tantum in voluntate
+                subiecti<lb ed="#D" n="117" break="no"/>ue, an vero simul etiam sit in appetitu sensitiuo.
+                <lb ed="#D" n="118"/>Vtriusque dubitationis eadem est solutio. Si enim
+                <lb ed="#D" n="119"/>iustitia versatur tantum circa operationes erit
+                tan<lb ed="#D" n="120" break="no"/>tum in voluntate subiectiue, si autem versatur simul
+                <lb ed="#D" n="121"/>circa passiones, erit simul in appetitu sensitiuo.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4279">
+                <pb ed="#D" n="27"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur ergo primo, &amp; probatur, quod iustitia
+                <lb ed="#D" n="2"/>versetur simul &amp; circa operationes, &amp; circa
+                passio<lb ed="#D" n="3" break="no"/>nes, &amp; quod sit in voluntate &amp; in appetitu
+                sensiti<lb ed="#D" n="4" break="no"/>uo. Misericordia versatur simul circa operationes
+                <lb ed="#D" n="5"/>&amp; passiones, &amp; simul est in voluntate &amp; in appetitu
+                <lb ed="#D" n="6"/>sensitiuo, vt ostendimus 2. 2. quaest. 30 art. 3. dubio.
+                <lb ed="#D" n="7"/>2ergo &amp; iustitia saltem particularis versabitut circa
+                <lb ed="#D" n="8"/>operationes &amp; passiones, &amp; erit in voluntate &amp; ip
+                <lb ed="#D" n="9"/>appetitu sensitiuo Probatur consequentia. Quia
+                si<lb ed="#D" n="10" break="no"/>cut iustitia est ad alterum: ita etiam misericordia est
+                <lb ed="#D" n="11"/>ad subleuandam miseriam alterius. Quod si
+                miseri<lb ed="#D" n="12" break="no"/>cordia nihilominus moderatur passiones appetitus
+                <lb ed="#D" n="13"/>sensitiui, scilicet compassionem &amp; duritiem erga
+                <lb ed="#D" n="14"/>miseriam alienam, sequitur quod iustitia etiam
+                mo<lb ed="#D" n="15" break="no"/>deretur passionem appetitus sensitiui, scilicet,
+                ni<lb ed="#D" n="16" break="no"/>miam cupiditatem rerum temporalium, quae
+                impe<lb ed="#D" n="17" break="no"/>dit nequis reddat alteri quod debet, aut quod non
+                <lb ed="#D" n="18"/>prompte &amp; delectabiliter reddat. Confirmatur,
+                quo<lb ed="#D" n="19" break="no"/>niam liberalitas, quae etiam est ad alterum,
+                versa<lb ed="#D" n="20" break="no"/>tur simul circa operationes &amp; passiones: vt docet
+                <lb ed="#D" n="21"/>D. Thom. in solutione ad secundum argumentum
+                <lb ed="#D" n="22"/>articul. 9. ergo eadem erit ratio de iustitia.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4335">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Virtutes quae sunt in
+                appeti<lb ed="#D" n="24" break="no"/>tu sensitiuo tanquam in subiecto, quales sunt
+                forti<lb ed="#D" n="25" break="no"/>tudo &amp; temperantia, versantur simul erga
+                operatio<lb ed="#D" n="26" break="no"/>nes &amp; passiones, ergo iustitia. Antecedens probatur.
+                <lb ed="#D" n="27"/>Quoniam potissimus actus fortitudinis &amp;
+                tempe<lb ed="#D" n="28" break="no"/>rantiae est electio voluntatis, iuxta doctrinam Aristotelis.
+                <lb ed="#D" n="29"/>6. Ethicor. cap. 2. Virtus enim moralis quæcunque,
+                <lb ed="#D" n="30"/>est essentialiter habitus electiuus: ipsa autem
+                ele<lb ed="#D" n="31" break="no"/>ctio principaliter est actus voluntatis elicitus:
+                quam<lb ed="#D" n="32" break="no"/>uis sit quaedam electio participata in appetitu
+                sensi<lb ed="#D" n="33" break="no"/>tiuo, sed haec est minus principalis, vtpote, deriuata
+                <lb ed="#D" n="34"/>ab electione voluntatis, igitur fortitudo &amp;
+                tempe<lb ed="#D" n="35" break="no"/>rantia versantur circa operationes. Hoc argumento
+                <lb ed="#D" n="36"/>non solum impugnatur conclusio artic. 9. sed est
+                ra<lb ed="#D" n="37" break="no"/>tio prima illius.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4372">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Et probatur, quod saltem
+                iusti<lb ed="#D" n="39" break="no"/>tia legalis versetur circa operationes &amp; passiones,
+                <lb ed="#D" n="40"/>&amp; sit subiectiue consequenter in voluntate &amp; in
+                <lb ed="#D" n="41"/>appetitu sensitiuo. Nam D. Thom. in solutione ad
+                <lb ed="#D" n="42"/>tertium, tribuit iustitiae legali quod versentur circa
+                <lb ed="#D" n="43"/>passiones, quamuis minus principaliter. Hoc enim
+                <lb ed="#D" n="44"/>non obstat quominus ponatur aliquis habitus in
+                <lb ed="#D" n="45"/>appetitu sensitiuo: sicut ponitur habitus
+                misericor<lb ed="#D" n="46" break="no"/>diae &amp; habitus liberalitatis in appetitu sensitiuo:
+                <lb ed="#D" n="47"/>quamuis istae virtutes principaliter ordinentur ad
+                <lb ed="#D" n="48"/>alterum. In hac quaest. Buridanus5. Ethic. quaest. 1.
+                <lb ed="#D" n="49"/>contrarius est doctr. D. Thom. Pro decisione sit
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4402">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO,
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4408">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Iustitia ctiam particularis versatur tantum
+                er<lb ed="#D" n="52" break="no"/>ga operationes, &amp; consequenter tantum est in
+                vo<lb ed="#D" n="53" break="no"/>luntate subiectiue. Haec est expressa sententia
+                Phi<lb ed="#D" n="54" break="no"/>losophi 5. Ethic. C. 1. &amp; 2. &amp; est doctrina, D. Thom.
+                <lb ed="#D" n="55"/>1. 2. quaest. 60. art. 2. &amp; 3. vhi vniuersaliter de iustitia
+                <lb ed="#D" n="56"/>hanc conclusionem docet. Intelligenda est autem
+                <lb ed="#D" n="57"/>conclusio quod iustitia per seipsam respicit tantum
+                <lb ed="#D" n="58"/>operationes circa alterum tanquam propriam
+                ma<lb ed="#D" n="59" break="no"/>teriam circa quam versatur. Cum hoc tamen stat in
+                <lb ed="#D" n="60"/>veritate, quod aliqua iustitia respiciat passiones
+                in<lb ed="#D" n="61" break="no"/>directe, &amp; mediantibus alijs virtutibus moderandas.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4435">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO,
+                <lb ed="#D" n="63"/>Iustitia siue legalis siue particularis tantum
+                resi<lb ed="#D" n="64" break="no"/>det in voluntate tanquam in subiecto. Probatur,
+                <lb ed="#D" n="65"/>quia tantum per se respicit operationes. Non autem
+                <lb ed="#D" n="66"/>versatur circa passiones appetitus sensitiui, ergo
+                tan<cb ed="#D" n="b"/><lb ed="#D" n="67" break="no"/>tum est in voluntate subiectiue. Antecedens
+                osten<lb ed="#D" n="68" break="no"/>ditur aD. Thom in art. 8. &amp; 9. Et ratio est, quia
+                vir<lb ed="#D" n="69" break="no"/>tus in ca tantum potentia collocatur in subiecto,
+                <lb ed="#D" n="70"/>cuius actus moderatur. De hac conclusione vide
+                <lb ed="#D" n="71"/>quae supra dicta sunt art. 4.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4461">
+                <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur
+                negan<lb ed="#D" n="73" break="no"/>do consequentiam. Et ratio discriminis est: quoniam
+                <lb ed="#D" n="74"/>humana misericordia per se respicit simul &amp;
+                opera<lb ed="#D" n="75" break="no"/>tiones &amp; passiones, scilicet, &amp; bonnum alienum &amp;
+                pro<lb ed="#D" n="76" break="no"/>prium. Bonum quidem alienum: quatenus
+                ordina<lb ed="#D" n="77" break="no"/>tur homo per illam ad subleuandam alienam
+                mise<lb ed="#D" n="78" break="no"/>riam: bonum autem proprium habentis, quatenus
+                <lb ed="#D" n="79"/>ordinatur circa passionem, quae est in appetitu
+                sen<lb ed="#D" n="80" break="no"/>sitiuo. Definitur enim misericordia quod sit
+                compas<lb ed="#D" n="81" break="no"/>sio alienae miseriae ad subleuandam illam. Et idcirco
+                <lb ed="#D" n="82"/>postulat virtus misericordiae humanae duos habitus
+                <lb ed="#D" n="83"/>partiales ad sui perfectionem. Alterum in
+                volunta<lb ed="#D" n="84" break="no"/>te respectu boni alieni, Alterum in appetitu
+                sensiti<lb ed="#D" n="85" break="no"/>uo respectu boni proprij. Dicimus autem
+                miseri<lb ed="#D" n="86" break="no"/>cordiam humanam: quoniam misepieordia
+                absolu<lb ed="#D" n="87" break="no"/>te &amp; secundum se reperitur proprie in Deoun quo
+                <lb ed="#D" n="88"/>tamen nulla est passio nisi metaphorice. Eodem
+                mo<lb ed="#D" n="89" break="no"/>do dicendum est de humana liberalitate quod
+                in<lb ed="#D" n="90" break="no"/>cludit duos habitus: Alterum in ordine ad bonum
+                <lb ed="#D" n="91"/>alienum in voluntate: Alterum ad temperandam
+                <lb ed="#D" n="92"/>passionem auaritiae in appetitu sensitiuo.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4510">
+                At vero
+                iu<lb ed="#D" n="93" break="no"/>stitia humana tam um per se respicit bonum alienum
+                <lb ed="#D" n="94"/>si autem aliquis propter auaritiam impeditur a
+                red<lb ed="#D" n="95" break="no"/>dendo debito vel a reddendo delectabiliter vt
+                requi<lb ed="#D" n="96" break="no"/>rit virtus: tunc pertinebit ad aliam virtutem
+                mode<lb ed="#D" n="97" break="no"/>rari talem passionem, scilicet, ad liberalitatem.
+                Quem<lb ed="#D" n="98" break="no"/>admodum si iudex impeditur a recta sententia
+                fe<lb ed="#D" n="99" break="no"/>renda propter passionem fornicationis, tunc
+                perti<lb ed="#D" n="100" break="no"/>det ad virtutem castitatis auferre illud
+                impedimen<lb ed="#D" n="101" break="no"/>tum, sunt enim virtutes aeonnexae &amp; ad inuicem
+                o<lb ed="#D" n="102" break="no"/>peras suas impendunt.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4535">
+                <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur electionem
+                volunta<lb ed="#D" n="104" break="no"/>tis elicitam a virtute, temperantiae &amp; fortitudinis non
+                <lb ed="#D" n="105"/>dici operationem eo modo, quo in praesenti vtimur
+                <lb ed="#D" n="106"/>nomine operationis: quopiam electio voluntatis
+                e<lb ed="#D" n="107" break="no"/>licita ab illis virtutibus tota refertur &amp; ordinatur
+                <lb ed="#D" n="108"/>ad bonum ipsius hominis habentis per
+                moderatio<lb ed="#D" n="109" break="no"/>nem passionum. Quamuis enim istae virtutes sint
+                tan<lb ed="#D" n="110" break="no"/>tum subiectiue in appetitu, tamen ipsa electjo
+                vo<lb ed="#D" n="111" break="no"/>luntatis prompta &amp; delectabilis circa talem
+                mate<lb ed="#D" n="112" break="no"/>riam esse non potest: nisi proficiscatur a virtutibus
+                <lb ed="#D" n="113"/>existentibus in appetitu sensitiuo. Et quamuis sint in
+                <lb ed="#D" n="114"/>potentia inferiori subiectiue, nihilominus possunt
+                <lb ed="#D" n="115"/>elicere actum electionis talem in voluntate. Quoniam
+                <lb ed="#D" n="116"/>ipsae virtutes a dictamine prudentiae, quae est in
+                intel<lb ed="#D" n="117" break="no"/>lectu, vel sunt acquisitae vel operantur, ponuntque
+                <lb ed="#D" n="118"/>in exercitio suas operationes. Quapropter in
+                virtu<lb ed="#D" n="119" break="no"/>te illius possunt elicere actum in voluntate quantum
+                <lb ed="#D" n="120"/>ad modum virtutis quemadmodum dicunt
+                Philo<lb ed="#D" n="121" break="no"/>sophi quod phantasmata illuminata ab agenti
+                in<lb ed="#D" n="122" break="no"/>tessectu producunt speciem intelligibilem in
+                intel<lb ed="#D" n="123" break="no"/>lectu possibili. In praesenti igitur dicimus quod
+                o<lb ed="#D" n="124" break="no"/>perationem solum accipimus vt significet illam
+                a<lb ed="#D" n="125" break="no"/>ctionem quae ordinatur perfecte ad bonum alterius.
+                <lb ed="#D" n="126"/>Quapropter ipsamet electio, quae est a iustitia non
+                <lb ed="#D" n="127"/>dicitur operatio neque materia circa quam
+                opera<lb ed="#D" n="128" break="no"/>tur iustitia. Etenim materia circa quam illa dicitur,
+                <lb ed="#D" n="129"/>in qua actio virtutis imprimit formam &amp; modum
+                <lb ed="#D" n="130"/>suum. Ipsa igitur electio iustitiae non potest esse
+                ma<lb ed="#D" n="131" break="no"/>teria circa quam operatur iustitia: sed debet esse
+                ope<lb ed="#D" n="132" break="no"/>ratio exterior, vel aliqua res exterior, sic enim
+                per<lb ed="#D" n="133" break="no"/>petuo D. Thom, in assignando materiam iustitiae
+                di<lb ed="#D" n="134" break="no"/>cit quod sunt operationes exteriores &amp; res ipse.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4608">
+                <lb ed="#D" n="135"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum respondetur. Iustitiam legalem
+                <lb ed="#D" n="136"/>'non versari per se circa passiones. Ad
+                confirmatio<pb ed="#D" n="28"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>nem negatur antecedens. Accipimus enim medium
+                <lb ed="#D" n="2"/>rei, non prout dicitur transcendentalis res, sed
+                pro<lb ed="#D" n="3" break="no"/>ut distinguitur a passionibus personae secundum
+                <lb ed="#D" n="4"/>quod in ordine ad ipsum moderandae sunt.
+                Caete<lb ed="#D" n="5" break="no"/>rum quod ibidem obijcitur de fortitudine &amp;
+                tem<lb ed="#D" n="6" break="no"/>perantiae virtute non obstat, quoniam fortitudo &amp;
+                <lb ed="#D" n="7"/>temperantia non versantur immediate nisi circa
+                <lb ed="#D" n="8"/>passiones quarum obiectum est delectabile gustus
+                <lb ed="#D" n="9"/>vel tactus vel respectu fortitudinis timor vel
+                auda<lb ed="#D" n="10" break="no"/>cia quatenus moderantur sicut oportet, quod
+                au<lb ed="#D" n="11" break="no"/>tem ipse miles dextere pugner, pertinet ad artem
+                <lb ed="#D" n="12"/>&amp; membrorum agilitatem &amp; fortitudinem
+                natura<lb ed="#D" n="13" break="no"/>lem. Et per hoc patet ad tecundam
+                confirmatio<lb ed="#D" n="14" break="no"/>nem Etenim iustitia imperat in illo casu quod talis
+                <lb ed="#D" n="15"/>operatio pugnae fiat secondum quod alteri debitum
+                <lb ed="#D" n="16"/>est; fortitudo vero aliter concurrit quam
+                moderan<lb ed="#D" n="17" break="no"/>do passiones timoris &amp; audaciae.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1kinz-Dd1e4658">
+          <head xml:id="dbzsth-d1kinz-Hd1e4660">Articulus 11</head>
+          <head xml:id="dbzsth-d1kinz-Hd1e4662" type="question-title">Utrum actus iustitiae sit reddere unicuique quod suum est</head>
+          <p xml:id="dbzsth-d1kinz-d1e4665">
+            <lb ed="#D" n="18"/>ARTICVLVS VNDECIMVS.
+            <lb ed="#D" n="19"/>Etrum actus iustitiae sit reddere vnicuique
+            <lb ed="#D" n="20"/>quod suum esn?
+          </p>
+          <div xml:id="dbzsth-d1kinz-Dd1e4674">
+            <head xml:id="dbzsth-d1kinz-Hd1e4676">Summa textus</head>
+            <p xml:id="dbzsth-d1kinz-d1e4678">
+              <lb ed="#D" n="21"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e4683">
+              <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Nota breuiter in hoc
+              arti<lb ed="#D" n="23" break="no"/>culo, quod actus iustitiae qui dicitur esse reddere»
+              <lb ed="#D" n="24"/>nicuique quod suum est: dupliciter potest contingere.
+              <lb ed="#D" n="25"/>Vno modo vt id quod redditur alteri, sit proprium illiu &amp;
+              <lb ed="#D" n="26"/>in eius dominio numeratum, verbi gratia quando ego reddo
+              <lb ed="#D" n="27"/>Petro equum, quem mihi actommodauerat. Altero modo
+              <lb ed="#D" n="28"/>contingit, ita vt id quod redditur ante redditionem ipsam
+              <lb ed="#D" n="29"/>non erat proprium eius cut redditur neque in eius dominio
+              <lb ed="#D" n="30"/>numeratum: sed tantum ille habebat ius vt ego redderem
+              <lb ed="#D" n="31"/>illi, &amp; mea operatione reddendi &amp; tribuendi efficerem
+              <lb ed="#D" n="32"/>propriam illius, verbi gratia, cum ego reddo mercenario
+              mer<lb ed="#D" n="33" break="no"/>cedem suam pro labore diei, vel restituo tot pecumas quot
+              <lb ed="#D" n="34"/>mutuo acceperam. Conclusio igitur articul. vtroque modo
+              veri<lb ed="#D" n="35" break="no"/>ficatur. Non enim opus est, vt id, quod alteri redditur pes
+              <lb ed="#D" n="36"/>actum iustitia; sit proprium eius cui redditur ante
+              red<lb ed="#D" n="37" break="no"/>ditionem: sed sufficit vt mea redditione, ad quam iua
+              <lb ed="#D" n="38"/>habet, fiat proprium illuus. Pro intelligentia huius articuli
+              <lb ed="#D" n="39"/>reuocentur in memoriam quae diximus artic. I. hurus
+              quae<lb ed="#D" n="40" break="no"/>stionis, &amp; 5. &amp; 6.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1kinz-Dd1e4730">
+          <head xml:id="dbzsth-d1kinz-Hd1e4732">Articulus 12</head>
+          <head xml:id="dbzsth-d1kinz-Hd1e4734" type="question-title">Utrum iustitia praeemineat inter omnes virtutes morales</head>
+          <p xml:id="dbzsth-d1kinz-d1e4737">
+            <lb ed="#D" n="41"/>ARTICVLVS DVODICIMVS.
+            <lb ed="#D" n="42"/>Vtrum iustitia praeemineat inter omnes virtutes morales?
+          </p>
+          <div xml:id="dbzsth-d1kinz-Dd1e4744">
+            <head xml:id="dbzsth-d1kinz-Hd1e4746">Summa textus</head>
+            <p xml:id="dbzsth-d1kinz-d1e4748">
+              <lb ed="#D" n="43"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e4753">
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Manifestum est quod iustitia legalis
+              <lb ed="#D" n="45"/>est praeclarior inter omnes virtutes morales. Ratio
+              <lb ed="#D" n="46"/>est, aquia bonum commune est eius proprium obiectum
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e4763">
+              <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclasio. Iustitia etia particularis est praeclartor
+              <lb ed="#D" n="48"/>inter alias virtutes morales Ratio est, quia est in nobiliori
+              <lb ed="#D" n="49"/>subiecto, &amp; habet nobilius obiectam.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1kinz-Dd1e4774">
+            <head xml:id="dbzsth-d1kinz-Hd1e4776">Commentarium</head>
+            <p xml:id="dbzsth-d1kinz-d1e4778">
+              <lb ed="#D" n="50"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d1kinz-d1e4783">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> In praecedentibus articulis tradidit nobis Diu.
+              <lb ed="#D" n="52"/>Thom. absolutam iustitia cognitionem: in hoc
+              <lb ed="#D" n="53"/>autem articulo comparatiuam. Conparatur autem
+              <lb ed="#D" n="54"/>iustitia vniuersis alijs virtutibus in 1. 2. quaestio. 69.
+              <lb ed="#D" n="55"/>articu. 3. Vbi diffinitur quod virtutes intellectuales
+              <lb ed="#D" n="56"/>prestant simpliciter loquendo omnibus moralibus:
+              <lb ed="#D" n="57"/>ac proinde prudentia, quae ratione subiecti, inter
+              <lb ed="#D" n="58"/>intellectuales numeratur, excellentior est quam aliae
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="59"/>virtutes morales: ac proinde in praesenti
+              solumcom<lb ed="#D" n="60" break="no"/>parat D. Thom. iustitiam cum virtutibus moralibus
+              <lb ed="#D" n="61"/>praeter prudentiam. Nos autem non ita
+              vniuersali<lb ed="#D" n="62" break="no"/>ter disputabimus de excellentia virtutis iustitiae
+              <lb ed="#D" n="63"/>comparando illam cum alijs virtutibus met alibus
+              <lb ed="#D" n="64"/>sed solum cum misericordia. Huius instituti duplex
+              <lb ed="#D" n="65"/>est ratio. Prima, quoniam non potest haberi
+              exa<lb ed="#D" n="66" break="no"/>cta notitia &amp; cognitio comparatiua duorum
+              extre<lb ed="#D" n="67" break="no"/>morum, nisi prius habeatur absoluta singulorum
+              <lb ed="#D" n="68"/>At vero hactenus non est habita absoluta cognitio
+              <lb ed="#D" n="69"/>nisi misericordiae, supra in quaest. 30. Secunda ratio
+              <lb ed="#D" n="70"/>est. Quoniam D. Thom. saepe de decem virtutibus
+              <lb ed="#D" n="71"/>quaerit eandem quaestionem. An sint excellentiores
+              <lb ed="#D" n="72"/>reliquis In hac 2. 2. supra in quaest. 30. de
+              misericor<lb ed="#D" n="73" break="no"/>dia. De iustitia vero in praesenti artic. De religione
+              <lb ed="#D" n="74"/>autem infra quaest. 81. De obedientia quaestio. 104.
+              <lb ed="#D" n="75"/>De liberalitate quaest 117. De fortitudine in quaest.
+              <lb ed="#D" n="76"/>123. De Patientia in quaestio. 156. De Temperantia
+              <lb ed="#D" n="77"/>quaest. 141. De Virginitate quaestio. 152. Et denique
+              <lb ed="#D" n="78"/>de Humilitate quaest. 161.
+            </p>
+            <div xml:id="dbzsth-d1kinz-Dd1e4849">
+              <head xml:id="dbzsth-d1kinz-Hd1e4851">Dubium 1</head>
+              <head xml:id="dbzsth-d1kinz-Hd1e4853" type="question-title">Utrum iustitia sit praestantior quam misericordia</head>
+              <p xml:id="dbzsth-d1kinz-d1e4856">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur breuiter, Vtrum iustitia sit prae
+                stan<lb ed="#D" n="80" break="no"/>tior, quam misericordia. Arguitur primo pro
+                <lb ed="#D" n="81"/>parte negatiua. Nam D. supra quaest. 30. artic. 4. ait,
+                <lb ed="#D" n="82"/>misericordiam esse praestantiorem omnibus
+                virtu<lb ed="#D" n="83" break="no"/>tibus, quae ordinantur ad proximum.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4870">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Actus misericordiae est multo potior
+                <lb ed="#D" n="85"/>&amp; potentior, quam actus iustitiae. Ergo ipsa virtus.
+                <lb ed="#D" n="86"/>Probatur antecedens. Actus misericordiae est
+                super<lb ed="#D" n="87" break="no"/>plere &amp; leuare miseriam proximi, actus autem
+                iu<lb ed="#D" n="88" break="no"/>stitiae est reddere proximo quod suum est: sed
+                leua<lb ed="#D" n="89" break="no"/>re &amp; supplere defectus aliorum est potentioris
+                agen<lb ed="#D" n="90" break="no"/>tis, ergo actus misericordiae est praestantior actu
+                iu<lb ed="#D" n="91" break="no"/>stitiae, quaeipotest esse inter aequales.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4891">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Leuare omnem miseriam spiritualem
+                <lb ed="#D" n="93"/>non solum a personis priuatis, sed etiam a
+                commu<lb ed="#D" n="94" break="no"/>nitate pertinet ad actum misericordiae, sed iste actus
+                <lb ed="#D" n="95"/>est diuinissimus &amp; praestantissimus, quo nullus maior
+                <lb ed="#D" n="96"/>excogitari potest. Ergo misericordia inter omnes
+                <lb ed="#D" n="97"/>virtutes praestantissima est a toto genere.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4909">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dubium respondetur primo, ex
+                doctri<lb ed="#D" n="99" break="no"/>na Caietani super istum articulum, quod cum
+                mi<lb ed="#D" n="100" break="no"/>sericordia, vt habitum est includat, duos habitus.
+                <lb ed="#D" n="101"/>Alterum qui residet in appetitu sensitiuo, &amp;
+                versa<lb ed="#D" n="102" break="no"/>tur circa passiones. Alterum qui existit in voluntate
+                <lb ed="#D" n="103"/>&amp; versatur circa operationes exteriores supplentes
+                <lb ed="#D" n="104"/>miseriam alienam: prior quidem habitus est
+                imper<lb ed="#D" n="105" break="no"/>fectior quam habitus iustitiae. Et hoc probat Diu.
+                <lb ed="#D" n="106"/>Thom. in hoc articul. 12. Posterior vero habitus est
+                <lb ed="#D" n="107"/>multo praestabilior virtute iustitiae. Et hoc probant
+                <lb ed="#D" n="108"/>argumenta facta in hoc dubio. Neque Diu. Thom.
+                <lb ed="#D" n="109"/>sibi contrarius est, quoniam in presenti articulo,
+                di<lb ed="#D" n="110" break="no"/>cit iustitiam praestare omnibus virtutibus
+                morali<lb ed="#D" n="111" break="no"/>bus: loquitur enim de virtutibus moralibus, quae
+                <lb ed="#D" n="112"/>communiter inter morales numerantur.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4945">
+                At vero
+                <lb ed="#D" n="113"/>misericordia in posteriori illa consideratione
+                ma<lb ed="#D" n="114" break="no"/>gis videtur pertinere ad virtutem Theologicam
+                cha<lb ed="#D" n="115" break="no"/>ritatis, quam ad virtutem moralem. Nam idcirco
+                <lb ed="#D" n="116"/>Diu. Thom. disseruit de misericordia in tractatu de
+                <lb ed="#D" n="117"/>charitate, ergo ibi non considerauit illam vt
+                virtu<lb ed="#D" n="118" break="no"/>tem moralem, sic enim reseruasset illum tractatum
+                <lb ed="#D" n="119"/>ad considerationem de partibus potentialibus iustitiae.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4963">
+                <lb ed="#D" n="120"/>Respondetur secundo, &amp; fortassis melius ex
+                doctri<lb ed="#D" n="121" break="no"/>na O. Thom. art 11. ad primum quod misericordia
+                <lb ed="#D" n="122"/>humana est virtus adiuncta iustitiae. Vnde
+                compara<lb ed="#D" n="123" break="no"/>tio haec non fit nisi cum alijs virtutibus, quae non
+                <lb ed="#D" n="124"/>sunt ipsi iustitiae adiunctae. Nec mirum est, quod virtus
+                <lb ed="#D" n="125"/>adiuncta cardinali virtuti sit potior virtus
+                simplici<lb ed="#D" n="126" break="no"/>ter, quam ipsa cardinalis, vt patet de religione, quae
+                <lb ed="#D" n="127"/>potissima est post virtutes Theologicas, vt docet
+                <lb ed="#D" n="128"/>Diu Thom. infr. quaest 81. Versatur enim circa
+                cul<pb ed="#D" n="29"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>tum Dei Ad hunc ergo modum dicimus, quod
+                mi<lb ed="#D" n="2" break="no"/>sericordia humana quamuis sit adiuncta virtut
+                <lb ed="#D" n="3"/>cardinali est potior virtus, quam illa, vt probant
+                ar<lb ed="#D" n="4" break="no"/>gumenta facta.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e4996">
+                Respondetur tertio, quod quamuis
+                <lb ed="#D" n="5"/>misericordia secundum se in tota sua generalitate
+                <lb ed="#D" n="6"/>&amp; plenitudine possit supplere omnem miseriam
+                a<lb ed="#D" n="7" break="no"/>lienam etiam totius mundi. Tamen humana
+                mise<lb ed="#D" n="8" break="no"/>ricordia, quam in praesenti comparamus cum
+                hu<lb ed="#D" n="9" break="no"/>mana iustitia non est efficax tanti boni quod
+                consi<lb ed="#D" n="10" break="no"/>deratur tanquam obiectum plenarium
+                misericor<lb ed="#D" n="11" break="no"/>diae in communi, vt etiam incladit diuinam
+                mise<lb ed="#D" n="12" break="no"/>ricordiame quin immo multum deficit humana
+                mi<lb ed="#D" n="13" break="no"/>sericordia ab efficacia exequendi actum perfectum
+                <lb ed="#D" n="14"/>circa suum obiectum.
+              </p>
+              <p xml:id="dbzsth-d1kinz-d1e5020">
+                At vero iustitia etiam
+                hu<lb ed="#D" n="15" break="no"/>mana perfecte operatur circa suum obiectum:
+                fa<lb ed="#D" n="16" break="no"/>cit enim perfecte aequalitatem circa illud, &amp;
+                prop<lb ed="#D" n="17" break="no"/>terea simpliciter loquendo humana iustitia
+                per<lb ed="#D" n="18" break="no"/>fectior est quam humana misericordia. quae
+                do<lb ed="#D" n="19" break="no"/>ctrina multum consonat cum doctrina Diu.
+                Tho<lb ed="#D" n="20" break="no"/>mae articul. 11. ad primum &amp; secundum
+                argu<lb ed="#D" n="21" break="no"/>mentum.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

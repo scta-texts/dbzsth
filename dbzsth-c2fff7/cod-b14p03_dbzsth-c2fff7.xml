@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 42</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 42</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="549"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c2fff7"><!-- p2p2q42 -->
+        <head xml:id="dbzsth-c2fff7-Hd1e101">Quaestio 42</head>
+        <head xml:id="dbzsth-c2fff7-Hd1e103" type="question-title">De seditione, quae paci opponitur</head>
+        <p xml:id="dbzsth-c2fff7-d1e106">
+          <lb ed="#D" n="81"/>QUAESTIO XLII.
+          <lb ed="#D" n="82"/>De Seditione, quae paci opponitur.
+        </p>
+        <p xml:id="dbzsth-c2fff7-d1e113">
+          <lb ed="#D" n="83"/>Einde considerandum est de seditione, quae
+          <lb ed="#D" n="84"/>O opponitur paci.
+        </p>
+        <div xml:id="dbzsth-c2fff7-Dd1e120">
+          <head xml:id="dbzsth-c2fff7-Hd1e122">Articulus 1</head>
+          <head xml:id="dbzsth-c2fff7-Hd1e124" type="question-title">Utrum seditio sit speciale peccatum ab aliis distinctum</head>
+          <p xml:id="dbzsth-c2fff7-d1e127">
+            <lb ed="#D" n="85"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="86"/>Vtrum seditio sit speciale peccatum ab
+            <lb ed="#D" n="87"/>alijs: distinctum?
+          </p>
+          <div xml:id="dbzsth-c2fff7-Dd1e136">
+            <head xml:id="dbzsth-c2fff7-Hd1e138">Summa textus</head>
+            <p xml:id="dbzsth-c2fff7-d1e140">
+              <lb ed="#D" n="88"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2fff7-d1e145">
+              <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua, &amp; ratio manifesta.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c2fff7-Dd1e154">
+          <head xml:id="dbzsth-c2fff7-Hd1e156">Articulus 2</head>
+          <head xml:id="dbzsth-c2fff7-Hd1e158" type="question-title">Utrum seditio sit semper peccatum mortale</head>
+          <p xml:id="dbzsth-c2fff7-d1e161">
+            <lb ed="#D" n="90"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="91"/>Vtrum seditio sit semper peccatum mortale?
+          </p>
+          <div xml:id="dbzsth-c2fff7-Dd1e168">
+            <head xml:id="dbzsth-c2fff7-Hd1e170">Summa textus</head>
+            <p xml:id="dbzsth-c2fff7-d1e172">
+              <lb ed="#D" n="92"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2fff7-d1e177">
+              <lb ed="#D" n="93"/>onclusie est affirmatiua, &amp; solutio ad tertium
+              argu<lb ed="#D" n="94" break="no"/>mentum est valde notanda.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

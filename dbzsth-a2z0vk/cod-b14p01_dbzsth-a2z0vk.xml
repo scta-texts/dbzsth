@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 38</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 38</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="384"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2z0vk"><!-- p1q38 -->
+        <head xml:id="dbzsth-a2z0vk-Hd1e101">Quaestio 38</head>
+        <head xml:id="dbzsth-a2z0vk-Hd1e103" type="question-title">De nomine Spiritus Sancti, quod est donum</head>
+        <p xml:id="dbzsth-a2z0vk-d1e106">
+          <lb ed="#D" n="102"/>QVAESTIO XXXVIII.
+          <lb ed="#D" n="103"/>De nomine Spiritus sancti,
+          <lb ed="#D" n="104"/>quod est donum
+        </p>
+        <div xml:id="dbzsth-a2z0vk-Dd1e115">
+          <head xml:id="dbzsth-a2z0vk-Hd1e117">Articulus 1</head>
+          <head xml:id="dbzsth-a2z0vk-Hd1e119" type="question-title">Utrum donum sit nomen proprium personale</head>
+          <p xml:id="dbzsth-a2z0vk-d1e122">
+            <lb ed="#D" n="105"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="106"/>Vtrum donum sit nomen proprium
+            <lb ed="#D" n="107"/>personale:
+          </p>
+          <div xml:id="dbzsth-a2z0vk-Dd1e131">
+            <head xml:id="dbzsth-a2z0vk-Hd1e133">Summa textus</head>
+            <p xml:id="dbzsth-a2z0vk-d1e135">
+              <lb ed="#D" n="108"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2z0vk-d1e140">
+              <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2z0vk-Dd1e148">
+          <head xml:id="dbzsth-a2z0vk-Hd1e150">Articulus 2</head>
+          <head xml:id="dbzsth-a2z0vk-Hd1e152" type="question-title">Utrum donum sit nomen proprium Spiritus Sancti</head>
+          <p xml:id="dbzsth-a2z0vk-d1e155">
+            <lb ed="#D" n="110"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="111"/>Vtrum donum sit nomen proprium
+            spi<lb ed="#D" n="112" break="no"/>ritus sancti
+          </p>
+          <div xml:id="dbzsth-a2z0vk-Dd1e164">
+            <head xml:id="dbzsth-a2z0vk-Hd1e166">Summa textus</head>
+            <p xml:id="dbzsth-a2z0vk-d1e168">
+              <lb ed="#D" n="113"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2z0vk-d1e173">
+              <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2z0vk-Dd1e180">
+            <head xml:id="dbzsth-a2z0vk-Hd1e182">Commentarium</head>
+            <p xml:id="dbzsth-a2z0vk-d1e184">
+              <lb ed="#D" n="115"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2z0vk-d1e189">
+              <lb ed="#D" n="116"/>De doctrina horum articulorum disputat
+              ma<lb ed="#D" n="117" break="no"/>gister in i. d. 18. &amp; doctores ibidem D. Aug.
+              <lb ed="#D" n="118"/>lib. 5. de Tri. a c. II. vsque ad 17. &amp; lib. 15. C. 19.
+            </p>
+            <p xml:id="dbzsth-a2z0vk-d1e198">
+              <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Et pro intelligentiam aduertenda est primo
+              dif<lb ed="#D" n="120" break="no"/>ferentia inter donum, &amp; datum. Nam donum non
+              <lb ed="#D" n="121"/>necessario dicit actum, sed dicit aptitudinem vt
+              <lb ed="#D" n="122"/>donetur, aptitudinem, inquam, propinquam non
+              <lb ed="#D" n="123"/>remotam. Si enim quis habeat rem depositam, &amp;
+              <lb ed="#D" n="124"/>pretiosam, quam nulli statuat donare, illa res non
+              <lb ed="#D" n="125"/>dicitur donum. Ex quo colligitur Spiritu sanctum
+              <pb ed="#D" n="385"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>ab aeterno esse donum in ordine ad creaturas, vt
+              ex<lb ed="#D" n="2" break="no"/>presse docet D. August, vhi supra cap. 14. &amp; 16. &amp;
+              <lb ed="#D" n="3"/>17. Secundo colligitur ex hoc, non bene dixisse
+              Ga<lb ed="#D" n="4" break="no"/>brielem, &amp; Ocham, quod Spiritus sanctus ab
+              aeter<lb ed="#D" n="5" break="no"/>no est donatus. Nam quod non sit donatus
+              creatu<lb ed="#D" n="6" break="no"/>ris, patet. Quod vero non donetur Patri &amp; Filio,
+              <lb ed="#D" n="7"/>probatur. Quia filius nihil donat Patri.
+              Quodve<lb ed="#D" n="8" break="no"/>ro Pater non donauerit Spiritum sanctum Filio, ex
+              <lb ed="#D" n="9"/>definitione donationis patet, quae debet esse
+              gra<lb ed="#D" n="10" break="no"/>tuita &amp; liberalis, at omnia, quae confert Pater Filio,
+              <lb ed="#D" n="11"/>necessario nonlibere confert. Ergo. Quae ratio
+              ad<lb ed="#D" n="12" break="no"/>ducitur a magistro, &amp; bene, ad probandum, quod
+              <lb ed="#D" n="13"/>donum non potest esse, nisi in ordine ad creaturas,
+              <lb ed="#D" n="14"/>&amp; non in ordine ad diuinas personas.
+            </p>
+            <p xml:id="dbzsth-a2z0vk-d1e251">
+              <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Secundo aduertendum est, quod donum
+              acci<lb ed="#D" n="16" break="no"/>pitur tripliciter. Vno modo, pro omni re, quae
+              gra<lb ed="#D" n="17" break="no"/>tiose donatur, &amp; confertur. Et isto pacton omnes
+              <lb ed="#D" n="18"/>tres personae diuinae &amp; essentia sunt donum, vt
+              te<lb ed="#D" n="19" break="no"/>statur D. Hilarius lib. 8. de Trin. &amp; sic donum est
+              <lb ed="#D" n="20"/>nomen essentiale, vt expresse concedit D. Tho. art.
+              <lb ed="#D" n="21"/>h ad secundum. Secundo modo accipitur donum
+              <lb ed="#D" n="22"/>prore, quae gratiose confertur, sed est distincta a
+              <lb ed="#D" n="23"/>donante realiter. Et sic est nomen personale
+              conue<lb ed="#D" n="24" break="no"/>niens tantum Filio, &amp; Spiritui sancto. Et de filio
+              <lb ed="#D" n="25"/>quidem Isai. 9. dicitur. Filius datus est nobis. De
+              spi<lb ed="#D" n="26" break="no"/>ritu sancto, Ioan. 14. Ego rogabo Patrem, &amp; alium
+              <lb ed="#D" n="27"/>paracletum dabit vobis. Et post pauca. Spiritus
+              au<lb ed="#D" n="28" break="no"/>tem sanctus, quem mittet Pater in nomine meo.
+              <lb ed="#D" n="29"/>Tertio modo accipitur donum pro eo, quod
+              gra<lb ed="#D" n="30" break="no"/>tiose confertur, &amp; est prima ratio donandi &amp;
+              pri<lb ed="#D" n="31" break="no"/>mum donum. Tale donum est Spiritus sanctus, qui
+              <lb ed="#D" n="32"/>procedit a Patre &amp; Filio per modum amoris, qui
+              a<lb ed="#D" n="33" break="no"/>mor est pprima ratio donandi, &amp; primum donum.
+              <lb ed="#D" n="34"/>Etenim id, quod primo donamus, amor est, &amp;
+              dein<lb ed="#D" n="35" break="no"/>de ratione amoris conferuntur alia dona.
+              Quapro<lb ed="#D" n="36" break="no"/>pter Spiritus sanctus, qui procedit per modum
+              amo<lb ed="#D" n="37" break="no"/>ris, specialiori ratione dicitur donum, magis quam
+              <lb ed="#D" n="38"/>Filius, vt disputat D. August. vbi supra.
+              quemadmo<lb ed="#D" n="39" break="no"/>dum enim quamuis Spiritus sit similis Patri, &amp;
+              Fi<lb ed="#D" n="40" break="no"/>lius similiter, tame quia Filius procedit per modum
+              <lb ed="#D" n="41"/>similitudinis, ex vi suae processionis, &amp; non Spiritus
+              <lb ed="#D" n="42"/>sanctus, ideo filius dicitur imago, &amp; non Spiritus
+              <lb ed="#D" n="43"/>sanctus. Non dissimiliter quamuis Filius sit donum,
+              <lb ed="#D" n="44"/>tamen quia Spiritus sanctus procedit per modum
+              <lb ed="#D" n="45"/>amoris qui est prima ratio donandi &amp; primum
+              do<lb ed="#D" n="46" break="no"/>num, ideo potiori ratione dicitur donum Spiritus
+              <lb ed="#D" n="47"/>sanctus, &amp; non filius, &amp; isto tertio modo est
+              no<lb ed="#D" n="48" break="no"/>men personale, &amp; proprium Spiritus sancti.
+            </p>
+            <p xml:id="dbzsth-a2z0vk-d1e329">
+              <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Quod si quis obijciat. Donum non importat
+              <lb ed="#D" n="50"/>aliquam proprietatem personalem Spiritus sancti,
+              <lb ed="#D" n="51"/>ergo non est nomen personale. Respondetur, quod
+              <lb ed="#D" n="52"/>donum dicit triplicem relationem. Prima est ad
+              <lb ed="#D" n="53"/>creaturas, &amp; ratione huius non constituitur
+              perso<lb ed="#D" n="54" break="no"/>na Spiritus sancti. Secunda est, quod sit prima
+              ra<lb ed="#D" n="55" break="no"/>tio amandi, &amp; neque isto modo constituitur per
+              <lb ed="#D" n="56"/>sona spiritus sancti, quia amor, qui est prima ratio
+              <lb ed="#D" n="57"/>amandi in diuinis est amor essentialis, quo nulla
+              <lb ed="#D" n="58"/>persona constituitur. Tertia relatio est originis a
+              <lb ed="#D" n="59"/>donante, &amp; sic constituitur spiritus sanctus
+              tan<lb ed="#D" n="60" break="no"/>quam persona procedens a Patre &amp; Filio per
+              mo<lb ed="#D" n="61" break="no"/>dum amoris.
+            </p>
+            <p xml:id="dbzsth-a2z0vk-d1e361">
+              <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Tertio nota, illa verba quae dicit D. Tho. artic.
+              <lb ed="#D" n="63"/>2 scilicet quod Spiritus sanctus procedit vt amor,
+              <lb ed="#D" n="64"/>male vexare Capreolum &amp; Caietan. vtrum
+              accipia<lb ed="#D" n="65" break="no"/>tur ibi amor essentialiter, an notionaliter. Sed
+              res<lb ed="#D" n="66" break="no"/>ponsio facilis est, dicendo, quod amor accipitur ibi
+              <lb ed="#D" n="67"/>in communi, &amp; in vniuersali, cuius est duplex
+              pro<lb ed="#D" n="68" break="no"/>prietas, vna, quae procedit a voluntate, altera,
+              <lb ed="#D" n="69"/>quod est primum donum. Et quia haec omnia
+              ap<lb ed="#D" n="70" break="no"/>propriantur Spiritui sancto, iure optimo dicitur,
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>quod persona Spiritus sancti procedit vt amor, &amp;
+              <lb ed="#D" n="72"/>quod donum est nomen personale, &amp; proprium
+              <lb ed="#D" n="73"/>Spritus sancti. Qui plura desiderat scire de
+              nomi<lb ed="#D" n="74" break="no"/>nibus Spiritus sancti legat Gregorium Nazian. li. 5.
+              <lb ed="#D" n="75"/>suae Theologiae circa finem.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

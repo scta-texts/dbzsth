@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 111</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 111</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="538"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2zlso"><!-- p1q111 -->
+        <head xml:id="dbzsth-b2zlso-Hd1e101">Quaestio 111</head>
+        <head xml:id="dbzsth-b2zlso-Hd1e103" type="question-title">De actione angelorum in homines</head>
+        <p xml:id="dbzsth-b2zlso-d1e106">
+          <lb ed="#D" n="85"/>QVAESTIO CXI.
+          <lb ed="#D" n="86"/>De actione angelorum in
+          <lb ed="#D" n="87"/>homines.
+        </p>
+        <p xml:id="dbzsth-b2zlso-d1e115">
+          <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est de actione
+          angclo<lb ed="#D" n="89" break="no"/>rum in homines. Et primo quaeritur, vtrum
+          <lb ed="#D" n="90"/>possint eos immutare sua virtute naturali. Secundo,
+          <lb ed="#D" n="91"/>quomodo mittantur a Deo ad ministerium
+          homi<lb ed="#D" n="92" break="no"/>num. Tertio quomodo custodiunt homines.
+        </p>
+        <div xml:id="dbzsth-b2zlso-Dd1e129">
+          <head xml:id="dbzsth-b2zlso-Hd1e131">Summa textus</head>
+          <p xml:id="dbzsth-b2zlso-d1e133">
+            <lb ed="#D" n="93"/>COMMENTARIVM.
+          </p>
+          <p xml:id="dbzsth-b2zlso-d1e138">
+            <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est affirmatiua. Secunda
+            con<lb ed="#D" n="95" break="no"/>clusio. Angelus illuminat hominem
+            confor<lb ed="#D" n="96" break="no"/>tando lumen eius intellectuale. &amp; causando &amp;
+            dis<lb ed="#D" n="97" break="no"/>ponendo phantasmata proportionata intellectui
+            <lb ed="#D" n="98"/>hominis, ex quibus colligat veritates de quibus
+            il<lb ed="#D" n="99" break="no"/>luminatur. In hoc articulo notanda est solutio ad
+            <lb ed="#D" n="100"/>vltimum, circa quam aduerte quod in angelis is,
+            <lb ed="#D" n="101"/>qui illuminatur non solum cognoscit
+            illuminatio<lb ed="#D" n="102" break="no"/>nem sibi factam ex parte obiecti de quo
+            illumina<lb ed="#D" n="103" break="no"/>tur: sed etiam ex parte principij illuminantis.
+            Ita<lb ed="#D" n="104" break="no"/>que cognoscit angelum illuminantem, &amp; huius
+            ra<lb ed="#D" n="105" break="no"/>tio est, quia vt supra diximus, omnis illuminatio
+            <lb ed="#D" n="106"/>est locutio: at angelus cui fit locutio ex necessitate
+            <lb ed="#D" n="107"/>cognoscit angelum sibi loquentem, eo quod
+            locu<lb ed="#D" n="108" break="no"/>tionem sibi factam percipit per candem speciem,
+            <lb ed="#D" n="109"/>per quam cognoscit angelum sibi loquentem, at in
+            <lb ed="#D" n="110"/>hominibus non ita contingit, quoniam homo non
+            <lb ed="#D" n="111"/>percipit locutionem factam sibi ab angelo per
+            spe<lb ed="#D" n="112" break="no"/>ciem repraesentantem substantiam angeli
+            loquen<lb ed="#D" n="113" break="no"/>tis: sed per speciem omnino distinctam, &amp; ita optime
+            <lb ed="#D" n="114"/>stat hominem percipere locutionem sibi factam ab
+            <lb ed="#D" n="115"/>angelo, &amp; similiter reuelationem, &amp; tamen non
+            co<lb ed="#D" n="116" break="no"/>gnoscat quis sibi loquatur, &amp; a quo illuminetur.
+            <lb ed="#D" n="117"/>Haec de primo articulo.
+          </p>
+        </div>
+        <div xml:id="dbzsth-b2zlso-Dd1e196">
+          <head xml:id="dbzsth-b2zlso-Hd1e198">Commentarium</head>
+          <p xml:id="dbzsth-b2zlso-d1e200">
+            <lb ed="#D" n="118"/>COMMENTARIVM.
+          </p>
+          <p xml:id="dbzsth-b2zlso-d1e205">
+            <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="initial"/> Circa praecedentes articulos notandum estr
+            <lb ed="#D" n="120"/>quod D. Tho. fatetur angelum posse
+            immu<lb ed="#D" n="121" break="no"/>tare immutatione interiori omnes potentias
+            sensi<lb ed="#D" n="122" break="no"/>biles &amp; corporeas, quod tamen negat de voluntate,
+            <lb ed="#D" n="123"/>&amp; cadem ratione negandum est de intellectu, ec
+            <pb ed="#D" n="539"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>quod vtraque potentia est spiritualis. Ratio autem
+            <lb ed="#D" n="2"/>differentiae inter potentiam corpoream &amp;
+            spiritua<lb ed="#D" n="3" break="no"/>lem quoad praesens, in eo consistit, quod angelus
+            <lb ed="#D" n="4"/>non potest illabi intra potentiam spiritualem:
+            po<lb ed="#D" n="5" break="no"/>test autem intra corporalem. Pro quo notandum
+            <lb ed="#D" n="6"/>est cum D. Tho. de potentia q. o. artic.. 7. ad 14.
+            <lb ed="#D" n="7"/>&amp; in 2. dist. 8 quaest, vnica. art. 5. ad 3. quod
+            ange<lb ed="#D" n="8" break="no"/>lum illabi intra aliquam rem, non est aliud, quam
+            <lb ed="#D" n="9"/>esse secundum substantiam suam intra terminos
+            il<lb ed="#D" n="10" break="no"/>lius rei. Terminus autem rei est duplex, alter est
+            <lb ed="#D" n="11"/>terminus essentiae, scilicet existentia qua terminatur
+            <lb ed="#D" n="12"/>essentia rei: Alter est terminus corporis nempe
+            <lb ed="#D" n="13"/>quantitas. Vt ergo angelus illabatur corpori, satis
+            <lb ed="#D" n="14"/>fuerit, quod constituat suam substantiam intra
+            quan<lb ed="#D" n="15" break="no"/>titatem quae est terminus corporis: vt vero
+            illabere<lb ed="#D" n="16" break="no"/>tur essentiae, necessarium esset quod constitueret
+            <lb ed="#D" n="17"/>propriam substantiam intra terminum essentiae, qui
+            <lb ed="#D" n="18"/>est existentia, operando in ipsa essentia, dando illi
+            <lb ed="#D" n="19"/>esse actuale, conseruando, fouendo, &amp; c. Hoc autem
+            <lb ed="#D" n="20"/>non potest angelo, sed soli Deo qui est autor totius
+            <lb ed="#D" n="21"/>esse, conuenire, vt docuit D. August lib. de
+            Eccle<lb ed="#D" n="22" break="no"/>siasticis dogmatibus c. 28, &amp; D. Tho. locis citatis, &amp;
+            <lb ed="#D" n="23"/>3. parte q. 8. art. 8. ad primum, &amp; q, 64. art. 1. in 2.
+            <lb ed="#D" n="24"/>contra gentes cap. 96. &amp; in a. c. 17, vbi vide Ferr.
+            <lb ed="#D" n="25"/>At nihil vetat quod angelus sit intra terminos
+            cor<lb ed="#D" n="26" break="no"/>poris operando, mouendo &amp; c. &amp; ita docet bene D.
+            <lb ed="#D" n="27"/>Tho. angelum mouere &amp; immutare immutatione
+            <lb ed="#D" n="28"/>interiori potentias sensitiuas hominis quae sunt
+            cor<lb ed="#D" n="29" break="no"/>porales, non autem potentias quae sunt spirituales
+            <lb ed="#D" n="30"/>quae non habent alium terminum nisi existentiam.
+          </p>
+          <p xml:id="dbzsth-b2zlso-d1e289">
+            <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra hanc doctrinam arguitur primo
+            <lb ed="#D" n="32"/>Nam supra q. as. art. 5. diximus quod agens
+            na<lb ed="#D" n="33" break="no"/>turale producit in effectu non solum essentiam, sed
+            <lb ed="#D" n="34"/>existentiam: at Deus idcirco illabitur essentiae
+            cuius<lb ed="#D" n="35" break="no"/>que rei, quia causat esse eius, ergo &amp; agens
+            natu<lb ed="#D" n="36" break="no"/>rale potest illabi essentiae cuius esse producit.
+          </p>
+          <p xml:id="dbzsth-b2zlso-d1e306">
+            Con<lb ed="#D" n="37" break="no"/>firmatur primo: nam quaestio. 104. artic. 2. diximus
+            <lb ed="#D" n="38"/>cum D. Tho, agens naturale conseruare res
+            corru<lb ed="#D" n="39" break="no"/>ptibiles in esse. Confirmatur secundo. Agens
+            na<lb ed="#D" n="40" break="no"/>turale per se causat essentiam sui effectus, ergo
+            <lb ed="#D" n="41"/>habet plenariam virtutem supra ipsam &amp; ex
+            con<lb ed="#D" n="42" break="no"/>sequenti potest intra ipsam illabi. Secundo ex co
+            <lb ed="#D" n="43"/>quod angelus in intellectu aut voluntate hominis
+            <lb ed="#D" n="44"/>producat aliquam habitualem qualitatem non
+            se<lb ed="#D" n="45" break="no"/>quitur quod illabatur istis potentijs, ergo propter
+            <lb ed="#D" n="46"/>euitandum illapsum non est necesse negare quod
+            <lb ed="#D" n="47"/>angelus possit immutare voluntatem hominis
+            pro<lb ed="#D" n="48" break="no"/>ducens in illa aliquam qualitatem. Probatur
+            ante<lb ed="#D" n="49" break="no"/>cedens. Benc stat quod agens producat qualitatem
+            <lb ed="#D" n="50"/>intra subiectum, &amp; quod ipsum agens maneat
+            ex<lb ed="#D" n="51" break="no"/>tra, vt patet in calefactione: calor enim productus
+            <lb ed="#D" n="52"/>in aqua penetrat interiora aquae &amp; tamen ignis
+            ca<lb ed="#D" n="53" break="no"/>lefaciens manet extra. Tertio. Quia qualitates
+            ha<lb ed="#D" n="54" break="no"/>bituales productae doctrinae in intellectu aut
+            vo<lb ed="#D" n="55" break="no"/>luntate non illabuntur in essentia harum
+            potentia<lb ed="#D" n="56" break="no"/>rum: ergo neque agens producens has qualitates
+            <lb ed="#D" n="57"/>necessario illabitur. Consequentia patet, Forma
+            in<lb ed="#D" n="58" break="no"/>troducta in subiecto intimior est illi, quam causa
+            ef<lb ed="#D" n="59" break="no"/>ficiens ipsam formam. Probatur antecedens. Quia
+            <lb ed="#D" n="60"/>eiusmodi qualitates non immutant essentiam
+            poten<lb ed="#D" n="61" break="no"/>tiarum, sed sunt quasi indumentum superadueniens
+            <lb ed="#D" n="62"/>ipsis potentijs.
+          </p>
+          <p xml:id="dbzsth-b2zlso-d1e366">
+            Confirmatur. Esto admittamus quod
+            <lb ed="#D" n="63"/>agens producens aliquam formam in intellectu aut
+            <lb ed="#D" n="64"/>voluntate illabatur ijs potentijs, inde vero non
+            se<lb ed="#D" n="65" break="no"/>quitur quod illabatur essentiae animae rationalis:
+            <lb ed="#D" n="66"/>sed hoc totum est inconueniens in hac parte quod
+            <lb ed="#D" n="67"/>detur illapsus intra essentiam rei, ergo. Probatur
+            <lb ed="#D" n="68"/>antecedens. Potentiae sunt extra essentiam &amp; extra
+            <lb ed="#D" n="69"/>terminum ipsius: praesupponunt enim prioritate
+            na<lb ed="#D" n="70" break="no"/>turae essentiam actu existentem, ergo. His non
+            ob<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>stantibus sententia a nobis explicata est omnino
+            te<lb ed="#D" n="72" break="no"/>nenda cum D. Augustino &amp; D. Tho. locis citatis
+            <lb ed="#D" n="73"/>&amp; cum communi Doctorum doctrina in 2 dist. 8.
+            <lb ed="#D" n="74"/>vbi sequuntur Magistrum in hac sententia &amp; Dur.
+            <lb ed="#D" n="75"/>ibid. dist. 3. licet obscure loquatur in solutione ad
+            <lb ed="#D" n="76"/>vltimum, non tamen recedit a communi sententia,
+            <lb ed="#D" n="77"/>&amp; puto esse temerarium recedere ab illa. Quoniam
+            <lb ed="#D" n="78"/>omnes Theologi quasi pro constanti praesupponunt,
+            <lb ed="#D" n="79"/>quod eius duntaxat proprium est illabi essentijs
+            re<lb ed="#D" n="80" break="no"/>rum, cuius proprium est creare &amp; conseruare res
+            <lb ed="#D" n="81"/>in esse, qui est solus Deus. Et quidem si sermo fiat
+            <lb ed="#D" n="82"/>de illapsu in intellectu &amp; voluntate, puto esse
+            erro<lb ed="#D" n="83" break="no"/>rem, vel saltem proximum errori, admittere
+            illa<lb ed="#D" n="84" break="no"/>psum alicuius creaturae: quoniam sequeretur quod
+            <lb ed="#D" n="85"/>aliqua creatura posset efficaciter mouere
+            intelle<lb ed="#D" n="86" break="no"/>ctum &amp; voluntatem ab interiori &amp; ex consequenti
+            <lb ed="#D" n="87"/>tollere libertatem voluntatis in suis operationibus:
+            <lb ed="#D" n="88"/>hic vero est manifestus error Item sequeretur quod
+            <lb ed="#D" n="89"/>illa creatura naturaliter cognosceret cogitationes
+            <lb ed="#D" n="90"/>&amp; affectiones liberas: quod est proprium Dei
+            so<lb ed="#D" n="91" break="no"/>lius. Aduerte tamen non esse contra sanam doctri.
+            <lb ed="#D" n="92"/>nam dicere cum Ferrar. 2. contra gent. c. 96. Vnum
+            <lb ed="#D" n="93"/>angelum posse in esse intelligibili illabi menti
+            alte<lb ed="#D" n="94" break="no"/>rius, ita quod essentia vnius vniatur alteri per
+            mo<lb ed="#D" n="95" break="no"/>dum speciei intelligibilis: quoniam hic est illapsus
+            <lb ed="#D" n="96"/>secundum quid &amp; ex illo non sequuntur
+            inconue<lb ed="#D" n="97" break="no"/>nientia, quae intulimus ex illapsu secundum esse
+            <lb ed="#D" n="98"/>entitatiuum.
+          </p>
+          <p xml:id="dbzsth-b2zlso-d1e448">
+            <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta. Ad primum respondetur
+            pri<lb ed="#D" n="100" break="no"/>mo, quod non procedit argumentum de
+            re<lb ed="#D" n="101" break="no"/>bus spiritualibus, quorum essentia &amp; esse a Deo
+            so<lb ed="#D" n="102" break="no"/>lo producuntur: sed videtur procedere de rebus
+            <lb ed="#D" n="103"/>corporalibus. Vnde respondetur secundo, quod vt
+            <lb ed="#D" n="104"/>in illo artic. diximus agens naturale causat
+            existen<lb ed="#D" n="105" break="no"/>tiam quasi instrumentaliter in virtute primae causae:
+            <lb ed="#D" n="106"/>&amp; non causat illam immediate, neque causat omnia
+            <lb ed="#D" n="107"/>requisita ad existentiam rei, sed causando formam
+            <lb ed="#D" n="108"/>attingit quodammodo existentiam, qui est effectus
+            <lb ed="#D" n="109"/>secundarius formae respectu materiae. Et ad hunc
+            <lb ed="#D" n="110"/>modum causandi non est necesse, quod substantia
+            <lb ed="#D" n="111"/>ipsius causae sit constituta intra essentiam rei quae
+            <lb ed="#D" n="112"/>producitur, sed satis est, quod causet dispositiones
+            <lb ed="#D" n="113"/>in materia, quarum virtute vniatur illi forma, ex
+            <lb ed="#D" n="114"/>qua vnione resultat esse totius Caeterum Deus
+            cau<lb ed="#D" n="115" break="no"/>sat esse tanquam proprium suum effectum, &amp; esse
+            <lb ed="#D" n="116"/>quodcunque creatum est quaedam participatio esse
+            <lb ed="#D" n="117"/>diuini increati, &amp; ita causat illud quadam
+            causali<lb ed="#D" n="118" break="no"/>tate: &amp; similiter conseruat. Et hoc insinuauit D.
+            <lb ed="#D" n="119"/>Thom. 4. cont. gent. C. 17. in ratione vltima cum
+            <lb ed="#D" n="120"/>dixit quod nulla creatura illabitur creaturae:
+            quo<lb ed="#D" n="121" break="no"/>niam nulla creatura est participabilis, sed omnis
+            <lb ed="#D" n="122"/>est participans: quasi diceret, quod quia esse
+            crea<lb ed="#D" n="123" break="no"/>tum non est participatio alicuius creature, sed solius
+            <lb ed="#D" n="124"/>Dei, idcirco solus Deus illabitur intra essentiam &amp;
+            <lb ed="#D" n="125"/>non aliqua creatura.
+          </p>
+          <p xml:id="dbzsth-b2zlso-d1e510">
+            <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem primo respondetur ex
+            di<lb ed="#D" n="127" break="no"/>dtis, quod creatura conseruat instrumentaliter esse
+            <lb ed="#D" n="128"/>in virtute Dei, sicuti &amp; dat esse, nam cadem est
+            ra<lb ed="#D" n="129" break="no"/>tio de vtroque.
+          </p>
+          <p xml:id="dbzsth-b2zlso-d1e522">
+            <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundam confirmationem respondetur,
+            <lb ed="#D" n="131"/>quod vt supra diximus q. 104. ar. 1. Nullum agens
+            <lb ed="#D" n="132"/>naturale causat per se &amp; absolute essentiam alicuius
+            <lb ed="#D" n="133"/>rei, sed hanc essentiam. &amp; hoc esse, &amp; ita non habet
+            <lb ed="#D" n="134"/>plenum dominium supra essentiam, quod erat
+            ne<lb ed="#D" n="135" break="no"/>cessarium ad illapsum. Respondetur secundom, quod
+            <lb ed="#D" n="136"/>quamuis admittamus agens naturale causare
+            abso<lb ed="#D" n="137" break="no"/>lute &amp; per se essentiam rei, ac proinde habere
+            ple<lb ed="#D" n="138" break="no"/>narium dominium supra illam, negandum est quod
+            <lb ed="#D" n="139"/>illabitur ipsi essentiae, eo quod clauditur termino,
+            <lb ed="#D" n="140"/>nempe existentia, supra nullum habet dominium
+            <pb ed="#D" n="540"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>agens naturale, atque adeo non potest ingredi
+            in<lb ed="#D" n="2" break="no"/>tra ipsum terminum.
+          </p>
+          <p xml:id="dbzsth-b2zlso-d1e558">
+            Ad secundum argumentum
+            <lb ed="#D" n="3"/>nego antecedens. Et ad probationem respondetur,
+            <lb ed="#D" n="4"/>quod forma corporea accidentalis recipitur in
+            <lb ed="#D" n="5"/>quantitate subiecti, vt in subiecto quo:; &amp; ita agens
+            <lb ed="#D" n="6"/>corporeum potest producere qualitatem in
+            sub<lb ed="#D" n="7" break="no"/>stantiam corpoream absque illapsu intra illam per
+            <lb ed="#D" n="8"/>solum contactum cum quantitate ipsius subiecti in
+            <lb ed="#D" n="9"/>qua primum producitur ipsa qualitas vt in
+            subie<lb ed="#D" n="10" break="no"/>cto quo. Caeterum in termino essentiae scilicet in
+            exi<lb ed="#D" n="11" break="no"/>stentia non potest produci aliqua qualitas, etiam
+            <lb ed="#D" n="12"/>vt in subiecto quo, quoniam existentia est
+            actuali<lb ed="#D" n="13" break="no"/>tas cuiuscunque essentiae, &amp; nullo modo habet
+            ra<lb ed="#D" n="14" break="no"/>tionem passiuae potentiae aut receptiuae. Quocirca
+            <lb ed="#D" n="15"/>vt aliquod agens producat qualitatem in essentia,
+            <lb ed="#D" n="16"/>oportet quod ingrediatur terminum eius nempe
+            <lb ed="#D" n="17"/>existentiam, vt habeat contactum immediatum
+            vir<lb ed="#D" n="18" break="no"/>tualem cum proximo subiecto susceptiuo
+            qualita<lb ed="#D" n="19" break="no"/>tis. Ex quo sequitur quod angelus non potest
+            pro<lb ed="#D" n="20" break="no"/>ducere qualitatem spiritualem in voluntate
+            homi<lb ed="#D" n="21" break="no"/>nis nisi ingrediatur terminos essentiae ipsiusmet
+            vo<lb ed="#D" n="22" break="no"/>luntats. Atque adeo necessarius est illapsus ad
+            pro<lb ed="#D" n="23" break="no"/>ductionem talis qualitatis.
+          </p>
+          <p xml:id="dbzsth-b2zlso-d1e606">
+            Ad tertium
+            responde<lb ed="#D" n="24" break="no"/>tur, nego antecedens. Ad probationem dicitur
+            <lb ed="#D" n="25"/>quod habitus superadditus potentiae licet non
+            tol<lb ed="#D" n="26" break="no"/>lat essentiam &amp; naturam potentiae (propter quod
+            <lb ed="#D" n="27"/>dicitur indumentum eius) immutat tamen illam:
+            <lb ed="#D" n="28"/>quoniam determinat ipsammet naturalem
+            inclina<lb ed="#D" n="29" break="no"/>tionem potentiae, &amp; ita reuera illabitur ipsi
+            essen<lb ed="#D" n="30" break="no"/>tiae. Quo loco aduertendum est, quod si agens
+            na<lb ed="#D" n="31" break="no"/>turale non intendat aut minuat inclinationem
+            po<lb ed="#D" n="32" break="no"/>tentiae, y quod. voluntatis, licet illam applicet ad
+            ope<lb ed="#D" n="33" break="no"/>randum, non dicitur proprie &amp; simpliciter illabi
+            <lb ed="#D" n="34"/>intra potentiam: co quod non habeat dominium
+            <lb ed="#D" n="35"/>supra essentiam, &amp; inclinationem potentiae ipsam
+            <lb ed="#D" n="36"/>immutando: at secundum quid, bene potest
+            con<lb ed="#D" n="37" break="no"/>cedi quod tunc reperiatur illapsus, eo quod illa
+            ap<lb ed="#D" n="38" break="no"/>plicatio passiua potentiae ad operandum
+            immedia<lb ed="#D" n="39" break="no"/>te recipitur in essentia ipsius potentiae operatiuae, &amp;
+            <lb ed="#D" n="40"/>idcirco agens quod applicat potentiam ad
+            operan<lb ed="#D" n="41" break="no"/>dum aliquo modo ingreditur terminos essentiae:
+            <lb ed="#D" n="42"/>sed iste ingressus est secundum quid. Ad istum
+            mo<lb ed="#D" n="43" break="no"/>dum explicandum est quod supra diximus angelum
+            <lb ed="#D" n="44"/>loquentem excitare intellectum eius cui loquitur:
+            <lb ed="#D" n="45"/>in qua excitatione reperitur iste lapsus secundum
+            <lb ed="#D" n="46"/>quid.
+          </p>
+          <p xml:id="dbzsth-b2zlso-d1e659">
+            Ad confirmationem respondetur primo,
+            <lb ed="#D" n="47"/>quod magnum esset inconueniens quod aliquod
+            a<lb ed="#D" n="48" break="no"/>gens naturale illaberetur intra essentiam
+            acciden<lb ed="#D" n="49" break="no"/>talem intellectus aut voluntatis: &amp; tam grande est
+            <lb ed="#D" n="50"/>hoc inconueniens atque si illaberetur intra
+            sub<lb ed="#D" n="51" break="no"/>stantialem essentiam. Secundo respondetur, quod
+            <lb ed="#D" n="52"/>si illaberetur intra potentiam immutando &amp;
+            perfi<lb ed="#D" n="53" break="no"/>ciendo rationalem eius inclinationem, etiam
+            vir<lb ed="#D" n="54" break="no"/>tualiter illaberetur intra essentiam substantialem a
+            <lb ed="#D" n="55"/>qua fluit potentia vt a prima radice. Aduerte tamen
+            <lb ed="#D" n="56"/>quod terminus essentiae non solum est existentia,
+            <lb ed="#D" n="57"/>sed &amp; intellectus &amp; voluntas: verum isti sunt
+            ter<lb ed="#D" n="58" break="no"/>mini secundom quid: sicuti &amp; obiectum dicitur
+            <lb ed="#D" n="59"/>terminus potentiarum, &amp; cum nulla creatura
+            pos<lb ed="#D" n="60" break="no"/>sit producere formam intellectualem, qualis est
+            a<lb ed="#D" n="61" break="no"/>nima rationalis &amp; angelus; nisi solus Deus: ideo
+            <lb ed="#D" n="62"/>nulla creatura potest intrare intra essentiam &amp;
+            po<lb ed="#D" n="63" break="no"/>tentiam &amp; consequenter, neque intra intellectum,
+            <lb ed="#D" n="64"/>cum nullam possit producere speciem
+            intelligibi<lb ed="#D" n="65" break="no"/>lem alterius.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

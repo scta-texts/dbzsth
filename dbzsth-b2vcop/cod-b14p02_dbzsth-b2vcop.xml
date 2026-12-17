@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 108</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 108</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="532"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2vcop"><!-- p1q108 -->
+        <head xml:id="dbzsth-b2vcop-Hd1e101">Quaestio 108</head>
+        <head xml:id="dbzsth-b2vcop-Hd1e103" type="question-title">De ordinatione angelorum secundum hierarchias et ordines</head>
+        <p xml:id="dbzsth-b2vcop-d1e106">
+          <lb ed="#D" n="10"/>QVAESTIO CVIII.
+          <lb ed="#D" n="11"/>De ordinatione Angelorum
+          secun<lb ed="#D" n="12" break="no"/>dum hierarchias &amp; ordines.
+        </p>
+        <p xml:id="dbzsth-b2vcop-d1e115">
+          <lb ed="#D" n="13"/>Deinde considerandum est de ordinatione
+          an<lb ed="#D" n="14" break="no"/>gelorum secundum hierarchias &amp; ordines.
+          <lb ed="#D" n="15"/>Dictum est enim, quod superiores illuminant, &amp;
+          <lb ed="#D" n="16"/>non e conuerso.
+        </p>
+        <div xml:id="dbzsth-b2vcop-Dd1e126">
+          <head xml:id="dbzsth-b2vcop-Hd1e128">Commentarium</head>
+          <p xml:id="dbzsth-b2vcop-d1e130">
+            <lb ed="#D" n="17"/>COMMENTARIVM.
+          </p>
+          <p xml:id="dbzsth-b2vcop-d1e135">
+            <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="initial"/> Circa totam hanc quaestionem in qua D. Tho.
+            <lb ed="#D" n="19"/>satis aperte loquitur ex doctrina D. Dionys.
+            <lb ed="#D" n="20"/>&amp; sanctorum Patrum, pauca nobis opus est
+            adijce<lb ed="#D" n="21" break="no"/>tre. Notandum ergo primo, quod cum hierarchia
+            <lb ed="#D" n="22"/>sit sacer principatus, oportet ad distinguendas
+            hie<lb ed="#D" n="23" break="no"/>rarchias angelorum, attendere ad superioritatem
+            <lb ed="#D" n="24"/>&amp; subordinationem quae inter ipsos angelos
+            repe<lb ed="#D" n="25" break="no"/>ritur sub vno principio quod est Deus. Vnde tres
+            <lb ed="#D" n="26"/>hierarchiae distinguuntur suprema, media, &amp;
+            infi<lb ed="#D" n="27" break="no"/>ma. Notandum est secundo, quod in dispositione
+            <lb ed="#D" n="28"/>vniuersi duo extrema considerantur. Alterum est
+            <lb ed="#D" n="29"/>ipse Deus cui omnes angeli subijciuntur: &amp; alterum
+            <lb ed="#D" n="30"/>est corporalis creatura quae subijcitur ipsis angelis.
+            <lb ed="#D" n="31"/>Rursus in ipsa angelorum republica duo extrema
+            <lb ed="#D" n="32"/>consideranda sunt. Nam illi qui immediate
+            subij<lb ed="#D" n="33" break="no"/>ciuntur Deo, ab ipsoque immediate participant
+            <lb ed="#D" n="34"/>diuinas reuelationes, numerantur in prima
+            hierar<lb ed="#D" n="35" break="no"/>chia. Illi vero qui immediate praesunt corporalibus
+            <lb ed="#D" n="36"/>creaturis, illuminantque rationalem creaturam de
+            <lb ed="#D" n="37"/>mysterijs diuinis, quasi in alio extremo positi,
+            con<lb ed="#D" n="38" break="no"/>stituunt tertiam &amp; infimam hierarchiam. Illi autem
+            <lb ed="#D" n="39"/>qui accipiunt diuinas reuelationes mediante prima
+            <lb ed="#D" n="40"/>hierarchia ipsasque communicant angelis
+            om<lb ed="#D" n="41" break="no"/>nibus tertiae hierarchiae, constituunt hierarchiam
+            <lb ed="#D" n="42"/>mediam quatenus subordinantur angelis primae
+            <lb ed="#D" n="43"/>hierarchiae, &amp; praesunt angelis tertiae &amp; ex his
+            in<lb ed="#D" n="44" break="no"/>tegratur totus sacer principatus angelorum.
+            Ter<lb ed="#D" n="45" break="no"/>tio est notandum, quod tota superioritas &amp;
+            infe<lb ed="#D" n="46" break="no"/>rioritas intellectualis creaturae si desumenda est
+            <lb ed="#D" n="47"/>ex parte intellectus, quatenus scilicet intellectus
+            <lb ed="#D" n="48"/>vnius subordinatur intellectui alterius in
+            cogni<lb ed="#D" n="49" break="no"/>tionibus &amp; illuminationibus oportet,
+            exami<lb ed="#D" n="50" break="no"/>nare respectu cuius cognitionis desumendus sit
+            <lb ed="#D" n="51"/>ordo hierarchicus. Triplex enim est cognitio in
+            <lb ed="#D" n="52"/>angelis, suprema est visio beata, infima est
+            natu<lb ed="#D" n="53" break="no"/>ralis cognitio, quae illis competit per naturale
+            lu<lb ed="#D" n="54" break="no"/>men, &amp; per species creatas, media vero est
+            cogni<lb ed="#D" n="55" break="no"/>tio supernaturalis quae habetur extra verbum per
+            <lb ed="#D" n="56"/>lumen infusum supernaturale, &amp; per speciales
+            re<lb ed="#D" n="57" break="no"/>uelationes, vt supra diximus, potissime fiunt de
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="58"/>iis misterijs quae conducunt ad salutem
+            homi<lb ed="#D" n="59" break="no"/>num. Igitur inuestigandum est, an ordo
+            hierar<lb ed="#D" n="60" break="no"/>chicus sit his tribus cognitionibus correspondens.
+            <lb ed="#D" n="61"/>Sit ergo
+          </p>
+          <p xml:id="dbzsth-b2vcop-d1e236">
+            <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+            <lb ed="#D" n="63"/>Ex visione beata non desumitur angelorum
+            <lb ed="#D" n="64"/>hierarchia.. Haec asseritur aD. Tho. in hac quaest.
+            <lb ed="#D" n="65"/>ar 1. ad secundum. Probatur, in visione beatifica
+            <lb ed="#D" n="66"/>angeli non habent inter sese aliquam
+            dependen<lb ed="#D" n="67" break="no"/>tiam, sed omnes immediate subordinantur soli Deo
+            <lb ed="#D" n="68"/>&amp; ab ipso solo illuminantur lumine gloriae, sed ordo
+            <lb ed="#D" n="69"/>hierarchicus expostulat subordinationem
+            superio<lb ed="#D" n="70" break="no"/>ris &amp; inferioris, ergo.
+          </p>
+          <p xml:id="dbzsth-b2vcop-d1e259">
+            <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+            <lb ed="#D" n="72"/>Ordo hierarchicus per se &amp; primo &amp;
+            formali<lb ed="#D" n="73" break="no"/>ter desumitur ex cognitione supernaturali quae sit
+            <lb ed="#D" n="74"/>extra verbum per reuelationes particulares. Haec
+            <lb ed="#D" n="75"/>colligitur ex D. Tho. in tota hac quaest. &amp;
+            potissi<lb ed="#D" n="76" break="no"/>mum in artic. 4. &amp; ex doctrina Dionysii c. 7. de
+            cae<lb ed="#D" n="77" break="no"/>lest. hierar. Probatur. Quia in eiusmodi
+            cognitio<lb ed="#D" n="78" break="no"/>ne inferiores angeli pendent a superioribus, ita
+            <lb ed="#D" n="79"/>quod quidam immediate illuminantur a Deo. Et
+            <lb ed="#D" n="80"/>isti pertinent ad superiorem hierarchiam. Quidam
+            <lb ed="#D" n="81"/>vero participant illuminationes &amp; reuelationes
+            di<lb ed="#D" n="82" break="no"/>uinas, medijs alijs angelis superioribus Et inter hos
+            <lb ed="#D" n="83"/>est diuersitas. Nam quidam ita illuminantur a
+            su<lb ed="#D" n="84" break="no"/>perioribus quod etiam ipsi illuminant alios
+            inferio<lb ed="#D" n="85" break="no"/>res angelos, &amp; isti pertinent ad mediam
+            hierar<lb ed="#D" n="86" break="no"/>chiam. Alij vero ita illuminantur a superioribus
+            an<lb ed="#D" n="87" break="no"/>gelis, ab ijs scilicet qui pertinent ad secundam
+            hie<lb ed="#D" n="88" break="no"/>rarchiam, quod ipsi non illuminant alios angelos
+            <lb ed="#D" n="89"/>sibi inferiores, sed illuminant rationalem
+            creatu<lb ed="#D" n="90" break="no"/>ram, &amp; praesunt immediate creaturae rationali, &amp;
+            <lb ed="#D" n="91"/>isti sunt angeli tertiae hierarchiae.
+          </p>
+          <p xml:id="dbzsth-b2vcop-d1e309">
+            <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+          </p>
+          <p xml:id="dbzsth-b2vcop-d1e315">
+            <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Respectu cognitionis pure naturalis sumitur
+            <lb ed="#D" n="94"/>ordo hierarchicus in angelis, non quidem
+            formali<lb ed="#D" n="95" break="no"/>ter, sed dispositiue. Ex quo sequitur, quod
+            distin<lb ed="#D" n="96" break="no"/>ctio angelorum secundum illas tres hierarchias
+            for<lb ed="#D" n="97" break="no"/>maliter loquendo pertinet ad ordinem
+            supernatu<lb ed="#D" n="98" break="no"/>ralem expositum in praecedenti conclusione, at
+            dis<lb ed="#D" n="99" break="no"/>positiue, &amp; inchoatiue pertinet ad ordinem
+            na<lb ed="#D" n="100" break="no"/>turalem ipsorum angelorum. Colligitur haec
+            con<lb ed="#D" n="101" break="no"/>clusio ex D. Th. hic in artic. 4. Probatur prima pars,
+            <lb ed="#D" n="102"/>scilicet, quod ex cognitione naturali non sumatur
+            <lb ed="#D" n="103"/>formaliter ordo hierarchicus: quoniam in
+            cogni<lb ed="#D" n="104" break="no"/>tione naturali, angeli non habent naturalem
+            sub<lb ed="#D" n="105" break="no"/>ordinationem inter se, sed omnes immediate
+            subij<lb ed="#D" n="106" break="no"/>ciuntur autori naturae angelicae, a quo susceperunt
+            <lb ed="#D" n="107"/>omnia principia requisita ad cognitionem
+            na<lb ed="#D" n="108" break="no"/>turalem, ergo. Probatur secunda pars, quod
+            suma<lb ed="#D" n="109" break="no"/>tur inchoatiue &amp; quasi dispositiue, quoniam
+            super<lb ed="#D" n="110" break="no"/>naturales perfectiones secundum quandam
+            pro<lb ed="#D" n="111" break="no"/>portionalitatem naturalium illis collatae sunt, vt
+            ha<lb ed="#D" n="112" break="no"/>betur supra q. 62. ergo maior yel minor perfectio in
+            <lb ed="#D" n="113"/>cognitione naturali angelica est quaedam inchoatio
+            <lb ed="#D" n="114"/>&amp; quasi remota dispositio ad diuersas hierarchias
+            <lb ed="#D" n="115"/>angelorum, quarum diuersitas formaliter consistit
+            <lb ed="#D" n="116"/>in diuersitate cognitionis supernaturalis.
+          </p>
+          <p xml:id="dbzsth-b2vcop-d1e371">
+            Confir<lb ed="#D" n="117" break="no"/>matur. Quoniam vt ait D. Thom. in artic. I.
+            di<lb ed="#D" n="118" break="no"/>uersitas quae reperitur in hierarchijs angelorum
+            <lb ed="#D" n="119"/>colligitur ex diuerso modo cognoscendi
+            angelo<lb ed="#D" n="120" break="no"/>rum secundum rationes naturales. Dicit enim
+            <lb ed="#D" n="121"/>quod angeli primae hierarchiae cognoscunt rationes
+            <pb ed="#D" n="533"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>rerum prout procedunt a Deo causa
+            vniuersalissi<lb ed="#D" n="2" break="no"/>ma omnium. Angeli secundae hierarchiae
+            cognos<lb ed="#D" n="3" break="no"/>cunt easdem rationes prout pendent a causis
+            crea<lb ed="#D" n="4" break="no"/>tis vniuersalibus ex quibus desumitur vniuersalis
+            <lb ed="#D" n="5"/>rerum dispositio. Angeli denique tertiae hierarchiae
+            <lb ed="#D" n="6"/>easdem rationes cognoscunt prout applicantur ad
+            <lb ed="#D" n="7"/>effectus particulares. Certe hic diuersus modus
+            co<lb ed="#D" n="8" break="no"/>gnoscendi pertinet ad ordinem naturae, nam si
+            ser<lb ed="#D" n="9" break="no"/>mo fieret de mysterijs supernaturalibus, quae per
+            <lb ed="#D" n="10"/>reuelationes cognoscuntur, improprijssime &amp;
+            fal<lb ed="#D" n="11" break="no"/>so dicetur, quod angeli secundae hierarchiae
+            co<lb ed="#D" n="12" break="no"/>gnoscunt haec mysteria prout pendent a causis
+            vni<lb ed="#D" n="13" break="no"/>uersalibus creatis, etenim mysteria haec a solo Deo
+            <lb ed="#D" n="14"/>autore gratiae pendent. Loquitur ergo D Thom.
+            <lb ed="#D" n="15"/>de rationibus particularibus quae pertinent ad
+            na<lb ed="#D" n="16" break="no"/>turalem angelorum cognitionem, &amp; postea in
+            ar<lb ed="#D" n="17" break="no"/>tic. o. distinguit diuersum modum cognitionis, qui
+            <lb ed="#D" n="18"/>reperieur in angelis de rebus supernaturalibus per
+            <lb ed="#D" n="19"/>quandam habitudinem &amp; proportionem ad hanc
+            <lb ed="#D" n="20"/>diuersitatem cognitionis naturalis angelicae, quam
+            <lb ed="#D" n="21"/>explicuit in artic. 1. Dicitur enim quod angeli
+            pri<lb ed="#D" n="22" break="no"/>mae hierarchiae cognoscunt immediate finem
+            vl<lb ed="#D" n="23" break="no"/>timum, qui est prima &amp; vniuersalissima causa
+            to<lb ed="#D" n="24" break="no"/>tius ordinis supernaturalis, &amp; hic modus
+            cognos<lb ed="#D" n="25" break="no"/>cendi proportionatur naturali cognitioni quam
+            <lb ed="#D" n="26"/>habent angeli primae hierarchiae, qua cognoscunt
+            <lb ed="#D" n="27"/>rationes rerum prout immediate a Deo
+            proce<lb ed="#D" n="28" break="no"/>dunt. Dicitur propterea quod ad angelos secundae
+            <lb ed="#D" n="29"/>hierarchiae pertinet cognoscere dispositiones &amp;
+            <lb ed="#D" n="30"/>rationes rerum supernaturalium, disponereque &amp;
+            <lb ed="#D" n="31"/>ordinare ea quae ministerio angelorum tertiae
+            hie<lb ed="#D" n="32" break="no"/>rarchiae mandantur executioni: &amp; hic modus
+            co<lb ed="#D" n="33" break="no"/>gnoscendi &amp; ordinandi correspondet cognitioni
+            <lb ed="#D" n="34"/>naturali angelorum secundae hierarchie, qua
+            co<lb ed="#D" n="35" break="no"/>gnoscunt rationes rerum prout pendent a causis
+            <lb ed="#D" n="36"/>creatis vniuersalibus: ex quibus desumitur
+            vniuer<lb ed="#D" n="37" break="no"/>salis dispositio &amp; ordinatio rerume. Denique
+            di<lb ed="#D" n="38" break="no"/>cit Diuus Thomas, quod ad angelos tertiae
+            hierar<lb ed="#D" n="39" break="no"/>chiaet pertinet mandare executioni per
+            cognitio<lb ed="#D" n="40" break="no"/>nem ipracticam &amp; particularem ea quae disposita
+            <lb ed="#D" n="41"/>sunt, &amp; ordinata ab angelis secundae hierarchiae:
+            <lb ed="#D" n="42"/>&amp;' haec cognitio correspondet naturali
+            cognitio<lb ed="#D" n="43" break="no"/>ni quam habent angeli tertiae hierarchiae qua
+            co<lb ed="#D" n="44" break="no"/>gnoscunt rationes rerum prout applicantur ad
+            ef<lb ed="#D" n="45" break="no"/>fectus particulares. Ex his facile erit intelligere
+            <lb ed="#D" n="46"/>diuersitatem, quae in naturalibus, &amp;
+            supernatu<lb ed="#D" n="47" break="no"/>ralibus reperitur in diuersis tribus hiecarchijs
+            an<lb ed="#D" n="48" break="no"/>gelorum.
+          </p>
+          <p xml:id="dbzsth-b2vcop-d1e493">
+            <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Sed arguitur, &amp; probatur quod in cognitione
+            <lb ed="#D" n="50"/>naturali angelorum non reperitur assignata
+            diuer<lb ed="#D" n="51" break="no"/>sitas aD. Tho. &amp; a nobis exposita: Omnes angeli
+            <lb ed="#D" n="52"/>tam superiores, quam inferiores comprehensiue
+            co<lb ed="#D" n="53" break="no"/>gnoscunt omnes rationes rerum naturalium: ergo
+            <lb ed="#D" n="54"/>omnes angeli siue primae, siue tertiae hierarchie,
+            co<lb ed="#D" n="55" break="no"/>gnoscunt rationes rerum &amp; vt procedunt a Deo
+            <lb ed="#D" n="56"/>&amp; vt pendent a causis vniuersalibus creatis, &amp;
+            de<lb ed="#D" n="57" break="no"/>nique vt applicantur ad effectus particulares: &amp; ex
+            <lb ed="#D" n="58"/>consenquenti ex illo modo diuersae cognitionis
+            as<lb ed="#D" n="59" break="no"/>signato non desumitur ordo hierarchicus
+            angelo<lb ed="#D" n="60" break="no"/>rum, neque diuersitas in hierarchijs.
+          </p>
+          <p xml:id="dbzsth-b2vcop-d1e523">
+            Responde<lb ed="#D" n="61" break="no"/>tur ad hoc quod quemadmodum in intellectu
+            hu<lb ed="#D" n="62" break="no"/>mano solet distingui duplex obiectum, scilicet
+            quid<lb ed="#D" n="63" break="no"/>ditas rei materialis, &amp; in hoc obiecto
+            proportio<lb ed="#D" n="64" break="no"/>nato manifeste distinguitur intellectus humanus
+            <lb ed="#D" n="65"/>ab intellectu angelico: alterum est obiectum
+            ex<lb ed="#D" n="66" break="no"/>tensiuum &amp; adaequatum, scilicet, ens vt ens, in
+            <lb ed="#D" n="67"/>quo obiecto intellectus humanus, angelicus, imo
+            <lb ed="#D" n="68"/>&amp; diuinus conueniunt: ita proportionabiliter in
+            <lb ed="#D" n="69"/>praesentia est dicendum, quod illa diuersitas
+            assi<lb ed="#D" n="70" break="no"/>gnata aD. Tho. in cognitione naturali angelorum
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="71"/>non est accipienda ex parte obiecti extensiui
+            in<lb ed="#D" n="72" break="no"/>tellectus angelici, &amp; adaequati, nam vt probat
+            ar<lb ed="#D" n="73" break="no"/>gumentum factum, omnes angeli comprehendunt
+            <lb ed="#D" n="74"/>rationes rerum, siue vt pendent a causis
+            vniuersa<lb ed="#D" n="75" break="no"/>libus, siue vr applicantur ad particulares effectus,
+            <lb ed="#D" n="76"/>sed est accipienda illa diuersitas ex parte obiecti
+            <lb ed="#D" n="77"/>proportionati &amp; connaturalis, itaque ad obiectum
+            <lb ed="#D" n="78"/>proportionatum &amp; connaturale angelorum
+            pri<lb ed="#D" n="79" break="no"/>mae hierarchiae pertinet cognitio rationum
+            natu<lb ed="#D" n="80" break="no"/>ralium prout a Deo procedunt, ad obiectum vero
+            <lb ed="#D" n="81"/>proportionatum secundae hierarchiae pertinet
+            co<lb ed="#D" n="82" break="no"/>gnitio earundem rationum prout pendet ab
+            vni<lb ed="#D" n="83" break="no"/>uersalibus causis.
+          </p>
+          <p xml:id="dbzsth-b2vcop-d1e578">
+            Denique easdem rationes
+            co<lb ed="#D" n="84" break="no"/>gnoscere prout applicantur ad particulares
+            effe<lb ed="#D" n="85" break="no"/>ctus naturales spectat ad obiectum
+            proportiona<lb ed="#D" n="86" break="no"/>tum angelorum tertiae hierarchiae. Ex hoc sequitur
+            <lb ed="#D" n="87"/>quod licet omnes angeli cognoscant rationes
+            re<lb ed="#D" n="88" break="no"/>rum prout procedunt a Deo, illasque vt fic
+            com<lb ed="#D" n="89" break="no"/>prehendant ex parte rei cognitae, ex parte tamen
+            <lb ed="#D" n="90"/>cognoscentis longe perfectiori modo
+            cognoscun<lb ed="#D" n="91" break="no"/>tur ab angelis primae hierarchiae. Aduertendum est
+            <lb ed="#D" n="92"/>autem, quod in hac ratione superiori quae pertinet
+            <lb ed="#D" n="93"/>ad obiectum proportionatum primae hierarchiae
+            <lb ed="#D" n="94"/>continentur virtualiter &amp; eminenter rationes
+            in<lb ed="#D" n="95" break="no"/>feriores quae pertinent ad obiecta proportionata
+            <lb ed="#D" n="96"/>caeterorum angelorum: &amp; ira quicquid cognoscunt
+            <lb ed="#D" n="97"/>angeli inferiores circa propria &amp; connaturalia
+            ob<lb ed="#D" n="98" break="no"/>iecta, cognoscunt superiores altiori modo, econtra
+            <lb ed="#D" n="99"/>vero, ca quae pertinent ad obiectum
+            proportiona<lb ed="#D" n="100" break="no"/>tum primae hierarchiae secundum quandam
+            ratio<lb ed="#D" n="101" break="no"/>nem vniuersalem &amp; eminentiam, pertinent ad
+            ob<lb ed="#D" n="102" break="no"/>iecta inferiorum angelorum secundum rationem
+            <lb ed="#D" n="103"/>magis cerram &amp; determinatam. Et ita quidquid
+            <lb ed="#D" n="104"/>angeli primae hierarchiae circa suum obiectum
+            pro<lb ed="#D" n="105" break="no"/>portionatum cognoscunt vniuersaliore &amp;
+            eminen<lb ed="#D" n="106" break="no"/>tiore cognitione, etiam cognoscitur ab
+            inferiori<lb ed="#D" n="107" break="no"/>bus angelis contractiore tamen &amp; magis
+            determi<lb ed="#D" n="108" break="no"/>nata cognitione, ac proinde minus perfecta. Huc
+            <lb ed="#D" n="109"/>pertinet quod D. Tho. dicit art. 5. huius quaest.
+            <lb ed="#D" n="110"/>nempe quod omnes perfectiones spirituales
+            ange<lb ed="#D" n="111" break="no"/>lorum sunt communes omnibus angelis
+            superiori<lb ed="#D" n="112" break="no"/>bus &amp; inferioribus, quamuis in modo participandi
+            <lb ed="#D" n="113"/>has perfectiones sit magna diuersitas; perfectiori.
+            <lb ed="#D" n="114"/>n. modo conueniunt superioribus, quam
+            inferio<lb ed="#D" n="115" break="no"/>ribus. Quae doctrina D. Tho. quam ipse sumpsit
+            <lb ed="#D" n="116"/>ex Dionysio cap. 7. citato habet verum, &amp; in
+            natu<lb ed="#D" n="117" break="no"/>ralibus &amp; in supernaturalibus perfectionibus, &amp;
+            <lb ed="#D" n="118"/>quidem de naturalibus satis constat ex modo dictis.
+            <lb ed="#D" n="119"/>De supernaturalibus vero etiam apparet certum si
+            <lb ed="#D" n="120"/>sermo fiat de cognitionibus supernaturalibus quae
+            <lb ed="#D" n="121"/>habentur extra verbum per reuelationes. Itaque
+            <lb ed="#D" n="122"/>omnis reuelatto, quae fit immediate a Deo angelis
+            <lb ed="#D" n="123"/>primae hierarchiae, fit illis mediantibus, angelis
+            se<lb ed="#D" n="124" break="no"/>cundae hierarchiae.
+          </p>
+          <div xml:id="dbzsth-b2vcop-Dd1e670">
+            <head xml:id="dbzsth-b2vcop-Hd1e672">Dubium 1</head>
+            <head xml:id="dbzsth-b2vcop-Hd1e674" type="question-title">Utrum rationes creaturarum quas angeli supremi cognoscunt in Verbo cognoscantur etiam ab angelis inferioribus</head>
+            <p xml:id="dbzsth-b2vcop-d1e677">
+              <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatio autem esse potest de cognitione
+              bea<lb ed="#D" n="126" break="no"/>ta. Vtrum rationes creaturarum quas angeli
+              <lb ed="#D" n="127"/>supremi cognoscunt in verbo, cognoscantur ctiam
+              <lb ed="#D" n="128"/>ab angelis inferioribus, non quidem in verbo
+              <lb ed="#D" n="129"/>(quoniam in verbo plura cognoscunt superiores
+              <lb ed="#D" n="130"/>angeli, quam inferiores, eo quod sunt beatiores)
+              <lb ed="#D" n="131"/>sed extra verbum per reuelationes particulares.
+              <lb ed="#D" n="132"/>Et satis probabiliter asseritur pars affirmatiua.
+              Quo<lb ed="#D" n="133" break="no"/>niam ad perfectam ocietatem caelestis reipublicae
+              <lb ed="#D" n="134"/>spectat vt omnia bona supernaturalia sint
+              com<lb ed="#D" n="135" break="no"/>munia vniuersis ciuibus illius reipublicae, licet
+              <lb ed="#D" n="136"/>modo differenti iuxta perfectionem, &amp;
+              digni<lb ed="#D" n="137" break="no"/>tatem vniuscuiusque.
+            </p>
+            <p xml:id="dbzsth-b2vcop-d1e709">
+              Et confirmatur hoc, quoniam
+              <lb ed="#D" n="138"/>vniuersi sancti docent, quod' in patria infimus
+              <lb ed="#D" n="139"/>beatus gaudium habet accidentale de
+              beatieudi<lb ed="#D" n="140" break="no"/>ne cuiusque beati alterius etiam supremi, ergo
+              <pb ed="#D" n="534"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>necessum est dicamus, quod quicunqibeatus
+              cognos<lb ed="#D" n="2" break="no"/>cit aliquo modo excellentiam beatitudinis
+              alte<lb ed="#D" n="3" break="no"/>rius superioris beati; Haec enim cognitio non
+              <lb ed="#D" n="4"/>aliter potest haberi nisi iuxta modum expositum vt
+              <lb ed="#D" n="5"/>res est manifesta. Ex his denique sequitur, quod
+              <lb ed="#D" n="6"/>diuersitas in hierarchijs angelorum non solum est
+              <lb ed="#D" n="7"/>attendenda secundum ordinem gratiae in quo
+              prin<lb ed="#D" n="8" break="no"/>cipaliter consistit, sed etiam secundum ordinem
+              <lb ed="#D" n="9"/>naturae, propter subordinationem, quam angeli
+              <lb ed="#D" n="10"/>vnius hierarchiae habent respectu angelorum
+              alte<lb ed="#D" n="11" break="no"/>rius hierarchiae superioris, non quidem
+              partici<lb ed="#D" n="12" break="no"/>pando ab illa aliquam nouam virtutem, sed per
+              <lb ed="#D" n="13"/>subordinationem quae attenditur penes diuersum
+              <lb ed="#D" n="14"/>modum participandi naturales perfectiones
+              ange<lb ed="#D" n="15" break="no"/>licae naturae. Sequitur secundo quod in diuinis
+              per<lb ed="#D" n="16" break="no"/>sonis non reperitur hierarchia, vt docet De I'hom.
+              <lb ed="#D" n="17"/>in art. 1. contra sententiam quorundam
+              Theolo<lb ed="#D" n="18" break="no"/>gorum. Probatur. Quoniam non reperitur in
+              per<lb ed="#D" n="19" break="no"/>sonis diuinis ordo superioritatis &amp; principatus
+              <lb ed="#D" n="20"/>cum sint simpliciter &amp; omnino aequales, sed hic
+              or<lb ed="#D" n="21" break="no"/>do pertinet ad hierarchiam, vt patet ex dictis,
+              er<lb ed="#D" n="22" break="no"/>go. Notandum quarto, quod in angelica
+              repu<lb ed="#D" n="23" break="no"/>blica sicut reperiuntur tres hierarchiae, ita in vna
+              <lb ed="#D" n="24"/>quaque illarum tres ordines reperiuntur, vt ex
+              nu<lb ed="#D" n="25" break="no"/>mero ternario triplicato sit integra perfectio &amp;
+              con<lb ed="#D" n="26" break="no"/>summata illius reipublicae. Sed quaeret aliquis, qua
+              <lb ed="#D" n="27"/>certudine sit tenendum esse tres hierarchias &amp;
+              no<lb ed="#D" n="28" break="no"/>uem ordines.
+            </p>
+            <p xml:id="dbzsth-b2vcop-d1e783">
+              Respondetur primo, Quod negare
+              <lb ed="#D" n="29"/>hanc doctrinam esset valde temerarium, quoniam
+              <lb ed="#D" n="30"/>docent illam grauissimi Patres, praesertim Dionys.
+              <lb ed="#D" n="31"/>c. 7. citato, &amp; Di. Grego. in homil de decem
+              oui<lb ed="#D" n="32" break="no"/>bus, &amp; alij patres. Et D. Dionys, c. illo 7. de caelest.
+              <lb ed="#D" n="33"/>hierar. in fine dicit, hanc doctrinam desumptam
+              <lb ed="#D" n="34"/>esse ex D. Paulo(quem vocam magistrum
+              commu<lb ed="#D" n="35" break="no"/>nern) quam amplectuntur vniuersi scholastici
+              Di<lb ed="#D" n="36" break="no"/>co secundo, quod adhuc magis temerarium esset
+              <lb ed="#D" n="37"/>negare nouem ordines, quam negare tres
+              hierar<lb ed="#D" n="38" break="no"/>chias probatur Quoniam in sacris literis ad Eph. 1.
+              <lb ed="#D" n="39"/>Colos. 2. Isai. 6. Zachar. 1. Daniel. 10. &amp; alijs locis
+              <lb ed="#D" n="40"/>recensentur hae nouem angelorum ordinationes,
+              <lb ed="#D" n="41"/>quaedam in vno loco, quaedam in alio. Et certe
+              nega<lb ed="#D" n="42" break="no"/>re hanc doctrinam esset manifestus error si nobis
+              <lb ed="#D" n="43"/>constaret aperte, quod diuersa nomina quibus in
+              lo<lb ed="#D" n="44" break="no"/>cis citatis connumerantur spiritus angelici
+              desi<lb ed="#D" n="45" break="no"/>gnant semper diuersum angelorum ordinem; nam
+              <lb ed="#D" n="46"/>potest quis dicere quod vnus &amp; idem ordo gaudet
+              <lb ed="#D" n="47"/>pluribus nominibus &amp; appellationibus. Et vlterius
+              <lb ed="#D" n="48"/>potest dici, quod licet designent spiritus diuersos
+              <lb ed="#D" n="49"/>diuersitate specifica, non tamen diuersitate ordinis
+              <lb ed="#D" n="50"/>vt loquimur in praesentia.
+            </p>
+            <p xml:id="dbzsth-b2vcop-d1e834">
+              Vnde negare angelos
+              <lb ed="#D" n="51"/>differre diuersitate perfectionis, ita vt alteri sint
+              <lb ed="#D" n="52"/>superiores alijs, certe apparet proximum errori, si
+              <lb ed="#D" n="53"/>non est error, &amp; iste videtur sensus communis
+              ec<lb ed="#D" n="54" break="no"/>clesiae connumerantis in praefatione Missae
+              diuer<lb ed="#D" n="55" break="no"/>sos angelorum ordines cum dicitur: Quem laudant
+              <lb ed="#D" n="56"/>angeli &amp; archangeli, etcaetera quae vt minimum
+              in<lb ed="#D" n="57" break="no"/>telligit eos esse distinctos secundum perfectionem,
+              <lb ed="#D" n="58"/>&amp; hoc est rationi &amp; veritati valde consonum. Nam
+              <lb ed="#D" n="59"/>sicut in republica hominum quae facta est ad
+              simili<lb ed="#D" n="60" break="no"/>tudinem reipublicae angelorum, reperiuntur tres
+              <lb ed="#D" n="61"/>ordines ciuium, quidam principes &amp; primates, &amp;
+              <lb ed="#D" n="62"/>alij ifimi, &amp; alip intermedij &amp; mediocris
+              conditio<lb ed="#D" n="63" break="no"/>nis, sic &amp; in republica angelorum. Quinto
+              noran<lb ed="#D" n="64" break="no"/>dum est, esse nomina diuersa angelorum, quia
+              <lb ed="#D" n="65"/>quemadmodum apud nos reperitu quandoque,
+              <lb ed="#D" n="66"/>vt species infima, alicuius generis retineat sibi
+              no<lb ed="#D" n="67" break="no"/>men ipsius generis, vt in praedicamento qualitatis
+              <lb ed="#D" n="68"/>habetur exemplum. Nam dispositio quae est species
+              <lb ed="#D" n="69"/>distincta contra habitum retinet sibi nomen
+              proxi<lb ed="#D" n="70" break="no"/>mi generis, quod est dispositio. Ita similiter in
+              qua<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>ibet angelorum hierarchia, infimus ordo retinet
+              si<lb ed="#D" n="72" break="no"/>bi nomen quod desumitur ex communi
+              proprieta<lb ed="#D" n="73" break="no"/>te &amp; perfectione totius hierarchiae. Caeteri vero
+              <lb ed="#D" n="74"/>ordines distinguuntur secundum aliquas speciales
+              <lb ed="#D" n="75"/>perfectiones, v. g. infimus ordo primae hierarchiae
+              <lb ed="#D" n="76"/>appellatur Thronus, quo nomine designatur
+              pro<lb ed="#D" n="77" break="no"/>pria &amp; essentialis excellentia, qua prima
+              hierar<lb ed="#D" n="78" break="no"/>chia excellit reliquas, nempe quod est Deo
+              imme<lb ed="#D" n="79" break="no"/>diata, &amp; ipsoque immediate illustratur &amp;
+              illumi<lb ed="#D" n="80" break="no"/>natur, quod designat nomen thronus, importat
+              <lb ed="#D" n="81"/>enim sedem immediatam diuinae maiestatis.
+              Sera<lb ed="#D" n="82" break="no"/>phin autem, &amp; Cherubin important particulares
+              <lb ed="#D" n="83"/>perfectiones: Seraphin n. dicitur ab excellentia
+              <lb ed="#D" n="84"/>diuini amoris, quae est maxima &amp; suprema
+              perfe<lb ed="#D" n="85" break="no"/>ctio quae reperitur in prima hierarchia: Cherubin
+              <lb ed="#D" n="86"/>vero dicitur ab excellentia cognitionis &amp; scientiae.
+            </p>
+            <p xml:id="dbzsth-b2vcop-d1e916">
+              <lb ed="#D" n="87"/>Vbi aduertendum, quod com ordo hierarchicus
+              <lb ed="#D" n="88"/>non sumatur ex parte visionis beatificae, neque ex
+              <lb ed="#D" n="89"/>essentiali beatitudine, in qua excellit cognitio Dei
+              <lb ed="#D" n="90"/>&amp; non amor, sed desumatur ex perfectione
+              super<lb ed="#D" n="91" break="no"/>naturali intellectualis naturae quae habetur extra
+              <lb ed="#D" n="92"/>verbum; idcirco amor consideratur vt excellentior
+              <lb ed="#D" n="93"/>perfectio, quoniam in omni cognitione &amp; amore,
+              <lb ed="#D" n="94"/>quae fit extra verbum, praestat amor cognitioni, vt
+              <lb ed="#D" n="95"/>explicat D. Tho. art. 6 ad secundum Ideo primus
+              <lb ed="#D" n="96"/>ordo supremae hierachiae denominatur ab
+              excellen<lb ed="#D" n="97" break="no"/>tia amoris, secundus vero ab excellentia
+              cognitio<lb ed="#D" n="98" break="no"/>nis diuinae. Ex hoc sequitur, quod sententia Ferrar.
+              <lb ed="#D" n="99"/>inz. cont. gent. cap 80. asserentis, quod prima &amp;
+              <lb ed="#D" n="100"/>suprema hierachia excedit alias inferiores,
+              quate<lb ed="#D" n="101" break="no"/>nus rationes rerum contemplatur in ipsa essentia
+              <lb ed="#D" n="102"/>diuina immediate, aliae vero hierarchiae
+              cognos<lb ed="#D" n="103" break="no"/>cunt illas rationes extra essentiam per species
+              crea<lb ed="#D" n="104" break="no"/>tas, non est ad mentem D. Tho in- hac quaest.
+              quo<lb ed="#D" n="105" break="no"/>niam si propria perfectio supremae hierarchie
+              desu<lb ed="#D" n="106" break="no"/>mitur ex visione beatifica, qua cognoscuntur res in
+              <lb ed="#D" n="107"/>essentia diuina, primus ordo huius hierarchiae non
+              <lb ed="#D" n="108"/>anpellaretur Seraphin, sed Cherubin: quoniam in
+              <lb ed="#D" n="109"/>statu beatifico non excedit amor, sed cognitio.
+              Mit<lb ed="#D" n="110" break="no"/>to alia inconuenientia quae poterant deduci ex
+              sen<lb ed="#D" n="111" break="no"/>tentia Ferrar. Vnde breuiter est colligendum. Quod
+              <lb ed="#D" n="112"/>ordo hierarchicus &amp; eius distinctio ex cognitione
+              <lb ed="#D" n="113"/>supernaturali quae habetur extra verbum debet
+              <lb ed="#D" n="114"/>sumi.
+            </p>
+            <p xml:id="dbzsth-b2vcop-d1e979">
+              <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Sexto notandum est, quod vt dicit D. Thom.
+              <lb ed="#D" n="116"/>in art. 7. post diem iudicij non remanebunt
+              ordi<lb ed="#D" n="117" break="no"/>nes. &amp; hierarchiae angelorum si considerentur
+              offi<lb ed="#D" n="118" break="no"/>cia diuersa, quae habent perducendo homines ad
+              <lb ed="#D" n="119"/>statum beatitudinis: quoniam secundom fidem,
+              <lb ed="#D" n="120"/>post illum diem nulla erit variatio ac vicissitudo in
+              <lb ed="#D" n="121"/>beatitudine essentiali hominum, cuius oppositum
+              <lb ed="#D" n="122"/>fuit Origenis error, quem errorem Ruffinus
+              impo<lb ed="#D" n="123" break="no"/>nebat D. Hierony. a quo ipse se purgat in 1 lib.
+              <lb ed="#D" n="124"/>apologiae aduersus Ruffinum. Sed certe D. Hiero.
+              <lb ed="#D" n="125"/>cap. 1. ad Ephes. loquens fortassis ex illorum
+              sen<lb ed="#D" n="126" break="no"/>tentia, dedit occasionem Ruffino: nam ibi videtur
+              <lb ed="#D" n="127"/>docere, quod ex eo post diem iudicij permanebunt
+              <lb ed="#D" n="128"/>diuersi ordines angelorum, quia in beatitudine
+              ho<lb ed="#D" n="129" break="no"/>minum erit vicissitudo &amp; mutatio per
+              accremen<lb ed="#D" n="130" break="no"/>tum &amp; decrementum. Et ita homines adhuc tunc
+              <lb ed="#D" n="131"/>egebunt angelorum officijs. Sed verissima
+              senten<lb ed="#D" n="132" break="no"/>tia est fidei, quod post diem iudicij nulla erit
+              vicissi<lb ed="#D" n="133" break="no"/>tudo in essentiali beatitudine, puto autem non
+              per<lb ed="#D" n="134" break="no"/>tinere ad fidem asserere quod in beatitudine
+              acci<lb ed="#D" n="135" break="no"/>dentali erit fortassis aliqua mutatio, quamuis
+              oppo<lb ed="#D" n="136" break="no"/>situm credo esse verissimum, de quo alias.
+            </p>
+            <p xml:id="dbzsth-b2vcop-d1e1030">
+              <lb ed="#D" n="137"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad secundum art. 7. diximus
+              <lb ed="#D" n="138"/>multa supra q. 106. art. 1. Vltimo notandum est
+              <lb ed="#D" n="139"/>circa ar. 8. in quoD. Tho. docet, quod homines
+              <lb ed="#D" n="140"/>sancti in statu beatitudinis pertinebunt ad
+              hierar<pb ed="#D" n="535"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>chias &amp; ordines angelorum. Haec doctrina non est
+              <lb ed="#D" n="2"/>sic intelligenda, quia officia propria &amp; ministeria
+              <lb ed="#D" n="3"/>angelorum sint communicanda animabus sanctis
+              <lb ed="#D" n="4"/>in beatitudine; Etenim animae rationales sanctae &amp;
+              <lb ed="#D" n="5"/>beatae non habent quod sint ministrae Dei ita vt
+              <lb ed="#D" n="6"/>mittantur ad tractandam salutem hominum, quae
+              <lb ed="#D" n="7"/>etiam doctrina debet intelligi duplici sensu. Primo,
+              <lb ed="#D" n="8"/>quod animae rationales sanctae &amp; beatae non
+              con<lb ed="#D" n="9" break="no"/>stituunt in caelo aliam rempublicam distinctam a
+              <lb ed="#D" n="10"/>republica angelorum; &amp; haec est veritas fidei
+              suffi<lb ed="#D" n="11" break="no"/>cienter probata aD. Tho. in art. 8. Secundo, quod
+              <lb ed="#D" n="12"/>ex animabus sanctis quaedam attingent ad gradum
+              <lb ed="#D" n="13"/>supremum essentialis beatitudinis quo fruuntur
+              an<lb ed="#D" n="14" break="no"/>geli supremae hierarchiae, quaedam vero habebunt
+              <lb ed="#D" n="15"/>minorem beatitudinem proportionatam beatitu,
+              <lb ed="#D" n="16"/>dini inferiorum angelorum. Et haec veritas est satis
+              <lb ed="#D" n="17"/>consentanea doctrinae Sanctorum &amp; communi
+              sen<lb ed="#D" n="18" break="no"/>sui fidelium. Sed tamen Christo Domino excepto,
+              <lb ed="#D" n="19"/>qui secundum certam fidem excedit quam
+              pluri<lb ed="#D" n="20" break="no"/>mum omnium angelorum beatitudinem, &amp;
+              exce<lb ed="#D" n="21" break="no"/>pta beata Virgine, de qua esset plusquam
+              temera<lb ed="#D" n="22" break="no"/>rium asserere, eam non esse constitutam super
+              om<lb ed="#D" n="23" break="no"/>nem hierarchiam angelorum, etiam in beatitudine
+              <lb ed="#D" n="24"/>essentiali, de caeteris Sanctis non esset temerarium
+              <lb ed="#D" n="25"/>asserere, quod omnes Sancti constituuntur in
+              bea<lb ed="#D" n="26" break="no"/>titudine essentiali infra omnes angelos, ita quod
+              <lb ed="#D" n="27"/>minor angelorum excellit in beatitudine
+              quem<lb ed="#D" n="28" break="no"/>cunque hominem. Dixi forte, quoniam mihi certe
+              <lb ed="#D" n="29"/>est probabile quod sit aliqua temeritas negare
+              apo<lb ed="#D" n="30" break="no"/>stolos esse aequales angelis, etiam supremis,
+              quo<lb ed="#D" n="31" break="no"/>niam apostolis collata fuit gratia Christi secundum
+              <lb ed="#D" n="32"/>magnam eius plenitudinem Et ita Paulus ait Rom.
+              <lb ed="#D" n="33"/>8. Nos autem primitias spiritus habentes, &amp;c. &amp;
+              <lb ed="#D" n="34"/>Apocal 21. dicitur, quod in ciuitate caelesti
+              Hieru<lb ed="#D" n="35" break="no"/>salem duodecim Apostoli sunt duodecim
+              funda<lb ed="#D" n="36" break="no"/>menta. Et 1. Corin. 6. dicit Paulus, An nescitis
+              <lb ed="#D" n="37"/>quoniam &amp; angelos iudicabimus? quod
+              interpre<lb ed="#D" n="38" break="no"/>tantur D. Thom. &amp; alij de bonis angelis, &amp; certe
+              <lb ed="#D" n="39"/>haec sententia videtur esse nimium perfuasa toti
+              Ec<lb ed="#D" n="40" break="no"/>clesiae a qua proinde non licet discedere.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

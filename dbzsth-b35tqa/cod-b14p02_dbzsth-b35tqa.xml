@@ -1,0 +1,670 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 118</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 118</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="564"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b35tqa"><!-- p1q118 -->
+        <head xml:id="dbzsth-b35tqa-Hd1e101">Quaestio 118</head>
+        <head xml:id="dbzsth-b35tqa-Hd1e103" type="question-title">De traductione hominis ex homine quantum ad animam</head>
+        <p xml:id="dbzsth-b35tqa-d1e106">
+          <lb ed="#D" n="35"/>QVAESTIO CXVIII.
+          <lb ed="#D" n="36"/>De traductione hominis ex homine
+          <lb ed="#D" n="37"/>quantum ad animam.
+        </p>
+        <p xml:id="dbzsth-b35tqa-d1e115">
+          <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="initial"/> Einde considerandum est de traductione
+          ho<lb ed="#D" n="39" break="no"/>minis es homine. Et primo quantum ad
+          ani<lb ed="#D" n="40" break="no"/>mam. Secundo quantum ad corpus.
+        </p>
+        <div xml:id="dbzsth-b35tqa-Dd1e125">
+          <head xml:id="dbzsth-b35tqa-Hd1e127">Articulus 1</head>
+          <head xml:id="dbzsth-b35tqa-Hd1e129" type="question-title">Utrum anima sensitiva traducatur cum semine</head>
+          <p xml:id="dbzsth-b35tqa-d1e132">
+            <lb ed="#D" n="41"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="42"/>Ftrum anima sensitiua traducatur cum semine?
+          </p>
+          <div xml:id="dbzsth-b35tqa-Dd1e139">
+            <head xml:id="dbzsth-b35tqa-Hd1e141">Summa textus</head>
+            <p xml:id="dbzsth-b35tqa-d1e143">
+              <lb ed="#D" n="43"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b35tqa-d1e148">
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Prima concl. Anima quae tamen sensitiua est,
+              vir<lb ed="#D" n="45" break="no"/>tute seminis comproducitar.
+            </p>
+            <p xml:id="dbzsth-b35tqa-d1e156">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Secunda concl. Haereticum est dicere, quod
+              ani<lb ed="#D" n="47" break="no"/>ma infellectiua traducatarcum semine.
+            </p>
+            <p xml:id="dbzsth-b35tqa-d1e164">
+              <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Tertia concl. Animae intellectiuae non sunt creatae ante
+              <lb ed="#D" n="49"/>corpora.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b35tqa-Dd1e173">
+            <head xml:id="dbzsth-b35tqa-Hd1e175">Commentarium</head>
+            <p xml:id="dbzsth-b35tqa-d1e177">
+              <lb ed="#D" n="50"/>COMMENTARIVM
+            </p>
+            <p xml:id="dbzsth-b35tqa-d1e182">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="initial"/> Hic articulus magnam disputandi materiam
+              <lb ed="#D" n="52"/>Suppeditabat, nisi ca quae in hoc loco in
+              du<cb ed="#D" n="b"/><lb ed="#D" n="53" break="no"/>bium verti poffunt, iam in superioribus a nobis dis-t
+              <lb ed="#D" n="54"/>putata fuissent,
+            </p>
+            <p xml:id="dbzsth-b35tqa-d1e195">
+              <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Circa primam &amp; secundam conclusionem nota
+              <lb ed="#D" n="56"/>locum egregium Gen 1. ca. vbi dicitur, Producat
+              <lb ed="#D" n="57"/>terra animam viuentem. At vero in 2. c. dicitur,
+              <lb ed="#D" n="58"/>Formauit igitur Dominus Deus hominem de limo
+              <lb ed="#D" n="59"/>terre, &amp; inspirauit in faciem cius spiraculum vitae
+              <lb ed="#D" n="60"/>Ex quibus testimonijs colligitur differentia aliarum
+              <lb ed="#D" n="61"/>animarum ab anima rationali. Illae enim a terra
+              pro<lb ed="#D" n="62" break="no"/>ductae sunt, haec vero a solo Deo inspirante spira.
+              <lb ed="#D" n="63"/>sculum vitae. Vide quae super dicta supt q. 75. ar. 3.
+              <lb ed="#D" n="64"/>Circa secundam conclusionem, vide etiam quae
+              di<lb ed="#D" n="65" break="no"/>cta sunt q. 90. per totam, &amp; q 45. ar. 5. Circa 3.
+              <lb ed="#D" n="66"/>concl. vide quae diximus q. 4q. ar. T. &amp; q. 61. ar. 2.
+              <lb ed="#D" n="67"/>de errore Orig. Quapropter de hac quaestione nihil
+              <lb ed="#D" n="68"/>amplius occurrit dicendum praeter ea quae Caie.
+              <lb ed="#D" n="69"/>hoc in loco aduertit, cuius doctrinam in gratiam
+              <lb ed="#D" n="70"/>nouitiorum Theologorum. &amp; eorum quibus
+              <lb ed="#D" n="71"/>tot libri non suppetunt, libuit hoc in loco
+              trans<lb ed="#D" n="72" break="no"/>ferre. Habet igitur in hunc modum Caiet. In
+              titu<lb ed="#D" n="73" break="no"/>lo articuli aduertit quod, cum semine, per inde est,
+              <lb ed="#D" n="74"/>lac si diceretur, Vtrum anima sensitiua
+              communice<lb ed="#D" n="75" break="no"/>tur a generante per hoc quod ab eo deciditur
+              se<lb ed="#D" n="76" break="no"/>men, ita quod in semine vehatur anima sensitiua
+              <lb ed="#D" n="77"/>formaliter, vel virtualiter.
+            </p>
+            <p xml:id="dbzsth-b35tqa-d1e248">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> In corpore articuli duo principaliter agit D.
+              <lb ed="#D" n="79"/>Tho. primae tractat opinionem, secundo respondet
+              <lb ed="#D" n="80"/>quaesito.
+            </p>
+            <p xml:id="dbzsth-b35tqa-d1e259">
+              <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Quantum ad primum duo fiunt. Primo
+              poni<lb ed="#D" n="82" break="no"/>tur ipsa opinio, quae tenet partem negatiuam
+              di<lb ed="#D" n="83" break="no"/>cens, Animam sensitiuam a solo Deo fieri: secundo
+              <lb ed="#D" n="84"/>reprehensio illius ex causis eius, quod est fieri
+              opor<lb ed="#D" n="85" break="no"/>tere per creationem scilicet simplicitate &amp; subsistentia
+              <lb ed="#D" n="86"/>simul. Cui enim baec duo sunt, oportet creari, &amp; cui
+              <lb ed="#D" n="87"/>Inon, non, nisi forte propter excellentiam ordinis
+              <lb ed="#D" n="88"/>rei factae, vt de gratia dicitur nam arguit, si haberet
+              <lb ed="#D" n="89"/>anima sensitiua hoc, crearetur, sed quia non habet,
+              <lb ed="#D" n="90"/>quod probatur quia est incorruptibilis, ergo.
+              Quo<lb ed="#D" n="91" break="no"/>ad secundum, conclusio responsiua est affirmatiua.
+              <lb ed="#D" n="92"/>Anima sensitiua causatur ab anima generantis
+              prin<lb ed="#D" n="93" break="no"/>cipaliter, &amp; a semine instrumentaliter. Haec
+              con<lb ed="#D" n="94" break="no"/>clusio intendit duo, Primum commune animae
+              sen<lb ed="#D" n="95" break="no"/>sitiuae, &amp; caeteris formis corporalibus scilicet quod sit
+              <lb ed="#D" n="96"/>ab agente corporeo. Secundum quod sit tali modo,
+              <lb ed="#D" n="97"/>scilicet per semen. Et quoad vtrumque probatur primo,
+              <lb ed="#D" n="98"/>quod ab agente corporeo quale est generans,
+              pro<lb ed="#D" n="99" break="no"/>batur ex principio pluries repetito: Forma quae sic
+              <lb ed="#D" n="100"/>solum est quia inest composito, fit ad factionem
+              <lb ed="#D" n="101"/>compositi, ergo ab agente corporeo: sed anima
+              sen<lb ed="#D" n="102" break="no"/>sitiua est huiusmodi, ergo. Antecedens probatur,
+              <lb ed="#D" n="103"/>quia fieri conuenit alicui eo modo quo esse.
+              Con<lb ed="#D" n="104" break="no"/>sequentia probatur, quia oportet vnumquodque
+              <lb ed="#D" n="105"/>fieri a simili: minor iam patet ex dictis, ergo.
+              Se<lb ed="#D" n="106" break="no"/>cundum vero probatur ex differentia inter agentia
+              <lb ed="#D" n="107"/>superioris ordinis &amp; inferioris sic: Inter corporalia
+              <lb ed="#D" n="108"/>agentia quanto virtuosius, tanto in distantius,
+              po<lb ed="#D" n="109" break="no"/>test, ergo viuentia possunt &amp; sine medio &amp; cum
+              <lb ed="#D" n="110"/>medio agere fibi similia, ergo per semen.
+              Antece<lb ed="#D" n="111" break="no"/>dens probatur, inductione in calido, &amp;c. Prima
+              <lb ed="#D" n="112"/>consequentia probatur, quia viuentia sunt
+              supre<lb ed="#D" n="113" break="no"/>ma corpora, &amp; consequenter virtuosissima.
+              Secun<lb ed="#D" n="114" break="no"/>da vero probatur, quia semen est illud medium quo
+              <lb ed="#D" n="115"/>generans attingit distans. Declaratur quoque in
+              li<lb ed="#D" n="116" break="no"/>tera consequens primae consequentiae. Et vltimo
+              <lb ed="#D" n="117"/>docetur quod nihil refert dicere, animam causari
+              <lb ed="#D" n="118"/>ex semine, aut a generante, quia se exigunt sicut
+              a<lb ed="#D" n="119" break="no"/>gens, &amp; instrumentum. Aduerte hic, quod probato
+              <lb ed="#D" n="120"/>quod anima sensitiua sit ab agente corporeo, quia
+              <lb ed="#D" n="121"/>compositum oportet a simili fieri, satis probatum
+              <lb ed="#D" n="122"/>est quod sit ab animali, quia oportet animal a sibi
+              <pb ed="#D" n="565"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>simili fieri. Non enim ab alio corporeo agente fieri
+              <lb ed="#D" n="2"/>intelligitur, quam a sibi simili. Et probato quod
+              a<lb ed="#D" n="3" break="no"/>gentia quae viuunt, possunt per semen sibi similia
+              <lb ed="#D" n="4"/>producere, satis probatum est, quod ita est de
+              fa<lb ed="#D" n="5" break="no"/>cto. In causis n. necessarijs etiam necessitate
+              phi<lb ed="#D" n="6" break="no"/>losophica vt sic, idem est possibile &amp; necessarium
+              <lb ed="#D" n="7"/>quoad rerum ordinem, secus quoad miracula.
+            </p>
+            <div xml:id="dbzsth-b35tqa-Dd1e373">
+              <head xml:id="dbzsth-b35tqa-Hd1e375">Dubium 1</head>
+              <head xml:id="dbzsth-b35tqa-Hd1e377" type="question-title">An semen sit activum animae sensitivae</head>
+              <p xml:id="dbzsth-b35tqa-d1e380">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="initial"/> Circa hanc conclusionem occurrit dubium
+                <lb ed="#D" n="9"/>ex Soto in 18. distinct. 2. libri, vbi tenens
+                <lb ed="#D" n="10"/>quod semen neque est actiuum generationis
+                sub<lb ed="#D" n="11" break="no"/>stantialis, neque organizationis, sed cuiusdam
+                <lb ed="#D" n="12"/>praeuiae alterationis tantum, dupliciter probat,
+                <lb ed="#D" n="13"/>quod semen non est actiuum animae sensitiuae.
+                <lb ed="#D" n="14"/>Primo sic. Semen aut causat animam in instanti
+                <lb ed="#D" n="15"/>generationis, aut ante: non ante quia habet
+                <lb ed="#D" n="16"/>rationem passiui: probatur quia est conuertibile
+                <lb ed="#D" n="17"/>de proximo in substantiam geniti. Nec in
+                instan<lb ed="#D" n="18" break="no"/>ti generationis: quia tunc non est, sed
+                conuerti<lb ed="#D" n="19" break="no"/>tur &amp; conuersum est simul in substantiam
+                geni<lb ed="#D" n="20" break="no"/>ti. Secundo sic. Imperfectius non est causa
+                acti<lb ed="#D" n="21" break="no"/>ua sufficiens perfectioris: sed semen cum
+                omni<lb ed="#D" n="22" break="no"/>bus suis spiritibus est imperfectius animali genito,
+                <lb ed="#D" n="23"/>ergo. Et si dicatur quod semen agit in virtute
+                se<lb ed="#D" n="24" break="no"/>minantis. Contra: Nihil agit in virtute non entis
+                <lb ed="#D" n="25"/>vt sic, sed animal a quo decisum est semen
+                respe<lb ed="#D" n="26" break="no"/>ctu generationis huius, est non ens, tum quia non
+                <lb ed="#D" n="27"/>est praesens, tum quia non esse pro tunc potest,
+                er<lb ed="#D" n="28" break="no"/>g0. Praeterea seminans &amp; semen sunt causae
+                acci<lb ed="#D" n="29" break="no"/>dentaliter ordinatae, ergo ad actionem seminis non
+                <lb ed="#D" n="30"/>concurrit virtus seminantis. Antecedens patet,
+                <lb ed="#D" n="31"/>quia vnum potest esse &amp; causare sine alio.
+                Conse<lb ed="#D" n="32" break="no"/>quentia probatur ex differentia inter causas
+                essen<lb ed="#D" n="33" break="no"/>tialiter &amp; accidentaliter ordinatas, quia illas
+                opor<lb ed="#D" n="34" break="no"/>tet simul concurrere, vt solem &amp; hominem, istas
+                <lb ed="#D" n="35"/>non, vt patrem &amp; auum.
+              </p>
+              <p xml:id="dbzsth-b35tqa-d1e444">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Deinde arguit, quod semen non sit actiuum
+                <lb ed="#D" n="37"/>organizationis, quia est vniforme, ab vniformi
+                <lb ed="#D" n="38"/>autem non prouenit tanta difformitas quanta
+                ap<lb ed="#D" n="39" break="no"/>paret in membris partibusque animalis. Ad omnia
+                <lb ed="#D" n="40"/>autem haec facillime patet responsio:
+                praenotan<lb ed="#D" n="41" break="no"/>dum tamen est quod Scot. supponit &amp; dicit
+                expres<lb ed="#D" n="42" break="no"/>se debere poni, quod semen est homogeneum, sed
+                <lb ed="#D" n="43"/>non probat, &amp; tamen cum hoc ponit ipsum
+                con<lb ed="#D" n="44" break="no"/>uerti ingenitum. Mihi ante ex Philosophorum
+                di<lb ed="#D" n="45" break="no"/>ctis omnino videtur hoc impossibile quoniam
+                du<lb ed="#D" n="46" break="no"/>plex apud Philosophos est de paterno semine
+                opi<lb ed="#D" n="47" break="no"/>nio. Alij n. putant nihil eius ingredi substantiam
+                <lb ed="#D" n="48"/>geniti, vt Aristoteles &amp; S. Tsto. &amp; hi quoad hoc possunt
+                <lb ed="#D" n="49"/>sustinere semen esse homogeneum. Alij vero
+                pu<lb ed="#D" n="50" break="no"/>tant semen distingui in partes grossiores &amp;
+                subti<lb ed="#D" n="51" break="no"/>liores: &amp; quod paternum semen secundum
+                ali<lb ed="#D" n="52" break="no"/>quam partem conuertitur in genitum, &amp;
+                secun<lb ed="#D" n="53" break="no"/>dum aliquam concurrit vt causa actiua. Et haec est
+                <lb ed="#D" n="54"/>opi. Alber. &amp; secundum hoc manifeste ponit
+                hae<lb ed="#D" n="55" break="no"/>terogeneum. Et reuera propter diuersitatem quae
+                <lb ed="#D" n="56"/>est inter spiritus &amp; reliquas partes seminis videtur
+                <lb ed="#D" n="57"/>haeterogeneum ponendum: componitur n. ex his
+                <lb ed="#D" n="58"/>semen sicut ex partibus integralibus cum sint
+                cor<lb ed="#D" n="59" break="no"/>pora actu existentia in eo.
+              </p>
+              <p xml:id="dbzsth-b35tqa-d1e500">
+                <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Ad primam ergo obiectionem Scoti dicitur,
+                <lb ed="#D" n="61"/>Semen agit in instanti generationis &amp; ante, nec
+                <lb ed="#D" n="62"/>est verum quod ante habeat rationem passiui
+                se<lb ed="#D" n="63" break="no"/>cundum se totum saltem, quoniam non est totum
+                <lb ed="#D" n="64"/>conuertibile in substantiam geniti, sed secundum
+                <lb ed="#D" n="65"/>partem, aut nihil. Vnde aut totum aut pars
+                rema<lb ed="#D" n="66" break="no"/>net in instanti generationis, &amp; sic non prohibetur
+                <lb ed="#D" n="67"/>ex hoc agere. Ad secundam vero optime
+                respon<lb ed="#D" n="68" break="no"/>sum est ex Aristotele 12. Mera. tex. 40. &amp; S. Tho. hic
+                <lb ed="#D" n="69"/>in corpore, &amp; ad secundum, &amp; ad primam
+                instan<lb ed="#D" n="70" break="no"/>tiam in oppositum dicitur, quod semen agere in
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>virtute seminantis potest dupliciter intelligi, vno
+                <lb ed="#D" n="72"/>modo quod sit constructio transitiua, &amp; sic non
+                di<lb ed="#D" n="73" break="no"/>cimus. Alio modo intransitiue, i. quod ipsa
+                vir<lb ed="#D" n="74" break="no"/>tus seminantis, non coniuncta, sed separata. In
+                <lb ed="#D" n="75"/>hoc enim vt in corpore articuli dicitur, excedunt
+                vi<lb ed="#D" n="76" break="no"/>uentia, quod ita habent tantum virtutes suas
+                con<lb ed="#D" n="77" break="no"/>iunctas: illa autem habent &amp; coniunctas &amp;
+                separa<lb ed="#D" n="78" break="no"/>tas, per decisionem tamen a coniunctis. Ex hoc enim
+                <lb ed="#D" n="79"/>sensu patet responsio ad instantiam primam: quia
+                <lb ed="#D" n="80"/>maior licet sit vera de agente in virtute alterius
+                <lb ed="#D" n="81"/>transitiue: non tamen intransitiue sicut est in
+                pro<lb ed="#D" n="82" break="no"/>posito. Ad secundam vero negatur antecedens, non
+                <lb ed="#D" n="83"/>n. semen &amp; seminans concurrunt ad genitum, vt
+                <lb ed="#D" n="84"/>pater &amp; auus, sed quemadmodum in litera
+                dici<lb ed="#D" n="85" break="no"/>tur, vt agens &amp; instrumentum agentis, sed
+                quo<lb ed="#D" n="86" break="no"/>niam duplex est instrumenti genus, quoddam
+                par<lb ed="#D" n="87" break="no"/>ticipans virtutem ab agente deriuatam in esse
+                per<lb ed="#D" n="88" break="no"/>manenti, quoddam vero in esse successiuo,
+                credi<lb ed="#D" n="89" break="no"/>tur &amp; male, quod instrumentum participans
+                vir<lb ed="#D" n="90" break="no"/>tutem actiuam in esse permanenti, non sit
+                instru<lb ed="#D" n="91" break="no"/>mentum, sed causa ipsa agens, cum tamen hoc
+                ni<lb ed="#D" n="92" break="no"/>hil refert. Ad probationem autem ex conditione
+                <lb ed="#D" n="93"/>causarum accidentaliter ordinatarum dicitur, quod
+                <lb ed="#D" n="94"/>non sufficit ad hoc quod aliqua duo se habeant vt
+                <lb ed="#D" n="95"/>causae accidentaliter ordinatae, quod non simul
+                <lb ed="#D" n="96"/>sint aut causent, sed exigitur, quod ambae sint verae
+                <lb ed="#D" n="97"/>causae, &amp; eiusdem ordinis, quorum neutrum hic
+                <lb ed="#D" n="98"/>saluatur, quia vt in 12. Meta. com. 24. Alex. dicit,
+                <lb ed="#D" n="99"/>instrumentum non causa agens, sed causae agentis
+                <lb ed="#D" n="100"/>organum dici debet, &amp; est &amp; quia causa agens
+                fa<lb ed="#D" n="101" break="no"/>cit sibi simile, instrumentum autem non sibi, sed
+                a<lb ed="#D" n="102" break="no"/>genti assimilat. Diuersitas autem ordinis inter
+                se<lb ed="#D" n="103" break="no"/>men &amp; seminantem, patet ex 12. Meta. &amp; ad
+                sen<lb ed="#D" n="104" break="no"/>sum, quia semen est imperfecti ordinis rerum &amp;
+                <lb ed="#D" n="105"/>causarum, viuens autem ipsum a quo deciditur
+                <lb ed="#D" n="106"/>perfecti est rerum &amp; causarum ordinis. Vnde
+                ma<lb ed="#D" n="107" break="no"/>nifeste patet quomodo discerni potest, quando duae
+                <lb ed="#D" n="108"/>causae non simul causantes se habent, vt
+                accidenta<lb ed="#D" n="109" break="no"/>liter ordinatae, &amp; quando non, attendendo ad
+                con<lb ed="#D" n="110" break="no"/>ditiones has. Et quare pater &amp; auus sunt causae
+                ac<lb ed="#D" n="111" break="no"/>cidentaliter ordinatae, quia vterque est eiusdem
+                <lb ed="#D" n="112"/>ordinis in essendo &amp; in causando, &amp; vterque est
+                <lb ed="#D" n="113"/>vere causa cum vterque generet sibi simile. Et
+                om<lb ed="#D" n="114" break="no"/>nino neuter agit in virtute alterius: setl semen
+                ge<lb ed="#D" n="115" break="no"/>nerat non sibi, sed animali, a quo decisum est
+                simi<lb ed="#D" n="116" break="no"/>le: &amp; ens &amp; causa est inferioris ordinis, quia ens
+                <lb ed="#D" n="117"/>imperfectum, &amp; causa instrumentalis est.
+              </p>
+              <p xml:id="dbzsth-b35tqa-d1e632">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium autem principale contra
+                organiza<lb ed="#D" n="119" break="no"/>tionem patet responsio ex litera in responsione ad
+                <lb ed="#D" n="120"/>secundum &amp; tertium. Dato n. quod semen sit
+                vni<lb ed="#D" n="121" break="no"/>forme formaliter, est tamen difforme virtualiter,
+                <lb ed="#D" n="122"/>secundum difformitatem eius a quo decisum est,
+                <lb ed="#D" n="123"/>&amp; cuius virtus est. Et ideo agit tantam
+                difformita<lb ed="#D" n="124" break="no"/>tem, &amp; inducit animam sensitiuam. In
+                responsio<lb ed="#D" n="125" break="no"/>ne ad tertium aduerte, quod calor caelestis,
+                anima<lb ed="#D" n="126" break="no"/>lis, &amp; elementaris, non est multiplex calor, sed
+                <lb ed="#D" n="127"/>vnus &amp; idem multiplicis agentis vim habens, prout
+                <lb ed="#D" n="128"/>subiacet principio actiuo elementari animali aut
+                <lb ed="#D" n="129"/>caelesti. Et de animali quidem &amp; elementari
+                habe<lb ed="#D" n="130" break="no"/>tur ex 2. de ani. contra Empedoclem, &amp; Aristot.
+                <lb ed="#D" n="131"/>docet, calorem animalem esse principium
+                augmen<lb ed="#D" n="132" break="no"/>ti, &amp; non elementarem, id est, vt ibi dicitur,
+                <lb ed="#D" n="133"/>calorem non secundum vim elementi sed
+                secun<lb ed="#D" n="134" break="no"/>dum vim animae. De caelesti autem &amp; virtuali
+                <lb ed="#D" n="135"/>habetur ex 12. Metaphy. commen. 18. vbi Auer.
+                <lb ed="#D" n="136"/>vult calores hos distingui sicut calorem ignis a
+                ca<lb ed="#D" n="137" break="no"/>lorem aeris. Constat autem quod calor
+                elementa<lb ed="#D" n="138" break="no"/>ris &amp; artificialis non sunt duo calores, sed
+                distin<lb ed="#D" n="139" break="no"/>guuntur tantum, quia iste regulatur arte, ille
+                ab<lb ed="#D" n="140" break="no"/>solute agit, ergo.
+                <pb ed="#D" n="566"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>In responsione ad quartum poterat dubitari ad
+                <lb ed="#D" n="2"/>hominem, quia in q. 3. de potentia, ar. 9. ad 16.
+                <lb ed="#D" n="3"/>dicitur; Virtus quae est in semine remanet etiam
+                ad<lb ed="#D" n="4" break="no"/>ueniente anima rationali, &amp; similiter spiritus, &amp;
+                <lb ed="#D" n="5"/>quae erat corporis formatiua efficitur regitiua. Hic
+                <lb ed="#D" n="6"/>vero dicitur, quod non remanet. Ad hoc breuiter
+                <lb ed="#D" n="7"/>dicitur, quod quia remanet formaliter &amp; desinit
+                <lb ed="#D" n="8"/>materialiter, i. remanet secundum speciem, &amp;
+                cor<lb ed="#D" n="9" break="no"/>rumpitur secundum numerum, ideo diuersimode
+                <lb ed="#D" n="10"/>locutus inuenitur: hic tenet quod corrumpitur illa
+                <lb ed="#D" n="11"/>vis numero, ibi vero quod manet secundum
+                spe<lb ed="#D" n="12" break="no"/>ciem, quia vis regitiua &amp; factiua corporis existens
+                <lb ed="#D" n="13"/>in parte primo producta, puta in corde, est quasi
+                <lb ed="#D" n="14"/>eiusdem rationis cum virtute seminis. Et propterea
+                <lb ed="#D" n="15"/>vis seminis excellentius saluata in illa parte, quam
+                <lb ed="#D" n="16"/>in ipso semine, dicitur manere, quia scilicet non per se,
+                <lb ed="#D" n="17"/>sed per accidens corrumpitur, sicut dispositiones
+                <lb ed="#D" n="18"/>inductae pro forma generanda dicuntur manere, &amp;
+                <lb ed="#D" n="19"/>non corrumpi nisi per accidens, quia in meliori esse
+                <lb ed="#D" n="20"/>adueniunt. Hanc autem esse mentem D. Tho.
+                pa<lb ed="#D" n="21" break="no"/>ret ibi, vbi idem de hac virtute, spiritibus, &amp;
+                disposi<lb ed="#D" n="22" break="no"/>tionibus iudicium esse dicit, Hactenus Caiet. dixit
+                <lb ed="#D" n="23"/>erudite &amp; subtiliter. Quapropter meruit vt a nobis
+                <lb ed="#D" n="24"/>de verbo ad verbum transferretur ne nobis
+                arro<lb ed="#D" n="25" break="no"/>garemus quod ipse meditatus fuerat.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b35tqa-Dd1e748">
+          <head xml:id="dbzsth-b35tqa-Hd1e750">Articulus 2</head>
+          <head xml:id="dbzsth-b35tqa-Hd1e752" type="question-title">Utrum anima intellectiva causetur ex semine</head>
+          <p xml:id="dbzsth-b35tqa-d1e755">
+            <lb ed="#D" n="26"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="27"/>Vtrum anima intellectiua causetur
+            <lb ed="#D" n="28"/>ex semine?
+          </p>
+          <div xml:id="dbzsth-b35tqa-Dd1e764">
+            <head xml:id="dbzsth-b35tqa-Hd1e766">Summa textus</head>
+            <p xml:id="dbzsth-b35tqa-d1e768">
+              <lb ed="#D" n="29"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b35tqa-d1e773">
+              <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Harericum est dicere, quod anima
+              in<lb ed="#D" n="31" break="no"/>tellectiua traducatur cum semine.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b35tqa-Dd1e782">
+            <head xml:id="dbzsth-b35tqa-Hd1e784">Commentarium</head>
+            <p xml:id="dbzsth-b35tqa-d1e786">
+              <lb ed="#D" n="32"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b35tqa-d1e791">
+              <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="initial"/> In hoc art. D. Tho. supposito eo quod a nobis
+              <lb ed="#D" n="34"/>super. probatum est, animam esse immortalem
+              <lb ed="#D" n="35"/>ex natura sua, idque esse secundum fidem
+              catho<lb ed="#D" n="36" break="no"/>licam, euidentes facit demonstrationes
+              ostenden<lb ed="#D" n="37" break="no"/>tes conclusionem articu. Caiet. autem super hunc
+              <lb ed="#D" n="38"/>articulum ita meditatur. Conclusio Di. Tho.
+              clau<lb ed="#D" n="39" break="no"/>dit in se duo, s &amp; quod anima intellectiua non
+              <lb ed="#D" n="40"/>traducitur cum semine, &amp; quod oppositum est
+              hae<lb ed="#D" n="41" break="no"/>reticum. Et probatur in litera primum dupliciter,
+              <lb ed="#D" n="42"/>deinde vtrumque simul. Et quoniam semen est
+              m<lb ed="#D" n="43" break="no"/>strumentum participans virtutem agentis in esse
+              <lb ed="#D" n="44"/>permanenti, oportet viam seminis aliquid habere ex
+              <lb ed="#D" n="45"/>conditione ipsius seminis, &amp; aliquid ex ratione
+              for<lb ed="#D" n="46" break="no"/>mae agentis, cuius est instrumentum propterea in litera
+              <lb ed="#D" n="47"/>duplex ratio affertur Prima tenens se ex
+              conditio<lb ed="#D" n="48" break="no"/>ne seminis, secunda ex ratione formae hominis qua
+              <lb ed="#D" n="49"/>agit ad generationem per semen, vt sic ex parte
+              <lb ed="#D" n="50"/>causae efficientis sufficienter ostendatur, quod non
+              <lb ed="#D" n="51"/>potest anima intellectiua per semen fieri, &amp;
+              de<lb ed="#D" n="52" break="no"/>mum ex parte termini, i ipsius animae
+              intellecti<lb ed="#D" n="53" break="no"/>uae. In tertia ratione non solum idem probatur,
+              <lb ed="#D" n="54"/>sed ad haeresim deducitur oppositum. Et ratio est,
+              <lb ed="#D" n="55"/>quia virtus materialis non potest terminare
+              actio<lb ed="#D" n="56" break="no"/>nem suam ad effectum immaterialem: virtus
+              semi<lb ed="#D" n="57" break="no"/>nis est materialis, anima intellectiua, est
+              immate<lb ed="#D" n="58" break="no"/>rialis, ergo. Maior patet, &amp; minor pro prima
+              par<lb ed="#D" n="59" break="no"/>te:
+            </p>
+            <p xml:id="dbzsth-b35tqa-d1e853">Pro secunda vero probatur, Quia habet
+              ope<lb ed="#D" n="60" break="no"/>rationem in qua non communicat corpus, ergo.
+              <lb ed="#D" n="61"/>Sed aduerte hic, quod quia posset aliquis dicere,
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="62"/>quod etsi semen quoniam materiale est, non possit
+              <lb ed="#D" n="63"/>virtute propria producere animam intellectiuam
+              <lb ed="#D" n="64"/>tamen virtute principalis agentis immaterialis
+              <lb ed="#D" n="65"/>potest, sicut dicitur de phantasmate, quod etsi
+              <lb ed="#D" n="66"/>non possit producere speciem intelligibilem,
+              ta<lb ed="#D" n="67" break="no"/>men virtute intellectus agentis, qui est
+              immate<lb ed="#D" n="68" break="no"/>rialis, potest in effectum immaterialem. Idcirco
+              <lb ed="#D" n="69"/>D. Thom. ex hac ratione excludens talem viam
+              <lb ed="#D" n="70"/>probat, quod semen non agit in virtute agentis
+              <lb ed="#D" n="71"/>immaterialis vt sic, quamuis agat in virtute
+              for<lb ed="#D" n="72" break="no"/>mae, quae est immaterialis. Anima enim intellectiua
+              <lb ed="#D" n="73"/>licet in se sit simplex &amp; immaterialis formaliter,
+              <lb ed="#D" n="74"/>quia tamen praehabet eminenter quidquid aliae
+              <lb ed="#D" n="75"/>formae materiales habent, sicut tetragonum,
+              rri<lb ed="#D" n="76" break="no"/>gonum: ideo distinguitur in seipsam, inquantum
+              <lb ed="#D" n="77"/>est actus corporis, &amp; seipsam inquantum excedit
+              <lb ed="#D" n="78"/>corpus. Et primo habet organa corporea,
+              secun<lb ed="#D" n="79" break="no"/>do vero nullo vtitur corporeo organo, primo
+              mo<lb ed="#D" n="80" break="no"/>do est principium omnium actionum
+              pertinen<lb ed="#D" n="81" break="no"/>tium ad partem sensitiuam, &amp; vegetatiuam,
+              se<lb ed="#D" n="82" break="no"/>cundo vero modo est principium pertinentium ad
+              <lb ed="#D" n="83"/>intellectionem vnde cum seminatio, &amp; generatio
+              <lb ed="#D" n="84"/>exerceatur per corporeum organum, consequens
+              <lb ed="#D" n="85"/>est quod conueniat animae inquantum est actus
+              <lb ed="#D" n="86"/>corporis, &amp; sic est ab anima immateriali sed non
+              <lb ed="#D" n="87"/>inquantum immaterialis est, actio autem intellectus
+              <lb ed="#D" n="88"/>agentis qua agit ad species intelligibiles, non
+              exer<lb ed="#D" n="89" break="no"/>cetur per organum, sed est actio formae materialis
+              <lb ed="#D" n="90"/>inquantum immaterialis est, quia non in quantum
+              <lb ed="#D" n="91"/>vtitur organo corporeo.
+            </p>
+            <p xml:id="dbzsth-b35tqa-d1e927">Tertia autem ratio
+              pro<lb ed="#D" n="92" break="no"/>bans integraliter oppositam conclusionem, est,
+              <lb ed="#D" n="93"/>Anima intellectiua est substantia subsistens &amp;
+              im<lb ed="#D" n="94" break="no"/>materialis, ergo sibi debetur &amp; esse &amp; fieri
+              pro<lb ed="#D" n="95" break="no"/>prium, &amp; per creationem solum, ergo ipsam
+              ge<lb ed="#D" n="96" break="no"/>nerari per semen, est ipsam non subsistere, ergo esse
+              <lb ed="#D" n="97"/>corruptibilem, ergo haeresis. Antecedens
+              suppo<lb ed="#D" n="98" break="no"/>nitur, consequentia probatur, deducendo singulas
+              <lb ed="#D" n="99"/>partes consequentis ex singulis antecedentis scilicet sibi
+              <lb ed="#D" n="100"/>deberi &amp; esse ac fieri ex subsistentia, &amp; per
+              creatio<lb ed="#D" n="101" break="no"/>nem tantum ex immaterialitate adiuncta. Si enim
+              <lb ed="#D" n="102"/>aliquid subsistit est ipsum quod est sed tamen si est
+              <lb ed="#D" n="103"/>materiale potest per generationem fieri vt patet
+              <lb ed="#D" n="104"/>de hoc homine &amp; illo boue: sed si cum substantia
+              <lb ed="#D" n="105"/>habeat immaterialitatem, seu quod ei aequiualet
+              <lb ed="#D" n="106"/>in proposito, simplicitatem, non potest nisi per
+              <lb ed="#D" n="107"/>creationem fieri: eo quod omnis generatio
+              con<lb ed="#D" n="108" break="no"/>gregat inter subiectum praesuppositum &amp; formam:
+              <lb ed="#D" n="109"/>&amp; consequenter praehabet geniti materiam &amp;
+              com<lb ed="#D" n="110" break="no"/>ponit Secunda vero consequentia patet ex
+              destru<lb ed="#D" n="111" break="no"/>ctione consequentis ad destructionem
+              anteceden<lb ed="#D" n="112" break="no"/>tis primae consequentiae: ponere enim animam
+              gene<lb ed="#D" n="113" break="no"/>rari, destruit ipsam solam per creationem fieri
+              <lb ed="#D" n="114"/>quod erat consequens ad subsistentiam
+              immate<lb ed="#D" n="115" break="no"/>rialem in antecedenti assumptam.
+            </p>
+            <div xml:id="dbzsth-b35tqa-Dd1e983">
+              <head xml:id="dbzsth-b35tqa-Hd1e985">Dubium 1</head>
+              <head xml:id="dbzsth-b35tqa-Hd1e987" type="question-title">An semen humanum agat in virtute animae intellectivae</head>
+              <p xml:id="dbzsth-b35tqa-d1e990">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="initial"/> Circa hanc partem occurrit dubium
+                simplici<lb ed="#D" n="117" break="no"/>ter, &amp; ad hominem simul. Semen humanum
+                <lb ed="#D" n="118"/>disponit materiam pro anima intellectiua
+                disposi<lb ed="#D" n="119" break="no"/>tione necessitante, ergo agit in virtute animae
+                intel<lb ed="#D" n="120" break="no"/>lectiuae vt sic. Antecedens patet &amp; consequentia
+                <lb ed="#D" n="121"/>patet quia vis animae sensitiuae non potest
+                necessita<lb ed="#D" n="122" break="no"/>re intellectiuam cum sit altioris ordinis. Et expresse
+                <lb ed="#D" n="123"/>hoc dicitur a Sancto Thoma in q. 3. de potentia ar. 9 ad 5. Ad
+                <lb ed="#D" n="124"/>hoc dicitur, quod animam Sortis intellectiuam, vt
+                <lb ed="#D" n="125"/>intellectiuam, esse actum corporis, potest dupliciter
+                <lb ed="#D" n="126"/>intelligi, vno modo quod reduplicetur ratio
+                forma<lb ed="#D" n="127" break="no"/>lis &amp; sic est falsum: sic n. nullo corporeo organo
+                vti<lb ed="#D" n="128" break="no"/>tur, alio modo vt reduplicerur conditio ipsius
+                ani<lb ed="#D" n="129" break="no"/>mae generantis, &amp; sic est verum, quoniam entitas
+                <lb ed="#D" n="130"/>illa immaterialis animae intellectiuae, est actus
+                cor<lb ed="#D" n="131" break="no"/>poris. Et iuxta hoc potest &amp; concedi &amp; negari,
+                ani<pb ed="#D" n="567"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>mam rationalem generantis habere aliquod
+                orga<lb ed="#D" n="2" break="no"/>num, quoniam secundum conditionem habet
+                orga<lb ed="#D" n="3" break="no"/>num. Et sic semen disponit vt instrumentum animae
+                <lb ed="#D" n="4"/>intellectiuae vt sic, quantum ad conditionem quam
+                <lb ed="#D" n="5"/>de facto habent, secundum vero rationem suam non
+                <lb ed="#D" n="6"/>debetur sibi organum. Et propterea se men in
+                vir<lb ed="#D" n="7" break="no"/>tute etiam animae intellectiuae non potest in animam
+                <lb ed="#D" n="8"/>intellectiuam, sed in dispositiones materiae, quae
+                re<lb ed="#D" n="9" break="no"/>spiciunt animam inducendam, non secundum suam
+                <lb ed="#D" n="10"/>formalitatem, qua nullo vtitur corporeo organo
+                <lb ed="#D" n="11"/>aut dispositione, sed secundum suam conditionem
+                <lb ed="#D" n="12"/>qua est perfectio &amp; actus corporis: vt sic terminus
+                <lb ed="#D" n="13"/>proprius actionis respondeat principio. Quia enim
+                <lb ed="#D" n="14"/>principium actionis non est anima intellectiua
+                ab<lb ed="#D" n="15" break="no"/>solute, sed secundum conditionem qua est actus
+                <lb ed="#D" n="16"/>corporis, ideo terminus actionis sui instrumenti,
+                <lb ed="#D" n="17"/>non est anima intellectiua absolute, sed secundum
+                <lb ed="#D" n="18"/>conditionem qua est actus corporis, i. secundum
+                <lb ed="#D" n="19"/>dispositiones &amp; vnionem vt inferius patebit clarius
+                <lb ed="#D" n="20"/>non repugnant haec dictis in litera, quae de anima
+                <lb ed="#D" n="21"/>intellectiua absolute &amp; formaliter loquitur.
+              </p>
+              <p xml:id="dbzsth-b35tqa-d1e1076">
+                <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> In Responsione ad tertium aduerte, quod
+                <lb ed="#D" n="23"/>quia positio ista distinguit corporeum generans
+                <lb ed="#D" n="24"/>compositum dispositum, disponendo materiam ab
+                <lb ed="#D" n="25"/>introducente formam, quod ab Arist, reprobatur.
+                <lb ed="#D" n="26"/>destruendo ideas, quas ad hoc ponebat Plato;
+                idcir<lb ed="#D" n="27" break="no"/>co ne videamur incidere in id quod
+                reprehendi<lb ed="#D" n="28" break="no"/>mus, ab ipso Arist, facta est exceptio de forma
+                ho<lb ed="#D" n="29" break="no"/>minis inquantum homo, &amp; assignata est ratio ex
+                <lb ed="#D" n="30"/>parte termini, quia intellectus habet operationem
+                <lb ed="#D" n="31"/>in qua non communicat corpus, ergo, non
+                educi<lb ed="#D" n="32" break="no"/>tur de potentia alicuius materiae, ergo venit
+                defo<lb ed="#D" n="33" break="no"/>ris: &amp; sic nullum inueniri potest corporeum agens
+                <lb ed="#D" n="34"/>respectu ipsius. Et cum manifeste semen humanum
+                <lb ed="#D" n="35"/>agat, consequens est quod disponat, &amp; aliunde
+                <lb ed="#D" n="36"/>mens veniat. Neque potest similiter fieri exceptio
+                <lb ed="#D" n="37"/>de alijs formis, quia rescectu earum inueniri potest
+                <lb ed="#D" n="38"/>sufficiens agens corporeum per transmutationem
+                <lb ed="#D" n="39"/>materiae. Nulla n. aliarum habet operationem
+                abs<lb ed="#D" n="40" break="no"/>que organo corporalis materiae. Et idcirco merito
+                <lb ed="#D" n="41"/>potest de materiae potentia educi ac per hoc non
+                <lb ed="#D" n="42"/>est opus idea. S. Thom. vero hic, videtur aliam
+                tan<lb ed="#D" n="43" break="no"/>gere rationem huius exceptionis ex parte agentis,
+                <lb ed="#D" n="44"/>quia, s. Deus &amp; naturalia agentia se habent sicut
+                a<lb ed="#D" n="45" break="no"/>gens principale &amp; instrumentale. Ideae autem &amp;
+                <lb ed="#D" n="46"/>agentia naturalia se haberent potius vt agentia
+                dis<lb ed="#D" n="47" break="no"/>parata, eo quod naturalia non agunt mota ab ideis,
+                <lb ed="#D" n="48"/>sed veraque proprijs virtutibus non subordinatis
+                <lb ed="#D" n="49"/>inter se, quamuis quoad effectus agerent: sed omnia
+                <lb ed="#D" n="50"/>agunt mota a Deo ad actiones &amp;c. vt supra dictum
+                <lb ed="#D" n="51"/>est. Et ideo non inconuenit Dei actionem
+                termina<lb ed="#D" n="52" break="no"/>ri ad formam, &amp; naturae ad materiam: quoniam
+                <lb ed="#D" n="53"/>non vt duo agentia, sed vt agens &amp; agentis
+                instru<lb ed="#D" n="54" break="no"/>mentum concurrunt: quae non duo, sed vnum
+                com<lb ed="#D" n="55" break="no"/>pletum agens constituunt.
+              </p>
+              <p xml:id="dbzsth-b35tqa-d1e1153">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> In Responsione ad quartum aduerte primo
+                <lb ed="#D" n="57"/>quod ad hoc quod aliquid dicatur effectiue
+                produ<lb ed="#D" n="58" break="no"/>cere aliquod compositum, non exigitur, quod
+                fa<lb ed="#D" n="59" break="no"/>ciat omnes eius partes, nec requiritur quod faciat
+                <lb ed="#D" n="60"/>aliquam eius partem: sed sufficit quod effectiue
+                <lb ed="#D" n="61"/>causet coniunctionem partium, ex qua resultet
+                il<lb ed="#D" n="62" break="no"/>lud compositum. Declarantur singula, primo quod
+                <lb ed="#D" n="63"/>non requiritur, quod faciat omnes partes;
+                alio<lb ed="#D" n="64" break="no"/>quin nullum agens naturale faceret aliquod
+                com<lb ed="#D" n="65" break="no"/>positum: quia non facit materiam, secundo quod
+                <lb ed="#D" n="66"/>non aliquam eius partem: alioquin dealbans
+                arti<lb ed="#D" n="67" break="no"/>ficialiter parietem, non diceretur facere parietem
+                <lb ed="#D" n="68"/>album, quia nec parietem, nec albedinem facit,
+                <lb ed="#D" n="69"/>sed addit vnum alteri: Et vniuersaliter si formae
+                <lb ed="#D" n="70"/>praeexisterent per seipsas ante generationem: &amp;
+                ge<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>nerans esset tantae virtutis, vt generando
+                coniun<lb ed="#D" n="72" break="no"/>ger et formam cum materia, nihilominus esset
+                cau<lb ed="#D" n="73" break="no"/>sa illius compositi, puta, bouis, si forma bouis
+                prae<lb ed="#D" n="74" break="no"/>existeret. Et ex hac conditionali patet tertium, in
+                <lb ed="#D" n="75"/>quo clauduntur duo prima.
+              </p>
+              <p xml:id="dbzsth-b35tqa-d1e1202">Aduerte secundo quod
+                <lb ed="#D" n="76"/>in generatione hominis, sunt duae actiones, &amp; duo
+                <lb ed="#D" n="77"/>termini intrinseci earum: actio quidem vna est
+                <lb ed="#D" n="78"/>simplex emanatio seu creatio a prima causa, Deo
+                <lb ed="#D" n="79"/>glorioso. Altera autem est seminis, vt
+                instru<lb ed="#D" n="80" break="no"/>mentum animae intellectiuae modo exposito, seu
+                <lb ed="#D" n="81"/>(quod est idem) hominis generantis inquantum
+                <lb ed="#D" n="82"/>homo: Terminorum autem distinctio ex co
+                pa<lb ed="#D" n="83" break="no"/>tet, quod anima intellectiua in instanti quo fit,
+                <lb ed="#D" n="84"/>sortitur duo scilicet esse, quia est: &amp; modum essendi,
+                <lb ed="#D" n="85"/>quia inest corpori seu materiae corporali, vt actus
+                <lb ed="#D" n="86"/>in eo cuius est actus substantialis. Talis autem
+                <lb ed="#D" n="87"/>modus essendi seu inesse, potest sumi dupliciter,
+                <lb ed="#D" n="88"/>vno modo pro relatione actualis vnionis inter
+                <lb ed="#D" n="89"/>animam &amp; materiam. Alio modo pro
+                fundamen<lb ed="#D" n="90" break="no"/>to illius, quod nihil aliud est, quam materiam esse
+                <lb ed="#D" n="91"/>actu formaliter per animam, quod pertinet ad
+                ge<lb ed="#D" n="92" break="no"/>nus substantiae, non relationis. Sed rursus istud
+                in<lb ed="#D" n="93" break="no"/>esse, seu vnio fundamentaliter potest vtrinque
+                ac<lb ed="#D" n="94" break="no"/>cipi scilicet ex parte formae quia est animam esse, qua
+                <lb ed="#D" n="95"/>formaliter materia est actu in specie substantiae
+                hu<lb ed="#D" n="96" break="no"/>manae, &amp; ex parte materiae: quia est materiam esse
+                <lb ed="#D" n="97"/>actu per animam, &amp;c. vnde applicando singula
+                sin<lb ed="#D" n="98" break="no"/>gulis, dicendum est primo, quod anima rationalis
+                <lb ed="#D" n="99"/>ratione sui esse est terminus intrinsecus creationis
+                <lb ed="#D" n="100"/>in instanti primo quo Petrus incipit esse: quoad
+                <lb ed="#D" n="101"/>suum vero modum essendi, seu inesse non
+                termi<lb ed="#D" n="102" break="no"/>nat creationem, nisi concomitanter, &amp; inquantum
+                <lb ed="#D" n="103"/>illud inesse se habet ex parte animae.
+              </p>
+              <p xml:id="dbzsth-b35tqa-d1e1265">Dicendum est
+                <lb ed="#D" n="104"/>secundo quod eadem anima rationalis quoad esse
+                <lb ed="#D" n="105"/>seu vnionem, &amp;c. vt se tenet ex parte materiae, est
+                <lb ed="#D" n="106"/>proprius terminus actionis seminis humani, ita,
+                <lb ed="#D" n="107"/>quod ab eo effectiue causatur per se &amp; directe,
+                <lb ed="#D" n="108"/>quoniam propria actio humani seminis,
+                termina<lb ed="#D" n="109" break="no"/>tur ad hoc quod materia subsit animae intellectiuae
+                <lb ed="#D" n="110"/>de foris aduenienti: hoc enim operatur, &amp; non
+                fru<lb ed="#D" n="111" break="no"/>stra tanto tempore natura laborat, vnde si proprie
+                <lb ed="#D" n="112"/>loqui volumus anima ipsa est terminus creationis,
+                <lb ed="#D" n="113"/>vnio vero animae &amp; corporis est terminus
+                genera<lb ed="#D" n="114" break="no"/>tionis. Et quia non ex anima rationali, neque ex
+                <lb ed="#D" n="115"/>materia, sed ex vnione earum resultat tertia
+                enti<lb ed="#D" n="116" break="no"/>tas scilicet humanitas: apud ponentes tertiam
+                entita<lb ed="#D" n="117" break="no"/>tem, vel saltem in tali vnione consistit compositum
+                <lb ed="#D" n="118"/>quod est homo; ideo iungendo haec cum antedictis
+                <lb ed="#D" n="119"/>sequitur quod quia homo mediante suo semine
+                <lb ed="#D" n="120"/>causat actiue coniunctionem animae intellectiuae
+                <lb ed="#D" n="121"/>cum materia corporali: ex vel in qua vnione
+                con<lb ed="#D" n="122" break="no"/>sistit compositum scilicet homo: quod homo vere
+                ge<lb ed="#D" n="123" break="no"/>nerat hominem quamuis neutram partem faciat. Ex
+                <lb ed="#D" n="124"/>his tu solers disputator distinguendo quoad esse
+                <lb ed="#D" n="125"/>vel inesse: distinguas quod generationem oportet
+                <lb ed="#D" n="126"/>habere terminum formalem, quoad inesse, non
+                <lb ed="#D" n="127"/>quoad esse, &amp; similiter quoad similia, videas S.
+                <lb ed="#D" n="128"/>Tho in q. 3. de potentia ar. 9. &amp; inuenies haec
+                <lb ed="#D" n="129"/>consona vero.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b35tqa-Dd1e1327">
+          <head xml:id="dbzsth-b35tqa-Hd1e1329">Articulus 3</head>
+          <head xml:id="dbzsth-b35tqa-Hd1e1331" type="question-title">Utrum animae humanae fuerint creatae simul a principio mundi</head>
+          <p xml:id="dbzsth-b35tqa-d1e1334">
+            <lb ed="#D" n="130"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="131"/>Vtrum anima humana fuerint creata
+            <lb ed="#D" n="132"/>simul a principio mandi?
+          </p>
+          <div xml:id="dbzsth-b35tqa-Dd1e1343">
+            <head xml:id="dbzsth-b35tqa-Hd1e1345">Summa textus</head>
+            <p xml:id="dbzsth-b35tqa-d1e1347">
+              <lb ed="#D" n="133"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b35tqa-d1e1352">
+              <lb ed="#D" n="134"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est negatiua &amp; certa secundum fidem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b35tqa-Dd1e1359">
+            <head xml:id="dbzsth-b35tqa-Hd1e1361">Commentarium</head>
+            <p xml:id="dbzsth-b35tqa-d1e1363">
+              <pb ed="#D" n="568"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b35tqa-d1e1372">
+              <lb ed="#D" n="2"/>Irca hunc articulum plurima dicta sunt in
+              su<lb ed="#D" n="3" break="no"/>perioribus q. 47. art. 2. &amp; q. 61. art. 3. multa
+              <lb ed="#D" n="4"/>diximus de errore Origenis.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

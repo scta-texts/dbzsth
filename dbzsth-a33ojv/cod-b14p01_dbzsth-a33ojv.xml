@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 42</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 42</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="408"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a33ojv"><!-- p1q42 -->
+        <head xml:id="dbzsth-a33ojv-Hd1e101">Quaestio 42</head>
+        <head xml:id="dbzsth-a33ojv-Hd1e103" type="question-title">De aequalitate personarum</head>
+        <p xml:id="dbzsth-a33ojv-d1e106">
+          <lb ed="#D" n="49"/>QVAESTIO XLII.
+          <lb ed="#D" n="50"/>De aequalitate personarum.
+        </p>
+        <div xml:id="dbzsth-a33ojv-Dd1e113">
+          <head xml:id="dbzsth-a33ojv-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a33ojv-Hd1e117" type="question-title">Utrum aequalitas habeat locum in divinis</head>
+          <p xml:id="dbzsth-a33ojv-d1e120">
+            <lb ed="#D" n="51"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="52"/>Vtrum aequalitas habeat locum in diuinis?
+          </p>
+          <div xml:id="dbzsth-a33ojv-Dd1e127">
+            <head xml:id="dbzsth-a33ojv-Hd1e129">Summa textus</head>
+            <p xml:id="dbzsth-a33ojv-d1e131">
+              <lb ed="#D" n="53"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a33ojv-d1e136">
+              <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Est vnica Conclusio. Necesse est ponere aequalitatem
+              <lb ed="#D" n="55"/>in diuinis personis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a33ojv-Dd1e145">
+            <head xml:id="dbzsth-a33ojv-Hd1e147">Commentarium</head>
+            <p xml:id="dbzsth-a33ojv-d1e149">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="56"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a33ojv-d1e156">
+              <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo nota primum, quod de materia
+              <lb ed="#D" n="58"/>huius quaestionis agitur in 1. d. 19.
+              <lb ed="#D" n="59"/>Conclusio huius articuli est certa secundum
+              fi<lb ed="#D" n="60" break="no"/>dem, &amp; definitur in symbolo Athanasii, vt refer<lb ed="#D" n="61" break="no"/>tur in argumento sed contra. Et ad Philip 2. dicitur
+              <lb ed="#D" n="62"/>de filio. Non rapinam arbitratus est, esse se
+              aequa<lb ed="#D" n="63" break="no"/>lem Deo. &amp; idem est omnino de Spiritu sancto.
+              <lb ed="#D" n="64"/>Item Ioan. 8. &amp; ro. dicitur, quod Pater &amp; filius funt
+              <lb ed="#D" n="65"/>vnum. Et I. Ioan. 4. dicitur, quod omnes tres
+              per<lb ed="#D" n="66" break="no"/>sonae sunt vnum, id est habent eandem essentiam,
+              <lb ed="#D" n="67"/>perfectionem, &amp; virtutem.
+            </p>
+            <div xml:id="dbzsth-a33ojv-Dd1e183">
+              <head xml:id="dbzsth-a33ojv-Hd1e185">Dubium 1</head>
+              <head xml:id="dbzsth-a33ojv-Hd1e187" type="question-title">Utrum aequalitas in divinis personis sit relatio realis</head>
+              <p xml:id="dbzsth-a33ojv-d1e190">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur circa solutionem ad quartum,
+                <lb ed="#D" n="69"/>Vtrum aequalitas in diuinis personis sit
+                rela<lb ed="#D" n="70" break="no"/>tio realis? &amp; eadem quaestio est de similitudine.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e200">
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Probatur pars affirmatiua. Primo, aequalitas in
+                <lb ed="#D" n="72"/>diuinis habet extrema realia &amp; realiter distincta,
+                er<lb ed="#D" n="73" break="no"/>go est relatio realis. Antecedens patet. Quia
+                extre<lb ed="#D" n="74" break="no"/>ma aequalitatis sunt diuinae personae. Consequentia
+                <lb ed="#D" n="75"/>probatur. Quia ad relationem realem requiruntur,
+                <lb ed="#D" n="76"/>&amp; sufficiunt hae duae conditiones, scilicet, quod
+                <lb ed="#D" n="77"/>extrema sint realia, &amp; quod realiter
+                distinguan<lb ed="#D" n="78" break="no"/>tur.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e221">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Si dicas, quod praeter has duas conditiones
+                re<lb ed="#D" n="80" break="no"/>quiritur quod fundamentum sit realiter distinctum
+                <lb ed="#D" n="81"/>in vtroque extremo, fundamentum autem
+                aequali<lb ed="#D" n="82" break="no"/>tatis diuinae est diuina essentia, quae non
+                distingui<lb ed="#D" n="83" break="no"/>tur realiter in diuinis personis.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e236">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Contra arguitur secundo. Relationes
+                diuina<lb ed="#D" n="85" break="no"/>rum personarum, vt paternitas &amp; filiatio &amp;c. sunt
+                <lb ed="#D" n="86"/>reales, &amp; tamen fundamentum ipsarum non tea
+                li<lb ed="#D" n="87" break="no"/>ter distinguitur in extremis, ergo illa conditio non
+                <lb ed="#D" n="88"/>est necessaria. Probatur minor. Fundamentum
+                re<lb ed="#D" n="89" break="no"/>lationum personalium est diuina essentia quae
+                ea<lb ed="#D" n="90" break="no"/>dem est in omnibus personis, ergo.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e255">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Relatio aequalitatis ante
+                om<lb ed="#D" n="92" break="no"/>nem operationem intellectus reperitur in diuinis
+                <lb ed="#D" n="93"/>personis, ergo est realis. Probatur antecedens.
+                <lb ed="#D" n="94"/>Quia absolute concedimus secundum fidem,
+                diui<lb ed="#D" n="95" break="no"/>nas personas esse aequales, haec autem aequalitas, de
+                <lb ed="#D" n="96"/>qua fides loquitur, non est aliquid rationis
+                eonfi<lb ed="#D" n="97" break="no"/>cum ab intellectu, ergo. Et confirmatur. Ante
+                <lb ed="#D" n="98"/>omnem operationem intellectus reperitur in
+                diui<lb ed="#D" n="99" break="no"/>nis personis totum fundamentum aequalitatis,
+                er<lb ed="#D" n="100" break="no"/>go &amp; ipsa relatio aequalitatis. Consequentia patet.
+                <lb ed="#D" n="101"/>Quia posito fundamento statim consurgit relatio.
+                <lb ed="#D" n="102"/>Antecedens probatur. Quia totum fundamentum
+                <lb ed="#D" n="103"/>aequalitatis consistit in hoc, quod diuinae personae
+                <lb ed="#D" n="104"/>sint realiter distinctae, &amp; quod tanta perfectio sit in
+                <lb ed="#D" n="105"/>vna, quanta est in alia, sed haec omnia reperiuntur
+                <lb ed="#D" n="106"/>ante operationem intellectus, ergo.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e293">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. Relatio imaginis in diuinis
+                <lb ed="#D" n="108"/>est relatio realis, ergo &amp; relatio aequalitatis &amp;
+                simi<lb ed="#D" n="109" break="no"/>litudinis. Consequentia patet ex paritate rationis.
+                <lb ed="#D" n="110"/>Antecedens probatur. Quia vt supra dictum est. q
+                <lb ed="#D" n="111"/>34. imago est nomen personale secundae personae,
+                <lb ed="#D" n="112"/>sed relatio personalis secundae personae est realis,
+                <lb ed="#D" n="113"/>ergo.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e312">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio Scotus in 1. d. 31. q. 1. &amp; quodli.
+                <lb ed="#D" n="115"/>4. docet aequalitatem &amp; similitudinem esse
+                relatio<lb ed="#D" n="116" break="no"/>nes reales in diuinis personis. Mouetur propter
+                <lb ed="#D" n="117"/>quaedam argumenta ex his, quae fecimus, &amp; alia
+                <lb ed="#D" n="118"/>quae videnda sunt hic in Domino Caietano.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e326">
+                <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> D. Thomas in solutione ad quartum huius
+                ar<lb ed="#D" n="120" break="no"/>ticuli, &amp; supra q. 28. art. 4. ad quartum. docet
+                ex<lb ed="#D" n="121" break="no"/>presse, quod aequalitas in diuinis est relatio
+                ratio<lb ed="#D" n="122" break="no"/>nis, &amp; idem docet de relatione similitudinis.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e338">
+                <pb ed="#D" n="409"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Ad solutionem ergo huius quaestionis omnino
+                <lb ed="#D" n="2"/>ponderanda est doctrina D. Thomae in solutione
+                <lb ed="#D" n="3"/>ad quartum huius articuli. Qua praesupposita
+                res<lb ed="#D" n="4" break="no"/>pondetur ad quaestionem, quod sententia D. Tho.
+                <lb ed="#D" n="5"/>est longe probabilior sententia Scoti. &amp; est etiam
+                <lb ed="#D" n="6"/>sententia Magistri, vt refert D. Thom. ad quartum,
+                <lb ed="#D" n="7"/>&amp; probatur primo. Ad relationem realem
+                requiri<lb ed="#D" n="8" break="no"/>tur, quod fundamentum sit reale, &amp; realiter
+                di<lb ed="#D" n="9" break="no"/>stinctum in vtroque extremo, sed fundamentum
+                <lb ed="#D" n="10"/>aequalitatis non est realiter distinctum in extremis
+                <lb ed="#D" n="11"/>huius relationis, scilicet, in personis, ergo. Minor
+                <lb ed="#D" n="12"/>est euidens in Theologia, quam Scotus non negat.
+                <lb ed="#D" n="13"/>Quia fundamentum aequalitatis non sunt ipsae
+                <lb ed="#D" n="14"/>relationes personales, sed diuina essentia. Etenim
+                <lb ed="#D" n="15"/>personae non sunt aequales, vel inaequales in
+                rela<lb ed="#D" n="16" break="no"/>tionibus, sed potius sunt oppositae. Et praeterea quia
+                <lb ed="#D" n="17"/>vt aduertit D. Thomas ad quartum &amp; colligitur
+                <lb ed="#D" n="18"/>ex Aristotele in. 5. Metaph. text. 20. vna relatio non
+                <lb ed="#D" n="19"/>potest esse fundamentum alterius. Probatur vero
+                <lb ed="#D" n="20"/>maior. Sed primum supponamus, quod sit sermo
+                <lb ed="#D" n="21"/>de relatione reali mutua, &amp; non de relatione tertij
+                <lb ed="#D" n="22"/>generis. Probatur. Extrema referuntur realiter
+                ra<lb ed="#D" n="23" break="no"/>tione fundamenti, ergo ipsa fundamenta debent
+                <lb ed="#D" n="24"/>esse distincta realiter in extremis, imo vt hic bene
+                <lb ed="#D" n="25"/>aduertit Caietanus, sunt quae primo referuntur
+                <lb ed="#D" n="26"/>tanquam rationes referendi.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e403">
+                Et confirmatur. Nam
+                <lb ed="#D" n="27"/>alias sequeretur, quod duo extrema non
+                oppone<lb ed="#D" n="28" break="no"/>rentur realiter relatiue in illa forma, in qua
+                conue<lb ed="#D" n="29" break="no"/>niunt, &amp; in qua sunt vnum, consequens apparet
+                <lb ed="#D" n="30"/>inintelligibile, ergo. Sequela est euidens. Nam
+                ex<lb ed="#D" n="31" break="no"/>trema opponuntur relatiue ratione fundamenti,
+                <lb ed="#D" n="32"/>ergo si fundamentum est vnum &amp; idem in vtroque
+                <lb ed="#D" n="33"/>extremo, opponuntur in eo in quo conueniunt &amp;
+                <lb ed="#D" n="34"/>in quo sunt vnum. Haec ratio colligitur ex
+                solutio<lb ed="#D" n="35" break="no"/>ne ad quartum huius articuli. Ex qua sequitur
+                con<lb ed="#D" n="36" break="no"/>tra Scotum, quod si per impossibile darentur duo
+                <lb ed="#D" n="37"/>homines albi per eandem numero albedinem,
+                rela<lb ed="#D" n="38" break="no"/>tio similitudinis in albedine non esset realis in
+                il<lb ed="#D" n="39" break="no"/>lis hominibus. Quia fundamentum illius
+                rela<lb ed="#D" n="40" break="no"/>tionis esset vnum &amp; idem in vtroque extremo. Ita
+                <lb ed="#D" n="41"/>censet Caietanus hic, &amp; Capreolus in 1. d. 31. q. I.
+                <lb ed="#D" n="42"/>ad argumenta Scoti contra quartam
+                conclusio<lb ed="#D" n="43" break="no"/>nem. Secunda ratio pro conclusione colligitur
+                <lb ed="#D" n="44"/>ex D. Thoma supra q. 28. art. 4. ad quartum.
+                <lb ed="#D" n="45"/>Si aequalitas esset relatio realis in Deo, sequeretur,
+                <lb ed="#D" n="46"/>quod in diuinis essent plures quam quatuor
+                rela<lb ed="#D" n="47" break="no"/>tiones reales, consequens esset erroneum in fide,
+                <lb ed="#D" n="48"/>ergo. Sequela videtur euidens.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e453">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Quod si dicas, aequalitatem quamuis sit relatio
+                <lb ed="#D" n="50"/>realis non ponere in numero cum aliis quatuor
+                <lb ed="#D" n="51"/>relationibus, eo quod realiter identificatur cum
+                il<lb ed="#D" n="52" break="no"/>lis. Contra. Relatio spirationis actiuae realiter
+                iden<lb ed="#D" n="53" break="no"/>tificatur cum relationibus paternitatis &amp;
+                filiatio<lb ed="#D" n="54" break="no"/>nis, &amp; tamen ponit in numero cum illis, vt supra
+                <lb ed="#D" n="55"/>visum est, eo quod secundum se est relatio realis,
+                <lb ed="#D" n="56"/>ergo idipsum censendum esset de aequalitate, si
+                ve<lb ed="#D" n="57" break="no"/>re est relatio realis. Hoc argumentum habet
+                solu<lb ed="#D" n="58" break="no"/>tionem non improbabilem. Et idcirco ex sententia
+                <lb ed="#D" n="59"/>Scoti non colligitur euidenter ponendas esse in
+                <lb ed="#D" n="60"/>Deo plures relationes quam quatuor.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e483">
+                <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta respondetur. Ad primum satis
+                <lb ed="#D" n="62"/>iam responsum est inter arguendum.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e491">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="64"/>si de re ipsa fiat sermo, relationes personales neque
+                <lb ed="#D" n="65"/>fundantur in essentia, neque in alio fundamento.
+                <lb ed="#D" n="66"/>Quia sunt rationes subsistentes, quae secum
+                affe<lb ed="#D" n="67" break="no"/>runt sua fundamenta, vt supra diximus. Si vero fiat
+                <lb ed="#D" n="68"/>sermo per ordinem ad nostram cognitionem, iam
+                <lb ed="#D" n="69"/>supra diximus quod istae relationes prout sunt
+                <lb ed="#D" n="70"/>exercitae fundantur in actibus notionalibus, &amp; non
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>in essentia. v. g. paternitas fundatur in generatione.
+                <lb ed="#D" n="72"/>Vnde ad argumentum negatur minor.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e518">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum Torres hic &amp; alij
+                Theo<lb ed="#D" n="74" break="no"/>logi dicunt, quod relatio aequalitatis licet sit relatio
+                <lb ed="#D" n="75"/>rationis, quia tamen habet a parte rei integrum
+                <lb ed="#D" n="76"/>fundamentum est simpliciter &amp; formaliter in
+                diui<lb ed="#D" n="77" break="no"/>nis personis ante omnem actualem intellectus
+                con<lb ed="#D" n="78" break="no"/>siderationem. Caenterum Caietanus in hoc articulo
+                <lb ed="#D" n="79"/>docet, quod aequalitas non est formaliter in diuinis
+                <lb ed="#D" n="80"/>personis ante actualem intellectus considerationem,
+                <lb ed="#D" n="81"/>sed tantum fundamentaliter. Et ad virificandam
+                <lb ed="#D" n="82"/>doctrinam fidei, quae docet diuinas personas
+                aequa<lb ed="#D" n="83" break="no"/>les esse satisfuerit, quod sit fundamentum reale in
+                <lb ed="#D" n="84"/>ipsis, huius relationis aequalitatis. Haec sententia
+                <lb ed="#D" n="85"/>mihi magis probatur. Et omissis alijs rationibus,
+                <lb ed="#D" n="86"/>probatur sic. Quoniam ad intelligendum
+                formali<lb ed="#D" n="87" break="no"/>ter aequalitatem esse in diuinis oportet, quod per
+                <lb ed="#D" n="88"/>intellectum distinguamus fundamentum huius
+                re<lb ed="#D" n="89" break="no"/>lationis, &amp; constituamus illud quasi distinctum in
+                <lb ed="#D" n="90"/>extremis huius relationis. Nam quandiu
+                funda<lb ed="#D" n="91" break="no"/>mentum intelligitur per modum vnitatis in
+                extre<lb ed="#D" n="92" break="no"/>mis, vix possumus explicare, quo pacto extrema
+                <lb ed="#D" n="93"/>relatiue opponantur secundum rationem illius
+                <lb ed="#D" n="94"/>fundamenti in qua sunt vnum, &amp; intelliguntur
+                <lb ed="#D" n="95"/>vnum. Igitur dicendum apparet, quod sicut filius
+                <lb ed="#D" n="96"/>ante operationem intellectus est idem sibi ipsi,
+                <lb ed="#D" n="97"/>quamuis haec relatio identitatis eiusdem ad se ipsum
+                <lb ed="#D" n="98"/>non sit formaliter ante operationem intellectus,
+                <lb ed="#D" n="99"/>ita Pater &amp; Filius absolute sunt aequales, quamuis
+                <lb ed="#D" n="100"/>relatio aequalitatis non sit formaliter ante
+                operatio<lb ed="#D" n="101" break="no"/>nem intellectus quia satisfuerit, quod sit
+                funda<lb ed="#D" n="102" break="no"/>mentaliter.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e587">
+                <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum hegatur consequentia. Ratio
+                dis<lb ed="#D" n="104" break="no"/>criminis est. Quoniam imago non significat
+                abso<lb ed="#D" n="105" break="no"/>lute similitudinem, sed similitudinem expressam
+                <lb ed="#D" n="106"/>ab alio, vt docet D. Thomas supra q 34 vnde imago
+                <lb ed="#D" n="107"/>importat relationem originis, &amp; eandem
+                relatio<lb ed="#D" n="108" break="no"/>nem, quam important Verbum &amp; Filius.
+                Caete<lb ed="#D" n="109" break="no"/>rum similitudo, &amp; aequalitas non important
+                huius<lb ed="#D" n="110" break="no"/>modi expressionem ab alio, &amp; ita distinctio quae
+                <lb ed="#D" n="111"/>fundatur in origine personarum, non includitur
+                <lb ed="#D" n="112"/>in his relationibus similitudinis &amp; aequalitatis,
+                prae<lb ed="#D" n="113" break="no"/>sertim si significentur per nomina. Nam vt inquit
+                <lb ed="#D" n="114"/>D. Tho. in solutione ad tertium huius articuli, si
+                <lb ed="#D" n="115"/>significentur per verba scilicet assimilari, aequari,
+                <lb ed="#D" n="116"/>&amp;c. videntur importare ordinem originis &amp;
+                ex<lb ed="#D" n="117" break="no"/>pressionem vnius ab alio, &amp; tunc aequalitas &amp;
+                simi<lb ed="#D" n="118" break="no"/>litudo ita significata pertinent ad rationem
+                imagi<lb ed="#D" n="119" break="no"/>nis, &amp; est relatio realis, sicut relatio imaginis,
+                im<lb ed="#D" n="120" break="no"/>mo est eadem cum illa.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e631">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Circa eandem solutionem ad quartum nota,
+                <lb ed="#D" n="122"/>quod oppositio quae reperitur inter diuinas
+                perso<lb ed="#D" n="123" break="no"/>nas, est realie, &amp; est hoc certum in fide. Probatur,
+                <lb ed="#D" n="124"/>secundum fidem asserendum est, diuinas personas
+                <lb ed="#D" n="125"/>distingui inter se realiter, sed in diuinis non est
+                rea<lb ed="#D" n="126" break="no"/>lis distinctio, vbi non est relationis oppositio, ergo.
+                <lb ed="#D" n="127"/>Et confirmatur. Secundum fidem diuinae personae
+                <lb ed="#D" n="128"/>referuntur ad inuicem relatiue, ergo opponuntur
+                <lb ed="#D" n="129"/>reali oppositione relatiua. Probatur consequentia.
+                <lb ed="#D" n="130"/>Quoniam referri est oppons.
+              </p>
+              <p xml:id="dbzsth-a33ojv-d1e656">
+                <lb ed="#D" n="131"/><milestone ed="#D" unit="p" rend="indent"/> Sed notandum est quod huiusmodi oppositio
+                <lb ed="#D" n="132"/>realis in diuinis non est aliud neque identice nec
+                <lb ed="#D" n="133"/>formaliter, quam ipsemet diuinae relationes.
+                Quo<lb ed="#D" n="134" break="no"/>niam ita natura comparatum est, quod relationes
+                <lb ed="#D" n="135"/>seipsis opponantur, &amp; hon alia oppositione aut
+                re<lb ed="#D" n="136" break="no"/>latione superaddita Quod diximus de oppositione,
+                <lb ed="#D" n="137"/>id ipsum dicendum prorsus de distinctione,
+                videli<lb ed="#D" n="138" break="no"/>cet, diuinas personas distingui inter sese reali
+                di<lb ed="#D" n="139" break="no"/>stinctione. &amp; quod seipsis distinguuntur, non alia
+                su<lb ed="#D" n="140" break="no"/>(peraddita distinctione.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a33ojv-Dd1e684">
+          <head xml:id="dbzsth-a33ojv-Hd1e686">Articulus 2</head>
+          <head xml:id="dbzsth-a33ojv-Hd1e688" type="question-title">Utrum persona procedens sit coaeterna suo principio ut Filius Patri</head>
+          <p xml:id="dbzsth-a33ojv-d1e691">
+            <pb ed="#D" n="410"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="2"/>Vtrum persona procedens sit coaterna
+            su<lb ed="#D" n="3" break="no"/>principio ut filius patri?
+          </p>
+          <div xml:id="dbzsth-a33ojv-Dd1e704">
+            <head xml:id="dbzsth-a33ojv-Hd1e706">Summa textus</head>
+            <p xml:id="dbzsth-a33ojv-d1e708">
+              <lb ed="#D" n="4"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a33ojv-d1e713">
+              <lb ed="#D" n="5"/>Conclusio est affirmatiua.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a33ojv-Dd1e721">
+          <head xml:id="dbzsth-a33ojv-Hd1e723">Articulus 3</head>
+          <head xml:id="dbzsth-a33ojv-Hd1e725" type="question-title">Utrum in divinis personis sit ordo naturae</head>
+          <p xml:id="dbzsth-a33ojv-d1e728">
+            <lb ed="#D" n="6"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="7"/>Virum in diuinis personis fit ordo natura?
+          </p>
+          <div xml:id="dbzsth-a33ojv-Dd1e735">
+            <head xml:id="dbzsth-a33ojv-Hd1e737">Summa textus</head>
+            <p xml:id="dbzsth-a33ojv-d1e739">
+              <lb ed="#D" n="8"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a33ojv-d1e744">
+              <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Est vnica conclusio. Inter diuinas personas est ordo
+              ori<lb ed="#D" n="10" break="no"/>ginis, qui potest commode appellari ordo naturae, sed
+              <lb ed="#D" n="11"/>absque aliqua naturae prioritate.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a33ojv-Dd1e755">
+            <head xml:id="dbzsth-a33ojv-Hd1e757">Commentarium</head>
+            <p xml:id="dbzsth-a33ojv-d1e759">
+              <lb ed="#D" n="12"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a33ojv-d1e764">
+              <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="initial"/> Notandum est in hoc articulo, quod inter
+              di<lb ed="#D" n="14" break="no"/>uinas personas quamuis sit ordo originis,
+              <lb ed="#D" n="15"/>non tamen vna persona est posterior altera
+              secun<lb ed="#D" n="16" break="no"/>dum naturam, aut pendet ab illa. Ratio est.
+              Quo<lb ed="#D" n="17" break="no"/>niam prioritas naturae aut dependentia vnius ab
+              <lb ed="#D" n="18"/>alio, tota consistit in ratione essendi, &amp; non potest
+              <lb ed="#D" n="19"/>attendi secundum proprietates relatiuas, vt
+              relati<lb ed="#D" n="20" break="no"/>uae sunt quia relatiua sunt simul natura &amp;
+              intelle<lb ed="#D" n="21" break="no"/>ctu. cum diuinae personae, vt dictum est q. 40. art.
+              <lb ed="#D" n="22"/>4. conueniant in eodem esse essentiae &amp; existentiae,
+              <lb ed="#D" n="23"/>nulla prioritas naturae aut dependentia potest in
+              il<lb ed="#D" n="24" break="no"/>lis reperiri.
+            </p>
+            <p xml:id="dbzsth-a33ojv-d1e794">
+              <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Scotus supra citatus asserit, in diuinis personis
+              <lb ed="#D" n="26"/>reperiri prioritatem originis, quamuis non
+              reperia<lb ed="#D" n="27" break="no"/>tur prioritas naturae. Hic modus dicendi nullum
+              <lb ed="#D" n="28"/>habet periculum. Quia prioritas originis apud
+              <lb ed="#D" n="29"/>Scotum, fere nihil aliud pollet, quam ordo
+              origi<lb ed="#D" n="30" break="no"/>nis. Sed tamen non est admittendus hic modus
+              <lb ed="#D" n="31"/>dicendi tum quia nonnihil derogat omnimodae
+              <lb ed="#D" n="32"/>aequalitati diuinarum personarum, &amp; videtur
+              in<lb ed="#D" n="33" break="no"/>sinuare aliquam dependentiam inter diuinas
+              per<lb ed="#D" n="34" break="no"/>sonas, tum etiam quia vbi nulla est prioritas
+              natu<lb ed="#D" n="35" break="no"/>rae, vix potest explicari quo pacto reperiatur aliqua
+              <lb ed="#D" n="36"/>prioritas.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a33ojv-Dd1e826">
+          <head xml:id="dbzsth-a33ojv-Hd1e828">Articulus 4</head>
+          <head xml:id="dbzsth-a33ojv-Hd1e830" type="question-title">Utrum Filius sit aequalis Patri secundum magnitudinem</head>
+          <p xml:id="dbzsth-a33ojv-d1e833">
+            <lb ed="#D" n="37"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="38"/>Vtrum Filius sit aequalis Patri secundum
+            <lb ed="#D" n="39"/>magnitadinem?
+          </p>
+          <div xml:id="dbzsth-a33ojv-Dd1e842">
+            <head xml:id="dbzsth-a33ojv-Hd1e844">Summa textus</head>
+            <p xml:id="dbzsth-a33ojv-d1e846">
+              <lb ed="#D" n="40"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a33ojv-d1e851">
+              <lb ed="#D" n="41"/>Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a33ojv-Dd1e857">
+            <head xml:id="dbzsth-a33ojv-Hd1e859">Commentarium</head>
+            <p xml:id="dbzsth-a33ojv-d1e861">
+              <lb ed="#D" n="42"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a33ojv-d1e866">
+              <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="initial"/> Circa articulum istum nota quod dignitas, &amp;
+              <lb ed="#D" n="44"/>perfectio in diuinis pertinet ad absolutum &amp;
+              <lb ed="#D" n="45"/>essentiale, &amp; non ad relatiuum, quoniam dignitas &amp;
+              <lb ed="#D" n="46"/>perfectio sumitur ab esse. Ex quo sequitur quod
+              si<lb ed="#D" n="47" break="no"/>cut supra q. 29. art. 3. negantur istae propositiones, in
+              <lb ed="#D" n="48"/>diuinis sunt tres essentiae, sunt tria entia sumendo
+              <lb ed="#D" n="49"/>ens substantiue, ita negandae sunt istae, in diuinis
+              <lb ed="#D" n="50"/>sunt tres perfectiones, sunt tres dignitates, immo
+              <lb ed="#D" n="51"/>&amp; in rigore etiam istae sunt negandae in diuinis
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="52"/>sunt tres perfectiones relatiuae, aut tres dignitates
+              <lb ed="#D" n="53"/>relatiuae, sicut supra negatum est, in diuinis esse tres
+              <lb ed="#D" n="54"/>essentias relatiuas, aut tria entia relatiua. Neque
+              <lb ed="#D" n="55"/>valet ista consequentia. Sunt tres subsistentiae
+              rela<lb ed="#D" n="56" break="no"/>tiuae, ergo sunt tres perfectiones relatiuae, aut tria
+              <lb ed="#D" n="57"/>entia relatiua. Quoniam subsistentia, vt dixi q. 40.
+              <lb ed="#D" n="58"/>art. 4. per se pertinet ad rationem personae, &amp; ita
+              <lb ed="#D" n="59"/>multiplicantur in Deo subsistentiae personales
+              mo<lb ed="#D" n="60" break="no"/>do ibidem explicato: At perfectio aut entitas sunt
+              <lb ed="#D" n="61"/>essentialia in Deo. Et ita sicut non valet haec
+              conse<lb ed="#D" n="62" break="no"/>quentia, sunt tres subsistentiae, ergo tres essentiae
+              re<lb ed="#D" n="63" break="no"/>latiuae, ita neque valet ista, sunt tres subsistentiae
+              <lb ed="#D" n="64"/>relatiuae, ergo tres perfectiones relatiuae. Tandem
+              <lb ed="#D" n="65"/>ex his sequitur, quod non est admittendum,
+              ali<lb ed="#D" n="66" break="no"/>quam perfectionem relatiuam esse in patre, quae
+              <lb ed="#D" n="67"/>non sit in filio sicut non admittitur aliquam
+              essen<lb ed="#D" n="68" break="no"/>tiam relatiuam esse in Patre, quae non sit in Rilio.
+              <lb ed="#D" n="69"/>Nam eadem est ratio de vtroque. Quia
+              vtrum<lb ed="#D" n="70" break="no"/>que pertinet ad essentiam, &amp; non ad
+              relatio<lb ed="#D" n="71" break="no"/>nem.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

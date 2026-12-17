@@ -1,0 +1,843 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 113</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 113</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="541"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b32rrj"><!-- p1q113 -->
+        <head xml:id="dbzsth-b32rrj-Hd1e101">Quaestio 113</head>
+        <head xml:id="dbzsth-b32rrj-Hd1e103" type="question-title">De custodia bonorum angelorum et impugnatione malorum</head>
+        <p xml:id="dbzsth-b32rrj-d1e106">
+          <lb ed="#D" n="129"/>QVAESTIO CXIII.
+          <lb ed="#D" n="130"/>De Custodia bonorum angelorum,
+          <lb ed="#D" n="131"/>&amp; impugnatione malorum.
+        </p>
+        <p xml:id="dbzsth-b32rrj-d1e115">
+          <lb ed="#D" n="132"/>Deinde considerandum est de custodia
+          bono<lb ed="#D" n="133" break="no"/>rum angelorum, &amp; de impugnatione
+          malo<lb ed="#D" n="134" break="no"/>rum.
+        </p>
+        <div xml:id="dbzsth-b32rrj-Dd1e124">
+          <head xml:id="dbzsth-b32rrj-Hd1e126">Articulus 1</head>
+          <head xml:id="dbzsth-b32rrj-Hd1e128" type="question-title">Utrum homines custodiantur ab angelis</head>
+          <p xml:id="dbzsth-b32rrj-d1e131">
+            <pb ed="#D" n="542"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="2"/>Ftrum homines custociantur ab angelis?
+          </p>
+          <div xml:id="dbzsth-b32rrj-Dd1e142">
+            <head xml:id="dbzsth-b32rrj-Hd1e144">Summa textus</head>
+            <p xml:id="dbzsth-b32rrj-d1e146">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e151">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="centred"/> Conclusio est affirmatiuam.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b32rrj-Dd1e158">
+            <head xml:id="dbzsth-b32rrj-Hd1e160">Commentarium</head>
+            <p xml:id="dbzsth-b32rrj-d1e162">
+              <lb ed="#D" n="5"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e167">
+              <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="initial"/> Haec Conclusio est certa secundum fidem.
+              Ha<lb ed="#D" n="7" break="no"/>betur in multis locis Scripturae Psal. 90.
+              An<lb ed="#D" n="8" break="no"/>gelis suis mandauit de te &amp;c. &amp; Psal. 33. Immitet
+              <lb ed="#D" n="9"/>angelus Domini &amp; c. Genes. 48. Angelus qui eripuit
+              <lb ed="#D" n="10"/>me &amp; deduxit me &amp;c. Potissimum testimonium
+              ha<lb ed="#D" n="11" break="no"/>betur Matth. 18. Angeli eorum vident faciem Patris
+              <lb ed="#D" n="12"/>mei qui in caelis est. Hanc conclusionem docent
+              <lb ed="#D" n="13"/>omnes sancti Patres, D. Dion. C. 3. &amp; 9. caelestis
+              <lb ed="#D" n="14"/>hierarchiae, Basi, lib. 3 ad Eunomium a principio,
+              <lb ed="#D" n="15"/>&amp; Psal. 33. &amp; in sermone de inuidia &amp; auaritia. D.
+              <lb ed="#D" n="16"/>Chrys. in homil. 5. super ca. 2. ad Collo. &amp; homil. 6.
+              <lb ed="#D" n="17"/>super Matthaeum. Damasc de fide ca 3. Isidor lib. 1.
+              <lb ed="#D" n="18"/>de summo bono. cap. 20. Clemens Alexand. lib. 6.
+              <lb ed="#D" n="19"/>Stromatum. Origenes homil. 2 super Lucam D.
+              Au<lb ed="#D" n="20" break="no"/>gu. lib. 8 de ciuit. c. 18. D. Clemens lib. 2.
+              recogni<lb ed="#D" n="21" break="no"/>tionum fol. ta. docet hoc ipsum ex ore. D. Petri. Hanc
+              <lb ed="#D" n="22"/>doctrinam docuerunt etiam grauissimi Philosophi
+              <lb ed="#D" n="23"/>vt refert August. Eugubinus libe 8. de perenni
+              Phi<lb ed="#D" n="24" break="no"/>losophia capit. 3. &amp; 8 &amp; 22 &amp; Seneca sib. 19. epist.
+              <lb ed="#D" n="25"/>111. dicit quod cuique hominum designatum est, esse
+              <lb ed="#D" n="26"/>angelum in custodem: &amp; paedagogum: &amp; subdit quod
+              <lb ed="#D" n="27"/>hic angelus custos appellatus est &amp; ita appellatur
+              <lb ed="#D" n="28"/>in Terentio in Andria Oro per dexterum Genium.
+              <lb ed="#D" n="29"/>Idem docet Cicero lib. 1. de diuinatione, &amp;
+              Dioge<lb ed="#D" n="30" break="no"/>nes Laertius libro 7 de vita Zenonis, Lactantius
+              <lb ed="#D" n="31"/>Eirmianus lib. 2. institutionum cap. 15. Ratio
+              effi<lb ed="#D" n="32" break="no"/>cax pro hac conclusione habetur in corpore
+              articu<lb ed="#D" n="33" break="no"/>li: Notandum est quod etiam in statu innocentiae
+              <lb ed="#D" n="34"/>designatus angelus fuit ad custodiam hominis, vt
+              do<lb ed="#D" n="35" break="no"/>cet &amp; probat Diu. 1 ho. 2. 2. quaestione 195. articulo
+              <lb ed="#D" n="36"/>primo in corpore.
+            </p>
+            <div xml:id="dbzsth-b32rrj-Dd1e238">
+              <head xml:id="dbzsth-b32rrj-Hd1e240">Dubium 1</head>
+              <head xml:id="dbzsth-b32rrj-Hd1e242" type="question-title">Utrum homini condito in puris naturalibus designaretur angelus ad eius custodiam</head>
+              <p xml:id="dbzsth-b32rrj-d1e245">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatio autem esse poterat Vtrum homini
+                <lb ed="#D" n="38"/>condito in puris naturalibus, designaretur
+                <lb ed="#D" n="39"/>angelus ad eius cuflodiam. Videtur pars negatiua
+                <lb ed="#D" n="40"/>vera. Ex eo quod Paul. Hebr. 1. dicit. Quod omnes
+                <lb ed="#D" n="41"/>sunt administratorij spiritus propter eos qui
+                haere<lb ed="#D" n="42" break="no"/>ditatem capiunt salutis. Ex quo per argumentum a
+                <lb ed="#D" n="43"/>contrario sensu, colligitur, quod si homo non esset
+                <lb ed="#D" n="44"/>destinatus ad haereditatem aeternae salutis, non
+                de<lb ed="#D" n="45" break="no"/>putaretur illi angelus in custodiam. Et ratione
+                con<lb ed="#D" n="46" break="no"/>firmatur. Quoniam angeli sunt creaturae
+                excellen<lb ed="#D" n="47" break="no"/>tiores homines, ergo nisi homo ordinetur ad Deum
+                <lb ed="#D" n="48"/>autorem supernaturalem, indecens esset angelo
+                <lb ed="#D" n="49"/>quod ministraret homini.
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e277">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Nihilominus opposita sententia apparet
+                vero<lb ed="#D" n="51" break="no"/>similior, quam probat ratio D. Tho. hic: quae non
+                <lb ed="#D" n="52"/>sumitur ex natura gratiae, sed ex ordine rerum
+                natu<lb ed="#D" n="53" break="no"/>ralium vt apparebit legenti.
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e289">
+                Verum est tamen, quod
+                <lb ed="#D" n="54"/>ista ratio non satis ostendit cuique homini
+                singu<lb ed="#D" n="55" break="no"/>lari fore deputandum proprium angelum in illo
+                <lb ed="#D" n="56"/>statu purae naturae: sed absolute probat homines
+                <lb ed="#D" n="57"/>custodiri ab angelis, isto, vel illo modo. Sed
+                nihilo<lb ed="#D" n="58" break="no"/>minus verosimilius dicitur, Quod cuique homini in
+                <lb ed="#D" n="59"/>singulari deputaretur proprius angelus: quoniam
+                <lb ed="#D" n="60"/>alias non satis posset prouideri necessitatibus
+                homi<lb ed="#D" n="61" break="no"/>minum nisi singularis angelus deput aretur
+                singula<lb ed="#D" n="62" break="no"/>ris hominis custos, &amp; hoc etiam probat ratio Diu.
+                <lb ed="#D" n="63"/>Thom. in sequenti artic. Ad argumentum
+                respon<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>detur primo, quod Paul. loquebatur de ordine
+                in<lb ed="#D" n="65" break="no"/>stituto a Deo de facto, &amp; illa dictio proptert, in
+                te<lb ed="#D" n="66" break="no"/>stimonio citato non denotat totalem causam, sed
+                <lb ed="#D" n="67"/>congruentiam optimam', quae de facto est
+                conside<lb ed="#D" n="68" break="no"/>randa, &amp; ita non valet argumentum a contrario
+                <lb ed="#D" n="69"/>sensu.
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e328">
+                Respondetur secundo, Quod angelus neque
+                <lb ed="#D" n="70"/>tunc, neque modo deputatur homini, aut
+                deputa<lb ed="#D" n="71" break="no"/>retur homini in custodiam tanquam minister &amp;
+                <lb ed="#D" n="72"/>seruus eius: sed tanquam dux &amp; princeps
+                guber<lb ed="#D" n="73" break="no"/>nans hominem: sicuti angeli deputantur ad
+                mouen<lb ed="#D" n="74" break="no"/>dum corpora caelestia, &amp; deputarentur etiamsi
+                ho<lb ed="#D" n="75" break="no"/>mines non essent destinati ad supernaturalem
+                fi<lb ed="#D" n="76" break="no"/>nem, &amp; hoc non esset indecens angelis; quoniam
+                <lb ed="#D" n="77"/>deputantur vt causae superiores gubernantes totum
+                <lb ed="#D" n="78"/>vniuersum. Quod si quaerat quis, ad quem effectum
+                <lb ed="#D" n="79"/>terminaretur in illo casu custodia angeli?
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e352">
+                Respon<lb ed="#D" n="80" break="no"/>detur Quod ad custodiendum hominem in finem
+                <lb ed="#D" n="81"/>sibi connaturalem, tollendo impedimenta,
+                exhor<lb ed="#D" n="82" break="no"/>tando ad virtutum officia. Praeterea etiam angelus
+                <lb ed="#D" n="83"/>custos iuuaret hominem circa bona temporalia &amp;
+                <lb ed="#D" n="84"/>vtilia: sicuti modo dicit D. Tho 3. con. gent. Quod
+                <lb ed="#D" n="85"/>bona fortunae circa temporalia, reducuntur ad
+                con<lb ed="#D" n="86" break="no"/>silium &amp; suggestionem angelorum.
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e370">
+                Itaque homo
+                <lb ed="#D" n="87"/>quicunque applicatur ad opus, ex quo per accidens
+                <lb ed="#D" n="88"/>consequitur illi ingens vtilitas ex directione angeli
+                <lb ed="#D" n="89"/>custodis: &amp; hoc ipsum posset reperiri in illo statu
+                <lb ed="#D" n="90"/>purae naturae. Certe l'hilosophi, qui vt diximus
+                co<lb ed="#D" n="91" break="no"/>gnouerunt angelorum custodiam circa homines,
+                <lb ed="#D" n="92"/>non intellexerunt prouenire homini aliquod
+                emo<lb ed="#D" n="93" break="no"/>lumentum spirtruale ex huiusmodi custodia, quod
+                <lb ed="#D" n="94"/>pertineret ad finem supernaturalem. Sed omnis
+                <lb ed="#D" n="95"/>effectus angelicae custodi iuxta mentem
+                Philoso<lb ed="#D" n="96" break="no"/>phorum continebatur intra limites naturae. Si
+                au<lb ed="#D" n="97" break="no"/>tem vlterius quaeras, quem effectum babeat modo
+                <lb ed="#D" n="98"/>de facto angelorum custodia in hominibus?
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e399">
+                Respon<lb ed="#D" n="99" break="no"/>detur. Quod est multiplex effectus, vt colligitur ex
+                <lb ed="#D" n="100"/>innumeris locis Scripturae, in quibus reperiuntur
+                <lb ed="#D" n="101"/>mulsi effectus valde vtiles hominibus prouenientes
+                <lb ed="#D" n="102"/>ex ministerio &amp; custodia angelorum, omnes tamen
+                <lb ed="#D" n="103"/>reducuntur ad vnum, quod angelus custos vel
+                di<lb ed="#D" n="104" break="no"/>recte vel indirecte iuuat hominem ad
+                consequutio<lb ed="#D" n="105" break="no"/>nem supernaturalis foelicitatis.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b32rrj-Dd1e421">
+          <head xml:id="dbzsth-b32rrj-Hd1e423">Articulus 2</head>
+          <head xml:id="dbzsth-b32rrj-Hd1e425" type="question-title">Utrum singuli homines a singulis angelis custodiantur</head>
+          <p xml:id="dbzsth-b32rrj-d1e428">
+            <lb ed="#D" n="106"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="107"/>Prrum singuli homines a singulis angelis
+            <lb ed="#D" n="108"/>custodiantdr:
+          </p>
+          <div xml:id="dbzsth-b32rrj-Dd1e437">
+            <head xml:id="dbzsth-b32rrj-Hd1e439">Summa textus</head>
+            <p xml:id="dbzsth-b32rrj-d1e441">
+              <lb ed="#D" n="109"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e446">
+              <lb ed="#D" n="110"/>Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b32rrj-Dd1e452">
+            <head xml:id="dbzsth-b32rrj-Hd1e454">Commentarium</head>
+            <p xml:id="dbzsth-b32rrj-d1e456">
+              <lb ed="#D" n="111"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e461">
+              <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="initial"/> Notandum hic, quod veritas huius
+              conclusio<lb ed="#D" n="113" break="no"/>nis non solum fuit asserta a grauissimis
+              patri<lb ed="#D" n="114" break="no"/>bus locis citatis, sed etiam a Philosophis citatis in
+              <lb ed="#D" n="115"/>praecedenti articulo Diogenes libro 2. disputatio de
+              <lb ed="#D" n="116"/>angelo Socratis, quem habuit ab ineunte aetate
+              cu<lb ed="#D" n="117" break="no"/>stodem vt etiam refert Cicero vbi super. a. de
+              diuina<lb ed="#D" n="118" break="no"/>tione. Apuleus addidit librum de Deo Socratis id
+              <lb ed="#D" n="119"/>est angelo, &amp; multi alij.
+            </p>
+            <div xml:id="dbzsth-b32rrj-Dd1e482">
+              <head xml:id="dbzsth-b32rrj-Hd1e484">Dubium 1</head>
+              <head xml:id="dbzsth-b32rrj-Hd1e486" type="question-title">Utrum conclusio articuli sit certa secundum fidem</head>
+              <p xml:id="dbzsth-b32rrj-d1e489">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="initial"/> Dubium primum est vtrum conclusio articuli
+                <lb ed="#D" n="121"/>sit certa secundum fidem. Caietanus
+                expo<lb ed="#D" n="122" break="no"/>nens illa verba Matth. 18. Angeli eorum vident
+                <lb ed="#D" n="123"/>faciem &amp;c. quod est potissimum testimonium ex quo
+                <lb ed="#D" n="124"/>colligitur veritas huius conclusionis, dicitur quod
+                <lb ed="#D" n="125"/>ex illo loco colligitur quidem efficaciter angelos
+                de<lb ed="#D" n="126" break="no"/>putari ad hominum custodiam, non tamen euidenti
+                <pb ed="#D" n="543"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>consequentia colligitur, quod cuilibet homini
+                de<lb ed="#D" n="2" break="no"/>putatur particularis angelus. Vnde videtur
+                Caic<lb ed="#D" n="3" break="no"/>tanus nostram conclusionem sentire non pertinere
+                <lb ed="#D" n="4"/>ad fidem, quod videtur etiam sensisse Magister in
+                <lb ed="#D" n="5"/>2. dist. 11. loquitur enim de hac veritate vt de
+                pro<lb ed="#D" n="6" break="no"/>babili opinione, sed Amb. Chata, cont. Caiet,
+                re<lb ed="#D" n="7" break="no"/>prehendit ipsum in hac re quoniam (inquit) licet si
+                <lb ed="#D" n="8"/>nude considerentur verba illa Matth 18, non
+                col<lb ed="#D" n="9" break="no"/>ligitur ex illis efficaciter haec veritas, Tamen
+                super<lb ed="#D" n="10" break="no"/>posito consensu Patrum, imo &amp; omnium fidelium,
+                <lb ed="#D" n="11"/>nefas erit de hac conclusione dubitare. Vide verba
+                <lb ed="#D" n="12"/>huius autoris apud Sixtum libro o. sux Biblio.
+                an<lb ed="#D" n="13" break="no"/>no. 77. Breuiter respondetur, quod respectu
+                fide<lb ed="#D" n="14" break="no"/>lium, non licet dubitare de hac conclusione.
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e542">
+                Itaque
+                <lb ed="#D" n="15"/>error apparet negare, quod singulis fidehbus
+                depu<lb ed="#D" n="16" break="no"/>tentur singuli angeli in custodiam. Probatur,
+                Quo<lb ed="#D" n="17" break="no"/>niam fere omnes sancti Patres docent hanc
+                verita<lb ed="#D" n="18" break="no"/>tem tanquam rem constitutam &amp; fundatam in
+                li<lb ed="#D" n="19" break="no"/>teris sacris, praecipue lege Chrysost, hom. 60. super
+                <lb ed="#D" n="20"/>Matth. &amp; hom. 3. in c. 1. ad Collos. &amp; Cassia
+                col<lb ed="#D" n="21" break="no"/>lat. 8. ca. 17. Colligitur haec sententia ex illo Matt.
+                <lb ed="#D" n="22"/>18. Nolite scandalizare vnum ex his pusillis qui in
+                <lb ed="#D" n="23"/>me credunt: Dico n. vobis quod angeli eorum &amp;c.
+                <lb ed="#D" n="24"/>Ecce vbi specialiter Christus Dominus loquitur de
+                <lb ed="#D" n="25"/>fidelibus: imo videtur loqui dumtaxat de
+                homini<lb ed="#D" n="26" break="no"/>bus iustis, &amp; sancti Patres locis citatis multo
+                aper<lb ed="#D" n="27" break="no"/>tius docent singulis hominibus iustis esse
+                designa<lb ed="#D" n="28" break="no"/>tos custodes, quam caeteris fidelibus peccatoribus
+                <lb ed="#D" n="29"/>Quocirca existimo quod negare hanc sententiam
+                <lb ed="#D" n="30"/>de iustis hominibus esset manifestus error: negare
+                <lb ed="#D" n="31"/>autem illam de fidelibus puto non esse errorem,
+                <lb ed="#D" n="32"/>etsi sit plusquam temerarium. Probatur quoniam
+                <lb ed="#D" n="33"/>aliqui sancti Patres videntur insinuare, quod
+                ange<lb ed="#D" n="34" break="no"/>lus custos recedit ab homine peccatore: quae
+                sen<lb ed="#D" n="35" break="no"/>tentia licet in bono sensu explicetur aD. Tho. in ar.
+                <lb ed="#D" n="36"/>6. huius quaestionis: sed nihilominus ille modus
+                lo<lb ed="#D" n="37" break="no"/>quendi sanctorum excusat ab errore manifesto,
+                <lb ed="#D" n="38"/>sententiam asserentem, fidelibus peccatoribus non
+                <lb ed="#D" n="39"/>adesse angelos custodes. Tandem dico in hac re,
+                <lb ed="#D" n="40"/>quod vix potest dici absque aliqua temeritate, quod
+                <lb ed="#D" n="41"/>infidelibus hominibus non sint deputati singuli
+                an<lb ed="#D" n="42" break="no"/>geli, siue post Christi aduentum, siue ante illum.
+                <lb ed="#D" n="43"/>Probatur quoniam multi sancti Patres manifeste
+                <lb ed="#D" n="44"/>loquuntur de custodia angelorum absque
+                distinctio<lb ed="#D" n="45" break="no"/>ne fidelium ab infidelibus, sed absolute fatentur
+                sin<lb ed="#D" n="46" break="no"/>gulis hominibus singulos angelos deputari. Vide
+                <lb ed="#D" n="47"/>D. Hiero. in Matth. 18. qui est locus citatus in
+                ar<lb ed="#D" n="48" break="no"/>gumento, sed contra, &amp; Isa, c. vltimo &amp; D. Chrys.
+                <lb ed="#D" n="49"/>hom. 7. in laudibus Pauli &amp; sermone de Ascensione
+                <lb ed="#D" n="50"/>Domini &amp; Greg. locis citatis in q. praecedenti.
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e623">
+                Prae<lb ed="#D" n="51" break="no"/>terea videtur iste esse sensus communis omnium
+                fi<lb ed="#D" n="52" break="no"/>delium, cum loquuntur de angelo custode &amp; ita
+                <lb ed="#D" n="53"/>Ac. 12. Pulsante D. Petro ianuam cuiusdam
+                fide<lb ed="#D" n="54" break="no"/>lis, dictum fuit non esse Petrum, sed angelum eius.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b32rrj-Dd1e635">
+              <head xml:id="dbzsth-b32rrj-Hd1e637">Dubium 2</head>
+              <head xml:id="dbzsth-b32rrj-Hd1e639" type="question-title">Utrum personis publicis praeter angelum particularem sit deputatus alius angelus qui dirigat personam publicam ad commune bonum</head>
+              <p xml:id="dbzsth-b32rrj-d1e642">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo. Vtrum personis publicis,
+                <lb ed="#D" n="56"/>principibus, praelatis &amp;c. praeter angelum
+                <lb ed="#D" n="57"/>particularem fit depuratus alius angelus qui dirigat
+                <lb ed="#D" n="58"/>personam publicam ad communia officia, &amp; ad
+                <lb ed="#D" n="59"/>commune bonum
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e656">
+                <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Ad explicationem huius est supponendum,
+                <lb ed="#D" n="61"/>quod praeter angelos qui deputantur ad custodiam
+                <lb ed="#D" n="62"/>singularium hominum, etiam oportet fateri quod
+                <lb ed="#D" n="63"/>cuilibet prouinciae &amp; regno, imo forte cuilibet
+                ci<lb ed="#D" n="64" break="no"/>uitati, singuli angeli deputantur. Haec sententia est
+                <lb ed="#D" n="65"/>communiter recepta a sanctis Patribus locis citatis,
+                <lb ed="#D" n="66"/>a qua non licet recedere absque temeritate Et
+                col<lb ed="#D" n="67" break="no"/>ligitur haec assertio ex capite 10. Daniel. Princeps
+                <lb ed="#D" n="68"/>Persarum restitit mihi per principem Persarum
+                <lb ed="#D" n="69"/>communiter intelligunt sancti Patres, angelum
+                <lb ed="#D" n="70"/>praefectum regno Persarum vt dicit D. Thom. in
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>articulo vltimo huius quaestionis. Nam Diuus
+                <lb ed="#D" n="72"/>Hieronymus qui interpretatur illum locum de
+                an<lb ed="#D" n="73" break="no"/>gelo nequam resistenti Michaeli, fere manet
+                singu<lb ed="#D" n="74" break="no"/>laris in sua sententia, &amp; quidquid sit de hac inter.
+                <lb ed="#D" n="75"/>preratione adhuc nostra sententia ex illo loco
+                <lb ed="#D" n="76"/>colligitur, tum quia aperte ibi dicitur Michaelem
+                <lb ed="#D" n="77"/>fuisse praepositum in custodiam plebis Isracliticae,
+                <lb ed="#D" n="78"/>quam conabatur eruere a potestate Persarum, tum
+                <lb ed="#D" n="79"/>etiam quoniam si angelus deputatus erat ad
+                impu<lb ed="#D" n="80" break="no"/>gnationem regni Persarum, iuxta mentem
+                Hiero<lb ed="#D" n="81" break="no"/>ny, a fortiori credendum esset quod cuicunque
+                re<lb ed="#D" n="82" break="no"/>gno etiam Persarum, deputatur aliquis angelus
+                <lb ed="#D" n="83"/>in custodem.
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e714">
+                Praeterea Iosue 5. Angelus qui
+                appa<lb ed="#D" n="84" break="no"/>ruit Iosue dixit, Ego sum princeps exercitus
+                Do<lb ed="#D" n="85" break="no"/>mini. Augustinus in quaestionibus super Iosue cap.
+                <lb ed="#D" n="86"/>7 dicit fuisse illum angelum bonum praepositum
+                <lb ed="#D" n="87"/>a Deo in custodiam exercitus Israel. Iuxta hanc
+                do<lb ed="#D" n="88" break="no"/>ctrinam solet explicari illud Ecclesiast. 17. In
+                v<lb ed="#D" n="89" break="no"/>namquamque gentem posuit rectorem, id est
+                an<lb ed="#D" n="90" break="no"/>gelum. Ita glossa ibi &amp; Deuterono 32. Diuisit
+                ter<lb ed="#D" n="91" break="no"/>minos terrae iuxta numerum filiorum tfrael,
+                secun<lb ed="#D" n="92" break="no"/>dum angelorum custodientium, diuersas
+                Israelis<lb ed="#D" n="93" break="no"/>familias. Haec sententia fuit persuasa Philosophis
+                <lb ed="#D" n="94"/>praecipue Platoni qui dicebat angelos vagari per
+                <lb ed="#D" n="95"/>regna &amp; populos in communem vtilitatem.
+                Vide<lb ed="#D" n="96" break="no"/>te Eugubinum vbi supra, &amp; codem libro capite ao.
+                <lb ed="#D" n="97"/>Ratio suffragatur huic sententiae, quoniam alius
+                <lb ed="#D" n="98"/>modus gubernationis &amp; directionis requiritur ad
+                <lb ed="#D" n="99"/>totam communitatem ab illo qui est necessarius
+                <lb ed="#D" n="100"/>priuatae gubernationi hominis singularis: ergo
+                prae<lb ed="#D" n="101" break="no"/>ter angelos custodes particularium hominum &amp;c.
+                <lb ed="#D" n="102"/>Ex his oportet explicemus propriam difficultatem:
+                <lb ed="#D" n="103"/>Et dico primum, verofimiliter posset dici, quod
+                <lb ed="#D" n="104"/>illemet angelus, qui praeficitur communitati per se
+                <lb ed="#D" n="105"/>primo gubernat &amp; custodit ipsam totam
+                commu<lb ed="#D" n="106" break="no"/>nitatem: secundario vero homines publicos qui
+                as<lb ed="#D" n="107" break="no"/>sistunt communi gubernationi.
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e770">
+                Itaque persona
+                pu<lb ed="#D" n="108" break="no"/>blica praeter angelum singularem sibi in custodiam
+                <lb ed="#D" n="109"/>deputatum non habet alium angelum praeter illum
+                <lb ed="#D" n="110"/>qui est praepositus toti communitati. Dico
+                secun<lb ed="#D" n="111" break="no"/>do, probabilius dicitur, quod publica persona
+                prae<lb ed="#D" n="112" break="no"/>ter angelum quem habet sibi deputatum a
+                natiui<lb ed="#D" n="113" break="no"/>tate vr est persona priuata, habet alium qui pra
+                fi<lb ed="#D" n="114" break="no"/>citur ipsi personae quatenus publica, ab illo puncto
+                <lb ed="#D" n="115"/>a quo incepit habere curam communitatis. Et hic
+                <lb ed="#D" n="116"/>anoclus distinctus est ab illo qui praefectus est
+                tosi<lb ed="#D" n="117" break="no"/>communitati. Et existimo, quodpersonis publicis
+                <lb ed="#D" n="118"/>ecclesiasticis digniores angeli deputantur, quam
+                <lb ed="#D" n="119"/>personis publicis saecularibus per se loquendo.
+                <lb ed="#D" n="120"/>Hanc sententiam insinuat Diuus Thomas in
+                solu<lb ed="#D" n="121" break="no"/>tione ad primum, sed expresse eam tenet in 2.
+                di<lb ed="#D" n="122" break="no"/>stinctione 11. quaestione 1. arti. 2. ad quartum. Et
+                <lb ed="#D" n="123"/>ratio pro hac sententia est quoniam commodius
+                <lb ed="#D" n="124"/>fiet gubernatio reipublicae si singulis personis
+                pu<lb ed="#D" n="125" break="no"/>blicis duo angeli deputentur &amp; ex alia parte cum
+                <lb ed="#D" n="126"/>numerus angelorum ad hoc sufficiat, imo
+                superex<lb ed="#D" n="127" break="no"/>cedat, nulla ratio assignari potest ex qua haec
+                sen<lb ed="#D" n="128" break="no"/>tentia apparet difficilis.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b32rrj-Dd1e820">
+              <head xml:id="dbzsth-b32rrj-Hd1e822">Dubium 3</head>
+              <head xml:id="dbzsth-b32rrj-Hd1e824" type="question-title">A quo deputentur angeli tam privatis personis quam publicis</head>
+              <p xml:id="dbzsth-b32rrj-d1e827">
+                <lb ed="#D" n="129"/><milestone ed="#D" unit="p" rend="indent"/> Sed dubitatur a quo deputentur eiusmodi
+                an<lb ed="#D" n="130" break="no"/>geli tam priuatis personis quam publicis? Quidam
+                <lb ed="#D" n="131"/>Philosophi de quorum numero fuit Plocinus in
+                li<lb ed="#D" n="132" break="no"/>bro de proprio Daemone capite. 3. cui adhaeret
+                <lb ed="#D" n="133"/>Marsilius Fiscinus in praefatione super illum
+                li<lb ed="#D" n="134" break="no"/>brum, dicunt angelos ex naturali ordme destinaros
+                <lb ed="#D" n="135"/>esse ad hominum custodiam. Commentantur isti,
+                <lb ed="#D" n="136"/>quod angeli sunt corporei, praesertim angeli
+                infe<lb ed="#D" n="137" break="no"/>riores, quos ipsi appellabant acreos: &amp; ex
+                conseque<lb ed="#D" n="138" break="no"/>ti quod sunt proportionari, imo &amp; quodammodo
+                <lb ed="#D" n="139"/>subiecti influentijs caelorum &amp; stellarum, &amp; id
+                colli<lb ed="#D" n="140" break="no"/>gebant, ex co, quod quis nascitur sub tali dispositione
+                <pb ed="#D" n="544"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>caelesti &amp; stellarum, ex ordine naturae deputabatur
+                <lb ed="#D" n="2"/>illi angelus qui habebat naturalem proportionem,
+                <lb ed="#D" n="3"/>imo &amp; subordinationem ad illam stellarum &amp;
+                cae<lb ed="#D" n="4" break="no"/>lorum dispositionem, &amp; ciusmodi angelus non
+                li<lb ed="#D" n="5" break="no"/>bertate, sed naturali necessitate attendebat ad
+                cu<lb ed="#D" n="6" break="no"/>stodiam &amp; directionem illius hominis. Sed haec
+                sen<lb ed="#D" n="7" break="no"/>tentia est manifestum deliramentum. Quoniam
+                stul<lb ed="#D" n="8" break="no"/>tissimum est subijcere angelos caelorum
+                dispositio<lb ed="#D" n="9" break="no"/>ni. Et cum dicamus caelestia corpora non posse
+                ne<lb ed="#D" n="10" break="no"/>cessitare hominum voluntates, qua probabilitate
+                <lb ed="#D" n="11"/>dici poterit, quod necessitant voluntates
+                angelo<lb ed="#D" n="12" break="no"/>rum, ita quod angeli naturali necessitate
+                homini<lb ed="#D" n="13" break="no"/>bus deseruiant propter caelorum influxum,
+                stella<lb ed="#D" n="14" break="no"/>rum dispositionem?
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e891">
+                Praeterea si haec sententia
+                in<lb ed="#D" n="15" break="no"/>telligatur de custodia angelorum (de qua disputant
+                <lb ed="#D" n="16"/>Theologi) qua scilicet nos custodiunt, &amp;
+                guber<lb ed="#D" n="17" break="no"/>nant ad foelicitatem supernaturalem, illa sententia
+                <lb ed="#D" n="18"/>esset manifesta haeresis; est enim asserere, quod
+                cu<lb ed="#D" n="19" break="no"/>stodia, &amp; gubernatio ad finem supernaturalem,
+                <lb ed="#D" n="20"/>ortum habet ex naturali necessitate &amp; ex caelorum
+                <lb ed="#D" n="21"/>influentia.
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e909">
+                Quocirca relictis ijs commentis,
+                Res<lb ed="#D" n="22" break="no"/>pondetur quod angeli custodes deputantur
+                homi<lb ed="#D" n="23" break="no"/>nibus a Deo immediate ex gratuita &amp; libera ipsius
+                <lb ed="#D" n="24"/>voluntate propter eos qui haereditatem capiunt
+                sa<lb ed="#D" n="25" break="no"/>lutis, vt dicitur Hebrae. cap. 1. sed dubitatio est
+                <lb ed="#D" n="26"/>de qua hierarchia, &amp; ordine desumantur angeli
+                <lb ed="#D" n="27"/>custodes. Ad hoc respondetur, quod si
+                loqua<lb ed="#D" n="28" break="no"/>mur de angelis deputatis ad custodiam, hominum
+                <lb ed="#D" n="29"/>quatenus sunt priuatae personae, res est certa quod
+                <lb ed="#D" n="30"/>desumuntur ex infima hierarchia. Et
+                probabili<lb ed="#D" n="31" break="no"/>ter dicitur cum Diuo Thoma hic, quod quanto
+                <lb ed="#D" n="32"/>aliquis homo praedestinatus est ad altiorem gradum
+                <lb ed="#D" n="33"/>gratiae, &amp; gloriae, tanto dignior angelus infimi
+                <lb ed="#D" n="34"/>huius ordinis est illi deputatus in custodiam. Dico
+                <lb ed="#D" n="35"/>secundo, Angeli qui deputantur ad custodiam
+                re<lb ed="#D" n="36" break="no"/>gnorum, prouinciarum, ciuitatum &amp;c. pertinent
+                <lb ed="#D" n="37"/>ad secundum ordinem tertiae hierarchiae qui est
+                <lb ed="#D" n="38"/>ordo principatuum. Ita docet Diuus
+                Thomassu<lb ed="#D" n="39" break="no"/>pra quaestione 108. articulo5. &amp; 6. &amp; in secundo
+                <lb ed="#D" n="40"/>distinctione 9. quaestione I. articulo 2. &amp;
+                distin<lb ed="#D" n="41" break="no"/>ctione n1. quaestione 1. articulo 2. ad 3, &amp;4 &amp; in
+                <lb ed="#D" n="42"/>3. distinctione;, quaestione;. &amp; 2. contra gentes
+                <lb ed="#D" n="43"/>capitulo 8. &amp; alijs locis.
+              </p>
+              <p xml:id="dbzsth-b32rrj-d1e960">
+                Verum est, quod in hac
+                <lb ed="#D" n="44"/>quaestione articul. 3. reuocat in dubiumi, An
+                custo<lb ed="#D" n="45" break="no"/>dia prouinciarum &amp; regnorum pertineat ad
+                ordi<lb ed="#D" n="46" break="no"/>nem principatus, vel Archangelorum, co quod
+                <lb ed="#D" n="47"/>Michael, cui est commissa custodia militantis
+                Ec<lb ed="#D" n="48" break="no"/>clesiae, solet appellari archangelus? Sed nostra
+                con<lb ed="#D" n="49" break="no"/>clusio est verosimilior &amp; asserta a Diu. Thom. vbi
+                <lb ed="#D" n="50"/>supra. Et ratio est quia tota hierarchia infima
+                con<lb ed="#D" n="51" break="no"/>stat ex angelis, qui exequuntur ministeria
+                necessa<lb ed="#D" n="52" break="no"/>ria ad hominum custodiam &amp; gubernationem: ergo
+                <lb ed="#D" n="53"/>angelis supremi ordinis huius hierarchiae debet
+                tri<lb ed="#D" n="54" break="no"/>bui custodia principalior, qualis est custodia
+                pro<lb ed="#D" n="55" break="no"/>uinciarum &amp; regnorum &amp; ita Daniel. 10. Angelus
+                <lb ed="#D" n="56"/>custos regni Persarum appellatur princeps. Michael
+                <lb ed="#D" n="57"/>ergo iuxta hanc sententiam, non est Archangelus
+                <lb ed="#D" n="58"/>pertinens ad secundum ordinem tertiae hierarchiae:
+                <lb ed="#D" n="59"/>sed est princeps supremus in ordine principatuum
+                <lb ed="#D" n="60"/>&amp; appellatur Archangelus, id est supremus intra
+                <lb ed="#D" n="61"/>omnes angelos, qui deputantur ad custodiam &amp;
+                sa<lb ed="#D" n="62" break="no"/>lutem hominum. Etenim omnes angeli tertiae
+                hie<lb ed="#D" n="63" break="no"/>rarchiae communi voce appellantur angeli, id est
+                <lb ed="#D" n="64"/>nuntij diuinorum mysteriorum, licet, nomen,
+                ange<lb ed="#D" n="65" break="no"/>lus regulariter infimo ordini eiusdem tertiae
+                hierar<lb ed="#D" n="66" break="no"/>chic accommodetur per regulam supra positam
+                <lb ed="#D" n="67"/>quaestio. 112. Igitur Michael vocatur Archangelus
+                <lb ed="#D" n="68"/>vt supremus princeps. Tertio dico, Personis
+                publi<lb ed="#D" n="69" break="no"/>cis, quatenus publicae personae sunt, designantur in
+                <lb ed="#D" n="70"/>custodiam Archangeli, qui pertinent ad secundum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>ordinem tertiae hierarchiae. Pro quo nota, quod
+                <lb ed="#D" n="72"/>proprium officium Archangelorum est nunciare
+                <lb ed="#D" n="73"/>magna, id est illa quae immediate quidem
+                terminan<lb ed="#D" n="74" break="no"/>tur ad personam singularem, vltimate tamen
+                ce<lb ed="#D" n="75" break="no"/>dunt in vtilitatem communem. Huiusmodi fuit
+                sa<lb ed="#D" n="76" break="no"/>cramentum Incarnationis quod immediate
+                perti<lb ed="#D" n="77" break="no"/>nebat ad virginem Beatam cui nunciabat vt
+                praesta<lb ed="#D" n="78" break="no"/>ret particularem consensui, sed vltimate cedebat
+                <lb ed="#D" n="79"/>in communem hominum salutem, &amp; ita
+                annuncia<lb ed="#D" n="80" break="no"/>re hoc sacramentum pertinuit ad supremum
+                ar<lb ed="#D" n="81" break="no"/>changelum, nempe Gabrielem. Igitur cum ea quae
+                <lb ed="#D" n="82"/>annunciantur publicis personis, pertineant ad ipsas
+                <lb ed="#D" n="83"/>personas, &amp; vltimate cedant in bonum publicum
+                <lb ed="#D" n="84"/>oportet fateri pertinere ad Archangelos haec
+                nun<lb ed="#D" n="85" break="no"/>ciare, &amp; ex consequenti committi illis custodiam
+                <lb ed="#D" n="86"/>personarum publicarum.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b32rrj-Dd1e1059">
+              <head xml:id="dbzsth-b32rrj-Hd1e1061">Dubium 4</head>
+              <head xml:id="dbzsth-b32rrj-Hd1e1063" type="question-title">Utrum cuicumque homini deputentur duo angeli, alter bonus et alter malus</head>
+              <p xml:id="dbzsth-b32rrj-d1e1066">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Vltima dubitatio est. Vtrum cuicunque
+                homi<lb ed="#D" n="88" break="no"/>ni deputentur duo angeli, alter bonus &amp; alter
+                ma<lb ed="#D" n="89" break="no"/>Ius. Respondetur affirmatiue, quod docet D. Tho.
+                <lb ed="#D" n="90"/>in 2. distinctione11. quaestione 2. articu. 5. in
+                cor<lb ed="#D" n="91" break="no"/>pore &amp; Cassianus vbi supra vbi refert pro hac
+                sen<lb ed="#D" n="92" break="no"/>tentia librum pastoris. Docuit hoc Rabbi Moyses
+                <lb ed="#D" n="93"/>in libro qui inscribitur Director dubirantium lib. 3
+                <lb ed="#D" n="94"/>c. 13. Sed est aduertendum, quod angelus malus
+                <lb ed="#D" n="95"/>positiue non deputatur a Deo: sed permissiue in
+                <lb ed="#D" n="96"/>exercitium virtutis, &amp; Christianae militiae: positiue
+                <lb ed="#D" n="97"/>vero deputatur a supremo Cacodaemone tanquam
+                <lb ed="#D" n="98"/>a capite omnium malorum angelorum.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b32rrj-Dd1e1099">
+          <head xml:id="dbzsth-b32rrj-Hd1e1101">Articulus 3</head>
+          <head xml:id="dbzsth-b32rrj-Hd1e1103" type="question-title">Utrum custodire homines pertineat solum ad infimum ordinem angelorum</head>
+          <p xml:id="dbzsth-b32rrj-d1e1106">
+            <lb ed="#D" n="99"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="100"/>Verum custodire homines pertineat solum ad
+            infi<lb ed="#D" n="101" break="no"/>mum ordinem angelorum?
+          </p>
+          <div xml:id="dbzsth-b32rrj-Dd1e1115">
+            <head xml:id="dbzsth-b32rrj-Hd1e1117">Summa textus</head>
+            <p xml:id="dbzsth-b32rrj-d1e1119">
+              <lb ed="#D" n="102"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1124">
+              <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Custodia particularium hominum
+              <lb ed="#D" n="104"/>pertinet ad infimum ordinem angelorum.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1132">
+              <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Custodia vniuersalis, qualis
+              <lb ed="#D" n="106"/>est custodia humanae malritudinis, pertinet ad ordinem
+              <lb ed="#D" n="107"/>principaruum, vel forte ad archangelos qui dicuntur
+              pnnci<lb ed="#D" n="108" break="no"/>pes angelorum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b32rrj-Dd1e1145">
+            <head xml:id="dbzsth-b32rrj-Hd1e1147">Commentarium</head>
+            <p xml:id="dbzsth-b32rrj-d1e1149">
+              <lb ed="#D" n="109"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1154">
+              <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="initial"/> Doctrina huius articuli satis manifesta est in
+              li<lb ed="#D" n="111" break="no"/>tera D. Tho. Obserua tamen quomodo in ib
+              <lb ed="#D" n="112"/>la bis mentio fit ordinis qui dicitur principatus:
+              pri<lb ed="#D" n="113" break="no"/>mo quidem coniungendo cum archangelis, propter
+              <lb ed="#D" n="114"/>opinionem D. Diony. Secundo vero supra
+              potesta<lb ed="#D" n="115" break="no"/>tes, secundum sententiam D. Gregor.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b32rrj-Dd1e1173">
+          <head xml:id="dbzsth-b32rrj-Hd1e1175">Articulus 4</head>
+          <head xml:id="dbzsth-b32rrj-Hd1e1177" type="question-title">Utrum omnibus hominibus angeli ad custodiam deputentur</head>
+          <p xml:id="dbzsth-b32rrj-d1e1180">
+            <lb ed="#D" n="116"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="117"/>Vtrum omnibus hominibus angeli ad
+            <lb ed="#D" n="118"/>custodiam deputentur?
+          </p>
+          <div xml:id="dbzsth-b32rrj-Dd1e1189">
+            <head xml:id="dbzsth-b32rrj-Hd1e1191">Summa textus</head>
+            <p xml:id="dbzsth-b32rrj-d1e1193">
+              <lb ed="#D" n="119"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1198">
+              <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Cuilibet homini quandiu viator est
+              <lb ed="#D" n="121"/>custos angelus deputatur.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1206">
+              <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Quando iam ad rerminam
+              <lb ed="#D" n="123"/>peruenerit homo, non habebit in regno angelum
+              canregnan<lb ed="#D" n="124" break="no"/>tem, &amp; in inferno daemonem punientem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b32rrj-Dd1e1217">
+            <head xml:id="dbzsth-b32rrj-Hd1e1219">Commentarium</head>
+            <p xml:id="dbzsth-b32rrj-d1e1221">
+              <pb ed="#D" n="545"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1230">
+              <lb ed="#D" n="2"/><milestone ed="#D" unit="p" rend="initial"/> Notet praedicator solutionem ad primum
+              ar<lb ed="#D" n="3" break="no"/>gumentum vt non dicat absolute quod
+              Chri<lb ed="#D" n="4" break="no"/>stus habuit angelum custodem, sed secundum
+              di<lb ed="#D" n="5" break="no"/>stinctionem quam facit D. Thom. pie tamen credi
+              <lb ed="#D" n="6"/>potest quod non vnus tantum angelus deputatus
+              <lb ed="#D" n="7"/>fuerit ad ministerialem custodiam passibilis
+              corpo<lb ed="#D" n="8" break="no"/>ris Christi: sed multi, iuxta illud Matth. 4.
+              Acces<lb ed="#D" n="9" break="no"/>serunt angeli &amp; ministrabant ei. Et Caietan. super
+              <lb ed="#D" n="10"/>illud Ioan. 1. cap. Videbitis caelum apertum &amp;
+              an<lb ed="#D" n="11" break="no"/>gelos Dei ascendentes &amp; descendentes supra filium
+              <lb ed="#D" n="12"/>hominis: inquit, quod hoc videtur discipuli:
+              li<lb ed="#D" n="13" break="no"/>cet quando viderint non sit ab euangelistis
+              scri<lb ed="#D" n="14" break="no"/>ptum. Similiter in Natiuitate Christi, multitudo
+              <lb ed="#D" n="15"/>angelorum commemoratur laudans, &amp; dicens.
+              <lb ed="#D" n="16"/>Gloria in altissimis Deo.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b32rrj-Dd1e1268">
+          <head xml:id="dbzsth-b32rrj-Hd1e1270">Articulus 5</head>
+          <head xml:id="dbzsth-b32rrj-Hd1e1272" type="question-title">Utrum angelus deputetur homini ad custodiam a sua nativitate</head>
+          <p xml:id="dbzsth-b32rrj-d1e1275">
+            <lb ed="#D" n="17"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="18"/>Vtrumm angilus deputetur homini ad custodiam a
+            <lb ed="#D" n="19"/>sua natiuitate?
+          </p>
+          <div xml:id="dbzsth-b32rrj-Dd1e1284">
+            <head xml:id="dbzsth-b32rrj-Hd1e1286">Summa textus</head>
+            <p xml:id="dbzsth-b32rrj-d1e1288">
+              <lb ed="#D" n="20"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1293">
+              <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Et omnia patent in
+              li<lb ed="#D" n="22" break="no"/>Fera.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b32rrj-Dd1e1303">
+          <head xml:id="dbzsth-b32rrj-Hd1e1305">Articulus 6</head>
+          <head xml:id="dbzsth-b32rrj-Hd1e1307" type="question-title">Utrum angelus custos quandoque deserat hominem</head>
+          <p xml:id="dbzsth-b32rrj-d1e1310">
+            <lb ed="#D" n="23"/>ARTICVLVS SEXTVS.
+            <lb ed="#D" n="24"/>Etrum angelus custos quandoque deserat hominem?
+          </p>
+          <div xml:id="dbzsth-b32rrj-Dd1e1317">
+            <head xml:id="dbzsth-b32rrj-Hd1e1319">Summa textus</head>
+            <p xml:id="dbzsth-b32rrj-d1e1321">
+              <lb ed="#D" n="25"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1326">
+              <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est negatiua. Et ratio est, quia diuina
+              pro<lb ed="#D" n="27" break="no"/>uidentia nullam rem totaliter derelinquit,
+              quam<lb ed="#D" n="28" break="no"/>uis quod aliquid deserat permittendo, ergo custodia
+              <lb ed="#D" n="29"/>angelica nunquam totaliter deserit hominem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b32rrj-Dd1e1339">
+            <head xml:id="dbzsth-b32rrj-Hd1e1341">Commentarium</head>
+            <p xml:id="dbzsth-b32rrj-d1e1343">
+              <lb ed="#D" n="30"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1348">
+              <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="initial"/> Arguitur contra conclusionem &amp; rationem
+              <lb ed="#D" n="32"/>eius: Angelus omnino deserit hominem
+              <lb ed="#D" n="33"/>quando moritur, tamen tunc, non subtrahitur a
+              di<lb ed="#D" n="34" break="no"/>uina prouidentia: ergo falsa est conclusio &amp; ratio
+              <lb ed="#D" n="35"/>mala. Probatur antecedens. Quia statim cum homo
+              <lb ed="#D" n="36"/>moritur si damnatur defertur a Diabolo in
+              infer<lb ed="#D" n="37" break="no"/>num, vbi nulla exercetur angelorum custodia. Si
+              <lb ed="#D" n="38"/>autem saluatur defertur ab angelo in caelum, vbi
+              <lb ed="#D" n="39"/>iam non indiget custodia. Et tandem si ad
+              purgato<lb ed="#D" n="40" break="no"/>rium deferenda est anima fortassis defertur
+              adae<lb ed="#D" n="41" break="no"/>mone in locum tormenti, qui est apud inferos.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1375">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc argmmentum potest dici quod D. Tho.
+              <lb ed="#D" n="43"/>loquitur in conclusione de homine quamdiu non
+              <lb ed="#D" n="44"/>est in vltimo termino, vbi iam non indiget custodia.
+              <lb ed="#D" n="45"/>Ratio autem quae desumitur ex diuina
+              prouiden<lb ed="#D" n="46" break="no"/>tia, intelligenda est de diuina prouidentia quatenus
+              <lb ed="#D" n="47"/>est dirigens homines ad finem.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1392">
+              Caeterum quando
+              <lb ed="#D" n="48"/>iam homo constitutus est in fine, iam non
+              exerce<lb ed="#D" n="49" break="no"/>tur erga illum diuina prouidentia ad omnia sed se
+              ex<lb ed="#D" n="50" break="no"/>tendit conseruando res iuxta modum essendi
+              <lb ed="#D" n="51"/>vniuscuiusque, vnde consurgit ordo vniuersi &amp;
+              glo<lb ed="#D" n="52" break="no"/>ria Dei, qui est finis omnium creaturarum. Quod
+              <lb ed="#D" n="53"/>autem animae ad locum purgatorij deferantur ab
+              <lb ed="#D" n="54"/>angelo custode pie creditur, eo quod illa purgatio
+              <lb ed="#D" n="55"/>medicinalis est &amp; ad vitam aeternam ordinata. Si
+              <lb ed="#D" n="56"/>quis autem dixerit, quod anima a diabolo
+              defer<cb ed="#D" n="b"/><lb ed="#D" n="57" break="no"/>tur in purgatorium, non video
+              quomodoomnmmo<lb ed="#D" n="58" break="no"/>conuincatur temerariae falsitatis, quia etiam in hac
+              <lb ed="#D" n="59"/>vita solent daemones cruciare &amp; percutere viros
+              <lb ed="#D" n="60"/>sanctos, sicut percussit Iob. &amp; beatum Antonium
+              <lb ed="#D" n="61"/>permittente Deo. Nihilominus tutius mihi videtur
+              <lb ed="#D" n="62"/>asserere quod animae iustorum purgandae,
+              deferun<lb ed="#D" n="63" break="no"/>tur a bonis angelis ad locum purgatorii. Nec est
+              <lb ed="#D" n="64"/>eadem ratio de impugnatione demonum in hac
+              vi<lb ed="#D" n="65" break="no"/>ta quae ordinatur a Deo ad meritum &amp; triumphum
+              <lb ed="#D" n="66"/>eorum qui legitime certauerint.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1438">
+              At vero in morte
+              <lb ed="#D" n="67"/>cessat huiusmodi ratio &amp; videtur indignum quod
+              <lb ed="#D" n="68"/>animae iustorum rapiantur a daemone, &amp;
+              nihilomi<lb ed="#D" n="69" break="no"/>nus saluentur. Magis ergo pium est dicere, quod
+              <lb ed="#D" n="70"/>sicut olim animae iustorum portabantur ab angelis
+              <lb ed="#D" n="71"/>in sinum Abrahae, vbi poenam damni patiebantur,
+              <lb ed="#D" n="72"/>ita &amp; nunc ab eisdem in locum purgatorij ca
+              por<lb ed="#D" n="73" break="no"/>tentur donec purgatae in beatitudinem recipiantur.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b32rrj-Dd1e1458">
+          <head xml:id="dbzsth-b32rrj-Hd1e1460">Articulus 7</head>
+          <head xml:id="dbzsth-b32rrj-Hd1e1462" type="question-title">Utrum angeli doleant de malis eorum, quos custodiunt</head>
+          <p xml:id="dbzsth-b32rrj-d1e1465">
+            <lb ed="#D" n="74"/>ARTICVLVS SEPTIMVS.
+            <lb ed="#D" n="75"/>Vtrum angeli doleant de malis eorum,
+            <lb ed="#D" n="76"/>quos custodiunt?
+          </p>
+          <div xml:id="dbzsth-b32rrj-Dd1e1474">
+            <head xml:id="dbzsth-b32rrj-Hd1e1476">Summa textus</head>
+            <p xml:id="dbzsth-b32rrj-d1e1478">
+              <lb ed="#D" n="77"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1483">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est negatiua. Ratio est, quia triflitia &amp;
+              do<lb ed="#D" n="79" break="no"/>lor non est nisi de ijs quae contrariantur voluntati:
+              <lb ed="#D" n="80"/>sed nihil potest accidere contrarium voluntati
+              bea<lb ed="#D" n="81" break="no"/>torum, ergo. Minorem probo. Quia omnia quae fiunt
+              redu<lb ed="#D" n="82" break="no"/>cuntur ad'ordinem diuinae iustitiae, qui seruatur in
+              om<lb ed="#D" n="83" break="no"/>nibus.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b32rrj-Dd1e1501">
+            <head xml:id="dbzsth-b32rrj-Hd1e1503">Commentarium</head>
+            <p xml:id="dbzsth-b32rrj-d1e1505">
+              <lb ed="#D" n="84"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1510">
+              <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="initial"/> Aduerte quod cum D. Th. dicit quod angeli
+              <lb ed="#D" n="86"/>peccata &amp; poenas hominum vniuersaliter &amp;
+              <lb ed="#D" n="87"/>absolute loquendo non volunt: volunt tamen quod
+              <lb ed="#D" n="88"/>circa hoc ordo diuinae iustitiae seruetur, non
+              inten<lb ed="#D" n="89" break="no"/>dit, quod peccatum sit ita voluntarium angelis
+              cu<lb ed="#D" n="90" break="no"/>stodibus, sicut naturae proiectio mercium in mare,
+              <lb ed="#D" n="91"/>Haec enim simpliciter est voluntaria, non autem
+              <lb ed="#D" n="92"/>peccatum: sed punitio peccati voluntaria est, quia
+              <lb ed="#D" n="93"/>ordinatur vt seruetur ordo diuinae iustitiae peccata
+              <lb ed="#D" n="94"/>punientis. Aduertat etiam diligens Thomista
+              do<lb ed="#D" n="95" break="no"/>ctrinam huius articuli contra eos, qui negant
+              per<lb ed="#D" n="96" break="no"/>missionem peccati cadere sub diuina prouidentia
+              <lb ed="#D" n="97"/>directe ordinante illam ad maius bonum
+              Quam<lb ed="#D" n="98" break="no"/>uis enim maius bonum respectu peccati &amp; autoris
+              <lb ed="#D" n="99"/>peccati sit occasionatum, &amp; praeter intentionem;
+              <lb ed="#D" n="100"/>tamen respectu permissionis peccati prout est a Deo
+              <lb ed="#D" n="101"/>permittente, non est bonum occasionatum, sed
+              di<lb ed="#D" n="102" break="no"/>recte &amp; infallibiliter intentum.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b32rrj-Dd1e1556">
+          <head xml:id="dbzsth-b32rrj-Hd1e1558">Articulus 8</head>
+          <head xml:id="dbzsth-b32rrj-Hd1e1560" type="question-title">Utrum inter angelos possit esse pugna seu discordia</head>
+          <p xml:id="dbzsth-b32rrj-d1e1563">
+            <lb ed="#D" n="103"/>ARTICVLVS OCTAVVS,
+            <lb ed="#D" n="104"/>Vtrum inter angelos possit esse pugna
+            <lb ed="#D" n="105"/>seu discordia.
+          </p>
+          <div xml:id="dbzsth-b32rrj-Dd1e1572">
+            <head xml:id="dbzsth-b32rrj-Hd1e1574">Summa textus</head>
+            <p xml:id="dbzsth-b32rrj-d1e1576">
+              <lb ed="#D" n="106"/>SVMMA TEXTVS,
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1581">
+              <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio. Inquantum boni angeli de
+              repugnanti<lb ed="#D" n="108" break="no"/>bus, diuinam consulunt voluntatem, resistere sibi
+              <lb ed="#D" n="109"/>inuicem dicuntur, non quia sint eorum
+              contrari<lb ed="#D" n="110" break="no"/>voluntates.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b32rrj-Dd1e1594">
+            <head xml:id="dbzsth-b32rrj-Hd1e1596">Commentarium</head>
+            <p xml:id="dbzsth-b32rrj-d1e1598">
+              <pb ed="#D" n="546"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b32rrj-d1e1607">
+              <lb ed="#D" n="2"/><milestone ed="#D" unit="p" rend="indent"/> Ex doctrina huius articuli colligitur, quod
+              sim<lb ed="#D" n="3" break="no"/>pliciter &amp; proprie loquendo non est discordia
+              <lb ed="#D" n="4"/>seu repugnantia inter bonos angelos, ceterum quod
+              <lb ed="#D" n="5"/>mali angeli repugnent bonis, constat ex epistola
+              <lb ed="#D" n="6"/>tudae, vbi dicitur, quod cum Michael archangelus
+              <lb ed="#D" n="7"/>cum diabolo disputans altercaretur de Moysi
+              cor<lb ed="#D" n="8" break="no"/>pore, &amp;c. Sed tamen huiusmodi repugnantia
+              nun<lb ed="#D" n="9" break="no"/>quam attingit, vt vincat bonorum angelorum
+              in<lb ed="#D" n="10" break="no"/>encionem simpliciter loquendo; quia haec intentio
+              <lb ed="#D" n="11"/>simpliciter terminatur ad comparationem cum
+              di<lb ed="#D" n="12" break="no"/>uina potentia &amp; voluntate: sed solum est pugna
+              pro<lb ed="#D" n="13" break="no"/>pter peruersam voluntatem diaboli. Sic est
+              intelli<lb ed="#D" n="14" break="no"/>gendum illud Apocal. 12. Factum est praelium in
+              <lb ed="#D" n="15"/>coelo, Michael &amp;angeli cius praeliabantur cum
+              dra<lb ed="#D" n="16" break="no"/>cone, quod quidem praelium fuit diuersitas
+              volun<lb ed="#D" n="17" break="no"/>tatum. Vide Dionysium Carthusianum super
+              Da<lb ed="#D" n="18" break="no"/>niele. 10. &amp; D. Grego. lib. 17. moral. c. 7. Cuius
+              <lb ed="#D" n="19"/>sententia magis approbatur a Theologis
+              scholasti<lb ed="#D" n="20" break="no"/>cis. Quamuis &amp; sententia D. Hiero. non careat sua
+              <lb ed="#D" n="21"/>probabilitate, nam &amp; Paulus conquerebatur 1. ad
+              <lb ed="#D" n="22"/>Thessal. 2. dicens, Saepe proposuimus venire ad vos:
+              <lb ed="#D" n="23"/>sed impediuit nos satanas. Ad hunc ergo modum,
+              <lb ed="#D" n="24"/>potest verificari quod dicitur Dan. 10. ex persona
+              <lb ed="#D" n="25"/>Gabrielis. Princeps regni Persarum restitit mihi,
+              id<lb ed="#D" n="26" break="no"/>est, princeps aliquis daemonum Iudaeos in
+              Persidem<lb ed="#D" n="27" break="no"/>ductos ad peccatum inducens, dicebatur resistere
+              <lb ed="#D" n="28"/>Gabrieli.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

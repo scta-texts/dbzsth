@@ -1,0 +1,1149 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 41</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 41</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="402"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a33iwg"><!-- p1q41 -->
+        <head xml:id="dbzsth-a33iwg-Hd1e101">Quaestio 41</head>
+        <head xml:id="dbzsth-a33iwg-Hd1e103" type="question-title">De personis in comparatione ad actus notionales</head>
+        <p xml:id="dbzsth-a33iwg-d1e106">
+          <lb ed="#D" n="24"/>QVAESTIO XLI.
+          <lb ed="#D" n="25"/>De personis in comparatione ad
+          a<lb ed="#D" n="26" break="no"/>ctus notionales.
+        </p>
+        <div xml:id="dbzsth-a33iwg-Dd1e115">
+          <head xml:id="dbzsth-a33iwg-Hd1e117">Articulus 1</head>
+          <head xml:id="dbzsth-a33iwg-Hd1e119" type="question-title">Utrum actus notionales sint attribuendi personis</head>
+          <p xml:id="dbzsth-a33iwg-d1e122">
+            <lb ed="#D" n="27"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="28"/>Vtrum actus notionales sint attribuendi personis?
+          </p>
+          <div xml:id="dbzsth-a33iwg-Dd1e129">
+            <head xml:id="dbzsth-a33iwg-Hd1e131">Summa textus</head>
+            <p xml:id="dbzsth-a33iwg-d1e133">
+              <lb ed="#D" n="29"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e138">
+              <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio prima est affirmatiua. Ratio est, quia
+              <lb ed="#D" n="31"/>crig personarum non potest significari nifipa
+              <lb ed="#D" n="32"/>aliquos actus.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e148">
+              <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio ad secundum.
+              Actas<lb ed="#D" n="34" break="no"/>notionales secundum modum significandi tantum differunt
+              <lb ed="#D" n="35"/>a relationibus.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a33iwg-Dd1e159">
+            <head xml:id="dbzsth-a33iwg-Hd1e161">Commentarium</head>
+            <p xml:id="dbzsth-a33iwg-d1e163">
+              <lb ed="#D" n="36"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e168">
+              <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="initial"/> De hac materia huius quaestionis disputat
+              <lb ed="#D" n="38"/>schola cum Magistro in I. d. 6.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a33iwg-Dd1e178">
+          <head xml:id="dbzsth-a33iwg-Hd1e180">Articulus 2</head>
+          <head xml:id="dbzsth-a33iwg-Hd1e182" type="question-title">Utrum actus notionales sint voluntarii</head>
+          <p xml:id="dbzsth-a33iwg-d1e185">
+            <lb ed="#D" n="39"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="40"/>Vtrum actus notionales sint voluntarij?
+          </p>
+          <div xml:id="dbzsth-a33iwg-Dd1e192">
+            <head xml:id="dbzsth-a33iwg-Hd1e194">Summa textus</head>
+            <p xml:id="dbzsth-a33iwg-d1e196">
+              <lb ed="#D" n="41"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e201">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusin. Actus notionales sunt voluntarij
+              <lb ed="#D" n="43"/>voluntate concomitante.
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Non sunt voluntarij
+              volun<lb ed="#D" n="45" break="no"/>tate antecedenti seu principiante.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e214">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Actus notionalis, quo procedit
+              perso<lb ed="#D" n="47" break="no"/>na Spiritus sancti est voluntarius voluntate antecedente
+              <lb ed="#D" n="48"/>&amp; principiante, non vt voluntas est, sed vt natura est.
+              Ha<lb ed="#D" n="49" break="no"/>rum conclusionum rationes disponuntur in articulo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a33iwg-Dd1e227">
+            <head xml:id="dbzsth-a33iwg-Hd1e229">Commentarium</head>
+            <p xml:id="dbzsth-a33iwg-d1e231">
+              <lb ed="#D" n="50"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e236">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="initial"/> In hoc articulo notandum est, quod secunda
+              <lb ed="#D" n="52"/>conclusio est habenda secundum fidem, pro
+              <lb ed="#D" n="53"/>qua videndi sunt D. Hieronymus ad Ephes. C. 1.
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="54"/>in illis verbis. Praedestinati secundum propositum
+              <lb ed="#D" n="55"/>eius, &amp; Diuus Augustinus in dialogo ad Orosium
+              <lb ed="#D" n="56"/>cap. 7. &amp; lib. 15. de trinit. cap. 20. vbi inducit
+              Eu<lb ed="#D" n="57" break="no"/>nomium haereticum ita argumentantem. Vel pater
+              <lb ed="#D" n="58"/>genuit filium nolens vel volens: primum non
+              po<lb ed="#D" n="59" break="no"/>test dici, quia genuisset inuitus &amp; coactus, quod est
+              <lb ed="#D" n="60"/>blasphemum. Si dicatur secundum quod volens,
+              <lb ed="#D" n="61"/>ergo genuit filium voluntarie, sicuti voluntarie
+              <lb ed="#D" n="62"/>creauit omnia, atque adeo filius dependet a
+              vo<lb ed="#D" n="63" break="no"/>luntate patris sicut res creatae, &amp; ex consequenti
+              <lb ed="#D" n="64"/>est minor patre. Diuus Augustinus refert ibidem
+              <lb ed="#D" n="65"/>catholicum quendam viceversa argumentantem
+              <lb ed="#D" n="66"/>contra Eunomium hoc modo. Vel pater est Deus
+              <lb ed="#D" n="67"/>volens vel nolens, si nolens, ergo coactus &amp;
+              inui<lb ed="#D" n="68" break="no"/>tus, quod est sacrilegum, si volens ergo est Deus
+              <lb ed="#D" n="69"/>per voluntatem, &amp; non per naturam. Hoc
+              argu<lb ed="#D" n="70" break="no"/>mentum est simile praecedenti, &amp; sicut istud est
+              <lb ed="#D" n="71"/>friuolum, ita &amp; aliud &amp; ad vtrumque respondetur
+              <lb ed="#D" n="72"/>ex Diuo Thoma in hoc articulo, &amp; desumitur
+              so<lb ed="#D" n="73" break="no"/>lutio ex D. August. in illo loco, quod pater
+              gene<lb ed="#D" n="74" break="no"/>rat volens &amp; est Deus volens, non autem
+              volunta<lb ed="#D" n="75" break="no"/>te antecedenti, sed concomitante. Eandem
+              se<lb ed="#D" n="76" break="no"/>cundam conclusionem Diui Thomae docet Diuus
+              <lb ed="#D" n="77"/>Hilarius citatus in hoc articulo, &amp; habetur
+              defini<lb ed="#D" n="78" break="no"/>ta in libro de synodis. Quam diffinitionem refert
+              <lb ed="#D" n="79"/>hic D. Tho. &amp; eadem definitio habetur in concilio
+              <lb ed="#D" n="80"/>11. Toletano in confessione fidei. Sed aduerte D.
+              <lb ed="#D" n="81"/>Thomam in hac conclusione loqui de voluntate
+              <lb ed="#D" n="82"/>non vt natura est, sed vt voluntas est. Et hoc
+              qui<lb ed="#D" n="83" break="no"/>dem certissimum est quantum ad processionem
+              Spi<lb ed="#D" n="84" break="no"/>ritus sancti. Nam vt habetur in tertia conclusione
+              <lb ed="#D" n="85"/>processio Spiritus sancti est a voluntate, vt natura.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e318">
+              <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Dubitatio autem esse potest, vtrum voluntas
+              <lb ed="#D" n="87"/>vt natura est, antecedenter se habeat ad
+              generatio<lb ed="#D" n="88" break="no"/>nem filij, ita quod intellectus paternus
+              determine<lb ed="#D" n="89" break="no"/>tur a voluntate, vt natura est, ad productionem
+              fi<lb ed="#D" n="90" break="no"/>lij, vel potius ipse intellectus absque
+              determina<lb ed="#D" n="91" break="no"/>tione voluntatis determinatus sit a natura diuina
+              <lb ed="#D" n="92"/>ad productionem filij. Ad hoc respondetur, quod
+              <lb ed="#D" n="93"/>qui diceret voluntatem vt natura est determinare
+              <lb ed="#D" n="94"/>intellectum ad generationem filij, &amp; antecedenter se
+              <lb ed="#D" n="95"/>habere ad eius generationem, non expresse
+              erra<lb ed="#D" n="96" break="no"/>ret in fide. Quoniam definitio, quam retulimus ex
+              <lb ed="#D" n="97"/>libro de sinodis, &amp; ex concilio n1. Toletano, non
+              <lb ed="#D" n="98"/>loquitur de voluntate vt natura est, sed de
+              volun<lb ed="#D" n="99" break="no"/>tate vt est potentia libera vt patebit legenti illam
+              <lb ed="#D" n="100"/>definitionem. Dico tamen, quod eiusmodi
+              senten<lb ed="#D" n="101" break="no"/>tia non videtur esse satis tuta. Quia non consentit
+              <lb ed="#D" n="102"/>modo loquendi sanctorum patrum. Et praeterea
+              <lb ed="#D" n="103"/>arguitur contra illam. Quoniam ex illa
+              sequere<lb ed="#D" n="104" break="no"/>tur, quod generatio verbi non esset proprie
+              gene<lb ed="#D" n="105" break="no"/>ratio, &amp; ex consequenti filius non est proprie filius,
+              <lb ed="#D" n="106"/>consequens est contra fidem, ergo. Sequela licet
+              <lb ed="#D" n="107"/>non sit euidens, probatur tamen satis apparenter.
+              <lb ed="#D" n="108"/>Principium quo, generationis non est voluntas,
+              <lb ed="#D" n="109"/>sed natura, ergo si voluntas esset principium quo,
+              <lb ed="#D" n="110"/>generationis filij, illa non esset proprie generatio.
+              <lb ed="#D" n="111"/>Certe grauissimi Theologi dicunt, quod quanto
+              <lb ed="#D" n="112"/>magis aliqua operatio pendet a voluntate tanquam
+              <lb ed="#D" n="113"/>a principio, tanto magis recedit a ratione
+              genera<lb ed="#D" n="114" break="no"/>tionis, quoniam generatio est operatio naturae, &amp;
+              <lb ed="#D" n="115"/>non voluntatis.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e387">
+              Praeterea arguitur ratione
+              desum<lb ed="#D" n="116" break="no"/>pta ex solutione ad quartum. Operatio intellectus
+              <lb ed="#D" n="117"/>prima &amp; necessaria non pendet ex aliqua
+              praece<lb ed="#D" n="118" break="no"/>denti operatione voluntatis, quin potius econtra
+              <lb ed="#D" n="119"/>omnis operatio voluntatis pendet ab huiusmodi
+              <lb ed="#D" n="120"/>operatione intellectus, sed operatio intellectus,
+              <lb ed="#D" n="121"/>qua pater generat filium, est prima &amp; necessaria
+              <lb ed="#D" n="122"/>operatio intellectus paterni, ergo non pendet ab
+              <lb ed="#D" n="123"/>laliqua operatione voluntatis.
+            </p>
+            <div xml:id="dbzsth-a33iwg-Dd1e408">
+              <head xml:id="dbzsth-a33iwg-Hd1e410">Dubium 1</head>
+              <head xml:id="dbzsth-a33iwg-Hd1e412" type="question-title">Utrum voluntas concomitans generationem sit prior nostro intellectui quam ipsa generatio</head>
+              <p xml:id="dbzsth-a33iwg-d1e415">
+                <pb ed="#D" n="403"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur primo circa secundam
+                conclusio<lb ed="#D" n="2" break="no"/>nem, vtrum illa voluntas concomitans
+                gene<lb ed="#D" n="3" break="no"/>rationem, sit prior nostro intellectui, quam ipsa
+                <lb ed="#D" n="4"/>generatio. Probatur pars affirmatiua.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e432">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Primo, quoniam essentialia sunt priora intel.
+                <lb ed="#D" n="6"/>lectu, quam notionalia, vt docet D. Thomas supra
+                <lb ed="#D" n="7"/>q. 33. art. 3. ad primum. sed illa voluntas est essen.
+                <lb ed="#D" n="8"/>tialis, quoniam voluntas, qua Deus amat suam
+                es<lb ed="#D" n="9" break="no"/>sentiam, &amp; vult communicationem eius, pertinet
+                <lb ed="#D" n="10"/>ad essentialia Dei, ergo est prior. Et confirmatur.
+                <lb ed="#D" n="11"/>Omnia quae pater communicat filio, prius
+                intelli<lb ed="#D" n="12" break="no"/>guntur in ipso patre, quam intelligantur
+                commu<lb ed="#D" n="13" break="no"/>nicari, &amp; prius intelligitur pater habere illam in
+                se<lb ed="#D" n="14" break="no"/>metipso, quam intelligatur communicare per
+                ge<lb ed="#D" n="15" break="no"/>nerationem, sed pater communicat filio hanc
+                vo<lb ed="#D" n="16" break="no"/>luntatem, ergo haec voluntas prius intelligitur in
+                <lb ed="#D" n="17"/>patre, quam intelligatur generatio actiua, per quam
+                <lb ed="#D" n="18"/>communicatur filio.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e466">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur, Eadem ratio esse videtur de
+                <lb ed="#D" n="20"/>voluntate concomitante generationem filij &amp; de
+                <lb ed="#D" n="21"/>voluntate processionis Spiritus sancti sed prius
+                in<lb ed="#D" n="22" break="no"/>telligitur in patre &amp; filio voluntas spirandi, quam
+                <lb ed="#D" n="23"/>spiratio Spiritus sancti, ergo voluntas generationis
+                <lb ed="#D" n="24"/>prius intelligitur in patre, quam ipsa generatio.
+                Mi<lb ed="#D" n="25" break="no"/>nor videtur euidens. Quia spiratio procedit a
+                vo<lb ed="#D" n="26" break="no"/>luntate, est enim amor, quo pater &amp; filius diligunt
+                <lb ed="#D" n="27"/>se &amp; ipsum Spiritum sanctum.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e490">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Propter haec argumenta dominus Caietanus in
+                <lb ed="#D" n="29"/>hoc commentario tuetur partem affirmatiuam,
+                se<lb ed="#D" n="30" break="no"/>cutus Scotum in 1. d. 6. q. 1. Haec sententia est
+                pro<lb ed="#D" n="31" break="no"/>babilis, &amp; illam sequuntur aliqui ex Thomistis.
+                <lb ed="#D" n="32"/>Oppositam tamen sententiam docet Capreolus in
+                <lb ed="#D" n="33"/>1. d. 6. citata q. 1. ar. 1. conclusione. 6. &amp; inter
+                soluen<lb ed="#D" n="34" break="no"/>dum argumenta contra eandem conclusionem. Idem
+                <lb ed="#D" n="35"/>sequitur Torres hic. Et videtur expressa sententia.
+                <lb ed="#D" n="36"/>D. Thomae de potentia q.. ar. 3. ad secundum vbi
+                <lb ed="#D" n="37"/>dicit, quod illa voluntas nec natura nec intellectu
+                <lb ed="#D" n="38"/>praecedit actum notionalem. Probatur praeterea.
+                <lb ed="#D" n="39"/>Voluntas generationis est concomitans
+                generatio<lb ed="#D" n="40" break="no"/>nem ipsam, vt docet D. Thomas in secunda
+                con<lb ed="#D" n="41" break="no"/>clusione articuli, ergo nullo modo est antecedens,
+                <lb ed="#D" n="42"/>atque adeo non praeintelligitur ipsi generationi.
+                <lb ed="#D" n="43"/>Probatur consequentia. Quoniam voluntas
+                con<lb ed="#D" n="44" break="no"/>comitans est voluntas simultanea, quae nec
+                praece<lb ed="#D" n="45" break="no"/>dit, nec sub sequitur. Respondet Dominus
+                Caieta<lb ed="#D" n="46" break="no"/>nus, Diuum Thomam idcirco hanc voluntatem
+                <lb ed="#D" n="47"/>appellare concomitantem, quia licet antecedat
+                ge<lb ed="#D" n="48" break="no"/>nerationem, non tamen antecedit vt principians
+                <lb ed="#D" n="49"/>ipsam. Quemadmodum voluntas, qua ego heri
+                de<lb ed="#D" n="50" break="no"/>siderabam pluuiam, licet antecederet pluuiam quae
+                <lb ed="#D" n="51"/>modo est, tamen voluntas illa, si perseuerauit
+                tem<lb ed="#D" n="52" break="no"/>pore, quo pluit, potius dicitur concomitans
+                plu<lb ed="#D" n="53" break="no"/>uiam quam antecedens, eo quod non est causa
+                plu<lb ed="#D" n="54" break="no"/>uiae. Hic modus loquendi Domini Caietani videtur
+                <lb ed="#D" n="55"/>satis idoneus in alijs materijs, vt exemplum allatum
+                <lb ed="#D" n="56"/>ostendit.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e556">
+                Caeterum in praesenti materia non videtur
+                <lb ed="#D" n="57"/>locum habere. Et probatur. Si illa voluntas
+                ante<lb ed="#D" n="58" break="no"/>cedit generationem, respicit generationem vt
+                fu<lb ed="#D" n="59" break="no"/>turam &amp; posteriorem, hoc autem non potest
+                ad<lb ed="#D" n="60" break="no"/>mitti, ergo. Maior est euidens. Probatur minor.
+                <lb ed="#D" n="61"/>Nam tunc illa voluntas vel se habet vt desiderium
+                <lb ed="#D" n="62"/>&amp; velleitas respectu generationis, sicut desiderium
+                <lb ed="#D" n="63"/>respectu pluuiae futurae, &amp; hoc est impossibile, quia
+                <lb ed="#D" n="64"/>talis voluntas est imperfecta, vel se habet vt
+                volun<lb ed="#D" n="65" break="no"/>tas efficax principians ipsam generationem, hoc
+                <lb ed="#D" n="66"/>autem non admittit D. Th. in prima &amp; secunda
+                <lb ed="#D" n="67"/>conclusione articuli, ergo.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e582">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Vera igitur sententia est &amp; magis consentanea
+                <lb ed="#D" n="69"/>doctrinae D. Tho. in hoc articulo quod illa voluntas
+                <lb ed="#D" n="70"/>nullo modo generationem antecedit, sed
+                conco<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>mitatur illam, appellaturque proprio nomine
+                vo<lb ed="#D" n="72" break="no"/>luntas complacentiae, qua pater complacet sibi in
+                <lb ed="#D" n="73"/>generatione filij, &amp; haec voluntas communis est
+                <lb ed="#D" n="74"/>tribus personis. Omnes enim sibi complacent in
+                <lb ed="#D" n="75"/>illa generatione, &amp; idcirco ista voluntas proprie
+                <lb ed="#D" n="76"/>appellatur essentialis.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e606">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Aliqui Theologi graues dicunt illam non esse
+                <lb ed="#D" n="78"/>pure essentialem sed partim esse personalem &amp;
+                no<lb ed="#D" n="79" break="no"/>tionalem. Et ita respondent ad primum
+                argumen<lb ed="#D" n="80" break="no"/>tum ex propositis pro sententia Caietani, quod
+                il<lb ed="#D" n="81" break="no"/>la doctrina D. Thomae in quaestio. 33. supra, tantum
+                <lb ed="#D" n="82"/>habet locum in illis, quae sunt pure essentialia. Nam
+                <lb ed="#D" n="83"/>illa quae partim sunt notionalia, non
+                praeintelligun<lb ed="#D" n="84" break="no"/>tur personis. Haec solutio est satis verosimilis,
+                de<lb ed="#D" n="85" break="no"/>bet tamen ita intelligi, quod illa voluntas est
+                par<lb ed="#D" n="86" break="no"/>tim notionalis ex parte obiecti voliti. Quia est
+                vo<lb ed="#D" n="87" break="no"/>luntas generationis, quae est actus notionalis.
+                Cae<lb ed="#D" n="88" break="no"/>terum ipsa voluntas secundum semetipsam
+                omni<lb ed="#D" n="89" break="no"/>no est essentialis, &amp; ita communis est tribus
+                perso<lb ed="#D" n="90" break="no"/>nis, vt dixi.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e640">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem respondetur, quod illa
+                vo<lb ed="#D" n="92" break="no"/>luntas secundum quod essentialis est
+                communica<lb ed="#D" n="93" break="no"/>tur filio a patre per generationem. Caeterum
+                quan<lb ed="#D" n="94" break="no"/>tum ad illud notionale, quod includit ex parte
+                ob<lb ed="#D" n="95" break="no"/>iecti non communicatur Filio a Patre per
+                genera<lb ed="#D" n="96" break="no"/>tionem, &amp; idcirco ex hac parte non praeintelligitur
+                <lb ed="#D" n="97"/>ipsi generationi, quamuis ex ea parte, qua
+                essentia<lb ed="#D" n="98" break="no"/>lis est, possit praeintelligi.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e661">
+                <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur
+                pri<lb ed="#D" n="100" break="no"/>mo negando consequentiam. Non enim est eadem
+                <lb ed="#D" n="101"/>ratio de generatione &amp; spiratione. Quia generatio
+                <lb ed="#D" n="102"/>non pertinet ad voluntatem, sed ad intellectum,
+                <lb ed="#D" n="103"/>spiratio vero ad voluntatem spectat. Secundo
+                res<lb ed="#D" n="104" break="no"/>pondetur, quod ad spirationem actiuam non
+                prae<lb ed="#D" n="105" break="no"/>intelligitur voluntas spirandi. Nam ipsa actualis
+                <lb ed="#D" n="106"/>spiratio implicite &amp; virtualiter est voluntas
+                spiran<lb ed="#D" n="107" break="no"/>di. Quemadmodum ad volitionem ieiunandi non
+                <lb ed="#D" n="108"/>praeintelligitur alia volitio, qua velimus hanc
+                vo<lb ed="#D" n="109" break="no"/>luntatem ieiunandi.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a33iwg-Dd1e689">
+              <head xml:id="dbzsth-a33iwg-Hd1e691">Dubium 2</head>
+              <head xml:id="dbzsth-a33iwg-Hd1e693" type="question-title">Utrum Spiritus Sanctus procedat libere, an potius naturaliter et necessario</head>
+              <p xml:id="dbzsth-a33iwg-d1e696">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Secundo dubitatur in hoc articulo circa
+                quar<lb ed="#D" n="111" break="no"/>tam conclusionem, vtrum Spiritus sanctus
+                pro<lb ed="#D" n="112" break="no"/>cedat libere, an potius naturaliter &amp; necessario. De
+                <lb ed="#D" n="113"/>hac re D. Thom. in solutione ad tertium huius
+                ar<lb ed="#D" n="114" break="no"/>ticuli dicit duo. Primum est, voluntas potest
+                consi<lb ed="#D" n="115" break="no"/>derari &amp; vt natura est, &amp; vt potentia libera est.
+                Prio<lb ed="#D" n="116" break="no"/>ri modo considerata habet operationem naturalem
+                <lb ed="#D" n="117"/>&amp; necessariam, qualis est amor vltimi finis, &amp;
+                vo<lb ed="#D" n="118" break="no"/>litio boni in communi: Considerata vero
+                posterio<lb ed="#D" n="119" break="no"/>ri modo libere eligit media ad finem.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e721">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Secundo dicit. Spiritus sanctus procedit a
+                vo<lb ed="#D" n="121" break="no"/>Iuntate non vt potentia libera est, sed vt natura est,
+                <lb ed="#D" n="122"/>atque adeo non procedit libere sed naturaliter &amp;
+                <lb ed="#D" n="123"/>necessario.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e733">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Scotus in 1. d. 2. q. 7. &amp; d. 10. q. vnica, &amp;
+                quod<lb ed="#D" n="125" break="no"/>libet. 16. vtrumque dictum Diui Thomae
+                reprae<lb ed="#D" n="126" break="no"/>hendit, &amp; statuit alia duo dicta contraria. Primum
+                <lb ed="#D" n="127"/>est. Voluntas nequit considerari vt natura, sed
+                tan<lb ed="#D" n="128" break="no"/>tum vt potentia libera, &amp; ex consequenti nulla
+                <lb ed="#D" n="129"/>operatio voluntatis est naturalis, sed omnis eius
+                <lb ed="#D" n="130"/>operatio est libera. Probat hoc primo.
+                Poten<lb ed="#D" n="131" break="no"/>tia naturalis, &amp; potentia libera differunt specie,
+                <lb ed="#D" n="132"/>ergo eadem voluntas non potest considerari vt
+                na<lb ed="#D" n="133" break="no"/>tura, &amp; vt potentia libera. Antecedens probatur. Quia
+                <lb ed="#D" n="134"/>Aristotel. 9. metaphysic. text, 3. &amp; 18. distinguit
+                <lb ed="#D" n="135"/>liberum a naturali, ergo. Et confirmatur. Vnica
+                <lb ed="#D" n="136"/>potentia non potest habere geminum modum
+                o<lb ed="#D" n="137" break="no"/>perandi, ergo eadem voluntas non potest operari
+                <lb ed="#D" n="138"/>naturaliter, &amp; libere. Consequentia patet. Quia
+                <lb ed="#D" n="139"/>isti sunt modi operandi diuersissimi. Secundo
+                pro<lb ed="#D" n="140" break="no"/>bat. Ex eo quod aliqua operatio sit necessaria, non
+                <pb ed="#D" n="404"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>bene colligitur, cam esse non liberam, ergo ex eo quod
+                <lb ed="#D" n="2"/>voluntas habet aliquam operationem necessariam
+                <lb ed="#D" n="3"/>non licet inferre, quod in illa operatione voluntas
+                <lb ed="#D" n="4"/>operatur, vt natura, &amp; non vt potentia libera.
+                An<lb ed="#D" n="5" break="no"/>tecedens probatur. Immobilitas &amp; firmitas
+                opera<lb ed="#D" n="6" break="no"/>tionis non tollit propriam speciem &amp; rationem
+                ip<lb ed="#D" n="7" break="no"/>sius operationis, quin potius perficit, ergo
+                necessi<lb ed="#D" n="8" break="no"/>tas operationis voluntatis non tollit ab illa
+                ratio<lb ed="#D" n="9" break="no"/>nem libertatis, atque adeo bene stat, quod
+                opera<lb ed="#D" n="10" break="no"/>tio libera simul sit necessaria.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e800">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Dicit secundo Scotus. Spiritus sanctus non
+                pro<lb ed="#D" n="12" break="no"/>cedit naturaliter, sed libere. Hoc dictum primo
+                <lb ed="#D" n="13"/>probatur ex praecedenti. Quoniam nulla operatio
+                <lb ed="#D" n="14"/>voluntatis potest esse naturalis, sed omnis est
+                li<lb ed="#D" n="15" break="no"/>bera, ergo spiritus sanctus procedens per
+                volunta<lb ed="#D" n="16" break="no"/>tem non naturaliter, sed libere procedit.
+                Proba<lb ed="#D" n="17" break="no"/>tur etiam hoc ex D. Thom. Nam in solutione ad
+                <lb ed="#D" n="18"/>tertium docet, Spiritum sanctum procedere per
+                <lb ed="#D" n="19"/>voluntatem vt voluntas est, ergo non procedit per
+                <lb ed="#D" n="20"/>voluntatem vt natura est. Rursus ergo non
+                proce<lb ed="#D" n="21" break="no"/>dit naturaliter, sed libere.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e827">
+                <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Circa hoc secundum assertum notandum est,
+                <lb ed="#D" n="23"/>quod Scotus circa dubium non intendit negare
+                <lb ed="#D" n="24"/>processionem spiritus sancti esse necessariam, nam
+                <lb ed="#D" n="25"/>hoc negare esset haereticum. Sed putat Scotus,
+                <lb ed="#D" n="26"/>quod stat bene, processionem spiritus sancti esse
+                <lb ed="#D" n="27"/>necessariam, &amp; quod simul sit libera. Quocirca
+                <lb ed="#D" n="28"/>quantum ad hoc verbalis forsan est differentia
+                in<lb ed="#D" n="29" break="no"/>ter Diuum Thomam, &amp; Scotum. Sed Scotus
+                im<lb ed="#D" n="30" break="no"/>proprie &amp; abusiue loquitur, operationem
+                neces<lb ed="#D" n="31" break="no"/>sariam appellans liberam.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e852">
+                <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio primo examinandum est primum
+                <lb ed="#D" n="33"/>dictum Scoti, quod opponit primo dicto Diui
+                <lb ed="#D" n="34"/>Thomae. Sed non examinabitur ad vnguem in hoc
+                <lb ed="#D" n="35"/>loco. Quia haec disputatio pertinet ad 1. 2. q. 10. art.
+                <lb ed="#D" n="36"/>1. lege ibi Caietanum. Pro nunc nota, quod
+                om<lb ed="#D" n="37" break="no"/>nis libertas, &amp; omnis indifferentia voluntatis
+                <lb ed="#D" n="38"/>fundatur in natura ipsius voluntatis &amp; ita voluntas
+                <lb ed="#D" n="39"/>quatenus potentia est indifferens &amp; libera,
+                prae<lb ed="#D" n="40" break="no"/>supponit semetipsam vt natura quaedam est,
+                ha<lb ed="#D" n="41" break="no"/>bens determinationem omnimodam. Ex quo
+                se<lb ed="#D" n="42" break="no"/>quitur, quod omnis operatio libera voluntatis
+                pro<lb ed="#D" n="43" break="no"/>cedens a voluntate vt potentia libera praesupponit
+                <lb ed="#D" n="44"/>aliquam operationem ipsius voluntatis naturalem
+                <lb ed="#D" n="45"/>&amp; necessariam, saltem, quoad specificationem, quae
+                <lb ed="#D" n="46"/>procedit ab ipsa voluntate vt natura est. Quo
+                pa<lb ed="#D" n="47" break="no"/>cto ratio naturae se habeat in voluntate in
+                ordi<lb ed="#D" n="48" break="no"/>ne ad libertatem ipsius, explicat erudite dominus
+                <lb ed="#D" n="49"/>Caietanus infra in q 60. artic. 1. Ex dictis ergo
+                <lb ed="#D" n="50"/>colligitur, verissimum esse primum D. Thomae
+                <lb ed="#D" n="51"/>assertum.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e899">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta facta pro primo dicto Scoti
+                res<lb ed="#D" n="53" break="no"/>pondetur, quod potentia naturalis potest accipi
+                <lb ed="#D" n="54"/>dupliciter. Vno modo cum praecisione, ita quod
+                <lb ed="#D" n="55"/>sit tantum naturalis, sicut potentia visiua bruti.
+                <lb ed="#D" n="56"/>Et ciusmodi potentia naturalis omnino
+                opponi<lb ed="#D" n="57" break="no"/>tur potentiae liberae. Alio modo sumitur absque
+                <lb ed="#D" n="58"/>praecisione, &amp; ita potentia naturalis non
+                repu<lb ed="#D" n="59" break="no"/>gnat potentiae liberae, neque naturale opponitur
+                <lb ed="#D" n="60"/>libero, quin potius est radix, &amp; fundamentum
+                <lb ed="#D" n="61"/>eius.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e924">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Sed aduertendum est, quod licet voluntas
+                con<lb ed="#D" n="63" break="no"/>sideretur &amp; vt natura &amp; vt potentia libera, haec
+                ta<lb ed="#D" n="64" break="no"/>men consideratio non constituit duplicem
+                ratio<lb ed="#D" n="65" break="no"/>nem potentiae. Quia ratio naturae non importat
+                <lb ed="#D" n="66"/>gradum distinctum in voluntate ipsa, licet ratio
+                <lb ed="#D" n="67"/>sit communis &amp; quasi fundamentum libertatis,
+                <lb ed="#D" n="68"/>&amp; ita non constituit distinctam rationem potentiae
+                <lb ed="#D" n="69"/>proprie loquendo. Vide Caietanum loco citato.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e945">
+                <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem respondetur, quod
+                quan<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>do diuersi modi operandi ita se habent, quod
+                <lb ed="#D" n="72"/>alter est fundamentum alterius, nihil
+                inconue<lb ed="#D" n="73" break="no"/>nit, quod vna &amp; cadem potentia habeat diuersos
+                <lb ed="#D" n="74"/>modos operandi. Quia cum vnus ordinetur ad
+                <lb ed="#D" n="75"/>alium sicut fundamentum eius, non censentur
+                <lb ed="#D" n="76"/>simpliciter diuersi modi. Nam iuxta regulam
+                to<lb ed="#D" n="77" break="no"/>picam, vbi est vnum propter aliud, ibi est vnum
+                <lb ed="#D" n="78"/>tantum. Exemplum habetur in potentia
+                intelle<lb ed="#D" n="79" break="no"/>ctiua nostra, cui competit geminus modus
+                intel<lb ed="#D" n="80" break="no"/>ligendi &amp; sine discursu circa prima principia, &amp;
+                <lb ed="#D" n="81"/>cum discursu circa conclusiones. Sed prior modus
+                <lb ed="#D" n="82"/>operandi est fundamentum posterioris.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e979">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="84"/>firmitas illa, quae reperitur in operationibus
+                volun<lb ed="#D" n="85" break="no"/>tatis, quas habent confirmati in gratia circa finem
+                <lb ed="#D" n="86"/>supernaturalem, perficit quidem libertatem, &amp; non
+                <lb ed="#D" n="87"/>minuit illam aliquo pacto. Caeterum firmitas, quae
+                <lb ed="#D" n="88"/>constituit operationem simpliciter necessariam,
+                <lb ed="#D" n="89"/>tollit omnino libertatem ab illa operatione.
+                Ve<lb ed="#D" n="90" break="no"/>rum est tamen, quod aliqua necessitas licet tollat
+                <lb ed="#D" n="91"/>libertatem ab operatione voluntatis, non tamen
+                <lb ed="#D" n="92"/>semper tollit rationem specificam ipsius
+                operatio<lb ed="#D" n="93" break="no"/>nis. Contingit enim quod eadem operatio
+                volun<lb ed="#D" n="94" break="no"/>tatis secundum speciem sit aliquando libera, &amp;
+                ali<lb ed="#D" n="95" break="no"/>quando necessaria pro diuersis statibus, vt patet in
+                <lb ed="#D" n="96"/>actu charitatis qui in via est omnino liber &amp; in
+                <lb ed="#D" n="97"/>patria est necessarius simpliciter. Et ratio est quia
+                <lb ed="#D" n="98"/>virtus charitatis per accidens habet actum liberum
+                <lb ed="#D" n="99"/>quantum ad exercitium propter imperfectionem
+                <lb ed="#D" n="100"/>subiecti operantis. Et hoc vt plurimum poterit
+                <lb ed="#D" n="101"/>conuincere argumentum Scoti, quod necessitas
+                <lb ed="#D" n="102"/>non tollit speciem substantialem operationis ex
+                <lb ed="#D" n="103"/>obiecto, non autem probat quod non tollat
+                mo<lb ed="#D" n="104" break="no"/>dum eius nempe libertatem.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1030">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Deinde examinandum est secundum dictum
+                <lb ed="#D" n="106"/>D. Tho. &amp; secundum etiam dictum Scoti illi
+                op<lb ed="#D" n="107" break="no"/>positum.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1040">
+                <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="indent"/> Pro quo est aduertendum, quod necessarium
+                <lb ed="#D" n="109"/>dupliciter potest accipi. Primo vt idem sit, quod
+                <lb ed="#D" n="110"/>coactum &amp; violentum. Secundo vt opponitur
+                <lb ed="#D" n="111"/>possibili, quod potest esse, &amp; non esse, siue hoc
+                <lb ed="#D" n="112"/>proueniat ex coactione extrinseca, siue ab
+                intrin<lb ed="#D" n="113" break="no"/>seca inclinatione naturali.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1057">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Quo supposito dico primum Spiritus sanctus
+                <lb ed="#D" n="115"/>non procedit necessario, si sumatur necessarium
+                <lb ed="#D" n="116"/>in priori acceptione, &amp; oppositum dicere esset
+                <lb ed="#D" n="117"/>blasphemum. Patet hoc. Quia coactio, &amp; violentia
+                <lb ed="#D" n="118"/>est magna imperfectio, quae proinde omnino
+                au<lb ed="#D" n="119" break="no"/>ferenda est a Deo.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1074">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Dico secundo. Spiritus sanctus necessario
+                pro<lb ed="#D" n="121" break="no"/>cedit a Patre &amp; Filio, si necessarium posteriori
+                <lb ed="#D" n="122"/>modo sumatur, &amp; oppositum asserere est contra
+                fi<lb ed="#D" n="123" break="no"/>dem, probatur. Quia contra fidem est dicere, quod
+                <lb ed="#D" n="124"/>Spiritus sanctus possit non procedere a Patre &amp;
+                <lb ed="#D" n="125"/>Filio, ergo secundum fidem fateri oportet,
+                Spiri<lb ed="#D" n="126" break="no"/>tum sanctum procedere necessario, sumendo
+                ne<lb ed="#D" n="127" break="no"/>cessarium in illa acceptione. Hoc dictum non est
+                <lb ed="#D" n="128"/>contra Scotum re ipsa.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1097">
+                <lb ed="#D" n="129"/><milestone ed="#D" unit="p" rend="indent"/> Nota hic cum domino Caietano, quod libertas
+                <lb ed="#D" n="130"/>in causa, &amp; in principio operante nullam
+                imper<lb ed="#D" n="131" break="no"/>fectionem importat, quin potius e contra est
+                ma<lb ed="#D" n="132" break="no"/>xima perfectio, &amp; ita libertas formaliter reperitur
+                <lb ed="#D" n="133"/>in diuina voluntate. Caeterum, in eo quod
+                proce<lb ed="#D" n="134" break="no"/>dit ab aliqua causa, vel principio, libertas non
+                nul<lb ed="#D" n="135" break="no"/>lam ponit imperfectionem. Quia quod procedit
+                <lb ed="#D" n="136"/>libere, posset non procedere, &amp; ex consequenti
+                <lb ed="#D" n="137"/>posset non esse quod est imperfectio. Et propter
+                <lb ed="#D" n="138"/>hanc causam neganda est libertas processionis
+                Spi<lb ed="#D" n="139" break="no"/>ritus sancti.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1125">
+                <lb ed="#D" n="140"/><milestone ed="#D" unit="p" rend="indent"/> Dico tertio. Nullo modo concedendum est
+                <pb ed="#D" n="405"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>quod Spiritus sanctus procedit libere, sed quod
+                <lb ed="#D" n="2"/>procedit naturaliter &amp; necessario Hoc assertum est
+                <lb ed="#D" n="3"/>contra Scotum. Sed prima eius pars praeterquam
+                <lb ed="#D" n="4"/>quod constat ex modo dictis, est adeo certa, vt
+                op<lb ed="#D" n="5" break="no"/>positum non satis consonet communi doctrinae
+                <lb ed="#D" n="6"/>Sanctorum, immo &amp; modo loquendi omnium
+                sa<lb ed="#D" n="7" break="no"/>pientium. Nam sancti Patres Philosophi, &amp;
+                caete<lb ed="#D" n="8" break="no"/>ri sapientes illud dumtaxat appellant liberum quod
+                <lb ed="#D" n="9"/>possibilitatem habet ad esse, &amp; non esse. Ita
+                Aristo<lb ed="#D" n="10" break="no"/>teles tertio Ethico, cap. quarto, &amp; Diuus
+                Augu<lb ed="#D" n="11" break="no"/>stinus libr. tertio de libero arbitrio capi, tertio,
+                in<lb ed="#D" n="12" break="no"/>quit. Illud solum in nobis liberum est, quod in
+                no<lb ed="#D" n="13" break="no"/>bis est facere, vel non facere. Idem inquit Hieron.
+                <lb ed="#D" n="14"/>in epist. ad Damasum de filio prodigo circa finem
+                <lb ed="#D" n="15"/>explicans illud psalm. 142. non iustificabitur i
+                <lb ed="#D" n="16"/>conspectu tuo omnis viuens, Damascenus lib. 2
+                <lb ed="#D" n="17"/>de fide cap. 28. ergo cum Spiritus sanctus non
+                pos<lb ed="#D" n="18" break="no"/>sit non procedere secundum fidem,
+                improprijssi<lb ed="#D" n="19" break="no"/>me, &amp; contra communem sensum asseritur, illum
+                <lb ed="#D" n="20"/>libere procedere. Et confirmatur. Spiritus sanctus
+                <lb ed="#D" n="21"/>non procedit libere libertate contradictionis, neque
+                <lb ed="#D" n="22"/>libertate contrarietatis, ergo nullo modo.
+                Antece<lb ed="#D" n="23" break="no"/>dens si termini explicentur, apparebit esse verum
+                se<lb ed="#D" n="24" break="no"/>cundum fidem. Consequentia vero probatur a
+                suffi<lb ed="#D" n="25" break="no"/>ciente diuisione. quia non est alius modus libertatis.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1189">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> Sed aduertendum est, quod quandoque viri
+                sa<lb ed="#D" n="27" break="no"/>pientes confundunt liberum &amp; voluntarium, ita
+                <lb ed="#D" n="28"/>quod omne voluntarium appellant liberum. In
+                <lb ed="#D" n="29"/>quo sensu intelligendus est D. Thomas cum in
+                <lb ed="#D" n="30"/>quaest. decima de potentia articulo secundo ad
+                <lb ed="#D" n="31"/>quintum dicit, quod processio Spiritus sancti est
+                <lb ed="#D" n="32"/>libera, id est, voluntaria. Sed tamen hic modus
+                lo<lb ed="#D" n="33" break="no"/>quendi citra dubium est improprius &amp; non satis
+                <lb ed="#D" n="34"/>vsitatus, Improprie enim omne voluntarium
+                libe<lb ed="#D" n="35" break="no"/>rum appellatur. Vnde multo doctius Diuus
+                Tho<lb ed="#D" n="36" break="no"/>mas in solutione ad tertium huius articuli negat,
+                <lb ed="#D" n="37"/>Spiritum sanctum procedere libere, conced ens
+                ta<lb ed="#D" n="38" break="no"/>men illum procedere voluntarie.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1221">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Secunda pars tertij dicti, scilicet Spiritum
+                san<lb ed="#D" n="40" break="no"/>ctum procedere naturaliter, probatur ex dictis.
+                <lb ed="#D" n="41"/>Non procedit libere, neque procedit coacte, ergo
+                <lb ed="#D" n="42"/>procedit naturaliter, id est, secundum inclinationem
+                <lb ed="#D" n="43"/>naturalem diuinae voluntatis. Et confirmatur.
+                Spi<lb ed="#D" n="44" break="no"/>ritus sanctus non procedit a voluntate, vt est
+                po<lb ed="#D" n="45" break="no"/>tentia libera, ergo procedit a voluntate, vt est
+                natu<lb ed="#D" n="46" break="no"/>ra, atque adeo procedit naturaliter. Consequentia
+                <lb ed="#D" n="47"/>est euidens, &amp; antecedens ex dictis relinquitur
+                ma<lb ed="#D" n="48" break="no"/>nifestum. Quia si procederet a voluntate vt
+                poten<lb ed="#D" n="49" break="no"/>tia libera, procederet libere.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1248">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta pro secundo dicto Scoti
+                respon<lb ed="#D" n="51" break="no"/>detur. Et primum solutum restat ex dictis.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1256">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum concesso antecedenti negatur
+                <lb ed="#D" n="53"/>consequentia. Itaque dico, quod quamuis Spiritus
+                <lb ed="#D" n="54"/>sanctus non procedat libere, sed naturaliter, &amp;
+                pro<lb ed="#D" n="55" break="no"/>cedat a voluntate vt natura est, non tamen
+                conce<lb ed="#D" n="56" break="no"/>dendum est, quod procedit per modum naturae, sed
+                <lb ed="#D" n="57"/>per modum voluntatis propter rationes supra
+                fa<lb ed="#D" n="58" break="no"/>ctas quaestio. 27. art. 5. Et potissima ratio est. Quia
+                <lb ed="#D" n="59"/>id, quod procedit per modum naturae, non
+                praesup<lb ed="#D" n="60" break="no"/>ponit per se loquendo aliam operationem priorem.
+                <lb ed="#D" n="61"/>Quia operatio, quae est per modum naturae, est prima
+                <lb ed="#D" n="62"/>operatio naturalis, at processio Spiritus sancti
+                prae<lb ed="#D" n="63" break="no"/>supponit aliam operationem, scilicet processionem
+                <lb ed="#D" n="64"/>verbi. Secundo respondetur, quod cum limitatione
+                <lb ed="#D" n="65"/>bene potest admitti, Spiritum sanctum procedere
+                <lb ed="#D" n="66"/>per modum naturae. Et limitatio est, quod non
+                pro<lb ed="#D" n="67" break="no"/>cedit per modum naturae diuinae absolute
+                loquen<lb ed="#D" n="68" break="no"/>do, sed per modum naturae diuinae voluntatis. Quia
+                <lb ed="#D" n="69"/>procedit a voluntate ipsa vt natura est.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a33iwg-Dd1e1303">
+          <head xml:id="dbzsth-a33iwg-Hd1e1305">Articulus 3</head>
+          <head xml:id="dbzsth-a33iwg-Hd1e1307" type="question-title">Utrum actus notionales sint de aliquo</head>
+          <p xml:id="dbzsth-a33iwg-d1e1310">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="70"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="71"/>Ftium actus notionales sint de aliquo?
+          </p>
+          <div xml:id="dbzsth-a33iwg-Dd1e1319">
+            <head xml:id="dbzsth-a33iwg-Hd1e1321">Summa textus</head>
+            <p xml:id="dbzsth-a33iwg-d1e1323">
+              <lb ed="#D" n="72"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e1328">
+              <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Filius genitus est non ex nihilo, sed
+              <lb ed="#D" n="74"/>ex substantia Patris. Ratio est. Quia alias Filius non
+              <lb ed="#D" n="75"/>esset vere genitus.
+              <lb ed="#D" n="76"/>Secunda conclusio Pater per generationem
+              communica<lb ed="#D" n="77" break="no"/>uit Filio non partem substantiae suae, sed totam substantiam.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a33iwg-Dd1e1343">
+            <head xml:id="dbzsth-a33iwg-Hd1e1345">Commentarium</head>
+            <p xml:id="dbzsth-a33iwg-d1e1347">
+              <lb ed="#D" n="78"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e1352">
+              <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="initial"/> De materia huius articuli disputat schola cum
+              <lb ed="#D" n="80"/>Magistro m primo distinctione quinta, vbi
+              <lb ed="#D" n="81"/>magister refert multa sanctorum testimonia pro
+              <lb ed="#D" n="82"/>prima conclusione articuli. Quae est habenda
+              se<lb ed="#D" n="83" break="no"/>cundum fidem, &amp; est definita in concilio Nicaeno
+              <lb ed="#D" n="84"/>primo &amp; in symbolo Athanasij &amp; in capitulo
+              Dam<lb ed="#D" n="85" break="no"/>namus de haereticis, &amp; in capit. firmiter: de summa
+              <lb ed="#D" n="86"/>trinitate. His &amp; alijs locis definitur, Filium esse
+              <lb ed="#D" n="87"/>consubstantialem Patri, Vide quae dicta sunt supra
+              <lb ed="#D" n="88"/>quaest. 34. art. tertio.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e1377">
+              <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad primum &amp; secundum
+              no<lb ed="#D" n="90" break="no"/>ta, quod in his solutionibus exponit D. Thom. in
+              <lb ed="#D" n="91"/>quo genere causae, vel principij Filius dicatur
+              geni<lb ed="#D" n="92" break="no"/>tus de substantia patris. Et in solutione ad primum
+              <lb ed="#D" n="93"/>docet, quod illa dictio (de) non denotat
+              princi<lb ed="#D" n="94" break="no"/>pium materiale. Cuius oppositum ipsemet
+              susti<lb ed="#D" n="95" break="no"/>nuerat olim vt probabile, in primo distinctione
+              <lb ed="#D" n="96"/>quinta quaestione secunda articulo primo, &amp;
+              Du<lb ed="#D" n="97" break="no"/>randus ibi quaest. secunda mordicus defendit hanc
+              <lb ed="#D" n="98"/>sententiam. Lege Caietanum in hoc artic. erudire
+              <lb ed="#D" n="99"/>dissoluentem argumenta Durandi.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e1404">
+              <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> In solutione ad secundum D. Thom,
+              repre<lb ed="#D" n="101" break="no"/>hendit magistrum sententiarum, eo quod in d. 5.
+              <lb ed="#D" n="102"/>citata docuit, quod essentia in generatione filij
+              <lb ed="#D" n="103"/>concurrit ad modum principij actiui formalis,
+              quo<lb ed="#D" n="104" break="no"/>niam est ipsamet forma essentialis filij. Caeterum
+              <lb ed="#D" n="105"/>in hac re oportet vti distinctione. Nam essentia &amp;
+              <lb ed="#D" n="106"/>substantia diuina in ordine ad generationem Filij
+              <lb ed="#D" n="107"/>potest considerari vel ex parte Patris generantis, &amp;
+              <lb ed="#D" n="108"/>sic citra dubium concurrit ad modum principij
+              a<lb ed="#D" n="109" break="no"/>ctiui, potest etiam considerari ex parte Filij geniti,
+              <lb ed="#D" n="110"/>&amp; ita considerata concurrit ad modum principij
+              <lb ed="#D" n="111"/>formalis. Et in hac secunda consideratione
+              sumi<lb ed="#D" n="112" break="no"/>tur aD. Thoma, in praesenti. Et quando absolute
+              <lb ed="#D" n="113"/>loquimur simpliciter est dicendum, quod
+              concur<lb ed="#D" n="114" break="no"/>rit ad modum principij formalis, &amp; quod illa
+              di<lb ed="#D" n="115" break="no"/>ctio (de) importat formam, in qua Filius est
+              con<lb ed="#D" n="116" break="no"/>substantialis Patri.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a33iwg-Dd1e1446">
+          <head xml:id="dbzsth-a33iwg-Hd1e1448">Articulus 4</head>
+          <head xml:id="dbzsth-a33iwg-Hd1e1450" type="question-title">Utrum in divinis sit potentia respectu actuum notionalium</head>
+          <p xml:id="dbzsth-a33iwg-d1e1453">
+            <lb ed="#D" n="117"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="118"/>Vtrum in diuinis sit potentia respectu actuum
+            <lb ed="#D" n="119"/>notionalium?
+          </p>
+          <div xml:id="dbzsth-a33iwg-Dd1e1462">
+            <head xml:id="dbzsth-a33iwg-Hd1e1464">Summa textus</head>
+            <p xml:id="dbzsth-a33iwg-d1e1466">
+              <lb ed="#D" n="120"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e1471">
+              <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a33iwg-Dd1e1478">
+            <head xml:id="dbzsth-a33iwg-Hd1e1480">Commentarium</head>
+            <p xml:id="dbzsth-a33iwg-d1e1482">
+              <lb ed="#D" n="122"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e1487">
+              <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo notanda est solutio ad vltimum.
+              <lb ed="#D" n="124"/>In qua aduertendum est, quod quidam
+              Tho<lb ed="#D" n="125" break="no"/>mistae, qui docent, respectu actuum notionalium
+              <pb ed="#D" n="406"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>non esse proprie &amp; realiter potentias in Deo. V. quod.
+              <lb ed="#D" n="2"/>respectu generationis potentia generatiua non
+              ha<lb ed="#D" n="3" break="no"/>bet vere &amp; realiter rationem potentiae, sed tantum
+              <lb ed="#D" n="4"/>habet rationem potentiae respectu personae genitae:
+              <lb ed="#D" n="5"/>Isti inquam Theologi loquuntur contra D.
+              Tho<lb ed="#D" n="6" break="no"/>mam, qui in hac solutione aperte docet, quod
+              po<lb ed="#D" n="7" break="no"/>tentia generatiua non solum est vere potentia
+              re<lb ed="#D" n="8" break="no"/>spectu Filij geniti sed etiam respectu generationis.
+              <lb ed="#D" n="9"/>Et licet generatio, non distinguatur realiter a
+              po<lb ed="#D" n="10" break="no"/>tentia generatiua, satis tamen est, quod proprius
+              <lb ed="#D" n="11"/>terminus generationis, qui est Filius, distinguatur
+              <lb ed="#D" n="12"/>ab ipsa realiter. Itaque potentia generatiua dicitur
+              <lb ed="#D" n="13"/>vere &amp; realiter respectu generationis,
+              consideran<lb ed="#D" n="14" break="no"/>do generationem non seorsum a suo termino, sed
+              <lb ed="#D" n="15"/>includendo terminum scilicet Filium.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a33iwg-Dd1e1536">
+          <head xml:id="dbzsth-a33iwg-Hd1e1538">Articulus 5</head>
+          <head xml:id="dbzsth-a33iwg-Hd1e1540" type="question-title">Utrum potentia generandi significet relationem et non essentiam</head>
+          <p xml:id="dbzsth-a33iwg-d1e1543">
+            <lb ed="#D" n="16"/>ARTICVLVS QVINTVS
+            <lb ed="#D" n="17"/>Etrum potentia generandi significet relationem
+            <lb ed="#D" n="18"/>&amp; non essentiam?
+          </p>
+          <div xml:id="dbzsth-a33iwg-Dd1e1552">
+            <head xml:id="dbzsth-a33iwg-Hd1e1554">Summa textus</head>
+            <p xml:id="dbzsth-a33iwg-d1e1556">
+              <lb ed="#D" n="19"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e1561">
+              <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Non importat solam relationem.
+              Ra<lb ed="#D" n="21" break="no"/>tio est, quia procedens ab aliqua potentia non
+              assimi<lb ed="#D" n="22" break="no"/>latur producenti in relatione.
+              <lb ed="#D" n="23"/>Secunda conclusio. Non importat essentiam &amp;
+              relatio<lb ed="#D" n="24" break="no"/>nem ex aquo.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e1575">
+              <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Importat essentiam in recto &amp;
+              relatio<lb ed="#D" n="26" break="no"/>nem in obliquo. v. g. potentia generatiua in recto importat
+              <lb ed="#D" n="27"/>essentiam diainam, in obliquo vero connotat relationem
+              <lb ed="#D" n="28"/>paternitatis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a33iwg-Dd1e1588">
+            <head xml:id="dbzsth-a33iwg-Hd1e1590">Commentarium</head>
+            <p xml:id="dbzsth-a33iwg-d1e1592">
+              <lb ed="#D" n="29"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a33iwg-Dd1e1597">
+              <head xml:id="dbzsth-a33iwg-Hd1e1599">Dubium 1</head>
+              <head xml:id="dbzsth-a33iwg-Hd1e1601" type="question-title">An ratio primae conclusionis sit bona</head>
+              <p xml:id="dbzsth-a33iwg-d1e1604">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur in hoc articulo an ratio primae
+                con<lb ed="#D" n="31" break="no"/>clufonis fir bona.
+                <lb ed="#D" n="32"/>Arguitur pro parte negatiua. Et potissimum
+                <lb ed="#D" n="33"/>contra illam propositionem. Potentia generatiua
+                <lb ed="#D" n="34"/>est illa, in qua genitum assimilatur generanti.
+                Ar<lb ed="#D" n="35" break="no"/>guitur sic. Genitum assimilatur generanti in forma
+                <lb ed="#D" n="36"/>substantiali, at forma substantialis non est
+                poten<lb ed="#D" n="37" break="no"/>tia generatiua, ergo.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1625">
+                Respondetur, quod genitum
+                <lb ed="#D" n="38"/>assimilatur generanti primario quidem &amp;
+                princi<lb ed="#D" n="39" break="no"/>paliter in forma substantiali, secundario vero &amp;
+                <lb ed="#D" n="40"/>minus principaliter etiam assimilatur illi in
+                poten<lb ed="#D" n="41" break="no"/>tia generatiua, v. g. ignis genitus assimilatur igni
+                <lb ed="#D" n="42"/>generanti, primo quidem in forma substantiali
+                <lb ed="#D" n="43"/>ignis, secundario vero in calore, quae est potentia
+                <lb ed="#D" n="44"/>generatiua. Assumpsit autem D. Thom. illam
+                pro<lb ed="#D" n="45" break="no"/>positionem, in qua abstrahit ab vtraque
+                assimila<lb ed="#D" n="46" break="no"/>tione &amp; primaria &amp; secundaria, co quod
+                nomi<lb ed="#D" n="47" break="no"/>ne potentiae generatiuae comprehendit vtrumque
+                <lb ed="#D" n="48"/>principium quo generationis, &amp; radicale
+                prima<lb ed="#D" n="49" break="no"/>rium, quod est forma substantialis, &amp; immediatum
+                <lb ed="#D" n="50"/>&amp; secundarium, quod est potentia generatiua. Et
+                <lb ed="#D" n="51"/>quidem cum in diuinis tota assimilatio Patris ad
+                <lb ed="#D" n="52"/>Filium sit secundum essentialia, D. Thom. non
+                <lb ed="#D" n="53"/>fuit solicitus in distinguendo potentiam
+                genera<lb ed="#D" n="54" break="no"/>tiuam a forma substantiali. Potentia enim
+                gene<lb ed="#D" n="55" break="no"/>ratiua in Deo, est ipsamet substantia &amp; essentia
+                <lb ed="#D" n="56"/>Dei. Si tamen velimus rigorose loqui, oportet
+                di<lb ed="#D" n="57" break="no"/>cere quod diuina essentia habet &amp; rationem
+                for<lb ed="#D" n="58" break="no"/>mae substantialis diuinae, &amp; habet etiam rationem
+                <lb ed="#D" n="59"/>potentiae generatiuae, quatenus est intellectus
+                di<lb ed="#D" n="60" break="no"/>uinus: Intellectus enim in natura intellectuali est
+                <lb ed="#D" n="61"/>potentia communicatiua ipsius naturae, at quae adeo
+                <lb ed="#D" n="62"/>est potentia generatiua.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1682">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Circa totum istum articulum nota, quod de
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="64"/>lelus materia circunferuntur variae sententiae, quae
+                <lb ed="#D" n="65"/>videndae sunt in i. distin. 7.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1695">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Prima sententia, quae est Gregorij quaest. 1.
+                do<lb ed="#D" n="67" break="no"/>cet, in Deo non esse potentiam generatiuam, sed
+                <lb ed="#D" n="68"/>tantum esse personam generantem, scilicet Patrem.
+                <lb ed="#D" n="69"/>Sed haec sententia non est consentanea doctrinae
+                <lb ed="#D" n="70"/>sanctorum, qui passim constituunt in diuinis
+                po<lb ed="#D" n="71" break="no"/>tentiam generatiuam. Vide patrum testimonia
+                a<lb ed="#D" n="72" break="no"/>pud magistrum in illa distinctione. Quaedam etiam
+                <lb ed="#D" n="73"/>referuntur aD. Thoma in hac quaestione. Praeterea
+                <lb ed="#D" n="74"/>breuiter arguitur contra hanc sententiam: In
+                diui<lb ed="#D" n="75" break="no"/>nis secundum fidem reperitur persona generans,
+                <lb ed="#D" n="76"/>sed id quod generat, aliquo generat, id est, aliqua
+                <lb ed="#D" n="77"/>forma, &amp; aliqua potentia generat, ergo. Haec ratio
+                <lb ed="#D" n="78"/>desumitur ex hoc articulo &amp; ex art. praecedenti in
+                <lb ed="#D" n="79"/>corpore.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1729">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Secunda sententia docet, potentiam
+                generati<lb ed="#D" n="81" break="no"/>uam esse puram relationem paternitatis, prout
+                ra<lb ed="#D" n="82" break="no"/>tione ipsa relatio ab essentia distinguitur. Hanc
+                <lb ed="#D" n="83"/>sententiam docent D. Bonauen, quaest. 1. &amp;
+                Du<lb ed="#D" n="84" break="no"/>randus q. 2.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1743">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Tertia sententia docet, potentiam generatiuam
+                <lb ed="#D" n="86"/>importare ex aequo essentiam &amp; relationem. Has
+                <lb ed="#D" n="87"/>duas opiniones refert Diuus Thomas in articulo &amp;
+                <lb ed="#D" n="88"/>impugnat vehementer. Et breuiter arguitur contra
+                <lb ed="#D" n="89"/>vtramque simul. Relatio vt relatio nullius est
+                acti<lb ed="#D" n="90" break="no"/>uitatis &amp; nullius virtutis, sed potentia generatiua
+                <lb ed="#D" n="91"/>est principium actiuum, &amp; est quasi virtus
+                gene<lb ed="#D" n="92" break="no"/>rantis, ergo. Et confirmatur. Potentia generatiua
+                <lb ed="#D" n="93"/>importat simpliciter perfectionem in generante,
+                <lb ed="#D" n="94"/>sed relatio vt relatio nullam importat
+                perfectio<lb ed="#D" n="95" break="no"/>nem, ergo.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1770">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Quarta sententia docet, quod potentia
+                gene<lb ed="#D" n="97" break="no"/>ratiua formaliter loquendo est ipsa essentia diuina.
+                <lb ed="#D" n="98"/>Ista sententia solet adscribi Magistro sententiarum
+                <lb ed="#D" n="99"/>in d. 7. citata, imo &amp; D. Tho. in eadem
+                distinctio<lb ed="#D" n="100" break="no"/>ne. Sed certe D. Thomas, neque illam somniauit.
+                <lb ed="#D" n="101"/>Et arguitur contra illam. Essentia communis est
+                <lb ed="#D" n="102"/>tribus personis, potentia vero generatiua non est
+                <lb ed="#D" n="103"/>communis, quia non conuenit Filio, nec Spiritui
+                <lb ed="#D" n="104"/>sancto, ergo. Sed de probabilitate huius sententiae
+                <lb ed="#D" n="105"/>iterum redibit sermo in hoc dubio.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1795">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Quinta &amp; vltima sententia docet quod
+                poten<lb ed="#D" n="107" break="no"/>tia generatiua principaliter, &amp; in recto importat
+                <lb ed="#D" n="108"/>essentiam, minus autem principaliter &amp; in obliquo
+                <lb ed="#D" n="109"/>relationem. Haec est sententia D. Tho. in hoc
+                arti<lb ed="#D" n="110" break="no"/>culo. Et illam explicat in solutione ad tertium. Ab
+                <lb ed="#D" n="111"/>hac sententia non longe recedit sententia Scoti, vt
+                <lb ed="#D" n="112"/>aduertit Torres, dum in distinctione citata dicit
+                <lb ed="#D" n="113"/>quod potentia generatiua est intellectus foecundus
+                <lb ed="#D" n="114"/>Patris. Vocat intellectum foecundum intellectum
+                <lb ed="#D" n="115"/>diuinum, qui realiter est ipsa diuina essentia,
+                qua<lb ed="#D" n="116" break="no"/>tenus est in Patre. Itaque intellectus diuinus non
+                <lb ed="#D" n="117"/>est foecundus prout est in Filio in Spiritu sancto
+                <lb ed="#D" n="118"/>sed solum quatenus est in Patre &amp; ita solum prout
+                <lb ed="#D" n="119"/>est in Patre habet rationem potentiae generatiuae.
+                <lb ed="#D" n="120"/>Solent viri docti explicare rem hanc his exemplis.
+                <lb ed="#D" n="121"/>Calor in esse caloris, eiusdem rationis est in viro, &amp;
+                <lb ed="#D" n="122"/>in foemina, at prout est in foemina est virtus gene.
+                <lb ed="#D" n="123"/>ratiua lactis, non autem prout est in viro. Item
+                co<lb ed="#D" n="124" break="no"/>gitatiua iu homine &amp; bruto eiusdem rationis est
+                <lb ed="#D" n="125"/>in esse potentiae sensitiuae, sed tamen prout est in
+                <lb ed="#D" n="126"/>homine, habet quandam vim discursiuam a ratione
+                <lb ed="#D" n="127"/>participatam, quam non habet in bruto. Ita diuina
+                <lb ed="#D" n="128"/>essentia quamuis sit vna &amp; eadem in tribus
+                perso<lb ed="#D" n="129" break="no"/>nis, tamen prout est in patre habet rationem
+                intel<lb ed="#D" n="130" break="no"/>lectus foecundi, &amp; ex consequenti rationem
+                poten<lb ed="#D" n="131" break="no"/>tiae generatiuae quam non habet prout est in alijs
+                <lb ed="#D" n="132"/>personis.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1857">
+                <lb ed="#D" n="133"/><milestone ed="#D" unit="p" rend="indent"/> Sed arguitur contra hoc. Sequitur ex his, quod
+                <pb ed="#D" n="407"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>diuina essentia, &amp; diuinus intellectus aliquam per
+                <lb ed="#D" n="2"/>fectionem habeat &amp; virtutem, prout est in patre,
+                <lb ed="#D" n="3"/>quam non habet prout est in alijs personis,
+                conse<lb ed="#D" n="4" break="no"/>quens non est admittendum, ergo. Probatur
+                seque<lb ed="#D" n="5" break="no"/>la. Nam foecunditas &amp; virtus generatiua magna
+                <lb ed="#D" n="6"/>perfectio est in diuina essentia &amp; in diuino
+                intelle<lb ed="#D" n="7" break="no"/>ctu, ergo. Praeterea. Exempla allata hoc ipsum.
+                <lb ed="#D" n="8"/>confirmant. Nam calor aliquam specialem
+                virtu<lb ed="#D" n="9" break="no"/>tem &amp; perfectionem sortitur in foemina, quam non
+                <lb ed="#D" n="10"/>habet in viro, &amp; potentia cogitatiua maiorem
+                per<lb ed="#D" n="11" break="no"/>fectionem habet in homine quam in bruto.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1892">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondetur, quod cum dicimus,
+                intel<lb ed="#D" n="13" break="no"/>lectum diuinum esse secundum, quatenus est in
+                pa<lb ed="#D" n="14" break="no"/>tre, illa dictio (quatenus) non reduplicat rationem
+                <lb ed="#D" n="15"/>formalem, sed solam conditionem necessario
+                re<lb ed="#D" n="16" break="no"/>quisitam.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1906">
+                Itaque intellectus diuinus ex semetipso
+                <lb ed="#D" n="17"/>habet totum illud, quod essentialiter, &amp; formaliter
+                <lb ed="#D" n="18"/>requiritur ad foecunditatem &amp; ad vim
+                generati<lb ed="#D" n="19" break="no"/>uam. Requirit tamen tanquam necessariam
+                condi<lb ed="#D" n="20" break="no"/>tionem ad ipsam foecunditatem, quod sit in tali
+                <lb ed="#D" n="21"/>persona, scilicet, Patris. Quemadmodum color ex
+                <lb ed="#D" n="22"/>propria sui ratione habet totum, quod essentialiter
+                <lb ed="#D" n="23"/>&amp; formaliter requiritur ad obiectum potentiae
+                vi<lb ed="#D" n="24" break="no"/>siuae, exigit tamen vt actu sit obiectum tanquam
+                <lb ed="#D" n="25"/>necessariam conditionem, quod sit extensus in
+                sub<lb ed="#D" n="26" break="no"/>iecto.
+                <lb ed="#D" n="27"/>Ex hoc sequitur, quod illa exempla adducta
+                defi<lb ed="#D" n="28" break="no"/>cienter explicant rem istam, sed non reperimus in
+                <lb ed="#D" n="29"/>naturalibus accommodatiora exempla, vnde illa
+                <lb ed="#D" n="30"/>exempla non in omnibus tenent. Ratio autem
+                <lb ed="#D" n="31"/>quare potentia generatiua expostulet illam
+                condi<lb ed="#D" n="32" break="no"/>tionem, videlicet, quod intellectus diuinus sit in
+                <lb ed="#D" n="33"/>prima persona, potest colligi ex dictis supra in
+                <lb ed="#D" n="34"/>quaestione 27. articulo quarto &amp; quinto. Et
+                po<lb ed="#D" n="35" break="no"/>tissimum colligitur ex articulo sexto sequenti huius
+                <lb ed="#D" n="36"/>quaestionis. Et ratio est Quoniam generatio diuina,
+                <lb ed="#D" n="37"/>quae est a prima persona, scilicet, Patre continet
+                <lb ed="#D" n="38"/>totam &amp; plenissimam rationem diuinae generatio.
+                <lb ed="#D" n="39"/>nis. Vnde non potest esse in aliis personis
+                genera<lb ed="#D" n="40" break="no"/>tio, sicuti non potest esse alius Deus ab illo Deo,
+                <lb ed="#D" n="41"/>quem nos credimus, &amp; colimus. Quoniam hic
+                <lb ed="#D" n="42"/>noster Deus continet totam rationem entitatis &amp;
+                <lb ed="#D" n="43"/>deitatis. Similiter Filius procedens per hanc
+                gene<lb ed="#D" n="44" break="no"/>rationem continet plenam &amp; infinitam rationem
+                <lb ed="#D" n="45"/>Filij diuini, atque adeo non potest intelligi in
+                diui<lb ed="#D" n="46" break="no"/>nis alius Filius. Ex quibus colligitur, quod neque
+                <lb ed="#D" n="47"/>etiam esse potest potentia generatiua nisi in prima
+                <lb ed="#D" n="48"/>persona, a qua procedit hie Filius per
+                genera<lb ed="#D" n="49" break="no"/>tionem.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e1980">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Sed arguitur contra hoc, &amp; probatur primo,
+                <lb ed="#D" n="51"/>potentiam generatiuam reperiri in Filio, ex Diuo
+                <lb ed="#D" n="52"/>Augustino in libro tertio contra Maximinum cap.
+                <lb ed="#D" n="53"/>12. vbi dicit, Filius non genuit creatorem, non quia
+                <lb ed="#D" n="54"/>non potuit, sed quia non oportuit ergo filius
+                se<lb ed="#D" n="55" break="no"/>cundum Augustinum potuit generare, atque adeo
+                <lb ed="#D" n="56"/>reperitur in illo potentia generatiua. Secundo
+                pro<lb ed="#D" n="57" break="no"/>batur. Potentia generatiua est potentia simpliciter
+                <lb ed="#D" n="58"/>in diuinis, ergo reperitur in tribus personis. Nam
+                <lb ed="#D" n="59"/>alias non essent aequales in potentia simpliciter.
+                <lb ed="#D" n="60"/>Antecedens probatur. Quia Diuus Augustinus vbi
+                <lb ed="#D" n="61"/>supra potentiam generauuam dicit pertinere ad
+                <lb ed="#D" n="62"/>omhipotentiam Dei, ergo est potentia simpliciter.
+                <lb ed="#D" n="63"/>Et confirmatur. Generare Filium diuinum multo
+                <lb ed="#D" n="64"/>maior perfectio est nostro modo intelligendi,
+                <lb ed="#D" n="65"/>quam creare hominem aut angelum, sed potentia
+                <lb ed="#D" n="66"/>ad creandum hominem aut angelum est potentia
+                <lb ed="#D" n="67"/>simpliciter, ergo &amp; potentia generandi in Deo est
+                <lb ed="#D" n="68"/>perfectio simpliciter.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e2025">
+                <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> In solutione horum argumentorum dico
+                pri<lb ed="#D" n="70" break="no"/>mum. Absque aliquo periculo in fide, imo citra
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>omnem improbabilitatem dici potest, quod Filius
+                <lb ed="#D" n="72"/>habet quidem potentiam generandi absolute &amp;
+                <lb ed="#D" n="73"/>simpliciter, non tamen de facto generat, aut
+                gene<lb ed="#D" n="74" break="no"/>rare potest propter repugnantiam ex parte rei
+                ge<lb ed="#D" n="75" break="no"/>nerandae, quia implicat contradictionem quod sit
+                <lb ed="#D" n="76"/>alius Filius diuinus distinctus a secunda persona
+                <lb ed="#D" n="77"/>Trinitatis. Quemadmodum dici solet, in Deo
+                re<lb ed="#D" n="78" break="no"/>periri potentiam, quae sufficiens est ad
+                producen<lb ed="#D" n="79" break="no"/>dum effectum infinitum, eo quod est potentia
+                sim<lb ed="#D" n="80" break="no"/>pliciter infinita, tamen quia repugnat ex parte
+                fa<lb ed="#D" n="81" break="no"/>cti, quod detur effectus infinitus, illa potentia non
+                <lb ed="#D" n="82"/>potest reduci ad actum, ita vt producat effectum
+                infi<lb ed="#D" n="83" break="no"/>nitum Hoc modo posset probabiliter sustineri
+                quar<lb ed="#D" n="84" break="no"/>ta sententia supra relata, quae videtur esse magistri.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e2065">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Secundo dico, sequendo quintam sententiam,
+                <lb ed="#D" n="86"/>quam diximus esse probabiliorem, quae docet
+                po<lb ed="#D" n="87" break="no"/>tentiam generatiuam includere in obliquo
+                relatio<lb ed="#D" n="88" break="no"/>nem paternitatis, necessum est dicamus, potentiam
+                <lb ed="#D" n="89"/>generatiuam non reperiri in Filio, aut in Spiritu
+                <lb ed="#D" n="90"/>sancto. Patet hoc. Quoniam relatio paternitatis,
+                <lb ed="#D" n="91"/>quam intrinsece claudit potentia generatiua, non
+                <lb ed="#D" n="92"/>reperitur in Filio, aut in Spiritu sancto, ergo.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e2086">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Ex hoc sequitur, quod secundum sententiam
+                <lb ed="#D" n="94"/>Diui Thomae &amp; Scoti absolute dicendum est,
+                po<lb ed="#D" n="95" break="no"/>tentiam generandi in solo Patre reperiri. Probatur
+                <lb ed="#D" n="96"/>praeterea haec sententia. Non est ponenda in diuinis
+                <lb ed="#D" n="97"/>personis aliqua potentia frustranea &amp; otiosa, sed
+                <lb ed="#D" n="98"/>potentia generatiua otiosa esset in Filio, &amp; Spiritu
+                <lb ed="#D" n="99"/>sancto, ergo. Item arguitur. In perfectionibus diuinis
+                <lb ed="#D" n="100"/>ad intra idem est posse &amp; esse, sed Filius non
+                gene<lb ed="#D" n="101" break="no"/>rat ad intra, ergo non potest generare. Illud simile
+                <lb ed="#D" n="102"/>allatum de potentia productiua effectus infiniti
+                <lb ed="#D" n="103"/>non est ad rem, tum quia illa potentia pertinet ad
+                <lb ed="#D" n="104"/>effectum extrinsecum, effectus autem, quem Deus
+                <lb ed="#D" n="105"/>ad extra potest producere, non est necesse, quod
+                <lb ed="#D" n="106"/>de facto producatur, generatio vero est operatio
+                <lb ed="#D" n="107"/>ad intra, quae semper debet esse cum sua potentia
+                <lb ed="#D" n="108"/>coniuncta, tum etiam, quia licet potentia infinita
+                <lb ed="#D" n="109"/>Dei non possit producere effectum infinitum
+                ca<lb ed="#D" n="110" break="no"/>thegorematice, potest tamen producere infinitum
+                <lb ed="#D" n="111"/>syncathegorematice, &amp; ita non est otiosa in Deo.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e2132">
+                <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum respondetur. Ad
+                <lb ed="#D" n="113"/>primum dico, quod hoc ipso quod D. Augustin.
+                <lb ed="#D" n="114"/>docet, filium non generare, virtualiter docet,
+                <lb ed="#D" n="115"/>non esse in illo potentiam generandi. Quia vt dixi, in
+                <lb ed="#D" n="116"/>diuinis ad intra non differt posse &amp; esse. Praeterea
+                <lb ed="#D" n="117"/>dico, quod in potentia generatiua sunt duo, &amp;
+                es<lb ed="#D" n="118" break="no"/>sentia diuina, quae est tota perfectio &amp; tota virtus
+                <lb ed="#D" n="119"/>ipsius potentiae, &amp; relatio paternitatis, quae prout
+                <lb ed="#D" n="120"/>distinguitur ab essentia, neque est perfectio neque
+                <lb ed="#D" n="121"/>imperfectio neque aliqua virtus potentiae, sed
+                ve<lb ed="#D" n="122" break="no"/>luti quidam modus necessarius ad rationem
+                poten<lb ed="#D" n="123" break="no"/>tiae generatiuae. D. ergo August. docet in verbis
+                ci<lb ed="#D" n="124" break="no"/>tatis, quod filio non deest aliquid perfectionis, aut
+                <lb ed="#D" n="125"/>virtutis requisitae ad generandum, quia habet
+                ean<lb ed="#D" n="126" break="no"/>dem cum patre essentiam, quia tamen in illo non
+                <lb ed="#D" n="127"/>reperitur modus necessario requisitus ad rationem
+                <lb ed="#D" n="128"/>generatiuae potentiae, idcirco neque generat,
+                ne<lb ed="#D" n="129" break="no"/>que habet potentiam generandi. Iuxta hanc
+                expo<lb ed="#D" n="130" break="no"/>sitionem intelligendus est Diuus Thomas articulo
+                <lb ed="#D" n="131"/>sequenti ad primum. Vbi dicit, quod in filio est
+                <lb ed="#D" n="132"/>potentia generandi, si illud gerundium
+                generan<lb ed="#D" n="133" break="no"/>di sumatur passiue, aut impersonaliter, &amp; quest seq
+                <lb ed="#D" n="134"/>artic. 6. ad tertium dicit, quod eadem potentia qua
+                <lb ed="#D" n="135"/>pater generat, filius generatur, &amp; ita eadem est
+                po<lb ed="#D" n="136" break="no"/>tentia in vtroque. Haec omnia sunt intelligenda de
+                <lb ed="#D" n="137"/>potentia generatiua quantum ad illud, quod est
+                <lb ed="#D" n="138"/>perfectionis, &amp; virtutis in ipsa potentia, non vero
+                <lb ed="#D" n="139"/>quantum ad modum relatiuum, quem importat in
+                <lb ed="#D" n="140"/>obliquo.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e2198">
+                <pb ed="#D" n="408"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum dominus Caietanus,
+                <lb ed="#D" n="2"/>articulo praecedenti docet, quod potentia
+                genera<lb ed="#D" n="3" break="no"/>tiua non importat potentiam simpliciter sed secun?
+                <lb ed="#D" n="4"/>dum quid, scilicet, potentiam ad generandum. Et
+                <lb ed="#D" n="5"/>ita ex eo, quod in filio non reperiatur potentia
+                <lb ed="#D" n="6"/>generatiua, non licet inferre, quod desit illi aliqua
+                <lb ed="#D" n="7"/>potentia simpliciter. Haec doctrina Caietani est
+                <lb ed="#D" n="8"/>intelligenda non quoad illud, quod potentia
+                ge<lb ed="#D" n="9" break="no"/>neratiua includit in recto. Nam ex illa parte non
+                <lb ed="#D" n="10"/>habet, quod non sit potentia simpliciter imo si
+                <lb ed="#D" n="11"/>quantum ad illud praecise consideretur, est
+                simpli<lb ed="#D" n="12" break="no"/>citer infinite perfecta potentia. Sed debet
+                intel<lb ed="#D" n="13" break="no"/>ligi doctrina Caietani quantum ad illud, quod
+                po<lb ed="#D" n="14" break="no"/>tentia generatiua connotat in obliquo, ex quo
+                ha<lb ed="#D" n="15" break="no"/>bet, quod distinguatur a potentia spiratiua, &amp;
+                quan<lb ed="#D" n="16" break="no"/>tum ad hoc neque dicit perfectionem neque
+                im<lb ed="#D" n="17" break="no"/>perfectionem.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e2243">
+                <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem respondetur ex D. Tho. in
+                <lb ed="#D" n="19"/>1. distin. 10. q. 1. art. 1. ad primum, quod generare
+                <lb ed="#D" n="20"/>filium diuinum potest accipi identifice secundum
+                <lb ed="#D" n="21"/>quod generatio identificatur cum essentia diuina
+                <lb ed="#D" n="22"/>communicata filio per generationem &amp; hoc modo
+                <lb ed="#D" n="23"/>est infinita perfectio, sed non distincta aliqua
+                ra<lb ed="#D" n="24" break="no"/>tione ab ipsa essentia. Alio modo consideratur
+                fors<lb ed="#D" n="25" break="no"/>maliter, vt distinguitur ratione ab essentia, &amp; nihil
+                <lb ed="#D" n="26"/>aliud importat, quam ordinem originis vnius
+                per<lb ed="#D" n="27" break="no"/>sonae ab alia, seu quod idem est relationem
+                paterni<lb ed="#D" n="28" break="no"/>tatis, significatam tamen per modum actionis. Et
+                <lb ed="#D" n="29"/>ita considerata nullam perfectionem aut
+                imperfe<lb ed="#D" n="30" break="no"/>ctionem dicit.
+              </p>
+              <p xml:id="dbzsth-a33iwg-d1e2275">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Sed est aduertendum, quod quamuis potentia
+                <lb ed="#D" n="32"/>generatiua principalius importet absolutum quam
+                <lb ed="#D" n="33"/>relatiuum, tamen generatio formaliter &amp;
+                princi<lb ed="#D" n="34" break="no"/>paliter importat relationem, eo quod significatur
+                <lb ed="#D" n="35"/>per modum actionis. Ratio vero formalis actionis
+                <lb ed="#D" n="36"/>consistit in habitudine &amp; relatione. Ita quod
+                se<lb ed="#D" n="37" break="no"/>cluso motu ab actione, nihil consideratur in illa,
+                <lb ed="#D" n="38"/>nisi habitudo quaedam &amp; ordo, vt supra dicebat
+                <lb ed="#D" n="39"/>D. Th. Absolutum vero identifice &amp; quasi
+                mate<lb ed="#D" n="40" break="no"/>rialiter importatur per generationem.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a33iwg-Dd1e2303">
+          <head xml:id="dbzsth-a33iwg-Hd1e2305">Articulus 6</head>
+          <head xml:id="dbzsth-a33iwg-Hd1e2307" type="question-title">Utrum actus notionalis ad plures personas terminari possit</head>
+          <p xml:id="dbzsth-a33iwg-d1e2310">
+            <lb ed="#D" n="41"/>ARTICVLVS SEXTVS.
+            <lb ed="#D" n="42"/>Ftrum actus notionalis ad plures personas
+            ter<lb ed="#D" n="43" break="no"/>minari possit?
+          </p>
+          <div xml:id="dbzsth-a33iwg-Dd1e2319">
+            <head xml:id="dbzsth-a33iwg-Hd1e2321">Summa textus</head>
+            <p xml:id="dbzsth-a33iwg-d1e2323">
+              <lb ed="#D" n="44"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e2328">
+              <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est negatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a33iwg-Dd1e2335">
+            <head xml:id="dbzsth-a33iwg-Hd1e2337">Commentarium</head>
+            <p xml:id="dbzsth-a33iwg-d1e2339">
+              <lb ed="#D" n="46"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a33iwg-d1e2344">
+              <lb ed="#D" n="47"/>Fide quae disputata sunt super. q0. ar. 2. Vide
+              e<lb ed="#D" n="48" break="no"/>tiam Caietanum hic satis aperte loquentem.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

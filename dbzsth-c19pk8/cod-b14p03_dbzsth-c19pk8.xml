@@ -1,0 +1,673 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 3</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 3</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="202"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c19pk8"><!-- p2p2q3 -->
+        <head xml:id="dbzsth-c19pk8-Hd1e101">Quaestio 3</head>
+        <head xml:id="dbzsth-c19pk8-Hd1e103" type="question-title">De exteriori actu fidei</head>
+        <p xml:id="dbzsth-c19pk8-d1e106">
+          <lb ed="#D" n="59"/>QUAESTIO III.
+          <lb ed="#D" n="60"/>De exteriori actu fidei.
+        </p>
+        <p xml:id="dbzsth-c19pk8-d1e113">
+          <lb ed="#D" n="61"/>Deinde considerandum est de exteriori fidei
+          a<lb ed="#D" n="62" break="no"/>Ctu, qui est comemo.
+        </p>
+        <div xml:id="dbzsth-c19pk8-Dd1e120">
+          <head xml:id="dbzsth-c19pk8-Hd1e122">Articulus 1</head>
+          <head xml:id="dbzsth-c19pk8-Hd1e124" type="question-title">Utrum confessio sit actus fidei</head>
+          <p xml:id="dbzsth-c19pk8-d1e127">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="63"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="64"/>Vtrum confessio fit actus fidei?
+          </p>
+          <div xml:id="dbzsth-c19pk8-Dd1e136">
+            <head xml:id="dbzsth-c19pk8-Hd1e138">Summa textus</head>
+            <p xml:id="dbzsth-c19pk8-d1e140">
+              <lb ed="#D" n="65"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c19pk8-d1e145">
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio etc affirmatiua. Ratio est. Quia
+              <lb ed="#D" n="67"/>confessio fidei secundum suam speciem ordinatur
+              <lb ed="#D" n="68"/>sicut ad finem ad id quod est fidei.
+            </p>
+            <p xml:id="dbzsth-c19pk8-d1e155">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Fides interior producit
+              <lb ed="#D" n="70"/>confessionem tanquam proprium actum nulla alia virtute
+              <lb ed="#D" n="71"/>mediante: tametsi charitas imperet talem actum, sicut &amp;
+              <lb ed="#D" n="72"/>omnes alios actus virtutum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c19pk8-Dd1e168">
+            <head xml:id="dbzsth-c19pk8-Hd1e170">Commentarium</head>
+            <p xml:id="dbzsth-c19pk8-d1e172">
+              <lb ed="#D" n="73"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c19pk8-Dd1e177">
+              <head xml:id="dbzsth-c19pk8-Hd1e179">Dubium 1</head>
+              <head xml:id="dbzsth-c19pk8-Hd1e181" type="question-title">An conclusiones articuli sint verae</head>
+              <p xml:id="dbzsth-c19pk8-d1e184">
+                <lb ed="#D" n="74"/>Dubitatur breuiter in hoc articulo, an sint
+                ve<lb ed="#D" n="75" break="no"/>rae conclusiones illius.
+                <lb ed="#D" n="76"/>Arguitur primo contra primam. Ad virtutem
+                <lb ed="#D" n="77"/>veracitatis pertinet per se, quod in verbis &amp; factis
+                <lb ed="#D" n="78"/>talem se gerat homo exterius, qualem se gerit
+                inte<lb ed="#D" n="79" break="no"/>rius: sed per confessionem fidei vocalem
+                protesta<lb ed="#D" n="80" break="no"/>tur homo taliter se intus credere, qualiter exterius
+                <lb ed="#D" n="81"/>profert, ergo talis protestatio pertinet ad virtutem
+                <lb ed="#D" n="82"/>veracitatis.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e206">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Cantare publice in Ecclesia
+                <lb ed="#D" n="84"/>fidei symbolum est confessio fidei: &amp; tamen est
+                a<lb ed="#D" n="85" break="no"/>ctus virtutis religionis, ergo. Probo minorem. Quia
+                <lb ed="#D" n="86"/>illa publica cantatio est pars diuini officij, ergo est
+                <lb ed="#D" n="87"/>actus religionis.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e220">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Actus voluntatis, quo quis
+                <lb ed="#D" n="89"/>eligit confiteri fidem, non potest esse actus fidei,
+                er<lb ed="#D" n="90" break="no"/>go neque confessio exterior, quae pendet ex illa
+                ele<lb ed="#D" n="91" break="no"/>ctione. Antecedens probatur. Quia fides est in
+                in<lb ed="#D" n="92" break="no"/>tellectu tanquam in subiecto, electio autem in
+                vo<lb ed="#D" n="93" break="no"/>luntate, ergo electio non elicitur a fide.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e238">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Negatio fidei vocalis non
+                <lb ed="#D" n="95"/>est actus infidelitatis secundum se, ergo neque
+                con<lb ed="#D" n="96" break="no"/>fessio fidei est actus fidei. Probatur antecedens.
+                <lb ed="#D" n="97"/>Quia si aliquis negat fidem exterius ex timore &amp;
+                <lb ed="#D" n="98"/>pusillanimitate, non necessario est infidelis, ergo.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e252">
+                <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur, verissimas esse conclusiones D.
+                <lb ed="#D" n="100"/>Thom. Et ad argumenta in oppositum dicimus,
+                <lb ed="#D" n="101"/>quod idem actus numero potest pertinere ad
+                diuer<lb ed="#D" n="102" break="no"/>sas virtutes secundum varias considerationes. Vt
+                <lb ed="#D" n="103"/>v. g. decantatio symboli, si consideretur vt
+                quae<lb ed="#D" n="104" break="no"/>dam musica est, pertinet ad artem cantandi: si vero
+                <lb ed="#D" n="105"/>consideretur vt ordinata ad cultum diuinum,
+                spe<lb ed="#D" n="106" break="no"/>ctat ad virtutem religionis: si autem exerceatur ad
+                <lb ed="#D" n="107"/>vitandam hypocrisim, proficiscitur a virtute
+                vera<lb ed="#D" n="108" break="no"/>citatis: si denique fiat ad assentiendum Deo
+                reue<lb ed="#D" n="109" break="no"/>lanti etiam in voce quae signum est eorum quae sunt
+                <lb ed="#D" n="110"/>in mente, tunc ipsa confessio fidei est virtutis fidei
+                <lb ed="#D" n="111"/>actus. Et per hoc patet ad primum &amp; secundum
+                ar<lb ed="#D" n="112" break="no"/>gumentum. Vel aliter &amp; breuius possumus
+                respon<lb ed="#D" n="113" break="no"/>dere, quod confessio eorum, quae sunt fidei, semper
+                <lb ed="#D" n="114"/>elicitur a fide, quantum est ex natura sua, licet
+                in<lb ed="#D" n="115" break="no"/>terdum imperetur ab alijs virtutibus, vt a
+                charita<lb ed="#D" n="116" break="no"/>te, a religione, a veracitate, &amp;c.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e295">
+                <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, nego antecedens. Ad
+                <lb ed="#D" n="118"/>probationem nego consequentiam. Imo vero actus
+                <lb ed="#D" n="119"/>dicitur elicitus ab illo habitu, a quo habet
+                imme<lb ed="#D" n="120" break="no"/>diate regulari &amp; dirigi non mediante alio habitu,
+                <lb ed="#D" n="121"/>quamuis actus non sit in eadem potentia, in qua est
+                <lb ed="#D" n="122"/>habitus, vt v. g. oratio est actus elicitus ab habitu
+                <lb ed="#D" n="123"/>religionis, quamuis oratio sit actus existens in
+                intel<lb ed="#D" n="124" break="no"/>lectu tanquam in subiecto, religionis autem
+                habi<lb ed="#D" n="125" break="no"/>tus sit in voluntate. Et hoc est, quod docet D. Tho.
+                <pb ed="#D" n="203"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>in solutione ad tertium, quod fides elicit
+                exterio<lb ed="#D" n="2" break="no"/>rem confessionem tanquam proprium actum, quia
+                <lb ed="#D" n="3"/>non mediante alio habitu virtutis operatur illam.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e329">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum nego antecedens; imo vero actus
+                <lb ed="#D" n="5"/>ille per se loquendo est infidelitatis, per accidens
+                <lb ed="#D" n="6"/>tamen est, quod ille ficte loquatur. Sicut e
+                contra<lb ed="#D" n="7" break="no"/>rio potest haereticus confiteri fidem exteriore voce:
+                <lb ed="#D" n="8"/>tunc enim talis confessio per se reducitur ad fidem,
+                <lb ed="#D" n="9"/>quamuis per accidens sit, quod in illo subiecto non
+                <lb ed="#D" n="10"/>sit fides.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c19pk8-Dd1e352">
+          <head xml:id="dbzsth-c19pk8-Hd1e354">Articulus 2</head>
+          <head xml:id="dbzsth-c19pk8-Hd1e356" type="question-title">Utrum confessio fidei sit necessaria ad salutem</head>
+          <p xml:id="dbzsth-c19pk8-d1e359">
+            <lb ed="#D" n="11"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="12"/>Vtrum confessio fidei sit necessaria ad salutem?
+          </p>
+          <div xml:id="dbzsth-c19pk8-Dd1e366">
+            <head xml:id="dbzsth-c19pk8-Hd1e368">Summa textus</head>
+            <p xml:id="dbzsth-c19pk8-d1e370">
+              <lb ed="#D" n="13"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c19pk8-d1e375">
+              <lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Confessio fidei est necessaria ad
+              salu<lb ed="#D" n="15" break="no"/>tem necessitate praecepti affirmatiui. Ratio est. Quia
+              <lb ed="#D" n="16"/>confessio fidei est actus necessarius ad salutem, iuxta
+              <lb ed="#D" n="17"/>illud ad Rom. 10. Corde creditur ad iustitiam, ore autem
+              <lb ed="#D" n="18"/>confessio fit ad salutem; sed de omni actu necessario ad
+              salu<lb ed="#D" n="19" break="no"/>tem est praeceptum affirmatiuum ergo, &amp;c.
+            </p>
+            <p xml:id="dbzsth-c19pk8-d1e392">
+              <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Quando per dimissionem huius
+              con<lb ed="#D" n="21" break="no"/>fessionis subtraheretur honor debitus Deo &amp; etiam vtilitas
+              <lb ed="#D" n="22"/>proximis impendenda, tunc obligat hoc praeceptum.
+            </p>
+            <p xml:id="dbzsth-c19pk8-d1e402">
+              <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio in solutione ad fertium. Quando oritur
+              <lb ed="#D" n="24"/>turbatio infidelium de confessione fidei manifesta absque
+              <lb ed="#D" n="25"/>aliqua vtilitate fidei vel fidelium, non est laudabile in tat
+              <lb ed="#D" n="26"/>li casu fidem publice confiteri. Tunc enim verificatur illud
+              <lb ed="#D" n="27"/>Matt. 7. Nolite sanctum dare canibus, &amp;t.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c19pk8-Dd1e417">
+            <head xml:id="dbzsth-c19pk8-Hd1e419">Commentarium</head>
+            <p xml:id="dbzsth-c19pk8-d1e421">
+              <lb ed="#D" n="28"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c19pk8-d1e426">
+              <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Inhoc articulo explicandum nobis est, quando
+              <lb ed="#D" n="30"/>obliget praeceptum affirmatiuum de
+              confessio<lb ed="#D" n="31" break="no"/>ne fidei.
+            </p>
+            <div xml:id="dbzsth-c19pk8-Dd1e436">
+              <head xml:id="dbzsth-c19pk8-Hd1e438">Dubium 1</head>
+              <head xml:id="dbzsth-c19pk8-Hd1e440" type="question-title">An si quis interrogetur ab infideli vel a tyranno sitne Christianus, licitum sit illi tacere vel negare</head>
+              <p xml:id="dbzsth-c19pk8-d1e443">
+                <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Dubitatur ergo primo circa praedictas
+                conclu<lb ed="#D" n="33" break="no"/>siones, an si quis interrogetur ab infideli vel a
+                ty<lb ed="#D" n="34" break="no"/>ranno, sitne Christianus, licitum sit illi tacere, vel
+                <lb ed="#D" n="35"/>negare.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e455">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo pro parte affirmatiua. Qui sic
+                <lb ed="#D" n="37"/>interrogatus tacet, non subtrahit Deo debitum
+                ho<lb ed="#D" n="38" break="no"/>norem neque a proximis vtilitatem impendendam,
+                <lb ed="#D" n="39"/>ergo licitum est sibi saltem tacere. Et confirmatur.
+                <lb ed="#D" n="40"/>Quia non tenemur omni tempore exhibere Deo
+                <lb ed="#D" n="41"/>cultum &amp; honorem sed certis ac definitis
+                tempori<lb ed="#D" n="42" break="no"/>bus ergo cum interrogatur Christianus a tyranno,
+                <lb ed="#D" n="43"/>poterit silentio mortem euadere.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e476">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Si in casu posito licitum est
+                <lb ed="#D" n="45"/>tacere, licitum etiam erit negare se Christianum
+                es<lb ed="#D" n="46" break="no"/>se, vel saltem non erit peccatum mortale: non enim
+                <lb ed="#D" n="47"/>tale mendacium est perniciosum sed officiosum ad
+                <lb ed="#D" n="48"/>seruandam vitam ordinatum.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e491">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Nam in casu tertiae
+                conclusio<lb ed="#D" n="50" break="no"/>nis dicit D. Thomas in solutione ad tertium, non
+                <lb ed="#D" n="51"/>esse laudabile, fidem publice confiteri, ergo tunc
+                <lb ed="#D" n="52"/>licitum erit tacere, imo &amp; laudabile.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e503">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Circa hanc quaestionem aduertendum est, fuisse
+                <lb ed="#D" n="54"/>olim haereticos dictos Elchestitas, asserentes quod
+                <lb ed="#D" n="55"/>si quis in persequutione &amp; cruciatibus voce tenus
+                <lb ed="#D" n="56"/>Christum negaret, dummodo illum corde
+                confite<lb ed="#D" n="57" break="no"/>retur, non peccabat. Hi haeretici fuerunt circa
+                an<lb ed="#D" n="58" break="no"/>num Domini 239. ita refert Eusebius lib. 6. hist.
+                <lb ed="#D" n="59"/>Eccles cap. 28. Vide Castro lib. 10. contra haereses
+                <lb ed="#D" n="60"/>in verbo Martyrium haeresi prima, &amp; vide
+                Gabrie<lb ed="#D" n="61" break="no"/>lem Pruteolum lib. 5. de vitis haereticorum.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e526">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Fuit etiam error Priscillianistarum asserentium
+                <lb ed="#D" n="63"/>etiam citra persequutionem aut plagas licere
+                cui<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>que conuersanti cum homine alterius sectae, fingere
+                <lb ed="#D" n="65"/>&amp; simulare &amp; verbo affirmare se ad illam sectam
+                <lb ed="#D" n="66"/>pertinere. Et afferebant in confirmationem sui
+                er<lb ed="#D" n="67" break="no"/>roris id, quod legimus 4. Reg. 10. Vbi Iehu
+                simu<lb ed="#D" n="68" break="no"/>late &amp; ficte dixit, se velle colere Baal, &amp; adduxit
+                <lb ed="#D" n="69"/>omnes sacerdotes eius, &amp; praecepit, vt solenniter
+                <lb ed="#D" n="70"/>sacrificarent, intendens omnes simul in templo Baal
+                <lb ed="#D" n="71"/>interficere. Vide Augustinum in libro contra mendacium
+                <lb ed="#D" n="72"/>cap. 2. referentem hanc haeresim, fuisseque quosdam
+                <lb ed="#D" n="73"/>catholicos, quibus Consentius consentiebat,
+                asse<lb ed="#D" n="74" break="no"/>rentes licere Christano vt Priscillianistam
+                conuer<lb ed="#D" n="75" break="no"/>teret, se Priscillianistam simulare.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e561">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Pro decisione huius difficultatis aduerte,
+                dis<lb ed="#D" n="77" break="no"/>crimen esse inter haec tria: videlicet, propriam
+                fi<lb ed="#D" n="78" break="no"/>dem occultare, &amp; propriam fidem negare, &amp;
+                alie<lb ed="#D" n="79" break="no"/>nam profiteri.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e573">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Aduerte secundo, quod tria praedicta contingere
+                <lb ed="#D" n="81"/>possunt &amp; rebus &amp; vocibus significantibus. Sed
+                <lb ed="#D" n="82"/>voces in significando primatum tenent. Expressius
+                <lb ed="#D" n="83"/>enim &amp; distinctius significant quam alia signa.
+                <lb ed="#D" n="84"/>Nunc ergo in hac prima dubitatione de
+                confessio<lb ed="#D" n="85" break="no"/>ne fidei, quae vocibus fit, agitur: in sequenti vero
+                <lb ed="#D" n="86"/>dubio de confessione per signa rerum, dicendum
+                <lb ed="#D" n="87"/>erit. Sit ergo
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e594">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e601">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Haereticum est asserere, esse licitum ad
+                vitan<lb ed="#D" n="90" break="no"/>dam mortem veritatem fidei verbo tenus negare.
+                <lb ed="#D" n="91"/>Probatur primo. Quia omne praeceptum affirmati.
+                <lb ed="#D" n="92"/>uum includit negatiuum de actu contrario, vt v. g.
+                <lb ed="#D" n="93"/>praeceptum honorandi parentes includit
+                negati<lb ed="#D" n="94" break="no"/>uum nunquam dehonorandi; sed est praeceptum
+                af<lb ed="#D" n="95" break="no"/>firmatiuum confessionis fidei, quod colligitur ex
+                <lb ed="#D" n="96"/>illo ad Romanos ro. Ore autem confessio fit ad
+                sa<lb ed="#D" n="97" break="no"/>lutem, ergo includit praeceptum negatiuum
+                nun<lb ed="#D" n="98" break="no"/>quam negandi fidem.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e626">
+                Probatur secundo. Quia
+                <lb ed="#D" n="99"/>Christus Dominus Matt. 10. capit. inquit, Estote
+                <lb ed="#D" n="100"/>prudentes sicut serpentes Vbi iuxta communem
+                in<lb ed="#D" n="101" break="no"/>telligentiam intendit, quod sicut serpens totum
+                cor<lb ed="#D" n="102" break="no"/>pus periculo exponit, vt caput seruet incolume, ita
+                <lb ed="#D" n="103"/>discipuli Christi vitam propriam vili pendant pro
+                <lb ed="#D" n="104"/>honore capitis Christi. Atque hoc est, quod statim
+                ex<lb ed="#D" n="105" break="no"/>plicat inquiens; Nolite timere eos, qui occidunt
+                <lb ed="#D" n="106"/>corpus, animam autem non possunt occidere, vsque
+                <lb ed="#D" n="107"/>ad illud; Omnis ergo qui confitebitur me coram
+                <lb ed="#D" n="108"/>hominibus; confitebor &amp; ego illum coram Patre
+                <lb ed="#D" n="109"/>meo, qui in coelis est. Qui autem negauerit me
+                co<lb ed="#D" n="110" break="no"/>ram hominibus, negabo &amp; ego eum coram Patre
+                <lb ed="#D" n="111"/>meo, qui in coelis est. Vide Augustinum vbi supra &amp;11. q.
+                <lb ed="#D" n="112"/>3. cap. Non solum, &amp; cap. Existimant ex D.
+                Hie<lb ed="#D" n="113" break="no"/>ronymo, &amp; cap. Nolite timere ex Chrysostomo in
+                <lb ed="#D" n="114"/>homil. 25. super Matth. vbi de hac re eleganter
+                dis<lb ed="#D" n="115" break="no"/>serit, &amp; praecipue circa finem. vbi dicit; Radix enim
+                <lb ed="#D" n="116"/>confessionis fides est cordis, confessio autem
+                fru<lb ed="#D" n="117" break="no"/>ctus est fidei. Et postea concludit, Ergo nec valet
+                <lb ed="#D" n="118"/>confessio oris sine fide cordis nec fides cordis sine
+                <lb ed="#D" n="119"/>confessione oris. Et denique conclusio
+                confirmabi<lb ed="#D" n="120" break="no"/>tur argumentis pro conclusionibus sequentibus, Sit
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e676">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="122"/>Negare se esse Christianum, cum quis publice
+                <lb ed="#D" n="123"/>interrogatur, an sit Christianus, vel etiam asserere
+                <lb ed="#D" n="124"/>se esse alterius sectae, videlicet, Iudaeum, Turcam,
+                <lb ed="#D" n="125"/>Lutheranum, peccatum est mortale, etiamsi ex
+                ti<lb ed="#D" n="126" break="no"/>more mortis id faciat. Haec conclusio in eodem
+                <lb ed="#D" n="127"/>gradu censenda est atque prima. Probatur
+                conclu<lb ed="#D" n="128" break="no"/>sio. Qui negat, se esse Christianum, negat
+                Chri<lb ed="#D" n="129" break="no"/>stum &amp; Deum, ergo peccat mortaliter. Con
+                sequen<pb ed="#D" n="204"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>tia patet ex prima conclusione. Antecedens
+                proba<lb ed="#D" n="2" break="no"/>tur. Nam Petrus tempore passionis mortaliter
+                pec<lb ed="#D" n="3" break="no"/>cauit, quia Christum negauit, negans se esse Christi
+                <lb ed="#D" n="4"/>discipulum. Praedixerat enim illi Dominus; Ter me
+                <lb ed="#D" n="5"/>negabis, ergo qui negat se Christianum esse, negat
+                <lb ed="#D" n="6"/>Christum.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e714">
+                Probatur secundo. Qui negat se esse
+                Chri<lb ed="#D" n="7" break="no"/>stianum, videtur consequenter fateri, se esse alterius
+                <lb ed="#D" n="8"/>sectae, sed hoc est mortale peccatum, ergo. Maior
+                <lb ed="#D" n="9"/>probatur: Quia nemo creditur esse absque aliqua
+                <lb ed="#D" n="10"/>secta aut religione.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e725">
+                Probatur tertio. Qui negat se
+                <lb ed="#D" n="11"/>Christianum esse, affirmat, se non adhibere fidem
+                <lb ed="#D" n="12"/>doctrinae Christianae; neque reputare esse vera, quae
+                <lb ed="#D" n="13"/>Ecclesia praedicat, ergo. Probatur quarto. Martyres
+                <lb ed="#D" n="14"/>ne negarent se esse Christianos, passi sunt mortem,
+                <lb ed="#D" n="15"/>at si hoc non esset peccatum, sapientius fortasse
+                fa<lb ed="#D" n="16" break="no"/>cerent, si negarent se Christianos esse, ergo.
+                Argu<lb ed="#D" n="17" break="no"/>mentum est Aug, vbi super. cap. Non solum abnegat
+                <lb ed="#D" n="18"/>Christum, qui dicit non esse Christum, sed etiam qui
+                <lb ed="#D" n="19"/>dicit se non esse Christianum, Notandum vero, quod
+                <lb ed="#D" n="20"/>quamuis in conclusione secunda dixerimus, cum
+                <lb ed="#D" n="21"/>quis interrogatur publice, si sit Christianus, tamen
+                <lb ed="#D" n="22"/>argumenta facta probant esse mortale peccatum,
+                <lb ed="#D" n="23"/>etiamsi quis secreto interrogetur, negare se esse
+                <lb ed="#D" n="24"/>Christianum, quamuis publice interrogatus
+                gra<lb ed="#D" n="25" break="no"/>uius peccet.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e760">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e767">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Qui interrogatus autoritate publica de
+                religio<lb ed="#D" n="28" break="no"/>ne &amp; professione suae fidei, tacet, mortaliter peccat,
+                <lb ed="#D" n="29"/>etiamsi secreto interrogetur a iudice vel a ministro
+                <lb ed="#D" n="30"/>publicae autoritatis: si autem priuata autoritate
+                in<lb ed="#D" n="31" break="no"/>terrogetur, verosimile est ipsum non peccare
+                mor<lb ed="#D" n="32" break="no"/>taliter, etiamsi taceat: &amp; quod potest respondere
+                <lb ed="#D" n="33"/>interroganti: Quid tua interest? Quorsum me
+                in<lb ed="#D" n="34" break="no"/>terogas? Probatur prima pars conclusionis ex
+                te<lb ed="#D" n="35" break="no"/>stimonio citato Matth. 10. Vbi verbum illud, Qui
+                <lb ed="#D" n="36"/>autem me negauerit, idem valet, ac si diceret, Qui
+                <lb ed="#D" n="37"/>me non confessus fuerit. Nam cum praecesserit; Qui
+                <lb ed="#D" n="38"/>me confessus fuerit, subiungitur quasi
+                contradicto<lb ed="#D" n="39" break="no"/>rium; Qui autem me negauerit. Simile est Ioan.
+                <lb ed="#D" n="40"/>20. vbi dicitur; Quorum remiseritis peccata, &amp;c.
+                <lb ed="#D" n="41"/>Et statim; Et quorum retinueritis retenta sunt. Vbi
+                <lb ed="#D" n="42"/>retinere perinde est, atque non remittere. Et
+                con<lb ed="#D" n="43" break="no"/>firmatur. Nam Luc. 9. dicitur; Qui me erubuerit
+                <lb ed="#D" n="44"/>&amp; sermones meos, &amp;c. sed qui interrogatus in
+                <lb ed="#D" n="45"/>praedicto euentu tacet, profecto Christum &amp;
+                ser<lb ed="#D" n="46" break="no"/>mones eius erubescit, ergo.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e814">
+                Praeterea asseritur
+                con<lb ed="#D" n="47" break="no"/>clusio aD. Hieronymo vbi supra dicente Deum
+                <lb ed="#D" n="48"/>negare eum, qui in persecutione captus Deum
+                con<lb ed="#D" n="49" break="no"/>fiteri tenuit. Hoc ipsum exemplis &amp; rationibus
+                do<lb ed="#D" n="50" break="no"/>cet D. Chrysostom. vbi supra. Et D. Tho. ad Rom.
+                <lb ed="#D" n="51"/>10. lect. 2. &amp; denique probatur ratione. Etenim
+                <lb ed="#D" n="52"/>confessio vocalis necessaria est ad salutem: at si in
+                <lb ed="#D" n="53"/>tali euentu silentium esset licitum, non superest,
+                <lb ed="#D" n="54"/>quando sit necessaria confessio, est ergo vera prima
+                <lb ed="#D" n="55"/>pars conclusionis, quamuis non ita certa sicut prima
+                <lb ed="#D" n="56"/>&amp; secunda conclusio.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e838">
+                Caeterum secunda pars
+                con<lb ed="#D" n="57" break="no"/>clusionis probatur. Quia ex silentio illius hominis
+                <lb ed="#D" n="58"/>vel ex responsione praedicta non sequitur subtractio
+                <lb ed="#D" n="59"/>diuini honoris debiti illo tempore vel alicuius
+                vti<lb ed="#D" n="60" break="no"/>litatis. Nemo enim rationabiliter colliget,
+                tacen<lb ed="#D" n="61" break="no"/>tem aut sic respondentem non esse Christianum,
+                <lb ed="#D" n="62"/>sed solum iudicabitur ille homo pro nihilo habere
+                <lb ed="#D" n="63"/>factam interrogationem, nihilque curare de
+                inter<lb ed="#D" n="64" break="no"/>rogantis autoritate. Vt v. g. si quis nocte
+                incedens<lb ed="#D" n="65" break="no"/>ignotus interrogetur ab aliquo; Es ne Christianus:
+                <lb ed="#D" n="66"/>&amp; respondeat; Quis te constituit iudicem super me?
+                <lb ed="#D" n="67"/>aut potius taceat, certe prudenter videbitur ita
+                res<lb ed="#D" n="68" break="no"/>pondisse. Haec sententia videtur colligi ex D. Tho.
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>in secunda conclusione, vbi non vniuersaliter
+                asse<lb ed="#D" n="70" break="no"/>rit quod quotiescunque quis interrogatur de fide,
+                <lb ed="#D" n="71"/>&amp; non respondet, peccat, sed quando ex hoc
+                cre<lb ed="#D" n="72" break="no"/>deretur, vel quod non habet fidem, vel quod fides
+                <lb ed="#D" n="73"/>non esset vera.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e880">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> QVARTA CONCLVSIO.
+                <lb ed="#D" n="75"/>Cum quis interrogatur ab infideli ctiam
+                publi<lb ed="#D" n="76" break="no"/>ca autoritate, an sit Christianus; non tamen
+                inter<lb ed="#D" n="77" break="no"/>rogatur in odium fidei, sed quia infidelis vult
+                inue<lb ed="#D" n="78" break="no"/>stigare nationem aut alios mores: tunc Christianus
+                <lb ed="#D" n="79"/>potest tacere; imo aliquando absque mendacio
+                ne<lb ed="#D" n="80" break="no"/>gare se esse Christianum v. g. quando olim
+                Occi<lb ed="#D" n="81" break="no"/>dentales Indi odio habebant Hispanos propter
+                il<lb ed="#D" n="82" break="no"/>lorum crudelitatem &amp; scelera, quae admiserunt in
+                <lb ed="#D" n="83"/>illis regionibus (significabant autem Hispanos
+                no<lb ed="#D" n="84" break="no"/>mine Christianorum) Tunc si quis religiosus
+                per<lb ed="#D" n="85" break="no"/>geret ad illos, interrogabant illum, Es ne
+                Chri<lb ed="#D" n="86" break="no"/>stianus? quibus prudenter vel non responderet vel
+                <lb ed="#D" n="87"/>negaret se Christianum esse, eo quod apud illos
+                <lb ed="#D" n="88"/>hoc nomine intelligebatur homo rapax, homicida
+                <lb ed="#D" n="89"/>atque crudelis. Atque ideo licitum erat negare, se
+                <lb ed="#D" n="90"/>Christianum esse, quousque docerentur Indi fidem
+                <lb ed="#D" n="91"/>Christi.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e923">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum facile
+                responde<lb ed="#D" n="93" break="no"/>tur ex praedictis conclusionibus.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e931">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum respondetur, quod cum quis non
+                <lb ed="#D" n="95"/>interrogatur publica autoritate, vel cum non instat
+                <lb ed="#D" n="96"/>proximorum vtilitas illis ex charitate
+                impenden<lb ed="#D" n="97" break="no"/>da, licitum erit tacere.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e944">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur negando
+                conse<lb ed="#D" n="99" break="no"/>quentiam. Nam qui negat se christianum esse,
+                per<lb ed="#D" n="100" break="no"/>niciose mentitur contra honorem Christi, nisi in
+                ca<lb ed="#D" n="101" break="no"/>su quartae conclusionis.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e956">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur concedendo totum &amp;
+                <lb ed="#D" n="103"/>antecedens &amp; consequentiam.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c19pk8-Dd1e965">
+              <head xml:id="dbzsth-c19pk8-Hd1e967">Dubium 2</head>
+              <head xml:id="dbzsth-c19pk8-Hd1e969" type="question-title">An liceat Christiano per infidelium provincias peregrinanti assumere vestem Turcarum aut Iudaeorum</head>
+              <p xml:id="dbzsth-c19pk8-d1e972">
+                <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo. An liceat Christiano per
+                <lb ed="#D" n="105"/>infidelium Prouincias peregrinanti assumere
+                <lb ed="#D" n="106"/>vestem Turcarum aut Iudaeorum, vel vti aliquo
+                si<lb ed="#D" n="107" break="no"/>gno proprio infidelibus, vt occultet se christianum
+                <lb ed="#D" n="108"/>esse, ne forte cognitus occidatur.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e986">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Pro decisione huius dubij breuiter notandum
+                <lb ed="#D" n="110"/>est, quod vestis vel quodlibet aliud signum
+                triplici<lb ed="#D" n="111" break="no"/>ter potest dici proprium alicui nationi. Primo ex
+                <lb ed="#D" n="112"/>more patriae aut regni, vt mos est Lusitanis aliter
+                <lb ed="#D" n="113"/>indui quam induantur Castellani aut Galli, siue
+                ta<lb ed="#D" n="114" break="no"/>lis vsus sit ad placitum, siue ex lege politica. Secundo
+                <lb ed="#D" n="115"/>potest esse propria vestis alicui nationi ex lege aut
+                <lb ed="#D" n="116"/>consuetudine instituta distinguendae religionis
+                gra<lb ed="#D" n="117" break="no"/>tia. Tertio modo vestis vel aliud signum specialiter
+                <lb ed="#D" n="118"/>instituitur ad cultum &amp; obsequium exhibendum
+                <lb ed="#D" n="119"/>autori alicuius sectae, vt apud Christianos sunt
+                ve<lb ed="#D" n="120" break="no"/>stes ministrorum Ecclesiae, &amp; apud Iudaeos ornatus
+                <lb ed="#D" n="121"/>summi sacerdotis, &amp; apud Sarracenos est specialis
+                <lb ed="#D" n="122"/>vestis, in qua est imago Mahumeti aut Lunae in
+                ho<lb ed="#D" n="123" break="no"/>norem ipsius Mahumeti. Hoc supposito sit
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e1022">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e1029">
+                <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="indent"/> Si vestis sit propria primo modo, non est
+                pecca<lb ed="#D" n="126" break="no"/>tum Christianis vti talibus signis, &amp; occultare se,
+                <lb ed="#D" n="127"/>dummodo non instet praeceptum confessionis fidei.
+                <lb ed="#D" n="128"/>Probatur. Quia vestitus ille non significat
+                religio<lb ed="#D" n="129" break="no"/>nem sed nationem vel patriam, ergo.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e1043">
+                <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probatur. Quia si tota illa prouincia
+                <lb ed="#D" n="131"/>aut natio conuerteretur ad fidem Christi, non
+                tene<lb ed="#D" n="132" break="no"/>rentur mutare vestitum, sed sub illo possent
+                Chri<lb ed="#D" n="133" break="no"/>sto famulari. Confirmatur exemplo Diui
+                Seba<lb ed="#D" n="134" break="no"/>stiani qui conuersus ad fidem, vestem infidelium
+                <pb ed="#D" n="205"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>non exuit. Tertio probatur. Quia licitum est in
+                bel<lb ed="#D" n="2" break="no"/>lo nauali Christianis militibus &amp; nautis vexilla
+                Sar<lb ed="#D" n="3" break="no"/>racenorum suis nauibus affigere, ne cognoscantur
+                <lb ed="#D" n="4"/>ab eis, &amp; vt seductos Turcas capiant. Item
+                explo<lb ed="#D" n="5" break="no"/>ratores in bello saepe vestiuntur Turcarum vestibus,
+                <lb ed="#D" n="6"/>&amp; linguam illorum loquuntur, nec propterea
+                pec<lb ed="#D" n="7" break="no"/>cant, ergo. &amp;c.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e1077">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="9"/>Si signum sit proprium infidelibus secundo illo
+                <lb ed="#D" n="10"/>modo, quibusdam videtur, vti eo signo &amp;
+                occulta<lb ed="#D" n="11" break="no"/>re fidem illo pacto, nullum esse peccatum. Et
+                pro<lb ed="#D" n="12" break="no"/>bant primo. Quoniam qui induit talem vestem, non
+                <lb ed="#D" n="13"/>profitetur alienam religionem, ergo non peccat.
+                <lb ed="#D" n="14"/>Probatur antecedens. Quia laicus induens habitum
+                <lb ed="#D" n="15"/>monachalem, vt effugiat praetoris manus; &amp;
+                simi<lb ed="#D" n="16" break="no"/>liter monachus aut clericus induens habitum
+                pro<lb ed="#D" n="17" break="no"/>fanum, dum iter agit per Galliam aut Germaniam,
+                <lb ed="#D" n="18"/>ne agnitus a Lutheranis occidatur; similiter vir
+                in<lb ed="#D" n="19" break="no"/>duens vestem muliebrem vt effugiat mortem non
+                <lb ed="#D" n="20"/>peccat, neque mentitur, &amp; tamen leges sunt
+                expres<lb ed="#D" n="21" break="no"/>sae, quae prohibent laicos induere habitum
+                mona<lb ed="#D" n="22" break="no"/>chalem, &amp; monachos vestiri secularibus vestibus, &amp;
+                <lb ed="#D" n="23"/>viros induere muliebria vestimenta, &amp; foeminas vti
+                <lb ed="#D" n="24"/>virilibus vestibus, quae leges iustae sunt ad
+                distinctio<lb ed="#D" n="25" break="no"/>nem eiusmodi personarum, ergo vera est conclusio.
+                <lb ed="#D" n="26"/>Patet consequentia. Quoniam habitus
+                monacha<lb ed="#D" n="27" break="no"/>lis signum proprium est religionis monachi, non
+                <lb ed="#D" n="28"/>minus quam apud Babylonios linteu quoddam
+                al<lb ed="#D" n="29" break="no"/>bum pro tegumento capitis designat atque distinguit
+                <lb ed="#D" n="30"/>Paganos a Christianis, qui ibidem commorantur, &amp;
+                <lb ed="#D" n="31"/>linteo vario vtuntur.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e1133">
+                Secundo probatur. Quoniam
+                <lb ed="#D" n="32"/>licitum est aliquando testibus aut reis in iudicio
+                in<lb ed="#D" n="33" break="no"/>terrogatis deludere iniqui iudicis interrogationem
+                <lb ed="#D" n="34"/>verbis ambiguis non respondendo iuxta mentem
+                <lb ed="#D" n="35"/>iudicis, ergo malto magis licitum erit rebus &amp;
+                fa<lb ed="#D" n="36" break="no"/>ctis dubijs occultare fidem, quando non est qui
+                in<lb ed="#D" n="37" break="no"/>terroget, ac proinde licitum erit alterius sectae
+                ve<lb ed="#D" n="38" break="no"/>stem assumere &amp; propriam relinquere.
+                Proba<lb ed="#D" n="39" break="no"/>tur consequentia. Quoniam illa vestis signum est
+                <lb ed="#D" n="40"/>ambiguum, quod ad varias significationes trahi
+                <lb ed="#D" n="41"/>poterit.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e1157">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Sed oppositam sententiam tenet Caietanus hoc
+                <lb ed="#D" n="43"/>in loco, qui dicit quatuor. Primum est, quod si sit
+                <lb ed="#D" n="44"/>lex alicubi etiam apud tyrannos, vt omnes
+                Christia<lb ed="#D" n="45" break="no"/>ni ad protestationem suae fidei vtantur certa
+                qua<lb ed="#D" n="46" break="no"/>dam veste, aut etiamsi consuetudo quae ab omnibus
+                <lb ed="#D" n="47"/>Christianis obseruetur illic religionis Christianae
+                <lb ed="#D" n="48"/>protestandae gratia, tunc non erit licitum
+                Christia<lb ed="#D" n="49" break="no"/>no non vti tali veste etiam propter seruandam
+                vi<lb ed="#D" n="50" break="no"/>tam. Ratio huius est, quia quando quis interrog
+                a<lb ed="#D" n="51" break="no"/>tur de religione &amp; fide, instat tempus praecepti
+                ma<lb ed="#D" n="52" break="no"/>nifestandi fidem, sed quando lata est lex vel
+                consue<lb ed="#D" n="53" break="no"/>tudo inoleuit, vt Christiani deferant certum
+                si<lb ed="#D" n="54" break="no"/>gnum, tunc virtualiter interrogantur omnes
+                Chri<lb ed="#D" n="55" break="no"/>stiani de sua fide, ergo nullus poterit relinquere
+                si<lb ed="#D" n="56" break="no"/>gnum illud pro tempore, quo praecipitur deferri
+                <lb ed="#D" n="57"/>ad professionem religionis.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e1195">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Dicit secundo, quod si non fuerit lex aut
+                con<lb ed="#D" n="59" break="no"/>suetudo seruata ab omnibus, tunc licitum erit
+                re<lb ed="#D" n="60" break="no"/>linquere tale signum propter seruandam vitam:
+                <lb ed="#D" n="61"/>quia nunc nullum honorem Deo debitum aufert.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e1208">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Dicit tertio, quod si talis lex vel consuetudo
+                <lb ed="#D" n="63"/>non ordinetur ad distinctionem religionis, sed
+                pro<lb ed="#D" n="64" break="no"/>pter bonum politicum; vel ad puniendum
+                Christia<lb ed="#D" n="65" break="no"/>nos, vt inter infideles infames habeantur, tunc
+                li<lb ed="#D" n="66" break="no"/>citum erit dimittere talem vestem praesertim ad
+                sal<lb ed="#D" n="67" break="no"/>uandam vitam: quoniam huiusmodi lex non
+                obli<lb ed="#D" n="68" break="no"/>gat cum periculo vitae.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e1227">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Dicit quarto, non esse licitum Christiano etiam
+                <lb ed="#D" n="70"/>lad saluandam vitam vti signo distinctiuo
+                infide<lb ed="#D" n="71" break="no"/>lium, etiamsi tale signum fuerit institutum ad
+                bo<lb ed="#D" n="72" break="no"/>num politicum, vt v. g. Romae praecipitur Iudaeis
+                <lb ed="#D" n="73"/>deferre vestem certi coloris, vt distinguantur a
+                <lb ed="#D" n="74"/>Christianis. Ait Caretanus illicitum esse Christiano
+                <lb ed="#D" n="75"/>deferre tale signum. Et ratio eius est, quia tunc
+                ip<lb ed="#D" n="76" break="no"/>so facto profitetur se esse iudaeum eo quod lege
+                de<lb ed="#D" n="77" break="no"/>terminatum est signum, vt significet Iudaeum esse,
+                <lb ed="#D" n="78"/>qui illo vtitur. Haec tamen sententia Caietani
+                vide<lb ed="#D" n="79" break="no"/>tur nimis rigida. Et ideo sit nobis
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e1257">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+                <lb ed="#D" n="81"/>Licitum erit aliquando viro Christiano relinquere
+                <lb ed="#D" n="82"/>signum lege mandatum apud tyrannum, vbi
+                nul<lb ed="#D" n="83" break="no"/>lum scandalum proximorum fuerit, neque vtilitas
+                <lb ed="#D" n="84"/>debita proximis, vel honor debitus Deo auferatur.
+                <lb ed="#D" n="85"/>Vt v. g. in casu primi dicti Caietani poterit
+                Chri<lb ed="#D" n="86" break="no"/>stianus non vti tali signo, si hoc fiat sine scandalo
+                <lb ed="#D" n="87"/>Christianorum, &amp; ipse alias apud infideles non
+                co<lb ed="#D" n="88" break="no"/>gnoscatur esse de numero Christianorum. Et haec
+                <lb ed="#D" n="89"/>conclusio etiam intelligitur circa periculum
+                mor<lb ed="#D" n="90" break="no"/>tis, &amp; etiam in casu quarti dicti Caietani. Ratio
+                hu<lb ed="#D" n="91" break="no"/>ius assertionis desumitur ex D. Tho. in articulo
+                ex<lb ed="#D" n="92" break="no"/>plicante obligationem praecepti affirmatiui de
+                con<lb ed="#D" n="93" break="no"/>fessione fidei, &amp; asserente tunc obligare, quando
+                <lb ed="#D" n="94"/>per dimissionem huius confessionis subtraheretur
+                <lb ed="#D" n="95"/>honor debitus Deo &amp; vtilitas proximis
+                impenden<lb ed="#D" n="96" break="no"/>das sed potest contingere, quod nihil horum
+                sub<lb ed="#D" n="97" break="no"/>trahatur in praedictis casibus, ergo
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e1300">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="initial"/> QVARTA CONCLVSIO.
+                <lb ed="#D" n="99"/>Vti signo tertio modo proprio infidelibus est
+                <lb ed="#D" n="100"/>peccatum mortale. Probatur primo. Quia vtens
+                il<lb ed="#D" n="101" break="no"/>la veste seu signo profitetur alienam sectam, &amp;
+                cul<lb ed="#D" n="102" break="no"/>tum exhibet autori illius sectae, ergo, &amp;c.
+                Antece<lb ed="#D" n="103" break="no"/>dens patet. Quia signum illud specialiter ad talem
+                <lb ed="#D" n="104"/>finem institutum est. Secundo probatur. Quia
+                ipse<lb ed="#D" n="105" break="no"/>met infidelis peccat mortaliter, quotiescunque
+                vti<lb ed="#D" n="106" break="no"/>tur tali vestimento vel signo, ergo Christianus
+                pec<lb ed="#D" n="107" break="no"/>cabit. Tertio probatur. Si quis Christianus
+                adole<lb ed="#D" n="108" break="no"/>ret incensum in altari paganorum, mortaliter
+                pec<lb ed="#D" n="109" break="no"/>caret, licet interius haberet rectam fidem: sicut
+                <lb ed="#D" n="110"/>Marcellinus Pontifex peccasse asseritur, ergo.
+                Pro<lb ed="#D" n="111" break="no"/>batur consequentia. Quia sicut thus hic &amp; nunc
+                <lb ed="#D" n="112"/>inflammatum determinatum est ad cultum idoli,
+                <lb ed="#D" n="113"/>ita vestis illa tali tempore &amp; loco determinata est
+                <lb ed="#D" n="114"/>ad cultum Mahumeti.
+              </p>
+              <p xml:id="dbzsth-c19pk8-d1e1340">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Aduertendum tamen, quod haec conclusio non
+                <lb ed="#D" n="116"/>obstat, quominus sit licitum in comoedijs talibus
+                ve<lb ed="#D" n="117" break="no"/>stibus vti repraesentantibus personas infidelium
+                sa<lb ed="#D" n="118" break="no"/>cerdotum, tunc enim cum ab omnibus intelligatur
+                <lb ed="#D" n="119"/>vsus ille non ordinari ad protestationem impiae
+                se<lb ed="#D" n="120" break="no"/>ctae sed potius ad illusionem, nulla fit Deo iniuria,
+                <lb ed="#D" n="121"/>neque proximis scandalum datur.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1350 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 73</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 73</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="84"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b1zon0"><!-- p1q73 -->
+        <head xml:id="dbzsth-b1zon0-Hd1e101">Quaestio 73</head>
+        <head xml:id="dbzsth-b1zon0-Hd1e103" type="question-title">De iis quae pertinent ad septimum diem</head>
+        <p xml:id="dbzsth-b1zon0-d1e106">
+          <lb ed="#D" n="95"/>QVAESTIO LXXIII.
+          <lb ed="#D" n="96"/>De ijs quae pertinent ad
+          se<lb ed="#D" n="97" break="no"/>ptimum diem.
+        </p>
+        <p xml:id="dbzsth-b1zon0-d1e115">
+          <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est de ijs quae
+          perti<lb ed="#D" n="99" break="no"/>nent ad septimum diem.
+        </p>
+        <div xml:id="dbzsth-b1zon0-Dd1e123">
+          <head xml:id="dbzsth-b1zon0-Hd1e125">Articulus 1</head>
+          <head xml:id="dbzsth-b1zon0-Hd1e127" type="question-title">Utrum completio divinorum operum debeat septimo diei ascribi</head>
+          <p xml:id="dbzsth-b1zon0-d1e130">
+            <lb ed="#D" n="100"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="101"/>Vtrum completio diuinorum operum
+            <lb ed="#D" n="102"/>debeat septimo diei ascribi?
+          </p>
+          <div xml:id="dbzsth-b1zon0-Dd1e139">
+            <head xml:id="dbzsth-b1zon0-Hd1e141">Summa textus</head>
+            <p xml:id="dbzsth-b1zon0-d1e143">
+              <lb ed="#D" n="103"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e148">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="initial"/> Prima ronclufio. Prima perfectio vninoli
+              <lb ed="#D" n="105"/>congrue adscribitur septimo diei. Probatur,
+              <lb ed="#D" n="106"/>quoniam hac confistis in formis rerme
+              <lb ed="#D" n="107"/>integritate vniuersis sed hae formae indue
+              <lb ed="#D" n="108"/>sunt in prima rerum iaftirurine, ep.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e162">
+              <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Secunda concdusio. Fleima perfecti,
+              <lb ed="#D" n="110"/>quae est finis rei consistens in operatione vel in aliqu aa
+              <lb ed="#D" n="111"/>quod per operationem pereenirur, reseruatur consummasini
+              <lb ed="#D" n="112"/>seculi. Probatur, quia illa est perfecta beatitudo sanctirum.
+              <lb ed="#D" n="113"/>Haec secunda conclusio intelligitur de bautitudine omnibus
+              <lb ed="#D" n="114"/>modis perfecta, quae confilit non solum in fruinone Dii,
+              <lb ed="#D" n="115"/>quam modo habent sancti, sed etiam in glorification enpt
+              <lb ed="#D" n="116"/>ris, quam habebunt in die Iudicij. &amp; hoc significatur ia
+              <lb ed="#D" n="117"/>illo Apor. c. G. Vbi clamantibus sanctis animis sub alter
+              <lb ed="#D" n="118"/>Dei data sunt illis singulae stolae albae, &amp; dictum es ills ve
+              <lb ed="#D" n="119"/>expectarent modicum, donec impleatur numerus fiatrum
+              <lb ed="#D" n="120"/>suorum, vbi per stolas albas intelligitur sanctram glorut,
+              <lb ed="#D" n="121"/>auam habent in visione Dei ante diem Iudicij, hacenim
+              ue<lb ed="#D" n="122" break="no"/>ritas catholica est, de qua re agitur in 1. 2. in materie de
+              <lb ed="#D" n="123"/>beatitudine.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b1zon0-Dd1e199">
+            <head xml:id="dbzsth-b1zon0-Hd1e201">Commentarium</head>
+            <p xml:id="dbzsth-b1zon0-d1e203">
+              <lb ed="#D" n="124"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b1zon0-Dd1e208">
+              <head xml:id="dbzsth-b1zon0-Hd1e210">Dubium 1</head>
+              <head xml:id="dbzsth-b1zon0-Hd1e212" type="question-title">An prima conclusio sit vera</head>
+              <p xml:id="dbzsth-b1zon0-d1e215">
+                <lb ed="#D" n="125"/>Dubitatur de prima conclusione, &amp; arguitur
+                <lb ed="#D" n="126"/>primo contra illam. De dic sexta dictum est,
+                <lb ed="#D" n="127"/>quod vidit Deus cuncta quae fecerat, &amp; erant valde
+                <lb ed="#D" n="128"/>bona: ergo si die sexto omnia fecerat tunc comple
+                <pb ed="#D" n="85"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>uitomne opus suum, &amp; non dic septima.
+                Confir<lb ed="#D" n="2" break="no"/>matur, quia bonum, &amp; perfectum idem sunt: sed
+                <lb ed="#D" n="3"/>die sexta omnia opera Dei erant valde bona, ergo
+                <lb ed="#D" n="4"/>tunc fuerunt valde perfecta &amp; completa, ac
+                pro<lb ed="#D" n="5" break="no"/>inde ante diem septimum fuit completio
+                diuino<lb ed="#D" n="6" break="no"/>rum operuri.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e244">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo codem argumento secundo
+                <lb ed="#D" n="8"/>Diui Thomae, non emim eius solutio videtur
+                suf<lb ed="#D" n="9" break="no"/>ficiens, videlicet, quodabeus die septimo aliquid
+                <lb ed="#D" n="10"/>operabatur administrandor&amp; mouendo creaturam
+                <lb ed="#D" n="11"/>ad propriam operationem, quod pertinet ad
+                in<lb ed="#D" n="12" break="no"/>che ationem secundae perfectionis. Contra hoc sic
+                <lb ed="#D" n="13"/>argumentor. Haec administratio creaturae &amp; motio
+                <lb ed="#D" n="14"/>ad illius propriam operationem etiam sex primis
+                <lb ed="#D" n="15"/>diebus conueniebat Deo, ergo non magis die
+                se<lb ed="#D" n="16" break="no"/>ptimo consummauit opus suum quam die sexto.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e269">
+                <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="indent"/> Tertio, Gratia collata per Christum, quae habet
+                <lb ed="#D" n="18"/>nouam virtutem, &amp; efticaciam ad remissionem
+                pec<lb ed="#D" n="19" break="no"/>cati, non praecessit quantum ad istum effectum &amp;
+                <lb ed="#D" n="20"/>virtutem im operibus fex dierum neque in se, neque
+                <lb ed="#D" n="21"/>in sibi simili (supponimus n. quod gratia collata
+                <lb ed="#D" n="22"/>angelis &amp; protoparenti fuit ex mentis Christi) ergo
+                <lb ed="#D" n="23"/>falsa est conclusio. Idemargumentum fieri potest
+                <lb ed="#D" n="24"/>de virtute poenitentiae, quae in nullo opere sex
+                die<lb ed="#D" n="25" break="no"/>rum, praecessit, &amp; idem argumentum fieri potest,
+                <lb ed="#D" n="26"/>de charactere ordinis, &amp; aliorum
+                sacramento<lb ed="#D" n="27" break="no"/>rum, quae, potestas non est cognita vsque ad
+                Euan<lb ed="#D" n="28" break="no"/>gelicam legem.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e300">
+                Item potestas faciendi miracula
+                <lb ed="#D" n="29"/>&amp; gratia sanitatum, &amp; aliae huiusmodi gratiae
+                gra<lb ed="#D" n="30" break="no"/>tis datae non praecesserunt neque fuerunt in
+                ope<lb ed="#D" n="31" break="no"/>ribus sex dierum, ergo falsa est conclusio. Neque
+                <lb ed="#D" n="32"/>valet solutio Diui Thomae ad vltimum
+                argumen<lb ed="#D" n="33" break="no"/>tum, &amp; in secundo sentent, distinct. 13. quaestione
+                <lb ed="#D" n="34"/>3. articulo primo, ad octauum, videlicet, quod haec
+                <lb ed="#D" n="35"/>praecesserunt in similitudine, vel in potentia
+                obe<lb ed="#D" n="36" break="no"/>dientiali creaturae, quemadmodum &amp; alia
+                anima<lb ed="#D" n="37" break="no"/>lia, quae generantur ex putrefactione, &amp; Eua, quae
+                <lb ed="#D" n="38"/>quidem omnia praecesserunt in operibus sex
+                die<lb ed="#D" n="39" break="no"/>rum materialiter. Contra hanc inquam
+                solutio<lb ed="#D" n="40" break="no"/>nem sic argumentor. Si hoc sufficeret, vt dicatur
+                <lb ed="#D" n="41"/>Deus compleuisse opus suum die septimo,
+                seque<lb ed="#D" n="42" break="no"/>retur quod pari ratione posset dici compleuisse
+                <lb ed="#D" n="43"/>opus suum prima die. Etenim omnia, quae postea
+                <lb ed="#D" n="44"/>producta sunt in aliis diebus, praeextiterunt in
+                po<lb ed="#D" n="45" break="no"/>tentia naturali vel obedientiali creaturae, quae
+                pri<lb ed="#D" n="46" break="no"/>mo die condita est. Nam &amp; propter similem
+                ra<lb ed="#D" n="47" break="no"/>tionem dicitur Genesis 2. Istae sunt generationes
+                <lb ed="#D" n="48"/>caeli &amp; terrae in die qua creauit Dominus caelum
+                <lb ed="#D" n="49"/>&amp; terram &amp; omne virgultum agri. Et
+                Confirma<lb ed="#D" n="50" break="no"/>tur, quoniam diceretur Deus complesse opus
+                <lb ed="#D" n="51"/>suum ante sextum diem: etenim animalia
+                terre<lb ed="#D" n="52" break="no"/>stria &amp; ipse homo sexto die creatus iam
+                praecesse<lb ed="#D" n="53" break="no"/>rant secundum aliqualem similitudinem: tum in
+                <lb ed="#D" n="54"/>caeteris animalibus, tum etiam in angelis quoad
+                <lb ed="#D" n="55"/>vim immaterialem.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e361">
+                At vero hoc non obstante
+                o<lb ed="#D" n="56" break="no"/>portuit ponere sextum diem propter differentiam
+                <lb ed="#D" n="57"/>horum animalium ab alijs, in quo die Deus non
+                <lb ed="#D" n="58"/>quiesceret, sed operaretur, ergo pari ratione
+                pro<lb ed="#D" n="59" break="no"/>pter differentiam specificam aliorum
+                memora<lb ed="#D" n="60" break="no"/>torum operum necesse est dicere Deum non
+                <lb ed="#D" n="61"/>quieuisse post diem sextum, quando illa
+                pro<lb ed="#D" n="62" break="no"/>duxit.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e379">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Opus iustitiae punitiuae quale
+                appare<lb ed="#D" n="64" break="no"/>bit in die Iudicij, &amp; ipsummet vniuersale iudicium
+                <lb ed="#D" n="65"/>est quoddamopus Dei maximum, sed hoc non
+                <lb ed="#D" n="66"/>praecessit in operibus sex dierum, ergo falsa est
+                con<lb ed="#D" n="67" break="no"/>clusio.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e393">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Quinto. Perfectus numerus conuenit
+                confir<lb ed="#D" n="69" break="no"/>mationi diuinorum operum; sed senarius numerus
+                <lb ed="#D" n="70"/>est perfectior quam septenarius, ergo Deus debuit
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>consummare opus suum die sexto, &amp; non septimo.
+                <lb ed="#D" n="72"/>Probatur minor, quia ille numerus est perfectior,
+                <lb ed="#D" n="73"/>qub ex omnibus suis partibus aliquotis aggregatis
+                <lb ed="#D" n="74"/>consurgit, quae proprietas competit senario &amp; non
+                <lb ed="#D" n="75"/>septenario.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e416">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Sexto, ex Diuo Gregorio homilia 17. in Ezech.
+                <lb ed="#D" n="77"/>Vbi sic ait; Et quoniam sexta die perfecit Deus
+                ope<lb ed="#D" n="78" break="no"/>ra sua ideo pro perfectione solet poni senarius
+                nu<lb ed="#D" n="79" break="no"/>merus. Idem docet Augustinus tractatu 25. in lo. &amp;
+                <lb ed="#D" n="80"/>lib. 11. de ciuitate cap. 30. Item Ambrosius de
+                Ie<lb ed="#D" n="81" break="no"/>iunio &amp; Elia c. 4. docet, quod vbi cibus caepit, ibi
+                <lb ed="#D" n="82"/>finis factus est mundi, ibi caepit sua incrementa
+                <lb ed="#D" n="83"/>nescire, vbi caeperunt diuina circa eum opera
+                feria<lb ed="#D" n="84" break="no"/>ri. Haec ille Constat autem quod sexta die bestijs
+                <lb ed="#D" n="85"/>data est edendi potestas, cum dicitur: Erit vobis in
+                <lb ed="#D" n="86"/>escam, &amp; cunctis animantibus terrae: ergo tunc
+                fi<lb ed="#D" n="87" break="no"/>nis &amp; complementum mundi fuit, non autem
+                <lb ed="#D" n="88"/>die septima.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e448">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur septimo, ex Diuo Augustino libro 4.
+                <lb ed="#D" n="90"/>de Genes. ad Hteram capi. 18. Vbi ait, quod mane
+                <lb ed="#D" n="91"/>istorum priorum dierum significat initium
+                conden<lb ed="#D" n="92" break="no"/>dae creaturae, vespere autem terminum &amp; finem
+                <lb ed="#D" n="93"/>eiusdem conditae: sed, vt postea dicemus,
+                Sabba<lb ed="#D" n="94" break="no"/>thum habuit mane &amp; non habuit vesperum; ergo
+                <lb ed="#D" n="95"/>in Sabbatho fuit initium alicuius condendae
+                crea<lb ed="#D" n="96" break="no"/>turae, ac per consequens non compleuit Deus in
+                <lb ed="#D" n="97"/>Sabbatho opus suum quod patrauerat, neque
+                <lb ed="#D" n="98"/>quieuit.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e474">
+                <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="initial"/> Pro explicatione huius dubij obseruandum est,
+                <lb ed="#D" n="100"/>quod cum apud antiquos (maxime Hebraeos)
+                <lb ed="#D" n="101"/>dies incipiat a vespere, id quod fit in vespere
+                prae<lb ed="#D" n="102" break="no"/>cedente aliquem diem debet pertinere ad
+                sequen<lb ed="#D" n="103" break="no"/>tem diem. Dicunt igitur ludxi in quodam libello
+                <lb ed="#D" n="104"/>eorum qui dicitur perechin, quod Deus in vespere
+                <lb ed="#D" n="105"/>Sabbathi consummauit opus suum creando tunc
+                <lb ed="#D" n="106"/>res decem. Prima fuit os terrae, quod deuorauit
+                <lb ed="#D" n="107"/>Dathan &amp; Abiron, vt dicitur Numer. 16. Secunda
+                <lb ed="#D" n="108"/>est os cuiusdam putei, quem dicunt semper
+                praeces<lb ed="#D" n="109" break="no"/>sisse Israelitas in deserto viuente Maria sorore
+                <lb ed="#D" n="110"/>Moysi. Tertia erat os asinae Balaan ad loquendum,
+                <lb ed="#D" n="111"/>de qua fit mentio Numer. 22 Quarta fuit arcus
+                cae<lb ed="#D" n="112" break="no"/>lestis siue Iris apparens in caelo, de quo dicitur
+                <lb ed="#D" n="113"/>Genes. 9. Arcum meum ponam in nubibus coeli.
+                Quin<lb ed="#D" n="114" break="no"/>ta fuit aries quem immolauit Abraham pro Isaac.
+                <lb ed="#D" n="115"/>Genes. 23. Sexta fuit virga Moysi, de qua saepe fit
+                <lb ed="#D" n="116"/>mentio in Exod. Septima fuit manna, de quo
+                sit<lb ed="#D" n="117" break="no"/>mentio Exod. 16. Octaua fuit tabulae legis primae,
+                <lb ed="#D" n="118"/>non scriptae sed planatae, vt essent apte ad scribendum,
+                <lb ed="#D" n="119"/>de quibus Exod. 32. Nona erat daemones
+                apparen<lb ed="#D" n="120" break="no"/>tes hominibus. Aliqui etiam dicunt, quod fuerunt
+                <lb ed="#D" n="121"/>creata decem praecepta scripta in igne nigro &amp;albo.
+                <lb ed="#D" n="122"/>Decima erat ipsae forcipes siue tenaculae, vt ait
+                qui<lb ed="#D" n="123" break="no"/>dam Rabbi. Dicit enim primas forcipes de caelo
+                <lb ed="#D" n="124"/>descendisse tunc, nec aliter potuisse fieri, &amp;
+                secun<lb ed="#D" n="125" break="no"/>dum hoc soluit illam vulgarem quaestionem, quid
+                <lb ed="#D" n="126"/>fuerit prius malleus, an forcipes. Sed insanum
+                isto<lb ed="#D" n="127" break="no"/>rum errorem optime conuincit Abulen. Numer.
+                <lb ed="#D" n="128"/>22. quaestio. 10. Dicunt praeterea Iudaei in suo
+                <lb ed="#D" n="129"/>Thalmud ord. 2, tracta. 3. distinctione 4. Deum
+                <lb ed="#D" n="130"/>creasse in die Sabbathi elementum ignis. Sed hoc
+                <lb ed="#D" n="131"/>supra reprobauimus, dum ostendimus illud in
+                <lb ed="#D" n="132"/>principio creatum comprehensumque sub
+                nomi<lb ed="#D" n="133" break="no"/>ne caeli &amp; terrae. Vnde istis omissis sciendum
+                ad<lb ed="#D" n="134" break="no"/>huc est non conuenire inter omnes de modo quo
+                <lb ed="#D" n="135"/>Deus compleuerit opera sua die septimo, nam
+                ali<lb ed="#D" n="136" break="no"/>qui nolunt Deum compleuisse omne opus suum,
+                <lb ed="#D" n="137"/>ita quod nihil nouum vnquam secerit, sed tantum
+                <lb ed="#D" n="138"/>aiunt, quod Deus compleuit opus saum quod
+                <lb ed="#D" n="139"/>fecerat; non quod compleuerit absolute opus suum,
+                <lb ed="#D" n="140"/>sed tantum opus quod fecerat sex primis diebus:
+                <pb ed="#D" n="86"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>cum hoc autem bene potest stare, quod non re<lb ed="#D" n="2" break="no"/>quieuerit ab alijs efficiendis. Alij vero volunt
+                do<lb ed="#D" n="3" break="no"/>cere, quod Deus die septimo compleuit omne
+                o<lb ed="#D" n="4" break="no"/>pus suum quod pertinet ad ordinem naturae, non
+                <lb ed="#D" n="5"/>vero opus quod pertinet ad opus gratiae &amp; gloriae
+                <lb ed="#D" n="6"/>sed quod haec compleuit in incarnatione Christi,
+                <lb ed="#D" n="7"/>&amp; complebit in fine mundi. Et horum sententia
+                <lb ed="#D" n="8"/>videtur habere fundamentum in Diuo Thoma,
+                <lb ed="#D" n="9"/>hic ad primum, qui ira videtur expresse docere.
+                <lb ed="#D" n="10"/>Alij vt Rupertus 2. in Genes. capit. 14 ait, quod
+                <lb ed="#D" n="11"/>non dicitur: Compleuit Deus omne opus suum,
+                <lb ed="#D" n="12"/>sed sine signo distriputiuo, Compleuit opus suum,
+                <lb ed="#D" n="13"/>quia scilicet tantum vnum opus, scilicet angelos
+                <lb ed="#D" n="14"/>in illa die compleuit glorificans eos &amp; trahens ad
+                <lb ed="#D" n="15"/>sui visionem, quae est verum complementum
+                ra<lb ed="#D" n="16" break="no"/>tionalis creaturae.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e608">
+                <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="initial"/> Nihilominus pro explicatione notandum,
+                <lb ed="#D" n="18"/>quod ille terminus, compleuit, potest
+                dupli<lb ed="#D" n="19" break="no"/>citer explicari, sicut illa verba, incipit, &amp; definit.
+                <lb ed="#D" n="20"/>Nam aut explicatur per positionem de praesenti, &amp;
+                <lb ed="#D" n="21"/>negationem de futuro, aut per negationem de
+                pre<lb ed="#D" n="22" break="no"/>senti &amp; positionem de praeterito, quod alijs
+                clario<lb ed="#D" n="23" break="no"/>ribus verbis exponit Caietanus, dicens, quod
+                fini<lb ed="#D" n="24" break="no"/>tio &amp; completio vniuersi potest intelligi aut
+                actio<lb ed="#D" n="25" break="no"/>ne positiua, qua vltimam manum illi imposuit, aut
+                <lb ed="#D" n="26"/>per negationem vlterioris operationis.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e633">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum; quod perfectio est
+                du<lb ed="#D" n="28" break="no"/>plex; altera totalitatis, quae consistit in integritate
+                <lb ed="#D" n="29"/>omnium suarum partium essentialium: altera est
+                <lb ed="#D" n="30"/>perfectio, quam habet res ex consecutione proprij
+                <lb ed="#D" n="31"/>finis vel ex propria operatione. His ira
+                constitu<lb ed="#D" n="32" break="no"/>tis sit
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e650">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e656">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Deus compleuit positiua actione naturalem
+                <lb ed="#D" n="35"/>perfectionem totalitatis vniuersi in die sexto.
+                Pro<lb ed="#D" n="36" break="no"/>batur primo, quia quamuis modo in vulgata
+                edi<lb ed="#D" n="37" break="no"/>tione habeamus: Compleuit Deus die septimo
+                o<lb ed="#D" n="38" break="no"/>pus saum, tamen antiqua translatio latina, qua
+                v<lb ed="#D" n="39" break="no"/>sus est Hieronymus in quaestionibus Hebraicis in
+                <lb ed="#D" n="40"/>Genesim, Augustinus in libro contra Adimantum
+                <lb ed="#D" n="41"/>Manicheum cap. septimo tom. 6. &amp; Philo,
+                Theodo<lb ed="#D" n="42" break="no"/>tio. &amp; Septuaginta interpretes vertunt die sexto.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e679">
+                <lb ed="#D" n="43"/>Probatur secundo, quoniam Exodi cap. 20.
+                dici<lb ed="#D" n="44" break="no"/>tur: Sex diebus fecit dominus caelum &amp; terram
+                <lb ed="#D" n="45"/>&amp; mare, &amp; omnia quae in eis sunt. Si igitur
+                om<lb ed="#D" n="46" break="no"/>nia in sex diebus fecit, colligitur quod in illis
+                die<lb ed="#D" n="47" break="no"/>bus compleuit actione positiua perfectionem
+                to<lb ed="#D" n="48" break="no"/>talitatis vniuersi. Tertio, quoniam ad Hebraeos
+                <lb ed="#D" n="49"/>capitu. 4. dicitur. Et quidem operibus ab
+                institu<lb ed="#D" n="50" break="no"/>tione mundi perfectis dicitur, Requieuit Deus
+                <lb ed="#D" n="51"/>die septimo. Ecce vbi requiem Dei ait
+                superuenis<lb ed="#D" n="52" break="no"/>se operibus iam perfectis, ergo sex illis diebus
+                <lb ed="#D" n="53"/>perfecerat Deus omnia opera sua. Hanc
+                conclu<lb ed="#D" n="54" break="no"/>sionem probant argumenta tria ex illis quae
+                feci<lb ed="#D" n="55" break="no"/>mus a principio, videlicet, primum &amp; quintum
+                <lb ed="#D" n="56"/>&amp; sextum. Cui sententiae Diuus Hieronymus
+                su<lb ed="#D" n="57" break="no"/>per illud Aggaei capit. 1. In mense sexto; consonat
+                <lb ed="#D" n="58"/>dicens, quod mensis sextus non habet
+                solennita<lb ed="#D" n="59" break="no"/>tes in quibus quiescamus, sed in eo laboramus,
+                <lb ed="#D" n="60"/>quia vnus est dierum sex, in quibus factus est
+                mun<lb ed="#D" n="61" break="no"/>dus. Haec ille. Ac si diceret, quod ille numerus
+                <lb ed="#D" n="62"/>continet perfectionem vniuersi, cum Deus non
+                <lb ed="#D" n="63"/>cessabat ab operatione. Et Diuus Augustinus
+                li<lb ed="#D" n="64" break="no"/>bro quarto, de Trinitate cap. 4. docet propterea
+                <lb ed="#D" n="65"/>in aetate sexta Christum aduenisse, quia numero
+                <lb ed="#D" n="66"/>illi competit operari, &amp; cap. 5. ait, quod ideo
+                nu<lb ed="#D" n="67" break="no"/>mero senario multiplicato per quadragenarium,
+                <lb ed="#D" n="68"/>quo complentur nouem menses &amp; sex dies, ipsa
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>perfectio corporis Dominici ad partum peruenit
+                <lb ed="#D" n="70"/>quia iste numerus &amp; perfectus &amp; operationis est,
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e745">
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="72"/>Die septimo compleuit Deus primam
+                perfe<lb ed="#D" n="73" break="no"/>dionem naturalem vniuersi negatiue, videlicet
+                <lb ed="#D" n="74"/>cessando ab opere: &amp; secundam naturalem
+                imple<lb ed="#D" n="75" break="no"/>uit positiue influendo. Haec conclusio probatur, ex
+                <lb ed="#D" n="76"/>c. secundo Genesis, vbi dicitur: Compleuit Deus
+                <lb ed="#D" n="77"/>die septimo opus suom. Qui locus praedicto modo
+                <lb ed="#D" n="78"/>intelligendus videtur.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e766">
+                Secundo probatur prima
+                <lb ed="#D" n="79"/>pars conclusionis. Si Deus omnia quae sunt in caelis
+                <lb ed="#D" n="80"/>&amp; in terra, fecit in sex primis diebus, vt probatum
+                <lb ed="#D" n="81"/>est in prima conclusione: ergo die septimo
+                cessa<lb ed="#D" n="82" break="no"/>uit ab omni opere nihilque operatus est. De
+                qua<lb ed="#D" n="83" break="no"/>re latius in articulo sequenti dicendum erit.
+                Secun<lb ed="#D" n="84" break="no"/>da vero pars conclusionis explicatur notando,
+                <lb ed="#D" n="85"/>quod Deus non dicitur dedisse illam secundam
+                <lb ed="#D" n="86"/>perfectionem vniuerso in die septimo, quia non
+                <lb ed="#D" n="87"/>antea causauerit illam: nisi enim Deus res antea
+                <lb ed="#D" n="88"/>conseruasset, &amp; cum eis concurrisset, nullum
+                mo<lb ed="#D" n="89" break="no"/>tum aut actionem habuissent, alias enim, neque
+                <lb ed="#D" n="90"/>Sol illuminaret, neque arbores prodexissent
+                flu<lb ed="#D" n="91" break="no"/>ctus. Restat igitur, vt intelligatur quod Deus
+                de<lb ed="#D" n="92" break="no"/>derit illam secundam perfectionem vniuerso die
+                <lb ed="#D" n="93"/>septimo, sicut intelligit Abulensis, quonism
+                se<lb ed="#D" n="94" break="no"/>ptimo die coepit Deus exercere solam
+                conserua<lb ed="#D" n="95" break="no"/>tionem, &amp; gubernationem, atque directionem
+                re<lb ed="#D" n="96" break="no"/>rum in suos fines. Etenim praecedentibus diebus
+                <lb ed="#D" n="97"/>erant productae &amp; conferuatae res, at septimo die
+                <lb ed="#D" n="98"/>cessante productione manfit sola conseruatio &amp;
+                <lb ed="#D" n="99"/>gubernatio &amp; directio rerum, ac propterea
+                illa<lb ed="#D" n="100" break="no"/>rum perfectio tribuitur diei septimo, quasi tunc
+                <lb ed="#D" n="101"/>caeperint habere suum complementum &amp;
+                opera<lb ed="#D" n="102" break="no"/>tionem.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e821">
+                <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e827">
+                <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Perfectio vniuersi, quae prouenit illi ex donis
+                <lb ed="#D" n="105"/>supernaturalibus, non debet attribui diei septimo.
+                <lb ed="#D" n="106"/>Haec videtur expressa Diui Thomae sententia hic
+                <lb ed="#D" n="107"/>in solutione ad primum, &amp; in secundo
+                sententia<lb ed="#D" n="108" break="no"/>rum ad Annibaldum distin. quintadecima, articulo
+                <lb ed="#D" n="109"/>quarto, ad tertium, quod quidem argumentum
+                c<lb ed="#D" n="110" break="no"/>rat huiusmodi. Deus de nouo multa facit,
+                videli<lb ed="#D" n="111" break="no"/>cet, glorificat homines, &amp; humanam naturam sibi
+                <lb ed="#D" n="112"/>vnit, &amp; Sacramenta instituit, &amp; similia multa facit:
+                <lb ed="#D" n="113"/>ergo non cessauit die septimo. Ad quod
+                argumen<lb ed="#D" n="114" break="no"/>tum ita respondet.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e854">
+                Ad tertium dicendum, quod
+                <lb ed="#D" n="115"/>consummatio operum, de qua hic agitur, est
+                se<lb ed="#D" n="116" break="no"/>cundum perfectionem naturae: vnde nihil
+                prohi<lb ed="#D" n="117" break="no"/>bet ad perfectionem gratiae vel gloriae, alia de nouo
+                <lb ed="#D" n="118"/>postmodum Deum fecisse. Haec ille, Hanc
+                con<lb ed="#D" n="119" break="no"/>clusionem probant tertium argumentum &amp;
+                quar<lb ed="#D" n="120" break="no"/>tum, quae fecimus a principio. Confirmari etiam
+                <lb ed="#D" n="121"/>potest ex eo quod quidam, vt est Catherinus &amp;
+                a<lb ed="#D" n="122" break="no"/>lij intendunt ex Diui Augustini sententia, quod
+                <lb ed="#D" n="123"/>ideo in creatione hominis non dicitur de illo;
+                Vi<lb ed="#D" n="124" break="no"/>dit Deus quod esset bonum: quia homo nondum
+                <lb ed="#D" n="125"/>erat perfectus in supernaturalibus, sed
+                postmo<lb ed="#D" n="126" break="no"/>dum erat perficiendus, vt ostendemus articulo
+                se<lb ed="#D" n="127" break="no"/>quenti.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e885">
+                <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="indent"/> Aduerte tamen', quod non negamus in hac
+                <lb ed="#D" n="129"/>conclusione supernaturales perfectiones vniuersi
+                <lb ed="#D" n="130"/>aliquo modo praecessisse in operibus sex dierum,
+                <lb ed="#D" n="131"/>videlicet, secundum potentiam obedientialem
+                crea<lb ed="#D" n="132" break="no"/>turae, vel secundum aliqualem similitudinem, &amp;
+                <lb ed="#D" n="133"/>participationem donorum quae fuerunt in
+                Ange<lb ed="#D" n="134" break="no"/>lis &amp; protoparente Adam. Hoc enim sic docet D
+                <pb ed="#D" n="87"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Thomas expresse in solutionibus argumentorum
+                <lb ed="#D" n="2"/>huius articuli.: Quamobrem nostra mens est
+                osten<lb ed="#D" n="3" break="no"/>dere, quod inchoatio huiusmodi donorum non
+                <lb ed="#D" n="4"/>sufficit, vt perfectius complementum illorum
+                attri<lb ed="#D" n="5" break="no"/>buatur diei septimo. Etenim post diem illum multa
+                <lb ed="#D" n="6"/>fecit Deus, quae non continebantur in virtute
+                effi<lb ed="#D" n="7" break="no"/>caci praecedentium donorum. Huiusmodi est vnio
+                <lb ed="#D" n="8"/>hypostatica humanitatis ad Verbum, institutio
+                Sa<lb ed="#D" n="9" break="no"/>cramentorum nouae legis, potestas clauium collata
+                <lb ed="#D" n="10"/>Petro, &amp; successoribus. Caeterum species rerum
+                <lb ed="#D" n="11"/>naturalium, quae post illum diem septimum
+                appa<lb ed="#D" n="12" break="no"/>ruerunt, continebantur in virtute naturalium
+                prae<lb ed="#D" n="13" break="no"/>existentium. At vero animalia, quae facta sunt in
+                <lb ed="#D" n="14"/>sexta die, non praecesserant secundum speciem
+                <lb ed="#D" n="15"/>suam, neque continebantur virtualiter in creaturis
+                <lb ed="#D" n="16"/>prius conditis, ipsa tamen Eua praecesserat
+                secun<lb ed="#D" n="17" break="no"/>dum speciem suam in Adam.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e946">
+                <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta vero in oppositum, ex
+                praece<lb ed="#D" n="19" break="no"/>dentibus conclusionibus manifesta est solutio,
+                prae<lb ed="#D" n="20" break="no"/>terquam ad vltimum, ad quod respondet
+                Augusti<lb ed="#D" n="21" break="no"/>nus ibidem, quod mane non solum significat
+                prin<lb ed="#D" n="22" break="no"/>cipium condendae creaturae, sed etiam principium
+                <lb ed="#D" n="23"/>quietis quam habet creatura condita in Deo, &amp;c.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e963">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad tertium, quomodo
+                mira<lb ed="#D" n="25" break="no"/>culosa opera praecesserint aliquomodo in natura
+                <lb ed="#D" n="26"/>prius condita, explicant aliqua exempla, quae
+                ad<lb ed="#D" n="27" break="no"/>ducit August. lib. 1. de mirabil. Sacrae scripturae a ca.
+                <lb ed="#D" n="28"/>16. vsque ad 24. &amp; lib. 2. c. 31. Vbi multis
+                argumen<lb ed="#D" n="29" break="no"/>tis probat miracula, quae olim Deus faciebat esse
+                <lb ed="#D" n="30"/>consona naturae rerum, in quibus Deus illa patrabat.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b1zon0-Dd1e986">
+          <head xml:id="dbzsth-b1zon0-Hd1e988">Articulus 2</head>
+          <head xml:id="dbzsth-b1zon0-Hd1e990" type="question-title">Utrum Deus septima die requieverit ab omni opere suo</head>
+          <p xml:id="dbzsth-b1zon0-d1e993">
+            <lb ed="#D" n="31"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="32"/>Vtrum Deus septima die requieueris ab
+            <lb ed="#D" n="33"/>omni opere suo?
+          </p>
+          <div xml:id="dbzsth-b1zon0-Dd1e1002">
+            <head xml:id="dbzsth-b1zon0-Hd1e1004">Summa textus</head>
+            <p xml:id="dbzsth-b1zon0-d1e1006">
+              <lb ed="#D" n="34"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1011">
+              <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Probatur, nam quiescere
+              su<lb ed="#D" n="36" break="no"/>mitur vel pro cessatione ab opere vel pro impletione
+              <lb ed="#D" n="37"/>desiderij: sed Deus die septimo cessauit nouas creaturas
+              con<lb ed="#D" n="38" break="no"/>dere, &amp; non fuit beatus ex conditione creaturarum sed
+              <lb ed="#D" n="39"/>fruendo seipso, quia ipse sibi sufficit, &amp; implet suum
+              desi<lb ed="#D" n="40" break="no"/>derium, ergo &amp;c.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1028">
+              <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Satiari Deum seipso non absolute,
+              <lb ed="#D" n="42"/>sed post opera condita tribuitur diei septimo. Probatur,
+              quo<lb ed="#D" n="43" break="no"/>niam hoc significat illud, Requieuit ab omni opere, quod
+              <lb ed="#D" n="44"/>patrarat, vt docet Augustinus 4. de Genes. ad literam,
+              <lb ed="#D" n="45"/>cap. 15.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b1zon0-Dd1e1043">
+            <head xml:id="dbzsth-b1zon0-Hd1e1045">Commentarium</head>
+            <p xml:id="dbzsth-b1zon0-d1e1047">
+              <lb ed="#D" n="46"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1052">
+              <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="initial"/> Contra primam conclusionem arguitur primo
+              <lb ed="#D" n="48"/>ex Hieronym, in quaestionibus Hebr. in Gen.
+              <lb ed="#D" n="49"/>super illud: Compleuit Deus die septima &amp;c. Vbi
+              <lb ed="#D" n="50"/>ait: Arctabimus ergo Iudaeos, qui de otio Sabbathi
+              <lb ed="#D" n="51"/>gloriantur, quia iam tunc in principio Sabbathum
+              <lb ed="#D" n="52"/>solutum est, dum Deus operatur in Sabbatho
+              <lb ed="#D" n="53"/>complens in eo opera sua. Item Iunilius ait, Deum
+              <lb ed="#D" n="54"/>aliquid fecisse die septimo, in eo quod ipsum diem
+              <lb ed="#D" n="55"/>benedixit &amp; sanctificauit. Neque enim (inquit)
+              <lb ed="#D" n="56"/>nullum opus est benedictio &amp; sanctificatio, neque
+              <lb ed="#D" n="57"/>Salomon nihil operis fecisse dicendus est, cum
+              tem<lb ed="#D" n="58" break="no"/>plum quod fecerat dedicauit: imo eximium Dei
+              o<lb ed="#D" n="59" break="no"/>pus est cum ea quae fecit benedictione &amp;
+              sanctifi<lb ed="#D" n="60" break="no"/>catione aeterna glorificat. Et tandem de hoc opere,
+              <lb ed="#D" n="61"/>quod in aeterno die Sabbathi facit, dicit ipse
+              Domi<lb ed="#D" n="62" break="no"/>nus: Amen dico vobis, quod praecinget se &amp; faciet
+              <lb ed="#D" n="63"/>illos discumbere &amp; transiens ministrabit illis Qui.
+              <lb ed="#D" n="64"/>n. praecingit se, qui discubitum praeparat, qui
+              tran<cb ed="#D" n="b"/><lb ed="#D" n="65" break="no"/>sit, qui ministrat, vtique operatur. Haec ille, Et
+              Theo<lb ed="#D" n="66" break="no"/>doretus ait, quod ne haec dies vilis &amp; sine opifrcio
+              <lb ed="#D" n="67"/>proprio maneret, pro opificio diei septimae
+              benedi<lb ed="#D" n="68" break="no"/>ctionem dedit.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1104">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Secundo, quoniam Gen. 2 ca. dicitur: In ipso
+              <lb ed="#D" n="70"/>videlicet, die septimo requieuit Deus ab omni
+              ope<lb ed="#D" n="71" break="no"/>re suo, quod creauit vt faceret: ergo post illum
+              <lb ed="#D" n="72"/>diem aliquid fecit: alias non diceretur: Vt faceret,
+              <lb ed="#D" n="73"/>nisi aliquid esset faciendum.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1118">
+              <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Tertio, quoniam diem septimum non creauit
+              <lb ed="#D" n="75"/>Deus, ergo in ipso non requieuit. Probatur
+              conse<lb ed="#D" n="76" break="no"/>quentia, quoniam Deus non potest quiescere in
+              <lb ed="#D" n="77"/>die, quem ipse non creauerit. Antecedens autem
+              <lb ed="#D" n="78"/>patet, quoniam die septimo nihil noui fecit,
+              siqui<lb ed="#D" n="79" break="no"/>dem sexto die omnia consummauit.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1136">
+              <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> In explicatione huius articuli suppositis, quae
+              <lb ed="#D" n="81"/>diximus articulo praecedenti, pauca sunt, quae
+              <lb ed="#D" n="82"/>expositione indigent. Aduertendum tamen est,
+              <lb ed="#D" n="83"/>quod Rupertus lib. 2. in Gen. ca 16. 17. &amp; 18.
+              mul<lb ed="#D" n="84" break="no"/>to aliter explicat Deum quieuisse die septima. Ait.
+              <lb ed="#D" n="85"/>n. diem hanc nihil aliud esse quam ipsum filium
+              <lb ed="#D" n="86"/>Dei. Propter quam causam (inquit) quod licet
+              cae<lb ed="#D" n="87" break="no"/>terae dies habeant mane &amp; vespere; tamen hic dies
+              <lb ed="#D" n="88"/>non describitur habere mane vel vespere.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1159">
+              Item
+              quo<lb ed="#D" n="89" break="no"/>niam de die isto dicitur Deus quieuisse ab omni
+              o<lb ed="#D" n="90" break="no"/>pere quod expleuit vt faceret. Rursus dicitur: Istae
+              <lb ed="#D" n="91"/>sunt generationes coeli &amp; terrae, quando creatae
+              <lb ed="#D" n="92"/>sunt, in die quo creauit Deus caelum &amp; terram, &amp;
+              <lb ed="#D" n="93"/>omne virgultum agri antequam oriretur; &amp; tamen
+              <lb ed="#D" n="94"/>nisi per hunc diem intelligamus filium Dei, in quo
+              <lb ed="#D" n="95"/>Deus omnia creauerat, antequam in suis proprijs
+              <lb ed="#D" n="96"/>existentijs distinguerentur, non potest commode
+              <lb ed="#D" n="97"/>intelligi quod dicitur; In die quo creauit Deus
+              <lb ed="#D" n="98"/>coelum &amp; terram &amp; omne virgultum agri
+              ante<lb ed="#D" n="99" break="no"/>quam oriretur. Deinde quoniam de spiritu Dei
+              <lb ed="#D" n="100"/>dicitur; Et requiescet super eum spiritus Domini.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1188">
+              <lb ed="#D" n="101"/>At vero haec intelligentia non consonat cum
+              expli<lb ed="#D" n="102" break="no"/>catione D. Aug. &amp; D. Tho. &amp; aliorum doctorum.
+              <lb ed="#D" n="103"/>Siquidem D. Tho. in 2. Sententiarum dist. 15. q. 3.
+              <lb ed="#D" n="104"/>art. 2. ad septimum docet, quod non dicitur Deum
+              <lb ed="#D" n="105"/>requieuisse die septimo quasi in obiecto suae
+              quie<lb ed="#D" n="106" break="no"/>tis, at vero in filio complacet Deo, &amp; quiescit in
+              <lb ed="#D" n="107"/>illo tanquam in obiecto suae complacentiae &amp;
+              quie<lb ed="#D" n="108" break="no"/>tis. Augustinus vero &amp; glossa ordinaria &amp; alij sancti
+              <lb ed="#D" n="109"/>docent, quod dies consurgit ex repetitione
+              eius<lb ed="#D" n="110" break="no"/>dem lucis, quae primo creata est. Aduertunt etiam,
+              <lb ed="#D" n="111"/>quod dies septimus habuit mane, hoc est, initium,
+              <lb ed="#D" n="112"/>at vero Dei filius initium habere non potest.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1217">
+              Prae<lb ed="#D" n="113" break="no"/>terea communis Sanctorum intelligentia est, imo
+              <lb ed="#D" n="114"/>ex ipsa Scriptura videtur aperte colligi, quod per
+              <lb ed="#D" n="115"/>diem septimum intelligatur sabbathum. Dicitur
+              <lb ed="#D" n="116"/>enim Exodi cap. 20 sex diebus fecit Deus coelum
+              <lb ed="#D" n="117"/>&amp; terram mare &amp; omnia quae in eis sunt, &amp;
+              re<lb ed="#D" n="118" break="no"/>quieuit die septimo, &amp; idcirco benedixit dici
+              sab<lb ed="#D" n="119" break="no"/>bathi, &amp; sanctificauit illum, vt in illo homines
+              ser<lb ed="#D" n="120" break="no"/>uilia opera non facerent. Ex quibus constat, quod
+              <lb ed="#D" n="121"/>de die sabbathi intelligendum est, quod dicitur;
+              <lb ed="#D" n="122"/>Benedixitque Deus diei septimo &amp; sanctificauit
+              <lb ed="#D" n="123"/>illum; &amp; nulla ratione possunt intelligi de vero
+              fi<lb ed="#D" n="124" break="no"/>lio Dei, sicut intelligit Rupertus. Qui etiam
+              cauen<lb ed="#D" n="125" break="no"/>dus est vbi supra cap. 16. vbi de hoc die increato,
+              <lb ed="#D" n="126"/>scilicet de filio explicat illud Ps 17. Haec dies quam
+              <lb ed="#D" n="127"/>fecit Dominus, &amp; admittit filium factum esse, licet
+              <lb ed="#D" n="128"/>aliter quam alij dies. Constat autem ex symbolo
+              <lb ed="#D" n="129"/>Athanasij, quod filius Dei genitus est non factus.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1256">
+              <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="initial"/> Praedicta ergo expositione reiecta notandum
+              <lb ed="#D" n="131"/>est, quod hoc nomen, quies, in primaeua
+              signi<lb ed="#D" n="132" break="no"/>ficatione acceptum opponitur motui. Sed quia vt
+              <lb ed="#D" n="133"/>inquit Philosophus li. 12 Met tex. 51.) motus noster
+              <lb ed="#D" n="134"/>causa est laboris, idcirco consequenter quies
+              op<pb ed="#D" n="88"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>ponitur labori. Quoniam autem res per proprium!
+              <lb ed="#D" n="2"/>motum &amp; operationem adquirit suum finem in
+              <lb ed="#D" n="3"/>quo quiescit, ideo etiam quies accipitur pro
+              con<lb ed="#D" n="4" break="no"/>secutione finis vltimi, in quo res quiescit, &amp; eius
+              <lb ed="#D" n="5"/>desiderium completur.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1283">
+              <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Aduertendum est secundo regulam esse satis
+              <lb ed="#D" n="7"/>communem ad intelligentiam sacrae scripturae,
+              <lb ed="#D" n="8"/>quod saepe aliqua actio vel proprietas attribuitur
+              <lb ed="#D" n="9"/>Deo quatenus illam efficit in nobis. Ita docet
+              Gre<lb ed="#D" n="10" break="no"/>gorius lib. 9. moral. cap. 29. &amp; lib. 14. cap. 7. Et Diu.
+              <lb ed="#D" n="11"/>Augustinus lib. 2. de bono perseuerantiae ca. 23. &amp; in
+              <lb ed="#D" n="12"/>quaest. 68. in Genes. &amp; in tractatu. 43. in Ioannem &amp;
+              <lb ed="#D" n="13"/>in sermone primo super Psalmumaz. &amp; lib. 5. super
+              <lb ed="#D" n="14"/>Genc. ad literam c. 19. &amp; alibi saepe. Exempla huius
+              <lb ed="#D" n="15"/>regulae passim occurrunt in sacris literis, sed
+              operae<lb ed="#D" n="16" break="no"/>pretium est vnum aut alterum non vulgare
+              addu<lb ed="#D" n="17" break="no"/>cere. Canticorum cap. 2. dicitur; En ipse stat post
+              <lb ed="#D" n="18"/>parietem nostrum respiciens per fenestras,
+              prospi<lb ed="#D" n="19" break="no"/>ciens per cancellos. Qui locus quamuis multas possit
+              <lb ed="#D" n="20"/>habere explicationes, tamen elegans explicatio est,
+              <lb ed="#D" n="21"/>quod sponsus dicatur post parietem stare, &amp;
+              respi<lb ed="#D" n="22" break="no"/>cere per fenestras, quatenus nos facit respicere
+              ip<lb ed="#D" n="23" break="no"/>sum, atque cognoscere in hac vita mortali, non
+              <lb ed="#D" n="24"/>quidem aperta visione, sed imperfecta &amp;
+              aenigma<lb ed="#D" n="25" break="no"/>tica, dum credimus Christum hominem esse filium
+              <lb ed="#D" n="26"/>Dei. Adiuuat, vt sic intelligamus locum istum,
+              ver<lb ed="#D" n="27" break="no"/>bum ipsum Hebraeum, quod in illo loco est
+              ter<lb ed="#D" n="28" break="no"/>tiae coniugationis, quae apud Hebraeos idem est
+              at<lb ed="#D" n="29" break="no"/>que facere prospicere. Alter locus est Actorum
+              <lb ed="#D" n="30"/>cap. 1. vbi dicitur de Iuda proditore; Hic possedit
+              <lb ed="#D" n="31"/>agrum de mercede iniquitatis. Et tamen constat,
+              <lb ed="#D" n="32"/>quod Iudas suspensus laqueo nunquam fuit
+              domi<lb ed="#D" n="33" break="no"/>nus ipsius agri. Dicitur autem possedisse agrum de
+              <lb ed="#D" n="34"/>mercede iniquitatis, quoniam fuit causa, vt ager
+              <lb ed="#D" n="35"/>ille emeretur, cuius dominium datum est
+              peregri<lb ed="#D" n="36" break="no"/>nis vt ibi sepelirentur. Ad hunc modum nititur
+              <lb ed="#D" n="37"/>explicare Rupertus illud Apocalypsis ca. 1. Pax
+              vo<lb ed="#D" n="38" break="no"/>bis, &amp;c. &amp; a septem spiritibus, qui in conspectu
+              <lb ed="#D" n="39"/>throni eius sunt. Hoc est (inquit) a Spiritu sancto,
+              <lb ed="#D" n="40"/>qui efficit in nobis septem dona, quae dicuntur
+              spi<lb ed="#D" n="41" break="no"/>ritus, &amp; tribuit nobis, vt possimus subsistere in
+              con<lb ed="#D" n="42" break="no"/>spectu Dei stabiles. Etenim peccatores sicut fluit
+              <lb ed="#D" n="43"/>cera a facie ignis sic pereunt a facie Dei.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1370">
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est tertio, quod in sacris literis
+              nu<lb ed="#D" n="45" break="no"/>merus septenarius sumitur pro vniuersitate,
+              pro<lb ed="#D" n="46" break="no"/>pterea quod constat ex primo numero impari,
+              <lb ed="#D" n="47"/>&amp; primo numero pari diuisibili in numeros,
+              vi<lb ed="#D" n="48" break="no"/>delicet, ex ternario, &amp; quaternario; &amp; idcirco
+              sae<lb ed="#D" n="49" break="no"/>pe in Scriptura vsurpatur haec vox; septem; pro
+              <lb ed="#D" n="50"/>omnibus vel pro multis. Quale est illud Tobiae
+              <lb ed="#D" n="51"/>cap. 12. Ego sum vnus ex septem, qui stamus ante
+              <lb ed="#D" n="52"/>Deum, hoc est, de vniuersis, vel de multis
+              spiriti<lb ed="#D" n="53" break="no"/>bus, qui assistunt ante Deum. Similiter quod
+              di<lb ed="#D" n="54" break="no"/>citur in Psalm. 118. septies in die laudem dixi
+              ti<lb ed="#D" n="55" break="no"/>bi, idem significat atque quod alibi dicitur;
+              Sem<lb ed="#D" n="56" break="no"/>per laus eius in ore meo. Sic etiam illud Lucae. 17.
+              <lb ed="#D" n="57"/>si septies in die frater peccauerit in te, &amp; septies in
+              <lb ed="#D" n="58"/>die ille conuersus fuerit, remitte illi, hoc est,
+              quo<lb ed="#D" n="59" break="no"/>tiescunque. Eandem habet intelligentiam quod
+              <lb ed="#D" n="60"/>dicitur Matth. II. sumit alios septem spiritus
+              ne<lb ed="#D" n="61" break="no"/>quiores se, hoc est, multos. Doctrina est Theoph.
+              <lb ed="#D" n="62"/>Lucae. 17. &amp; Marci II. &amp; Chrysostom. homil. 19.
+              <lb ed="#D" n="63"/>in Genes. &amp; Euthimij in Psalm. 78. &amp; Augustin. lib.
+              <lb ed="#D" n="64"/>II. de Ciuitat capit. 31. His ita constitutis fit
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1419">
+              <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1425">
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Vere &amp; merito dicitur, quod requieuit Deus
+              <lb ed="#D" n="67"/>ab omnibus operibus suis siue requiescere
+              acci<lb ed="#D" n="68" break="no"/>piatur pro cessatione ab opere, siue pro
+              adimple<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>Ivione suae voluntatis, siue pro hoc, quod est, facere
+              <lb ed="#D" n="70"/>nos requiescere. Probatur ex prima conclusione
+              <lb ed="#D" n="71"/>nostra, quam in articulo praecedenti statuimus, vbi
+              <lb ed="#D" n="72"/>ostendimus quo pacto Deus compleuerit actione
+              <lb ed="#D" n="73"/>positiua totam naturalem perfectionem vniuersi
+              <lb ed="#D" n="74"/>in die sexto; ergo die septimo cessauit ab
+              huiusmo<lb ed="#D" n="75" break="no"/>di operatione, ac proinde in illo sensu requieuit
+              <lb ed="#D" n="76"/>Caeterum secunda pars conclusionis, quod Deus
+              <lb ed="#D" n="77"/>requieuit, hoc est, adimpleuit suam voluntatem
+              <lb ed="#D" n="78"/>&amp; desiderium, explicatur aD. Tho. &amp; Caietan. ita
+              <lb ed="#D" n="79"/>quod illa adimpletio intelligatur in effectu operis
+              <lb ed="#D" n="80"/>creati, non autem ita quod diuina voluntas non
+              <lb ed="#D" n="81"/>fuerit ab aeterno satiata quantum ad omne
+              deside<lb ed="#D" n="82" break="no"/>rium suum circa proprium obiectum. Adimpletio
+              <lb ed="#D" n="83"/>itaque rerum ipsarum &amp; completio suarum
+              perfe<lb ed="#D" n="84" break="no"/>ctionum, quae facta est die sexto per diuinam
+              ope<lb ed="#D" n="85" break="no"/>rationem, dicitur adimpletio diuinae voluntatis &amp;
+              <lb ed="#D" n="86"/>desiderij, atque ita incipiente die septimo dicitur
+              <lb ed="#D" n="87"/>Deus requiescere, quoniam cessauit ab operatione
+              <lb ed="#D" n="88"/>completiua perfectionum totius vniuersi quantum
+              <lb ed="#D" n="89"/>ad totalitatem naturae. Haec intelligentia colligitur
+              <lb ed="#D" n="90"/>ex D. Augustin lib. 4. in Genesim ad liter. capit ij.
+              <lb ed="#D" n="91"/>Et probatur primo, quia numerus septenarius
+              vni<lb ed="#D" n="92" break="no"/>uersitatem designat, sed desiderium cuiuslibet
+              vo<lb ed="#D" n="93" break="no"/>luntatis non satiatur nisi in bono, quod continet
+              <lb ed="#D" n="94"/>omne bonum, atque adeo cum haec vniuersitas
+              <lb ed="#D" n="95"/>significetur per diem septimum, rationabiliter
+              di<lb ed="#D" n="96" break="no"/>citur, quod Deus requieuit die septimo. Ratio est
+              <lb ed="#D" n="97"/>D. Augustin. lib. II. de ciuitate capit. 31. Tertia
+              <lb ed="#D" n="98"/>vero pars conclusionis colligitur ex D. Augustin.
+              <lb ed="#D" n="99"/>libro 4. de Genes. ad liter. per multa capita, &amp;
+              e<lb ed="#D" n="100" break="no"/>pisto. 119. cap. 10. Nec vero tertium argumentum
+              <lb ed="#D" n="101"/>D. Thomae conuincit oppositum, quoniam etiam
+              <lb ed="#D" n="102"/>in operibus creationis, quae nobis possunt
+              compe<lb ed="#D" n="103" break="no"/>tere, ea quae Deus dicitur facere, explicantur ita ve
+              <lb ed="#D" n="104"/>sit sensus, quod faciat nos illa operari. Atque ita
+              <lb ed="#D" n="105"/>D. Augustinus libro 4. de Genes. ad literam capdo.
+              <lb ed="#D" n="106"/>explicat illud Genes. cap. 2. Compleuitque Deusid
+              <lb ed="#D" n="107"/>est, fecit nos complere, idest, operando
+              consumma<lb ed="#D" n="108" break="no"/>re.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1523">
+              Et confirmatur haec explicatio ex eo quod Deut.
+              <lb ed="#D" n="109"/>cap. 20. praecipiebatur Hebraeis obseruantia
+              sabba<lb ed="#D" n="110" break="no"/>thi, quia Deus requieuit in illo, vbi requies
+              indu<lb ed="#D" n="111" break="no"/>citur vt causa, &amp; non in co sensu quasi Deus in
+              se<lb ed="#D" n="112" break="no"/>ipso tunc incoeperit quiescere. Consonat etiam
+              nu<lb ed="#D" n="113" break="no"/>merus septenarius quieti, quoniam seruus apud
+              <lb ed="#D" n="114"/>Haebreos sex annis seruiebat, &amp; anno septimo liber
+              <lb ed="#D" n="115"/>egrediebatur. Terra etiam septimo anno non
+              cole<lb ed="#D" n="116" break="no"/>batur sed quiescebat: &amp; captiuitas populi septimo
+              <lb ed="#D" n="117"/>anno impleta est. Vide Hieronymum Amos.
+              <lb ed="#D" n="118"/>cap. 5.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1547">
+              <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+              <lb ed="#D" n="120"/>Deus nunquam in propria natura quieuit a
+              <lb ed="#D" n="121"/>suis operibus, si quies accipiatur vt opponitur
+              la<lb ed="#D" n="122" break="no"/>bori, &amp; est terminus illius. Probatur ex illo Ecclesi.
+              <lb ed="#D" n="123"/>24. Cum eo eram cuncta componens, &amp; delectabar
+              <lb ed="#D" n="124"/>per singulos dies ludens coram eo. Ex quo
+              colli<lb ed="#D" n="125" break="no"/>gitur, quod Deus non laborabat in operibus ser
+              <lb ed="#D" n="126"/>dierum sed delectabatur, non tamen intelligas
+              <lb ed="#D" n="127"/>quod noua delectatione afficiebatur
+              immutabi<lb ed="#D" n="128" break="no"/>lis Deus, sed prorsus eadem delectatione, quam
+              <lb ed="#D" n="129"/>habet in fruitione sui, delectatur, dum operatur
+              <lb ed="#D" n="130"/>ad extra: fic enim intelligendum est: Laetabitur
+              <lb ed="#D" n="131"/>Dominus in operibus suis. Deinde Augustinus
+              <lb ed="#D" n="132"/>libro 4. super Genes ad literam cap 14. sic ait: De
+              <lb ed="#D" n="133"/>nique ipse neque cum creauit defessus, neque cum
+              <lb ed="#D" n="134"/>cessauit, refectus est. Et cap S. inquit: Nunquid dici
+              <lb ed="#D" n="135"/>aut credi fas est Deum laborasse in operando cum
+              <lb ed="#D" n="136"/>omnia opera sua condidit, quando dicebat, Fiatd
+              <pb ed="#D" n="89"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>Hebante Nimis absurdum est hoc Dei latiorem
+              pu<lb ed="#D" n="2" break="no"/>tare. Et statim excludit aliud simile deliramentum,
+              <lb ed="#D" n="3"/>quod Deus laborauit cogitans rerum rationes;
+              di<lb ed="#D" n="4" break="no"/>cit enim quod ita sapere multum desipere est. Sed si
+              <lb ed="#D" n="5"/>quis obijciat illud; Laborare fecistis Dominum,
+              <lb ed="#D" n="6"/>Malach. c. 22. &amp; illud Isai. 1. Laboraui sustinens;
+              Re<lb ed="#D" n="7" break="no"/>spondetur, quod istae locutiones metaphoricae sunt,
+              <lb ed="#D" n="8"/>&amp; significant odium, quod Deus habet erga
+              pec<lb ed="#D" n="9" break="no"/>cata quatenus sibi displicent.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1613">
+              <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta vero quae in principio sunt
+              po<lb ed="#D" n="11" break="no"/>sita respondetur.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1622">
+              Ad primum quidem, quod
+              <lb ed="#D" n="12"/>quia illa non erant nouae creaturae, quae in operibus
+              <lb ed="#D" n="13"/>sex dierum praecessissent, ideo dicitur Deus
+              quic<lb ed="#D" n="14" break="no"/>uisse a condendis nouis operibus. Similiter etiam
+              <lb ed="#D" n="15"/>benedictio &amp; sanctificatio diei septimi virtualiter
+              <lb ed="#D" n="16"/>praecesserat (vt ait Caietanus) in creatione vniuersi
+              <lb ed="#D" n="17"/>quandoquidem vniuersa propter semetipsum
+              ope<lb ed="#D" n="18" break="no"/>ratus est, &amp; operibus suis prius benedixerat.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1640">
+              <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod particula illa,
+              <lb ed="#D" n="20"/>vt faceret, determinatio est ipsius effectus Dei: ac
+              <lb ed="#D" n="21"/>si diceretur; Requieuit ab omni opere, quod
+              crea<lb ed="#D" n="22" break="no"/>uit ad faciendum. Quae phrasis Hebraea est. Cui
+              ve<lb ed="#D" n="23" break="no"/>ritati consonat quod Philosophi dicunt:
+              Vnum<lb ed="#D" n="24" break="no"/>quodque est propter suam operationem. Deus
+              e<lb ed="#D" n="25" break="no"/>nim non creauit res, vt essent otiosae, sed vt
+              opera<lb ed="#D" n="26" break="no"/>rentur. Fortasse etiam posset dici, quod illud;
+              Crea<lb ed="#D" n="27" break="no"/>uit vt faceret, significat quam libere Deus res
+              pro<lb ed="#D" n="28" break="no"/>duxerit, non quia illis indigebat vel aliquid
+              vtilita<lb ed="#D" n="29" break="no"/>tis accederet ipsi Deo, sed quia ita placuit illi
+              crea<lb ed="#D" n="30" break="no"/>re solum vt faceret, &amp; communicaret creaturis
+              ali<lb ed="#D" n="31" break="no"/>quam bonitatem. Deinde fortassis etiam potest
+              il<lb ed="#D" n="32" break="no"/>Iud ita intelligi, quod cum sit duplex opus Dei,
+              vi<lb ed="#D" n="33" break="no"/>delicet, creationis, &amp; restaurationis mundi,
+              dica<lb ed="#D" n="34" break="no"/>tur Deus tunc quicuisse ab opere creationis, non
+              <lb ed="#D" n="35"/>tamen ab opere restaurandi mundum, sed ab opere
+              <lb ed="#D" n="36"/>faciendi conditionem creaturae, &amp; propterea
+              addi<lb ed="#D" n="37" break="no"/>tum est; Quod creauit, vt faceret.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1685">
+              <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium iam dictum est, quomodo
+              verifice<lb ed="#D" n="39" break="no"/>tur, quod ante septimum diem consummauerit
+              <lb ed="#D" n="40"/>Deus omnia opera sua, &amp; tamen in die septimo,
+              <lb ed="#D" n="41"/>quem ipse produxit, requicuerit.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b1zon0-Dd1e1699">
+          <head xml:id="dbzsth-b1zon0-Hd1e1701">Articulus 3</head>
+          <head xml:id="dbzsth-b1zon0-Hd1e1703" type="question-title">Utrum benedictio et sanctificatio debeatur diei septimae</head>
+          <p xml:id="dbzsth-b1zon0-d1e1706">
+            <lb ed="#D" n="42"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="43"/>Vtrum benedictio &amp; sanctificatio
+            debea<lb ed="#D" n="44" break="no"/>tur diei septimae?
+          </p>
+          <div xml:id="dbzsth-b1zon0-Dd1e1715">
+            <head xml:id="dbzsth-b1zon0-Hd1e1717">Summa textus</head>
+            <p xml:id="dbzsth-b1zon0-d1e1719">
+              <lb ed="#D" n="45"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b1zon0-d1e1724">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio ell affirmatiua. Probatur. Benedictio
+              perti<lb ed="#D" n="47" break="no"/>net ad multiplicationem, sed multiplicatio fit per
+              <lb ed="#D" n="48"/>administrationem rerum, quam Deus seorsum coepit
+              <lb ed="#D" n="49"/>facere die septimo, ergo benedictio diei septimo debetur.
+              <lb ed="#D" n="50"/>Quod sanctificasio eidem competat, probatur. Sanctificatio
+              <lb ed="#D" n="51"/>maxime compecis alicui quatenus in Deo requiescit, sed die
+              <lb ed="#D" n="52"/>septimo fecit Deus, vt in illo homines vacarenc Deo &amp;
+              <lb ed="#D" n="53"/>quiescerent ad valtum Dei, ergo sanct-Sauttio maxime
+              com<lb ed="#D" n="54" break="no"/>petit diei septimo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b1zon0-Dd1e1748">
+            <head xml:id="dbzsth-b1zon0-Hd1e1750">Commentarium</head>
+            <p xml:id="dbzsth-b1zon0-d1e1752">
+              <lb ed="#D" n="55"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b1zon0-Dd1e1757">
+              <head xml:id="dbzsth-b1zon0-Hd1e1759">Dubium 1</head>
+              <head xml:id="dbzsth-b1zon0-Hd1e1761" type="question-title">Utrum conclusio D. Thomae sit vera</head>
+              <p xml:id="dbzsth-b1zon0-d1e1764">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur primo. Vtrum conclusio D. Thom.
+                <lb ed="#D" n="57"/>fit vera? Arguitur primo contra illam.
+                Bene<lb ed="#D" n="58" break="no"/>dictio, quae pertinet ad multiplicationem, data est
+                <lb ed="#D" n="59"/>singulis creaturis in diebus, in quibus creatae sunt,
+                <lb ed="#D" n="60"/>vt patet in operibus quinti &amp; sexti diei, in quibus
+                <lb ed="#D" n="61"/>etiam inditae sunt animalibus virtutes generatiuae,
+                <lb ed="#D" n="62"/>&amp; die tertia collatum est semen plantis, quod ctiam
+                <lb ed="#D" n="63"/>est instrumentum virtutis generatiuae, vnde dictum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="64"/>est illis: Crescite &amp; mulriplicamintergo benedidtio
+                <lb ed="#D" n="65"/>creaturarum non debet reseruari ad septimum
+                <lb ed="#D" n="66"/>diem. Confirmatur, quoniam ista benedictio vel
+                <lb ed="#D" n="67"/>significat collationem virtualis propagationis vel
+                <lb ed="#D" n="68"/>actualis; non primum, quia dictum est, quod illa
+                <lb ed="#D" n="69"/>collatio fuit in diebus ornatus; neque secundum,
+                <lb ed="#D" n="70"/>quia homo tunc non generauit, nondum enim erat
+                <lb ed="#D" n="71"/>ciectus de paradiso.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e1804">
+                <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Benedictio (vt ait Ambrosius in libro
+                <lb ed="#D" n="73"/>de benedictionibus Patriarcharum cap. 2.)
+                signifi<lb ed="#D" n="74" break="no"/>cat collationem diuinorum donorum, sed paria vel
+                <lb ed="#D" n="75"/>maiora dona collata sunt creaturis in diebus sex,
+                <lb ed="#D" n="76"/>quam in die septimo; ergo benedictio non magis
+                <lb ed="#D" n="77"/>pertinet ad septimum diem quam ad reliquos.
+                Ter<lb ed="#D" n="78" break="no"/>tio. Quod a Deo institutum est in prima rerum
+                con<lb ed="#D" n="79" break="no"/>ditione, perpetuo durat in rebus, vt inductiue
+                pro<lb ed="#D" n="80" break="no"/>bari potest, &amp; etiam quia Deus, instituit quod erat
+                <lb ed="#D" n="81"/>rebus naturale; at vero sanctificatio diei septimi
+                <lb ed="#D" n="82"/>modo non perseuerat. (Non enim fideles seruamus
+                <lb ed="#D" n="83"/>sabbathum, sed diem dominicum) ergo benedictio
+                <lb ed="#D" n="84"/>non speciali ratione pertinet ad diem septimum.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e1836">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="initial"/> Ro intelligentia huius difficultatis
+                aduerten<lb ed="#D" n="86" break="no"/>dum est diem sabbathi apud Hebraeos
+                celeber<lb ed="#D" n="87" break="no"/>rimum semper fuisse atque sanctificatum, ita vt in
+                <lb ed="#D" n="88"/>suo Thalmud dicerent, quod siquis in die sabbathi
+                <lb ed="#D" n="89"/>ter comedisset, proculdubio vitam aeternam
+                conse<lb ed="#D" n="90" break="no"/>queretur; &amp; (vt inquit Lyra, Exodi, 20.) Iudaei, qui
+                <lb ed="#D" n="91"/>vestem pretiosam vel aliquid aliud simile
+                adquire<lb ed="#D" n="92" break="no"/>bant, non vtebantur illa, donec primum in die
+                sab<lb ed="#D" n="93" break="no"/>bathi ornarentur huiusmodi pretiosis. Ratio autem
+                <lb ed="#D" n="94"/>quare Deus diem sabbathi sanctificauerit, non
+                ca<lb ed="#D" n="95" break="no"/>dem ab omnibus assignabatur. Quidam enim
+                Rabbi<lb ed="#D" n="96" break="no"/>norum aiunt diem sabbathi a Deo sanctificatum, &amp;
+                <lb ed="#D" n="97"/>sub praecepto contineri, ne quis in illa operaretur;
+                <lb ed="#D" n="98"/>quia dies illa subiecta est influentiae Saturni; quae
+                <lb ed="#D" n="99"/>nociua est, neque expedit saluti hominum eo dic
+                <lb ed="#D" n="100"/>laborem exercere. Itaque Deus prospiciens
+                homi<lb ed="#D" n="101" break="no"/>num saluti tale praeceptum imposuit,
+                quemadmo<lb ed="#D" n="102" break="no"/>dum eadem ratione multa ciborum genera
+                prohi<lb ed="#D" n="103" break="no"/>buit, vt docet D. Thom. 1. 2 quaest. 102. artic. 6.
+                <lb ed="#D" n="104"/>ad primum.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e1884">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> At vero huiusmodi Rabbini vehementer errant
+                <lb ed="#D" n="106"/>non intelligentes scripturas neque virtutem
+                ea<lb ed="#D" n="107" break="no"/>rum. Etenim ratio huius obseruantiae assignatur in
+                <lb ed="#D" n="108"/>Genes. 1. cap. vbi propterea dicitur Deus
+                sancti<lb ed="#D" n="109" break="no"/>ficasse sabbathum diem septimum, quia in eo
+                cessa<lb ed="#D" n="110" break="no"/>uit ab vniuerso opere, quod patrarat. Eademque
+                <lb ed="#D" n="111"/>ratio assignatur Exod. cap. 20. Praeterea Deus
+                <lb ed="#D" n="112"/>maxime curauit excludere idololatriam ab illo
+                po<lb ed="#D" n="113" break="no"/>pulo, &amp; ne adorarent militiam caeli, &amp; hac ratione
+                <lb ed="#D" n="114"/>inter alia dicitur Hieremiae ca. 10. A signis cae li
+                no<lb ed="#D" n="115" break="no"/>lite metuere. Et Deutero. capit. a. admonentur
+                <lb ed="#D" n="116"/>Iudaei, ne eleuatis oculis in caelum solem videant &amp;
+                <lb ed="#D" n="117"/>Lunam &amp; stellas, &amp; colant ea. Si autem illa
+                Rabbi<lb ed="#D" n="118" break="no"/>norum ratio aliquid veritatis haberet potius
+                occa<lb ed="#D" n="119" break="no"/>sionem Iudaei acciperent, vt Saturnum colerent, ne
+                <lb ed="#D" n="120"/>cum posset, noceret cis, sicut Romani coluerunt
+                <lb ed="#D" n="121"/>tanquam Deam quartanam, timorem atque
+                pallo<lb ed="#D" n="122" break="no"/>rem, quod ortum habuit Tullio Hostilio tertio
+                re<lb ed="#D" n="123" break="no"/>ge Romanor. imperante. Alij alias rationes
+                huius<lb ed="#D" n="124" break="no"/>modi obseruantie proferunt, veruntamen scriptura
+                <lb ed="#D" n="125"/>legitimam causam docuit, videlicet, quia Deus
+                ces<lb ed="#D" n="126" break="no"/>sauit in illadie ab omnibus operibus suis.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e1935">
+                <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Aduertendum est secundo, quod numerus
+                se<lb ed="#D" n="128" break="no"/>ptenarius multum sacer est consecratusque Deo.
+                <lb ed="#D" n="129"/>Obseruant hoc Hieronymus Amos c. 4. &amp; Zach. 4.
+                <lb ed="#D" n="130"/>&amp; Matt. 15. Item Basilius homi. 11. Exameron, &amp;
+                <lb ed="#D" n="131"/>Gregorius lib. 1. Morali. c. 7. &amp; Ambrosius lib. o.
+                <lb ed="#D" n="132"/>epistolarum epist. 39. Hinc est, quod septimus ab
+                <lb ed="#D" n="133"/>Adam Enoc cum Deo ambulauit, &amp; translarus est
+                <pb ed="#D" n="90"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>ne videret mortem. Hoc idem obseruant Ambro-]
+                <lb ed="#D" n="2"/>sius, &amp; Hieronymus in Moyse, qui fuit septimus
+                <lb ed="#D" n="3"/>ab Abrabam, quique fuit a Deo specialiter
+                segrega<lb ed="#D" n="4" break="no"/>tus, vt esset populo suo dux &amp; legis lator. Septimus
+                <lb ed="#D" n="5"/>etiam mensis fere totus festinus erat, &amp; Deo per
+                <lb ed="#D" n="6"/>solennitates varias consecratus. Septem etiam
+                Eb<lb ed="#D" n="7" break="no"/>domades complent numerum sanctum
+                pentheco<lb ed="#D" n="8" break="no"/>stes Propter huius numeri sanctitatem (inquit
+                <lb ed="#D" n="9"/>Basilius) quod cum Petrus interrogat et Christum,
+                <lb ed="#D" n="10"/>quoties dimitteret fratri peccanti adiecit Vsque
+                se<lb ed="#D" n="11" break="no"/>pties? cum tamen potuisset dicere vsque octies vel
+                <lb ed="#D" n="12"/>decies. Rursus cum Christus posset respondere;
+                vs<lb ed="#D" n="13" break="no"/>que millies; respondit per numerum
+                septenarium<lb ed="#D" n="14" break="no"/>multiplicatum dicens, Non tibi dico septies, sed
+                <lb ed="#D" n="15"/>septuagies septies. Propter eandem rationem cum
+                <lb ed="#D" n="16"/>plures generationes sint ab Adam vsque ad
+                Chri<lb ed="#D" n="17" break="no"/>stum, aliquae tamen omittuntur a Luca, vt
+                gencalo<lb ed="#D" n="18" break="no"/>giam Christi eodem numero generationum,
+                scili<lb ed="#D" n="19" break="no"/>cet 77. texeret, vt notat idem Basilius. Et similiter vt
+                <lb ed="#D" n="20"/>numero septenario multiplicato generationem
+                <lb ed="#D" n="21"/>Christi texeret Matthaeus, generationem
+                aliquo<lb ed="#D" n="22" break="no"/>rum regum praetermisit. Tanta est sanctitas huius
+                <lb ed="#D" n="23"/>numeri. His suppositis sit
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2008">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="centred"/> CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2014">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Optimo iure benedictio &amp; sanctificatio
+                appli<lb ed="#D" n="26" break="no"/>catur diei septimo. Probatur, cum Deus posset
+                <lb ed="#D" n="27"/>quemlibet diem sanctificare, eius sanctificatio bene
+                <lb ed="#D" n="28"/>accommodatur numero, qui de se sacer est.
+                Secun<lb ed="#D" n="29" break="no"/>do, sanctificatio &amp; benedictio debetur bonitati,
+                <lb ed="#D" n="30"/>sed bonitas desumitur ex ordine ad finem; ergo
+                <lb ed="#D" n="31"/>cum septimo die res permittantur agere suas
+                o<lb ed="#D" n="32" break="no"/>perationes, per quas tendunt in finem, ille dies prae
+                <lb ed="#D" n="33"/>alijs debuit benedici &amp; sanctificari. Tertio vita
+                con<lb ed="#D" n="34" break="no"/>templatiua praefertur actiuae iuxta illud Lucae 10.
+                <lb ed="#D" n="35"/>Optimam partem elegit sibi Maria; sed senarius
+                <lb ed="#D" n="36"/>dierum attribuitur actioni, qua Deus produxit res,
+                <lb ed="#D" n="37"/>septenarius autem quieti diuinae contemplationis,
+                <lb ed="#D" n="38"/>qua seipso Deus perficitur, ergo sanctificatio &amp;
+                be<lb ed="#D" n="39" break="no"/>nedictio specialiter debetur diei septimo. Rationes
+                <lb ed="#D" n="40"/>sunt D. Thom. in secundo dist 15. quaest. 3. art. 3.
+                <lb ed="#D" n="41"/>Quarto probatur. Nam hoc quod dicitur;
+                benedi<lb ed="#D" n="42" break="no"/>xit &amp; sanctificauit, potest explicari iuxta regulam
+                <lb ed="#D" n="43"/>positam in articulo praecedenti, idest, in eo sibi
+                be<lb ed="#D" n="44" break="no"/>nedictiones &amp; laudes fieri voluit, sibique
+                consecra<lb ed="#D" n="45" break="no"/>uit, sed caeteros dies rerum exercitio deputauit,
+                er<lb ed="#D" n="46" break="no"/>go consonum est vt vltimum, vel septimum suo
+                cul<lb ed="#D" n="47" break="no"/>tui mancipet, &amp; in eo laudes deposcat, patet
+                con<lb ed="#D" n="48" break="no"/>sequentia, quia consonum est vt post accepta
+                bene<lb ed="#D" n="49" break="no"/>ficia statim in laudem Dei prorumpamus, &amp; vnum
+                <lb ed="#D" n="50"/>diem eius seruitio mancipemus, qui illum &amp;
+                caete<lb ed="#D" n="51" break="no"/>ros nostro commodo, conditioni scilicet rerum, &amp;
+                <lb ed="#D" n="52"/>gubernationi deputauit. Alia mysteria propter quae
+                <lb ed="#D" n="53"/>iubetur obseruari sabbathum, refert Philo. lib. de
+                <lb ed="#D" n="54"/>Abraham.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2083">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta. Ad primum respondetur, quod
+                <lb ed="#D" n="56"/>benedictio, quae in caeteris diebus facta est,
+                <lb ed="#D" n="57"/>fertur in ipsas res, quae tunc producuntur;
+                benedi<lb ed="#D" n="58" break="no"/>ctio vero septimi diei in ipsum diem, quatenus
+                ip<lb ed="#D" n="59" break="no"/>sum sanctificauit, &amp; suo cultui deputauit. Et sic
+                in<lb ed="#D" n="60" break="no"/>telligunt aliqui illud; Benedixit &amp; sanctificauit;
+                <lb ed="#D" n="61"/>quod illa vox, &amp;, significat idem quod, idest, quasi
+                <lb ed="#D" n="62"/>dicat; Benedixit, idest, sanctificauit. Sic n. solet ista
+                <lb ed="#D" n="63"/>dictio; &amp;; accipi aliquando, vt ad Colossen. Per
+                <lb ed="#D" n="64"/>philosophiam &amp; inanem fallaciam. Et Matth. 13.
+                <lb ed="#D" n="65"/>Colliget scandala, &amp; eos qui faciunt iniquitatem.
+                <lb ed="#D" n="66"/>Quibus in locis coniunctio, &amp;; significat, idest.
+                Se<lb ed="#D" n="67" break="no"/>cundo respondetur, vt colligitur ex D. Tho. in
+                se<lb ed="#D" n="68" break="no"/>cundum vbi supra, quod in primis diebus
+                benedi<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>cumur secundum perfectionem, quam habent v
+                <lb ed="#D" n="70"/>sunt quaedam particulares essentiae &amp; naturae, die
+                <lb ed="#D" n="71"/>autem septimo benedicuntur vt ad finem vniuersi
+                <lb ed="#D" n="72"/>&amp; perfectionem ipsius ordinatae sunt &amp; ad
+                partici<lb ed="#D" n="73" break="no"/>pandum esse diuinum secundum omnes modos,
+                <lb ed="#D" n="74"/>quibus a creaturis potest participari. Et quia haec
+                <lb ed="#D" n="75"/>perfectio est maior, quam quodlibet donum
+                parti<lb ed="#D" n="76" break="no"/>culare collatum singulis speciebus, ideo potius
+                be<lb ed="#D" n="77" break="no"/>nedicitur septimus dies, quam caeteri. Et per haec
+                <lb ed="#D" n="78"/>patet ad secundum.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2140">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="initial"/> Ad tertium vero argumentum vt
+                respondea<lb ed="#D" n="80" break="no"/>mus, oportet examinare difficultatem illam,
+                v<lb ed="#D" n="81" break="no"/>trum obseruatio diei sabbathi fuerit in praecepto
+                <lb ed="#D" n="82"/>ab initio seculi: an vero hoc praeceptum coeperit
+                <lb ed="#D" n="83"/>tempore Moysi? Arguitur primo, &amp; probatur quod
+                <lb ed="#D" n="84"/>ab initio fuerit in praecepto talis obseruantia.
+                San<lb ed="#D" n="85" break="no"/>Cificatio sabbathi significat deputationem illius
+                <lb ed="#D" n="86"/>diei ad cultum diuinum; sed Deus ab initio
+                sanctifi<lb ed="#D" n="87" break="no"/>cauit sabbathum, ergo eo ipso praecepit
+                obseruan<lb ed="#D" n="88" break="no"/>dum, &amp; in illo a seruilibus operibus esse
+                vacan<lb ed="#D" n="89" break="no"/>dum.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2168">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Iudaei ante legem scriptam seruabant
+                <lb ed="#D" n="91"/>sabbathum, vt patet Exodi. C. 16. ergo obseruantia
+                <lb ed="#D" n="92"/>illius diei ante legem scriptam erat in praecepto.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2178">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Nam &amp; gentiles qui Mosaica lege
+                astri<lb ed="#D" n="94" break="no"/>cti non erant, septimum diem tanquam sacrum
+                co<lb ed="#D" n="95" break="no"/>lebant, ergo certissimum signum est talem
+                obser<lb ed="#D" n="96" break="no"/>uantiam esse antiquam traditionem. Antecedens
+                <lb ed="#D" n="97"/>probatur quia ita canit Hesiod. lib. 2. dierum.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2192">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="initial"/> Quarta dies supremaque lux, &amp; septima saca.
+                <lb ed="#D" n="99"/>Et Praeterea Exodi. 20. inter praecepta decalogi,
+                <lb ed="#D" n="100"/>quae naturalia sunt numeratur sanctificatio sab.
+                <lb ed="#D" n="101"/>bathi.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2204">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="initial"/> Pro explicatione huius difficultatis
+                aduerten<lb ed="#D" n="103" break="no"/>dum est varias esse sententias de tempore
+                insti<lb ed="#D" n="104" break="no"/>tutionis diei sabbathi obseruandi. Caietanus enim
+                <lb ed="#D" n="105"/>Exodi capite. 16. ait esse incertum, quando
+                institu<lb ed="#D" n="106" break="no"/>ta fuerit talis obseruantia. Philo. lib. 3. de vita
+                Moy<lb ed="#D" n="107" break="no"/>si ait, quod dies sabbati habet ex natura sua hoc
+                pri<lb ed="#D" n="108" break="no"/>uilegium ante mundum visibilem conditum, vt
+                ob<lb ed="#D" n="109" break="no"/>seruetur; &amp; ideo a principio mundi putat
+                obser<lb ed="#D" n="110" break="no"/>quari coepisse. Cui subscribunt quantum ad hoc
+                <lb ed="#D" n="111"/>secundum Catherinus in Gen. &amp; Lyranus Numer.
+                <lb ed="#D" n="112"/>cap. 15. Arbitrantur enim statim a principio Mundi
+                <lb ed="#D" n="113"/>ita sanctificatum fuisse diem sabbathi vt homines
+                <lb ed="#D" n="114"/>sacris operibus dedicatum susciperent. Contrariam
+                <lb ed="#D" n="115"/>sententiam sequitur Abulensis hic &amp; Burgen. in
+                ad<lb ed="#D" n="116" break="no"/>dition. ad cap. 15. Numerorum, atque pro hac
+                sen<lb ed="#D" n="117" break="no"/>tentia est prima ratio. Quoniam praeceptum
+                oblet<lb ed="#D" n="118" break="no"/>uandi diem festum, quatenus continet
+                determina<lb ed="#D" n="119" break="no"/>tionem septimi diei, connumeratur inter
+                caeremo<lb ed="#D" n="120" break="no"/>nialia, vt inquit D. Thom. 1. 2. quaest. 100. artic. 7.
+                <lb ed="#D" n="121"/>ad secundum &amp; quintum, &amp; in 2. 2. quaest. 122, art.
+                <lb ed="#D" n="122"/>4 Quapropter post passionem Domini non obligat
+                <lb ed="#D" n="123"/>christianos; ergo olim non fuit institutum
+                sabba<lb ed="#D" n="124" break="no"/>thum ita vt sub praecepto, illius obseruantia
+                homi<lb ed="#D" n="125" break="no"/>nes adstringeret. Probatur consequentia, quia in
+                <lb ed="#D" n="126"/>statu legis naturae nullum praeceptum erat positum
+                <lb ed="#D" n="127"/>a Deo nisi tantum praecepta decalogi, quae homines
+                <lb ed="#D" n="128"/>semper obligant. Secunda ratio, quoniam alias olim
+                <lb ed="#D" n="129"/>omnes gentes tenerentur naturali praecepto vel
+                di<lb ed="#D" n="130" break="no"/>uino positiuo obseruare diem sabbathi, sed nonlest
+                <lb ed="#D" n="131"/>hominum memoria proditum, quod aliqua gens
+                <lb ed="#D" n="132"/>aut natio diem sabbathi obseruaret; ergo illud
+                prae<lb ed="#D" n="133" break="no"/>ceptum non erat antiquius Moyse.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2277">
+                Et confirmatur,
+                <lb ed="#D" n="134"/>quoniam non legimus Abraham aut alios
+                Patriar<lb ed="#D" n="135" break="no"/>chas sabbathum obseruasse; imo vero tanquam
+                no<lb ed="#D" n="136" break="no"/>uum institutum videtur commemorari. Exod. C.
+                <lb ed="#D" n="137"/>16. &amp;c 20. Alioquin non oportuisset illud
+                praece<lb ed="#D" n="138" break="no"/>ptum toties &amp; cum tot circunstantijs replicare.
+                <pb ed="#D" n="91"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Tertia ratio est, quoniam alias ctiam nunc
+                Christia<lb ed="#D" n="2" break="no"/>ni teneremur diem illum sabbathi obseruare,
+                siqui<lb ed="#D" n="3" break="no"/>dem post mortem Christi sola iudicialia &amp;
+                caeremo<lb ed="#D" n="4" break="no"/>nialia cessauerunt.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2303">
+                Et confirmatur, quoniam
+                Apo<lb ed="#D" n="5" break="no"/>stolus ad Colossenses cap. 2, inquit; Nemo vos
+                iudi<lb ed="#D" n="6" break="no"/>cet in cibo &amp; potu aut in parte diei festi, aut
+                Neo<lb ed="#D" n="7" break="no"/>meniae, aut sabbathorum, quae sunt vmbra
+                futuro<lb ed="#D" n="8" break="no"/>rum. Ecce vbi Apostolus obseruantiam sabbathi
+                <lb ed="#D" n="9"/>numerat inter figuratiua &amp; vmbratica, quae
+                adue<lb ed="#D" n="10" break="no"/>niente veritate abolita sunt. Propter has rationes
+                <lb ed="#D" n="11"/>praedicta sententia a nobis eligitur. De qua latius
+                <lb ed="#D" n="12"/>disputatur in 2. 2. quaestio 122.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2324">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum argumentum in oppositum
+                res<lb ed="#D" n="14" break="no"/>pondit Abulensis, quod obseruantia &amp;
+                san<lb ed="#D" n="15" break="no"/>ctificatio sabbathi non pertinet ad illud tempus
+                <lb ed="#D" n="16"/>creationis, ita vt septima dies tunc diuino cultui
+                <lb ed="#D" n="17"/>fuerit dedicata: sed spectat ad tempus, quo Moyses
+                <lb ed="#D" n="18"/>illud scripsit, ac propterea ea quae de sabbathi
+                ob<lb ed="#D" n="19" break="no"/>seruatione legimus scripta, antequam lex data esset,
+                <lb ed="#D" n="20"/>dicta sunt per anticipationem, vt saepe contingit in
+                <lb ed="#D" n="21"/>sacris literis multa narrari. Exemplum huius sit
+                <lb ed="#D" n="22"/>quod legimus Genes. capit. 7. vbi tempore Noe fit
+                <lb ed="#D" n="23"/>mentio animalium mundorum &amp; immundorum;
+                <lb ed="#D" n="24"/>non quia tunc temporis quaedam animalia
+                reputa<lb ed="#D" n="25" break="no"/>rentur immunda, quaedam munda, cum nondum
+                <lb ed="#D" n="26"/>esset lex quae talem discretionem faceret, sed
+                dicun<lb ed="#D" n="27" break="no"/>tur talia per anticipationem Scripturae, quia talia
+                <lb ed="#D" n="28"/>erant quo tempore Moyses Pentateuchum
+                scri<lb ed="#D" n="29" break="no"/>bebat.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2364">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum potest responderi, quod quamuis
+                <lb ed="#D" n="31"/>tunc temporis Deus nondum praecepisset
+                obseruan<lb ed="#D" n="32" break="no"/>tiam sabbathi, tamen patres illi antiqui scientes esse
+                <lb ed="#D" n="33"/>de lege naturae colere Deum &amp; vacare illi in aliquo
+                <lb ed="#D" n="34"/>tempore; fortassis elegerunt septimum diem in
+                me<lb ed="#D" n="35" break="no"/>moriam beneficij creationis, quae caercmonia
+                perse<lb ed="#D" n="36" break="no"/>uerauit tanto tempore, vt posset contingere quod
+                <lb ed="#D" n="37"/>Iudaei ante legem latam diem sabbathi aliqualiter
+                <lb ed="#D" n="38"/>obseruarent. Huic consonat quod abulensis ait
+                Le<lb ed="#D" n="39" break="no"/>uit. capit. 23. quaestione 30. numer. 9. obseruantiam
+                <lb ed="#D" n="40"/>sabbathi iniunctam fuisse praecepto li oysi ante
+                le<lb ed="#D" n="41" break="no"/>gem datam, cum populus versaretur in deserto
+                He<lb ed="#D" n="42" break="no"/>lim, tribus videlicet mansionibus ante desertum
+                Sy<lb ed="#D" n="43" break="no"/>nai, vbi lex danda crat. Lyra etiam &amp; Caietanus &amp;
+                <lb ed="#D" n="44"/>Burgen. &amp; alij aiunt, Exod. cap. 15. super illa verba,
+                <lb ed="#D" n="45"/>Constituit eis praecepta; quod tunc fuerit datum
+                <lb ed="#D" n="46"/>praeceptum de obseruantia sabbathi: vnde statim
+                <lb ed="#D" n="47"/>cap. 16. fit illius expressior mentio. Huius
+                doctri<lb ed="#D" n="48" break="no"/>nae exemplum esse potest, quod Caietanus &amp; alij
+                <lb ed="#D" n="49"/>explicantes illud quod adduximus ex Genesi. cap.
+                <lb ed="#D" n="50"/>7. de animalibus mundis, &amp; immundis aiunt, quod
+                <lb ed="#D" n="51"/>ex antiqua Patrum traditione aliqua animalia de
+                <lb ed="#D" n="52"/>terminata ante legem Moysi erant offerenda &amp;
+                <lb ed="#D" n="53"/>sacrificanda Deo, &amp; alia nullatenus erant Deo
+                sacri<lb ed="#D" n="54" break="no"/>ficanda. Quam traditionem postea Deus approbauit
+                <lb ed="#D" n="55"/>in lege Moysi. Est etiam simile, quod lex illa, vt
+                fra<lb ed="#D" n="56" break="no"/>ter defuncti suscitaret semen fratris mortui fuit in
+                <lb ed="#D" n="57"/>vsu ante legem, vt manifestum est Genes. C. 58. &amp;
+                <lb ed="#D" n="58"/>tamen postea ab ipso Deo approbata fuit, Similiter
+                <lb ed="#D" n="59"/>ergo dicunt de obseruantia sabbathi, quae religio
+                <lb ed="#D" n="60"/>quia forte permanauit ad gentes idcirco vocabatur
+                <lb ed="#D" n="61"/>septima dies sacra.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2437">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur, quod
+                <lb ed="#D" n="63"/>praeceptum de sanctificatione sabbathi, quantum
+                <lb ed="#D" n="64"/>ad yacandum Deo aliquo tempore, continetur
+                in<lb ed="#D" n="65" break="no"/>ter praecepta moralia &amp; naturalia decalogi: sed
+                <lb ed="#D" n="66"/>quantumad temporis determinationem, erat
+                cae<lb ed="#D" n="67" break="no"/>remoniale legis Moysi. Vel forte ex humana
+                insti<lb ed="#D" n="68" break="no"/>tutione &amp; reipublicae fidelis beneplacito erat
+                prae<lb ed="#D" n="69" break="no"/>ceptum institutum, vel consuetudine obseruatum.
+                <lb ed="#D" n="70"/>Verum est tamen quod Damas. lib 4. de fide orthod.
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>cap. 24. ait, quando non erat nec Scriptura
+                diuini<lb ed="#D" n="72" break="no"/>tus inspirata, nec sabbathum Deo sacrabatur at
+                <lb ed="#D" n="73"/>quando Scriptura diuinitus inspirata per Moysem
+                <lb ed="#D" n="74"/>data est, sacratum est Deo sabbatum, vt circa
+                Scriptu<lb ed="#D" n="75" break="no"/>rae meditationem in ipso exercitarentar. De qua re
+                <lb ed="#D" n="76"/>vide latius disserentem Tertullianum in princ. libri
+                <lb ed="#D" n="77"/>contra Iudaeos.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b1zon0-Dd1e2478">
+              <head xml:id="dbzsth-b1zon0-Hd1e2480">Dubium 2</head>
+              <head xml:id="dbzsth-b1zon0-Hd1e2482" type="question-title">An dies septima habuerit vesperum</head>
+              <p xml:id="dbzsth-b1zon0-d1e2485">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo principaliter. An dies
+                se<lb ed="#D" n="79" break="no"/>ptima habuerit vesperum? Arguitur primo
+                <lb ed="#D" n="80"/>pro parte affirmatiua. Dies sexta habuit occasum
+                <lb ed="#D" n="81"/>solis &amp; crepusculum vespertinum, alias continuata
+                <lb ed="#D" n="82"/>fuisset cum dic septima, ergo etiam sabbathum
+                ha<lb ed="#D" n="83" break="no"/>buit vesperum. Probatur consequentia, quia dies
+                <lb ed="#D" n="84"/>apud Hebraeos incipiebant a vespere praecedentis
+                <lb ed="#D" n="85"/>diei, ita vt sequenti die non habuerit aliud
+                vespe<lb ed="#D" n="86" break="no"/>rum. Sic docet Augustinus lib. 4. super Genes. ad
+                <lb ed="#D" n="87"/>literam capit. 22 &amp; D. Hierony. Ionae capit. 2.
+                Con<lb ed="#D" n="88" break="no"/>trarium tamen sentit Damascen. libro z fidei ortho.
+                <lb ed="#D" n="89"/>cap. 2. Veruntamen sententia Augustini &amp;
+                Hiero<lb ed="#D" n="90" break="no"/>nymi confirmatur Leuit. capitu. 23. A vespera in
+                <lb ed="#D" n="91"/>vesperam computabitis sabbatha vestra.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2519">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Quoniam alias sequeretur
+                <lb ed="#D" n="93"/>quod dies septima diceretur dies aequiuoce
+                respe<lb ed="#D" n="94" break="no"/>ctu aliarum dierum. Probatur sequela, quia reliqui
+                <lb ed="#D" n="95"/>dies constant tanquam ex partibus mensurantibus
+                <lb ed="#D" n="96"/>&amp; integrantibus vespere &amp; mane; ergo si sabbathum
+                <lb ed="#D" n="97"/>non habet vesperum non vniuoce dicetur dies, si
+                <lb ed="#D" n="98"/>quidem non est eadem ratio mensurae quae nomine
+                <lb ed="#D" n="99"/>diei intelligitur, in sabbatho &amp; alijs diebus.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2540">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Post diem septimum sequitur
+                <lb ed="#D" n="101"/>dies octauus, nam &amp; in multis titulis psalmorum
+                <lb ed="#D" n="102"/>dicitur, (Psalmus pro octaua,) ergo etiam si
+                vespe<lb ed="#D" n="103" break="no"/>rum sabbathi intelligatur esse vesperum sequens
+                <lb ed="#D" n="104"/>lucem ipsius sabbathi, dicendum est, quod dies
+                se<lb ed="#D" n="105" break="no"/>ptima habuit proprium vesperum. Confirmatur,
+                <lb ed="#D" n="106"/>quoniam alias dies septima si non terminaretur
+                <lb ed="#D" n="107"/>vespere esset perpetua.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2562">
+                <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Si qua ratione diceretur
+                sab<lb ed="#D" n="109" break="no"/>bathum non habere vesperum, ea esset, quia tale
+                <lb ed="#D" n="110"/>vesperum non refertur in Scriptura, vel quia res
+                si<lb ed="#D" n="111" break="no"/>gnificata per sabbathum, videlicet ipsa requies Dei
+                <lb ed="#D" n="112"/>non habet finem, sed neutrum istorum sufficit, vt
+                <lb ed="#D" n="113"/>negetur vesperum diei septimo conuenire, ergo
+                ha<lb ed="#D" n="114" break="no"/>bet vesperum. Probatur minor quantum ad
+                prio<lb ed="#D" n="115" break="no"/>rem partem, quoniam pari ratione negaretur, quod
+                <lb ed="#D" n="116"/>sabbathum haberet proprium mane, siquidem de
+                <lb ed="#D" n="117"/>illo nulla fit mentio in Scriptura. Iam vero secunda
+                <lb ed="#D" n="118"/>pars probatur, quoniam per lucem prima die
+                fa<lb ed="#D" n="119" break="no"/>ctam significatur naturae Angelicae illuminatio per
+                <lb ed="#D" n="120"/>visionem beatificam, quae non habet terminum, &amp;
+                <lb ed="#D" n="121"/>nihilominus dies illa prima habet suum vesperum,
+                <lb ed="#D" n="122"/>ergo quod requies Dei non habeat finem non
+                in<lb ed="#D" n="123" break="no"/>fert sabbathum, per quod ipsa requies significatur
+                <lb ed="#D" n="124"/>¡carere vespere.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2602">
+                <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="centred"/> Decisio quaestionis.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2608">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="initial"/> In decisione huius dubij sciendum est, quod
+                <lb ed="#D" n="127"/>Rupert lib. 2. in Genes. C. 13, putat hunc
+                septi<lb ed="#D" n="128" break="no"/>mum diem neque habere mane neque vesperum.
+                <lb ed="#D" n="129"/>Augustinus vero epistola. 119. c. 9. &amp; a. de Genes.
+                <lb ed="#D" n="130"/>ad literam cap. 18. &amp; gloss. ordin. Genes 2 &amp; alij
+                <lb ed="#D" n="131"/>dicunt, quod dies septimus habet mane sed non
+                <lb ed="#D" n="132"/>vesperum. Sed pro expositione nota ex codem,
+                <lb ed="#D" n="133"/>quod in Scriptura id dicitur non esse quod non
+                re<lb ed="#D" n="134" break="no"/>fertur. Exemplum huius habetur in Melchisedech,
+                <lb ed="#D" n="135"/>de quo dicit l'aulus, quod est sine patre &amp; sine
+                ma<lb ed="#D" n="136" break="no"/>tre, neque initium dierum habens neque finem:
+                <lb ed="#D" n="137"/>quia scilicet in Scriptura nihil horum de illo
+                refer<lb ed="#D" n="138" break="no"/>tur. Secundo, nota quod de die septimo possumus
+                <pb ed="#D" n="92"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>loqui dupliciter, aut secundum fe, aut de ratione
+                <lb ed="#D" n="2"/>leius quod significat. Significat autem &amp; quietem
+                <lb ed="#D" n="3"/>diei in seipso a creaturis conditis, vt habetur
+                He<lb ed="#D" n="4" break="no"/>brae. 4. Et quietem Christi in sepulchro, &amp; ipsum
+                <lb ed="#D" n="5"/>vnigenitum filium Dei, vt exponit Rupert ibid. &amp; lib.
+                <lb ed="#D" n="6"/>7. de processione Spiritus sancti c. 10. His suppositis
+                <lb ed="#D" n="7"/>sit
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2659">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="9"/>Si dies septimus accipiatur pro illo spatio
+                tem<lb ed="#D" n="10" break="no"/>poris, quod constituit septimam reuolutionem
+                cae<lb ed="#D" n="11" break="no"/>li, qualiter vna circulatio quotidie peragitur; sic
+                <lb ed="#D" n="12"/>certum est, septimum diem secundum se habere
+                <lb ed="#D" n="13"/>vesperum. Probatur, quia hac est sententia
+                expres<lb ed="#D" n="14" break="no"/>sa Aug. &amp; glo. Genes. 7. Et haec probant
+                argumen<lb ed="#D" n="15" break="no"/>ta facta a principio.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2680">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="17"/>Loquendo de die septimo etiam vt est spacium
+                <lb ed="#D" n="18"/>temporis naturalis, potest dici aliquo modo, quod
+                <lb ed="#D" n="19"/>non habet vesperum, quia illud non refertur in
+                <lb ed="#D" n="20"/>Scriptura. Patet hoc ex primo notabili, non tamen
+                <lb ed="#D" n="21"/>potest dici, quod non habeat mane. Probatur ex
+                <lb ed="#D" n="22"/>Augustino vbi supra, nam refertur vesperum sexti
+                <lb ed="#D" n="23"/>diei, &amp; post illud refertur dies septimus; ergo
+                suf<lb ed="#D" n="24" break="no"/>ficienter refertur mane eius. Patet consequentia,
+                <lb ed="#D" n="25"/>quia euidens est, quod si post vesperum vnius diei
+                <lb ed="#D" n="26"/>sequitur altera dies, debet praecedere mane quo
+                <lb ed="#D" n="27"/>sol paulatim iterum appropinquat hemisphaerio
+                <lb ed="#D" n="28"/>quod debet illustrare.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2712">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2719">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Si loquamur de septimo die figurate vt
+                signifi<lb ed="#D" n="31" break="no"/>ecat quietem Christi in sepulchro; sic potest dici,
+                <lb ed="#D" n="32"/>quod habuit vespere &amp; terminum, quia non
+                sem<lb ed="#D" n="33" break="no"/>per mansit in sepulchro.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2731">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> QVARTA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2737">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Si autem accipiatur pro quiete qua Deus a
+                re<lb ed="#D" n="36" break="no"/>bus conditis quiescit in seipso, aut pro illa, qua
+                fa<lb ed="#D" n="37" break="no"/>cit nos post bona opera nostra in seipso requiescere;
+                <lb ed="#D" n="38"/>sic ille dies non habet terminum. Ista conclusio sic
+                <lb ed="#D" n="39"/>explicata est Gloss August. &amp; Bedae. Et probatur.
+                <lb ed="#D" n="40"/>Nam beatitudo Dei aut Sanctorum, quam
+                signifi<lb ed="#D" n="41" break="no"/>cat dies septimus non habet finem; ergo.
+                Confir<lb ed="#D" n="42" break="no"/>matur, Nam contra rationem primi principij est,
+                <lb ed="#D" n="43"/>quod habeat principium; ergo similiter contra
+                ra<lb ed="#D" n="44" break="no"/>tionem vltimi finis est, quod habeat finem; Sed dies
+                <lb ed="#D" n="45"/>septimus significat finem vltimum, in quo Deus &amp;
+                <lb ed="#D" n="46"/>nos quiescimus, ergo &amp;c. Habet tamen mane dies
+                <lb ed="#D" n="47"/>ille in hac significatione, quia &amp; Deus post res
+                con<lb ed="#D" n="48" break="no"/>ditas &amp; nos in illo incioimus requiescere.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2771">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> VLTIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b1zon0-d1e2777">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Si dies septimus accipiatur figuratiue pro filio
+                <lb ed="#D" n="51"/>Dei, sic nec mane nec vesperum debet habere.
+                Pro<lb ed="#D" n="52" break="no"/>batur quia filius Dei est aeternus, &amp; hinc patet,
+                <lb ed="#D" n="53"/>quare Rupertus (qui per sabbathum ait significari
+                <lb ed="#D" n="54"/>Filium Dei) dixerit, quod non habet mane neque
+                <lb ed="#D" n="55"/>vesperum.
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta patet ex dictis.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

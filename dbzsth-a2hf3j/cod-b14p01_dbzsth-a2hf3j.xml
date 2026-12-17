@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 21</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 21</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="259"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2hf3j"><!-- p1q21 -->
+        <head xml:id="dbzsth-a2hf3j-Hd1e101">Quaestio 21</head>
+        <head xml:id="dbzsth-a2hf3j-Hd1e103" type="question-title">De iustitia et misericordia Dei</head>
+        <p xml:id="dbzsth-a2hf3j-d1e106">
+          <lb ed="#D" n="81"/>QVAESTIO XXI.
+          <lb ed="#D" n="82"/>De iustitia, &amp; misericordia Dei.
+        </p>
+        <p xml:id="dbzsth-a2hf3j-d1e113">
+          <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="initial"/> Haec tota quaestio notetur a
+          praedicato<lb ed="#D" n="84" break="no"/>ribus. Sed notet etiam scholasticus
+          <lb ed="#D" n="85"/>Theologus primo id quod dixit D. Tho.
+          <lb ed="#D" n="86"/>in articu. 1. ad primum magnificentiam,
+          <lb ed="#D" n="87"/>&amp; liberalitatem non esse in potentia sensitiua, sed
+          <lb ed="#D" n="88"/>in voluntate. Cuius oppositum videtur dicere in
+          <lb ed="#D" n="89"/>1. 2. q. 60. artic. 5. &amp; 2. 2. quaestio. 334. articulo 4.
+          <lb ed="#D" n="90"/>ad primum. Vide quandam solutionem huius
+          con<lb ed="#D" n="91" break="no"/>cordantiae apud auctorem tabulae aureae. D. Thom.
+          <lb ed="#D" n="92"/>dubio 815. quam solutionem reijcit Caietanus in
+          <lb ed="#D" n="93"/>1. 2. vbi supra, &amp; ipse non ponit in Deo
+          liberalita<lb ed="#D" n="94" break="no"/>tem, &amp; magnificentiam nisi metaphorice, quod nos
+          <lb ed="#D" n="95"/>falsum reputamus.
+        </p>
+        <p xml:id="dbzsth-a2hf3j-d1e145">
+          <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Optima solutio fuit Magistri Cano, quod
+          libe<lb ed="#D" n="97" break="no"/>ralitas, &amp; magnificentia, vt sunt humanae virtutes,
+          <lb ed="#D" n="98"/>ponuntur in vtraque potentia, scilicet in
+          volunta<lb ed="#D" n="99" break="no"/>te, &amp; appetitu sensitiuo, quia in vtraque est
+          diffi<lb ed="#D" n="100" break="no"/>cultas. At vero Diuus Thomas in hoc articulo
+          pri<lb ed="#D" n="101" break="no"/>mo loquitur de his virtutibus secundum se, non vt
+          <lb ed="#D" n="102"/>sunt in homine cum quadam imperfectione, &amp; sic
+          <lb ed="#D" n="103"/>proprie sunt in Deo.
+        </p>
+        <p xml:id="dbzsth-a2hf3j-d1e167">
+          <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est secundo pro materia de
+          incar<lb ed="#D" n="105" break="no"/>natione in 3. p. q. 1. art. 2. ad secundum vbi
+          defini<lb ed="#D" n="106" break="no"/>tur Christi satisfactionem esse ad aequalitatem
+          iu<lb ed="#D" n="107" break="no"/>stitiae, &amp; vt Thomistae dicunt de rigore iustitiae. Ex
+          <lb ed="#D" n="108"/>qua doctrina aliqui Theologi, quos nos olim etiam
+          <lb ed="#D" n="109"/>sequuti sumus, colligunt quod Deus tenebatur ex
+          <lb ed="#D" n="110"/>iustitia admittere satisfactionem Christi, ita vt si
+          <lb ed="#D" n="111"/>non acceptaret esset iniustus. Hoc falsum est, vt ex
+          <lb ed="#D" n="112"/>doctrina praesentis articuli conuincitur. Primo
+          <lb ed="#D" n="113"/>quia D. Tho. expresse docet, quod in Deo non est
+          <lb ed="#D" n="114"/>iustitia commutatiua, sed solum distributiua, ergo
+          <lb ed="#D" n="115"/>nulli potest facere iniuriam. Patet consequentia.
+          <lb ed="#D" n="116"/>Quia nulli potest obligari. Item quia
+          quantumli<lb ed="#D" n="117" break="no"/>bet Deus conferat gratiae, virtutum, &amp; meritorum
+          <lb ed="#D" n="118"/>alicui, semper ipse Deus manet dominus absolutus
+          <lb ed="#D" n="119"/>omnium, ergo si cuncta annihilauerit, nulli facit
+          <lb ed="#D" n="120"/>iniuriam.
+        </p>
+        <p xml:id="dbzsth-a2hf3j-d1e207">
+          <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Dicamus ergo, quod cum D. Tho. &amp;
+          Theolo<lb ed="#D" n="122" break="no"/>gi aequalitatem, seu rigorem iustitiae asserunt in
+          sa<lb ed="#D" n="123" break="no"/>tis factione Christi inueniri, considerant
+          aequalita<lb ed="#D" n="124" break="no"/>tem solum inter rem &amp; rem, scilicet inter
+          solutio<lb ed="#D" n="125" break="no"/>nem debiti, &amp; offensam, pro qua solue batur
+          debi<lb ed="#D" n="126" break="no"/>tum: ita prosus, vt si Deus capax esset obligationis,
+          <lb ed="#D" n="127"/>obligaretur ex iustitia parcere illis, pro, quibus
+          <lb ed="#D" n="128"/>Christus passus est, &amp; satisfactionem efficaciter
+          <lb ed="#D" n="129"/>obtulit. De qua re vide Caietanum prima
+          secun<lb ed="#D" n="130" break="no"/>dae, quaest. vltima, articulo primo optime
+          disse<lb ed="#D" n="131" break="no"/>rentem.
+        </p>
+        <p xml:id="dbzsth-a2hf3j-d1e234">
+          <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> Nota tertio in articulo quarto quam eleganter
+          <lb ed="#D" n="133"/>D. Thom. ostendit, in quolibet opere Der
+          inue<lb ed="#D" n="134" break="no"/>niri misericordiam, &amp; iustitiam, &amp; quod opus iu.
+          <lb ed="#D" n="135"/>stitiae semper fundatur in misericordia. Praesertim
+          <pb ed="#D" n="260"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>aduertatur doctrina D. Tho. in solutione ad
+          pri<lb ed="#D" n="2" break="no"/>mum vbi ait, quod in damnatione reprobatorum
+          <lb ed="#D" n="3"/>apparet etiam misericordia dum punit citra
+          con<lb ed="#D" n="4" break="no"/>dignum. Si enim magis puniret, adhuc esset iustum.
+          <lb ed="#D" n="5"/>Proportionalitatis tamen aequalitas seruatur,
+          scili<lb ed="#D" n="6" break="no"/>cet quod sicut se habet quantitas demeritorum
+          v<lb ed="#D" n="7" break="no"/>nius damnati ad quantitatem demeritorum alterius
+          <lb ed="#D" n="8"/>damnati: ita prorsus se habet supplicium vnius ad
+          <lb ed="#D" n="9"/>supplicium alterius, sed cuiussibet supplicium
+          iu<lb ed="#D" n="10" break="no"/>stissime potuit esse maius. Similiter etiam possumus
+          <lb ed="#D" n="11"/>philosophari de praemio beatitudinis, quod etiam
+          <lb ed="#D" n="12"/>datur vltra condignum secundum quantitatem
+          ab<lb ed="#D" n="13" break="no"/>solutam, sed tamen seruatur
+          aequalitas-proportio<lb ed="#D" n="14" break="no"/>nalitatis, ita quod sicut se habent merita vnius
+          bea<lb ed="#D" n="15" break="no"/>ti ad quantitatem meritorum alterius: ita se habet
+          <lb ed="#D" n="16"/>praemium vnius ad praemium alterius. Nihilominus
+          <lb ed="#D" n="17"/>potuisset Deus sufficienter praemiare cuiuslibet
+          <lb ed="#D" n="18"/>merita eum minori gloria.
+        </p>
+        <p xml:id="dbzsth-a2hf3j-d1e290">
+          Praeterea, in
+          iustificatio<lb ed="#D" n="19" break="no"/>ne impij, ait D. Tho. apparet iustitia, dum culpas
+          <lb ed="#D" n="20"/>relaxat propter dilectionem. Potuisset dicere D.
+          <lb ed="#D" n="21"/>Tho. propter contritionem. Ecce in hoc loco
+          quo<lb ed="#D" n="22" break="no"/>modo ratio quaedam iustitiae est inter remissionem
+          <lb ed="#D" n="23"/>peccati, &amp; dispositionem, quam Deus operatur in
+          <lb ed="#D" n="24"/>peccatore. Est enim debitum dispositioni illi, quam
+          <lb ed="#D" n="25"/>Deus operatur in homine, vt respondeat ei
+          remis<lb ed="#D" n="26" break="no"/>sio peccati, siue infusio gratiae. Hoc ob seruent qui
+          <lb ed="#D" n="27"/>ita putant gratis iustificari peccatorem, vt nulla
+          ra<lb ed="#D" n="28" break="no"/>tio iustitiae appareat in eius iustificatione, &amp;
+          agnos<lb ed="#D" n="29" break="no"/>cant hanc sententiam esse contra D. Tho.
+          Fallun<lb ed="#D" n="30" break="no"/>tur tamen dum statim inferunt, ergo homo
+          mere<lb ed="#D" n="31" break="no"/>tur aliquo modo, saltim imperfecto remissionem
+          <lb ed="#D" n="32"/>peccati. Sed profecto nulla est ista consequentia.
+          <lb ed="#D" n="33"/>Quia debitum iustitiae, &amp; aequalitatis, quod D. Th.
+          <lb ed="#D" n="34"/>asserit inueniri in iustificatione impij, est inter
+          v<lb ed="#D" n="35" break="no"/>num opus Dei &amp; aliud opus Dei, quatenus sunt a
+          <lb ed="#D" n="36"/>Deo, &amp; ab eius sapientia commensurata, non
+          au<lb ed="#D" n="37" break="no"/>tem vt sunt ab homine, qui iustificatur. Et ratio
+          <lb ed="#D" n="38"/>est. Quia prout ab homine proficiscuntur dolor, &amp;
+          <lb ed="#D" n="39"/>dilectio, non habent proportionem dispositionis
+          <lb ed="#D" n="40"/>ad gratiam, sed solum vt proficiscuntur a gratia
+          o<lb ed="#D" n="41" break="no"/>perante secundum ordinem diuinae sapientiae, a
+          <lb ed="#D" n="42"/>qua etiam gratia, &amp; contritio habet, quod sit
+          satis<lb ed="#D" n="43" break="no"/>factio quaedam iustitiae specialis virtutis pro
+          offen<lb ed="#D" n="44" break="no"/>sa contra Deum commissa, &amp; non solum pro
+          poe<lb ed="#D" n="45" break="no"/>nis purgatorij.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

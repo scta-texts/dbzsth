@@ -1,0 +1,713 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 88</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 88</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="415"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2hmc8"><!-- p1q88 -->
+        <head xml:id="dbzsth-b2hmc8-Hd1e101">Quaestio 88</head>
+        <head xml:id="dbzsth-b2hmc8-Hd1e103" type="question-title">Quomodo anima humana cognoscat ea, quae supra se sunt</head>
+        <p xml:id="dbzsth-b2hmc8-d1e106">
+          <lb ed="#D" n="35"/>QVAESTIO LXXXVIII.
+          <lb ed="#D" n="36"/>Quomodo anima humana
+          cognos<lb ed="#D" n="37" break="no"/>cat ea, quae supra se sunt.
+        </p>
+        <p xml:id="dbzsth-b2hmc8-d1e115">
+          <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est, quomodo anima
+          <lb ed="#D" n="39"/>humara cognoscat ea quae supra se sunt,
+          sci<lb ed="#D" n="40" break="no"/>licet, immateriales substantias.
+        </p>
+        <div xml:id="dbzsth-b2hmc8-Dd1e125">
+          <head xml:id="dbzsth-b2hmc8-Hd1e127">Articulus 1</head>
+          <head xml:id="dbzsth-b2hmc8-Hd1e129" type="question-title">Utrum anima humana secundum statum vitae praesentis possit intelligere substantias immateriales per seipsas</head>
+          <p xml:id="dbzsth-b2hmc8-d1e132">
+            <lb ed="#D" n="41"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="42"/>Etrum anima humana secundum statum vitae
+            <lb ed="#D" n="43"/>praesentis possit intelligere substantias
+            im<lb ed="#D" n="44" break="no"/>materiales per seipsas?
+          </p>
+          <div xml:id="dbzsth-b2hmc8-Dd1e143">
+            <head xml:id="dbzsth-b2hmc8-Hd1e145">Summa textus</head>
+            <p xml:id="dbzsth-b2hmc8-d1e147">
+              <lb ed="#D" n="45"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e152">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Substantias immateriales,
+              <lb ed="#D" n="47"/>quae sub sensu &amp; imaginatione non
+              ca<lb ed="#D" n="48" break="no"/>dunt, primo &amp; perse secundum modum
+              <lb ed="#D" n="49"/>cognitionis nobis expertum, intelligere non
+              <lb ed="#D" n="50"/>possumus. Ratio. Quoniam iuxta
+              senten<lb ed="#D" n="51" break="no"/>tiam Aristotelis, quam magis
+              experi<lb ed="#D" n="52" break="no"/>mur, intellectus noster secundum statum praesentis vitae
+              na<lb ed="#D" n="53" break="no"/>turalem respectum habet ad naturas rerum mater ialiam:
+              <lb ed="#D" n="54"/>vnde nihil possumas intelligere nisi per conuersionem ad
+              <lb ed="#D" n="55"/>phantasmata.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e177">
+              <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Secundum statum praesentis vitae
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="57"/>neque per intellectum possibilem, nec per intellectum
+              agen<lb ed="#D" n="58" break="no"/>tem possumus intelligere substantias separatas
+              immateria<lb ed="#D" n="59" break="no"/>les secundum seipsas. Hanc ponit Diuus Thomas contra
+              <lb ed="#D" n="60"/>quandam sententiam Auerrois, quam sex rationibus
+              con<lb ed="#D" n="61" break="no"/>futat. Videantur in illo.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2hmc8-Dd1e199">
+          <head xml:id="dbzsth-b2hmc8-Hd1e201">Articulus 2</head>
+          <head xml:id="dbzsth-b2hmc8-Hd1e203" type="question-title">Utrum intellectus noster per cognitionem rerum materialium possit pervenire ad intelligendum substantias immateriales</head>
+          <p xml:id="dbzsth-b2hmc8-d1e206">
+            <lb ed="#D" n="62"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="63"/>Vtrum intellectus noslert per cognitionem rerum
+            <lb ed="#D" n="64"/>mnaterialium, possit peruenire ad
+            intelli<lb ed="#D" n="65" break="no"/>gendum substantias immateriales?
+          </p>
+          <div xml:id="dbzsth-b2hmc8-Dd1e217">
+            <head xml:id="dbzsth-b2hmc8-Hd1e219">Summa textus</head>
+            <p xml:id="dbzsth-b2hmc8-d1e221">
+              <lb ed="#D" n="66"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e226">
+              <lb ed="#D" n="67"/>Conclusio. Per substantias materiales non possumus
+              <lb ed="#D" n="68"/>perfecte substantias immateriales cognoscere. Hanc
+              <lb ed="#D" n="69"/>ponit Diuus Thomas contra Auempace. Et pubat.
+              <lb ed="#D" n="70"/>Quoniam substantiae immateriales sunt omnino alferias
+              ra<lb ed="#D" n="71" break="no"/>tionis a substantijs materialibus, ergo quantumcunque
+              in<lb ed="#D" n="72" break="no"/>tellectus noster abstrahat quidditatem rei materialis a
+              ma<lb ed="#D" n="73" break="no"/>teria, nunquam perueniet ad aliquid simile substantiae
+              im<lb ed="#D" n="74" break="no"/>materiali.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2hmc8-Dd1e248">
+          <head xml:id="dbzsth-b2hmc8-Hd1e250">Articulus 3</head>
+          <head xml:id="dbzsth-b2hmc8-Hd1e252" type="question-title">Utrum Deus sit primum quod a mente humana cognoscitur</head>
+          <p xml:id="dbzsth-b2hmc8-d1e255">
+            <lb ed="#D" n="75"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="76"/>Etrum Deus sit primum quod a mente
+            huma<lb ed="#D" n="77" break="no"/>na cognoscitur?
+          </p>
+          <div xml:id="dbzsth-b2hmc8-Dd1e264">
+            <head xml:id="dbzsth-b2hmc8-Hd1e266">Summa textus</head>
+            <p xml:id="dbzsth-b2hmc8-d1e268">
+              <lb ed="#D" n="78"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e273">
+              <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="initial"/> Anima conclusio Simpliciter dicendumest, quod Deus
+              <lb ed="#D" n="80"/>non est primum, quod a nobis cognoscitur; sed magis
+              <lb ed="#D" n="81"/>per creaturas in Dei cognitionem peruenimus.
+              Proba<lb ed="#D" n="82" break="no"/>tur primapars. Quoniam intellectus humanus secundum
+              <lb ed="#D" n="83"/>statum praesentis vitae non potest cognoscere substantias
+              im<lb ed="#D" n="84" break="no"/>materiales creatas, ergo multo minus potest intelligere
+              es<lb ed="#D" n="85" break="no"/>sentiam substantiae increatae. Secundam partem probat. Er
+              <lb ed="#D" n="86"/>illo Apostoli Roman. I. Inuisibilia Dei per ea, quae facta
+              <lb ed="#D" n="87"/>sunt, &amp;c.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e296">
+              <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Secunda concluso. Primum quod intelligitur a nobis
+              <lb ed="#D" n="89"/>secundum statum praesentis vitae est quidditas rei
+              materia<lb ed="#D" n="90" break="no"/>lis. Probatur. Quoniam est obiectum proportionatum nostri
+              <lb ed="#D" n="91"/>intellectus, vt supra dictum est, ergo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2hmc8-Dd1e309">
+            <head xml:id="dbzsth-b2hmc8-Hd1e311">Commentarium</head>
+            <p xml:id="dbzsth-b2hmc8-d1e313">
+              <lb ed="#D" n="92"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e318">
+              <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> In hac quaestione disputat Diuus Thom. de
+              co<lb ed="#D" n="94" break="no"/>gnitione animae nostrae respectu rerum
+              immate<lb ed="#D" n="95" break="no"/>rialium secundum praesentem statum potius vt
+              o<lb ed="#D" n="96" break="no"/>stendat errores antiquorum, quam vt veritatem rei
+              <lb ed="#D" n="97"/>manifestet, quae fere nullam habet difficultatem. Et
+              <lb ed="#D" n="98"/>quia ipse Diuus Thomas, &amp; Ferrar. 3. cont. gent.
+              <lb ed="#D" n="99"/>cap. 41. &amp; sequentibus eorum omnes errores
+              lon<lb ed="#D" n="100" break="no"/>gissima disputatione confutant; in praesenti ab hac
+              <lb ed="#D" n="101"/>disputatione nobis supersedendum est. Videndus
+              <lb ed="#D" n="102"/>est de hac re Caietanus 6. cap. de ente &amp; essentia,
+              <lb ed="#D" n="103"/>quaest. 14. &amp; Ferr. 3. contra gent. ca. 45. Sed inter
+              <lb ed="#D" n="104"/>omnes alios specialiter legatur D. Tho. in quaest.
+              <lb ed="#D" n="105"/>de anima art. 16. &amp; 17. vbi omnia antiquorum
+              ar<lb ed="#D" n="106" break="no"/>gumenta congerit atque dissoluit. Breuiter tamen
+              <lb ed="#D" n="107"/>ne omnino hanc disputationem deserere
+              videa<lb ed="#D" n="108" break="no"/>mur, aliquibus notabilibus declarabimus, qualiter
+              <lb ed="#D" n="109"/>intellectus noster secundum praesentem statum
+              <lb ed="#D" n="110"/>non possit cognoscere quidditatiue substantias
+              se<lb ed="#D" n="111" break="no"/>paratas.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e363">
+              <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Pro cuius intelligentia notandum est primo
+              <lb ed="#D" n="113"/>quod dupliciter potest aliquid dici magis vel
+              mi<lb ed="#D" n="114" break="no"/>nus intelligibile &amp; cognoscibile. Vno modo
+              fecun<pb ed="#D" n="416"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>dum se &amp; ex natura sua: alio modo quoad nos, id
+              <lb ed="#D" n="2"/>est, respectu nostri intellectas. Illud dicitur magis
+              <lb ed="#D" n="3"/>intelligibile secundum se, quod plus habet de
+              en<lb ed="#D" n="4" break="no"/>titate &amp; actualitate, &amp; quod est simplicius, &amp;
+              im<lb ed="#D" n="5" break="no"/>materialius: inter quae primum gradum habet Deus.
+              <lb ed="#D" n="6"/>Etenim substantia diuina est infinite intelligibilis,
+              <lb ed="#D" n="7"/>&amp; est infinitum ens, sicut habet infinitam
+              actualita<lb ed="#D" n="8" break="no"/>tem, immaterialitatem, &amp; simplicitatem. Et inter
+              <lb ed="#D" n="9"/>substantias intellectuales quanto aliqua magis
+              assi<lb ed="#D" n="10" break="no"/>milatur naturae diuinae in his perfectionibus: tanto
+              <lb ed="#D" n="11"/>est magis cognoscibilis secundum se. Illud autem
+              <lb ed="#D" n="12"/>dicitur magis vel minus intelligibile quoad nos,
+              <lb ed="#D" n="13"/>quod maiorem proportionem habet cum
+              intelle<lb ed="#D" n="14" break="no"/>ctu nostro, siue plus habeat de illis perfectionibus,
+              <lb ed="#D" n="15"/>siue minus. Cum autem intellectus noster iuxta
+              sen<lb ed="#D" n="16" break="no"/>tentiam Arist. 2. Metaphy. cap. 1. se habeat ad
+              ma<lb ed="#D" n="17" break="no"/>nifestissima naturae, sicut oculus noctuae ad jlucem
+              <lb ed="#D" n="18"/>solis, &amp; defectus intellectionis, non accidat ex
+              ip<lb ed="#D" n="19" break="no"/>sis substantijs, hinc est quod inter substantias
+              spi<lb ed="#D" n="20" break="no"/>rituales quanto aliqua est magis perfecta! &amp;
+              co<lb ed="#D" n="21" break="no"/>gnoscibilis secundum se, tanto est magis
+              impropor<lb ed="#D" n="22" break="no"/>tionata intellectui nostro, &amp; consequenter minus
+              <lb ed="#D" n="23"/>intelligibilis quoad nos.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e425">
+              At vero res materiales,
+              <lb ed="#D" n="24"/>cum sint obiectum proportionatum intellectus
+              no<lb ed="#D" n="25" break="no"/>stri pro isto statu, vt supra quaestio. 87. articulo 3.
+              <lb ed="#D" n="26"/>ad primum docuit Diu. Thom. consequenter illae
+              <lb ed="#D" n="27"/>sunt magis intelligibiles quoad nos secundum
+              prae<lb ed="#D" n="28" break="no"/>sentem statum.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e439">
+              <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est, quod cognitio
+              perfe<lb ed="#D" n="30" break="no"/>cta alicuius obiecti potest intelligi dupliciter.
+              Pri<lb ed="#D" n="31" break="no"/>mo, quod sit ita exacta, vt non solum cognoscatur
+              <lb ed="#D" n="32"/>per propriam speciem, &amp; per proprium
+              conce<lb ed="#D" n="33" break="no"/>ptum, sed etiam cognoscatur penetrando illud a
+              <lb ed="#D" n="34"/>primo genere vsque ad vltimam differentiam, &amp;
+              <lb ed="#D" n="35"/>omnes passiones &amp; proprietates eius. Et istud genus
+              <lb ed="#D" n="36"/>cognitionis perfectae, paucissimis hominibus
+              con<lb ed="#D" n="37" break="no"/>tingit in hac vita. Conceditur autem angelis, vt
+              su<lb ed="#D" n="38" break="no"/>pra quaest. 57. artic. I. habitum est: qui cognitione
+              <lb ed="#D" n="39"/>naturali comprehendunt quidditates rerum
+              mate<lb ed="#D" n="40" break="no"/>rialium. Et si de hac cognitione sit sermo,
+              intelle<lb ed="#D" n="41" break="no"/>ctus noster non solum pro isto statu, sed nec etiam
+              <lb ed="#D" n="42"/>quando fuerit anima separata a corpore, non potest
+              <lb ed="#D" n="43"/>ita perfecte cognoscere substantias separatas, vt
+              <lb ed="#D" n="44"/>ostendemus quaestione sequenti art. 2. cum Ferrar.
+              <lb ed="#D" n="45"/>qui illud copiose defendit 3. contra gent. capit. 45.
+              <lb ed="#D" n="46"/>Altera cognitio perfecta est, per quam
+              cognosci<lb ed="#D" n="47" break="no"/>mus aliquod obiectum per propriam speciem &amp;
+              <lb ed="#D" n="48"/>per proprium conceptum attingendo proprium
+              <lb ed="#D" n="49"/>genus &amp; vltimam differentiam illius, &amp; aliquas
+              pro<lb ed="#D" n="50" break="no"/>prietates, non tamen omnes. Et de hac cognitione
+              <lb ed="#D" n="51"/>perfecta D. Tho. intendit definire in hac quaestio.
+              <lb ed="#D" n="52"/>ne, quod intellectus noster pro isto statu non potest
+              <lb ed="#D" n="53"/>ca cognitione attingere substantias separatas. Mens
+              <lb ed="#D" n="54"/>ergo legitima Diu. Tho. est definire, quod
+              intelle<lb ed="#D" n="55" break="no"/>ctus noster secundum praesentem statum, non
+              po<lb ed="#D" n="56" break="no"/>test attingere substantias separatas secundum seipsas
+              <lb ed="#D" n="57"/>&amp; per proprias species ipsarum; sed eas semper
+              in<lb ed="#D" n="58" break="no"/>telligit per effectus suos, qui relucent in his rebus
+              <lb ed="#D" n="59"/>materialibus: ex quibus potest colligere aliqualem
+              <lb ed="#D" n="60"/>ipsarum cognitionem imperfectam, non tamen
+              <lb ed="#D" n="61"/>propriam &amp; quidditatiuam. Quae doctrina
+              verissi<lb ed="#D" n="62" break="no"/>ma est, &amp; conuincitur rationibus Diu. Thom. &amp;
+              <lb ed="#D" n="63"/>in 3 cont. gent. cap. 43- &amp; sequentibus in hac
+              <lb ed="#D" n="64"/>quaest.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e521">
+              <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Sed ad maiorem eius explicationem notandum
+              <lb ed="#D" n="66"/>est tertio, quod in doctrina D. Thom. &amp; secundum
+              <lb ed="#D" n="67"/>veritatem longe diuersum est cognoscere
+              quiddi<lb ed="#D" n="68" break="no"/>tatem alicuius rei, &amp; cognoscere rem illam
+              quiddi<lb ed="#D" n="69" break="no"/>tatiue. Nam ad hoc, quod quis dicatur
+              cognosce<lb ed="#D" n="70" break="no"/>re alicuius rei quidditatem; satis est quod
+              cognos<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>cat aliqua praedicata essentialia ipsius, siue per sos
+              <lb ed="#D" n="72"/>ciem propriam, siue per alienam.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e543">
+              At vero vt
+              co<lb ed="#D" n="73" break="no"/>gnoscamus rem aliquam quidditatiue, requiritur
+              <lb ed="#D" n="74"/>necessario vt cognoscamus eam per propriam
+              spe<lb ed="#D" n="75" break="no"/>ciem, &amp; attingamus proprium genus &amp; vltimam
+              <lb ed="#D" n="76"/>differentiam illius. Diuus Thom. in hac quaestione
+              <lb ed="#D" n="77"/>nunquam negat, quod intellectus noster pro isto
+              <lb ed="#D" n="78"/>statu possit cognoscere quidditates substantiarum
+              <lb ed="#D" n="79"/>separatarum; sed negat, quod possit eas cognoscere
+              <lb ed="#D" n="80"/>quidditatiue. Quamuis enim possit intellectus
+              no<lb ed="#D" n="81" break="no"/>ster cognoscere aliqua praedicata ossentidlia, verbi
+              <lb ed="#D" n="82"/>gratia quod sunt substantiae, &amp; quod sunt
+              intelle<lb ed="#D" n="83" break="no"/>ctuales &amp; immateriales, non tamen potest
+              attin<lb ed="#D" n="84" break="no"/>gere omnia praedicata illa vsque ad vltimam
+              diffe<lb ed="#D" n="85" break="no"/>rentiam, &amp; proprias species ipsarum; quod
+              requi<lb ed="#D" n="86" break="no"/>ritur, vt dicatur eas cognoscere quidditatiue.
+              Sco<lb ed="#D" n="87" break="no"/>tus vero in primo distinct. 3. quaestio. 1. quoniam
+              <lb ed="#D" n="88"/>Inon est vsus hac distinctione, impugnat
+              senten<lb ed="#D" n="89" break="no"/>tiam D. Tho. quibusdam argumentis, quae omnia
+              <lb ed="#D" n="90"/>tantum probant, quod noster intellectus potest
+              at<lb ed="#D" n="91" break="no"/>tingere quidditates substantiarum separatarum:
+              <lb ed="#D" n="92"/>non tamen probant, quod possit illas attingere
+              <lb ed="#D" n="93"/>quidditatiue. Quapropter Scotus in re non
+              dissen<lb ed="#D" n="94" break="no"/>tit a Diuo Thoma, sed tantum dissentit in modo
+              <lb ed="#D" n="95"/>loquendi.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e595">
+              Caeterum modus loquendi D. Thom. est
+              <lb ed="#D" n="96"/>omnino conformis cum recta philosophiam, &amp;
+              mul<lb ed="#D" n="97" break="no"/>to magis formalis &amp; verus. Similiter etiam quidam
+              <lb ed="#D" n="98"/>alij autores, qui profitentur doctrinam
+              Commenta<lb ed="#D" n="99" break="no"/>toris, conantur argumentis impugnare doctrinam
+              <lb ed="#D" n="100"/>D. Thom. Quae tamen omnia, sicut diximus de
+              ar<lb ed="#D" n="101" break="no"/>gumentis Scoti, nihil aliud probant, quam quod
+              <lb ed="#D" n="102"/>noster intellectus potest attingere quidditates sub.
+              <lb ed="#D" n="103"/>stantiarum separatarum. Ad quae tamen omnia
+              co<lb ed="#D" n="104" break="no"/>piose respondet Caietanus in illo cap. 6. de ente &amp;
+              <lb ed="#D" n="105"/>essentia, q. 15 &amp; Ferrar. 3. cont. gent. cap. 45.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e619">
+              <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Quarto notandum est circa primam
+              conclusio<lb ed="#D" n="107" break="no"/>nem Diui Thomae in artic. 3. illam habendam esse
+              <lb ed="#D" n="108"/>tanquam certissimam in vera Philosophia &amp;
+              Theolo<lb ed="#D" n="109" break="no"/>gia, quam etiam docent Scotus in primo distinct.
+              <lb ed="#D" n="110"/>1. quaestio. 3. &amp; Gabriel. quaest. 1. &amp; conuincitur
+              <lb ed="#D" n="111"/>manifeste probationibus Diui Thom. in artic. 3.
+              <lb ed="#D" n="112"/>Quapropter merito Scotus in illa, quaest.;, &amp; artic.
+              <lb ed="#D" n="113"/>1. confutat sententiam Henrici quodlibus 15. quaest.
+              <lb ed="#D" n="114"/>9. &amp; quodl. 15. q. o. vbi docet, quod primum
+              obie<lb ed="#D" n="115" break="no"/>ctum tam intellectus nostri, quam nostrae voluntatis
+              <lb ed="#D" n="116"/>est ipse Deus. Quae sententia si intelligatur de
+              prio<lb ed="#D" n="117" break="no"/>ritate obiecti, ordine perfectionis, vera est; at vero
+              <lb ed="#D" n="118"/>de prioritate obiecti ordine generationis, sicut ille
+              <lb ed="#D" n="119"/>intellexit, est prorsus falsa: maxime in ordine ad
+              in<lb ed="#D" n="120" break="no"/>tellectum nostrum secundum praesentem statum, &amp;
+              <lb ed="#D" n="121"/>de cognitione naturali, in qua non possumus alio
+              <lb ed="#D" n="122"/>modo deuenire in cognitionem Dei nisi ex
+              effecti<lb ed="#D" n="123" break="no"/>bus ipsius prius cognitis: quenadmodum probatum
+              <lb ed="#D" n="124"/>est in superioribus q. 2. art. 2. &amp; q. 12. art. 4. Exquo
+              <lb ed="#D" n="125"/>colligendum est, quod quamuis de Deo habeamus
+              <lb ed="#D" n="126"/>in praesenti plures conceptus proprios, &amp; qui non
+              <lb ed="#D" n="127"/>possunt alijs rebus conuenire. v. g. conceptus Dei,
+              <lb ed="#D" n="128"/>conceptus primae causae, &amp; conceptus entis infiniti,
+              <lb ed="#D" n="129"/>tamen isti conceptus non sunt quidditatiui, sed
+              con<lb ed="#D" n="130" break="no"/>notatiui. Quoniam per illos non concipimus Deum
+              <lb ed="#D" n="131"/>sicut ipse est in seipso, sed repraesentatur in
+              creatu<lb ed="#D" n="132" break="no"/>ris vt in effectibus suis, atque adeo per eiusmod
+              <lb ed="#D" n="133"/>conceptus confuse &amp; imperfecte concipimus Deu
+              <lb ed="#D" n="134"/>De quibus conceptibus multa docet non indocte
+              <lb ed="#D" n="135"/>Gab. in dist.; q. 2. &amp; 3. &amp; Capreo. d. 2. q. i. Sed &amp; in
+              <lb ed="#D" n="136"/>superioribus disputatum est de ijs conceptibus
+              su<lb ed="#D" n="137" break="no"/>pra quaestio. 13. artic. 2. &amp; 3.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e692">
+              <lb ed="#D" n="138"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est vltimo, quod de hac quaestione,
+              <lb ed="#D" n="139"/>quam D. Thom. optime resoluit, quod Arist.
+              sen<lb ed="#D" n="140" break="no"/>serit, expresse &amp; certo non habetur ex eius scriptis
+              <pb ed="#D" n="417"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>Quamuis enim lib. 3. de anima, text. 56. promiserit
+              <lb ed="#D" n="2"/>eius resolutionem, postea tamen haec resolutio,
+              <lb ed="#D" n="3"/>quam promisit, non reperitur in eius libris
+              expres<lb ed="#D" n="4" break="no"/>se, vt D. Tho. docet in 3. de anima lect. 12. in fine.
+              <lb ed="#D" n="5"/>Albertus Magnus in 3. de anima tract. 3. c. 6 dicit
+              <lb ed="#D" n="6"/>quosdam interpretes Aristotelis asseruisse, quod hanc
+              <lb ed="#D" n="7"/>quaestionem resoluit, &amp; mentem suam explicuit in
+              <lb ed="#D" n="8"/>10. Ethic. cap. 9. &amp; alijs locis; quibus docuit
+              foeli<lb ed="#D" n="9" break="no"/>citatem nostram consistere in contemplatione
+              sub<lb ed="#D" n="10" break="no"/>stantiarum separatarum. AEgidius vero super illum
+              <lb ed="#D" n="11"/>tex. 36. dubio 2. affirmat, aut quod Aristoteles
+              nun<lb ed="#D" n="12" break="no"/>quam tradidit resolutionem huius quaestionis, vel
+              <lb ed="#D" n="13"/>quod eam tradidit in libris Metaph. in quibus lib.
+              <lb ed="#D" n="14"/>12 text. 22. docet, quod ignorantia intellectus
+              no<lb ed="#D" n="15" break="no"/>stri de separatis substantijs, non est sicut caecitas,
+              <lb ed="#D" n="16"/>quae nullo modo attingit suum obiectum. Quo
+              lo<lb ed="#D" n="17" break="no"/>co vult Arist, quod anima nostra aliquo modo &amp;
+              <lb ed="#D" n="18"/>imperfecte attingit substantias separatas.
+              Quemad<lb ed="#D" n="19" break="no"/>modum etiam in lib. 1. de partibus animalium c. f.
+              <lb ed="#D" n="20"/>docet, quod nos leuiter attingimus ista separata &amp;
+              <lb ed="#D" n="21"/>immaterialia.
+            </p>
+            <p xml:id="dbzsth-b2hmc8-d1e753">
+              Caeterum quamuis Arist. non
+              tradi<lb ed="#D" n="22" break="no"/>derit expresse resolutionem huius quaestionis,
+              ta<lb ed="#D" n="23" break="no"/>men ex eius principijs apertissime colligitur,
+              reso<lb ed="#D" n="24" break="no"/>lutionem D. Tho. esse secundum mentem eius, &amp;
+              <lb ed="#D" n="25"/>quod ipse Arist. si resoluisset quaestionem, non
+              po<lb ed="#D" n="26" break="no"/>tuisset oppositum docere. An vero pertineat ad
+              <lb ed="#D" n="27"/>Theologum, an ad Metaphysicum aut Physicum
+              <lb ed="#D" n="28"/>probare, quod eiusiodi substantiae separatae sint,
+              <lb ed="#D" n="29"/>vide Sonzi 12. Metap. q. I. vbi de hac re disputat.
+            </p>
+            <div xml:id="dbzsth-b2hmc8-Dd1e773">
+              <head xml:id="dbzsth-b2hmc8-Hd1e775">Dubium 1</head>
+              <head xml:id="dbzsth-b2hmc8-Hd1e777" type="question-title">An ad cognoscendas res supernaturales et revelatas divinitus sufficiant species abstractae a rebus materialibus, an vero sint necessariae species infusae a Deo</head>
+              <p xml:id="dbzsth-b2hmc8-d1e780">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur circa hanc quaestionem: An ad
+                co<lb ed="#D" n="31" break="no"/>gnoscendas res supernaturales &amp; reuelatas
+                <lb ed="#D" n="32"/>diuinitus, sufficiant species abstractae a rebus
+                mate<lb ed="#D" n="33" break="no"/>rialibus, an vero sint necessariae species infusae a
+                <lb ed="#D" n="34"/>Deo,, sicut sunt necessarij habitus infusi &amp; lumen
+                <lb ed="#D" n="35"/>supernaturale?
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e797">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo pro parte affirmatiua. Non
+                <lb ed="#D" n="37"/>datur aliqua species naturalis, quae repraesentet
+                <lb ed="#D" n="38"/>Deum trinum &amp; vnum, imo nec est dabilis: nam
+                a<lb ed="#D" n="39" break="no"/>lias daretur species naturalis, quae repraesentaret
+                <lb ed="#D" n="40"/>Deum sicuti est, ergo ad cognoscendum hoc
+                myste<lb ed="#D" n="41" break="no"/>rium gratiae, non sufficiunt species naturales, sed
+                re<lb ed="#D" n="42" break="no"/>quiruntur infusae. Et cconfirmatur. Non potest dari
+                <lb ed="#D" n="43"/>aliqua species naturalis, quae repraesentet Deum
+                es<lb ed="#D" n="44" break="no"/>se hominem; vel existentiam Christi sub speciebus
+                <lb ed="#D" n="45"/>sacramentalibus vt constat, ergo ad cognoscenda
+                <lb ed="#D" n="46"/>haec mysteria maxima gratiae requiruntur species
+                <lb ed="#D" n="47"/>infusae.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e827">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Cognitio, qua anima nostra vel
+                an<lb ed="#D" n="49" break="no"/>gelus cognoscit haec mysteria gratiae, non potest esse
+                <lb ed="#D" n="50"/>naturalis, sed necessario debet esse supernaturalis,
+                <lb ed="#D" n="51"/>ergo species, qua producitur talis cognitio, non
+                po<lb ed="#D" n="52" break="no"/>test esse naturalis, sed necessario debet esse
+                super<lb ed="#D" n="53" break="no"/>naturalis. Patet consequentia. Nam species, quae
+                <lb ed="#D" n="54"/>est principium cognitionis, debet esse eiusdem
+                ra<lb ed="#D" n="55" break="no"/>tionis cum ipsa cognitione. Et confirmatur. Nam,
+                <lb ed="#D" n="56"/>vt docet D. Thomas supra q. 14. artic. 5. ad 3.
+                co<lb ed="#D" n="57" break="no"/>gnitio, specificatur a specie, quae est principium
+                <lb ed="#D" n="58"/>cognitionis, ergo si cognitio est supernaturalis,
+                spe<lb ed="#D" n="59" break="no"/>cies debet esse supernaturalis. Probatur
+                conse<lb ed="#D" n="60" break="no"/>quentia. Quoniam supernaturale non potest
+                speci<lb ed="#D" n="61" break="no"/>ficari a naturali.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e862">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Quando cognitio est supernaturalis,
+                <lb ed="#D" n="63"/>necessarius est habitus supernaturalis, a quo
+                pro<lb ed="#D" n="64" break="no"/>ducatur talis cognitio, ergo requiritur etiam
+                spe<lb ed="#D" n="65" break="no"/>cies supernaturalis. Probatur consequentia.
+                Quo<lb ed="#D" n="66" break="no"/>niam sicut habitus est principium cognitionis, ita
+                <lb ed="#D" n="67"/>&amp; species; imo principalius concurrit ad illam,
+                er<lb ed="#D" n="68" break="no"/>go si cognitio supernaturalis requirit habitum
+                in<lb ed="#D" n="69" break="no"/>fusum, sic &amp; speciem. Confirmatur. Nam totale
+                <lb ed="#D" n="70"/>principium cognitionis est species coniuncta cum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>Ihabiru, ergo si cognitio est supernaturalis, totale
+                <lb ed="#D" n="72"/>principium cognitionis est supernaturale, ac
+                subin<lb ed="#D" n="73" break="no"/>de species debet esse supernaturalis.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e894">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. In visione beata non solum lumen
+                <lb ed="#D" n="75"/>gloriae est supernaturale, sed etiam species, per
+                <lb ed="#D" n="76"/>quam Deus videtur, est supernaturalis, scilicet,
+                ip<lb ed="#D" n="77" break="no"/>sa essentia diuina vnita in ratione speciei
+                intelligi<lb ed="#D" n="78" break="no"/>bilis, quoniam visio beata est supernaturalis; sed
+                <lb ed="#D" n="79"/>cognitio, qua anima nostra cognoscit mysteria
+                gra<lb ed="#D" n="80" break="no"/>tiae, est supernaturalis, ergo species, quae est
+                prin<lb ed="#D" n="81" break="no"/>cipium talis cognitionis, est supernaturalis, &amp; non
+                <lb ed="#D" n="82"/>solum habitus &amp; lumen. Et confirmatur. Nam D.
+                <lb ed="#D" n="83"/>Th. 3. parte. q. 11. ar. 6. expresse docet, quod
+                co<lb ed="#D" n="84" break="no"/>gnitio infusa animae Christi, procedit non solum ab
+                <lb ed="#D" n="85"/>habitu scientiae infusae supernaturaliter, sed etiam
+                <lb ed="#D" n="86"/>a speciebus supernaturalibus, quae infusae sunt
+                ani<lb ed="#D" n="87" break="no"/>mae Christi; quoniam illa cognitio est
+                supernatura<lb ed="#D" n="88" break="no"/>lis, &amp; species debent cum illa proportionari, sed
+                <lb ed="#D" n="89"/>cognitio, qua nos cognoscimus mysteria gratiae, est
+                <lb ed="#D" n="90"/>supernaturalis, &amp; nullo modo naturalis, ergo.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e934">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Vltimo arguitur ex Di. Thom. 3. contra
+                gen<lb ed="#D" n="92" break="no"/>tes capi 49. ratione secunda, vbi dicit, quod
+                simili<lb ed="#D" n="93" break="no"/>tudo intelligibilis, per quam aliquid intelligitur,
+                de<lb ed="#D" n="94" break="no"/>bet esse eiusdem speciei, vel magis ipsa species eius,
+                <lb ed="#D" n="95"/>quod intelligitur. Quemadmodum forma domus,
+                <lb ed="#D" n="96"/>quae est in mente artificis, est eiusdem speciei cum
+                <lb ed="#D" n="97"/>domo ad extra; &amp; inde colligit, quod angelus per
+                <lb ed="#D" n="98"/>propriam substantiam non potest attingere
+                diui<lb ed="#D" n="99" break="no"/>nam essentiam, quoniam differunt plusquam
+                gene<lb ed="#D" n="100" break="no"/>re &amp; sunt diuersi ordinis. Tunc est argumentum:
+                <lb ed="#D" n="101"/>Species rerum materialium abstractae a
+                phantasma<lb ed="#D" n="102" break="no"/>tibus non sunt eiusdem generis, nec eiusdem
+                ordi<lb ed="#D" n="103" break="no"/>nis cum rebus supernaturalibus, ergo indigemus
+                <lb ed="#D" n="104"/>alijs speciebus ad cognoscendas res supernaturales.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e968">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="initial"/> Propter haec argumenta aliqui viri docti
+                opi<lb ed="#D" n="106" break="no"/>nantur, quod ad intelligenda mysteria gratiae:
+                <lb ed="#D" n="107"/>sunt necessariae species supernaturales &amp; infusae. Sed
+                <lb ed="#D" n="108"/>oppositum tenent communiter discipuli D. Th. quod,
+                <lb ed="#D" n="109"/>se ad cognoscendas veritates fidei non requiritur
+                <lb ed="#D" n="110"/>necessario species supernaturalis, sed sufficiunt
+                spe<lb ed="#D" n="111" break="no"/>cies abstractae a phantasmatibus simul cum lumine
+                <lb ed="#D" n="112"/>supernaturali. Et haec sententia est multo verior, &amp;
+                <lb ed="#D" n="113"/>probabilior. Et probatur primo ex D. Thom. supra
+                <lb ed="#D" n="114"/>quaest. 12. arti. 13. ad 2. vbi dicit, quod ex
+                phantas<lb ed="#D" n="115" break="no"/>matibus, vel a sensu acceptis secundum ordinem
+                <lb ed="#D" n="116"/>naturalem, vel diuinitus in imaginatione formalis,
+                <lb ed="#D" n="117"/>tanto excellentior cognitio habetur intellectualis,
+                <lb ed="#D" n="118"/>quanto lumen intelligibile fuerit fortius. Et sic per
+                <lb ed="#D" n="119"/>reuelationem ex phantasmatibus plenior cognitio
+                <lb ed="#D" n="120"/>accipitur ex impressione diuini luminis. Et in 2. 2.
+                <lb ed="#D" n="121"/>q. 173. arti. 2. codem modo philosophatur in eodem
+                <lb ed="#D" n="122"/>ordine ad cognitionem propheticam, quod
+                suffi<lb ed="#D" n="123" break="no"/>ciunt phantasmata simul cum lumine
+                supernatura<lb ed="#D" n="124" break="no"/>li. Similiter quaest. 8. de veri. ar. 9. ad 5. D. Thom.
+                <lb ed="#D" n="125"/>ait, quod angelus potest incipere cognoscere
+                ali<lb ed="#D" n="126" break="no"/>quid de nouo, sine eo quod acquirat nouas formas
+                <lb ed="#D" n="127"/>dupliciter. Primo, eo quod res actu existunt, &amp;
+                assi<lb ed="#D" n="128" break="no"/>milantur eorum formis intelligibilibus: Secundo
+                <lb ed="#D" n="129"/>per hoc quod species angelicae confortantur
+                ali<lb ed="#D" n="130" break="no"/>quando summe fortiori: &amp; isto modo cognoscit
+                <lb ed="#D" n="131"/>mysteria gratiae: sed quantum ad hoc idem
+                dicen<lb ed="#D" n="132" break="no"/>dum est de nobis &amp; de angelo, ergo. Eandem
+                do<lb ed="#D" n="133" break="no"/>ctrinam habet q. 12, de verit. art. 7. vbi dicit, quod
+                <lb ed="#D" n="134"/>aliquis potest habere cognitionem propheticam
+                <lb ed="#D" n="135"/>supernaturalem sine acquisitione nouarum
+                specie<lb ed="#D" n="136" break="no"/>rum per nouam ordinationem illarum, quae fit
+                lu<lb ed="#D" n="137" break="no"/>mine supernaturali prophetico, ergo haec sententia
+                <lb ed="#D" n="138"/>est D. Tho.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e1045">
+                Secundo probatur haec sententia. Nam
+                <lb ed="#D" n="139"/>paganus, qui negat hoc mysterium; Deus est trinus
+                <lb ed="#D" n="140"/>&amp; vnus, vel aliquod aliud; apprehendit haec mysteria
+                <pb ed="#D" n="418"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>per species naturales, cum non habeat aliquid
+                su<lb ed="#D" n="2" break="no"/>pernaturale. Tunc vltra: Illis speciebus, quibus res
+                <lb ed="#D" n="3"/>apprehenditur, iudicamus, vt constat, ergo homo
+                <lb ed="#D" n="4"/>per species naturales, quibus apprehendit haec
+                my<lb ed="#D" n="5" break="no"/>steria, potest de illis iudicare. Tertio. Puer
+                baptiza<lb ed="#D" n="6" break="no"/>tus habet habitum &amp; lumen fidei, qui tamen non
+                <lb ed="#D" n="7"/>potest exire in actum, nisi proponantur illi &amp;
+                expli<lb ed="#D" n="8" break="no"/>centur mysteria fidei, ergo signum manifestum est,
+                <lb ed="#D" n="9"/>quod simul cum lumine fider non infunduntur illi
+                <lb ed="#D" n="10"/>species supernaturales, &amp; ex consequenti sufficiunt
+                <lb ed="#D" n="11"/>acquisitae. Probatur consequentia. Quoniam si
+                habe<lb ed="#D" n="12" break="no"/>ret habitum &amp; species, posset exire in actum,
+                quan<lb ed="#D" n="13" break="no"/>do vellet. quarto. Species naturales sunt sufficientes
+                <lb ed="#D" n="14"/>ad huiusmodi cognitionem, ergo infusae non sunt
+                <lb ed="#D" n="15"/>necessariae. Consequentia est bona, &amp; antecedens
+                <lb ed="#D" n="16"/>probatur. Nam per speciem hominis naturalem, &amp;
+                <lb ed="#D" n="17"/>per speciem (quaecunque illa sit) qua cognoscit
+                <lb ed="#D" n="18"/>Deum, potest homo cognoscere hoc mysterium,
+                <lb ed="#D" n="19"/>Deus est homo.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e1097">
+                <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta in oppositum respondetur. Ad
+                <lb ed="#D" n="21"/>primum dico, quod cum mysteria gratiae
+                in<lb ed="#D" n="22" break="no"/>telligantur cum ordine &amp; proportione ad ipsas res
+                <lb ed="#D" n="23"/>naturales, vt docet D. Tho. super q. 81. ar. 2. inde est,
+                <lb ed="#D" n="24"/>quod per speciem naturalem vnitatis &amp; trinitatis,
+                <lb ed="#D" n="25"/>possumus cognoscere mysterium trinitatis, non
+                <lb ed="#D" n="26"/>quidem prout in se est, sed prout est cognoscibile a
+                <lb ed="#D" n="27"/>nobis in hac vita. Et per hoc etiam patet ad
+                confir<lb ed="#D" n="28" break="no"/>mationem primi argumenti.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e1121">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur
+                con<lb ed="#D" n="30" break="no"/>cedendo antecedens, quod scilicet cognitio
+                myste<lb ed="#D" n="31" break="no"/>riorum supernaturalium sit supernaturalis: negatur
+                <lb ed="#D" n="32"/>tamen consequentia. Pro cuius intelligentia
+                notan<lb ed="#D" n="33" break="no"/>dum est, quod species, quae est principium illius
+                co<lb ed="#D" n="34" break="no"/>gnitionis, potest considerari dupliciter. Vno modo
+                <lb ed="#D" n="35"/>absolute, &amp; secundum id quod habet ex natura sua,
+                <lb ed="#D" n="36"/>&amp; se-undum hanc rationem non habet, quod sit
+                <lb ed="#D" n="37"/>principium cognitionis mysteriorum gratiae. Alio
+                <lb ed="#D" n="38"/>modo potest considerari secundum id, quod habet
+                <lb ed="#D" n="39"/>ex coniunctione ad lumen supernaturale: &amp;
+                secun<lb ed="#D" n="40" break="no"/>dum hanc rationem habet, quod sit principium
+                ta<lb ed="#D" n="41" break="no"/>lis cognitionis. Exemplum potest esse in ipsomet
+                in<lb ed="#D" n="42" break="no"/>tellectu, qui quamuis sit potentia naturalis, tamen
+                <lb ed="#D" n="43"/>vt eleuatur per formam &amp; lumen supernaturale,
+                ha<lb ed="#D" n="44" break="no"/>bet cognitionem circa mysteria supernaturalia, imo
+                <lb ed="#D" n="45"/>videt ipsum Deum.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e1161">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem respondetur primo, quod
+                <lb ed="#D" n="47"/>cognitionis supernaturalis principium
+                specificati<lb ed="#D" n="48" break="no"/>uum est species naturalis, non vt naturalis est, sed vt
+                <lb ed="#D" n="49"/>eleuata ex coniunctione ad lumen supernaturale, &amp;
+                <lb ed="#D" n="50"/>vt sic, est supernaturalis. Secundo respondetur, quod
+                <lb ed="#D" n="51"/>cognitio nostra supernaturalis potest habere
+                spe<lb ed="#D" n="52" break="no"/>ciem veluti materialem, ab aliquo naturali. Pro
+                cu<lb ed="#D" n="53" break="no"/>ius intelligentia aduertendum est, quod in actibus
+                <lb ed="#D" n="54"/>&amp; habitibus, aliquando id, quod est specificatiuum,
+                <lb ed="#D" n="55"/>&amp; formale respectu vnius, est materiale respectu
+                al<lb ed="#D" n="56" break="no"/>terius, v quod. Cognitio hominis, &amp; cognitio equi,
+                dif<lb ed="#D" n="57" break="no"/>ferunt specie in ordine ad obiecta, &amp; in ordine ad
+                <lb ed="#D" n="58"/>species: haec tamen diuersitas specifica materialis est
+                <lb ed="#D" n="59"/>respectu habitus philosophiae, qui tendit in illa sub
+                <lb ed="#D" n="60"/>vnica ratione. Ita in proposito, species, quae
+                desu<lb ed="#D" n="61" break="no"/>mitur ex cognitione supernaturali a specie
+                natu<lb ed="#D" n="62" break="no"/>rali, est materialis respectu illius, quae desumitur a
+                <lb ed="#D" n="63"/>lumine supernaturali. Et non est inconueniens,
+                <lb ed="#D" n="64"/>quod cognitio naturalis &amp; supernaturalis sint
+                eius<lb ed="#D" n="65" break="no"/>dem speciei materialiter loquendo, vt patet in actu
+                <lb ed="#D" n="66"/>fidei, imo &amp; visionis beatificae, qui sunt eiusdem
+                <lb ed="#D" n="67"/>speciei cum quacunque cognitione naturali in
+                or<lb ed="#D" n="68" break="no"/>dine ad intellectum.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e1214">
+                <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod habitus
+                superna<lb ed="#D" n="70" break="no"/>turales habent vicem potentiae. In hoc enim
+                distin<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>guuntur a naturalibus, quod habitus naturales
+                po<lb ed="#D" n="72" break="no"/>nuntur, vt melius &amp; facilius producatur actus, non
+                <lb ed="#D" n="73"/>vt simpliciter producatur. Habitus vero
+                supernatu<lb ed="#D" n="74" break="no"/>rales ponuntur ad simpliciter operandum,
+                quo<lb ed="#D" n="75" break="no"/>niam potentia naturalis secundum suam naturam
+                <lb ed="#D" n="76"/>non habet virtutem ad producendum illum Et
+                i<lb ed="#D" n="77" break="no"/>deo si actus est supernaturalis, necessario debet
+                po<lb ed="#D" n="78" break="no"/>ni habitus supernaturalis; praecipue quoniam
+                spe<lb ed="#D" n="79" break="no"/>cies formalis desumitur a lumine, &amp; ab aliquo
+                su<lb ed="#D" n="80" break="no"/>pernaturali. Caeterum species ponitur ad determi.
+                <lb ed="#D" n="81"/>nandum potentiam quantum ad obiectum, &amp;
+                <lb ed="#D" n="82"/>quantum ad speciem veluti naturalem. Quae
+                om<lb ed="#D" n="83" break="no"/>nia fieri possunt per speciem veluti naturalem. Ad
+                <lb ed="#D" n="84"/>confirmationem respondetur, quod principium
+                to<lb ed="#D" n="85" break="no"/>tale cognitionis supernaturalis est species prout
+                <lb ed="#D" n="86"/>stat sub lumine supernaturali. Hoc autem
+                princi<lb ed="#D" n="87" break="no"/>pium supernaturale iest.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e1260">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum argumentum respondetur, quod
+                <lb ed="#D" n="89"/>quia in cognitione supernaturali semper
+                admisce<lb ed="#D" n="90" break="no"/>tur aliquid naturale, ideo cognitio supernaturalis
+                <lb ed="#D" n="91"/>habet latitudinem, &amp; est magis vel minus
+                superna<lb ed="#D" n="92" break="no"/>turalis, secundum quod magis vel minus
+                admisce<lb ed="#D" n="93" break="no"/>tur illi de aliquo naturali. Visio vero beata inter
+                <lb ed="#D" n="94"/>cognitiones supernaturales tenet supremum locum;
+                <lb ed="#D" n="95"/>&amp; ita est supernaturalis &amp; ex parte speciei, &amp;
+                so<lb ed="#D" n="96" break="no"/>lum habet naturalitatis (quod excusari non potest
+                <lb ed="#D" n="97"/>) s. quod procedit a potentia naturali. Cognitio
+                <lb ed="#D" n="98"/>vero mysteriorum fidei, quae habetur in hac vita, non
+                <lb ed="#D" n="99"/>est tam supernaturalis: &amp; ideo non est necessarium,
+                <lb ed="#D" n="100"/>vt fiat per species supernaturales. Vide Caieta. in
+                <lb ed="#D" n="101"/>2. 2. q. 171. art. 2. ad 3.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e1294">
+                Ad confirmationem
+                respon<lb ed="#D" n="102" break="no"/>detur, quod scientia illa infusa animae Christi
+                deri<lb ed="#D" n="103" break="no"/>uatur a scientia beata: &amp; ita sicut cognitio beata
+                <lb ed="#D" n="104"/>est supernaturalis ex parte speciei &amp; luminis, ita
+                <lb ed="#D" n="105"/>cognitio infusa animae Christi. De quo non est
+                prae<lb ed="#D" n="106" break="no"/>sentis instituti disputare.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e1307">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum argumentum multa dicit Ferrar.
+                <lb ed="#D" n="108"/>in illo capi. 49. circa fin. &amp; in 2. lib. c. 98. Sed
+                res<lb ed="#D" n="109" break="no"/>pondetur breuiter. Primo, quod species
+                intelligi<lb ed="#D" n="110" break="no"/>bilis &amp; illud, quod repraesentat adaequate &amp;
+                forma<lb ed="#D" n="111" break="no"/>liter, debent esse eiusdem ordinis &amp; eiusdem
+                na<lb ed="#D" n="112" break="no"/>turae. Hoc autem non est necessarium respectu
+                il<lb ed="#D" n="113" break="no"/>lius, quod repraesentat secundario &amp; inadaequate,
+                <lb ed="#D" n="114"/>ver. gr. Essentia diuina repraesentat adaequate
+                se<lb ed="#D" n="115" break="no"/>ipsam, creaturas vero secundario &amp; inadaequate.
+                <lb ed="#D" n="116"/>Propterea non oportet, quod sit eiusdem ordinis
+                <lb ed="#D" n="117"/>&amp; naturae cum creaturis.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e1335">
+                Praeterea, Species
+                intel<lb ed="#D" n="118" break="no"/>ligibilis, per quam angelus superior
+                comprehen<lb ed="#D" n="119" break="no"/>dit naturam animalis, quam adaequate
+                repraesen<lb ed="#D" n="120" break="no"/>tat, est eiusdem ordinis &amp; naturae cum animali:
+                <lb ed="#D" n="121"/>caeterom, quamuis repraesentet inadaequate &amp; se
+                <lb ed="#D" n="122"/>cun dario hominem &amp; leonem, non oportet, quod
+                <lb ed="#D" n="123"/>sit eiusdem naturae cum illis. Secundo
+                responde<lb ed="#D" n="124" break="no"/>tur, quod similitudo, qua cognoscitur res
+                secun<lb ed="#D" n="125" break="no"/>dum substantiam, id est, perfecte &amp; quidditatiue,
+                <lb ed="#D" n="126"/>debet esse eiusdem ordinis &amp; naturae cum
+                reprae<lb ed="#D" n="127" break="no"/>sentata. Ex quo recte colligit Di. Thom, quod
+                an<lb ed="#D" n="128" break="no"/>gelus per suam substantiam, non potest
+                cognosce<lb ed="#D" n="129" break="no"/>re Deum per essentiam, cum tamen supra
+                quae<lb ed="#D" n="130" break="no"/>stione 56. articu. 3. concedat Diuus Thom. quod
+                <lb ed="#D" n="131"/>angelus per suam substantiam cognoscit Deum
+                a<lb ed="#D" n="132" break="no"/>liquo modo &amp; non per species rerum materialium
+                <lb ed="#D" n="133"/>Hac doctrina supposita respondetur ad
+                argumen<lb ed="#D" n="134" break="no"/>tum, quod ad cognoscendas res supernaturales,
+                <lb ed="#D" n="135"/>&amp; ad credendum ita esse sicut fides docet,
+                suffe<lb ed="#D" n="136" break="no"/>ciunt species abstractae a phantasmatibus, quadt
+                <lb ed="#D" n="137"/>uis admittamus, quod non sufficerent ad
+                cognol<lb ed="#D" n="138" break="no"/>cendas res illas supernaturales quidditatiue. Nan
+                <lb ed="#D" n="139"/>cognitio rerum supernaturalium per fidem
+                quam<lb ed="#D" n="140" break="no"/>uis sit certissima, &amp; infallibilis, non tamen
+                <pb ed="#D" n="419"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>est quidditatiua &amp; euidens: &amp; propterea sufficiunt
+                <lb ed="#D" n="2"/>species, quae immediate repraesentant quiddditates
+                <lb ed="#D" n="3"/>materiales; quemadmodum ad cognoscendum
+                <lb ed="#D" n="4"/>Deum a posteriori sufficiunt species quidditatum
+                <lb ed="#D" n="5"/>materialiumi.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e1403">
+                <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Quod si quis obijciat. Conceptus, quem
+                for<lb ed="#D" n="7" break="no"/>mamus de rebus fidei, est ordinis supernaturalis,
+                <lb ed="#D" n="8"/>ergo etiam species intelligibilis. Respondetur
+                ne<lb ed="#D" n="9" break="no"/>gando consequentiam. Ratio est, quoniam species
+                <lb ed="#D" n="10"/>mtelligibilis sumitur originaliter ex rebus
+                sensibili<lb ed="#D" n="11" break="no"/>bus; conceptus vero est terminus &amp; effectus
+                pro<lb ed="#D" n="12" break="no"/>ductus per actum fidei. Quapropter sicut actus
+                fi<lb ed="#D" n="13" break="no"/>dei est supernaturalis, ita etiam &amp; conceptus:
+                quo<lb ed="#D" n="14" break="no"/>niam actio &amp; effectus vningcus, eiusdem ordinis
+                <lb ed="#D" n="15"/>debent esse. Hoc autem verum est etiamsi
+                conce<lb ed="#D" n="16" break="no"/>ptus distinguantur realiten ab actu intelligendi,
+                si<lb ed="#D" n="17" break="no"/>cut habet probabilior sententia.
+              </p>
+              <p xml:id="dbzsth-b2hmc8-d1e1433">
+                <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Aduertendum tamen est, quod quamuis iuxta
+                <lb ed="#D" n="19"/>dicta requirantur species infusae ad cognoscendas
+                <lb ed="#D" n="20"/>res supernaturales, non tamen propter hoc
+                nega<lb ed="#D" n="21" break="no"/>mus, quod aliquando infundantur a Deo tales
+                spe<lb ed="#D" n="22" break="no"/>cies siue in intellectu, siue in phantasia. Quin
+                po<lb ed="#D" n="23" break="no"/>tius illud concedit expresse D. Thom. in locis
+                su<lb ed="#D" n="24" break="no"/>pra citatis, ex quaest. 12. &amp; ex 22. &amp; in 3. partequ.
+                <lb ed="#D" n="25"/>11. art. 1.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

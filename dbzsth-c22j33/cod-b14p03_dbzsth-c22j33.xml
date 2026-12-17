@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 28</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 28</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="430"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c22j33"><!-- p2p2q28 -->
+        <head xml:id="dbzsth-c22j33-Hd1e101">Quaestio 28</head>
+        <head xml:id="dbzsth-c22j33-Hd1e103" type="question-title">De gaudio</head>
+        <p xml:id="dbzsth-c22j33-d1e106">
+          <lb ed="#D" n="18"/>QUAESTIO XXUIII.
+          <lb ed="#D" n="19"/>De gaudio.
+        </p>
+        <p xml:id="dbzsth-c22j33-d1e113">
+          <lb ed="#D" n="20"/>Mic incipit s. Thomas considerare de effectibus qui
+          <lb ed="#D" n="21"/>consequuntur actum charitatis. Et primo de
+          in<lb ed="#D" n="22" break="no"/>terioribus per tres quaestiones sequentes.
+        </p>
+        <p xml:id="dbzsth-c22j33-d1e122">
+          <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est, de effectibus,
+          con<lb ed="#D" n="24" break="no"/>sequentibus charitatis actum principalem,
+          <lb ed="#D" n="25"/>qui est dilectio. Et primo de effectibus
+          interiori<lb ed="#D" n="26" break="no"/>bus. Secundo de exterioribus.
+        </p>
+        <div xml:id="dbzsth-c22j33-Dd1e135">
+          <head xml:id="dbzsth-c22j33-Hd1e137">Articulus 1</head>
+          <head xml:id="dbzsth-c22j33-Hd1e139" type="question-title">Utrum gaudium in nobis sit effectus caritatis</head>
+          <p xml:id="dbzsth-c22j33-d1e142">
+            <lb ed="#D" n="27"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="28"/>Vtrum gaudium in nobis sit effectus
+            <lb ed="#D" n="29"/>charitatis?
+          </p>
+          <div xml:id="dbzsth-c22j33-Dd1e151">
+            <head xml:id="dbzsth-c22j33-Hd1e153">Summa textus</head>
+            <p xml:id="dbzsth-c22j33-d1e155">
+              <lb ed="#D" n="30"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c22j33-d1e160">
+              <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua, &amp; ratio eius aperta in
+              ar<lb ed="#D" n="32" break="no"/>ticulo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c22j33-Dd1e169">
+            <head xml:id="dbzsth-c22j33-Hd1e171">Commentarium</head>
+            <p xml:id="dbzsth-c22j33-d1e173">
+              <lb ed="#D" n="33"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c22j33-d1e178">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="initial"/> Nota primo, differentiam esse inter gaudium
+              <lb ed="#D" n="35"/>&amp; delectationem. Nam delectatio est
+              com<lb ed="#D" n="36" break="no"/>munis rationalibus &amp; irrationalibus creaturis;
+              <lb ed="#D" n="37"/>vnde proprie in brutis est delectatio; gaudium
+              ve<lb ed="#D" n="38" break="no"/>ro est proprium creaturae rationalis, &amp; quod est in
+              <lb ed="#D" n="39"/>brutis in parte sensitiua delectatio, est in hominibus
+              <lb ed="#D" n="40"/>in parte intellectiua gaudium. De quo S. Thomas
+              <lb ed="#D" n="41"/>1. 2. quaestione 21. per totam.
+            </p>
+            <p xml:id="dbzsth-c22j33-d1e199">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Secundo nota, quod gaudium non videtur esse
+              <lb ed="#D" n="43"/>velle vel nolle, sed potius est effectus volitionis.
+              <lb ed="#D" n="44"/>Dico tamen, quod si volitio sit acceptatio, potest
+              <lb ed="#D" n="45"/>dici, quod gaudium sit volitio, &amp; tristitia nolitio.
+              <lb ed="#D" n="46"/>Sed magis proprie loquendo gaudium non est
+              <lb ed="#D" n="47"/>volitio sed tantum effectus volitionis. Vnde dico,
+              <lb ed="#D" n="48"/>quod gaudium proprie est effectus amoris, qui
+              na<lb ed="#D" n="49" break="no"/>turaliter sequitur ad praesentiam rei amatae, &amp;
+              tri<lb ed="#D" n="50" break="no"/>stitia e contra: itaque sequitur sicut propria passio
+              <lb ed="#D" n="51"/>ad essentiam. Sicut etiam in gustu bene disposito
+              <lb ed="#D" n="52"/>ex contactu dulcedinis sequitur delectatio; ita in
+              <lb ed="#D" n="53"/>voluntate ex bona dispositione voluntatis ad rem
+              <lb ed="#D" n="54"/>amaram sequitur delectatio. Ex quo sequitur, quod
+              <lb ed="#D" n="55"/>gaudium non est meritorium secundum se, sed
+              sa<lb ed="#D" n="56" break="no"/>tis est, quod in sua causa proxima gaudium sit
+              libe<lb ed="#D" n="57" break="no"/>rum. Sicut poena famis, quam patitur ieiunans, est
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="58"/>I meritoria, licet sequatur naturaliter ad ablationem
+              <lb ed="#D" n="59"/>panis, quia libere volo non comedere.
+            </p>
+            <p xml:id="dbzsth-c22j33-d1e244">
+              <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Tertio aduerte maxime in tota ista quaestione,
+              <lb ed="#D" n="61"/>quod optima coniectura ad cognoscendum, an
+              ho<lb ed="#D" n="62" break="no"/>mo sit in gratia, est gaudere de bonis diuinis, &amp;
+              tri<lb ed="#D" n="63" break="no"/>stari de malis.
+            </p>
+            <p xml:id="dbzsth-c22j33-d1e257">
+              <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Denique nota cum Caietano, quod charitas
+              <lb ed="#D" n="65"/>ex hoc quod est amor Dei, parit gaudium
+              secun<lb ed="#D" n="66" break="no"/>dum vtramque ratione, scilicet, amicitiae &amp;
+              concu<lb ed="#D" n="67" break="no"/>piscentiae, seu de ipso Deo in se, &amp; de praesentia
+              <lb ed="#D" n="68"/>eius. Nam ex natura rei amatae, scilicet Dei, habet,
+              <lb ed="#D" n="69"/>quod non gaudere possit nisi de bono diuino, quia
+              <lb ed="#D" n="70"/>bono diuino nihil damni accidere potest, sed
+              sem<lb ed="#D" n="71" break="no"/>per optimum &amp; immutabile; ac per hoc semper
+              <lb ed="#D" n="72"/>materia gaudij est apud amantem. Et ex natura
+              ta<lb ed="#D" n="73" break="no"/>lis amoris Dei, qualem significat charitas, habet
+              <lb ed="#D" n="74"/>quod Deum praesentem faciat amanti secundum
+              <lb ed="#D" n="75"/>nobilissimum effectum, secundum, scilicet
+              chari<lb ed="#D" n="76" break="no"/>tatem &amp; gratiam eleuantem creaturam in Deitatis
+              <lb ed="#D" n="77"/>consortium. Et propter huiusmodi praesentiam
+              a<lb ed="#D" n="78" break="no"/>mati parit etiam gaudium magnum. Sed primum
+              <lb ed="#D" n="79"/>est maius &amp; essentialius charitati, quia est de Deo
+              <lb ed="#D" n="80"/>in se directe. Augetur quoque primum gaudium
+              <lb ed="#D" n="81"/>ex materia secundi, scilicet, tali praesentia Dei in
+              <lb ed="#D" n="82"/>anima, dum in sanctificationem diuini nominis, in
+              <lb ed="#D" n="83"/>regnum Dei, in voluntatis diuinae
+              expletionem<lb ed="#D" n="84" break="no"/>rerorquetur. Haec enim tam in se quam in proximo
+              <lb ed="#D" n="85"/>maxime materia gaudij explentis desiderium
+              a<lb ed="#D" n="86" break="no"/>mantis Deum sunt: sicut bonum est in seipso
+              ma<lb ed="#D" n="87" break="no"/>teria gaudij complentis amorem complacentiae
+              <lb ed="#D" n="88"/>Dei. Hoc enim non desiderat charitas, sed amat, &amp;
+              <lb ed="#D" n="89"/>complacet ei. Illa vero desiderat, quia esse, &amp; non esse
+              <lb ed="#D" n="90"/>possunt. Charitas ergo vt sic facit gaudium his modis.
+              <lb ed="#D" n="91"/>Quomodo autem faciat etiam gaudium ex
+              com<lb ed="#D" n="92" break="no"/>muni ratione qua est amor faciens amatum in
+              a<lb ed="#D" n="93" break="no"/>mante, &amp; e conuerso, ex coumunibus dictis in
+              <lb ed="#D" n="94"/>praecedentibus sumere potes, &amp; applicare.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c22j33-Dd1e330">
+          <head xml:id="dbzsth-c22j33-Hd1e332">Articulus 2</head>
+          <head xml:id="dbzsth-c22j33-Hd1e334" type="question-title">Utrum gaudium spirituale, quod ex caritate causatur, recipiat admixtionem tristitiae</head>
+          <p xml:id="dbzsth-c22j33-d1e337">
+            <lb ed="#D" n="95"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="96"/>Vtrum gaudium spirituale, quod ex charitate
+            <lb ed="#D" n="97"/>causatur, recipiat admixtionem
+            <lb ed="#D" n="98"/>tristitia?
+          </p>
+          <div xml:id="dbzsth-c22j33-Dd1e348">
+            <head xml:id="dbzsth-c22j33-Hd1e350">Summa textus</head>
+            <p xml:id="dbzsth-c22j33-d1e352">
+              <lb ed="#D" n="99"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c22j33-d1e357">
+              <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Gaudium, quo gaudemus de bous
+              <lb ed="#D" n="101"/>diuino secundum se considerato, non patitur
+              tristitie<lb ed="#D" n="102" break="no"/>permixtionem. Ratio est. Quia bonum diuinum, de
+              <lb ed="#D" n="103"/>quo est tale gaudium, non potest mali adm ixrionem habere.
+            </p>
+            <p xml:id="dbzsth-c22j33-d1e369">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Gaudium, quo gaudemus de bons
+              di<lb ed="#D" n="105" break="no"/>uino, prout in nobis participatur, potest habere tristitiae per
+              <lb ed="#D" n="106"/>mixtionem. Ratio est. Quia talis participatio potest impediri
+              <lb ed="#D" n="107"/>per aliquod contrarium, ergo ex hac parte gaudium
+              charita<lb ed="#D" n="108" break="no"/>tis potest habere permixtionem tristitiae.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c22j33-Dd1e385">
+          <head xml:id="dbzsth-c22j33-Hd1e387">Articulus 3</head>
+          <head xml:id="dbzsth-c22j33-Hd1e389" type="question-title">Utrum spirituale gaudium, quod ex caritate causatur, possit in nobis impleri</head>
+          <p xml:id="dbzsth-c22j33-d1e392">
+            <lb ed="#D" n="109"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="110"/>Vtrum spirituale gaudium, quod ex charitate
+            causa<lb ed="#D" n="111" break="no"/>tur, possit in nobis impleri?
+          </p>
+          <div xml:id="dbzsth-c22j33-Dd1e401">
+            <head xml:id="dbzsth-c22j33-Hd1e403">Summa textus</head>
+            <p xml:id="dbzsth-c22j33-d1e405">
+              <lb ed="#D" n="112"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c22j33-d1e410">
+              <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est vnica. Gaudium charitatis in nobis mn
+              <lb ed="#D" n="114"/>pleri non potest in via: implebitur autem in patri
+              <lb ed="#D" n="115"/>ita vt illud gaudium sit omnium desiderieru
+              <lb ed="#D" n="116"/>quies. Rationem huius conclusionis eleganti discursa ast
+              <lb ed="#D" n="117"/>gnat D. Thomas in articulo, vide eius literam.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c22j33-Dd1e426">
+          <head xml:id="dbzsth-c22j33-Hd1e428">Articulus 4</head>
+          <head xml:id="dbzsth-c22j33-Hd1e430" type="question-title">Utrum gaudium sit virtus</head>
+          <p xml:id="dbzsth-c22j33-d1e433">
+            <pb ed="#D" n="431"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="2"/>Fgrum gaudium sit virtus?
+          </p>
+          <div xml:id="dbzsth-c22j33-Dd1e444">
+            <head xml:id="dbzsth-c22j33-Hd1e446">Summa textus</head>
+            <p xml:id="dbzsth-c22j33-d1e448">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c22j33-d1e453">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est vnica. Gaudium non est aliqua vinus
+              <lb ed="#D" n="5"/>a charitate distincta: sed est quidam charitatis
+              4<lb ed="#D" n="6" break="no"/>ctus siue effectus.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c22j33-Dd1e464">
+            <head xml:id="dbzsth-c22j33-Hd1e466">Commentarium</head>
+            <p xml:id="dbzsth-c22j33-d1e468">
+              <lb ed="#D" n="7"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c22j33-d1e473">
+              <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo nota cum Caietano in solutione
+              <lb ed="#D" n="9"/>ad primum, quod dupliciter posset impediri,
+              <lb ed="#D" n="10"/>quod tristitia non esset speciale aliquod vitium.
+              <lb ed="#D" n="11"/>Primo si daretur aliquod speciale vitium circa
+              a<lb ed="#D" n="12" break="no"/>morem, ad quem sequitur illa tristitia, &amp; hoc
+              im<lb ed="#D" n="13" break="no"/>pedimentum in litera tollitur ex hoc, quod amor
+              <lb ed="#D" n="14"/>sui, ex quo sequuntur quaedam specialia vitia
+              tristi<lb ed="#D" n="15" break="no"/>tiae, non est speciale, sed generale vitium &amp; radix
+              <lb ed="#D" n="16"/>vitiorum. Alio modo si daretur aliquod speciale
+              <lb ed="#D" n="17"/>vitium circa odium boni eiusdem rationis cum
+              de<lb ed="#D" n="18" break="no"/>lectabili, cui opponitur tristitia illa, quae est
+              specia<lb ed="#D" n="19" break="no"/>le vitium. Tunc enim illud vitium circa odium
+              ha<lb ed="#D" n="20" break="no"/>beret se ad tristitiam, sicut charitatis virtus ad
+              gau<lb ed="#D" n="21" break="no"/>dium. Sequitur enim tristitia ad odium, sicut
+              gau<lb ed="#D" n="22" break="no"/>dium ad charitatem. Et licet in litera hoc
+              impedi<lb ed="#D" n="23" break="no"/>mentum non explicetur; implicite tamen in
+              proxi<lb ed="#D" n="24" break="no"/>mo impedimento dictum est, quia sunt
+              impedi<lb ed="#D" n="25" break="no"/>menta eiusdem rationis, scilicet, si haberetur
+              vi<lb ed="#D" n="26" break="no"/>tium speciale circa priorem actum eiusdem
+              ratio<lb ed="#D" n="27" break="no"/>nis; tunc tristitia non poneretur speciale vitium.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

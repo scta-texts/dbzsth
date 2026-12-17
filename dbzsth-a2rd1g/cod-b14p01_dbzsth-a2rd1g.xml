@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 31</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 31</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="357"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2rd1g"><!-- p1q31 -->
+        <head xml:id="dbzsth-a2rd1g-Hd1e101">Quaestio 31</head>
+        <head xml:id="dbzsth-a2rd1g-Hd1e103" type="question-title">De iis quae ad unitatem vel pluralitatem pertinent in divinis</head>
+        <p xml:id="dbzsth-a2rd1g-d1e106">
+          <pb ed="#D" n="357"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>QVAESTIO XXXI.
+          <lb ed="#D" n="2"/>De ijs, quae ad vnitatem vel
+          plurali<lb ed="#D" n="3" break="no"/>tatem pertinent in diuinis.
+        </p>
+        <div xml:id="dbzsth-a2rd1g-Dd1e119">
+          <head xml:id="dbzsth-a2rd1g-Hd1e121">Commentarium</head>
+          <p xml:id="dbzsth-a2rd1g-d1e123">
+            <lb ed="#D" n="4"/>COMMENTARIVM.
+          </p>
+          <p xml:id="dbzsth-a2rd1g-d1e128">
+            <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="initial"/> Haec etiam quaestio satis aperta est.
+            Cir<lb ed="#D" n="6" break="no"/>ca quam aduerte cum Durando in
+            pri<lb ed="#D" n="7" break="no"/>mo distinctione nona, quaestio. prima,
+            <lb ed="#D" n="8"/>quod quaedam nomina olim non
+            fue<lb ed="#D" n="9" break="no"/>runt recepta a sanctis patribus, dum fieret sermo
+            <lb ed="#D" n="10"/>de Trinitatis mysterio, non propter
+            repugnan<lb ed="#D" n="11" break="no"/>tiam significationis ipsorum nominum, sed quia
+            <lb ed="#D" n="12"/>propter malitiam haereticorum poterant offerre
+            <lb ed="#D" n="13"/>occasionem errandi. Vnde Diuus Hilarius, vt
+            re<lb ed="#D" n="14" break="no"/>fert Diuus Thomas artic. 2. negabat Deum esse
+            sin<lb ed="#D" n="15" break="no"/>gularem, aut vnicum propter errorem Sabellij
+            con<lb ed="#D" n="16" break="no"/>fundentis diuinas personas, &amp; per vnicum Deum,
+            <lb ed="#D" n="17"/>intelligentis incommunicabilitatem diuinae nature.
+            <lb ed="#D" n="18"/>Caeterum cum huiusmodi, errores sint ab Ecclesia
+            <lb ed="#D" n="19"/>extirpati libere, &amp; absque distinctione asserimus,
+            <lb ed="#D" n="20"/>Deum esse singularissimum &amp; vnicum, quia istis
+            <lb ed="#D" n="21"/>vocibus non negatur pluralitas personarum, sed
+            <lb ed="#D" n="22"/>deitatis vnitas exprimitur. Reliqua vide in Diuo
+            <lb ed="#D" n="23"/>Thom.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

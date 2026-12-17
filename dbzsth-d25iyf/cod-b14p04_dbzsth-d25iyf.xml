@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 76</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 76</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p04">Douai, 1615, Vol. 4</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="266"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-d25iyf"><!-- p2p2q76 -->
+        <head xml:id="dbzsth-d25iyf-Hd1e101">Quaestio 76</head>
+        <head xml:id="dbzsth-d25iyf-Hd1e103" type="question-title">De maledictione</head>
+        <p xml:id="dbzsth-d25iyf-d1e106">
+          <lb ed="#D" n="52"/>QUAESTIO LXXUI.
+          <lb ed="#D" n="53"/>De Maledictione.
+        </p>
+        <p xml:id="dbzsth-d25iyf-d1e113">
+          <lb ed="#D" n="54"/>Postea considerandum est de maledictione. El
+          <lb ed="#D" n="55"/>circa hoc quaeruntur quatuor.
+        </p>
+        <div xml:id="dbzsth-d25iyf-Dd1e120">
+          <head xml:id="dbzsth-d25iyf-Hd1e122">Articulus 1</head>
+          <head xml:id="dbzsth-d25iyf-Hd1e124" type="question-title">Utrum liceat maledicere aliquem</head>
+          <p xml:id="dbzsth-d25iyf-d1e127">
+            <lb ed="#D" n="56"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="57"/>Vtrum liceat maledicere aliquem?
+          </p>
+          <div xml:id="dbzsth-d25iyf-Dd1e134">
+            <head xml:id="dbzsth-d25iyf-Hd1e136">Summa textus</head>
+            <p xml:id="dbzsth-d25iyf-d1e138">
+              <lb ed="#D" n="58"/>CONCLVSIQ.
+            </p>
+            <p xml:id="dbzsth-d25iyf-d1e143">
+              <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="initial"/> Maledicere, animo maledicendi, optando, seu
+              impre<lb ed="#D" n="60" break="no"/>cando malum alicui, illicitum est.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d25iyf-Dd1e154">
+          <head xml:id="dbzsth-d25iyf-Hd1e156">Articulus 2</head>
+          <head xml:id="dbzsth-d25iyf-Hd1e158" type="question-title">Utrum liceat creaturam irrationalem maledicere</head>
+          <p xml:id="dbzsth-d25iyf-d1e161">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="61"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="62"/>Vtrum liceat creaturam irrationalem
+            <lb ed="#D" n="63"/>maledicere?
+          </p>
+          <div xml:id="dbzsth-d25iyf-Dd1e172">
+            <head xml:id="dbzsth-d25iyf-Hd1e174">Summa textus</head>
+            <p xml:id="dbzsth-d25iyf-d1e176">
+              <lb ed="#D" n="64"/>CONCLVSIO.
+            </p>
+            <p xml:id="dbzsth-d25iyf-d1e181">
+              <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="initial"/> Reaturis irrationalibus maledicere, vt Dei cata.
+              <lb ed="#D" n="66"/>rae funt, ad rationalem creaturam ordinatae,
+              bla<lb ed="#D" n="67" break="no"/>sphemia est: eis autem maledicere, ut in seipso
+              <lb ed="#D" n="68"/>unt, illicitum est, cum sit hoc otiosum &amp; vanum,
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d25iyf-Dd1e195">
+          <head xml:id="dbzsth-d25iyf-Hd1e197">Articulus 3</head>
+          <head xml:id="dbzsth-d25iyf-Hd1e199" type="question-title">Utrum maledicere sit peccatum mortale</head>
+          <p xml:id="dbzsth-d25iyf-d1e202">
+            <lb ed="#D" n="69"/>ARTICVLVS TERTIVS
+            <lb ed="#D" n="70"/>Vnum maledicere sit peccatum montale?
+          </p>
+          <div xml:id="dbzsth-d25iyf-Dd1e209">
+            <head xml:id="dbzsth-d25iyf-Hd1e211">Summa textus</head>
+            <p xml:id="dbzsth-d25iyf-d1e213">
+              <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="centred"/> CONCLVSIO.
+            </p>
+            <p xml:id="dbzsth-d25iyf-d1e219">
+              <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="initial"/> Aledicere formaliter, &amp; magnum imprecari
+              <lb ed="#D" n="73"/>malum, ex suo genere mortale vitium est:
+              venia<lb ed="#D" n="74" break="no"/>le autem esse potest, vel si leue sit malum, vel
+              <lb ed="#D" n="75"/>secundum animi leuem motum,
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d25iyf-Dd1e233">
+          <head xml:id="dbzsth-d25iyf-Hd1e235">Articulus 4</head>
+          <head xml:id="dbzsth-d25iyf-Hd1e237" type="question-title">Utrum maledicere sit gravius peccatum, quam detractio</head>
+          <p xml:id="dbzsth-d25iyf-d1e240">
+            <lb ed="#D" n="76"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="77"/>Vtrum maledicere sit grauius peccatum,
+            <lb ed="#D" n="78"/>quam detractio?
+          </p>
+          <div xml:id="dbzsth-d25iyf-Dd1e249">
+            <head xml:id="dbzsth-d25iyf-Hd1e251">Summa textus</head>
+            <p xml:id="dbzsth-d25iyf-d1e253">
+              <lb ed="#D" n="79"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d25iyf-d1e258">
+              <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> In expositionem huius quaestionis est prima cnclasine
+              <lb ed="#D" n="81"/>Maledictio, qua alteri malum imprecamur, est peccatum
+              <lb ed="#D" n="82"/>mortale ex genere suo. Verum est, quod Diuus
+              Thoma<lb ed="#D" n="83" break="no"/>artic. 1. dicit, quod maledichio potest accipi optatiue,
+              &amp;im<lb ed="#D" n="84" break="no"/>peratiue. In comuni tamen sermone accipitur oputiue
+              Pn<lb ed="#D" n="85" break="no"/>batur hoc dictum. Optare alteri malum est contra charitatim:
+              <lb ed="#D" n="86"/>ergo est peccatum mortale ex genere sue.
+            </p>
+            <p xml:id="dbzsth-d25iyf-d1e277">
+              <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Imprecari alteri malum
+              pupterbe<lb ed="#D" n="88" break="no"/>num vrite, &amp; honestum, non est peccatum: Vel impreran
+              <lb ed="#D" n="89"/>alteri malum, vt impleatur diuina iustitia, vel vt
+              percs<lb ed="#D" n="90" break="no"/>tor resipiscat. Et ira Prophetae aliquando impretantur
+              ma<lb ed="#D" n="91" break="no"/>lum. Psalm. 118. Confundantur superbi, qui inuste
+              iniqui<lb ed="#D" n="92" break="no"/>tatem fecerunt in me. Et Psalmo 108. Constitue super eum
+              <lb ed="#D" n="93"/>peccatorem, &amp; diabolus Stet a dextris cius. Has
+              imprecatio<lb ed="#D" n="94" break="no"/>nes Prophetarum explicat quadrapliciter Diu. Thomas, infra
+              <lb ed="#D" n="95"/>quaestio. 8 3. artic. 8. ad primum. Ex hoc sequitur, quod
+              ma<lb ed="#D" n="96" break="no"/>ledictio est imprecari alteri malum, nihil aliud curando, quod
+              <lb ed="#D" n="97"/>est velle alteri malum formaliter. Contra secundam
+              tonclu<lb ed="#D" n="98" break="no"/>fionem sunt aliqua argumenta. Primum est, quod licet
+              desi<lb ed="#D" n="99" break="no"/>derare licet facere: sed licet alteri desiderare malum, ut
+              im<lb ed="#D" n="100" break="no"/>pleatur diuina iustitia: ergo licet facere.
+            </p>
+            <p xml:id="dbzsth-d25iyf-d1e311">
+              <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Ex praecepto divino tenemur diligere
+              inimi<lb ed="#D" n="102" break="no"/>cos, &amp; illis benefacere: ergo non possumus 'illis optare
+              <lb ed="#D" n="103"/>malum.
+            </p>
+            <p xml:id="dbzsth-d25iyf-d1e322">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur primo,
+              negan<lb ed="#D" n="105" break="no"/>do maiorem. Nam priuata persona potest desiderare, ut fur
+              <lb ed="#D" n="106"/>puniatur a iudice: non tamen potest punire.
+            </p>
+            <p xml:id="dbzsth-d25iyf-d1e332">
+              <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Secundo respondetur, quod eo modo, quo possumus
+              de<lb ed="#D" n="108" break="no"/>siderare possumus facere, ita quod propositio maior faciat
+              i<lb ed="#D" n="109" break="no"/>stum sensum, quod si obiectum factibile a nobis est licitum
+              <lb ed="#D" n="110"/>in ipso facto, tunc desiderium talis obiecti est licitum. In
+              <lb ed="#D" n="111"/>hoc vero casu, licet desiderare, quod Deus hominem
+              pu<lb ed="#D" n="112" break="no"/>niat, &amp; ita Deo est licitum punire, non vero licet priuate
+              <lb ed="#D" n="113"/>persona punire hominem: vnde neque ipsi priuatae persona
+              li<lb ed="#D" n="114" break="no"/>cet desiderare.
+            </p>
+            <p xml:id="dbzsth-d25iyf-d1e353">
+              Ad secundum respondetur, quod tale
+              deside<lb ed="#D" n="115" break="no"/>rium non procedit ex maleuolentia, sed potius ex thanitate:
+              <pb ed="#D" n="267"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>nam desiderare alteri malum sub ratione boni melioris, non
+              <lb ed="#D" n="2"/>est absolute desiderare malum.
+            </p>
+            <p xml:id="dbzsth-d25iyf-d1e366">
+              <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Fliima conclusio. Filij valde debent timere
+              execratio<lb ed="#D" n="4" break="no"/>nes parentum, parentes item impijssimo faciunti,
+              execran<lb ed="#D" n="5" break="no"/>do filios, non quia verba parentum vim aliquam habeant:
+              <lb ed="#D" n="6"/>sed quia Deus aliquando id permittit propter peccata
+              pa<lb ed="#D" n="7" break="no"/>rentum, vel filiorum. De quo Diu. August. lib. 22. de
+              Ci<lb ed="#D" n="8" break="no"/>uitate capit. 8.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

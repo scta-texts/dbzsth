@@ -1,0 +1,791 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 73</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 73</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p04">Douai, 1615, Vol. 4</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="260"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-d21fuy"><!-- p2p2q73 -->
+        <head xml:id="dbzsth-d21fuy-Hd1e101">Quaestio 73</head>
+        <head xml:id="dbzsth-d21fuy-Hd1e103" type="question-title">De detractione</head>
+        <p xml:id="dbzsth-d21fuy-d1e106">
+          <lb ed="#D" n="47"/>QUAESTIO LXXIII.
+          <lb ed="#D" n="48"/>De Detractione.
+        </p>
+        <p xml:id="dbzsth-d21fuy-d1e113">
+          <lb ed="#D" n="49"/>Postea considerandum est de detractione. Et
+          <lb ed="#D" n="50"/>circa hoc quaeruntur quatuor.
+        </p>
+        <div xml:id="dbzsth-d21fuy-Dd1e120">
+          <head xml:id="dbzsth-d21fuy-Hd1e122">Articulus 1</head>
+          <head xml:id="dbzsth-d21fuy-Hd1e124" type="question-title">Utrum detractio convenienter definiatur, quod est denigratio alienae famae per verba</head>
+          <p xml:id="dbzsth-d21fuy-d1e127">
+            <lb ed="#D" n="51"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="52"/>Vtrum detractio conuenienter diffiniatur, quod est
+            <lb ed="#D" n="53"/>denigratio alienae fama per verba?
+          </p>
+          <div xml:id="dbzsth-d21fuy-Dd1e136">
+            <head xml:id="dbzsth-d21fuy-Hd1e138">Summa textus</head>
+            <p xml:id="dbzsth-d21fuy-d1e140">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="54"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d21fuy-d1e147">
+              <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d21fuy-Dd1e156">
+          <head xml:id="dbzsth-d21fuy-Hd1e158">Articulus 2</head>
+          <head xml:id="dbzsth-d21fuy-Hd1e160" type="question-title">Utrum detractio sit peccatum mortale</head>
+          <p xml:id="dbzsth-d21fuy-d1e163">
+            <lb ed="#D" n="56"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="57"/>Vtrum detractio sit peccatum mortale?
+          </p>
+          <div xml:id="dbzsth-d21fuy-Dd1e170">
+            <head xml:id="dbzsth-d21fuy-Hd1e172">Summa textus</head>
+            <p xml:id="dbzsth-d21fuy-d1e174">
+              <lb ed="#D" n="58"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d21fuy-d1e179">
+              <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d21fuy-Dd1e186">
+            <head xml:id="dbzsth-d21fuy-Hd1e188">Commentarium</head>
+            <p xml:id="dbzsth-d21fuy-d1e190">
+              <lb ed="#D" n="60"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-d21fuy-Dd1e195">
+              <head xml:id="dbzsth-d21fuy-Hd1e197">Dubium 1</head>
+              <head xml:id="dbzsth-d21fuy-Hd1e199" type="question-title">An revelare crimen occultum uni viro gravi et cordato sit peccatum mortale contra iustitiam</head>
+              <p xml:id="dbzsth-d21fuy-d1e202">
+                <lb ed="#D" n="61"/>Dubitatur in hoc articulo primo, An reuelare
+                <lb ed="#D" n="62"/>crimen occultum vni viro graui &amp; cordato,
+                <lb ed="#D" n="63"/>qui retinebit secretum, sit peccatum mortale
+                con<lb ed="#D" n="64" break="no"/>tra iustitiam? Prima sententia est Caietan. hic, quod
+                <lb ed="#D" n="65"/>non est peccatum mortale, &amp; adhibet exemplum de
+                <lb ed="#D" n="66"/>colloquijs, quae habentur inter virum, &amp; vxorem
+                <lb ed="#D" n="67"/>de peccatis filiorum: item de colloquijs, quae fiunt
+                <lb ed="#D" n="68"/>cum confessoribus reuelando crimen complicis.
+                <lb ed="#D" n="69"/>Haec sententia Caietani probatur his argumentis.
+                <lb ed="#D" n="70"/>Primo. Iste talis non laedit famam proximi, ergo non
+                <lb ed="#D" n="71"/>peccat mortaliter. Antecedens probatur. Nam
+                fa<lb ed="#D" n="72" break="no"/>ma est publica notitia, vnde infamia, quae illi
+                con<lb ed="#D" n="73" break="no"/>trariatur est publica notitia, quare non dicitur
+                ali<lb ed="#D" n="74" break="no"/>quis infamis, ex eo quod eius crimen sciatur ab vno
+                <lb ed="#D" n="75"/>vel a duobus: sed iste talis non laedit famam
+                publi<lb ed="#D" n="76" break="no"/>ce, ergo non infamat illum. Item etiam si laeditur in
+                <lb ed="#D" n="77"/>fama, laeditur leuiter, &amp; non impeditur a bonis
+                iu<lb ed="#D" n="78" break="no"/>ste consequendis, ergo non est peccatum mortale.
+                <lb ed="#D" n="79"/>Patet consequentia. Nam laesio famae leuis, est
+                tan<lb ed="#D" n="80" break="no"/>tum peccatum veniale. Vltimo. Si reuelare crimen
+                <lb ed="#D" n="81"/>occultum in tali casu esset peccatum, semper esset
+                <lb ed="#D" n="82"/>peccatum, quod manifeste falsum est, aliquando
+                <lb ed="#D" n="83"/>enim iusta de causa vxor reuelat crimen filiorum
+                <lb ed="#D" n="84"/>suo viro. Antecedens vero probatur. Nam quod
+                <lb ed="#D" n="85"/>est intrinsece malum, nulla de causa honestari
+                po<lb ed="#D" n="86" break="no"/>test. Secunda sententia est Magistri Soto libros.
+                <lb ed="#D" n="87"/>de iustitia, quaest. 10. articul. 2. vbi expresse
+                oppo<lb ed="#D" n="88" break="no"/>situm sentit. In huius rei expositionem est
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e265">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e271">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Peccatum mortale est ex genere suo, reuelare
+                cri<lb ed="#D" n="91" break="no"/>men secretum etiam viro quantumuis graui, &amp;
+                ta<lb ed="#D" n="92" break="no"/>citurno, ctiamsi inde nulla sequatur infamia circa
+                <lb ed="#D" n="93"/>alios, neque aliquod detrimentum. Haec est
+                expres<lb ed="#D" n="94" break="no"/>sa sententia D. Thom. art. 1. ad secundum, vbi dicit,
+                <lb ed="#D" n="95"/>quod, qui reuelat crimen occultum vni tantum,
+                lae<lb ed="#D" n="96" break="no"/>dit famam proximi, licet non in toto, in parte. Item
+                <lb ed="#D" n="97"/>iudicium temerarium est peccatum mortale, licet
+                <lb ed="#D" n="98"/>illud iudicium exterius non dicatur: quoniam laeditur
+                <lb ed="#D" n="99"/>fama proximi in vno in particulari: sed in isto casu
+                <lb ed="#D" n="100"/>laeditur fama proximi in vno: ergo est peccatum
+                mor<lb ed="#D" n="101" break="no"/>tale. Item, aliquando mallem crimen meum esse
+                no<lb ed="#D" n="102" break="no"/>tum tribus, vel quatuor, quam vni viro graui. Et
+                re<lb ed="#D" n="103" break="no"/>uera magis laeditur fama per hoc, quod crimen
+                oc<lb ed="#D" n="104" break="no"/>cultum sciatur ab vno viro grani, quam a multis
+                ho<lb ed="#D" n="105" break="no"/>minibus de media plebe; sed si reuelarem crimen
+                <lb ed="#D" n="106"/>occultum multis hominibus de media plebe, esset
+                <lb ed="#D" n="107"/>peccatum mortale, ergo etiam in isto casu, cum sit
+                <lb ed="#D" n="108"/>maior laesio famae.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e317">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="110"/>Pracedens intelligenda est nini adsit necefias
+                <pb ed="#D" n="261"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>eius qui narrat crimen occultum, vel eius cuius
+                cri<lb ed="#D" n="2" break="no"/>men narratur.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e334">
+                Itaque narratio criminis occulti non
+                <lb ed="#D" n="3"/>est intrinsece mala, sed honestari potest iustis de
+                <lb ed="#D" n="4"/>causis. Verbi gratia, si virgocommisit stuprum in
+                <lb ed="#D" n="5"/>domo patris, mater vero non potest prospicere suis
+                <lb ed="#D" n="6"/>commodis &amp; filiae, nisi reuelet crimen occultum
+                ma<lb ed="#D" n="7" break="no"/>rito, vel consanguineo, vel confessori: non est
+                pecca<lb ed="#D" n="8" break="no"/>tum mortale illud crimen reuelare Et sic est
+                intelli<lb ed="#D" n="9" break="no"/>gendus Caiet in hoc artic. Probatur haec conclusio.
+                <lb ed="#D" n="10"/>Narrare crimen occultum quantumuis graue,
+                ho<lb ed="#D" n="11" break="no"/>nest atur aliquando, vel propter vtilitatem
+                reipubli<lb ed="#D" n="12" break="no"/>cae, vt quando manifestatuf crimen haeresis, vel
+                pro<lb ed="#D" n="13" break="no"/>pter vtilitatem eius cuius crimen natratur, vt
+                quan<lb ed="#D" n="14" break="no"/>do adhibentur testes in correctione fraterna: vel
+                <lb ed="#D" n="15"/>propter vtilitatem tertiae personae, veluti quando
+                <lb ed="#D" n="16"/>reuelatur alicui, quod parantur ei insid, ae: ergo idem
+                <lb ed="#D" n="17"/>omnino erit in nostro casu propter vtilitatem &amp;
+                ne<lb ed="#D" n="18" break="no"/>cessitatem eis, qui narrat crimen, vel cuius crimen
+                <lb ed="#D" n="19"/>narratur.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e373">
+                Et confirmatur. Aliquando licitum est
+                re<lb ed="#D" n="20" break="no"/>uelare crimen occultum viro graui, si enim ego
+                in<lb ed="#D" n="21" break="no"/>telhgo quod ex mea correctione non emendabitur
+                <lb ed="#D" n="22"/>frater, emendabitur autem si corripiatur ab aliquo
+                <lb ed="#D" n="23"/>viro graui amico suo, tunc licitum est reuelare
+                cri<lb ed="#D" n="24" break="no"/>men illud viro graui, vel amico: ergo idem omnino
+                <lb ed="#D" n="25"/>erit in nostro casu. Vltimo. Bonum famae est medium
+                <lb ed="#D" n="26"/>quoddam matus quidem bono diuitiarum, inferius
+                <lb ed="#D" n="27"/>autem ad bona naturae.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e393">
+                Item, fama circa vnam
+                vir<lb ed="#D" n="28" break="no"/>tutem est excellentius bonum, quam fama circa
+                al<lb ed="#D" n="29" break="no"/>teram, ergo quando expediens fuerit ad bona
+                ex<lb ed="#D" n="30" break="no"/>cellentioris ordinis admittere bona inferioris
+                or<lb ed="#D" n="31" break="no"/>danis, tunc licitum erit, &amp; consequenter ali
+                quan<lb ed="#D" n="32" break="no"/>do licitum erit, propter bona excellendoris
+                ordi<lb ed="#D" n="33" break="no"/>nis, reuelare crimen occultum.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e409">
+                Itaque talis
+                nar<lb ed="#D" n="34" break="no"/>ratio criminis occulti non desinit esse peccatum
+                <lb ed="#D" n="35"/>mortale, ex eo quod narratio fiat vni viro graui,
+                <lb ed="#D" n="36"/>qui retinebit secretum, vt vult Caietanus: sed ex
+                fi<lb ed="#D" n="37" break="no"/>ne intento.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e420">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in contrarium. Ad primum
+                re<lb ed="#D" n="39" break="no"/>spondetur cum D. Thom art. 1. ad secundum. quod
+                <lb ed="#D" n="40"/>in tali casu, est laesio famae licet non in toto, in parte
+                <lb ed="#D" n="41"/>tamen.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e433">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod qui narrat
+                cri<lb ed="#D" n="43" break="no"/>men occultum viro graui, magis laedit famam, quam
+                <lb ed="#D" n="44"/>qui narrat tribus, vel quatuor de media plebe, ac
+                <lb ed="#D" n="45"/>subinde laedit grauiter, &amp; non leuiter.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e445">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum respondetur, quod narratio
+                cri<lb ed="#D" n="47" break="no"/>minis occulti non est intrinsece mala, sed honestari
+                <lb ed="#D" n="48"/>potest iustis de causis, vt dictum est in secunda
+                con<lb ed="#D" n="49" break="no"/>clusione.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d21fuy-Dd1e458">
+              <head xml:id="dbzsth-d21fuy-Hd1e460">Dubium 2</head>
+              <head xml:id="dbzsth-d21fuy-Hd1e462" type="question-title">An narrare aliquod crimen secretum ex auditu et haesitando sit peccatum mortale contra iustitiam</head>
+              <p xml:id="dbzsth-d21fuy-d1e465">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo. An narrare aliquod
+                cri<lb ed="#D" n="51" break="no"/>men secretum, etiam multis ex auditu &amp;
+                hae<lb ed="#D" n="52" break="no"/>sitando, sit peccatum mortale contra iustitiam. In
+                <lb ed="#D" n="53"/>huius rer expositione est prima sententia Caietani,
+                <lb ed="#D" n="54"/>quod solus assertor peccat mortaliter contra
+                iusti<lb ed="#D" n="55" break="no"/>tiam, &amp; tenetur restituere. Et probat hanc
+                senten<lb ed="#D" n="56" break="no"/>tiam, quohiam tunc non laeditur fama ex vi dicentis
+                <lb ed="#D" n="57"/>sed ex leuitate audientis, verba enim illius non
+                ha<lb ed="#D" n="58" break="no"/>bent vim ad reddendum illum infamem: ergo non
+                <lb ed="#D" n="59"/>est peccatum mortale contra iustitiam. Soto loco
+                su<lb ed="#D" n="60" break="no"/>pra allegato oppositum sentit.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e492">
+                <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Semper vt minimum, est peccatum veniale, ad
+                <lb ed="#D" n="63"/>hunc modum referre crimina occulta.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e503">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO,
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e510">
+                <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Si crimina, quae ad hunc modum referuntur sint
+                <lb ed="#D" n="66"/>grauissima, peccatum est mortale contra iustitiam
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="67"/>sic referre, imo si referens sit vir magni nominis, &amp;
+                <lb ed="#D" n="68"/>maximae autoritatis: peccatum est mortale contra
+                <lb ed="#D" n="69"/>iustitiam, referre crimina etiamsi non sint
+                grauissi<lb ed="#D" n="70" break="no"/>ma, dum tamen adiunctam habeant infamiam.
+                Exem<lb ed="#D" n="71" break="no"/>plum primae partis est in crimine haeresis, &amp; in
+                crimi<lb ed="#D" n="72" break="no"/>ne netando. Exemplum secundae, in alijs criminibus
+                gra<lb ed="#D" n="73" break="no"/>uib. Prima pars probatur. Narratio criminis ad hunc
+                <lb ed="#D" n="74"/>modum facta, ad minus generat suspicionem, &amp;
+                dubi<lb ed="#D" n="75" break="no"/>tatiopem, sed suspicio, &amp; dubitatio in criminibus
+                <lb ed="#D" n="76"/>grauissimis magis reddit hominem infamem, quam
+                <lb ed="#D" n="77"/>certa scientiaun alijs criminibus: ergo, &amp; c. &amp; ad hunc
+                <lb ed="#D" n="78"/>modum supra quaest. 60 art. 3. &amp; 4 definitur contra
+                <lb ed="#D" n="79"/>Caretan, quod dubitatio de criminibus grauissimis
+                <lb ed="#D" n="80"/>ex leuibus iudicijs est peccatum mortale. Secunda
+                <lb ed="#D" n="81"/>pars probatur. Si aliquis de media plebe referat
+                <lb ed="#D" n="82"/>crimen assertiue, peccat mortaliter contra
+                iusti<lb ed="#D" n="83" break="no"/>tiam, sed tanti momenti est huiusmodi narratio,
+                <lb ed="#D" n="84"/>quae fit a viro graui: ergo dat idem detrimentum, &amp;
+                <lb ed="#D" n="85"/>damnum, ac subinde erit peccatum mortale contra
+                <lb ed="#D" n="86"/>iustitiam.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e563">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumentum Caietani respondetur, quod
+                <lb ed="#D" n="88"/>detrimentum sequitur ex vi dicentis, non ex
+                leuita<lb ed="#D" n="89" break="no"/>te audientis: quoniam vir grauis magnam vim, &amp;
+                <lb ed="#D" n="90"/>autoritatem habet in suis verbis, etiamsi cum
+                dubi<lb ed="#D" n="91" break="no"/>tatione narret.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d21fuy-Dd1e578">
+              <head xml:id="dbzsth-d21fuy-Hd1e580">Dubium 3</head>
+              <head xml:id="dbzsth-d21fuy-Hd1e582" type="question-title">An infamare seipsum sit peccatum mortale ex genere suo contra iustitiam</head>
+              <p xml:id="dbzsth-d21fuy-d1e585">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur tertio. An infamare seipsum sit
+                <lb ed="#D" n="93"/>peccatum mortale ex genere suo contra
+                iusti<lb ed="#D" n="94" break="no"/>tiam Vide supra tractat. de dominio quaestion. 2.
+                <lb ed="#D" n="95"/>Et quae dixi quaestio. 62. art. 2. dub. quod. &amp; 11. In hac
+                <lb ed="#D" n="96"/>quaestione est prima sententia Caiet. in hoc artic. &amp;
+                <lb ed="#D" n="97"/>in summa yerbo, detractio vbi expresse tenet, quod
+                <lb ed="#D" n="98"/>qui infamat seipsum peccat mortaliter contra
+                iusti<lb ed="#D" n="99" break="no"/>tiam, &amp; tenetur ad restitutionem: neque excusatur
+                <lb ed="#D" n="100"/>vi tormentorum. Hoius sententiae fundamentum est,
+                <lb ed="#D" n="101"/>quod homo non est dominus propriae famae magis,
+                <lb ed="#D" n="102"/>quam vitae, vnde sicut occidere seipsum est
+                pecca<lb ed="#D" n="103" break="no"/>tum mortale contra iustitiam: ita seipsum
+                infama<lb ed="#D" n="104" break="no"/>re. E contra vero Soto vbi supra, &amp; in relectione de
+                <lb ed="#D" n="105"/>ratione tegendi secretum, membro 1. quaestion. 3.
+                <lb ed="#D" n="106"/>&amp; membr 3. quaestio. 4, conclus. 10. statuit
+                oppo<lb ed="#D" n="107" break="no"/>situm fundamentum, quod homo est dominus
+                pro<lb ed="#D" n="108" break="no"/>priae fame, &amp; ex hoc fondamento colligit, quod qui
+                <lb ed="#D" n="109"/>infamat seipsum, non pes cat contra iustitiam, imo
+                <lb ed="#D" n="110"/>neque contra charitatem, neque est contra charit
+                a<lb ed="#D" n="111" break="no"/>tem ex genere suo, mo aliquando potest esse
+                offi<lb ed="#D" n="112" break="no"/>cium virtutis in priuata persona infamare seipsum,
+                <lb ed="#D" n="113"/>in persona vero, quae obligatam habet suam famam
+                <lb ed="#D" n="114"/>alijs, vt praelatus semper est peccatum mortale
+                con<lb ed="#D" n="115" break="no"/>tra iustitiam.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e641">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> In hac quaestione media via incedendum est.
+                <lb ed="#D" n="117"/>Primo certum esse debet fundamentum, quod
+                ho<lb ed="#D" n="118" break="no"/>mo est dominus propriae famae, quoniam eam
+                acqui<lb ed="#D" n="119" break="no"/>rit suis actibus, quod fundamentum explicatom est
+                <lb ed="#D" n="120"/>supra quaestione 62. in materia de dominio. Ex quo
+                <lb ed="#D" n="121"/>colligitur, quod qui infamat seipsum non peccat
+                <lb ed="#D" n="122"/>contra iustitiam.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e660">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e667">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Infamare se, &amp; cooperando ad infamiam,
+                po<lb ed="#D" n="125" break="no"/>test esse aliquando officium virtutis: ita quod non est
+                <lb ed="#D" n="126"/>intrinsece malum. Ponit enim differentiam Caretan.
+                <lb ed="#D" n="127"/>in hoc quod est pati infamiam, &amp; imponere sibi
+                in<lb ed="#D" n="128" break="no"/>famiam. Haec conclusio probatur. Licet aliquando
+                <lb ed="#D" n="129"/>subire minus detrimentum ad euitandum maius,
+                <lb ed="#D" n="130"/>quando detrimentum inferius per se ordinatur
+                <lb ed="#D" n="131"/>ad euitandum maius, sed detrimentum in fama
+                <lb ed="#D" n="132"/>per se potest ordinari ad euit andum detrimentum
+                <lb ed="#D" n="133"/>in vita: ergo tunc erit officium virtutis Minor
+                pro<lb ed="#D" n="134" break="no"/>batur &amp; explicatur conclusio. Nam fama bonum
+                <pb ed="#D" n="262"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>quoddam est medium inter cepsum &amp; vitam, &amp;
+                de<lb ed="#D" n="2" break="no"/>trimentum in fama malum quoddam est medium
+                in<lb ed="#D" n="3" break="no"/>ter detrimentumin censu, &amp; detrimentum in vita:
+                <lb ed="#D" n="4"/>ergo licitum est, detrimentum in fama per se
+                ordi<lb ed="#D" n="5" break="no"/>nare ad euitandum detrimentum in vita.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e710">
+                Confir<lb ed="#D" n="6" break="no"/>matur haec sententia exemplis Sanctorum, qui se
+                a<lb ed="#D" n="7" break="no"/>liquando infamauerunt. Haec conclusio habet
+                ve<lb ed="#D" n="8" break="no"/>rum, etiamsi homo non sit dominus propriae famae.
+                <lb ed="#D" n="9"/>Probatur, Nam D. Thom. supra quaest. 64. &amp; 65,
+                de<lb ed="#D" n="10" break="no"/>finit, quod homo potest abscindere membrum etiam
+                <lb ed="#D" n="11"/>sanum, quando fuerit per se necessarium ad
+                consi<lb ed="#D" n="12" break="no"/>stentiam totius, licet homo non sit dominus
+                mem<lb ed="#D" n="13" break="no"/>brorum: quoniam detrimentum in parte per se
+                po<lb ed="#D" n="14" break="no"/>test ordinari ad euitandum detrimentum totius,
+                <lb ed="#D" n="15"/>quod est maius.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e734">
+                Confirmatur haec sententia ex
+                do<lb ed="#D" n="16" break="no"/>ctrina D. Thom. super. quaest. 64. art. 5. ad tertium, vbi
+                <lb ed="#D" n="17"/>D. Thom. ait, quod occidere seipsum est intrinsece
+                <lb ed="#D" n="18"/>malum: quoniam vita est supremum bonum quod
+                <lb ed="#D" n="19"/>per se non potest ordinari ad aliquid maius, &amp;
+                <lb ed="#D" n="20"/>mors est supremum malum, quod per se non potest
+                <lb ed="#D" n="21"/>ordinari ad euitandum aliquod maius malum cum
+                <lb ed="#D" n="22"/>non sit aliud supremum malum, neque fama
+                supre<lb ed="#D" n="23" break="no"/>mum bonum: ergo.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e754">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="25"/>Tantum est peccatum veniale ex genere
+                infa<lb ed="#D" n="26" break="no"/>mare seipsum citra causam, vt supr. quaest. 62. art. 2.
+                <lb ed="#D" n="27"/>ostendimus.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e766">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Sed est argumentum contra conclusionem.
+                Om<lb ed="#D" n="29" break="no"/>nis actus qui in indiuiduo est peccatum mortale ex
+                <lb ed="#D" n="30"/>sola grauitate materiae, est peccatum mortale ex
+                ge<lb ed="#D" n="31" break="no"/>nere, sed infamare seipsum citra causam, in graui
+                <lb ed="#D" n="32"/>materia est peccatum mortale, ergo, &amp;c. Minor
+                <lb ed="#D" n="33"/>probatur. Quoniam &amp; ipse Soto expresse asserit,
+                <lb ed="#D" n="34"/>quod infamare seipsum in grauissima materia, vt in
+                <lb ed="#D" n="35"/>crimine haeresis, &amp; in crimine nefando, est
+                pecca<lb ed="#D" n="36" break="no"/>tum mortale. Maior probatur. Quoniam grauitas,
+                <lb ed="#D" n="37"/>vel leuitas materiae solum deseruit ad hoc, quod
+                for<lb ed="#D" n="38" break="no"/>ma, &amp; malitia peccati recipiatur perfecte vel
+                imper<lb ed="#D" n="39" break="no"/>fecte in ipsa materia secundum dispositionem
+                ma<lb ed="#D" n="40" break="no"/>teriae. Vnde quando forma, &amp; malitia peccati non
+                <lb ed="#D" n="41"/>est mortalis ex specie sua, in qualibet recipiatur
+                ma<lb ed="#D" n="42" break="no"/>teria, &amp; quantumuis disposita, nunquam fit
+                morta<lb ed="#D" n="43" break="no"/>lis. Et hoc patet inductiue in omnibus peccatis
+                ve<lb ed="#D" n="44" break="no"/>nialibus ex genere suo. Mendacium enim intra
+                spe<lb ed="#D" n="45" break="no"/>ciem mendacij in qualibet grauissima materia non
+                <lb ed="#D" n="46"/>est nisi veniale peccatum.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e811">
+                <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Qui infamat seipsum citra
+                <lb ed="#D" n="48"/>causam peccat contra charitatem proximi, &amp;
+                con<lb ed="#D" n="49" break="no"/>tra charitatem propriam, ergo peccat mortaliter.
+                <lb ed="#D" n="50"/>Antecedens probatur, quoad primam partem.
+                Pri<lb ed="#D" n="51" break="no"/>mo autoritate D. August. in cap. non sunt audiendi
+                <lb ed="#D" n="52"/>11. quest. 3. Secundo probatur ratione eiusdem
+                Au<lb ed="#D" n="53" break="no"/>gust. in eodem loco. Non minus scandalizatur
+                pro<lb ed="#D" n="54" break="no"/>ximus ex eo quod audit crimen perpetratum esse a
+                <lb ed="#D" n="55"/>fratre, quam ex eo quod videt: sed si aliquis coram
+                <lb ed="#D" n="56"/>oculis fratris fecisset crimen cui adiuncta est
+                infa<lb ed="#D" n="57" break="no"/>mia, peccaret peccatum scandali contra charitatem
+                <lb ed="#D" n="58"/>proximi: ergo si narret proprium crimen, idem
+                scan<lb ed="#D" n="59" break="no"/>dalum sequitur, ac subinde erit peccatum mortale.
+                <lb ed="#D" n="60"/>Respondetur, quod nunquam est mortale
+                infama<lb ed="#D" n="61" break="no"/>re seipsum nisi ex circunstantia scandali, vel quia
+                di<lb ed="#D" n="62" break="no"/>uinus honor periclitatur, vel quia homo infamis
+                <lb ed="#D" n="63"/>exponit se alijs periculis peccandi, vel ex alia
+                circun<lb ed="#D" n="64" break="no"/>stantia. Vnde ad primum respondetur, quod
+                haere<lb ed="#D" n="65" break="no"/>sis est contra honorem Dei: quia destruit
+                funda<lb ed="#D" n="66" break="no"/>mentum religionis, &amp; crimen pefandum est
+                scan<lb ed="#D" n="67" break="no"/>dalosom: &amp; idcirco mutatur iam materia ad aliam
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="68"/>speciem peccati. Ad secundum patet, quia ob
+                scan<lb ed="#D" n="69" break="no"/>dalum fit mortale peccatum.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e868">
+                <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="initial"/> TERTIA CONCLVSIO.
+                <lb ed="#D" n="71"/>Aliquando est actus studiosus reuelate crimen
+                <lb ed="#D" n="72"/>proprium occultum in iudicio, in quo interrogatur
+                <lb ed="#D" n="73"/>aliquis contra ordinem iuris, aliquando vero erit
+                <lb ed="#D" n="74"/>peccatum, &amp; aliquando mortale. Imo imponere
+                si<lb ed="#D" n="75" break="no"/>bi falsum crimen semper est peccatum, &amp;
+                aliquan<lb ed="#D" n="76" break="no"/>do mortale. Haec conclusio colligitur euidenter ex
+                <lb ed="#D" n="77"/>praecedentibus, nam fama est quoddam bonum
+                <lb ed="#D" n="78"/>medium inter bona temporalia: &amp; infamia
+                me<lb ed="#D" n="79" break="no"/>dium quoddam malum, ergo pati detrimentum
+                <lb ed="#D" n="80"/>in fama propter superiora bona nullum erit
+                pecca<lb ed="#D" n="81" break="no"/>tum, cum inferius ordinetur ad id quod superius est.
+                <lb ed="#D" n="82"/>Pati vero detrimentum in fama propter inferiora
+                <lb ed="#D" n="83"/>bona, erit peccatum, cum superius bonum
+                ordi<lb ed="#D" n="84" break="no"/>netur ad id, quod inferius est. Quod vero
+                impo<lb ed="#D" n="85" break="no"/>nere sibi falsum crimen sit peccatum, patet nam est
+                <lb ed="#D" n="86"/>mendacium.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d21fuy-Dd1e910">
+              <head xml:id="dbzsth-d21fuy-Hd1e912">Dubium 4</head>
+              <head xml:id="dbzsth-d21fuy-Hd1e914" type="question-title">An infamare in uno loco eum qui non est infamis in illo loco sed in alio sit peccatum mortale contra iustitiam</head>
+              <p xml:id="dbzsth-d21fuy-d1e917">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur deinde, an infamare in vno loco eum,
+                <lb ed="#D" n="88"/>qui non est infamis in illo loco: sed in alio: sit
+                <lb ed="#D" n="89"/>peccatum mortale contra iustitiam obligans ad
+                re<lb ed="#D" n="90" break="no"/>stitutionem? Caietanus opusculo 27. Responsionum,
+                <lb ed="#D" n="91"/>responsione 9. tenet, quod non est peccatum
+                mor<lb ed="#D" n="92" break="no"/>tale contra iustitiam neque obligat ad
+                restitutio<lb ed="#D" n="93" break="no"/>nem.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e936">
+                Probatur primo. Iste talis, qui condemnatus
+                <lb ed="#D" n="94"/>est propter aliquod delictum, est priuatus iure
+                fa<lb ed="#D" n="95" break="no"/>mae: ergo non fit ei iniuria tollendo ab illo famam.
+                <lb ed="#D" n="96"/>Confirmatur. Praecipua pars poenae illius hominis
+                <lb ed="#D" n="97"/>est, quod sit priuatus fama, ergo non fit illi iniuria.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e947">
+                <lb ed="#D" n="98"/>Confirmatur secundo. Licet indici expectare diem
+                <lb ed="#D" n="99"/>solennem quando est concursus populotum ad
+                pu<lb ed="#D" n="100" break="no"/>niendum hominem: ergo praecipua pars poenae illius
+                <lb ed="#D" n="101"/>hominis est infamia.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e959">
+                Secundo probatur. Haec
+                sen<lb ed="#D" n="102" break="no"/>tentia ex vsu omnium proborum hominum, qui
+                <lb ed="#D" n="103"/>quando aliquod delictum committitur in presentia
+                <lb ed="#D" n="104"/>populi, sine aliquo scrupulo narrant illud omnibus
+                <lb ed="#D" n="105"/>absentibus. Vltimo. Dupliciter aliquis potest
+                homi<lb ed="#D" n="106" break="no"/>nem infamare, vel narrando crimen falsum, vel
+                re<lb ed="#D" n="107" break="no"/>uelando crimen verum: sed occultum: sed in
+                talica<lb ed="#D" n="108" break="no"/>su non narratur crimen falsum, ita enim
+                supponi<lb ed="#D" n="109" break="no"/>mus, nec occultum reuelatur, cum sit infamis in
+                v<lb ed="#D" n="110" break="no"/>no loco: ergo. Adrianus quolibeto 11. oppositum
+                <lb ed="#D" n="111"/>sentit, &amp; probat suam sententiam his argumentis.
+                <lb ed="#D" n="112"/>Primo, iste talis, qui infamis est Vallisoleri habet
+                fa<lb ed="#D" n="113" break="no"/>mam Salmanticae, &amp; illa fama est sua &amp; est
+                domi<lb ed="#D" n="114" break="no"/>nus illius famae: ergo illam auferre ab illo
+                Salman<lb ed="#D" n="115" break="no"/>ticae, est peccatum contra iustitiam. Patet
+                conse<lb ed="#D" n="116" break="no"/>quentia. Aufertur ab illo quod suum est, ergo est
+                <lb ed="#D" n="117"/>peccatum contra iustitiam. Secundo, etiamsi
+                ho<lb ed="#D" n="118" break="no"/>mo sit infamis in omni loco non licet coram &amp; in
+                <lb ed="#D" n="119"/>praesentia obijcere crimen: ergo si est infamis in
+                <lb ed="#D" n="120"/>vno loco non licet illum infamare in alio. Soto
+                <lb ed="#D" n="121"/>vbi supra refert has duas sententias, &amp; eas
+                conci<lb ed="#D" n="122" break="no"/>liat ad hunc modum. Dicit enim, quod si talis
+                ho<lb ed="#D" n="123" break="no"/>mo in vno loco fit priuatus fama secundum
+                ordi<lb ed="#D" n="124" break="no"/>nem iuris, &amp; iustitiae, tunc non erit peccatum
+                mor<lb ed="#D" n="125" break="no"/>tale contra iustitiam ad restitutionem obligans,
+                in<lb ed="#D" n="126" break="no"/>famare illum in altero, erit tamen aliquando
+                pec<lb ed="#D" n="127" break="no"/>catum mortale contra charitatem. Si vero talis
+                ho<lb ed="#D" n="128" break="no"/>mo non sit priuatus secundum ordinem iuris fama
+                <lb ed="#D" n="129"/>sed priuatim, erit peccatum mortale non solum
+                <lb ed="#D" n="130"/>contra charitatem, verum contra iustitiam in alio
+                <lb ed="#D" n="131"/>loco infamare.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1027">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1033">
+                <lb ed="#D" n="133"/><milestone ed="#D" unit="p" rend="indent"/> Si verosimile est, quod infamia illius hominis
+                <pb ed="#D" n="263"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>moraliter loquendo promanabit ab eo loco, in quo
+                <lb ed="#D" n="2"/>est infamis ad alium locum in quo non est infamis:
+                <lb ed="#D" n="3"/>non est peccatum mortale contra iustitiam neque
+                <lb ed="#D" n="4"/>contra charitatem eum in alio loco infamare, siue
+                <lb ed="#D" n="5"/>sit priuatus fama secundum ordinem iuris &amp;
+                iusti<lb ed="#D" n="6" break="no"/>tiae, siue priuatim. Haec conclusio probatur primo.
+                <lb ed="#D" n="7"/>Ex vsu omnium proborum hominum, qui ita facient.
+                <lb ed="#D" n="8"/>Secundo. Iste talis moraliter loquendo non infamat
+                <lb ed="#D" n="9"/>alterum neque aufert illius famam: ergo non peccat
+                <lb ed="#D" n="10"/>mortaliter. Probatur antecedens. Moraliter
+                loquen<lb ed="#D" n="11" break="no"/>do certissime infamia illa, &amp; notitia deberet
+                perue<lb ed="#D" n="12" break="no"/>nire ad istum locum: ergo moraliter loquendo ego
+                <lb ed="#D" n="13"/>non infamo illum, neque illi aliquod detrimentum
+                <lb ed="#D" n="14"/>do. Confirmatur: si quis vapulet per vnum vicum
+                <lb ed="#D" n="15"/>ciuitatis non est peccatum mortale contra
+                charita<lb ed="#D" n="16" break="no"/>tem neque contra iustitiam id in alio vico narrare.
+                <lb ed="#D" n="17"/>Quoniam moraliter loquendo illa notitia
+                certissi<lb ed="#D" n="18" break="no"/>me ad alium vicum deberet peruenire: sed eadem
+                <lb ed="#D" n="19"/>ratio omnmno est in nostro casu: ergo &amp;c.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1084">
+                <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1090">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Insignia quaedam crimina &amp; illustria. Item
+                poe<lb ed="#D" n="22" break="no"/>nas illis impositas licet narrare vbique locorum,
+                et<lb ed="#D" n="23" break="no"/>iamsi verosimiliter credatur quod eorum notitia ad
+                <lb ed="#D" n="24"/>illa loca non perueniet, siue qui delinquunt, iure
+                <lb ed="#D" n="25"/>priuati sint fama, siue non. Exempla sint acta, quae
+                <lb ed="#D" n="26"/>fiunt ab inquisitoribus. Haec enim licet diuulgare
+                <lb ed="#D" n="27"/>vsque ad Indos. Idem omnia illa, quae merito in
+                hi<lb ed="#D" n="28" break="no"/>storicis scripturis referuntur Probatur haec
+                conclu<lb ed="#D" n="29" break="no"/>sio primo. Narrare in alio loco huiusmodi peccata
+                <lb ed="#D" n="30"/>ideo est malum, quia ex hac narratione nullum
+                se<lb ed="#D" n="31" break="no"/>quitur emolumentum, vel retpublicae, vel
+                particu<lb ed="#D" n="32" break="no"/>lari personae: sed ex narratione horum criminum,
+                <lb ed="#D" n="33"/>de quibus loquitur conclusio, sequitur magnum
+                e<lb ed="#D" n="34" break="no"/>molumentum reipublicae, &amp; particularibus
+                perso<lb ed="#D" n="35" break="no"/>nis ergo. Probatur minor. Nam respublica quando
+                <lb ed="#D" n="36"/>audit talia crimina &amp; poenas illis impositas sibi
+                con<lb ed="#D" n="37" break="no"/>sulit, &amp; similibus poenis similia peccata punit. Item
+                <lb ed="#D" n="38"/>ciues particulares timore poenae deterrentur ab
+                hu<lb ed="#D" n="39" break="no"/>iusmodi vitijs: ergo.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1135">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Huiusmodi crimina licet referre in
+                <lb ed="#D" n="41"/>historicis scripturis propter vtilitates, quae inde
+                <lb ed="#D" n="42"/>proueniunt reipublicae, &amp; particularibus personis:
+                <lb ed="#D" n="43"/>an ex narratione horum criminum eaedem vtilitates
+                <lb ed="#D" n="44"/>proueniunt: ergo, &amp;c. Ex dictis patet solutio ad
+                ar<lb ed="#D" n="45" break="no"/>gumenta in contrarium. Argumenta enim
+                Caieta<lb ed="#D" n="46" break="no"/>ni videntur conuincere, quod quando aliquis iure
+                <lb ed="#D" n="47"/>priuatus est fama in vno loco, non est peccatum
+                <lb ed="#D" n="48"/>contra iustitiam eum in alio loco infamare: erit
+                ta<lb ed="#D" n="49" break="no"/>men aliquando contra charitatem.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1161">
+                Ad argumenta
+                <lb ed="#D" n="50"/>Adriant ad primum respondetur, quod fama, quam
+                <lb ed="#D" n="51"/>habet Salmanticae non est sua, iure enim priuatus
+                <lb ed="#D" n="52"/>est illa: praecipue si verosimiliter creditur, quod eius
+                <lb ed="#D" n="53"/>infamia ad istum locum perueniet.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1172">
+                Ad secundum
+                <lb ed="#D" n="54"/>negatur consequentia. Nam contumelia habet
+                pe<lb ed="#D" n="55" break="no"/>culiarem rationem iniuriae distinctam a
+                detractio<lb ed="#D" n="56" break="no"/>ne.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d21fuy-Dd1e1184">
+          <head xml:id="dbzsth-d21fuy-Hd1e1186">Articulus 3</head>
+          <head xml:id="dbzsth-d21fuy-Hd1e1188" type="question-title">Utrum detractio sit gravior omnibus peccatis, quae in proximum committuntur</head>
+          <p xml:id="dbzsth-d21fuy-d1e1191">
+            <lb ed="#D" n="57"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="58"/>Vtrum detractio sit grauior omnibus peccatis,
+            <lb ed="#D" n="59"/>quae in proximum committuntur?
+          </p>
+          <div xml:id="dbzsth-d21fuy-Dd1e1200">
+            <head xml:id="dbzsth-d21fuy-Hd1e1202">Summa textus</head>
+            <p xml:id="dbzsth-d21fuy-d1e1204">
+              <lb ed="#D" n="60"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d21fuy-d1e1209">
+              <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Detractio est grauius peccatum, quam
+              <lb ed="#D" n="62"/>furtum, minus autem, quam homicidium, &amp;
+              a<lb ed="#D" n="63" break="no"/>dulterium. De articulo videte supra, quaestione
+              pra<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>cedenti. Vbi disputatum est, quodnam sit grauius
+              pecca<lb ed="#D" n="65" break="no"/>tum, detractio, an contumelia.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d21fuy-Dd1e1227">
+          <head xml:id="dbzsth-d21fuy-Hd1e1229">Articulus 4</head>
+          <head xml:id="dbzsth-d21fuy-Hd1e1231" type="question-title">Utrum audiens, qui tolerat detrahentem, graviter peccet</head>
+          <p xml:id="dbzsth-d21fuy-d1e1234">
+            <lb ed="#D" n="66"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="67"/>Vtrum audiens, qui tolerat detrabentem,
+            <lb ed="#D" n="68"/>grauiter peccet?
+          </p>
+          <div xml:id="dbzsth-d21fuy-Dd1e1243">
+            <head xml:id="dbzsth-d21fuy-Hd1e1245">Summa textus</head>
+            <p xml:id="dbzsth-d21fuy-d1e1247">
+              <lb ed="#D" n="69"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d21fuy-d1e1252">
+              <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est in expositione huius articuli. Non
+              <lb ed="#D" n="71"/>solum, qui inducit alterum ad detrabendum,
+              verum<lb ed="#D" n="72" break="no"/>etiam ei, qui paratus est, animum addit gestu, vel
+              ap<lb ed="#D" n="73" break="no"/>plausu, verbis vel factis peccat mortaliter contra iustitiam:
+              <lb ed="#D" n="74"/>&amp; tenetur restituere. Haet conclusio patet ex supradictis
+              <lb ed="#D" n="75"/>quaestio. 62. articul. 7. Vbi definitur quod qui est concausa
+              <lb ed="#D" n="76"/>ineustae actionis peccat mortaliter &amp; tenetur restituere.
+              <lb ed="#D" n="77"/>Sed iste talis est concausa iniustae actionis: ergo tenetur
+              <lb ed="#D" n="78"/>restituere
+            </p>
+            <p xml:id="dbzsth-d21fuy-d1e1275">
+              <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Qui non inducit alterum ad
+              detra<lb ed="#D" n="80" break="no"/>hendum, neque auget animum, sed tantum gaudet, &amp;
+              <lb ed="#D" n="81"/>complacet in detractione, peccat mortaliter ex genere suo
+              con<lb ed="#D" n="82" break="no"/>tra charitatem, &amp; non contra iustitiam. Probatur. Nam iste
+              <lb ed="#D" n="83"/>talis tantum habet complacentiam de malo proximi, neque
+              <lb ed="#D" n="84"/>aufert ab illo altquod bonum: ergo non peccat ex genere cont
+              <lb ed="#D" n="85"/>tra iustitiam, sed contra charitatem.
+            </p>
+            <p xml:id="dbzsth-d21fuy-d1e1294">
+              <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio Praelatus eius, qui infamauit, si non
+              re<lb ed="#D" n="87" break="no"/>sistat detrahenti, &amp; infamanti: peccat mortaliter contra
+              iu<lb ed="#D" n="88" break="no"/>Stitiam. Probatur. Nam Praelatus ex officio, &amp; iustitia
+              tene<lb ed="#D" n="89" break="no"/>tur promouere bonum spirituale subditorum, ac subinde
+              te<lb ed="#D" n="90" break="no"/>netur corrigere, &amp; emendare subditos: ergo si non faciat,
+              pec<lb ed="#D" n="91" break="no"/>cat mortaliter contra tustiriam.
+            </p>
+            <p xml:id="dbzsth-d21fuy-d1e1312">
+              <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio. Praelatus eius, qui infamatus est, si non
+              <lb ed="#D" n="93"/>resistat detrahenti, &amp; infamanti, peccat mortaliter contra
+              <lb ed="#D" n="94"/>tustitiam: &amp; tenetur ad restitutionem faciendam
+              infama<lb ed="#D" n="95" break="no"/>to. Haec conclusio probatur. Nam non obstans, qui obstare
+              te<lb ed="#D" n="96" break="no"/>netur ex iustitia, si non obstet, peccat mortaliter contra
+              iusti<lb ed="#D" n="97" break="no"/>tiam, &amp; tenetur ad restitutionem, vt dictum est supra
+              quae<lb ed="#D" n="98" break="no"/>stio. 62. art. 7. sed praelatus tenetur obstare ex officio, &amp;
+              iu<lb ed="#D" n="99" break="no"/>stitia: ergo si non obstet peccat contra iustitiam, &amp; tenetur
+              <lb ed="#D" n="100"/>restituere. Minor probatur. Nam praelatus ex officio, &amp;
+              iusti<lb ed="#D" n="101" break="no"/>tia tenetur procurare omnia necessaria ad virtutem: sed
+              fa<lb ed="#D" n="102" break="no"/>ma est maxime necessaria ad virtutum in subditis, sicuti
+              di<lb ed="#D" n="103" break="no"/>ximus art. 2. ergo &amp;c.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d21fuy-Dd1e1343">
+            <head xml:id="dbzsth-d21fuy-Hd1e1345">Commentarium</head>
+            <p xml:id="dbzsth-d21fuy-d1e1347">
+              <lb ed="#D" n="104"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-d21fuy-Dd1e1352">
+              <head xml:id="dbzsth-d21fuy-Hd1e1354">Dubium 1</head>
+              <head xml:id="dbzsth-d21fuy-Hd1e1356" type="question-title">An praelatus qui non resistit subdito detrahenti extraneum teneatur ad restitutionem faciendam ipsi extraneo</head>
+              <p xml:id="dbzsth-d21fuy-d1e1359">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur in hoc articulo. An Praelatus, qui
+                <lb ed="#D" n="106"/>non resistit subdito detrahenti, &amp; infamanti
+                <lb ed="#D" n="107"/>non subditum, sed extraneum, teneatur ad
+                restitu<lb ed="#D" n="108" break="no"/>tionem faciendam ipsi extraneo. Et videtur quod
+                <lb ed="#D" n="109"/>sic. Nam iste Praelatus peccat contra iustitiam, vt
+                <lb ed="#D" n="110"/>patet ex tertia conclusione: ergo tenetur
+                restitue<lb ed="#D" n="111" break="no"/>re: esse enim peccatum contra iustitiam obligat ad
+                <lb ed="#D" n="112"/>restitutionem.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1380">
+                <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Si princeps secularis non resistat
+                fu<lb ed="#D" n="114" break="no"/>ranti &amp; expolianti non subditum, tenetur ad
+                resti<lb ed="#D" n="115" break="no"/>tutionem: ergo eadem ratio est omnino de praelato.
+                <lb ed="#D" n="116"/>Antecedens probatur. Nam si verbi gratia. Rex
+                Hi<lb ed="#D" n="117" break="no"/>spaniae non resistat ciui Hispaniensi expolianti
+                Gal<lb ed="#D" n="118" break="no"/>lum, iuste Rex Galliae posset conqueri, &amp; bellum
+                <lb ed="#D" n="119"/>inijcere contra Regem Hispaniensem: ergo Rex
+                <lb ed="#D" n="120"/>Hispaniae tenetur restituere ex iustitia. His non
+                ob<lb ed="#D" n="121" break="no"/>stantibus sit
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1403">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1410">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> Talis praelatus non tenetur restituere ex
+                iusti<lb ed="#D" n="124" break="no"/>I tia, detrimenta data non subditorum. Probatur
+                con<pb ed="#D" n="264"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>clusio. Nam hac ratione diximus in quarta
+                conclu<lb ed="#D" n="2" break="no"/>sione quod tenetur restituere famam subdito ex
+                iu<lb ed="#D" n="3" break="no"/>stitia quoniam tenetur promouere bonum
+                spiritua<lb ed="#D" n="4" break="no"/>le subditi ad quod maxime necessaria est fama, sed
+                <lb ed="#D" n="5"/>praelatus non tenetur promouere bonum spirituale
+                <lb ed="#D" n="6"/>non subditi, ergo.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1433">
+                Ad argumenta in contrarium ad
+                <lb ed="#D" n="7"/>primum respondetur, quod iste non peccat contra
+                <lb ed="#D" n="8"/>iustitiam in ordine ad non subditum, vnde non
+                te<lb ed="#D" n="9" break="no"/>netur ei ex iustitia aliquid restituere: peccat autem
+                <lb ed="#D" n="10"/>mortaliter contra iustitiam in ordine ad subditum,
+                <lb ed="#D" n="11"/>vnde aliquam restitutionem tenetur ei facere ex
+                iu<lb ed="#D" n="12" break="no"/>stitia, scilicet, corrigere illum &amp; compellere, vt
+                resti<lb ed="#D" n="13" break="no"/>tuat famam non subdito, &amp; ita se debet habere, ac si
+                <lb ed="#D" n="14"/>praelatus non adesset detrahenti, &amp; infamanti, sed
+                <lb ed="#D" n="15"/>postea detractio ad eius notitiam peruenisset.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1455">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod princeps
+                secu<lb ed="#D" n="17" break="no"/>laris ad eundem modum se debet gerere: itaque
+                te<lb ed="#D" n="18" break="no"/>netur ex iustitia compellere illum vt restituat omnia
+                <lb ed="#D" n="19"/>detrimenta, quae dedit non subdito, non ex
+                obliga<lb ed="#D" n="20" break="no"/>tione aliqua iustitiae in ordine ad non subditum: sed
+                <lb ed="#D" n="21"/>in ordine ad subditum.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1472">
+                <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Contra quartam conclusionem, &amp; hoc
+                vlti<lb ed="#D" n="23" break="no"/>mum est argumentum. Nam praelatus tantum
+                tene<lb ed="#D" n="24" break="no"/>tur procurare bonum spirituale suorum subditorum:
+                <lb ed="#D" n="25"/>sed fama non est bonum spirituale, annumeratur
+                <lb ed="#D" n="26"/>enim inter bona temporalia: ergo. Et confirmatur.
+                <lb ed="#D" n="27"/>Nam praelatus tantum tenetur procurare, quod
+                sub<lb ed="#D" n="28" break="no"/>diti non peccent, vel quod studiose viuant: sed qui
+                <lb ed="#D" n="29"/>infamatus est, non peccat, sed qui infamauit: ergo:
+                <lb ed="#D" n="30"/>Confirmatur secundo. Nam aliquando
+                sanctissi<lb ed="#D" n="31" break="no"/>mum est, quod infamatus non resistat detrahenti,
+                <lb ed="#D" n="32"/>sed praelatus tenetur procurare bonum spirituale
+                <lb ed="#D" n="33"/>subditi: ergo in tali casu non tenetur resistere
+                <lb ed="#D" n="34"/>detrahenti.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1504">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc argumentum respondetur, quod
+                praela<lb ed="#D" n="36" break="no"/>tus non solum tenetur procurare bonum spirituale,
+                <lb ed="#D" n="37"/>verum etiam omnia bona temporalia, quae
+                necessa<lb ed="#D" n="38" break="no"/>ria sunt ad bonum spirituale: fama vero vt iam di.
+                <lb ed="#D" n="39"/>ximus, valde necessaria est ad virtutem colendam.
+                <lb ed="#D" n="40"/>Ad primam confirmationem patet ex solutione ad
+                <lb ed="#D" n="41"/>argumentum.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1523">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundam confirmationem respondetur,
+                <lb ed="#D" n="43"/>quod subditus potest cedere iuri suo, praelatus
+                ve<lb ed="#D" n="44" break="no"/>ro non potest cedere iuri subditorum: vnde casus
+                <lb ed="#D" n="45"/>potest contingere, vt subditus sanctissime faciat
+                <lb ed="#D" n="46"/>non resistendo detrahenti: in quo praelatus
+                pec<lb ed="#D" n="47" break="no"/>cet contra iustitiam, &amp; teneatur ad restitutionem,
+                <lb ed="#D" n="48"/>si non resistat.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1543">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Secundo respondetur, quod subditus, non
+                re<lb ed="#D" n="50" break="no"/>sistendo maiorem gloriam, &amp; famam acquirit, &amp;
+                <lb ed="#D" n="51"/>fit illustrior apud viros studiosos, &amp; prudentes: ex
+                <lb ed="#D" n="52"/>eo vero quod praelatus non resistat detrahenti, &amp;
+                <lb ed="#D" n="53"/>infamanti subditum, subditus non acquirit
+                maio<lb ed="#D" n="54" break="no"/>rem gloriam, &amp; famam: sed potius alij
+                confirman<lb ed="#D" n="55" break="no"/>tur in infamia.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1562">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> VLTIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d21fuy-d1e1568">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Persona particularis, quae non complacet in
+                de<lb ed="#D" n="58" break="no"/>tractione, vt plurimum peccat venialiter si non
+                re<lb ed="#D" n="59" break="no"/>sistat detrahenti. Nam vt plurimum potest facile
+                <lb ed="#D" n="60"/>resistere, vel ostendendo tristem faciem, vel
+                mi<lb ed="#D" n="61" break="no"/>scendo alia colloquia: vnde Diuus Thomas in fine
+                <lb ed="#D" n="62"/>articuli, dicit, quod si non complacet in
+                detractio<lb ed="#D" n="63" break="no"/>ne, sed non resistit ex timore humano, vel ex
+                ne<lb ed="#D" n="64" break="no"/>gligentia, vel ex verecundia: vt plurimum peccat
+                <lb ed="#D" n="65"/>venialiter, ipse tamen excipit duos casus: vt patet in
+                <lb ed="#D" n="66"/>articulo.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1012 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 30</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 30</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="432"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c24a4r"><!-- p2p2q30 -->
+        <head xml:id="dbzsth-c24a4r-Hd1e101">Quaestio 30</head>
+        <head xml:id="dbzsth-c24a4r-Hd1e103" type="question-title">De misericordia</head>
+        <p xml:id="dbzsth-c24a4r-d1e106">
+          <lb ed="#D" n="27"/>QUAESTIO XXX.
+          <lb ed="#D" n="28"/>De Misericordia.
+        </p>
+        <p xml:id="dbzsth-c24a4r-d1e113">
+          <lb ed="#D" n="29"/>Postea considerandum est de misericordia.
+        </p>
+        <div xml:id="dbzsth-c24a4r-Dd1e118">
+          <head xml:id="dbzsth-c24a4r-Hd1e120">Articulus 1</head>
+          <head xml:id="dbzsth-c24a4r-Hd1e122" type="question-title">Utrum malum sit proprie motivum ad misericordiam</head>
+          <p xml:id="dbzsth-c24a4r-d1e125">
+            <lb ed="#D" n="30"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="31"/>Vgrum malum sit proprie motiuum ad
+            <lb ed="#D" n="32"/>misericordiam?
+          </p>
+          <div xml:id="dbzsth-c24a4r-Dd1e134">
+            <head xml:id="dbzsth-c24a4r-Hd1e136">Summa textus</head>
+            <p xml:id="dbzsth-c24a4r-d1e138">
+              <lb ed="#D" n="33"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c24a4r-d1e143">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Malum inuoluntarium est
+              <lb ed="#D" n="35"/>motiuum ad misericordiam. Ratio est.
+              <lb ed="#D" n="36"/>Quia huiusmodi malum pertinet ad
+              mi<lb ed="#D" n="37" break="no"/>seriam, quod est obiectum, circa quod
+              ver<lb ed="#D" n="38" break="no"/>satur mifericardia.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c24a4r-Dd1e158">
+            <head xml:id="dbzsth-c24a4r-Hd1e160">Commentarium</head>
+            <p xml:id="dbzsth-c24a4r-d1e162">
+              <lb ed="#D" n="39"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c24a4r-Dd1e167">
+              <head xml:id="dbzsth-c24a4r-Hd1e169">Dubium 1</head>
+              <head xml:id="dbzsth-c24a4r-Hd1e171" type="question-title">An conclusio sit vera</head>
+              <p xml:id="dbzsth-c24a4r-d1e174">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Dubitatur in hoc articulo, an sit vera conclusio.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e180">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo pro parte negatiua.
+                Dam<lb ed="#D" n="42" break="no"/>nati in inferno patiuntur multum mali
+                inuolunta<lb ed="#D" n="43" break="no"/>rij: &amp; tamen non miseremur illorum, ergo malum
+                <lb ed="#D" n="44"/>inuoluntarium non est motiuum ad misericordiam.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e192">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Misericordia est erga
+                pec<lb ed="#D" n="46" break="no"/>catorem, &amp; tamen voluntarie est peccator ipse
+                pro<lb ed="#D" n="47" break="no"/>ximus, ergo non requiritur ad hoc quod malum sit
+                <lb ed="#D" n="48"/>obiectum misericordiae, quod sit inuoluntarium.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e205">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Quod si respondeatur, vt respondet D. Tho.
+                <lb ed="#D" n="50"/>ad primum, quod quantum ad hoc quod culpa est
+                <lb ed="#D" n="51"/>voluntaria, non habet rationem miserabilis, sed
+                <lb ed="#D" n="52"/>magis rationem puniendi: sed quia culpa potest
+                es<lb ed="#D" n="53" break="no"/>se aliquo modo poena, inquantum habet aliquid
+                <lb ed="#D" n="54"/>annexum, quod est contra voluntatem peccantis,
+                <lb ed="#D" n="55"/>secundum hoc potest habere rationem
+                miserabi<lb ed="#D" n="56" break="no"/>lis: Contra. Quia magis miseremur peccatoris: quia
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="57"/>est in culpa &amp; in auersione a Deo, quam quia
+                in<lb ed="#D" n="58" break="no"/>currit poenam: ergo malum culpae est maius
+                mo<lb ed="#D" n="59" break="no"/>tiuum ad misericordiam, quam malum poenae. Et
+                <lb ed="#D" n="60"/>confirmatur. Quia Deus magis ostenditur esse
+                mise<lb ed="#D" n="61" break="no"/>ricors in remissione culpae, quam in remissione
+                poe<lb ed="#D" n="62" break="no"/>nae: &amp; similiter correctio fraterna, quae est opus
+                <lb ed="#D" n="63"/>misericordiae, ad hoc ordinatur, vt liberemus
+                pro<lb ed="#D" n="64" break="no"/>ximum a malo culpae, potius quam ve liberemus
+                <lb ed="#D" n="65"/>eum a malo poenae, ergo malum culpae est maximum
+                <lb ed="#D" n="66"/>motiuum ad misericordiam,
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e250">
+                <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Rationabiliter miseremut
+                <lb ed="#D" n="68"/>eius, qui proijcit merces in mare: &amp; tamen ille
+                sim<lb ed="#D" n="69" break="no"/>pliciter voluntarie proijcit, ergo non requiritur,
+                <lb ed="#D" n="70"/>quod motiuum ad misericordiam sit malum
+                inuo<lb ed="#D" n="71" break="no"/>luntarium.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e264">
+                <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Et denique arguitur. Christus Dominus
+                maxi<lb ed="#D" n="73" break="no"/>me voluntarie patiebatur: &amp; similiter martyres
+                <lb ed="#D" n="74"/>gloriabantur in tribulationibus: &amp; tamen erga
+                il<lb ed="#D" n="75" break="no"/>los poterat esse rationabiliter misericordia, ergo
+                <lb ed="#D" n="76"/>&amp;c.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e278">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur ad hoc dubium, verissimam esse
+                <lb ed="#D" n="78"/>conclusionem Diui Thomae. Et est doctrina
+                Ari<lb ed="#D" n="79" break="no"/>stotelis in loco citato in articulo. Et ratio est. Quia
+                <lb ed="#D" n="80"/>ad miseriam proprie pertinet malum, quod homo
+                <lb ed="#D" n="81"/>patitur non volens: quod enim voluntarium,
+                ratio<lb ed="#D" n="82" break="no"/>nem boni habet, inquantum voluntarium est.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e295">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum respondetur. Ad
+                <lb ed="#D" n="84"/>primum dicimus, quod erga damnatos non
+                exer<lb ed="#D" n="85" break="no"/>cemus misericordiam: quia iam sunt obstinati in
+                <lb ed="#D" n="86"/>malo: sed magis gaudemus, quod erga illos
+                serua<lb ed="#D" n="87" break="no"/>tur ordo diuinae iustitiae. Caeterum sicut
+                damnato<lb ed="#D" n="88" break="no"/>rum naturam, quae ex Deo est, diligimus: ita etiam
+                <lb ed="#D" n="89"/>quidam motus misericordiae oritur in nobis cum
+                <lb ed="#D" n="90"/>quadam velleitate eripiendi illos a miseria, si esset
+                <lb ed="#D" n="91"/>possibile.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e318">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur,
+                si<lb ed="#D" n="93" break="no"/>cut respondet Diuus Thomas ad primum. Et ad
+                <lb ed="#D" n="94"/>replicam respondetur, quod culpa non solum
+                con<lb ed="#D" n="95" break="no"/>sideratur inquantum est voluntaria interpretatiue,
+                <lb ed="#D" n="96"/>propterea quod peccator vult aliquod bonum
+                <lb ed="#D" n="97"/>cui est annexa culpa: sed etiam considerari potest,
+                <lb ed="#D" n="98"/>vt malum inuoluntarium tripliciter. Vno modo
+                <lb ed="#D" n="99"/>quia ipsamet auersio a Deo, in qua consistit mors
+                <lb ed="#D" n="100"/>animae, est quodammodo inuoluntaria. Altero
+                <lb ed="#D" n="101"/>modo inquantum est reatus poenae aeternae, quae
+                <lb ed="#D" n="102"/>poena etiam est inuoluntaria secundum seipsam.
+                <lb ed="#D" n="103"/>Tertio modo inquantum habet aliquid annexum
+                <lb ed="#D" n="104"/>dedecoris &amp; deformitatis animae. Et isto modo
+                v<lb ed="#D" n="105" break="no"/>num peccatum solet esse poena alterius ex diuina
+                <lb ed="#D" n="106"/>permissione, iuxta illud ad Romanos 1. Propter
+                <lb ed="#D" n="107"/>quod tradidit illos Deus in reprobum sensum, vt
+                <lb ed="#D" n="108"/>contumelijs afficiant corpora sua in semetipsis.
+                <lb ed="#D" n="109"/>Dicimus ergo, quod peccatum in tantum est
+                ob<lb ed="#D" n="110" break="no"/>iectum misericordiae, inquantum habet de
+                inuo<lb ed="#D" n="111" break="no"/>luntario: sed praesertim respectu diuinae
+                misericor<lb ed="#D" n="112" break="no"/>diae est aliquid inuoluntarium in eo, qui existit in
+                <lb ed="#D" n="113"/>peccato mortali: quia quanquam per vires liberi
+                <lb ed="#D" n="114"/>arbitrij voluntarie cecidit: tamen postquam
+                ce<lb ed="#D" n="115" break="no"/>cidit non potest iam per vires liberi arbitrij
+                sur<lb ed="#D" n="116" break="no"/>gere, &amp; liberari a peccato. Et haec est maxima
+                vir<lb ed="#D" n="117" break="no"/>tus diuinae misericordiae, quae facit hominem
+                volun<lb ed="#D" n="118" break="no"/>tarie detestari, quod antea volebat, &amp; poenitentiam
+                <lb ed="#D" n="119"/>agere, &amp; ad Deum se toto corde efficaciter
+                con<lb ed="#D" n="120" break="no"/>uertere.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e385">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod miseremur eius,
+                <lb ed="#D" n="122"/>qui proijcit merces in mare, non quia
+                volun<lb ed="#D" n="123" break="no"/>tarie proijcit, sed quia inuoluntarie tempestaten
+                <lb ed="#D" n="124"/>patitur. Et deinde est, quod etiam secundum quie
+                <lb ed="#D" n="125"/>inuoluntarie proijciat merces in mare.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e399">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum argumentum respondetur, quo
+                <pb ed="#D" n="433"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Christus Dominus &amp; martyres cius fecundume
+                <lb ed="#D" n="2"/>quid inuoluntarie patiebantur. Tristabatur enim
+                <lb ed="#D" n="3"/>Christus de sua morte tanquam de maximo malo
+                <lb ed="#D" n="4"/>naturae humanae vnitae verbo Dei, cuius vita erat
+                <lb ed="#D" n="5"/>maxime pretiosa: ac proinde orabat: Pater si
+                possi<lb ed="#D" n="6" break="no"/>bile est, transeat a me calix iste. Vnde ex hac parte
+                <lb ed="#D" n="7"/>maximum motiuum poterat esse ad misericordiam
+                <lb ed="#D" n="8"/>malum quod Christus patiebatur. At vero ex ea
+                <lb ed="#D" n="9"/>parte qua voluntarie morti se offerebat propter
+                o<lb ed="#D" n="10" break="no"/>bedientiam &amp; redemptionem humani generis,
+                po<lb ed="#D" n="11" break="no"/>tius erat motiuum ad gaudium. Et
+                proportionabi<lb ed="#D" n="12" break="no"/>liter dicendum est de martyribus, quorum victoria
+                <lb ed="#D" n="13"/>gaudere poterant adstantes, &amp; misereri de poena.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c24a4r-Dd1e441">
+          <head xml:id="dbzsth-c24a4r-Hd1e443">Articulus 2</head>
+          <head xml:id="dbzsth-c24a4r-Hd1e445" type="question-title">Utrum defectus sit ratio miserendi ex parte miserentis</head>
+          <p xml:id="dbzsth-c24a4r-d1e448">
+            <lb ed="#D" n="14"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="15"/>Verum defectus sit ratio miserendi ex
+            <lb ed="#D" n="16"/>parte miserentis?
+          </p>
+          <div xml:id="dbzsth-c24a4r-Dd1e457">
+            <head xml:id="dbzsth-c24a4r-Hd1e459">Summa textus</head>
+            <p xml:id="dbzsth-c24a4r-d1e461">
+              <lb ed="#D" n="17"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c24a4r-d1e466">
+              <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Semper defectus est ratio miferendi, vel
+              <lb ed="#D" n="19"/>inquantum aliquis defectum alicuius reputat suum
+              <lb ed="#D" n="20"/>propter vnionem amoris, vel propter possibilitatem
+              <lb ed="#D" n="21"/>similia pariendi. Ratio huius conclusionis sumitur ex
+              defini<lb ed="#D" n="22" break="no"/>tione misericordiae, quae est compassio super miseria aliena.
+              <lb ed="#D" n="23"/>Vnde oritur, quod aliquis de aliena miseria doleat; dolor au.
+              <lb ed="#D" n="24"/>tem est de proprio malo, ergo in tantum aliquis dolet de
+              alie<lb ed="#D" n="25" break="no"/>na miseria inquantum reputat proprium malum, vel
+              prop<lb ed="#D" n="26" break="no"/>ter vnionem amoris, vel propter possibilitatem similia
+              <lb ed="#D" n="27"/>pariend i.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c24a4r-Dd1e492">
+            <head xml:id="dbzsth-c24a4r-Hd1e494">Commentarium</head>
+            <p xml:id="dbzsth-c24a4r-d1e496">
+              <lb ed="#D" n="28"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c24a4r-d1e501">
+              <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="initial"/> Nota, quod in hoc articulo quamuis D.
+              Tho<lb ed="#D" n="30" break="no"/>mas loquatur de misericordia, sicut
+              Aristote<lb ed="#D" n="31" break="no"/>les loquutus est, secundum quod misericordia est
+              <lb ed="#D" n="32"/>in hominibus passio vel cum passione appetitus
+              <lb ed="#D" n="33"/>sensitiui; nihilominus eleuat rationem
+              misericor<lb ed="#D" n="34" break="no"/>diae, ita vt defectus, qui requiritur ex parte
+              mi<lb ed="#D" n="35" break="no"/>ser entis, non oporteat, quod sit in illo subiectiue:
+              <lb ed="#D" n="36"/>sed sufficiat, quod propter amorem erga miserum
+              <lb ed="#D" n="37"/>defectus pertineat ad miserentem. Atque hac
+              ratio<lb ed="#D" n="38" break="no"/>ne sicut in solutione ad primum docet Diu.
+              Tho<lb ed="#D" n="39" break="no"/>mas, Deus miseretur, in quantum amat creaturam
+              <lb ed="#D" n="40"/>tanquam aliquid sui, sed potius tanquam aliquid
+              <lb ed="#D" n="41"/>ad se pertinens, sicut ad creatorem &amp;
+              conseruato<lb ed="#D" n="42" break="no"/>rem totius esse &amp; saluatorem. Ex qua
+              consideratio<lb ed="#D" n="43" break="no"/>ne ad aliam possemus transire, ex qua diuina
+              mise<lb ed="#D" n="44" break="no"/>ricordia admirab lior ostenditur. Voluit enim Deus
+              <lb ed="#D" n="45"/>humanam carnem assumere, fierique passibilis, vt in
+              <lb ed="#D" n="46"/>eo verificaretur etiam, quod similia patiens
+              misere<lb ed="#D" n="47" break="no"/>tur nostri. De qua te videatur D. Bernardus in
+              opu<lb ed="#D" n="48" break="no"/>sculo de humilitate, cap: z. vbi citat illud ad Hebr. 5.
+              <lb ed="#D" n="49"/>Didicit ex his, quae passus est, obedientiam, adiecit
+              <lb ed="#D" n="50"/>Bernardus, &amp; misericordiam. Vide etiam de hac
+              con<lb ed="#D" n="51" break="no"/>sideratione D. August lib. 1. de moribus Ecclesiae.
+              <lb ed="#D" n="52"/>cap. 27. &amp; Caietanum in ientaculo. 4. de quinta
+              bea<lb ed="#D" n="53" break="no"/>titudine; Beati misericordes, quoniam ipsi
+              miseri<lb ed="#D" n="54" break="no"/>cordiam consequentur.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c24a4r-Dd1e563">
+          <head xml:id="dbzsth-c24a4r-Hd1e565">Articulus 3</head>
+          <head xml:id="dbzsth-c24a4r-Hd1e567" type="question-title">Utrum misericordia sit virtus</head>
+          <p xml:id="dbzsth-c24a4r-d1e570">
+            <lb ed="#D" n="55"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="56"/>Vtrum misericordia sit virtus?
+          </p>
+          <div xml:id="dbzsth-c24a4r-Dd1e577">
+            <head xml:id="dbzsth-c24a4r-Hd1e579">Summa textus</head>
+            <p xml:id="dbzsth-c24a4r-d1e581">
+              <lb ed="#D" n="57"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c24a4r-d1e586">
+              <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Misericordia vt importat dolorem, qui
+              <lb ed="#D" n="59"/>est passio appetitus, non est virtus.
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="60"/>Secunda con dusio, Si misericordia accipiatur, vt no.
+              <lb ed="#D" n="61"/>minat motum appetitus intel lectiui, qui est displicentia
+              <lb ed="#D" n="62"/>mali alterius &amp; regulatur secundum rationem, &amp;
+              re<lb ed="#D" n="63" break="no"/>gulat motum inferioris appetitus, isto modo
+              misericor<lb ed="#D" n="64" break="no"/>dia est virtus. Ratio est. Quia ratio virtutis hominis
+              con<lb ed="#D" n="65" break="no"/>sistit in hoc, quod motus animi ratione reguletur.
+            </p>
+            <p xml:id="dbzsth-c24a4r-d1e609">
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclatio in solutione ad quartum. Misericordia
+              <lb ed="#D" n="67"/>secundum quod est virtus, est virtus moralis circa
+              passio<lb ed="#D" n="68" break="no"/>nes existens, &amp; reducitur ad illam medietatem, quae
+              di<lb ed="#D" n="69" break="no"/>citur nemesis, quia ab eodem more, id est, inclinatione
+              <lb ed="#D" n="70"/>procedunt.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c24a4r-Dd1e624">
+            <head xml:id="dbzsth-c24a4r-Hd1e626">Commentarium</head>
+            <p xml:id="dbzsth-c24a4r-d1e628">
+              <lb ed="#D" n="71"/>SVMMA TEXTVS.
+            </p>
+            <div xml:id="dbzsth-c24a4r-Dd1e633">
+              <head xml:id="dbzsth-c24a4r-Hd1e635">Dubium 1</head>
+              <head xml:id="dbzsth-c24a4r-Hd1e637" type="question-title">An misericordia sit specialis virtus</head>
+              <p xml:id="dbzsth-c24a4r-d1e640">
+                <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur primo circa secundam conclusionem,
+                <lb ed="#D" n="73"/>an misericordia sit specialis virtus.
+                <lb ed="#D" n="74"/>Primo arguitur pro parte negatiua. Aristoteles
+                <lb ed="#D" n="75"/>distinguens numerum virtutum non meminit
+                mi<lb ed="#D" n="76" break="no"/>sericor diae: ergo est non specialis virtus.
+                Antece<lb ed="#D" n="77" break="no"/>dens patet in 1. 2 quaest. 60. articul. 5. vbi S. Thom.
+                <lb ed="#D" n="78"/>vnde cim virtutes morales distinguit ex doctrina
+                <lb ed="#D" n="79"/>Aristotelis.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e661">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Quia D. Thomas quaest. 28.
+                <lb ed="#D" n="81"/>in prologo illius dixit: Deinde considerandum est de
+                <lb ed="#D" n="82"/>effectibus consequentibus charitatis actum
+                princi<lb ed="#D" n="83" break="no"/>palem, qui effectus numerantur gaudium, pax,
+                mise<lb ed="#D" n="84" break="no"/>ricordia beneficentia, eleemosyna, correctio
+                frater<lb ed="#D" n="85" break="no"/>na: sed gaudium &amp; pax non sunt actus specialis
+                vir<lb ed="#D" n="86" break="no"/>tutis, ergo nec misericordia.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e680">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Actus misericordiae respicit
+                <lb ed="#D" n="88"/>malum proximi, &amp; tristatur de illo: sed ad
+                charita<lb ed="#D" n="89" break="no"/>tem pertinet tristari de malo proximi, sicut
+                gaude<lb ed="#D" n="90" break="no"/>re de bono illius, sicut etiam ait D. Thomas quaest.
+                <lb ed="#D" n="91"/>28. art. vltimo, ergo misereri non est actus Ipecialis
+                <lb ed="#D" n="92"/>virtutis praeter charitatem.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e698">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. Specialis virtus ponitur, vbi
+                <lb ed="#D" n="94"/>est specialis difficultas: sed d ligenti proximum ex
+                <lb ed="#D" n="95"/>charitate non est specialis difficultas misereri illius,
+                <lb ed="#D" n="96"/>cum fuerit miser: ergo misericordia non est
+                specia<lb ed="#D" n="97" break="no"/>lis virtus: sed effectus consequens actum charitatis.
+                <lb ed="#D" n="98"/>Et confirmatur. Nam si misericordia est specialis
+                <lb ed="#D" n="99"/>virtus moralis, perperam Diuus Thomas, &amp;
+                prae<lb ed="#D" n="100" break="no"/>termisso ordine instituto a principio huius partis
+                <lb ed="#D" n="101"/>agit in hoc loco de misericordia, vbi de virtutibus
+                <lb ed="#D" n="102"/>Iheolo gicis tractatus nondum est completus.
+                O<lb ed="#D" n="103" break="no"/>portebat enim agere de misericordia in
+                disputatio<lb ed="#D" n="104" break="no"/>ne de virtute Cardinali, ad quam reducitur, scilicet
+                <lb ed="#D" n="105"/>in tractatu de iustitia, aut Temperantia, aut de
+                Forti<lb ed="#D" n="106" break="no"/>tudine. Imo hinc sumitur noua confirmatio. Omnis
+                <lb ed="#D" n="107"/>virtus moralis, specialis, aut est cardinalis, aut
+                redu<lb ed="#D" n="108" break="no"/>citur ad aliquam cardinslem, sed misericordia non
+                <lb ed="#D" n="109"/>est cardinalis, vt patet, neque reducitur ad aliquam
+                <lb ed="#D" n="110"/>cardinalem: non enim ad prudentiam, neque ad
+                in<lb ed="#D" n="111" break="no"/>stitiam, neque ad Rortitudinem, neque ad
+                Tem<lb ed="#D" n="112" break="no"/>perantiam, ergo. Pro decisione huius
+                difficulta<lb ed="#D" n="113" break="no"/>tis sit
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e747">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO. "
+                <lb ed="#D" n="115"/>Secundum fidem Catholicam certum est,
+                mi<lb ed="#D" n="116" break="no"/>sericordiam esse virtutem, hoc est, actum
+                laudabi<lb ed="#D" n="117" break="no"/>lem bonum &amp; meritorium, si fiat cum debitis
+                cir<lb ed="#D" n="118" break="no"/>cunstantijs, sicut reliquae operationes virtutum.
+                <lb ed="#D" n="119"/>Haec conclusio satis probatur in sacris literis, in
+                qui<lb ed="#D" n="120" break="no"/>bus maxime laudatur misericordia erga proximos,
+                <lb ed="#D" n="121"/>verbi gratia, Matth. 5. Beati misericordes quoniam
+                <lb ed="#D" n="122"/>ipsi misericordiam consequentur. Et Iacobi 2.
+                Iu<lb ed="#D" n="123" break="no"/>dicium sine misericordia illi, qui non facit
+                miseri<lb ed="#D" n="124" break="no"/>cordiam. Et multa alia similia testimonia passim
+                inue<lb ed="#D" n="125" break="no"/>niuntur in sacris liliteris quibus maxime laudatur
+                <pb ed="#D" n="434"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>eleemosyna &amp; correctio fraterna, quae sunt operam
+                <lb ed="#D" n="2"/>misericordiae.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e785">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="4"/>Misericordiam esse specialem virtutem
+                distin<lb ed="#D" n="5" break="no"/>ctam a charitate, non satis demonstratur in
+                Theo<lb ed="#D" n="6" break="no"/>logia. Probatur. Quia non satis ostenditur,
+                quo<lb ed="#D" n="7" break="no"/>modo sit specialis difficultas benefacere proximo,
+                <lb ed="#D" n="8"/>qui est in miseria, quae difficultas non inueniatur,
+                <lb ed="#D" n="9"/>in hoc quod est benefacere proximo: sed
+                benefi<lb ed="#D" n="10" break="no"/>centia non est specialis virtus distincta a charitate,
+                <lb ed="#D" n="11"/>vt quaestione sequenti docet Diuus Thomas: ergo
+                <lb ed="#D" n="12"/>neque misericordia. Et confirmatur. Quia facilius
+                <lb ed="#D" n="13"/>est benefacere proximo, qui est in miseria, quam
+                <lb ed="#D" n="14"/>ei qui est in prosperitate caeteris paribus: ergo si
+                <lb ed="#D" n="15"/>ad actum beneficentiae non requiritur specialis
+                vir<lb ed="#D" n="16" break="no"/>tus, minus requiritur ad actum misericordiae.
+                Con<lb ed="#D" n="17" break="no"/>firmatur secundo ex illo primae Ioannis tertio: Qui
+                <lb ed="#D" n="18"/>habuerit substantiam huius mundi, &amp; viderit
+                fra<lb ed="#D" n="19" break="no"/>trem suum necessitatem habere, &amp; clauserit viscera
+                <lb ed="#D" n="20"/>misericordiae suae ab eo, quomodo charitas Dei
+                ma<lb ed="#D" n="21" break="no"/>net in eo? In quo testimonio duo expendantur.
+                Pri<lb ed="#D" n="22" break="no"/>mum est, quod inquit, clauserit viscera sua: vbi
+                vi<lb ed="#D" n="23" break="no"/>detur insinuare, quod naturaliter humana viscera
+                <lb ed="#D" n="24"/>aperiuntur super miserum. Alterum est, quod
+                in<lb ed="#D" n="25" break="no"/>quit, quomodo charitas Dei manet in eo? vbi
+                insi<lb ed="#D" n="26" break="no"/>nuatur, quod sit actus charitatis ¡&amp; non alterius
+                <lb ed="#D" n="27"/>virtutis.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e843">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e849">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Valde probabile est, misericordiam esse
+                spe<lb ed="#D" n="30" break="no"/>cialem virtutem propter rationem Diu. Thomae,
+                <lb ed="#D" n="31"/>quae maxime explicatur in solutione ad tertium.
+                <lb ed="#D" n="32"/>Sed potissime, vt benc aduertit Caietanus super
+                <lb ed="#D" n="33"/>istum articulum in quaestione sequenti, articul. 1.
+                <lb ed="#D" n="34"/>&amp; ad tertium argumentum. Et potest confirmari,
+                <lb ed="#D" n="35"/>quod in nobis sit specialis virtus misericordia, quae
+                <lb ed="#D" n="36"/>versetur circa passiones: quia visa mi seria
+                proxi<lb ed="#D" n="37" break="no"/>mi consurgit in nobis motus appetitus anticipans
+                <lb ed="#D" n="38"/>iudicium rationis, quo plus nimio afficimur
+                inter<lb ed="#D" n="39" break="no"/>dum ad leuandam miseriam proximi, aut
+                a<lb ed="#D" n="40" break="no"/>liquando plus nimio retardamur ex passione
+                cru<lb ed="#D" n="41" break="no"/>delitatis, aut passione nemesis, inquantum
+                aesti<lb ed="#D" n="42" break="no"/>mamus miserum digna pati, erga vt huiusmodi
+                <lb ed="#D" n="43"/>passiones reducantur ad medium rationis,
+                requi<lb ed="#D" n="44" break="no"/>ritur aliquis habitus electiuus in mediocritate
+                con<lb ed="#D" n="45" break="no"/>sistens, sicut docet Diuus Thomas in hoc articulo
+                <lb ed="#D" n="46"/>3. ad quartum argumentum Fateor tamen, quod si
+                <lb ed="#D" n="47"/>misericordia consideretur, vt est in voluntate, si
+                vo<lb ed="#D" n="48" break="no"/>luntas fuerit bene affecta per amicitiam ad Deum,
+                <lb ed="#D" n="49"/>&amp; consequenter ad proximum, non video, quaenam
+                <lb ed="#D" n="50"/>specialis difficultas sitibenefacere proximo miseriam
+                <lb ed="#D" n="51"/>patienti distincta a difficultate, quae est benefacere
+                <lb ed="#D" n="52"/>proximo, neque videtur necessarius maior conatus
+                <lb ed="#D" n="53"/>in voluntate, aut specialis ad leuandam miseriam
+                <lb ed="#D" n="54"/>proximi, quam ad benefaciendum proximo. Sed
+                <lb ed="#D" n="55"/>nihilominus probabiliter asseritur, quod sicut
+                be<lb ed="#D" n="56" break="no"/>nefacere proximo sub ratione debiti pertinet ad
+                <lb ed="#D" n="57"/>iustitiam specialem virtutem; ita benefacere
+                proxi<lb ed="#D" n="58" break="no"/>mo sub ratione releuandi miseriam, vel defectum
+                <lb ed="#D" n="59"/>eius pertinet ad specialem virtutem misericordiae,
+                <lb ed="#D" n="60"/>vt dicit D. Tho. quaestione sequenti, artic. 1. ad
+                ter<lb ed="#D" n="61" break="no"/>tium. Et secundum hanc sententiam videtur
+                conse<lb ed="#D" n="62" break="no"/>quenter dicendum, quod misericordia non solum
+                <lb ed="#D" n="63"/>est in appetitu sensitiuo, sed etiam in rationali, de
+                <lb ed="#D" n="64"/>qua re in dubio sequenti dicemus.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e931">
+                <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum, quae militant
+                <lb ed="#D" n="66"/>contra tertiam conclusionem, respondendum est.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e940">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur ex
+                do<lb ed="#D" n="68" break="no"/>ctrina Diu. Thomae in solutione ad quartum, quod
+                <lb ed="#D" n="69"/>medietates rationis, quae inueniuntur in passionibus
+                <lb ed="#D" n="70"/>nemesis, &amp; misericordiae, Arist. non appellauit
+                vir<lb ed="#D" n="71" break="no"/>tutes, sed adhuc appellauit passiones: quia et iam
+                se<lb ed="#D" n="72" break="no"/>cundum quod sunt passiones, laudabiles videntur
+                <lb ed="#D" n="73"/>&amp; non detrectabiles, sicut aliae passiones: nihil
+                ta<lb ed="#D" n="74" break="no"/>men prohibet, quin ab aliquo habitu electiuo
+                pro<lb ed="#D" n="75" break="no"/>ueniant.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e965">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur
+                ne<lb ed="#D" n="77" break="no"/>gando consequentiam. Quoniam etsi misericordia
+                <lb ed="#D" n="78"/>sit specialis virtus: est tamen ita proximus actus
+                il<lb ed="#D" n="79" break="no"/>lius cum actu charitatis erga proximum, vt merito
+                <lb ed="#D" n="80"/>inter effectus consequentes charitatis actum
+                nu<lb ed="#D" n="81" break="no"/>meretur.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e982">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur, quod
+                <lb ed="#D" n="83"/>actus misericordiae, vt est specialis virtus, non
+                so<lb ed="#D" n="84" break="no"/>Ium importat tristitiam &amp; displicentiam de malo
+                <lb ed="#D" n="85"/>proximi, sed etiam conatum ad subleuandum
+                mise<lb ed="#D" n="86" break="no"/>riam: sicut poenitentia specialis virtus non solum
+                <lb ed="#D" n="87"/>dicit displicentiam &amp; tristitiam de peccato, ad
+                <lb ed="#D" n="88"/>hoc enim sola charitas sufficiebat: sed etiam dicit
+                <lb ed="#D" n="89"/>conatum ad satisfaciendum Deo offenso.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1003">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum argumentum respondetur, quod
+                <lb ed="#D" n="91"/>facit probabilem secundam conclusionem. Sed
+                <lb ed="#D" n="92"/>qui tenent tertiam, respondent negantes
+                mino<lb ed="#D" n="93" break="no"/>rem, si solum consideretur praecise ratio charitatis
+                <lb ed="#D" n="94"/>formalis; si autem consideretur charitas vt
+                princi<lb ed="#D" n="95" break="no"/>pium aliarum virtutum, conceditur minor,
+                quo<lb ed="#D" n="96" break="no"/>niam charitas benigna est, patiens est, &amp; c. Tunc
+                <lb ed="#D" n="97"/>autem negatur consequentia.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1024">
+                Ad confirmationem
+                <lb ed="#D" n="98"/>respondetur, quod Diuus Thomas merito hanc
+                <lb ed="#D" n="99"/>virtutem moralem misericordiam inseruit in
+                tra<lb ed="#D" n="100" break="no"/>ctatu de charitate Dei, &amp; maximi propter magnam
+                <lb ed="#D" n="101"/>affinitatem, quam habet actus misericordiae cum
+                <lb ed="#D" n="102"/>actu charitatis. Ad secundam confirmationem
+                res<lb ed="#D" n="103" break="no"/>pondetur, quod sicut liberalitas reducitur ad
+                iusti<lb ed="#D" n="104" break="no"/>tiam, eo quod est virtus ad alterum, ita etiam
+                miseri<lb ed="#D" n="105" break="no"/>cordia propter eandem rationem ad iustitiam
+                re<lb ed="#D" n="106" break="no"/>duci poterat.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c24a4r-Dd1e1047">
+              <head xml:id="dbzsth-c24a4r-Hd1e1049">Dubium 2</head>
+              <head xml:id="dbzsth-c24a4r-Hd1e1051" type="question-title">An misericordia sit subiective in appetitu sensitivo, an potius sit in voluntate</head>
+              <p xml:id="dbzsth-c24a4r-d1e1054">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo, an misericordia sit
+                subie<lb ed="#D" n="108" break="no"/>dtiue in appetitu sensitiuo, an potius fit in
+                vo<lb ed="#D" n="109" break="no"/>luntate.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1064">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Primo arguitur &amp; probatur, quod sit in
+                volun<lb ed="#D" n="111" break="no"/>tate. Quia misericordia maxime competit Deo, cui
+                <lb ed="#D" n="112"/>proprium est misereri, ergo secundum propriam
+                <lb ed="#D" n="113"/>rationem misericordia non est in appetitu
+                sensi<lb ed="#D" n="114" break="no"/>tiuo.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1078">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Quia misericordia est virtus
+                <lb ed="#D" n="116"/>ad alterum, ergo est in voluntate. Probatur
+                consequen<lb ed="#D" n="117" break="no"/>tia. Quia voluntas non est determinata per
+                natu<lb ed="#D" n="118" break="no"/>ram suam ab bonum alterius, ergo opus habet
+                ha<lb ed="#D" n="119" break="no"/>bitu misericordiae ad miserendum. Probatur
+                con<lb ed="#D" n="120" break="no"/>sequentia. Quia propterea Diuus Thomas &amp;
+                Ari<lb ed="#D" n="121" break="no"/>stol. ponunt iustitiam in voluntate, quia est circa
+                <lb ed="#D" n="122"/>bonum alterius. Et confirmatur. Quia liberalitas
+                <lb ed="#D" n="123"/>&amp; magnificentia ponuntur in voluntate, eo quod
+                <lb ed="#D" n="124"/>sunt ad alterum, ergo etiam misericordia.
+                Antece<lb ed="#D" n="125" break="no"/>dens probatur etiam ex Diu. Thom. 1. part. quaest.
+                <lb ed="#D" n="126"/>21. articul. 1. ad primum, vbi ait, liberalitatem &amp;
+                <lb ed="#D" n="127"/>magnificentiam esse in Deo proprie &amp; non
+                meta<lb ed="#D" n="128" break="no"/>phorice, quia sunt virtutes in voluntate existentes,
+                <lb ed="#D" n="129"/>&amp; non in parte sensitiua. Et Aristot. 2. Ethicor.
+                ca<lb ed="#D" n="130" break="no"/>pit. 7. cum asseruisset, alias virtutes versari circa
+                <lb ed="#D" n="131"/>passiones, dixit, liberalitatem &amp; magnificentiam
+                <lb ed="#D" n="132"/>versari circa actiones &amp; dationes. Et denique Diu.
+                <lb ed="#D" n="133"/>Thomas in hoc articulo in secunda conclusione
+                <lb ed="#D" n="134"/>inquit, quod misericordia vt nominat motum
+                ap<lb ed="#D" n="135" break="no"/>petitus intellectiui, secunudm quod alicui
+                displi<lb ed="#D" n="136" break="no"/>cet malum alterius, est virtus, ergo est in voluntate
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1130">
+                <pb ed="#D" n="435"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro contraria parte facit primo, quod
+                ipse<lb ed="#D" n="2" break="no"/>met Diuus Thomas inquit in hoc articulo in
+                solu<lb ed="#D" n="3" break="no"/>tione ad quartum, misericordiam secundum quud
+                <lb ed="#D" n="4"/>est virtus, esse circa passiones.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1147">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Nam Philosophi loquuntur
+                <lb ed="#D" n="6"/>de misericordia &amp; nemesi, secundum quod vtraque
+                <lb ed="#D" n="7"/>est passio: sed ad moderandas istas passiones, vt sint
+                <lb ed="#D" n="8"/>in mediocritate rationis, requiritur aliquis habitus
+                <lb ed="#D" n="9"/>acquisitus, ergo ille erit virtus misericordiae: etenim
+                <lb ed="#D" n="10"/>codem nomine appellatur ipsa passio &amp; virtus
+                cir<lb ed="#D" n="11" break="no"/>ca istam passionem, propterea quod est passio
+                lau<lb ed="#D" n="12" break="no"/>dabilis. Pro decisione huius dubij sit
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1168">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="14"/>Virtus misericordiae secundum rationem
+                vir<lb ed="#D" n="15" break="no"/>tutis, quam habet, principaliter &amp; per se est in
+                <lb ed="#D" n="16"/>voluntate. Hanc probant argumenta prioris
+                or<lb ed="#D" n="17" break="no"/>dinis. Et confirmatur conclusio. Quoniam in
+                an<lb ed="#D" n="18" break="no"/>gelis proprie est misericordia erga nos. Et
+                deni<lb ed="#D" n="19" break="no"/>que probari potest ex prima conclusione articuli
+                <lb ed="#D" n="20"/>sequentis. Nam misericordia secundum se est
+                <lb ed="#D" n="21"/>maxima virtutum, ergo non est in appetitu
+                sen<lb ed="#D" n="22" break="no"/>sitiuo.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1193">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="24"/>Si misericordia consideretur, secundum quod
+                <lb ed="#D" n="25"/>competit hominibus, secundario est etiam in
+                appe<lb ed="#D" n="26" break="no"/>titu sensitiuo. Haec conclusio probatur. Quia etiam
+                <lb ed="#D" n="27"/>in appetitu est difficultas ad actionem misericordiae
+                <lb ed="#D" n="28"/>exercendam, sicut oportet, quoniam ipsa passio
+                mi<lb ed="#D" n="29" break="no"/>sericordiae consistit ex propria ratione sua in
+                me<lb ed="#D" n="30" break="no"/>diocritate: quapropter ex hac parte poterit esse
+                <lb ed="#D" n="31"/>excessus vel defectus in subleuandis miserijs
+                alie<lb ed="#D" n="32" break="no"/>nis. Haec conclusio valde probabiliter asseritur &amp;
+                <lb ed="#D" n="33"/>secundum doctrinam Diui Thomae, &amp; aliquorum
+                <lb ed="#D" n="34"/>Thomistarum, qui circa liberalitatem &amp;
+                magnifi<lb ed="#D" n="35" break="no"/>centiam similiter philosohantur. De qua re vide
+                <lb ed="#D" n="36"/>apud autorem tabulae aureae dubio 815. quamuis
+                <lb ed="#D" n="37"/>Caietanus reijciat istam intelligentiam in 1. 2.
+                que<lb ed="#D" n="38" break="no"/>stione. 60. articulo. 5. &amp; putat, Diuum Thomam
+                se<lb ed="#D" n="39" break="no"/>quut um fuisse aliorum sententiam, quam tenuit.
+                <lb ed="#D" n="40"/>in. 1. parte, &amp; ipse Caietanus negat, liberalitatem
+                <lb ed="#D" n="41"/>&amp; magnificentiam esse in Deo proprie sed solum
+                <lb ed="#D" n="42"/>metaphorice, quod ego falsum esse censeo. Nam
+                <lb ed="#D" n="43"/>vt inquit Aristotel. 4. Ethicor. cap. 1. Proprium
+                <lb ed="#D" n="44"/>est liberalis ad seipsum minime respicere, ergo cum
+                <lb ed="#D" n="45"/>Deus in donationibus non intendat propriam
+                vti<lb ed="#D" n="46" break="no"/>lit atem sed nostram, neque praesupponat aliquid a
+                <lb ed="#D" n="47"/>nobis recepisse, erit maxime liberalis. Ad hunc
+                er<lb ed="#D" n="48" break="no"/>go modum in praesenti ponimus misericordiam
+                <lb ed="#D" n="49"/>Principaliter in voluntate sicut effectum charitatis
+                <lb ed="#D" n="50"/>erga proximum, in appetitu autem sensitiuo
+                poni<lb ed="#D" n="51" break="no"/>tu r quidam habitus ad moder andam
+                compassio<lb ed="#D" n="52" break="no"/>nemvel duritiam cordis erga miserum proximum;
+                <lb ed="#D" n="53"/>&amp; haec satis probabiliter asseruntur; &amp; per hoc
+                pa<lb ed="#D" n="54" break="no"/>ter ad argumenta primi ordinis, probant enim
+                pri<lb ed="#D" n="55" break="no"/>mam conclusionem. Argumenta vero secundi
+                or<lb ed="#D" n="56" break="no"/>dinis probant secundam conclusionem.
+                Aduer<lb ed="#D" n="57" break="no"/>tendum tamen pro maiore intelligentia
+                praedicto<lb ed="#D" n="58" break="no"/>rum, quod quamuis nomen misericordia
+                secun<lb ed="#D" n="59" break="no"/>dum ctymologiam videatur importare cordis &amp;
+                <lb ed="#D" n="60"/>appetitus sensitiui affectionem suscipientis ad
+                se<lb ed="#D" n="61" break="no"/>ipsum miseriam cordis alieni quasi pertinentis ad
+                <lb ed="#D" n="62"/>se; tamen a philosophis praesertim theologis
+                con<lb ed="#D" n="63" break="no"/>sideratur &amp; accipitur hoc nomen misericordia
+                se<lb ed="#D" n="64" break="no"/>cundum quod significat id quod maxime laudabile
+                <lb ed="#D" n="65"/>est in miserenre; scilicet, velle subleuare miseriam
+                <lb ed="#D" n="66"/>alienam: &amp; sic nomen est virtutis, &amp; maxime
+                pro<cb ed="#D" n="b"/><lb ed="#D" n="67" break="no"/>prie reperitur in Deo. Neque est credibile, quod
+                <lb ed="#D" n="68"/>D. Thom. in. 1. p. quaest. 21. agens de diuinis
+                attri<lb ed="#D" n="69" break="no"/>butis metaphorice loqueretur de attributo
+                mise<lb ed="#D" n="70" break="no"/>ricordiae; cum tamen de iustitia &amp; reliquis
+                attribu<lb ed="#D" n="71" break="no"/>tis proprie loquatur &amp; non metaphorice;
+                praeser<lb ed="#D" n="72" break="no"/>tim cum in sacris literis tam frequenter diuina
+                <lb ed="#D" n="73"/>misericordia celebratur. Et pro hoc articulo dicta
+                <lb ed="#D" n="74"/>sufficiant.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c24a4r-Dd1e1313">
+          <head xml:id="dbzsth-c24a4r-Hd1e1315">Articulus 4</head>
+          <head xml:id="dbzsth-c24a4r-Hd1e1317" type="question-title">Utrum misericordia sit maxima virtutum</head>
+          <p xml:id="dbzsth-c24a4r-d1e1320">
+            <lb ed="#D" n="75"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="76"/>Vtium misericordia sit maxima virtutum.
+          </p>
+          <div xml:id="dbzsth-c24a4r-Dd1e1327">
+            <head xml:id="dbzsth-c24a4r-Hd1e1329">Summa textus</head>
+            <p xml:id="dbzsth-c24a4r-d1e1331">
+              <lb ed="#D" n="77"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c24a4r-d1e1336">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Secundum se misericordia maxima
+              <lb ed="#D" n="79"/>est. Ratio est. Quia pertinet ad illam, quod defectus
+              <lb ed="#D" n="80"/>aliorum subleuet, quod est maxime superioris.
+            </p>
+            <p xml:id="dbzsth-c24a4r-d1e1346">
+              <lb ed="#D" n="81"/>Secunda conclusio. Si misericordia consideretur per
+              com<lb ed="#D" n="82" break="no"/>parationem ad habentem, non est maxima, nisi quando ille,
+              <lb ed="#D" n="83"/>qui habet eam, est maximus. Ratio est. Quoniam illi, qui
+              <lb ed="#D" n="84"/>supra se aliquem habet, maius &amp; melius est coniungi
+              supe<lb ed="#D" n="85" break="no"/>riori, quam supplere defectum inferioris.
+            </p>
+            <p xml:id="dbzsth-c24a4r-d1e1359">
+              <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio, quae sequitur ex praedicta ratione.
+              Ho<lb ed="#D" n="87" break="no"/>minibus melior est &amp; potior charitas quam misericordia.
+              <lb ed="#D" n="88"/>Ratio est. Quia per charitatem vnimur Deo, quod nobis
+              op<lb ed="#D" n="89" break="no"/>timum est.
+            </p>
+            <p xml:id="dbzsth-c24a4r-d1e1372">
+              <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Quarta cnnclusio. Inter omnes virtutes, quae ad
+              <lb ed="#D" n="91"/>proximum pertinent, potissima est misericordia. Ratio
+              <lb ed="#D" n="92"/>est. Quia supplere defectum alterius est melioris &amp;
+              su<lb ed="#D" n="93" break="no"/>perioris.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c24a4r-Dd1e1385">
+            <head xml:id="dbzsth-c24a4r-Hd1e1387">Commentarium</head>
+            <p xml:id="dbzsth-c24a4r-d1e1389">
+              <lb ed="#D" n="94"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c24a4r-Dd1e1394">
+              <head xml:id="dbzsth-c24a4r-Hd1e1396">Dubium 1</head>
+              <head xml:id="dbzsth-c24a4r-Hd1e1398" type="question-title">An prima conclusio sit vera</head>
+              <p xml:id="dbzsth-c24a4r-d1e1401">
+                <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur circa primam conclusionem, an
+                <lb ed="#D" n="96"/>sit
+                vera<lb ed="#D" n="97" break="no"/>Primo arguitur pro parte negatiua. Charitas
+                <lb ed="#D" n="98"/>secundum se est maxima virtutum, ergo falsum est
+                <lb ed="#D" n="99"/>dicere, quod misericordia secundum se est maxima.
+                <lb ed="#D" n="100"/>Antecedens patet. Quia perfectio virtutis
+                secun<lb ed="#D" n="101" break="no"/>dum se pensanda est ex dignitate obiecti; sed
+                ob<lb ed="#D" n="102" break="no"/>iectum charitatis est perfectissimum bonum,
+                ob<lb ed="#D" n="103" break="no"/>iectum autem misericordiae est bonum creaturae,
+                <lb ed="#D" n="104"/>lergo.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1426">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur contra rationem Diui
+                Tho<lb ed="#D" n="106" break="no"/>mae. Non enim videtur probare conclusionem,
+                <lb ed="#D" n="107"/>sed solum quod misericordia miseris est optima,
+                <lb ed="#D" n="108"/>non autem probat, quod simpliciter sit optima
+                <lb ed="#D" n="109"/>virtutum: quoniam subleuare defectus aliorum
+                <lb ed="#D" n="110"/>solum concludit, quod subleuans sit superior
+                mi<lb ed="#D" n="111" break="no"/>seris, ergo.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1445">
+                <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Misericordia secundum se
+                <lb ed="#D" n="113"/>est virtus moralis: sed prudentia est maxima
+                vir<lb ed="#D" n="114" break="no"/>tutum moralium, quae omnibus illis imperat,
+                <lb ed="#D" n="115"/>ergo.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1458">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Pro solutione huius difficultatis Caictanus
+                ex<lb ed="#D" n="117" break="no"/>plicat sensum distinctionis, quam facit Diuus
+                Tho<lb ed="#D" n="118" break="no"/>mas in litera, videlicet, quod aliqua virtus potest
+                <lb ed="#D" n="119"/>esse maxima dupliciter. Vno modo secundum se,
+                <lb ed="#D" n="120"/>alio modo per comparationem ad habentem. Et
+                <lb ed="#D" n="121"/>dicit, quod Diuus Thomas intendit, quod virtus
+                <lb ed="#D" n="122"/>duplici ratione possit dici maior vel melior, aut
+                <lb ed="#D" n="123"/>quia est melior habenti illam, quia illum facit
+                me<lb ed="#D" n="124" break="no"/>liorem quam aliavirtus, aut quia secundum seipsam
+                <lb ed="#D" n="125"/>seclusa habitudine ad habentem dicit maiorem
+                bo<lb ed="#D" n="126" break="no"/>nitatem.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1485">
+                Caeterum virtutis magnitudo secundam
+                <lb ed="#D" n="127"/>se iuxta praedictum sensum attenditur secundum
+                <lb ed="#D" n="128"/>perfectionem, quam ipsa virtus simplictter
+                sump<lb ed="#D" n="129" break="no"/>ta exigit in seipsa, &amp; non penes obiectum aut
+                <pb ed="#D" n="436"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>modum. Nam si virtus aliqua secundum seipsam]
+                <lb ed="#D" n="2"/>exigit simpliciter &amp; absolute maiorem in seipsa
+                <lb ed="#D" n="3"/>perfectionem quam alia virtus, erit maior quam
+                <lb ed="#D" n="4"/>illa. Diximus simpliciter &amp; absolute ad
+                differen<lb ed="#D" n="5" break="no"/>tiam virtutum, quae ex modo operandi exigunt
+                <lb ed="#D" n="6"/>maiorem perfectionem in se, verbi gratia, diligere
+                <lb ed="#D" n="7"/>Deum infinite exigit in ipsa charitate perfectionem
+                <lb ed="#D" n="8"/>infinitam; quam tamen non exigit diligere Deum
+                <lb ed="#D" n="9"/>absolute &amp; simpliciter. Oportet ergo, vt virtus
+                se<lb ed="#D" n="10" break="no"/>cundum se maxima non ex modo sed ex ratione suae
+                <lb ed="#D" n="11"/>speciei exigat in seipsa perfectionem maximam: ac
+                <lb ed="#D" n="12"/>proinde Caietanus hanc perfectionem tribuit
+                mi<lb ed="#D" n="13" break="no"/>sericordiae, quoniam misericordia in seipsa exigit
+                <lb ed="#D" n="14"/>immunitatem a miseria. Nam si distinguamus
+                miseri<lb ed="#D" n="15" break="no"/>cordiam in misericordiam simpliciter, &amp;
+                miseri<lb ed="#D" n="16" break="no"/>cordiam respectu talis vel talis miseriae,
+                inuenie<lb ed="#D" n="17" break="no"/>mus, quod qua ratione miseria respectu talis
+                mise<lb ed="#D" n="18" break="no"/>riae, verbi gratia, paupertatis immunis est vt sic a
+                <lb ed="#D" n="19"/>paupertate, quia ad ipsamspectat dando subleuare a
+                <lb ed="#D" n="20"/>paupertate: eadem ratione misericordia simpliciter
+                <lb ed="#D" n="21"/>&amp; absolute libera est ab omni miseria, quia ad illam
+                <lb ed="#D" n="22"/>spectat subleuare simpliciter a miseria. Rursus
+                quo<lb ed="#D" n="23" break="no"/>niam omnis potentialitas miseria quaedam est;
+                qua<lb ed="#D" n="24" break="no"/>propter omnis creatura miseriae alicui subiecta est,
+                <lb ed="#D" n="25"/>consequens est, vt misericordia secundum se exigat
+                <lb ed="#D" n="26"/>in seipsa superioritatem talem ac tantam, vt sit
+                pu<lb ed="#D" n="27" break="no"/>rus actus, &amp; summa natura, &amp; ipse Deus; ac
+                pro<lb ed="#D" n="28" break="no"/>pterea Deo proprium tribuitur misereri, &amp;
+                omni<lb ed="#D" n="29" break="no"/>potentiam suam miserando maxime manifestare.
+                <lb ed="#D" n="30"/>Et hunc sensum iudicat Caietanus esse intentio nem
+                <lb ed="#D" n="31"/>Diui Thomae, &amp; dicit, quod singularis doctrina hic
+                <lb ed="#D" n="32"/>tradita est de misericordia, quoniam consideratio
+                <lb ed="#D" n="33"/>misericordiae secundum se eleuat illam super
+                ordi<lb ed="#D" n="34" break="no"/>nem virtutum: exigit enim, vt sit purus actus vt
+                <lb ed="#D" n="35"/>omnem potentialitatem possit perficere.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1574">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Haec intelligentia Caietani mihi verissima
+                vide<lb ed="#D" n="37" break="no"/>tur, &amp; valde subtilis atque vtilis ad magnificandam
+                <lb ed="#D" n="38"/>Dei misericordiam, in qua sola reperitur integre,
+                <lb ed="#D" n="39"/>quod ipsa ratio misericordiae simpliciter
+                considera<lb ed="#D" n="40" break="no"/>tae exigit, eo vel maxime quod a miseria peccati
+                so<lb ed="#D" n="41" break="no"/>lus Deus potest eripere.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1591">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Altera intelligentia doctrinae Diui Thomae
+                so<lb ed="#D" n="43" break="no"/>let proferri a quibusdam Thomistis, quod plurimae
+                <lb ed="#D" n="44"/>virtutes super alias habent vnam aut al eram
+                ex<lb ed="#D" n="45" break="no"/>cellentiam, ratione cuius tum a Sanctis tum a Diuo
+                <lb ed="#D" n="46"/>Thoma quaelibet earum dicitur maxima: &amp; ita
+                pru<lb ed="#D" n="47" break="no"/>dent ia dicitur maxima virtus in praecipiendo &amp;
+                di<lb ed="#D" n="48" break="no"/>rigendo exercitium aliarum virtutum; similiter
+                iu<lb ed="#D" n="49" break="no"/>stitia legalis dicitur a Diu. Thoma quaestione 58.
+                ar<lb ed="#D" n="50" break="no"/>ticulo vltimo virtutum praestantissima: similiter
+                re<lb ed="#D" n="51" break="no"/>ligio in quaestione 81. articulo. 6. supereminere
+                dici<lb ed="#D" n="52" break="no"/>tur omnibus virtutibus: idem dicitur de obedientia in
+                <lb ed="#D" n="53"/>quaest 1oa. &amp; de humilitate quaestione 161. Dicunt
+                <lb ed="#D" n="54"/>ergo, quod misericordia dicitur maxima virtutum,
+                <lb ed="#D" n="55"/>non simpliciter, sed secundum quid. Veruntamen
+                <lb ed="#D" n="56"/>nobis multo magis placet Caiet ani meditatio: est
+                <lb ed="#D" n="57"/>enim legitima intelligentia huius articuli.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1629">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum respondendum
+                <lb ed="#D" n="59"/>est.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1637">
+                <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum respondetur, quod si particula illa,
+                <lb ed="#D" n="61"/>secundum se, accipiatur in sensu, quoD. Thomas
+                <lb ed="#D" n="62"/>accipit, cum dicit, quod misericordia secundum se
+                <lb ed="#D" n="63"/>est maxima negatur antecedens. Et ad probationem
+                <lb ed="#D" n="64"/>respondetur, quod perfectio virtutis secundum se
+                <lb ed="#D" n="65"/>in praedicto sensu non consideratur per ordinem
+                <lb ed="#D" n="66"/>ad obiectum aut subiectum, sed secundum
+                perfe<lb ed="#D" n="67" break="no"/>ctionem, quam exigit in seipsa, vt sit absolute &amp;
+                <lb ed="#D" n="68"/>simpliciter talis. Et hoc modo simpliciter &amp;
+                absolu<lb ed="#D" n="69" break="no"/>te est in nobis charitas Dei, quamuis non sit infinita:
+                <lb ed="#D" n="70"/>non autem est in nobis simpliciter &amp; absolute
+                mi<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>sericordia, quia in nobis non est immunis ab omi
+                <lb ed="#D" n="72"/>miseria.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1671">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quo
+                <lb ed="#D" n="74"/>ratio Diui Thomae optime concludit, quod
+                miseri<lb ed="#D" n="75" break="no"/>cordia simpliciter &amp; absolute ex hoc quod est
+                po<lb ed="#D" n="76" break="no"/>tens subleuare omnem miseriam, exigit, quod si
+                <lb ed="#D" n="77"/>immunis ab omni miseria.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1685">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur, quod
+                <lb ed="#D" n="79"/>consideratio misericordiae secundum quod est
+                vir<lb ed="#D" n="80" break="no"/>tus moralis est consideratio illius per
+                comparatio<lb ed="#D" n="81" break="no"/>nem ad habentem. Et isto modo concedimus
+                pru<lb ed="#D" n="82" break="no"/>dentiam esse superiorem: imo &amp; iustitiam quae
+                de<lb ed="#D" n="83" break="no"/>bet moderari nostram misericordiam.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c24a4r-Dd1e1703">
+              <head xml:id="dbzsth-c24a4r-Hd1e1705">Dubium 2</head>
+              <head xml:id="dbzsth-c24a4r-Hd1e1707" type="question-title">An attributum misericordiae nostro modo intelligendi sit aliquid excellentius quam attributum caritatis in Deo</head>
+              <p xml:id="dbzsth-c24a4r-d1e1710">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo, an attributum
+                misericor<lb ed="#D" n="85" break="no"/>diae nostro modo intelligendi sit aliquid
+                ex<lb ed="#D" n="86" break="no"/>cellentius quam attributum charitatis in Deo.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1720">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Primo arguitur, pro parte negatiua. Charitas in
+                <lb ed="#D" n="88"/>Deo est ratio communicandi se ad intra, nam per
+                <lb ed="#D" n="89"/>dilectionem producit Deus Spiritum sanctum; sed
+                <lb ed="#D" n="90"/>per misericordiam tantum producit tes ad extra,
+                <lb ed="#D" n="91"/>ergo illud est excellentius attributum.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1734">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Omnis diuina miseratio
+                super<lb ed="#D" n="93" break="no"/>ponit dilectionem tanquam principium &amp;
+                radi<lb ed="#D" n="94" break="no"/>cem, iuxta illud Ioan. 3. Sic Deus dilexit mundum,
+                <lb ed="#D" n="95"/>vt filium suum vnigenitum daret &amp;c. ergo charitas
+                <lb ed="#D" n="96"/>est excellentius attributum.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1749">
+                <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dubium breuiter respondetur, quod in
+                <lb ed="#D" n="98"/>Deo nullum attributum est maius alio, quia omnia
+                <lb ed="#D" n="99"/>sunt ipse Deus, in quo nihil est maius aut minus.
+                <lb ed="#D" n="100"/>Caeterum si loquamur nostro modo intelligendi,
+                ad<lb ed="#D" n="101" break="no"/>huc dupliciter possumus loqui. Vno modo vt chari.
+                <lb ed="#D" n="102"/>tas Dei seorsum intelligatur, &amp; seorsum
+                misericor<lb ed="#D" n="103" break="no"/>dia: &amp; sic excellentius attributum est charitas in
+                <lb ed="#D" n="104"/>Deo, quod probant argumenta facta Altero modo
+                <lb ed="#D" n="105"/>possumus considerare attributum misericordiae
+                di<lb ed="#D" n="106" break="no"/>uinae, vt intrinsece includit charitatem. Et isto
+                mo<lb ed="#D" n="107" break="no"/>do aliquid excellentius intelligimus in
+                misericor<lb ed="#D" n="108" break="no"/>dia Dei quam in charitate per ordinem ad effectus
+                <lb ed="#D" n="109"/>ad extra, quoniam excellentius quid est posse
+                sub<lb ed="#D" n="110" break="no"/>leuare omnem miseriam aliorum quam illos
+                dilige<lb ed="#D" n="111" break="no"/>re. Nihilominus quia charitas Dei dicit
+                immedia<lb ed="#D" n="112" break="no"/>tum ordinem ad ipsum summum bonum, quod
+                di<lb ed="#D" n="113" break="no"/>ligitur quantum diligibile est, &amp; quia dilectio Dei
+                <lb ed="#D" n="114"/>productiua est personae, scilicet Spiritus sancti,
+                <lb ed="#D" n="115"/>propterea nostro modo intelligendi charitas &amp;
+                di<lb ed="#D" n="116" break="no"/>lectio diuina excellentius attributum est, quam
+                mi<lb ed="#D" n="117" break="no"/>sericordia.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c24a4r-Dd1e1799">
+              <head xml:id="dbzsth-c24a4r-Hd1e1801">Dubium 3</head>
+              <head xml:id="dbzsth-c24a4r-Hd1e1803" type="question-title">An misericordia prout est in nobis sit virtus praestantior quam religio</head>
+              <p xml:id="dbzsth-c24a4r-d1e1806">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur tertio, an misericordia prout est
+                <lb ed="#D" n="119"/>in nobis, sit virtus praestantior quam
+                re<lb ed="#D" n="120" break="no"/>ligio.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1816">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Pro parte affim atiua est Thomas quantum
+                vi<lb ed="#D" n="122" break="no"/>detur in solutione ad primum argumentum. Et
+                <lb ed="#D" n="123"/>confirmatur ex illo Matt. 12. &amp; Osee 6. Misericor.
+                <lb ed="#D" n="124"/>diam volo &amp; non sacrificium. Et Paulus ad Hebr.
+                <lb ed="#D" n="125"/>vltimo ait; Talibus operibus promeretur Deus, vbi
+                <lb ed="#D" n="126"/>loquitur de operibus misericordiae.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1833">
+                <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Sed in oppositum est, quod ipse Diuus Thomas
+                <lb ed="#D" n="128"/>infra quaest 8r. artic. 6. ait. quod religio praeeminet
+                <lb ed="#D" n="129"/>inter alias virtutes morales. Item quia opera vitae
+                <lb ed="#D" n="130"/>contemplatiuae sunt nobiliora, quam opera vitae
+                a<lb ed="#D" n="131" break="no"/>ctiuae: prima pertinent ad relgionem, secunda
+                au<lb ed="#D" n="132" break="no"/>tem ad misericordiam, ergo religio praeeminet
+                mi<lb ed="#D" n="133" break="no"/>sericordiae. Item probatur, Quia si aliqua harum
+                <lb ed="#D" n="134"/>virtutum esset abolenda, potius aboleretur
+                mi<lb ed="#D" n="135" break="no"/>sericordia, quam religio, ergo. Antecedens
+                pro<lb ed="#D" n="136" break="no"/>batur. Quia ego possum multis vijs deobligari, vt
+                <lb ed="#D" n="137"/>non tenear benefacere proximo; at vero vt non
+                <lb ed="#D" n="138"/>colam Deum, nunquam possum deobligari.
+                Prae<lb ed="#D" n="139" break="no"/>terea probatur. Quia misericordia non manet ir
+                <lb ed="#D" n="140"/>patria, opera vero religionis manent, iuxta illud
+                <pb ed="#D" n="437"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Beati qui habitant in domo tua: in secula
+                seculo<lb ed="#D" n="2" break="no"/>rum laudabunt te, ergo. Et confirmatur. Nam
+                sacri<lb ed="#D" n="3" break="no"/>ficium etiam altaris praestat omnibus operibus
+                mi<lb ed="#D" n="4" break="no"/>sericordiae; ergo excellentior virtus est religio.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1881">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dubium breuiter dicimus. Primum est
+                <lb ed="#D" n="6"/>quod religio est melior absolute loquendo quam
+                <lb ed="#D" n="7"/>misericordia, vt in nobis, &amp; per ordinem ad suum
+                <lb ed="#D" n="8"/>obiectum: quia magis nos coniungit Deo: &amp; hoc
+                <lb ed="#D" n="9"/>probant argumenta facta in secundo loco.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1895">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Secundo dico, quod communiter loquendo, vt
+                <lb ed="#D" n="11"/>res se habent inter homines; vt in plurimum opera
+                <lb ed="#D" n="12"/>misericordiae magis placent Deo, quam opera
+                exte<lb ed="#D" n="13" break="no"/>riora religionis. Et hoc probant alia argumenta
+                fa<lb ed="#D" n="14" break="no"/>cta Quia opera misericordiae frequenter sunt in
+                <lb ed="#D" n="15"/>praecepto &amp; proximis necessaria tam spiritualia,
+                <lb ed="#D" n="16"/>quam temporalia: sed opera, quae magis obligant,
+                <lb ed="#D" n="17"/>magis placent Deo, opera vero religionis raro
+                o<lb ed="#D" n="18" break="no"/>bligant sub praecepto stando in lege naturali &amp;
+                di<lb ed="#D" n="19" break="no"/>uina, etiamsi loquamur de religione interiori,
+                er<lb ed="#D" n="20" break="no"/>go.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1922">
+                Et confirmatur. Nam quando sunt in praecepto
+                <lb ed="#D" n="21"/>opera religionis, omittuntur propter misericordiae,
+                <lb ed="#D" n="22"/>vt sacrificium Missae omittendum est propter
+                sub<lb ed="#D" n="23" break="no"/>uentionem infirmi, quando imminet periculum
+                <lb ed="#D" n="24"/>graue. Dixi vt implurimum: quia si occurrat casus
+                <lb ed="#D" n="25"/>vel tempus, vbi periclitetur religio quoad cultum
+                <lb ed="#D" n="26"/>externum propter Haereticos, vel Paganos, vel
+                ma<lb ed="#D" n="27" break="no"/>los Christianos, tunc praeferenda est religio. Sicut
+                <lb ed="#D" n="28"/>hoc tempore Lutherani vituperant cultum
+                exter<lb ed="#D" n="29" break="no"/>num, &amp; ideo maxime coram illis colenda est
+                reli<lb ed="#D" n="30" break="no"/>gio. Hoc fortassis docuit Dominus Matth. 26.
+                post<lb ed="#D" n="31" break="no"/>quam mulier effudit alabastrum vnguenti, &amp;
+                indi<lb ed="#D" n="32" break="no"/>gnati sant Discipuli, vel solus Iudas, vt ait
+                Hiero<lb ed="#D" n="33" break="no"/>nynaus, quando dixit, bonum opus operata est in
+                <lb ed="#D" n="34"/>me: quasi diceret, ista occasio &amp; opportunitas &amp;
+                <lb ed="#D" n="35"/>necessitas colendi me non quotidie se offert,
+                quan<lb ed="#D" n="36" break="no"/>do vero se offert relinquendi sunt pauperes.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1959">
+                Item
+                <lb ed="#D" n="37"/>dixi, quod magis placent Deo opera misericordiae
+                <lb ed="#D" n="38"/>quoad cultum externum, de quo cultu loquitur S.
+                <lb ed="#D" n="39"/>Thomas. Nam cultus interior est maxime
+                necessa<lb ed="#D" n="40" break="no"/>rius propter nostram vtilitatem, &amp; non tantum
+                <lb ed="#D" n="41"/>propter cultum diuinum, vt conseruemur in gratia,
+                <lb ed="#D" n="42"/>&amp; vitemus peccata: oportet enim semper orare &amp;
+                <lb ed="#D" n="43"/>non deficere.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e1977">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta vero vtriusque partis, quatenus
+                <lb ed="#D" n="45"/>militare possunt contra alterum dictum,
+                respon<lb ed="#D" n="46" break="no"/>dendum est. Nam ad argumenta pro parte
+                affirma<lb ed="#D" n="47" break="no"/>tiua dicendum est, quod Deo magis placent opera
+                <lb ed="#D" n="48"/>misericordiae, quando propter exercitium operum
+                <lb ed="#D" n="49"/>religionis patiuntur miseri grauem necessitatem:
+                <lb ed="#D" n="50"/>quia dum aliquis exercetur in operibus religionis,
+                <lb ed="#D" n="51"/>impeditur ab operibus misericordiae, quae pro tunc
+                <lb ed="#D" n="52"/>sunt in praecepto. Et tunc verificatur illud:
+                Miseri<lb ed="#D" n="53" break="no"/>cordiam volo &amp; non sacrificium.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e2002">
+                <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Ad illud autem Pauli, Talibus enim hostijs &amp;c.
+                <lb ed="#D" n="55"/>dicimus quod opera misericordiae communi
+                voca<lb ed="#D" n="56" break="no"/>bulo vocantur sacrificia, co vel maxime quod
+                <lb ed="#D" n="57"/>quando est necessitas exercendi illa, supplent
+                exer<lb ed="#D" n="58" break="no"/>citium sacrificiorum, quibus Deus colitur.
+              </p>
+              <p xml:id="dbzsth-c24a4r-d1e2017">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Ad alia vero quae obijciuntur pro altera parte
+                <lb ed="#D" n="60"/>iam patet ex dictis. Sed ad confirmationem
+                spe<lb ed="#D" n="61" break="no"/>cialiter respondetur, quod sacrificium Missae
+                du<lb ed="#D" n="62" break="no"/>pliciter potest considerari. Vno modo ex parte
+                o<lb ed="#D" n="63" break="no"/>peris operati &amp; rei oblatae: &amp; isto modo est infiniti
+                <lb ed="#D" n="64"/>valoris, neque est comparabile cum alijs operibus
+                <lb ed="#D" n="65"/>misericordiae. Altero modo potest considerari ex
+                <lb ed="#D" n="66"/>parte exercentis &amp; ministrantis sacrificium: &amp; ita
+                <lb ed="#D" n="67"/>pertinet ad virtutem religionis ille actus, &amp; est
+                <lb ed="#D" n="68"/>comparabilis cum actibus misericordiae, ita vt pro
+                <lb ed="#D" n="69"/>tempore sit relinquendus, quando proximus fuerit
+                <lb ed="#D" n="70"/>in aliqua graui necessitate siue corporali siue
+                spiri<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>¡tuali, cui homo potest subuenire. Ad vero si
+                necessi<lb ed="#D" n="72" break="no"/>tas sit leuis, melius est missam celebrare aut
+                stipen<lb ed="#D" n="73" break="no"/>dia pro missas celebrantibus offerre, quam
+                pecu<lb ed="#D" n="74" break="no"/>nias in pauperes, qui alias commode sustentantur,
+                <lb ed="#D" n="75"/>distribuere. Sed moraliter loquendo semper
+                inue<lb ed="#D" n="76" break="no"/>niuntur pauperes grauiter oppressi paupertate: &amp;
+                <lb ed="#D" n="77"/>propterea opumum est, vt Christiani non solum
+                <lb ed="#D" n="78"/>missas celebrare faciant, sed etiam paupenbus de
+                <lb ed="#D" n="79"/>propria subitantia succurrant, quae omnia
+                Christia<lb ed="#D" n="80" break="no"/>na prudentia moderabitur.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

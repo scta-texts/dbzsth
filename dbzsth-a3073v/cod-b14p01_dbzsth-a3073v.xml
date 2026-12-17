@@ -1,0 +1,969 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 39</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 39</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="385"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a3073v"><!-- p1q39 -->
+        <head xml:id="dbzsth-a3073v-Hd1e101">Quaestio 39</head>
+        <head xml:id="dbzsth-a3073v-Hd1e103" type="question-title">De personis ad essentiam comparatis</head>
+        <p xml:id="dbzsth-a3073v-d1e106">
+          <lb ed="#D" n="76"/>QVAESTIO XXXIX.
+          <lb ed="#D" n="77"/>De personis ad essentiam comparatis.
+        </p>
+        <p xml:id="dbzsth-a3073v-d1e113">
+          <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="initial"/> Explicatis ijs, quae pertinent ad
+          conside<lb ed="#D" n="79" break="no"/>rationem diuinarum personarum D. Th.
+          <lb ed="#D" n="80"/>in hac quest, aggreditur disputationem de
+          <lb ed="#D" n="81"/>essentia diuina in comparatione ad
+          perso<lb ed="#D" n="82" break="no"/>nas. De qua re disserunt doctores in 1. dist. 34. &amp; 35.
+        </p>
+        <div xml:id="dbzsth-a3073v-Dd1e127">
+          <head xml:id="dbzsth-a3073v-Hd1e129">Articulus 1</head>
+          <head xml:id="dbzsth-a3073v-Hd1e131" type="question-title">Utrum in divinis sit idem essentia divina quod persona</head>
+          <p xml:id="dbzsth-a3073v-d1e134">
+            <lb ed="#D" n="83"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="84"/>Ftrum in diuinis sit idem essentia
+            <lb ed="#D" n="85"/>diuina quod persona?
+          </p>
+          <div xml:id="dbzsth-a3073v-Dd1e143">
+            <head xml:id="dbzsth-a3073v-Hd1e145">Summa textus</head>
+            <p xml:id="dbzsth-a3073v-d1e147">
+              <lb ed="#D" n="86"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e152">
+              <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Sit conclusio. Essentia diuina, &amp; persona sunt idem
+              se<lb ed="#D" n="88" break="no"/>cundum rem, &amp; differunt ratione.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3073v-Dd1e161">
+            <head xml:id="dbzsth-a3073v-Hd1e163">Commentarium</head>
+            <p xml:id="dbzsth-a3073v-d1e165">
+              <lb ed="#D" n="89"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e170">
+              <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Ista conclusio est secundum fidem tenenda, &amp;
+              <lb ed="#D" n="91"/>definita in concilio Nicaeno &amp; in Const. 1.
+              ad<lb ed="#D" n="92" break="no"/>uersus Arium congregato, &amp; in Florentino, &amp;
+              ha<lb ed="#D" n="93" break="no"/>betur in ca. firmiter de sum. Tri. &amp; fide &amp; catholica
+              <lb ed="#D" n="94"/>&amp; in cap. damnamus eodem titu. &amp; probatur ex
+              <lb ed="#D" n="95"/>testimonio Ioan. 10. vbi Christus dominus dicit.
+              <lb ed="#D" n="96"/>Ego &amp; Pater vnum sumus. &amp; Ioan. vlt. Tres sunt
+              <lb ed="#D" n="97"/>qui testimonium dant in caelo, Pater, Verbum, &amp;
+              <lb ed="#D" n="98"/>Spiritus sanctus, &amp; hi tres vnum sunt.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e193">
+              <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Praecipua disputatio in hoc articulo esset disse.
+              <lb ed="#D" n="100"/>rere vtrum ante omnem considerationem
+              intelle<lb ed="#D" n="101" break="no"/>ctus &amp; ex natura rei essentia diuina &amp; persona
+              di<lb ed="#D" n="102" break="no"/>stinguerentur. Sed haec quaestio diligentissime
+              ex<lb ed="#D" n="103" break="no"/>cussa est supra q. 28. art, 2.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3073v-Dd1e210">
+          <head xml:id="dbzsth-a3073v-Hd1e212">Articulus 2</head>
+          <head xml:id="dbzsth-a3073v-Hd1e214" type="question-title">Utrum dicendum sit tres personas esse unius essentiae</head>
+          <p xml:id="dbzsth-a3073v-d1e217">
+            <lb ed="#D" n="104"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="105"/>Vtrum dicendum sit, tres personas esse vnius
+            <lb ed="#D" n="106"/>essentiae?
+          </p>
+          <div xml:id="dbzsth-a3073v-Dd1e226">
+            <head xml:id="dbzsth-a3073v-Hd1e228">Summa textus</head>
+            <p xml:id="dbzsth-a3073v-d1e230">
+              <lb ed="#D" n="107"/>SVMMA TEXTVS,
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e235">
+              <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio. Dicendum est vnam essentiam esse in
+              <lb ed="#D" n="109"/>tribus personis, &amp; tres personas esse vnius
+              es<lb ed="#D" n="110" break="no"/>sentia.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e245">
+              <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio ad tertium. Melius explicatur vnitas
+              <lb ed="#D" n="112"/>diuina, si dicatur, quod tres personae sunt vnius essentiae,
+              <lb ed="#D" n="113"/>quam si dicatur, quod tres personae sunt vnius naturae, licet
+              <lb ed="#D" n="114"/>vtrumque vere dicatur.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e257">
+              <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio ad quintum. Non est dicendum
+              <lb ed="#D" n="116"/>tres personas esse ex cadem essentia, nec de eadem
+              es<lb ed="#D" n="117" break="no"/>sentia.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3073v-Dd1e268">
+            <head xml:id="dbzsth-a3073v-Hd1e270">Commentarium</head>
+            <p xml:id="dbzsth-a3073v-d1e272">
+              <lb ed="#D" n="118"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e277">
+              <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio D. Thom. est de fide, &amp;
+              habe<lb ed="#D" n="120" break="no"/>tur in concilio Nicaeno, vbi definitur, quod filius
+              <pb ed="#D" n="386"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>ent Patri homufion, idest, ciufdem essentiae. Et in
+              <lb ed="#D" n="2"/>concilio Constantinop. definitur, quod Spiritus
+              <lb ed="#D" n="3"/>sanctus est consubstantialis Patri &amp; Filio hoc est,
+              <lb ed="#D" n="4"/>eiusdem naturae. Et idem definitum est in capit.
+              fir<lb ed="#D" n="5" break="no"/>miter, &amp; in cap. Damnamus de summa Trinitate
+              <lb ed="#D" n="6"/>&amp; fide catholica.
+            </p>
+            <div xml:id="dbzsth-a3073v-Dd1e302">
+              <head xml:id="dbzsth-a3073v-Hd1e304">Dubium 1</head>
+              <head xml:id="dbzsth-a3073v-Hd1e306" type="question-title">An, sicut est unica essentia divina, ita sit dicendum esse unam tantum definitionem in divinis</head>
+              <p xml:id="dbzsth-a3073v-d1e309">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est, an sicut est vnica essentia diuina,
+                <lb ed="#D" n="8"/>ita sit dicendum, esse vnam tantum
+                defini<lb ed="#D" n="9" break="no"/>tionem in diuinis. Et videtur, quod sint plures
+                de<lb ed="#D" n="10" break="no"/>finitiones. Nam Filius procedit per modum
+                intel<lb ed="#D" n="11" break="no"/>lectus, Spiritus sanctus per modum voluntatis, sed
+                <lb ed="#D" n="12"/>modi procedendi adeo diuersi diuersas exigunt
+                de<lb ed="#D" n="13" break="no"/>finitiones, ergo, &amp;c.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e328">
+                <lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. In Patre diuersae relationes sunt
+                spi<lb ed="#D" n="15" break="no"/>ratio &amp; paternitas. Nam Pater alia ratione Pater
+                <lb ed="#D" n="16"/>est, scilicet, quia habet Filium, &amp; alia ratione
+                spi<lb ed="#D" n="17" break="no"/>rator est, quia habet Spiritum sanctum, ergo iste
+                <lb ed="#D" n="18"/>relationes habent diuersas diffinitiones, alias si
+                ha<lb ed="#D" n="19" break="no"/>berent tantum vnicam definitionem, essent vnica
+                <lb ed="#D" n="20"/>relatio.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e347">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Tertio Illa quae tantum habent vnicam
+                definitio<lb ed="#D" n="22" break="no"/>nem, non distinguuntur, ergo si Pater &amp; Filius
+                ha<lb ed="#D" n="23" break="no"/>bent tantum vnicam definitionem, non
+                distin<lb ed="#D" n="24" break="no"/>guuntur.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e360">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> In contrarium est, quod in diuinis est tantum
+                <lb ed="#D" n="26"/>vna definitio. Hoc expresse asserit magister in 1. d.
+                <lb ed="#D" n="27"/>29. &amp; D. August. lib. 6. de Trini. c. 10. &amp; probatur.
+                <lb ed="#D" n="28"/>In diuinis est vnica tantum essentia ergo vnica
+                tan<lb ed="#D" n="29" break="no"/>tum definitio, etenim definitio de essentia
+                assigna<lb ed="#D" n="30" break="no"/>tur.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e377">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Verbum est expressiuum
+                definitio<lb ed="#D" n="32" break="no"/>nis, sed in diuinis est vnicum tantum verbum, ergo
+                <lb ed="#D" n="33"/>vnica tantum definitio.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e387">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Beati qui vident diuinam essentiam, &amp;
+                <lb ed="#D" n="35"/>Trinitatem personarum, tantum habent vnicam
+                <lb ed="#D" n="36"/>notitiam, &amp; vnicum conceptum simplicem,
+                er<lb ed="#D" n="37" break="no"/>go tantur est vnica definitio. Itaque diuina
+                es<lb ed="#D" n="38" break="no"/>sentia, quae res simplicissima est, ipropter
+                infini<lb ed="#D" n="39" break="no"/>tam sui perfectionem, &amp; eminentiam habet
+                vni<lb ed="#D" n="40" break="no"/>cam definitionem, quae continet eminentia
+                qua<lb ed="#D" n="41" break="no"/>dam absolutum omne &amp; omne respectiuum, &amp; est
+                <lb ed="#D" n="42"/>communicabilis, &amp; incommunicabilis. Et
+                argu<lb ed="#D" n="43" break="no"/>menta in oppositum tantum probant, esse
+                defini<lb ed="#D" n="44" break="no"/>tiones partiales in diuinis, &amp; inadaequatas, vna
+                ta<lb ed="#D" n="45" break="no"/>men est adaequata, &amp; infinita (vt ita dicam)
+                de<lb ed="#D" n="46" break="no"/>finitio.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3073v-Dd1e422">
+          <head xml:id="dbzsth-a3073v-Hd1e424">Articulus 3</head>
+          <head xml:id="dbzsth-a3073v-Hd1e426" type="question-title">Utrum nomina essentialia praedicentur singulariter de personis in divinis</head>
+          <p xml:id="dbzsth-a3073v-d1e429">
+            <lb ed="#D" n="47"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="48"/>Vtrum nomina essentialia praedicentur singulariter de
+            <lb ed="#D" n="49"/>personis in diuinis.
+          </p>
+          <div xml:id="dbzsth-a3073v-Dd1e438">
+            <head xml:id="dbzsth-a3073v-Hd1e440">Summa textus</head>
+            <p xml:id="dbzsth-a3073v-d1e442">
+              <lb ed="#D" n="50"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e447">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Nomina diuina essentialia
+              substan<lb ed="#D" n="52" break="no"/>tiua praedicantur singulariter de personis. Itaque est
+              <lb ed="#D" n="53"/>merum dicere, Pater, &amp; Filius, &amp; Spiritus sanctus,
+              <lb ed="#D" n="54"/>est vnus Deus, est tamen falsum, quod sunt tres Dij.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e459">
+              <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Nomina essentialia adiectiua
+              dicun<lb ed="#D" n="56" break="no"/>tur pluraliter de personis. Itaque dicimus in diuinis esse tres
+              <lb ed="#D" n="57"/>sapientes, tres existentes, tres aeternos. Ex quo colligitur,
+              <lb ed="#D" n="58"/>quod Athanasius in Smbolo quando dicit, &amp; tamen non
+              <lb ed="#D" n="59"/>tres aeterni, sed vnus aeternus, &amp;c. accipit illas dictiones
+              <lb ed="#D" n="60"/>substantiue, non adleciihe.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3073v-Dd1e477">
+            <head xml:id="dbzsth-a3073v-Hd1e479">Commentarium</head>
+            <p xml:id="dbzsth-a3073v-d1e481">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="61"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e488">
+              <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Pro explicatione huius art. oportet recolere
+              con<lb ed="#D" n="63" break="no"/>clusiones positas super. q 36. artic. 4. dub. 1. vbi late
+              <lb ed="#D" n="64"/>disseruimus de plurificatione nominum in diumis.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e498">
+              <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Praeterea notandum est praecipuum intentum
+              <lb ed="#D" n="66"/>D. Thom. in ratione harum conclusionum esse,
+              <lb ed="#D" n="67"/>constituere discrimen inter nomina substantiua &amp;
+              <lb ed="#D" n="68"/>adiectiua, quod consistit in hoc, scilicet quod
+              plu<lb ed="#D" n="69" break="no"/>ralitas nominis substantiui attenditur penes
+              for<lb ed="#D" n="70" break="no"/>mas, pluralitas vero nominis adiectiui penes
+              super<lb ed="#D" n="71" break="no"/>posita. Non autem meminit D. Tho. in articulo
+              <lb ed="#D" n="72"/>isto, conuenientiae, quae reperitur inter nomen
+              <lb ed="#D" n="73"/>substanti aum, &amp; adiectiuum scilicet quod ad
+              quod<lb ed="#D" n="74" break="no"/>libet illorum multiplicandum requiritur pluralitas
+              <lb ed="#D" n="75"/>suppositorum. Quam conuenientiam intelligit D.
+              <lb ed="#D" n="76"/>Thom. supra quaest. 36. artic. 4. &amp; 3. p. q. 3. artic. 7.
+              <lb ed="#D" n="77"/>ad secundum.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e530">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra primam conclusionem arguit
+              Marsi<lb ed="#D" n="79" break="no"/>lius in 1. q. 5. art. 2. ad quintum, ad probandum, quod
+              <lb ed="#D" n="80"/>possit concedi, tres personas esse tres Deos, &amp;
+              asse<lb ed="#D" n="81" break="no"/>rit ipse fic posse concedi. Sed tamen non
+              concedi<lb ed="#D" n="82" break="no"/>tur a sanctis, ne praebeatur ansa gentilibus
+              irriden<lb ed="#D" n="83" break="no"/>di fidem nostram. Quia arbitrabuntur esse plures
+              <lb ed="#D" n="84"/>Deos positos a nobis. Idem censet Petrus de
+              Alia<lb ed="#D" n="85" break="no"/>co in 1. d. 3. q. speciali, quam edidit de hacre. Et
+              <lb ed="#D" n="86"/>pro istis est primum argumentum.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e554">
+              <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Nam bene conceditur, quod sunt tres
+              haben<lb ed="#D" n="88" break="no"/>tes deitatem ergo etiam pari ratione concedetut,
+              <lb ed="#D" n="89"/>quod sunt tres Dij.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e564">
+              <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Secundo, nam in principio Genc. in textu
+              <lb ed="#D" n="91"/>Hebraico dicitur, in principio creauit Heloim,
+              <lb ed="#D" n="92"/>quae particula Deos significat.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e574">
+              <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Nihilominus sententia istorum est contra
+              fi<lb ed="#D" n="94" break="no"/>dem, &amp; probatur. Quia nusquam reperitur in
+              sa<lb ed="#D" n="95" break="no"/>cra scriptura esse plures Deos, sed esse tantum
+              <lb ed="#D" n="96"/>vnum Deum. v. g. Exo. 3. Audi Israel, dominus
+              <lb ed="#D" n="97"/>Deus vnus est, &amp; ad Ephes. a. Vnus Deus, vna
+              fi<lb ed="#D" n="98" break="no"/>des, vnum baptisma, &amp; c. Deinde sacra concilia
+              de<lb ed="#D" n="99" break="no"/>finiunt aperte, esse tantum vnum Deum, non
+              <lb ed="#D" n="100"/>plures deos, vt patet ex concilio Nicaeno, &amp; ex ca
+              <lb ed="#D" n="101"/>firmiter de summa Trin. &amp; fide catholica, sed
+              con<lb ed="#D" n="102" break="no"/>cilia non definiunt propositiones, quae in sensu
+              <lb ed="#D" n="103"/>proprio falsae sunt, neque damnant propositiones,
+              <lb ed="#D" n="104"/>quae in sensu proprio verae sunt, ergo, &amp;c.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e604">
+              <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur
+              negan<lb ed="#D" n="106" break="no"/>do consequentiam propter diuersum modum
+              si<lb ed="#D" n="107" break="no"/>gnificandi terminorum.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e614">
+              <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum quidam respondent, quod illud
+              <lb ed="#D" n="109"/>nomen Heloim est nomen commune ad Deum, &amp;
+              <lb ed="#D" n="110"/>creaturas, eo quod significat iudices, quod testatur
+              <lb ed="#D" n="111"/>Hieron. ad Marcellam. Secundo respondent alij
+              <lb ed="#D" n="112"/>quod illud nomen est nomen proprium Dei,
+              poni<lb ed="#D" n="113" break="no"/>tur autem in numero plurali, quia apud Hebraeos
+              <lb ed="#D" n="114"/>caret numero singulari. Itaque ponitur plurale pro
+              <lb ed="#D" n="115"/>singulari. Haec solutio est Caietani in principio
+              Ge<lb ed="#D" n="116" break="no"/>neseos. Sed melius respondet D. Th. quod in diuersis
+              <lb ed="#D" n="117"/>linguis sunt diuersae phrases, &amp; modi loquendi Et
+              <lb ed="#D" n="118"/>sicut Graeci dicunt, in diuinis esse tres hypostases,
+              <lb ed="#D" n="119"/>&amp; nos dicimus esse tres personas, sic id, quod
+              He<lb ed="#D" n="120" break="no"/>braei dicunt creauit Heloim, id est, dij, nos dicimus,
+              <lb ed="#D" n="121"/>creauit Deus, &amp; affirmamus esse tantum vnum
+              <lb ed="#D" n="122"/>Deum, &amp; tres personas.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3073v-Dd1e652">
+          <head xml:id="dbzsth-a3073v-Hd1e654">Articulus 4</head>
+          <head xml:id="dbzsth-a3073v-Hd1e656" type="question-title">Utrum nomina essentialia concreta possint supponere</head>
+          <p xml:id="dbzsth-a3073v-d1e659">
+            <pb ed="#D" n="387"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS QV ARTVS.
+            <lb ed="#D" n="2"/>Vtrum nomina essentialia concreta possint
+            <lb ed="#D" n="3"/>supponere?
+          </p>
+          <div xml:id="dbzsth-a3073v-Dd1e672">
+            <head xml:id="dbzsth-a3073v-Hd1e674">Summa textus</head>
+            <p xml:id="dbzsth-a3073v-d1e676">
+              <lb ed="#D" n="4"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e681">
+              <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Nomina essentialia concreta non
+              pos<lb ed="#D" n="6" break="no"/>sunt supponere pro essentia diuina in abstracto ex
+              ra<lb ed="#D" n="7" break="no"/>tione suae significationis.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e691">
+              <lb ed="#D" n="8"/>Secunda conclusio. Hoc nomen, Deus, &amp;
+              simi<lb ed="#D" n="9" break="no"/>lia possunt supponere pro personis ex vi suae
+              significa<lb ed="#D" n="10" break="no"/>tionis,
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e700">
+              <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Quandoque hoc nomen Deus
+              super<lb ed="#D" n="12" break="no"/>ponit pro essentia diuina in concreto, ut in hac propositione,
+              <lb ed="#D" n="13"/>Deus ceat, quandoque sapponit pro vna tantum persona,
+              <lb ed="#D" n="14"/>vt in hac propositione, Deus generat, quandoque pro duabus,
+              <lb ed="#D" n="15"/>vt in hac, Deus spirat, interdam pro tribus, vt in illoi. ad
+              <lb ed="#D" n="16"/>Timoth. 1. Soli Deo honor &amp; gloria.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3073v-Dd1e718">
+            <head xml:id="dbzsth-a3073v-Hd1e720">Commentarium</head>
+            <p xml:id="dbzsth-a3073v-d1e722">
+              <lb ed="#D" n="17"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e727">
+              <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo in primis supponenda sunt ea
+              <lb ed="#D" n="19"/>quae disseruntur a Dialecticis de terminis
+              diui<lb ed="#D" n="20" break="no"/>nis, quorum tractatum prosequitur D. Thom. ab
+              <lb ed="#D" n="21"/>isto articulo, vsque ad septimum. De qua re vide
+              <lb ed="#D" n="22"/>magistrum Soto lib. 5. Summularum, qui de hac re
+              <lb ed="#D" n="23"/>copiose &amp; sapientissime disseruit.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e744">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Circa primam conclusionem notandum est,
+              <lb ed="#D" n="25"/>quod Diuus Thomas expresse non addit illas
+              par<lb ed="#D" n="26" break="no"/>ticulas, in abstracto, neque ex ratione suae
+              signifi<lb ed="#D" n="27" break="no"/>cationis: Sed ego illas apposui innixus doctrinae
+              <lb ed="#D" n="28"/>D. Thom. Et prior quidem particula necessario est
+              <lb ed="#D" n="29"/>addenda, alias esset sibi contrarius D. Tho. in hoc
+              <lb ed="#D" n="30"/>articulo, secunda vero particula etiam necessaria
+              <lb ed="#D" n="31"/>est. Quoniam haec propositio. Deus est Deitas,
+              <lb ed="#D" n="32"/>vera est. Vbi Deus supponit pro essentia diuina
+              <lb ed="#D" n="33"/>in abstracto, non quidem ex vi suae
+              significatio<lb ed="#D" n="34" break="no"/>nis, sed quia idem sunt secundum rem deitas, &amp;
+              <lb ed="#D" n="35"/>Deus.
+            </p>
+            <div xml:id="dbzsth-a3073v-Dd1e774">
+              <head xml:id="dbzsth-a3073v-Hd1e776">Dubium 1</head>
+              <head xml:id="dbzsth-a3073v-Hd1e778" type="question-title">Utrum haec vox, Deus, possit supponere pro personis, ut ista propositio sit vera, Deus generat</head>
+              <p xml:id="dbzsth-a3073v-d1e781">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> In hoc artic. Dubium est vtrum ista propositio
+                <lb ed="#D" n="37"/>sit vera, Deus generat, hoc est, vtrum haec vox,
+                <lb ed="#D" n="38"/>Deus, possit supponere pro personis, &amp; videtur
+                <lb ed="#D" n="39"/>vera pars negatiua.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e793">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Primo. Quia inter genitorem &amp; genitum
+                de<lb ed="#D" n="41" break="no"/>bet esse distinctio realis, vt de se patet, &amp; testatur
+                <lb ed="#D" n="42"/>D. Aug. lib. 1. de Trin. c. 1. &amp; 4. ergo qui
+                conce<lb ed="#D" n="43" break="no"/>dunt, quod Deus generat Deum, concedunt plures
+                <lb ed="#D" n="44"/>deos, quod est haereticum.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e807">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Si Dens generaret Deum, sequitur
+                <lb ed="#D" n="46"/>quod haec sit concedenda, omnis Deus generat.
+                <lb ed="#D" n="47"/>Consequens est falsum, ergo. Probatur sequela.
+                <lb ed="#D" n="48"/>Quia-cum non sit nisi vnus Deus, si Deus
+                gene<lb ed="#D" n="49" break="no"/>rat, omnis Deus generat. Probatur minor. Quia
+                <lb ed="#D" n="50"/>si distribuitur illa vox Deus pro omnibus personis,
+                <lb ed="#D" n="51"/>efficeretur iste sensus haereticus, omnes tres
+                per<lb ed="#D" n="52" break="no"/>sonae generant. Si vero illud subiectum accipiatur
+                <lb ed="#D" n="53"/>pro Deo in concreto, vt quidam existimant, etiam
+                <lb ed="#D" n="54"/>tunc est sensus falsus. Nam falsum est dicere,
+                <lb ed="#D" n="55"/>quod Deus in concreto generat Filium, cum inter
+                <lb ed="#D" n="56"/>genitorem &amp; genitum debeat esse distinctio
+                rea<lb ed="#D" n="57" break="no"/>lis, quae non reperitur inter Deum in concreto, &amp;
+                <lb ed="#D" n="58"/>Filium.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e842">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Quia sicut conceditur, quod Deus
+                ge<lb ed="#D" n="60" break="no"/>nerat Deum, quia Pater generat Filium, etiam
+                <lb ed="#D" n="61"/>concedetur, quod Deus non generat Deum, quia
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="62"/>Filius non generat, &amp; sic essent genitus Deus, &amp;
+                <lb ed="#D" n="63"/>Deus generans &amp; ita essent plures dij.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e859">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Praeterea argumentum quartum &amp; quintum
+                <lb ed="#D" n="65"/>Diui Thom. sunt valde notanda pro hac parte
+                <lb ed="#D" n="66"/>negatiua.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e869">
+                <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur contra tertiam conclusionem
+                <lb ed="#D" n="68"/>D. Thom. in qua dicitur, quod subiectum huius
+                <lb ed="#D" n="69"/>propositionis, Deus creat, supponit pro essentia
+                <lb ed="#D" n="70"/>diuina in concreto. Contra. Deus significat, &amp;
+                <lb ed="#D" n="71"/>supponit pro habente deitatem, sed omnes tres
+                <lb ed="#D" n="72"/>personae diuinae habent deitatem, ergo semper
+                <lb ed="#D" n="73"/>Deus supponit pro personis. Confirmatur. Actio
+                <lb ed="#D" n="74"/>creandi conuenit tribus personis, vt testatur S.
+                <lb ed="#D" n="75"/>Thom. infra. quaest. A. artic. 6. ergo in hac pro
+                po<lb ed="#D" n="76" break="no"/>sitione, Deus creat, subiectum non solum
+                suppo<lb ed="#D" n="77" break="no"/>nit pro essentia diuina in concreto, sed etiam pro
+                <lb ed="#D" n="78"/>personis, &amp; ex consequenti non bene distinguit
+                <lb ed="#D" n="79"/>D. Thom. quando inquit, quod interdum
+                suppo<lb ed="#D" n="80" break="no"/>nit pro essentia, interdum pro personis.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e903">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro solutione trium priorum
+                argumento<lb ed="#D" n="82" break="no"/>rum est conclusio de fide tenenda. Haec
+                propo<lb ed="#D" n="83" break="no"/>sitio, Deus generat, est verissima &amp; proprijssima.
+                <lb ed="#D" n="84"/>Probatur primo ex symbolo, vbi Filius appellatur
+                <lb ed="#D" n="85"/>Deus de Deo, lumen de lumine, &amp; Matth. 16.
+                di<lb ed="#D" n="86" break="no"/>cit Petrus ad Christum. Tu es Christus Filius Dei
+                <lb ed="#D" n="87"/>viui. Praeterea innumera sunt testimonia
+                sacra<lb ed="#D" n="88" break="no"/>rum litterarum, quibus dicitur, esse in diuinis
+                ge<lb ed="#D" n="89" break="no"/>nerationem, quae allata sunt in principio huius
+                <lb ed="#D" n="90"/>disputationis de Trin. Sunt itidem multa
+                sancto<lb ed="#D" n="91" break="no"/>rum testimonia, quae ad hoc conducunt &amp; refert
+                <lb ed="#D" n="92"/>illa magister in 1. d. 4. &amp; 21. Probatur ratione. Deus
+                <lb ed="#D" n="93"/>enim significat, &amp; supponit pro omni habente
+                <lb ed="#D" n="94"/>deitatem, sed Pater habet deitatem, ergo
+                suppo<lb ed="#D" n="95" break="no"/>nere potest pro Patre.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e939">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Vnde ad primum argumentum respondetur,
+                <lb ed="#D" n="97"/>quod ratione praedicati notionalis, quod importat
+                <lb ed="#D" n="98"/>generationem, subiectum propositionis assumptae
+                <lb ed="#D" n="99"/>in argumento, supponit pro Patre, &amp; restringitur,
+                <lb ed="#D" n="100"/>vt accipiatur tantum pro Patre, &amp; praedicatum
+                <lb ed="#D" n="101"/>pro Filio. Itaque fit iste sensus catholicus. Deus
+                <lb ed="#D" n="102"/>Pater generat Deum Filium, inter quos est
+                distin<lb ed="#D" n="103" break="no"/>ctio realis.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e960">
+                <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum concedo sequelam propter
+                ar<lb ed="#D" n="105" break="no"/>gumentum factum. Nihilominus aduertendum
+                <lb ed="#D" n="106"/>est, quod subiectum illud non distribuit pro
+                om<lb ed="#D" n="107" break="no"/>nibus personis, sed restringitur a praedicato
+                no<lb ed="#D" n="108" break="no"/>tionali, &amp; distribuit pro omni Deo genitore Et
+                <lb ed="#D" n="109"/>tunc est sensus, quod omnis Deus genitor generat.
+                <lb ed="#D" n="110"/>Vel melius respondetur, quod ibi supponit Deus,
+                <lb ed="#D" n="111"/>&amp; distribuit pro omni essentia diuina in concreto,
+                <lb ed="#D" n="112"/>idest, pro hoc Deo, secundum quod est in Patre,
+                <lb ed="#D" n="113"/>Deus autem secundum quod est in Patre, genitor
+                <lb ed="#D" n="114"/>est, non secundum quod est in Filio.
+                Quemadmo<lb ed="#D" n="115" break="no"/>dum omnis essentia diuina secundum quod est in
+                <lb ed="#D" n="116"/>Patre, est principium generationis, sed non est
+                <lb ed="#D" n="117"/>principium generationis actiuae secundum quod
+                <lb ed="#D" n="118"/>est in Filio:
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e997">
+                <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Etsi obijciat aliquis contra hoc. Nam pari
+                ra<lb ed="#D" n="120" break="no"/>tione deberemus concedere, quod omnis persona
+                <lb ed="#D" n="121"/>diuina generat, co quod ratione praedicati
+                notio<lb ed="#D" n="122" break="no"/>nalis subiectum restringitur pro persona
+                generan<lb ed="#D" n="123" break="no"/>te.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1011">
+                Respondetur negando paritatem rationis. Nam
+                <lb ed="#D" n="124"/>persona ex vi suae significationis tantum habet
+                si<lb ed="#D" n="125" break="no"/>gnificare personam, &amp; supponere pro persona. At
+                <lb ed="#D" n="126"/>haec vox, Deus, &amp; habet supponere pro essentia
+                <lb ed="#D" n="127"/>diuina in concreto, &amp; etiam pro personis. Vnde
+                <lb ed="#D" n="128"/>ratione praedicati notionalis potest restringi, vt
+                ac<lb ed="#D" n="129" break="no"/>cipiatur pro personis, non vero habet hoc istud
+                <lb ed="#D" n="130"/>nomen persona.
+                <lb ed="#D" n="131"/>Circa ista duo argumenta aduertendum est, quod
+                <pb ed="#D" n="388"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>dominus Caiet. concedit istas duas propositiones,,
+                <lb ed="#D" n="2"/>Deus generat &amp; Deus non generat. Et bene
+                conce<lb ed="#D" n="3" break="no"/>dit. Sed dicit amplius, quod subiectum illarum
+                <lb ed="#D" n="4"/>supponit pro hoc Deo immediate. Quae sententia
+                <lb ed="#D" n="5"/>apparet falsa his argumentis. Primo. Inter genito.
+                <lb ed="#D" n="6"/>rem, &amp; genitum debet esse distinctio realis, sed
+                in<lb ed="#D" n="7" break="no"/>naturam diuinam in concreto siue hunc Deum,
+                <lb ed="#D" n="8"/>non est distinctio realis respectu Filij, ergo falsum
+                <lb ed="#D" n="9"/>est dicere, quod hic Deus generat Deum, id est,
+                Fi<lb ed="#D" n="10" break="no"/>lium. Secundo. Quod conuenit immediate huic
+                <lb ed="#D" n="11"/>Deo, conuenit omnibus personis diuinis, in cuius
+                <lb ed="#D" n="12"/>signum, si hic Deus assumeret immediate
+                humani<lb ed="#D" n="13" break="no"/>tatem omnes tres personae essent homines, ergo si
+                <lb ed="#D" n="14"/>hic Deus immediate generat, omnes tres personae
+                <lb ed="#D" n="15"/>diuinae generant, quod est plus quam falsum.
+                Ter<lb ed="#D" n="16" break="no"/>tio. Si hic Deus immediate generat Deum, ergo vel
+                <lb ed="#D" n="17"/>se Deum, quod est impossibile, vel alium Deum,
+                <lb ed="#D" n="18"/>quod est temerarium, quia essent plures dij, vel
+                a<lb ed="#D" n="19" break="no"/>liud suppositum, scilicet Filium, quod etiam dici
+                <lb ed="#D" n="20"/>non potest, quia inter Filium &amp; hunc Deum, cum
+                <lb ed="#D" n="21"/>non sit realis distinctio, hic Deus non potest
+                gene<lb ed="#D" n="22" break="no"/>rare filium. Vltimo. Nam inter genitorem &amp;
+                geni<lb ed="#D" n="23" break="no"/>tum debet esse oppositio relatiua, sed inter hunc
+                <lb ed="#D" n="24"/>Deum &amp; filium nulla est oppositio relatiua, ergo,
+                <lb ed="#D" n="25"/>&amp;c.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1089">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> His argumentis aliqui existimant confutare
+                <lb ed="#D" n="27"/>sententiam Caietani. Sed profecto quamuis
+                mo<lb ed="#D" n="28" break="no"/>dus dicendi Caietani non admodum mihi placeat,
+                <lb ed="#D" n="29"/>bene tamen video, aliquem Caietani studiosum
+                <lb ed="#D" n="30"/>posse his argumentis facile respondere, nam
+                quem<lb ed="#D" n="31" break="no"/>admodum conceditur quod Deus generat, &amp;
+                di<lb ed="#D" n="32" break="no"/>stinctio realis inter genitorem &amp; genitum
+                attendi<lb ed="#D" n="33" break="no"/>tur penes Filium &amp; Patrem, ratione quorum
+                veri<lb ed="#D" n="34" break="no"/>ficatur illa propositio ita etiam illa propositio
+                con<lb ed="#D" n="35" break="no"/>ceditur, hic Deus generat, &amp; attenditur distinctio
+                <lb ed="#D" n="36"/>penes Patrem &amp; Filium, ratione quorum
+                verifica<lb ed="#D" n="37" break="no"/>tur illa propositio.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1119">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Tertium argumentum nos in aliam
+                disputa<lb ed="#D" n="39" break="no"/>tionem trudit. Vtrum haec sit concedenda, Deus
+                <lb ed="#D" n="40"/>non generat. De qua tamen in fine huius articuli
+                <lb ed="#D" n="41"/>commodius disputabitur.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1131">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum argumentum Capreolus respondet
+                <lb ed="#D" n="43"/>in 1. d. 4. q. 2. quod quotiescunque hoc nomen,
+                <lb ed="#D" n="44"/>Deus supponit pro essentia diuina in concreto,
+                e<lb ed="#D" n="45" break="no"/>tiam supponit pro personis. Quam sententiam non
+                <lb ed="#D" n="46"/>acceptat dominus Caietanus in hoc articulo, sed
+                <lb ed="#D" n="47"/>potius impugnat. Vide argumenta apud ipsum.
+                Vn<lb ed="#D" n="48" break="no"/>de ipse Caietanus, vt respondeat argumento
+                quar<lb ed="#D" n="49" break="no"/>to supponit quaedam fundamenta.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1152">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Primum fundamentum est, quod hoc
+                discri<lb ed="#D" n="51" break="no"/>men reperitur inter Deum &amp; substantias creatas,
+                <lb ed="#D" n="52"/>quod in his tantum inueniuntur duo, scilicet,
+                na<lb ed="#D" n="53" break="no"/>tura &amp; suppositum. Tantum enim reperiuntur
+                na<lb ed="#D" n="54" break="no"/>tura, &amp; habens naturam, &amp; id quod habet naturam,
+                <lb ed="#D" n="55"/>suppositum est. At in illo tria reperiuntur, scilicet,
+                <lb ed="#D" n="56"/>natura, suppositum, &amp; hic Deus, quod est
+                singula<lb ed="#D" n="57" break="no"/>re naturae diuinae, &amp; est commune Patri, &amp; Filio,
+                <lb ed="#D" n="58"/>&amp; Spiritui sancto. Rationem elegantem huius
+                dis<lb ed="#D" n="59" break="no"/>criminis reddit Dominus Caietanus.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1178">
+                <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Secundum fundamentum Caietani est, quod
+                <lb ed="#D" n="61"/>est naturale cuicunque nomini concreto, vt
+                suppo<lb ed="#D" n="62" break="no"/>nat pro habente naturam per se loquendo. Vnde
+                <lb ed="#D" n="63"/>hoc nomen, Deus, primo &amp; per se supponit pro
+                <lb ed="#D" n="64"/>singulari immediato naturae diuine quod est hic
+                <lb ed="#D" n="65"/>Deus. Et aliquando ratione adiuncti notionalis
+                <lb ed="#D" n="66"/>supponit pro personis.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1197">
+                <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="indent"/> Aliqui hanc solutionem Caieta. &amp; maxime eius
+                <lb ed="#D" n="68"/>fundamentum calumniantur tanquam erroneam.
+                <lb ed="#D" n="69"/>Primo quia videtur ponere quaternitatem in
+                diui<lb ed="#D" n="70" break="no"/>nis, scilicet Patrem &amp; Filium, &amp; Spiritum sanctum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>&amp; hunc Deum, quinimo videtur ponere
+                quaterni<lb ed="#D" n="72" break="no"/>tatem personarum. Quia vltra tres personas
+                diui<lb ed="#D" n="73" break="no"/>nas ponit hunc Deum, qui cum sit rationalis
+                na<lb ed="#D" n="74" break="no"/>turae indiuidua substantia est persona.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1220">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Nihilominus fundamenta Caiet. verissima sunt,
+                <lb ed="#D" n="76"/>&amp; argumenta contra ipsum obiecta nulla videntur.
+                <lb ed="#D" n="77"/>Etenim hic Deus non ponit in numero cum tribus
+                <lb ed="#D" n="78"/>personis, sicut neque deitas. Et praeterea cum hic
+                <lb ed="#D" n="79"/>Deus sit communicabilis tribus personis, non est
+                <lb ed="#D" n="80"/>persona. Itaque respondet Caieta. ad argumentum,
+                <lb ed="#D" n="81"/>quod in hac propositione, Deus creat, subiectum
+                <lb ed="#D" n="82"/>accipitur pro Deo in concreto, non vero pro
+                per<lb ed="#D" n="83" break="no"/>sonis. Sed certe Caiet non dissoluit
+                confirmatio<lb ed="#D" n="84" break="no"/>nem quarti argumenti. Vnde aliter respondetur,
+                <lb ed="#D" n="85"/>quod quando D. Tho, inquit, quod in hac
+                propo<lb ed="#D" n="86" break="no"/>sitione, Deus creat, subiectum accipitur pro
+                essen<lb ed="#D" n="87" break="no"/>tia diuina in concreto, mens eius est, quod
+                accipi<lb ed="#D" n="88" break="no"/>tur primario, &amp; principaliter pro essentia diuina
+                <lb ed="#D" n="89"/>in concreto, non tame negat, quin accipiatur etiam
+                <lb ed="#D" n="90"/>secundario &amp; minus principaliter pro personis, ita
+                <lb ed="#D" n="91"/>quod actio creandi, denotetur conuenire tribus
+                <lb ed="#D" n="92"/>personis, sed ratione deitatis. Quae solutio est
+                ma<lb ed="#D" n="93" break="no"/>xime expendenda. Per illam enim dissoluuntur
+                ar<lb ed="#D" n="94" break="no"/>gumenta Caietani contra Capreolum. Quapropter
+                <lb ed="#D" n="95"/>ad cognoscendum quando nomina essentialia
+                super<lb ed="#D" n="96" break="no"/>ponunt pro personis, &amp; quando pro essentia his
+                <lb ed="#D" n="97"/>vtendum est regulis.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1273">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Prima regula. Respectu actus notionalis
+                nomi<lb ed="#D" n="99" break="no"/>na essentialia semper supponunt pro personis, vt
+                <lb ed="#D" n="100"/>in hac Deus generat, Deus est genitus.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1283">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Secunda regula. Respectu actus, seu
+                proprieta<lb ed="#D" n="102" break="no"/>tis essentialis nomina concreta primario &amp;
+                princi<lb ed="#D" n="103" break="no"/>paliter supponunt pro essentia diuina in
+                concre<lb ed="#D" n="104" break="no"/>to, secundario autem &amp; minus principaliter pro
+                <lb ed="#D" n="105"/>personis, vt in hac, Deus creat, Deus est
+                aeter<lb ed="#D" n="106" break="no"/>nus.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1300">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Tertia regula. Respectu actus essentialis, qui
+                <lb ed="#D" n="108"/>conuenit essentiae, quatenus distinguitur a personis,
+                <lb ed="#D" n="109"/>nomina essentialia concreta supponunt pro
+                essen<lb ed="#D" n="110" break="no"/>tia, &amp; nullo modo pro personis, vt in his
+                proposi<lb ed="#D" n="111" break="no"/>tionibus, Deus est trinus, Deus est
+                communicabi<lb ed="#D" n="112" break="no"/>lis, quatum subiecta si supponerent pro personis,
+                fie<lb ed="#D" n="113" break="no"/>ret sensus haereticus.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a3073v-Dd1e1321">
+              <head xml:id="dbzsth-a3073v-Hd1e1323">Dubium 2</head>
+              <head xml:id="dbzsth-a3073v-Hd1e1325" type="question-title">Utrum haec sit vera, Deus non generat</head>
+              <p xml:id="dbzsth-a3073v-d1e1328">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> In vltima parte articuli dubitatur vtrum haec sit
+                <lb ed="#D" n="115"/>vera Deus non generat, &amp; videtur quod sit vera.
+                <lb ed="#D" n="116"/>Nam istae propositiones, Deus generat, Deus non
+                <lb ed="#D" n="117"/>generat, sunt subcontrariae ergo possunt ambae esse
+                <lb ed="#D" n="118"/>simul verae. Confirmatur. Nam haec propositio Deus
+                <lb ed="#D" n="119"/>non generat, est indefinita habens aliquas
+                singula<lb ed="#D" n="120" break="no"/>res veras, scilicet, Filius non generat, Spiritus
+                san<lb ed="#D" n="121" break="no"/>ctus non generat, ergo est vera.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1349">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Secundo id, quod verificatur de personis
+                veri<lb ed="#D" n="123" break="no"/>ficatur de Deo in concreto, sed Filius non generat,
+                <lb ed="#D" n="124"/>ergo neque Deus generat.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1359">
+                <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="indent"/> Tertio D. Tho. ad tertium affirmat, quod in
+                <lb ed="#D" n="126"/>hac propositione Deus non generat, subiectum
+                <lb ed="#D" n="127"/>supponit pro Deo in concreto, sed paulo ante
+                <lb ed="#D" n="128"/>monstrauimus, quod Deus in concreto non
+                gene<lb ed="#D" n="129" break="no"/>rat, ergo.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1374">
+                <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. De eodem supposito, eo quod habet
+                <lb ed="#D" n="131"/>duas naturas verificantur duo contradictoria. Nam
+                <lb ed="#D" n="132"/>Christus est mortalis &amp; est immortalis, ergo de
+                ea<lb ed="#D" n="133" break="no"/>dem re habente duo supposita etiam
+                verificabun<lb ed="#D" n="134" break="no"/>tur, &amp; ita erit verum dicere, Deus generat, quia
+                <lb ed="#D" n="135"/>Pater generat, &amp; Deus non generat, quia Filius
+                <lb ed="#D" n="136"/>non generat.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1393">
+                <lb ed="#D" n="137"/><milestone ed="#D" unit="p" rend="indent"/> Propter haec argumenta Gregorius Arimi.
+                Du<lb ed="#D" n="138" break="no"/>randus, Gabriel. &amp; Aureolus, vt refert Capreolus
+                <lb ed="#D" n="139"/>in1. d. 4. q 1. existimant praedictam propositionem
+                <lb ed="#D" n="140"/>'esse veram in rigore sermonis, sed inquiunt, non
+                <pb ed="#D" n="389"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>acceptatur a magistro propter periculum erroris,
+                <lb ed="#D" n="2"/>ne videatur asserere plures deos.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1414">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Nihilominus sententia omnium antiquorum in
+                <lb ed="#D" n="4"/>1. d. 4. &amp; sententia D. Th. in hoc art. est, quod haec
+                <lb ed="#D" n="5"/>propositio, Deus non generat, falsissima est.
+                Proba<lb ed="#D" n="6" break="no"/>tur. Nam cum non sit nisi vnus Deus certe si
+                <lb ed="#D" n="7"/>Deus non generat, nullus Deus generat, quod fal
+                <lb ed="#D" n="8"/>fissimum est. Adhibet D. Thom. aliam rationem
+                <lb ed="#D" n="9"/>in solutione ad tertium, in cuius rationis
+                interpre<lb ed="#D" n="10" break="no"/>tatione multum dissident discipuli D. Thom Nam
+                <lb ed="#D" n="11"/>aliqui, inter quos est Caietanus in hoc art. &amp;
+                se<lb ed="#D" n="12" break="no"/>quenti &amp; magister Soto libr. 5. summularum
+                tracta<lb ed="#D" n="13" break="no"/>tu de terminis diuinis, lect. 4. notab. 3. omnes hi
+                <lb ed="#D" n="14"/>dicunt quod D. Tho. in solutione tertij
+                argumen<lb ed="#D" n="15" break="no"/>ti asserit, hoc nomen Deus ex vi suae significationis
+                <lb ed="#D" n="16"/>supponere pro Deo isto in concreto, idest, pro hoc
+                <lb ed="#D" n="17"/>Deo immediate. Caeterum ratione adiuncti
+                notio<lb ed="#D" n="18" break="no"/>nalis supponit pro personis, vt Deus generat. Et
+                <lb ed="#D" n="19"/>propterea, quia in hac propositione, Deus non
+                ge<lb ed="#D" n="20" break="no"/>nerat, non limitatur subiectum a praedicato, quia
+                <lb ed="#D" n="21"/>non generare non est aliquid notionale, ideo
+                super<lb ed="#D" n="22" break="no"/>ponit in hac propositione pro Deo in concreto, &amp;
+                <lb ed="#D" n="23"/>fit sensus falsissimus, naturae diuinae in concreto
+                re<lb ed="#D" n="24" break="no"/>pugnat generare.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1465">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Nihilominus obijciunt aliqui in contrarium
+                <lb ed="#D" n="26"/>fortissima argumenta. Primum. Quia ex mente D.
+                <lb ed="#D" n="27"/>Tho. istae sunt contradictoriae, Deus generat, Deus
+                <lb ed="#D" n="28"/>non generat, ergo faciunt sensum contradictorium,
+                <lb ed="#D" n="29"/>scilicet, Pater generat, Pater non generat.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1479">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Secundum. Quia in affirmatiua fit iste sensus,
+                <lb ed="#D" n="31"/>Pater generat, ergo in negatiua, quae est ista. Deus
+                <lb ed="#D" n="32"/>non generat, fit sensus, quod Pater non generat, ita
+                <lb ed="#D" n="33"/>quod subiectum accipiatur prorsus cum eadem
+                re<lb ed="#D" n="34" break="no"/>strictione, quae erat in affirmatiua. Certe
+                incredibi<lb ed="#D" n="35" break="no"/>le est, quod haec propositio, Deus non generat, non
+                <lb ed="#D" n="36"/>habeat contradictoriam seruata restrictione sua.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1498">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Haec argumenta me mouent, vt aliter
+                respon<lb ed="#D" n="38" break="no"/>deam ad difficultatem istam, &amp; dico quod haec
+                pro<lb ed="#D" n="39" break="no"/>positio, Deus non generat est falsissima. Ratio est.
+                <lb ed="#D" n="40"/>quia subiectum illius supponit pro patre, &amp; fit
+                sen<lb ed="#D" n="41" break="no"/>sus, quod pater non generat. Neque D. Tho. in
+                so<lb ed="#D" n="42" break="no"/>lutione ad tertium sensit oppositum. Nam
+                propo<lb ed="#D" n="43" break="no"/>suit argumentum in hunc modum. Filius non
+                ge<lb ed="#D" n="44" break="no"/>nerat, ergo Deus non generat. Et respondet in
+                vir<lb ed="#D" n="45" break="no"/>tute negando consequentiam. Et adhibet rationem.
+                <lb ed="#D" n="46"/>Quia in hac propositione non est aliquid, ratione
+                <lb ed="#D" n="47"/>cuius determinetur haec vox Deus, ad standum pro
+                <lb ed="#D" n="48"/>persona filij, vbi non negat, quin possit accipi pro
+                <lb ed="#D" n="49"/>persona patris.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1531">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum in contrarium
+                res<lb ed="#D" n="51" break="no"/>pondetur quod illae propositiones sunt
+                subcontra<lb ed="#D" n="52" break="no"/>riae secundum apparentiam, sed secundum rem
+                <lb ed="#D" n="53"/>sunt contradictoriae.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1543">
+                <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem respondetur quod illa
+                pro<lb ed="#D" n="55" break="no"/>positio non est indefinita, sed aequiualet vni de
+                om<lb ed="#D" n="56" break="no"/>ni, scilicet nullus Deus generat.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1553">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum negatur antecedens. Nam pater
+                <lb ed="#D" n="58"/>est distinctus a Filio, &amp; incommunicabilis Filio, &amp;
+                <lb ed="#D" n="59"/>tamen Deus neque est distinctus a Filio, neque
+                <lb ed="#D" n="60"/>incommunicabilis Filio.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1565">
+                <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium patet ex dictis. Aduertendum tamen
+                <lb ed="#D" n="62"/>est, quod Deus in communi non generat, cum hoc
+                <lb ed="#D" n="63"/>tamen stat quod Deus generet. Sicut Deus in
+                com<lb ed="#D" n="64" break="no"/>muni non assumpsit humanitatem, &amp; tamen Deus
+                <lb ed="#D" n="65"/>assumpsit humanitatem.
+              </p>
+              <p xml:id="dbzsth-a3073v-d1e1579">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum respondetur, quod de Christo non
+                <lb ed="#D" n="67"/>verificantur duo contradictoria. Nam falsum est
+                <lb ed="#D" n="68"/>dicere, quod Christus non est mortalis. Quia fit
+                <lb ed="#D" n="69"/>sensus, quod nullo modo est mortalis.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3073v-Dd1e1594">
+          <head xml:id="dbzsth-a3073v-Hd1e1596">Articulus 5</head>
+          <head xml:id="dbzsth-a3073v-Hd1e1598" type="question-title">Utrum nomina essentialia in abstracto possint supponere pro personis</head>
+          <p xml:id="dbzsth-a3073v-d1e1601">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="70"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="71"/>Vtrum nomina essentialia in abstracto possint
+            <lb ed="#D" n="72"/>sapponere pro personis.
+          </p>
+          <div xml:id="dbzsth-a3073v-Dd1e1612">
+            <head xml:id="dbzsth-a3073v-Hd1e1614">Summa textus</head>
+            <p xml:id="dbzsth-a3073v-d1e1616">
+              <lb ed="#D" n="73"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1621">
+              <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio est negatiua.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1627">
+              <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio ad quintum. Nomina
+              persona<lb ed="#D" n="76" break="no"/>lia substantiue renta praedicantur de essentia diuina,
+              <lb ed="#D" n="77"/>vt in hac propositione, essentia diuina est pater, at vero
+              no<lb ed="#D" n="78" break="no"/>mina personalia adiectiue tenta non praedicantur de essentia
+              <lb ed="#D" n="79"/>diuina, neque termini etiam notionales.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3073v-Dd1e1642">
+            <head xml:id="dbzsth-a3073v-Hd1e1644">Commentarium</head>
+            <p xml:id="dbzsth-a3073v-d1e1646">
+              <lb ed="#D" n="80"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1651">
+              <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo potissima disputatio est, ytrum
+              <lb ed="#D" n="82"/>istae propositiones sint concedendae, essentia
+              di<lb ed="#D" n="83" break="no"/>uina generat, seu est genita, essentia diuina spirat,
+              <lb ed="#D" n="84"/>seu est spirata. Quae quaestio antiquitus valde
+              con<lb ed="#D" n="85" break="no"/>trouersa fuit, Nam Magister in I. d. 5. asserit, non
+              <lb ed="#D" n="86"/>esse concedendas. Contra quem acerbissime
+              inue<lb ed="#D" n="87" break="no"/>hitur abbas Ioachin, vt refert Castro lib. 3. de
+              hae<lb ed="#D" n="88" break="no"/>resibus &amp; Gabriel Prateolus lib. 9. de vitis
+              haereti<lb ed="#D" n="89" break="no"/>corum tit. 16. &amp; Richardus idem asseruit, lib. 6. de
+              <lb ed="#D" n="90"/>trin. cap. 22. &amp; pro hac parte affirmatiua sunt
+              ali<lb ed="#D" n="91" break="no"/>quot argumenta.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1678">
+              <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Primum est. Nam rationes, quibus nititur D.
+              <lb ed="#D" n="93"/>Thom. probare primam conclusionem sunt
+              ineffi<lb ed="#D" n="94" break="no"/>caces, ergo. Probatur antecedens. Nam prima ratio
+              <lb ed="#D" n="95"/>D. Tho. procedit in hunc modum. Actiones sunt
+              <lb ed="#D" n="96"/>suppositorum, sed essentia diuina significatur in
+              ab<lb ed="#D" n="97" break="no"/>stracto per hoc nomen, ergo. Contra istam rationem
+              <lb ed="#D" n="98"/>est argumentum. Nam sequitur pari ratione has
+              <lb ed="#D" n="99"/>propositiones non esse concedendas, essentia
+              diui<lb ed="#D" n="100" break="no"/>na vult, intelligit, creat &amp;c. Item contra rationem
+              <lb ed="#D" n="101"/>D. Thom. in argumento sed contra, vbi ponit hoc
+              <lb ed="#D" n="102"/>fundamentum, quod inter genitorem, &amp; genitum
+              <lb ed="#D" n="103"/>debet esse distinctio realis. Arguitur sic. Nam pater
+              <lb ed="#D" n="104"/>communicat filio suam essentiam, &amp; tamen inter
+              es<lb ed="#D" n="105" break="no"/>sentiam diuinam, &amp; patrem non est distinctio realis
+              <lb ed="#D" n="106"/>ergo. Tertio quia essentia diuina est principium,
+              <lb ed="#D" n="107"/>quo generationis diuinae, sed inter hoc principium,
+              <lb ed="#D" n="108"/>&amp; filium non est distinctio realis, ergo
+              fundamen<lb ed="#D" n="109" break="no"/>tum D. Tho. inane est.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1721">
+              <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Secundum argumentum est. In quacunque
+              ope<lb ed="#D" n="111" break="no"/>ratione natura est principium, vt testatur Aristo. 2.
+              <lb ed="#D" n="112"/>Physi. ergo in operatione perfectissima, qualis est
+              <lb ed="#D" n="113"/>generatio diuina, essentia diuina est principium
+              a<lb ed="#D" n="114" break="no"/>ctionis, &amp; ex consequenti essentia generat essentiam.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1736">
+              <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Tertium argumentum est. Pater generat, vt
+              pa<lb ed="#D" n="116" break="no"/>tet ex praecedenti articulo, &amp; essentia est pater, vt
+              <lb ed="#D" n="117"/>patet ex solutione ad quintum ergo essentia diuina
+              <lb ed="#D" n="118"/>generat. Consequentia probatur, tum quoniam
+              es<lb ed="#D" n="119" break="no"/>sentia diuina, &amp; pater sunt idem secundum rem,
+              <lb ed="#D" n="120"/>tum etiam quoniam de quocunque verificatur
+              dif<lb ed="#D" n="121" break="no"/>finitum, debet verificari definitio, ergo si
+              compe<lb ed="#D" n="122" break="no"/>tit essentiae diuinae, quod sit pater, eidem essentiae
+              <lb ed="#D" n="123"/>conueniet, quod generet.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1759">
+              <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Quartum afgumentum. Nam si pater generat,
+              <lb ed="#D" n="125"/>&amp; essentia diuina non generat, ergo pater &amp;
+              essen<lb ed="#D" n="126" break="no"/>tia distinguuntur. Probatur consequentia. Quia ex
+              <lb ed="#D" n="127"/>eo pater, &amp; filius distinguuntur realiter, quia vnus
+              <lb ed="#D" n="128"/>generat, &amp; alter non generat.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1773">
+              <lb ed="#D" n="129"/><milestone ed="#D" unit="p" rend="indent"/> Quintum argumentum. Prouerb. 8. dicitur de
+              <lb ed="#D" n="130"/>sapientia diuina. Nondum erant abyssi, &amp; ego iam
+              <lb ed="#D" n="131"/>concepta eram ergo diuina sapientia, &amp; essentia
+              <lb ed="#D" n="132"/>concepta est, &amp; genita.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1785">
+              <pb ed="#D" n="390"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Sextum argumentum. Pater communicat filio,
+              <lb ed="#D" n="2"/>suam essentiam non nisi per generationem, ergo
+              <lb ed="#D" n="3"/>essentia diuina filij est genita.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1799">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Vltimum argumentum. Essentia diuina filij vel
+              <lb ed="#D" n="5"/>est ingenita, vel genita. Non primum, quia alias
+              fi<lb ed="#D" n="6" break="no"/>lius esset ingenttus, cum habeat essentiam
+              ingeni<lb ed="#D" n="7" break="no"/>tam, superest ergo, vt fit genita.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1811">
+              <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> His tamen argumentis non obstantibus
+              senten<lb ed="#D" n="9" break="no"/>tia Magistri est tenenda de fide, &amp; opposita abbatis
+              <lb ed="#D" n="10"/>Ioachin damnata est in concilio Lateran. sub Innoc.
+              <lb ed="#D" n="11"/>3. &amp; in concilio1. Toletano &amp; a Leone 1. in epist.
+              <lb ed="#D" n="12"/>41. &amp; in can. Damnamus de sum. trin. &amp; fide
+              ca<lb ed="#D" n="13" break="no"/>tholica &amp; D. Tho. edidit opus. 24. in
+              explicatio<lb ed="#D" n="14" break="no"/>nem illius decretalis &amp; in confirmationem
+              sen<lb ed="#D" n="15" break="no"/>tentiae Magistri.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1833">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur negan.
+              <lb ed="#D" n="17"/>do antecedens. Et ad primam impugnationem
+              di<lb ed="#D" n="18" break="no"/>co, rationem D. Tho. tantum procedere de
+              actio<lb ed="#D" n="19" break="no"/>nibus, quae important distinctionem ab eo, a quo
+              <lb ed="#D" n="20"/>procedit, ac proinde non possunt conuenire
+              essen<lb ed="#D" n="21" break="no"/>tiae, sed personis. Secundo respondetur quod
+              po<lb ed="#D" n="22" break="no"/>tissima rationum D. Thom. est illa, quae insinuatur
+              <lb ed="#D" n="23"/>in argumento, sed contra, quod inter generantem
+              <lb ed="#D" n="24"/>&amp; genitum debet esse distinctio realis. Ad
+              secun<lb ed="#D" n="25" break="no"/>dam impugnationem, respondetur, quod inter
+              <lb ed="#D" n="26"/>communicantem &amp; rem communicatam non est
+              <lb ed="#D" n="27"/>necessaria distinctio realis, sicut neque inter
+              dan<lb ed="#D" n="28" break="no"/>tem, &amp; rem datam. Ad tertiam dico, quod essentia
+              <lb ed="#D" n="29"/>diuina est principium, quo generationis diuinae
+              in<lb ed="#D" n="30" break="no"/>ter quod principium, &amp; id, quod generatur, non
+              <lb ed="#D" n="31"/>est distinctio realis sed potius est communicatio in
+              <lb ed="#D" n="32"/>omnibus personis diuinis respectu huius principij,
+              <lb ed="#D" n="33"/>quo. Hinc patet ad secundum argumentum. Non
+              <lb ed="#D" n="34"/>enim sequitur, quod si essentia diuina est
+              princi<lb ed="#D" n="35" break="no"/>pium, quo, quod essentia diuina generet, quia solus
+              <lb ed="#D" n="36"/>pater est principium quod.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1882">
+              <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum negatur
+              consequen<lb ed="#D" n="38" break="no"/>tia, tum quia essentia diuina non supponit pro
+              pa<lb ed="#D" n="39" break="no"/>tre, vt late explicat Magister Soto in tractatu de
+              <lb ed="#D" n="40"/>terminis diuinis, tum etiam quia variatur
+              appella<lb ed="#D" n="41" break="no"/>tio. Nam in consequenti fit sensus, quod essentia
+              <lb ed="#D" n="42"/>ex vi sua &amp; immediate generet, quod est
+              haereti<lb ed="#D" n="43" break="no"/>cum. Et propter eundem defectum non verificatur
+              <lb ed="#D" n="44"/>aliquando definitio de illo, de quo verificatur
+              defi<lb ed="#D" n="45" break="no"/>nitum, vt in ista consequentia, quae nihil valet,
+              om<lb ed="#D" n="46" break="no"/>nis consequentia est propositio, &amp; propositio est
+              <lb ed="#D" n="47"/>vera, vel falsa: ergo consequentia est vera vel falsa.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1909">
+              <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur quod pater &amp; filius
+              <lb ed="#D" n="49"/>non ex eo distinguuntur realiter, quia vnus
+              gene<lb ed="#D" n="50" break="no"/>rat, &amp; alter non generat, sed quia habent
+              opposi<lb ed="#D" n="51" break="no"/>tionem relatiuam ad inuicem.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1921">
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum respondetur sicut D. Thom.
+              res<lb ed="#D" n="53" break="no"/>pondet ad primum.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1929">
+              <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum dico, quod pater communicat filio
+              <lb ed="#D" n="55"/>per generationem, suam essentiam, non quod
+              es<lb ed="#D" n="56" break="no"/>sentia generetur, sed quia generatur persona filij in
+              <lb ed="#D" n="57"/>eadem essentia.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1941">
+              <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum respondetur, quod essentia diuina
+              <lb ed="#D" n="59"/>filij est ingenita, inde tamen non sequitur, quod
+              <lb ed="#D" n="60"/>filius sit ingenitus. Quia generatio patris non
+              ter<lb ed="#D" n="61" break="no"/>minatur ad essentiam, sed ad personam filij.
+            </p>
+            <p xml:id="dbzsth-a3073v-d1e1954">
+              <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Articuli, qui sequuntur non indigent
+              commen<lb ed="#D" n="63" break="no"/>tario: sunt tamen elegantissimi. De illorum materia
+              <lb ed="#D" n="64"/>vide D. Augutt. lib. 6. de trini. per totum, &amp;
+              Ma<lb ed="#D" n="65" break="no"/>gistrum. in 1 d. 39: &amp; doctores ibidem.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 6</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 6</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="129"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a23t06"><!-- p1q6 -->
+        <head xml:id="dbzsth-a23t06-Hd1e101">Quaestio 6</head>
+        <head xml:id="dbzsth-a23t06-Hd1e103" type="question-title">De bonitate Dei</head>
+        <p xml:id="dbzsth-a23t06-d1e106">
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="56"/>QVAESTIO VI.
+          <lb ed="#D" n="57"/>De bonitate Dei.
+        </p>
+        <div xml:id="dbzsth-a23t06-Dd1e115">
+          <head xml:id="dbzsth-a23t06-Hd1e117">Articulus 1</head>
+          <head xml:id="dbzsth-a23t06-Hd1e119" type="question-title">Utrum esse bonum Deo conveniat</head>
+          <p xml:id="dbzsth-a23t06-d1e122">
+            <lb ed="#D" n="58"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="59"/>Vtrum esse bonum Deo conueniat?
+          </p>
+          <div xml:id="dbzsth-a23t06-Dd1e129">
+            <head xml:id="dbzsth-a23t06-Hd1e131">Summa textus</head>
+            <p xml:id="dbzsth-a23t06-d1e133">
+              <lb ed="#D" n="60"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a23t06-d1e138">
+              <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio
+              Metaphy<lb ed="#D" n="62" break="no"/>sica est. Quia Deus est prima causa effectiua
+              <lb ed="#D" n="63"/>omnium rerum ergo est maxime
+              appetibi<lb ed="#D" n="64" break="no"/>lis &amp; bonus. Consequentia probatur. Quia
+              <lb ed="#D" n="65"/>in omnibus effectibus est quaedam
+              similitu<lb ed="#D" n="66" break="no"/>do agenta: sed hoc est maxime appetibile, ut effectus
+              parti<lb ed="#D" n="67" break="no"/>cipet similitudinem agentis, ergo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a23t06-Dd1e158">
+            <head xml:id="dbzsth-a23t06-Hd1e160">Commentarium</head>
+            <p xml:id="dbzsth-a23t06-d1e162">
+              <lb ed="#D" n="68"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a23t06-d1e167">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="initial"/> Contra hanc rationem est argumentum. Nam
+              <lb ed="#D" n="70"/>sequitur ex illa, Deum esse bonum tantum
+              <lb ed="#D" n="71"/>respectu creaturarum. Patet sequela. Quia solum
+              <lb ed="#D" n="72"/>respectu illarum est prima causa effectiua.
+            </p>
+            <p xml:id="dbzsth-a23t06-d1e179">
+              <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur nego sequelam. Quia sicut
+              colli<lb ed="#D" n="74" break="no"/>gitur sufficienter, quod Deus sit, ex eo quod est
+              <lb ed="#D" n="75"/>causa totius esse creaturarum ita colligitur, quod
+              <lb ed="#D" n="76"/>sit bonus absolute in se, ex eo quod omnis effectus
+              <lb ed="#D" n="77"/>appetit tanquam finem assimilari Deo. Sunt enim
+              <lb ed="#D" n="78"/>istae demonstrationes a posteriori, &amp; ideo non
+              ne<lb ed="#D" n="79" break="no"/>cesse est, vt procedant per causam formalem.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a23t06-Dd1e200">
+          <head xml:id="dbzsth-a23t06-Hd1e202">Articulus 2</head>
+          <head xml:id="dbzsth-a23t06-Hd1e204" type="question-title">Utrum Deus sit summum bonum</head>
+          <p xml:id="dbzsth-a23t06-d1e207">
+            <lb ed="#D" n="80"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="81"/>Vtrum Deus sit summum bonum?
+          </p>
+          <div xml:id="dbzsth-a23t06-Dd1e214">
+            <head xml:id="dbzsth-a23t06-Hd1e216">Summa textus</head>
+            <p xml:id="dbzsth-a23t06-d1e218">
+              <lb ed="#D" n="82"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a23t06-d1e223">
+              <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est. Quia bonum est
+              <lb ed="#D" n="84"/>in Deo, tanquam in prima causa omnium non
+              v<lb ed="#D" n="85" break="no"/>niuoca, sed extra omne genus rerum, ergo in Deo
+              <lb ed="#D" n="86"/>sunt omnes rationes boni excellentissimo modo.
+            </p>
+            <p xml:id="dbzsth-a23t06-d1e235">
+              <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Summum bonum addit supra
+              bo<lb ed="#D" n="88" break="no"/>num solam relationem rationis in Deo.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a23t06-Dd1e246">
+          <head xml:id="dbzsth-a23t06-Hd1e248">Articulus 3</head>
+          <head xml:id="dbzsth-a23t06-Hd1e250" type="question-title">Utrum esse bonum per essentiam sit proprium Dei</head>
+          <p xml:id="dbzsth-a23t06-d1e253">
+            <lb ed="#D" n="89"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="90"/>Vtrum esse bonum per essentiam sit proprium Dei?
+          </p>
+          <div xml:id="dbzsth-a23t06-Dd1e260">
+            <head xml:id="dbzsth-a23t06-Hd1e262">Summa textus</head>
+            <p xml:id="dbzsth-a23t06-d1e264">
+              <lb ed="#D" n="91"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a23t06-d1e269">
+              <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio. Solus Deus est bonus per essentiam. Hanc
+              <lb ed="#D" n="93"/>probat D. Thom. eleganti discursu, qui fundatur
+              <lb ed="#D" n="94"/>in hoc, quod vnumquodque dicitur bonum,
+              secun<lb ed="#D" n="95" break="no"/>dum quod est perfectum: perfectio autem cum sit triplex,
+              <lb ed="#D" n="96"/>nulla competit creaturae per essentiam, sicut competit Deo,
+              <lb ed="#D" n="97"/>qui est per essentiam ipsum esse.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a23t06-Dd1e287">
+            <head xml:id="dbzsth-a23t06-Hd1e289">Commentarium</head>
+            <p xml:id="dbzsth-a23t06-d1e291">
+              <lb ed="#D" n="98"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a23t06-Dd1e296">
+              <head xml:id="dbzsth-a23t06-Hd1e298">Dubium 1</head>
+              <head xml:id="dbzsth-a23t06-Hd1e300" type="question-title">An essentia rei creatae sit perfectio et bonitas ipsius rei</head>
+              <p xml:id="dbzsth-a23t06-d1e303">
+                <lb ed="#D" n="99"/>Dubium est, an essentia rei creatae sit perfectio
+                <lb ed="#D" n="100"/>&amp; bonitas ipsius reis
+                <lb ed="#D" n="101"/>Arguitur primo pro parte affirmatiua. Vna res
+                <lb ed="#D" n="102"/>est perfectior essentialiter quam alia. v. g. Homo
+                <lb ed="#D" n="103"/>essentialiter est perfectior equo, ergo homo
+                perfi<pb ed="#D" n="130"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>citur per essentiam suam, ac per consequens
+                essen<lb ed="#D" n="2" break="no"/>tia hominis est bonitas illius. Confirmatur. Quia
+                <lb ed="#D" n="3"/>rationale est actus essentialis ipsius hominis:
+                siqui<lb ed="#D" n="4" break="no"/>dem est vltima differentia, ergo est perfectio
+                essen<lb ed="#D" n="5" break="no"/>tialis hominis. Patet consequentia. Quia omnis
+                a<lb ed="#D" n="6" break="no"/>ctus est perfectio rei.
+              </p>
+              <p xml:id="dbzsth-a23t06-d1e332">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo Essentia rei creatae est
+                parti<lb ed="#D" n="8" break="no"/>cipado quaedam diuinae perfectionis, ergo ipsa est
+                <lb ed="#D" n="9"/>perfectio &amp; bonitas creaturae.
+              </p>
+              <p xml:id="dbzsth-a23t06-d1e342">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio Quia in quae s. art. 3. definitum
+                <lb ed="#D" n="11"/>est, quod omne ens inquantum est ens, est bonum:
+                <lb ed="#D" n="12"/>sed res creata est ens per essentiam, ergo est
+                bon<lb ed="#D" n="13" break="no"/>per essentiam. Minor probatur. Quia omnis
+                sub<lb ed="#D" n="14" break="no"/>stantia essentialiter est ens per se: diuiditur enim
+                <lb ed="#D" n="15"/>ens per modos intrinsecos in decem praedicamenta
+              </p>
+              <p xml:id="dbzsth-a23t06-d1e360">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Propter haec argumenta quidam ex Thomistis
+                <lb ed="#D" n="17"/>aiunt, quod quando D. Tho. negat triplicem
+                per<lb ed="#D" n="18" break="no"/>fectionem rei conuenire creaturae per essentiam,
+                <lb ed="#D" n="19"/>intelligit tres illas perfectiones collectiue non
+                con<lb ed="#D" n="20" break="no"/>uenire creaturae per essentiam.
+              </p>
+              <p xml:id="dbzsth-a23t06-d1e374">
+                Sed contra istam
+                <lb ed="#D" n="21"/>doctrinam est, quod D. Thom. sigillatim in
+                arti<lb ed="#D" n="22" break="no"/>culo ostendit nullam ex tribus perfectionibus
+                con<lb ed="#D" n="23" break="no"/>uenire creaturae per essentiam. Et in solutione ad
+                <lb ed="#D" n="24"/>tertium ait, quod bonitas rei creatae non est ipsa
+                <lb ed="#D" n="25"/>essentia, sed aliquid superadditum.
+              </p>
+              <p xml:id="dbzsth-a23t06-d1e387">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur ergo, &amp; sit nobis conclusio, quod
+                <lb ed="#D" n="27"/>simpliciter &amp; absolute loquendo nulla essentia
+                <lb ed="#D" n="28"/>creaturae seclusa actualitate essendi, est bonitas
+                ab<lb ed="#D" n="29" break="no"/>solute. Probatur. Quia omnis essentia creaturae
+                <lb ed="#D" n="30"/>prout distinguitur ab esse, habet rationem
+                poten<lb ed="#D" n="31" break="no"/>tiae &amp; non actus, ergo non est bona, nec bonitas
+                <lb ed="#D" n="32"/>absolute, sed tantum in potentia. Conseque patet.
+                <lb ed="#D" n="33"/>Antecedens est D. Tho. supra q. a. arti. 1. ad 5. Et
+                <lb ed="#D" n="34"/>confirmatur, quia nulla essentia rei est appetibilis
+                <lb ed="#D" n="35"/>nisi propter existentiam, ergo inde habet rationem
+                <lb ed="#D" n="36"/>bonitatis.
+              </p>
+              <p xml:id="dbzsth-a23t06-d1e414">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta respondendum est.
+              </p>
+              <p xml:id="dbzsth-a23t06-d1e420">
+                <lb ed="#D" n="38"/>Ad primum dicitur, quod quando vna res
+                di<lb ed="#D" n="39" break="no"/>citur essentialiter perfectior quam alia, potest fieri
+                <lb ed="#D" n="40"/>comparatio vel in perfectione in potentia, vel in
+                <lb ed="#D" n="41"/>actu. Priori modo concedo, rem esse bonam in
+                <lb ed="#D" n="42"/>potentia per essentiam, sed hoc non est esse bonam
+                <lb ed="#D" n="43"/>simpliciter per essentiam, sed secundum quid,
+                sci<lb ed="#D" n="44" break="no"/>licet in potentia, sicut &amp; materia prima est bona in
+                <lb ed="#D" n="45"/>potentia per essentiam. Si autem comparatio fiat
+                <lb ed="#D" n="46"/>secundo modo, tunc homo dicitur essentialiter
+                <lb ed="#D" n="47"/>perfectior equo, quatenus essentia hominis
+                perfe<lb ed="#D" n="48" break="no"/>ctius contrahit &amp; recipit ipsum esse, quod est
+                pri<lb ed="#D" n="49" break="no"/>mus actus essentiae.
+              </p>
+              <p xml:id="dbzsth-a23t06-d1e449">
+                Ad confirmationem dicitur,
+                <lb ed="#D" n="50"/>quod seclusa existentia, rationale importat in
+                po<lb ed="#D" n="51" break="no"/>tentia actum &amp; perfectionem, non tamen absolute.
+              </p>
+              <p xml:id="dbzsth-a23t06-d1e457">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod essentiae
+                re<lb ed="#D" n="53" break="no"/>rum seclusa existentia, non sunt participationes
+                <lb ed="#D" n="54"/>diuine perfectionis absolute.
+              </p>
+              <p xml:id="dbzsth-a23t06-d1e467">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod si ens
+                accipia<lb ed="#D" n="56" break="no"/>tur, vt importat ordinem ad esse, omnis res est ens
+                <lb ed="#D" n="57"/>per essentiam, &amp; similiter bona, hoc tamen est esse
+                <lb ed="#D" n="58"/>bonum in potentia.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a23t06-Dd1e482">
+          <head xml:id="dbzsth-a23t06-Hd1e484">Articulus 4</head>
+          <head xml:id="dbzsth-a23t06-Hd1e486" type="question-title">Utrum omnia sint bona bonitate divina</head>
+          <p xml:id="dbzsth-a23t06-d1e489">
+            <lb ed="#D" n="59"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="60"/>Vtrum omnia sint bona bonitate diuina?
+          </p>
+          <div xml:id="dbzsth-a23t06-Dd1e496">
+            <head xml:id="dbzsth-a23t06-Hd1e498">Summa textus</head>
+            <p xml:id="dbzsth-a23t06-d1e500">
+              <lb ed="#D" n="61"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a23t06-d1e505">
+              <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Vnumquodque dicitur bonum
+              boni<lb ed="#D" n="63" break="no"/>tate diuina sicut primo principio exemplari,
+              effecti<lb ed="#D" n="64" break="no"/>uo, &amp; finali.
+            </p>
+            <p xml:id="dbzsth-a23t06-d1e515">
+              <lb ed="#D" n="65"/>Secunda conclusio. Vnumquodque dicitur bonum
+              simi<cb ed="#D" n="b"/><lb ed="#D" n="66" break="no"/>litudine diuinae bonitatis sibi inhaerente, quae est formaliter
+              <lb ed="#D" n="67"/>sua bonitas denominans apsum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a23t06-Dd1e526">
+            <head xml:id="dbzsth-a23t06-Hd1e528">Commentarium</head>
+            <p xml:id="dbzsth-a23t06-d1e530">
+              <lb ed="#D" n="68"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a23t06-d1e535">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="initial"/> Doctrina huius arti. obseruanda est contra
+              <lb ed="#D" n="70"/>Lutheranos, qui volunt homines esse bonos
+              <lb ed="#D" n="71"/>non bonitate inhaerente, sed solum bonitate, &amp;
+              iu<lb ed="#D" n="72" break="no"/>stitia Christi extrinseca.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

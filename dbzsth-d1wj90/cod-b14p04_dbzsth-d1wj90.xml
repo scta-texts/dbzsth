@@ -1,0 +1,620 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 68</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 68</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p04">Douai, 1615, Vol. 4</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="222"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-d1wj90"><!-- p2p2q68 -->
+        <head xml:id="dbzsth-d1wj90-Hd1e101">Quaestio 68</head>
+        <head xml:id="dbzsth-d1wj90-Hd1e103" type="question-title">De accusatione, quando et quo modo fieri debeat</head>
+        <p xml:id="dbzsth-d1wj90-d1e106">
+          <lb ed="#D" n="65"/>QUAESTIO LXUIII.
+          <lb ed="#D" n="66"/>De accusatione, quando, &amp;
+          quo<lb ed="#D" n="67" break="no"/>modo fieri debeat.
+        </p>
+        <p xml:id="dbzsth-d1wj90-d1e115">
+          <lb ed="#D" n="68"/>De ista materia disputant Doctores in 4. dist.
+        </p>
+        <p xml:id="dbzsth-d1wj90-d1e120">
+          <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="centred"/> 19. &amp; Durand. quaest. 3. &amp; 4.
+        </p>
+        <div xml:id="dbzsth-d1wj90-Dd1e127">
+          <head xml:id="dbzsth-d1wj90-Hd1e129">Articulus 1</head>
+          <head xml:id="dbzsth-d1wj90-Hd1e131" type="question-title">Utrum homo teneatur ad accusandum</head>
+          <p xml:id="dbzsth-d1wj90-d1e134">
+            <lb ed="#D" n="70"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="71"/>Vtrum homo teneatur ad accusandum?
+          </p>
+          <div xml:id="dbzsth-d1wj90-Dd1e141">
+            <head xml:id="dbzsth-d1wj90-Hd1e143">Summa textus</head>
+            <p xml:id="dbzsth-d1wj90-d1e145">
+              <lb ed="#D" n="72"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1wj90-d1e150">
+              <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Si crimen vergat in
+              detrimen<lb ed="#D" n="74" break="no"/>tum reipublicae, &amp; homo possit illud
+              suffici<lb ed="#D" n="75" break="no"/>enter probare: tenetur ad accusandum.
+            </p>
+            <p xml:id="dbzsth-d1wj90-d1e160">
+              <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Si autem non vergat
+              <lb ed="#D" n="77"/>crimen in detrimentum reipublicae, vel homo non possit
+              il<lb ed="#D" n="78" break="no"/>lud sufficienter probare: non tenetur accusare.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1wj90-Dd1e171">
+            <head xml:id="dbzsth-d1wj90-Hd1e173">Commentarium</head>
+            <p xml:id="dbzsth-d1wj90-d1e175">
+              <lb ed="#D" n="79"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d1wj90-d1e180">
+              <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="initial"/> Circa istam materiam notandum est, triplicem
+              <lb ed="#D" n="81"/>esse viam ad abluenda crimina in iudicio,
+              <lb ed="#D" n="82"/>scilicet, viam inquisitionis, accusationis, &amp;
+              denun<lb ed="#D" n="83" break="no"/>tiationis iudiciariae, quae deseruit ad inquisitionem
+              <lb ed="#D" n="84"/>&amp; distinguitur a denuntiatione Euangelica: quia per
+              <lb ed="#D" n="85"/>istam intenditur bonum fratris denuntiati: per illa
+              <lb ed="#D" n="86"/>autem intenditur bonum reipublicae, aut alterius
+              <lb ed="#D" n="87"/>innocentis. Cum ergo D. Tho. in hoc art.
+              loqui<lb ed="#D" n="88" break="no"/>tur de denuntatione, intelligit de Euangelica
+              Ce<lb ed="#D" n="89" break="no"/>terum denuntiationem iudiciariam visus est
+              com<lb ed="#D" n="90" break="no"/>prehendere sub accusatione, tanquam imperfectum
+              <lb ed="#D" n="91"/>sub perfecto. Nihil enim aliud est denuntiatio, nisi
+              <lb ed="#D" n="92"/>quaedam imperfecta accusatio.
+            </p>
+            <div xml:id="dbzsth-d1wj90-Dd1e212">
+              <head xml:id="dbzsth-d1wj90-Hd1e214">Dubium 1</head>
+              <head xml:id="dbzsth-d1wj90-Hd1e216" type="question-title">An prima conclusio sit vera etiam quando homo sperat se posse corrigere delinquentem per correptionem fraternam</head>
+              <p xml:id="dbzsth-d1wj90-d1e219">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Dubium primum est in hoc articulo, An prima
+                <lb ed="#D" n="94"/>conclusio D. Tho. fit vera, etiam quando homo
+                <lb ed="#D" n="95"/>sperat se posse corrigere delinquentem per
+                corre<lb ed="#D" n="96" break="no"/>ptionem fraternam: &amp; an etiam tunc teneatur in
+                <lb ed="#D" n="97"/>conscientia accusare, yel potius praemittere
+                corre<lb ed="#D" n="98" break="no"/>ptionem fraternam? Arguitur primo &amp; probatur,
+                <lb ed="#D" n="99"/>quod non fit praemittenda correptio fraterna. Pro
+                <lb ed="#D" n="100"/>tunc in foro exteriori non requiritur correptio
+                fra<lb ed="#D" n="101" break="no"/>terna, ergo neque in foro conscientiae. Probatur
+                <lb ed="#D" n="102"/>consequentia. Quia leges concedunt ius in foro
+                con<lb ed="#D" n="103" break="no"/>scientiae, sicut in foro exteriori. Antecedens patet
+                <lb ed="#D" n="104"/>in titulo de accusationibus per multa capita.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e249">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Quando quis accusat petendo
+                satis<lb ed="#D" n="106" break="no"/>factionem propriae iniuriae, non tenetur prius
+                cor<lb ed="#D" n="107" break="no"/>ripere fratrem, ergo neque quando accusat
+                prop<lb ed="#D" n="108" break="no"/>ter bonum commune. Patet consequentia. Quia
+                <lb ed="#D" n="109"/>bonum commune praeferendum est bono
+                particu<lb ed="#D" n="110" break="no"/>Hlari.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e266">
+                <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Nullus est ordo per se, inter
+                correptio<lb ed="#D" n="112" break="no"/>nem fraternam &amp; accusationem: ergo non
+                requiri<lb ed="#D" n="113" break="no"/>tur, vt praemittatur correptio fraterna ante
+                accu<lb ed="#D" n="114" break="no"/>sationem. Antecedens probatur. Quia finis est
+                di<lb ed="#D" n="115" break="no"/>uersus, item principium est diuersum: nam alterius
+                <lb ed="#D" n="116"/>est misericordia, alterius vero iustitia legalis
+                mate<lb ed="#D" n="117" break="no"/>ria etiam diuersa est: Nam materia accusationis est
+                <lb ed="#D" n="118"/>peccatum probabile in iudicio. Materia vero
+                cor<pb ed="#D" n="223"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>reptionis est peccatum quomodolibet notum
+                cor<lb ed="#D" n="2" break="no"/>ripienti.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e294">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. In republica sunt leges iustae, quae
+                ac<lb ed="#D" n="4" break="no"/>cusatoribus certam portionem decernunt, ergo
+                li<lb ed="#D" n="5" break="no"/>citum est homini statim accusare, ne amittat suum
+                <lb ed="#D" n="6"/>lucrum.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e306">
+                Et confirmatur. Nam fiscales punirentur,
+                <lb ed="#D" n="7"/>nisi crimina sibi nota statim accusarent, ergo non
+                <lb ed="#D" n="8"/>necessaria est correptio fraterna. Similiter etiam
+                iu<lb ed="#D" n="9" break="no"/>dices procedentes via inquisitionis non
+                praemittunt<lb ed="#D" n="10" break="no"/>correptionem fraternam: ergo non est necessaria.
+                <lb ed="#D" n="11"/>De ista quaestione D. Thom. in 4. dist. 19 quaest. 2.
+                <lb ed="#D" n="12"/>artic. 3. refert duas sententias contradictorie
+                oppo<lb ed="#D" n="13" break="no"/>sitas: &amp; ipse videtur sequi partem negatiuam, quam
+                <lb ed="#D" n="14"/>secundo loco refert. Tamen Syluester in verb.
+                ac<lb ed="#D" n="15" break="no"/>cusatio. S.. 3. putat D. Thom. sequi partem
+                affir<lb ed="#D" n="16" break="no"/>matiuam, sed fallitur. Nam D. Thom. in
+                quodli<lb ed="#D" n="17" break="no"/>beto. 1. art. 16. &amp; quodlibeto. 11. artic. 13.
+                sequi<lb ed="#D" n="18" break="no"/>tur partem negatiuam, &amp; in isto articulo videtur
+                <lb ed="#D" n="19"/>etiam hanc sententiam tenere, dum ponens
+                praece<lb ed="#D" n="20" break="no"/>ptum de accusatione, nullam mentionem facit de
+                <lb ed="#D" n="21"/>praemissione correctionis fraternae. Durandus in
+                a<lb ed="#D" n="22" break="no"/>sequitur partem negatiuam. Caietanus hic, &amp; supra
+                <lb ed="#D" n="23"/>in quaest. 33. art. 7. dicit duo. Alterum est, quod
+                <lb ed="#D" n="24"/>quando quis tenetur ad accusandum, non habet
+                <lb ed="#D" n="25"/>locum secreta admonitio. Alterum est, quod
+                quan<lb ed="#D" n="26" break="no"/>do accusatio non est in praecepto, licet sit licitum
+                <lb ed="#D" n="27"/>accusare: tunc tenetur homo praemittere
+                correctio<lb ed="#D" n="28" break="no"/>nem fraternam. Soto in relectione de rauone
+                tegen<lb ed="#D" n="29" break="no"/>di, membro. 2. q. 5. ait quod quoties, quis habet
+                <lb ed="#D" n="30"/>ius ad accusandum, non tenetur praemittere
+                corre<lb ed="#D" n="31" break="no"/>ctionem fraternam. Sed tamen hoc videtur petere
+                <lb ed="#D" n="32"/>*principium: quia nostra quaestio est, An habeat ius
+                <lb ed="#D" n="33"/>ad accusandum si non praemittat correctionem
+                fra<lb ed="#D" n="34" break="no"/>ternam. Pro decisione huius quaestionis, sit
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e369">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e375">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Non est necessarium per se loquendo
+                praemit<lb ed="#D" n="37" break="no"/>tere correctionem fraternam, ante accusationem,
+                <lb ed="#D" n="38"/>Hanc conclusionem probant argumenta facta pro
+                <lb ed="#D" n="39"/>parte negatiua. Et sic intelligatur S. Thom. in 4.
+                <lb ed="#D" n="40"/>Sententiarum, supra.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e389">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="42"/>Si per correctionem fraternam corrigitur
+                fra<lb ed="#D" n="43" break="no"/>ter, vel speratur corrigendus, tunc non tenetur
+                ali<lb ed="#D" n="44" break="no"/>quis eum accusare: nisi crimen sit perniciosum
+                bo<lb ed="#D" n="45" break="no"/>no communi. Probatur prima pars Quia accufatio
+                <lb ed="#D" n="46"/>ordinatur per se ad conseruationem boni
+                commu<lb ed="#D" n="47" break="no"/>nis, sed bono publico sufficienter prouidetur in
+                il<lb ed="#D" n="48" break="no"/>lo casu per correctionem fraternam: ergo tunc non
+                <lb ed="#D" n="49"/>est procedendum ad accusationem. Probatur
+                con<lb ed="#D" n="50" break="no"/>sequentia. Quia alias punitio per se intenderetur.
+                <lb ed="#D" n="51"/>Quia cum quis potest cum minimo detrimento
+                <lb ed="#D" n="52"/>proximi prouidere bono communi, tenetur non
+                <lb ed="#D" n="53"/>facere maius nocumentum, ergo si potest cum
+                nul<lb ed="#D" n="54" break="no"/>lo proximi detrimento succurrere bono communi:
+                <lb ed="#D" n="55"/>tenetur non accusare. Et confirmatur secundo. Ita
+                <lb ed="#D" n="56"/>se habet homo criminosus in republica, sicut
+                mem<lb ed="#D" n="57" break="no"/>brum infirmum in corpore: sed chirurgus, qui
+                cu<lb ed="#D" n="58" break="no"/>rat salutem corporis, tenetur cum minimo
+                detri<lb ed="#D" n="59" break="no"/>mento membri, prouidere saluti totius: ergo ille,
+                <lb ed="#D" n="60"/>qui curat prouidere bono communi: tenetur cum
+                <lb ed="#D" n="61"/>minimo detrimento partis scilicet criminosi hominis,
+                <lb ed="#D" n="62"/>illi bono communi prouidere. Hinc sequitur, quod
+                <lb ed="#D" n="63"/>si oppositum aliquis faciat scilicet accusando illum,
+                <lb ed="#D" n="64"/>quem poterat per correctionem fraternam
+                corri<lb ed="#D" n="65" break="no"/>gere, ira vt bonum commune nihil pateretur:
+                tene<lb ed="#D" n="66" break="no"/>tur ad restitutionem totius damni, quod patitur
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="67"/>accufatus. Probatur, quia ille peccat non solam
+                <lb ed="#D" n="68"/>contra charitatem, sed etiam contra iustitiam,
+                infe<lb ed="#D" n="69" break="no"/>rendo damnum proximo fine causa.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e458">
+                <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probatur eadem pars. Praeceptum de
+                <lb ed="#D" n="71"/>correctione fraterna est affirmatiuum, quod
+                obli<lb ed="#D" n="72" break="no"/>gat pro tempore, quo proximus est corrigibilis
+                abs<lb ed="#D" n="73" break="no"/>que detrimento corrigentis, &amp; boni publici, ergo
+                <lb ed="#D" n="74"/>in casu nostrae conclusionis magis obligat. Secunda
+                <lb ed="#D" n="75"/>pars conclusionis manifesta est. Nam cum bonum
+                <lb ed="#D" n="76"/>commune periclitatur, tunc publice delicta
+                puni<lb ed="#D" n="77" break="no"/>enda sunt, etiamsi criminosus coram Deo sit iam
+                <lb ed="#D" n="78"/>iustificatus.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e482">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e488">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Quando homo per accusationem' intendit
+                re<lb ed="#D" n="81" break="no"/>compensam propriae iniuriae, aut restitutionem rei
+                <lb ed="#D" n="82"/>familsaris si non potest aliter recuperare, licitum est
+                <lb ed="#D" n="83"/>illi, praetermissa correctione fraterna, accusare, etia
+                <lb ed="#D" n="84"/>si sciat, quod per suam correctionem cortigatur
+                <lb ed="#D" n="85"/>frater. Ratio est. Quia ille homo habet ius ad
+                suum<lb ed="#D" n="86" break="no"/>honorem, &amp; ad soum commodum recuperandum
+                <lb ed="#D" n="87"/>ordine iuridico: sed tunc non potest aliter recupe.
+                <lb ed="#D" n="88"/>rare, ergo licitum est illi suum honorem
+                recupera<lb ed="#D" n="89" break="no"/>re per accusationem. Sed hoc notandum est,
+                ha<lb ed="#D" n="90" break="no"/>bendam esse rationem damni quod ego patior, &amp;
+                <lb ed="#D" n="91"/>detrimenti quod patietur accusatus: &amp; tunc si
+                dam<lb ed="#D" n="92" break="no"/>num accusati notabiliter excedit meum
+                detrimen<lb ed="#D" n="93" break="no"/>tum erit contra charitatem illum accusare.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e522">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="initial"/> QVARTA CONCLVSIO.
+                <lb ed="#D" n="95"/>Quoties quis licite potest accusare, si
+                proba<lb ed="#D" n="96" break="no"/>biliter sperat, quod per suam correctionem
+                corri<lb ed="#D" n="97" break="no"/>getur proximus, non excusatur a pracepto
+                corre<lb ed="#D" n="98" break="no"/>ctionis fraternae, siue ante accusationem, siue post
+                <lb ed="#D" n="99"/>accusationem prout sibi videbirar opportune
+                ex<lb ed="#D" n="100" break="no"/>pedire. Probatur. Quia si homo non esset
+                accusatu<lb ed="#D" n="101" break="no"/>rus fratrem suum, tenebatur corrigere illum in tali
+                <lb ed="#D" n="102"/>casu: sed accusatio non excusat illum a praecepto
+                <lb ed="#D" n="103"/>correctionis: ergo adhuc tenetur corripere.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e547">
+                <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in contrarium respondetur. Ad
+                <lb ed="#D" n="105"/>primum, quod iudex in foro exteriori non curat
+                <lb ed="#D" n="106"/>de his, quae per accidens se habent ad accusationem.
+                <lb ed="#D" n="107"/>Sed inde non sequitur, quod ille, qui accusat, non
+                <lb ed="#D" n="108"/>teneatur in aliquo casu prius corrigere. Ad
+                secun<lb ed="#D" n="109" break="no"/>dum negatur consequentia propter rationem tertiae
+                <lb ed="#D" n="110"/>conclusionis.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e566">
+                Ad tertium respondetur quod probat
+                <lb ed="#D" n="111"/>primam conclusionem. Ad quartum respondetur,
+                <lb ed="#D" n="112"/>quod illa portio pecuniae, quae decernitur
+                aceusa<lb ed="#D" n="113" break="no"/>toribus, eatenus decernitur, quatenus illi
+                praesu<lb ed="#D" n="114" break="no"/>muntur intendere bonum commune, &amp; ideo si illi
+                <lb ed="#D" n="115"/>non prouideant bono communi, quia reuera nihil
+                <lb ed="#D" n="116"/>periclitatur bonum commune: non est illis licitum
+                <lb ed="#D" n="117"/>accusare, quin potius peccant contra iustitiam. Et
+                <lb ed="#D" n="118"/>proportionabiliter dicimus de fiscalibus, quod
+                <lb ed="#D" n="119"/>semper debent bono publico prouidere. Cui si alia
+                <lb ed="#D" n="120"/>via prouideri non potest, nisi per accusationem:
+                <lb ed="#D" n="121"/>non tamen ideo semper excusantur a praecepto
+                <lb ed="#D" n="122"/>correctionis fraterna. Id ipsum dicimus de
+                iudici<lb ed="#D" n="123" break="no"/>bus, qui possunt per viam inquisitionis procedere
+                <lb ed="#D" n="124"/>aduersum aliquem, de quo est publica infamia, aut
+                <lb ed="#D" n="125"/>clamorosa insinuatio, quia tunc semper presumitur,
+                <lb ed="#D" n="126"/>quod bonum commune patitur: dum crimina non
+                <lb ed="#D" n="127"/>puniuntur. Caeterum si in aliquo casu ipsemet
+                iu<lb ed="#D" n="128" break="no"/>dex certus sit, quod per suam correctionem
+                male<lb ed="#D" n="129" break="no"/>factor corrigetur, ita vt bonum publicum nihil
+                pa<lb ed="#D" n="130" break="no"/>tiatur, tenetur illum corrigere, &amp; remittere viam
+                <lb ed="#D" n="131"/>inquisitionis in quantum satis fuerit ad exemplum
+                <lb ed="#D" n="132"/>pablicum. Ratio istius est, quia iudex tenetur
+                prae<pb ed="#D" n="224"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>cepto correctionis fraternae sicut &amp; alij Christiani:
+                <lb ed="#D" n="2"/>ergo ybi officio iudicis non deest, tenetur
+                corripe<lb ed="#D" n="3" break="no"/>re proximum. Sed heu quam pauci iudices
+                indu<lb ed="#D" n="4" break="no"/>unt charitatis viscera erga reos.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d1wj90-Dd1e628">
+              <head xml:id="dbzsth-d1wj90-Hd1e630">Dubium 2</head>
+              <head xml:id="dbzsth-d1wj90-Hd1e632" type="question-title">An accusatio sit in praecepto</head>
+              <p xml:id="dbzsth-d1wj90-d1e635">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Dubitatut secundo, An accusatio sit in
+                praecep<lb ed="#D" n="6" break="no"/>to. Pro parte negatiua arguitur primo. Omne
+                pec<lb ed="#D" n="7" break="no"/>carum est contra bonum commune aliquo modo,
+                <lb ed="#D" n="8"/>maxime si sit notorium, sed si homines tenerentur
+                <lb ed="#D" n="9"/>ex praecepto accusare omnia crimina, quae sunt
+                con<lb ed="#D" n="10" break="no"/>tra bonum commune, sequeretur magna
+                pertur<lb ed="#D" n="11" break="no"/>batio in republica: dum ciues frequentissime
+                inui<lb ed="#D" n="12" break="no"/>cem accusarent.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e656">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Per denuntiationem iudiciariam
+                suf<lb ed="#D" n="14" break="no"/>ficienter prouidetur bono communi, ergo non
+                ne<lb ed="#D" n="15" break="no"/>cesse est accusare.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e666">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Qui accusat, exponit se magno
+                peri<lb ed="#D" n="17" break="no"/>culo si defecerit in probatione: punietur enim
+                poe<lb ed="#D" n="18" break="no"/>na talionis, si testes noluerint testificari, ergo non
+                <lb ed="#D" n="19"/>est in praecepto accusatio.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e679">
+                <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Consilium Euangelicum est de
+                remit<lb ed="#D" n="21" break="no"/>tendis mniurijs proprijs, ergo saltem in propria
+                cau<lb ed="#D" n="22" break="no"/>sa non est praeceptum accusandi. Caietanus in isto
+                <lb ed="#D" n="23"/>articulo refert sententiam asserentem accusationem
+                <lb ed="#D" n="24"/>neque esse in praecepto, neque licitam. Quam
+                sen<lb ed="#D" n="25" break="no"/>tentiam summa Angelica in verbo accusatio, tribuit
+                <lb ed="#D" n="26"/>glossae. in l. furti. ff. de his, qui notantur infamia.
+                <lb ed="#D" n="27"/>Ipse autem Angelus inquit, esse licitam
+                accusatio<lb ed="#D" n="28" break="no"/>nei: negattamen esse in praecepto. Caieta. in 2. 2.
+                <lb ed="#D" n="29"/>quaest. 33. arti. 7. ait, nunquam esse in praecepto
+                <lb ed="#D" n="30"/>accusationem, nisi propter bonum commune fiat.
+                <lb ed="#D" n="31"/>Quam sententiam videtur tenere Soto lib. 5. de
+                iu<lb ed="#D" n="32" break="no"/>stitia, quaest. fs. artic. 1. ait enim quod in causa
+                pro<lb ed="#D" n="33" break="no"/>pria nemo tenetur ad accusandum, nisi iniuria
+                re<lb ed="#D" n="34" break="no"/>dundet in aliorum damnum. In causa vero publica
+                <lb ed="#D" n="35"/>tenetur homo ad aceusandum, quando crimen
+                im<lb ed="#D" n="36" break="no"/>mediate laedit bonum publicum. Vt est haeresis,
+                <lb ed="#D" n="37"/>conspiratio contra Regem. Pro decisione sit
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e722">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e728">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Accusare aliquem in iudicio licitum est, &amp;
+                op<lb ed="#D" n="40" break="no"/>positum est error in fide. Et probatur. Quia in
+                ve<lb ed="#D" n="41" break="no"/>teri testamento. v. g. Leuitici. 5. &amp; alias saepe,
+                ap<lb ed="#D" n="42" break="no"/>probantur accusationes in iudicio. Irem in
+                Conci<lb ed="#D" n="43" break="no"/>lijs antiquissimis, &amp; nouissimis acceptatae sunt
+                accu<lb ed="#D" n="44" break="no"/>sationes etiam in scriptis contra aliquos peruersos.
+                <lb ed="#D" n="45"/>Deinde Summi Pontifices plurima decreta
+                edide<lb ed="#D" n="46" break="no"/>runt de forma accusandiyt patet in titulis de
+                accu<lb ed="#D" n="47" break="no"/>sationibus. Imperatores etiam Christianissimi mul.
+                <lb ed="#D" n="48"/>tas leges condiderunt de accusationibus faciendis,
+                <lb ed="#D" n="49"/>vt patet in iure Ciuili. Et denique conclusio est
+                <lb ed="#D" n="50"/>commanis seprentia Theologorum. in 4. dist. 19.
+                <lb ed="#D" n="51"/>&amp; Iurisp eritorum in titulis de accusationibus Sed
+                <lb ed="#D" n="52"/>&amp; ratione naturali probatur conclusio. Nam
+                quili<lb ed="#D" n="53" break="no"/>bet homo tenetur omnem suam industriam
+                impen<lb ed="#D" n="54" break="no"/>dere, cum opus fuerit pro bono publico: sed
+                accu<lb ed="#D" n="55" break="no"/>sare est medium quoddam proportionatum ad
+                de<lb ed="#D" n="56" break="no"/>fensionem reipublicae, ergo tenetur homo
+                aliquan<lb ed="#D" n="57" break="no"/>do diligentiam adhibere ad accusandum.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e773">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSI O.
+                <lb ed="#D" n="59"/>Accusatio aliquando est licita, &amp; non in
+                praece<lb ed="#D" n="60" break="no"/>pto. Hanc tenet Caietanus vbi supra. Et verificatur
+                <lb ed="#D" n="61"/>imprimis quando aliquis in causa propria potest
+                <lb ed="#D" n="62"/>accusare, vt sibi fiat satisfactio, &amp; potest etiam
+                re<lb ed="#D" n="63" break="no"/>mittere omnino iniuriam sibi factam. Secundo
+                ve<lb ed="#D" n="64" break="no"/>rificatur respectu boni publici: quando v. g. ex
+                cri<lb ed="#D" n="65" break="no"/>minis vltione, sequitur aliquod commodam
+                reipu<lb ed="#D" n="66" break="no"/>blicae, &amp; nihilominus si crimen mancat inultum non
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="67"/>sequitur incommodum reipublicae. Tunc si aliquis
+                <lb ed="#D" n="68"/>non accuset, non peccat contra praeceptum.
+                Ra<lb ed="#D" n="69" break="no"/>tio huius est: quia nemo particularis tenetur
+                adom<lb ed="#D" n="70" break="no"/>nem promotionem boni publici, licet teneatur
+                qui<lb ed="#D" n="71" break="no"/>libet ad defensionem boni publici.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e809">
+                <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e815">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Fiscalis quotiescunque potest licite accusare,
+                te<lb ed="#D" n="74" break="no"/>netur ex praecepto accusare. Ratio est, Quia ex of.
+                <lb ed="#D" n="75"/>ficio, &amp; pacto &amp; iuramento est obligatus ad
+                accu<lb ed="#D" n="76" break="no"/>sandum, quoties expedierit ad promotionem boni
+                <lb ed="#D" n="77"/>publici.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e830">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> QVARTA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e836">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Non solum tenetur ciuis particularis accusare
+                <lb ed="#D" n="80"/>crimina, quae immediate laedunt bonum publicum:
+                <lb ed="#D" n="81"/>sed etiam illa, quae fiunt contra priuatas personas,
+                <lb ed="#D" n="82"/>quae redundant in malum publicum, &amp; per
+                puni<lb ed="#D" n="83" break="no"/>tionem prouidetur bono publico. Haec conclusio
+                <lb ed="#D" n="84"/>probatur ratione D. Thomae in articulo, &amp;
+                verifi<lb ed="#D" n="85" break="no"/>catur in casu quo in republica essent frequentia
+                cri<lb ed="#D" n="86" break="no"/>mina perturbantia pacem illius &amp; destruentia
+                iu<lb ed="#D" n="87" break="no"/>stitiam Innocentum. Vt V. quod. si in hac vniuersitate
+                <lb ed="#D" n="88"/>Salmantina suffragia pecunijs frequenter
+                emeten<lb ed="#D" n="89" break="no"/>tur: tenetur qui poterit probare, accusare tale
+                cri<lb ed="#D" n="90" break="no"/>men contra aliquem particularem propter bonum
+                <lb ed="#D" n="91"/>publicum, quod notabiliter detrimentum patitur
+                <lb ed="#D" n="92"/>tali negotiatione.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e870">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> QVINTA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e876">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Si accusatio necessaria sit ad defensionem
+                ali<lb ed="#D" n="95" break="no"/>cuius innocentis, tenetur homo accusare,
+                protestan<lb ed="#D" n="96" break="no"/>do tamen si fuerit clericus, quod non intendit
+                pu<lb ed="#D" n="97" break="no"/>nitionem malefactoris, sed defensionem
+                innocen<lb ed="#D" n="98" break="no"/>tis. Ista conclusio probatur. Quia iure naturae
+                tene<lb ed="#D" n="99" break="no"/>mur defendere innocentem, iuxta illud Prouerb.
+                <lb ed="#D" n="100"/>capit. 24. Erue eos, qui ducuntur ad mortem. Etc
+                <lb ed="#D" n="101"/>Ecclesiastici. 17. Vnicuique mandauit Deus de
+                <lb ed="#D" n="102"/>proximo suo. Vltimo probatur. Quia bonum
+                inno<lb ed="#D" n="103" break="no"/>centis praestat hono nocentis, &amp; iniqui, ergo in illo
+                <lb ed="#D" n="104"/>casu debemus eligere accusationem cum
+                detrimen<lb ed="#D" n="105" break="no"/>to crimi noli, vt defendamus bonum innocentis
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e906">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> SEXTA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e912">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Multis titulis potest contingere vt aliquis
+                te<lb ed="#D" n="108" break="no"/>neatur accusare in prontia causa. Primus titulus est
+                <lb ed="#D" n="109"/>propter bonum reipublicae, quod patitur aliquando
+                <lb ed="#D" n="110"/>detrimentum ex eo, quod aliquis particularis
+                patia<lb ed="#D" n="111" break="no"/>tur iniuriam. Alter titulus est: vt homo non sit
+                pro<lb ed="#D" n="112" break="no"/>digus &amp; sine causa permittat perire censum, aut
+                <lb ed="#D" n="113"/>honorem, quibus vti potest ad exercenflas virtutes.
+                <lb ed="#D" n="114"/>Sed nota quod iste titulus non obligat ad peccatum
+                <lb ed="#D" n="115"/>mortale per se, quia homo est dominus suae famae,
+                <lb ed="#D" n="116"/>&amp; census, vt supra diximus in tractatu de dominio.
+                <lb ed="#D" n="117"/>Tertius titu, est ex charitate propria sui ipsius. Vt
+                <lb ed="#D" n="118"/>v. g. si homo timet de seipso quod sine honore, aut
+                <lb ed="#D" n="119"/>sine diuitijs facile incidet in peccata mortalia:
+                tene<lb ed="#D" n="120" break="no"/>bitur accusare vt ista bona recuperet. Et idem
+                di<lb ed="#D" n="121" break="no"/>cendum in casu, quo homo habeat familiam, quam
+                <lb ed="#D" n="122"/>tenetur alere: &amp; quomodolibet habeat suum
+                cen<lb ed="#D" n="123" break="no"/>sum, aut honorem obligatum alijs, tenebitur
+                accu<lb ed="#D" n="124" break="no"/>ssare.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e956">
+                <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in contrarium respondetur. Ad
+                <lb ed="#D" n="126"/>primum respondetur, quod sicut respublica
+                permit<lb ed="#D" n="127" break="no"/>tit aliqua peccata publica. vt vitentur maiora: ita
+                <lb ed="#D" n="128"/>letiam non tenebitur homo accusare omnia
+                pecca<pb ed="#D" n="225"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>ta, vt vitentur maiora mala, scilicet, perturbatio
+                rei<lb ed="#D" n="2" break="no"/>publicae, &amp; tranquillitatis eius. Id quod adnotauit
+                <lb ed="#D" n="3"/>Soto vbi supra.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e977">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum concedimus non
+                <lb ed="#D" n="5"/>esse pecessarium accusare, quando sufficit
+                denuncia<lb ed="#D" n="6" break="no"/>re iudici, vel fiscali ipsum crimen. Pro cuius
+                expli<lb ed="#D" n="7" break="no"/>catione nota, quod accusatio, &amp; denuntiatio
+                iuri<lb ed="#D" n="8" break="no"/>dica, per quam intenditur punitio criminis, non
+                <lb ed="#D" n="9"/>differunt substantialiter. Sed differentia est
+                acciden<lb ed="#D" n="10" break="no"/>talis, quae praecipit, vt accusatio fiat in scriptis, &amp;
+                <lb ed="#D" n="11"/>accusator obligetur ad probationem sub poena
+                ta<lb ed="#D" n="12" break="no"/>lionis. Nihilominus dicimus, quod si aliquando
+                <lb ed="#D" n="13"/>necessarium fuerit ad bonum reipublicae, vt fiat
+                ac<lb ed="#D" n="14" break="no"/>cusatio cum istis conditionibus, tenetur accusare
+                <lb ed="#D" n="15"/>homo ex praecepto. Et ad tertium argumentum
+                re<lb ed="#D" n="16" break="no"/>spondetur, quod homo debet esse certus moraliter,
+                <lb ed="#D" n="17"/>quod poterit probare testibus crimen quod
+                accu<lb ed="#D" n="18" break="no"/>sat: vt obligemus illum sub praecepto ad accusandum.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e1013">
+                <lb ed="#D" n="19"/>Ad quartum respondetur, quod consilium
+                cuange<lb ed="#D" n="20" break="no"/>licum intelligendum est quando non interuenerit
+                <lb ed="#D" n="21"/>aliqua circunstantia, propter quam teneatur homo
+                <lb ed="#D" n="22"/>ad accusandum. Denique notandum est, esse aliam
+                <lb ed="#D" n="23"/>viam in iure, quae dicitur exceptio, quae reducitur
+                <lb ed="#D" n="24"/>ad accusationem. Qua vtuntur oppositores
+                alicu<lb ed="#D" n="25" break="no"/>ius praebendae vel cathedrae contra se inuicem
+                obij<lb ed="#D" n="26" break="no"/>cientes sibi aliquod peccatum propter quod sunt
+                <lb ed="#D" n="27"/>inhabiles ad obtinendam praebendam, In qua
+                ex<lb ed="#D" n="28" break="no"/>ceptione non obligantur partes ad probationem.
+                <lb ed="#D" n="29"/>De ista via habetur in cap. super his. de
+                accusatio<lb ed="#D" n="30" break="no"/>nibus. Ex dictis in ista quaestione sequuntur aliquot
+                <lb ed="#D" n="31"/>corollaria valde notanda: Primum est, quod qui
+                <lb ed="#D" n="32"/>non accusat cum tenetur accusare tantum ex
+                iusti<lb ed="#D" n="33" break="no"/>tia legali, non obligatur ad restitutionem aliquam,
+                <lb ed="#D" n="34"/>quia restitutio pertinet ad iustitiam commutatiuam.
+                <lb ed="#D" n="35"/>Secundum corollarium est, quod fiscalis, vel
+                quili<lb ed="#D" n="36" break="no"/>bet alius, qui ex officio, vel pacto tenetur accusare,
+                <lb ed="#D" n="37"/>&amp; denuntiare, vt sunt custodes montium, &amp;
+                tribu<lb ed="#D" n="38" break="no"/>torum iustorum, tenentur ad restitutionem nisi
+                ac<lb ed="#D" n="39" break="no"/>cusauerint, vel denuntiauerint, quoties fuerit licitum
+                <lb ed="#D" n="40"/>accusare, vel denuntiare. Ratio est, quia peccant
+                <lb ed="#D" n="41"/>contra iustitiam commutatiuam, per quam
+                obli<lb ed="#D" n="42" break="no"/>gantur ad facienda haec officia fideliter. Tertium
+                <lb ed="#D" n="43"/>corollarium. Quoties praelati praecipiunt etiam sub
+                <lb ed="#D" n="44"/>excommunicationis poena, vt qui cognouerit tale,
+                <lb ed="#D" n="45"/>vel tale crimen, denuntiet vel accuset, tenebuntur
+                <lb ed="#D" n="46"/>accusare vel denuntiare omnes illi, qui ante
+                praece<lb ed="#D" n="47" break="no"/>ptum poterant licite accusare, vel denuntiare.
+                Ra<lb ed="#D" n="48" break="no"/>tio est, quia praeceptum superioris potest obligare
+                <lb ed="#D" n="49"/>ad actiones etiam indifferentes antequam
+                pone<lb ed="#D" n="50" break="no"/>retur praeceptum, &amp; hoc sub peccato mortali,
+                er<lb ed="#D" n="51" break="no"/>go multo magis poterit obligare ad actiones licitas
+                <lb ed="#D" n="52"/>ex se antequam praeceptum poneretur. Quartum
+                co<lb ed="#D" n="53" break="no"/>rollarium. Si ante praeceptum superioris erat illicitum
+                <lb ed="#D" n="54"/>accusare aliquod crimen, vel denuntiare,
+                super<lb ed="#D" n="55" break="no"/>ueniente praecepto superioris, non est licitum
+                accu<lb ed="#D" n="56" break="no"/>sare, vel denuntiare tale crimen. Ratio est, quia
+                pre<lb ed="#D" n="57" break="no"/>ceptum humanum non debet esse contrarium
+                prae<lb ed="#D" n="58" break="no"/>cepto naturali &amp; diuino: sed praecepto naturali ego
+                <lb ed="#D" n="59"/>tenebat seruare secretum in aliquo crimine, ergo
+                <lb ed="#D" n="60"/>etiam superueniente praecepto superioris, illicitum
+                <lb ed="#D" n="61"/>erit reuelare tale secretum. Quintum corollarium
+                <lb ed="#D" n="62"/>est. Crimen haeresis semper est tutum &amp; necessarium
+                <lb ed="#D" n="63"/>reuelare Inquisitoribus sancti Officij vel Episcopo.
+                <lb ed="#D" n="64"/>Ratio huius est: quia fides est fundamentum
+                vnita<lb ed="#D" n="65" break="no"/>tis Ecclesiasticae, vnde crimen haeresis valde nocet
+                <lb ed="#D" n="66"/>communitatimneque poterit aliquis facile de se
+                pre<lb ed="#D" n="67" break="no"/>sumere, quod corriget haereticum, qui decessit a
+                <lb ed="#D" n="68"/>totius Ecclesiae autoritate.
+              </p>
+              <p xml:id="dbzsth-d1wj90-d1e1124">
+                Item quia experientia
+                <lb ed="#D" n="69"/>compertum est, quantum damni sequutum fuerit
+                <lb ed="#D" n="70"/>saepe in Ecclesia ex eo, quod aliquis non
+                denuntia<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>uerit de haeretico: eo quod inquit Paulus r. ad Tim.
+                <lb ed="#D" n="72"/>2. sermo eorum vt cancer serpit. Sed notandum est,
+                <lb ed="#D" n="73"/>quod non negamus quin ten e atur aliquis
+                corripe<lb ed="#D" n="74" break="no"/>re fraternaliter haereticum si sperat se posse
+                corri<lb ed="#D" n="75" break="no"/>gere: sed tamen dicimus, quod simul debet etiam
+                <lb ed="#D" n="76"/>denuntiare de illo propter periculi magnitudinem.
+                <lb ed="#D" n="77"/>De qua re supra quest. 33. plura diximus.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1wj90-Dd1e1150">
+          <head xml:id="dbzsth-d1wj90-Hd1e1152">Articulus 2</head>
+          <head xml:id="dbzsth-d1wj90-Hd1e1154" type="question-title">Utrum sit necessarium accusationem in scriptis fieri</head>
+          <p xml:id="dbzsth-d1wj90-d1e1157">
+            <lb ed="#D" n="78"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="79"/>Vtrum sit necessarium accusationem in scriptis
+            <lb ed="#D" n="80"/>fieri?
+          </p>
+          <div xml:id="dbzsth-d1wj90-Dd1e1166">
+            <head xml:id="dbzsth-d1wj90-Hd1e1168">Summa textus</head>
+            <p xml:id="dbzsth-d1wj90-d1e1170">
+              <lb ed="#D" n="81"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1wj90-d1e1175">
+              <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="initial"/> Non modo accusatio, sed &amp; quaecunque in publicis
+              <lb ed="#D" n="83"/>aguntur iudicijs, in scriptis fieri debent.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1wj90-Dd1e1185">
+          <head xml:id="dbzsth-d1wj90-Hd1e1187">Articulus 3</head>
+          <head xml:id="dbzsth-d1wj90-Hd1e1189" type="question-title">Utrum accusatio reddatur iniusta propter calumniam, praevaricationem et tergiversationem</head>
+          <p xml:id="dbzsth-d1wj90-d1e1192">
+            <lb ed="#D" n="84"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="85"/>Vtrum accusatio reddatur iniusta propter calumniam,
+            <lb ed="#D" n="86"/>praeuaricationem, &amp; tergiuersationem?
+          </p>
+          <div xml:id="dbzsth-d1wj90-Dd1e1201">
+            <head xml:id="dbzsth-d1wj90-Hd1e1203">Summa textus</head>
+            <p xml:id="dbzsth-d1wj90-d1e1205">
+              <lb ed="#D" n="87"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1wj90-d1e1210">
+              <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Iniusta omnis redditur accusatio, vel per calumniam,
+              <lb ed="#D" n="89"/>falsa crimina imponendo: vel per praeuaricationem,
+              <lb ed="#D" n="90"/>fraudem scilicet in accusatione adhibendo: vel per
+              ter<lb ed="#D" n="91" break="no"/>giuersationem, omnino videlicet ab accusatione desistendo.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1wj90-Dd1e1224">
+          <head xml:id="dbzsth-d1wj90-Hd1e1226">Articulus 4</head>
+          <head xml:id="dbzsth-d1wj90-Hd1e1228" type="question-title">Utrum accusator, qui in probatione defecerit, teneatur ad poenam talionis</head>
+          <p xml:id="dbzsth-d1wj90-d1e1231">
+            <lb ed="#D" n="92"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="93"/>Vtrum accusator, qui in probatione defecerit, teneatur
+            <lb ed="#D" n="94"/>ad poenam talionis?
+          </p>
+          <div xml:id="dbzsth-d1wj90-Dd1e1240">
+            <head xml:id="dbzsth-d1wj90-Hd1e1242">Summa textus</head>
+            <p xml:id="dbzsth-d1wj90-d1e1244">
+              <lb ed="#D" n="95"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1wj90-d1e1249">
+              <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="initial"/> Equum est, vt si quis accusator in criminis
+              proba<lb ed="#D" n="97" break="no"/>tione defecerit, &amp; in periculum grauis poenae
+              ali<lb ed="#D" n="98" break="no"/>quem induxerit, similem vel talionis patiatur
+              <lb ed="#D" n="99"/>poenam.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1991 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 95</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 95</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="471"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2l9oi"><!-- p1q95 -->
+        <head xml:id="dbzsth-b2l9oi-Hd1e101">Quaestio 95</head>
+        <head xml:id="dbzsth-b2l9oi-Hd1e103" type="question-title">De his, quae attinent ad voluntatem primi hominis, gratia scilicet et iustitia</head>
+        <p xml:id="dbzsth-b2l9oi-d1e106">
+          <lb ed="#D" n="33"/>QVAESTIO XCV.
+          <lb ed="#D" n="34"/>De his, quae attinent ad
+          volunta<lb ed="#D" n="35" break="no"/>tem primi hominis, gratia
+          sci<lb ed="#D" n="36" break="no"/>licet &amp; iustitia.
+        </p>
+        <p xml:id="dbzsth-b2l9oi-d1e117">
+          <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Deinde considerandum est de his, quae
+          perti<lb ed="#D" n="38" break="no"/>nent ad voluntatem primi hominis.
+        </p>
+        <div xml:id="dbzsth-b2l9oi-Dd1e125">
+          <head xml:id="dbzsth-b2l9oi-Hd1e127">Articulus 1</head>
+          <head xml:id="dbzsth-b2l9oi-Hd1e129" type="question-title">Utrum primus homo fuerit creatus in gratia</head>
+          <p xml:id="dbzsth-b2l9oi-d1e132">
+            <lb ed="#D" n="39"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="40"/>Vtrum primus homo fuerit creatus in gratia?
+          </p>
+          <div xml:id="dbzsth-b2l9oi-Dd1e139">
+            <head xml:id="dbzsth-b2l9oi-Hd1e141">Summa textus</head>
+            <p xml:id="dbzsth-b2l9oi-d1e143">
+              <lb ed="#D" n="41"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e148">
+              <lb ed="#D" n="42"/>Conclusio affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2l9oi-Dd1e154">
+            <head xml:id="dbzsth-b2l9oi-Hd1e156">Commentarium</head>
+            <p xml:id="dbzsth-b2l9oi-d1e158">
+              <lb ed="#D" n="43"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2l9oi-Dd1e163">
+              <head xml:id="dbzsth-b2l9oi-Hd1e165">Dubium 1</head>
+              <head xml:id="dbzsth-b2l9oi-Hd1e167" type="question-title">Utrum primus homo creatus fuerit in gratia</head>
+              <p xml:id="dbzsth-b2l9oi-d1e170">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur primo, Vtrum primus homo
+                crea<lb ed="#D" n="45" break="no"/>tus fuerit in gratia?
+                <lb ed="#D" n="46"/>Et videtur quod non. Primo. Adam in sua
+                crea<lb ed="#D" n="47" break="no"/>tione non habuit Spiritum sanctum, vt videtur
+                do<lb ed="#D" n="48" break="no"/>cere D. Aug. lib. de quaestionibus veteris &amp; noui
+                <lb ed="#D" n="49"/>testamenti q 123. &amp; videtur colligi ex illo 1. Corin.
+                <lb ed="#D" n="50"/>15. Factus est primus homo in animam viuentem,
+                <lb ed="#D" n="51"/>nouissimus vero Adam in spiritum viuificantem.
+                <lb ed="#D" n="52"/>Vbi insinuatur, quod Adam a principio non
+                ha<lb ed="#D" n="53" break="no"/>buit spiritum viuificantem, ergo neque habuit
+                gra<lb ed="#D" n="54" break="no"/>tiam, quae per Spiritum sanctum diffunditur in
+                cor<lb ed="#D" n="55" break="no"/>dibus nostris, vt dicitur Rom. 5.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e200">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Adam iustitiam originalem, quam
+                <lb ed="#D" n="57"/>habuit &amp; per peccatum amisit, nunquam amplius
+                <lb ed="#D" n="58"/>per poenitentiam recuperauit neque sibi, neque
+                no<cb ed="#D" n="b"/><lb ed="#D" n="59" break="no"/>bis, ergo si in gratia creatus esset, &amp; eam amisisset
+                <lb ed="#D" n="60"/>per peccatum, non amplius recuperasset eam:
+                con<lb ed="#D" n="61" break="no"/>sequens autem est falsum, quoniam per
+                poeniten<lb ed="#D" n="62" break="no"/>tiam recepit Adam gratiam &amp; salutem aeternam.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e220">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Gratia nunquam datur habenti vsum
+                <lb ed="#D" n="64"/>rationis, nisi praeuia dispositione suscipientis: sed
+                <lb ed="#D" n="65"/>Adam in primo instanti non potuit habere
+                disposi<lb ed="#D" n="66" break="no"/>tionem ad gratiam, ergo. Maior videtur expressa
+                <lb ed="#D" n="67"/>sententia D. Thom. vt infra dicetur. Minor vero
+                <lb ed="#D" n="68"/>probatur. Quoniam dispositio debet esse prior &amp;
+                <lb ed="#D" n="69"/>praeuia ad formam, cuius est dispositio.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e240">
+                <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Ad subiectionem integram, quae erat
+                <lb ed="#D" n="71"/>in statu innocentiae, sufficiebat iustitia originalis,
+                <lb ed="#D" n="72"/>sed haec iustitia erat distincta a gratia gratum
+                fa<lb ed="#D" n="73" break="no"/>ciente, ergo. Maior patet. Quoniam sufficiebat
+                a<lb ed="#D" n="74" break="no"/>liquod donum super naturale rectificans hominem,
+                <lb ed="#D" n="75"/>vt ratio D. Th probat, tale autem donum erat
+                iu<lb ed="#D" n="76" break="no"/>stitia originalis: Minor vero probatur. Quoniam
+                <lb ed="#D" n="77"/>mulier eo instanti, quo peccauit, amisit gratiam
+                <lb ed="#D" n="78"/>gratum facientem. Quod vero non amiserit
+                iusti<lb ed="#D" n="79" break="no"/>tiam originalem colligitur ex eo, quod neque
+                co<lb ed="#D" n="80" break="no"/>gnouit se esse nudam, neque erubuit vsque ad
+                pec<lb ed="#D" n="81" break="no"/>catum viri, quod signum est mansisse in illa
+                recti<lb ed="#D" n="82" break="no"/>tudinem iustitiae originalis.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e272">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> In hac quaestione plurimi &amp; graues autores
+                <lb ed="#D" n="84"/>sentiunt Adam non fuisse creatum in gratiam. In
+                pri<lb ed="#D" n="85" break="no"/>mis Hugo de S. Vict. li. 1. de Sacramentis parte 6.
+                <lb ed="#D" n="86"/>c. 17. ita sentit, quamuis dicat se non audere
+                ali<lb ed="#D" n="87" break="no"/>quid temere definire, &amp; Magister in 2. d. 24. cap. 1.
+                <lb ed="#D" n="88"/>candem opinionem sequutus est. Alexander Alens.
+                <lb ed="#D" n="89"/>in 2. par. q. 96. memb. 1. candem opinionem docet,
+                <lb ed="#D" n="90"/>&amp; subdit illam esse magis rationi consonam, &amp;
+                au<lb ed="#D" n="91" break="no"/>toritatibus probatam, &amp; diuinae excellentiae
+                decla<lb ed="#D" n="92" break="no"/>ratiuam. Deinde D. Bonau in 2. d. 2 9. art. 2. dicit duo.
+                <lb ed="#D" n="93"/>Nam q. 1. docet, quod sine dubio Adam habuit
+                gra<lb ed="#D" n="94" break="no"/>tiam ante lapsum; postea vero q. 2. docet, quod non
+                <lb ed="#D" n="95"/>fuit creatus in ista gratia, sed prius tempore habuit
+                <lb ed="#D" n="96"/>naturalia, quam haberet gratiam gratum facientem,
+                <lb ed="#D" n="97"/>&amp; subdit, hanc opinionem esse communiorem &amp;
+                <lb ed="#D" n="98"/>probabiliorem, &amp; Richard. eadem dist. artic. 1. q. 1.
+                <lb ed="#D" n="99"/>idem omnino sentit cum D. Bonauent. &amp; Marsil. in
+                <lb ed="#D" n="100"/>2. sentent. quaestio. 16. art. 6. definit esse
+                probabi<lb ed="#D" n="101" break="no"/>le, quod Adam non fuerit creatus in gratia, &amp; AEgid.
+                <lb ed="#D" n="102"/>eadem dist, part. 1. quaestione 2. opinatur, quod
+                A<lb ed="#D" n="103" break="no"/>dam fuit quidem creatus in iustitia originali, quae
+                <lb ed="#D" n="104"/>est quoddam donum Dei gratuitum, &amp; in hoc
+                sen<lb ed="#D" n="105" break="no"/>su potest appellari gratia, non tamen fuit creatus in
+                <lb ed="#D" n="106"/>gratia gratum faciente.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e328">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Oppositam tamen sententiam tenet Diu. Thom.
+                <lb ed="#D" n="108"/>non solum in hoc articulo, sed etiam in pluribus
+                <lb ed="#D" n="109"/>alijs locis. Cuius sententiam habet etiam Magnus
+                <lb ed="#D" n="110"/>Albertus in 2. dist. 24. ar. 1. vbi dicit se non
+                crede<lb ed="#D" n="111" break="no"/>re, quod sit vera opinio Magistri Sententiarum,
+                <lb ed="#D" n="112"/>quamuis illam defendat propter eius reuerentiam.
+                <lb ed="#D" n="113"/>Durandus etiam eandem sententiam docet in 2.
+                <lb ed="#D" n="114"/>dist. 2. quaest. 2. &amp; dist. 29. quaest. 1. &amp; omnes illi
+                <lb ed="#D" n="115"/>Theologi, de quibus supradictum est, quaest. 62. art.
+                <lb ed="#D" n="116"/>3. qui opinantur angelos creatos esse in gratia,
+                con<lb ed="#D" n="117" break="no"/>sequenter tenent criam primum hominem
+                crea<lb ed="#D" n="118" break="no"/>tum esse in gratia. Suppositis his, quae in isto loco
+                <lb ed="#D" n="119"/>dudum citato, de angelorum creatione in gratia
+                <lb ed="#D" n="120"/>diximus, ad huius dubij resolutionem. Sit
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e362">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="122"/>Secundum fidem tenendum est Adam ante
+                <lb ed="#D" n="123"/>peccatum habuisse dona supernaturalia, &amp; iustitiam
+                <lb ed="#D" n="124"/>&amp; sanctitatem, quae omnia amisit per peccatum.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e374">
+                <lb ed="#D" n="125"/>Probatur primo ex Concilio Tridentino Sessione.
+                <lb ed="#D" n="126"/>5. Canone. 1. vbi dicitur. Si quis non confitetur
+                <pb ed="#D" n="472"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>primum hominem Adam, cum mandatum Dei
+                fuis<lb ed="#D" n="2" break="no"/>set transgressus in paradiso, &amp; sanctitatem, &amp;
+                iusti<lb ed="#D" n="3" break="no"/>tiam, in qua constitutus fuerat, amisisse,
+                anathe<lb ed="#D" n="4" break="no"/>ma sit, &amp; canon. 2. Si quis Adae praeuaricationem
+                <lb ed="#D" n="5"/>sibi soli &amp; non eius propagini nocuisse, &amp;
+                acce<lb ed="#D" n="6" break="no"/>ptam a Deo sanctitatem, &amp; iustitiam, quam
+                perdi<lb ed="#D" n="7" break="no"/>dit, sibi soli &amp; non nobis amisisse, anathema sit. Et
+                <lb ed="#D" n="8"/>postea Sess. 6. capit. 7. in fiue dicitur.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e403">
+                Itaque veram
+                <lb ed="#D" n="9"/>&amp; Christianam iustitiam accipientes eam ceu
+                pri<lb ed="#D" n="10" break="no"/>mam stolam pro ea, quam Adam sua inobedientia
+                <lb ed="#D" n="11"/>sibi, &amp; nobis perdidit, ergo. In his locis aperte
+                diffi<lb ed="#D" n="12" break="no"/>nitur, quod primus homo antepeccatum habuit dona
+                <lb ed="#D" n="13"/>supernaturalia iustitiae, &amp; sanctitatis. Secundo
+                <lb ed="#D" n="14"/>probatur. Nam Genes. 2. dicitur. In quacunque
+                <lb ed="#D" n="15"/>die comederis, morte morieris. Quem locum
+                e<lb ed="#D" n="16" break="no"/>tiam de morte spirituali animae per amissionem
+                gra<lb ed="#D" n="17" break="no"/>tiae siue iustitiae necessario esse intelligendum, docet
+                <lb ed="#D" n="18"/>D. Augustin, lib. 15. de ciuit. capit. 12. &amp; 15. &amp;
+                ali<lb ed="#D" n="19" break="no"/>bi saepe, &amp; D. Gregor. libr. 5. epistolarum, episto.
+                <lb ed="#D" n="20"/>14. &amp; lib. 6. episto. 31. vbi dicit. Mortua est anima
+                <lb ed="#D" n="21"/>Adae non secundum substantiam videndi, sed
+                se<lb ed="#D" n="22" break="no"/>cundum qualitatem, quoniam beatitudinem vitae
+                <lb ed="#D" n="23"/>amisit, ad quam tamen postmodum per
+                poeniten<lb ed="#D" n="24" break="no"/>tiam redijt. Tertio. Quoniam illud testimonium
+                <lb ed="#D" n="25"/>Lucae. 10. Homo quidam incidit in latrones, qui
+                <lb ed="#D" n="26"/>etiam despoliauerunt eum, &amp; plagis impositis
+                re<lb ed="#D" n="27" break="no"/>liquerunt illum semiuiuum; communiter
+                expli<lb ed="#D" n="28" break="no"/>cant omnes sancti patres, quod Adam per
+                pecca<lb ed="#D" n="29" break="no"/>tum exspoliatus est, gratia, &amp; donis
+                supernaturali<lb ed="#D" n="30" break="no"/>bus. Ita exponit D. Chrysostom, tomo. 2. in fine
+                <lb ed="#D" n="31"/>homilia speciali super haec verba. Et D. Augustin.
+                <lb ed="#D" n="32"/>idem insinuat homil. 37. de verbis Domini, &amp; hom.
+                <lb ed="#D" n="33"/>2. de verbis Apostoli, &amp; Beda libro z. super Lucam
+                <lb ed="#D" n="34"/>capit. 43. &amp; est communis intelligentia omnium
+                <lb ed="#D" n="35"/>interpretum illius loci.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e465">
+                Quarto probatur ex
+                com<lb ed="#D" n="36" break="no"/>muni sententia omnium Sanctorum, qui omnes
+                <lb ed="#D" n="37"/>affirmant primum hominem habuisse ornatum
+                <lb ed="#D" n="38"/>iustitiae &amp; virtutum. Ita docet Sanctus Anacletus
+                <lb ed="#D" n="39"/>in epistol. 1. ad omnes fideles, vbi tractat illa
+                ver<lb ed="#D" n="40" break="no"/>ba Genesis 1. Faciamus hominem &amp;c. D. Cyrillus
+                <lb ed="#D" n="41"/>libro 1. super Ioan. capit. 15. &amp; libro 2. capit. 3.
+                <lb ed="#D" n="42"/>docet aperte, primum hominem accepisse gratiam
+                <lb ed="#D" n="43"/>Spiritus sancti a principio suae conditionis, a qua
+                <lb ed="#D" n="44"/>per peccatum denudatus est, auolante Spiritu
+                san<lb ed="#D" n="45" break="no"/>cto. Damas. libro 2 de fide Orthod. capit. 30.
+                aper<lb ed="#D" n="46" break="no"/>te dicit, quod Deus homini, quem condidit, suam
+                <lb ed="#D" n="47"/>ipsius gratiam contulit, &amp; D. Augustinus pluribus
+                <lb ed="#D" n="48"/>locis id docet, potissime lib. 14. de ciuitat cap. 11. &amp;
+                <lb ed="#D" n="49"/>lib. 6. super Genesi ad literam cap. a6. &amp; 27. Denique
+                <lb ed="#D" n="50"/>D. Ambrosi. libro. 6. Hexameron cap. 7. &amp; 8. &amp; in
+                <lb ed="#D" n="51"/>libro de hominis dignitate cap... explicans illud
+                <lb ed="#D" n="52"/>Genesi. 1. Faciamus hominem ad imaginem &amp;C.
+                <lb ed="#D" n="53"/>eandem doctrinam habet.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e507">
+                Quinto probatur ex
+                <lb ed="#D" n="54"/>communi consensu doctorum tam ex Theologis
+                <lb ed="#D" n="55"/>in 2. distinct. 24. quam ex Doctoribus iuris
+                Cano<lb ed="#D" n="56" break="no"/>nici de poenit. dist. 2 cap. Tolle charitatem, &amp;
+                se<lb ed="#D" n="57" break="no"/>quentibus, &amp; totius populi Christiani. Sexto
+                pro<lb ed="#D" n="58" break="no"/>batur ratione desumpta ex fide. Concilium
+                Triden<lb ed="#D" n="59" break="no"/>tinum in Sess. o. capit. 1. dicit, quod omnes
+                homi<lb ed="#D" n="60" break="no"/>nes in praeuaricatione Adae innocentiam
+                perdide<lb ed="#D" n="61" break="no"/>runt, &amp; cap. 7. dicit, quod in baptismo accipiunt
+                <lb ed="#D" n="62"/>primam stolam pro ea, quam Adam pro sua
+                inobe<lb ed="#D" n="63" break="no"/>dientia sibi, &amp; nobis perdidit; sed haec innocentia,
+                <lb ed="#D" n="64"/>&amp; stola non potuit esse absque dono supernaturali
+                <lb ed="#D" n="65"/>Dei, ergo fides est, quod ante peccatum illud
+                ha<lb ed="#D" n="66" break="no"/>buit.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e538">
+                Confirmatur. Nam alias non esset efficax
+                ar<lb ed="#D" n="67" break="no"/>gumentum, quo vtitur D. Paulus ad Rom. 5. &amp;I.
+                <lb ed="#D" n="68"/>Corint. 15. ad probandum, quod per obedientiam
+                <lb ed="#D" n="69"/>Christi consequuti sumus id, quod per
+                inobedien<lb ed="#D" n="70" break="no"/>tiam Adae perdideramus, si Adam ante peccatum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>non habuisset dona supernaturalia, consequens est
+                <lb ed="#D" n="72"/>contra fidem, ergo,
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e556">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="74"/>Videtur periculosum in fide, &amp; temerarium
+                <lb ed="#D" n="75"/>asserere, quod Adam fuerit creatus in puris
+                natu<lb ed="#D" n="76" break="no"/>ralibus, &amp; sine aliquo dono supernaturali.
+                Proba<lb ed="#D" n="77" break="no"/>tur primo, Quoniam fere omnes sancti &amp; Doctores
+                <lb ed="#D" n="78"/>conueniunt in hoc, quod Adam fuerit creatus cum
+                <lb ed="#D" n="79"/>iustitia originali, &amp; videtur significari per illa
+                ver<lb ed="#D" n="80" break="no"/>ba Eccles. 7. fecit Deus hominem rectum, &amp; Eccles.
+                <lb ed="#D" n="81"/>17. Deus creauit de terra hominem, &amp; secundum
+                <lb ed="#D" n="82"/>imaginem suam fecit illum. Et iterum conuertit
+                il<lb ed="#D" n="83" break="no"/>lum in ipsam, &amp; secundum se vestiuit illum virtute.
+                <lb ed="#D" n="84"/>Secundo. Quoniam si in puris naturalibus esset
+                <lb ed="#D" n="85"/>creatus, sequitur manifeste, quod esset creatus
+                <lb ed="#D" n="86"/>cum necessitate moriendi, quod tamen est contra
+                <lb ed="#D" n="87"/>loca Sacrae scripturae &amp; Sanctorum supra citata,
+                <lb ed="#D" n="88"/>&amp; maxime contra illam Sapi. I. Deus mortem non
+                <lb ed="#D" n="89"/>fecit &amp;c. &amp; 2. Deus fecit hominem
+                inextermina<lb ed="#D" n="90" break="no"/>bilem. Vnde ad Rom. 5. dicitur, quod per
+                pecca<lb ed="#D" n="91" break="no"/>tum intrauit mors. Tertio Genes. 2. dicitur, quod
+                <lb ed="#D" n="92"/>ante peccatum non erubescebant, quamuis esset
+                <lb ed="#D" n="93"/>yterque nudus, ergo habebant aliquod donum
+                su<lb ed="#D" n="94" break="no"/>pernaturale, per quod continebantur in illa
+                recti<lb ed="#D" n="95" break="no"/>tudine. Vbi aduertendum est, quod quamuis
+                ali<lb ed="#D" n="96" break="no"/>qui Theologi doceant, quod iustitia originalis
+                ha<lb ed="#D" n="97" break="no"/>bebat efficere rectitudinem naturalem, non tamen
+                <lb ed="#D" n="98"/>supernaturalem; nihilominus tamen omnes illi
+                fa<lb ed="#D" n="99" break="no"/>tentur, quod erat donum super ernaturale &amp;
+                gra<lb ed="#D" n="100" break="no"/>tuitum.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e620">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e626">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Nullum habet periculum aut temeritatem
+                as<lb ed="#D" n="103" break="no"/>serere, quod Adam non fuit creatus in gratia
+                gra<lb ed="#D" n="104" break="no"/>tum faciente; si tamen simul asseratur, quod habuit
+                <lb ed="#D" n="105"/>illam ante lapsum. Probatur primo: Quoniam
+                <lb ed="#D" n="106"/>nullum esset periculum, aut temeritas asserere,
+                <lb ed="#D" n="107"/>quod angeli non sunt creati in ista gratia, imo est
+                <lb ed="#D" n="108"/>opinio probabilis Theologorum, vt patuit supra
+                <lb ed="#D" n="109"/>quaest. 62. art. 3. ergo. Secundo. Quoniam multi
+                <lb ed="#D" n="110"/>viri graues &amp; doctissimi quos supra citauimus, ita
+                <lb ed="#D" n="111"/>affirmant, neque est expressus locus Sacrae
+                scrip<lb ed="#D" n="112" break="no"/>pturae, aut Sanctorum, neque est argumentum
+                ef<lb ed="#D" n="113" break="no"/>ficax, quod conuincat illud esse periculosum, aut
+                <lb ed="#D" n="114"/>temerarium, ergo. Quod si quis obijciat illa verba
+                <lb ed="#D" n="115"/>Concilij Tridentini Sess. 5. cap. 1. quod Adam
+                per<lb ed="#D" n="116" break="no"/>didit iustitiam &amp; sanctitatem, in qua constitutus
+                <lb ed="#D" n="117"/>est. Respondetur quod Concilium Tridentinum
+                <lb ed="#D" n="118"/>consulto dixit; in qua constitutus est; vt
+                relinque<lb ed="#D" n="119" break="no"/>ret sub opinione Theologorum, an ille homo sit
+                <lb ed="#D" n="120"/>creatus in gratia vel non, dummodo constet, quod
+                <lb ed="#D" n="121"/>ante peccatum habuit illam iustitiam &amp;
+                sanctita<lb ed="#D" n="122" break="no"/>tem, de qua ibi loquitur.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e676">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="initial"/> QVARTA CONCLVSIO.
+                <lb ed="#D" n="124"/>Multo verior &amp; probabilior est sententia D.
+                <lb ed="#D" n="125"/>Thom. &amp; magis consona cum Sacra scriptura &amp;
+                <lb ed="#D" n="126"/>doctrina Sanctorum, quod primus homo fuit
+                <lb ed="#D" n="127"/>creatus in gratia gratum faciente. Ista conclusio
+                <lb ed="#D" n="128"/>potest probari primo omnibus testimonijs Sacram
+                <lb ed="#D" n="129"/>scripturae, &amp; Conciliorum &amp; Sanctorum adductis
+                <lb ed="#D" n="130"/>in prima conclusione. Deinde potest probari
+                om<lb ed="#D" n="131" break="no"/>nibus locis &amp; rationibus adductis in quaest. 62. art.
+                <lb ed="#D" n="132"/>j. ad probandum angelos a Deo creatos esse in
+                gra<lb ed="#D" n="133" break="no"/>tia gratum faciente, quibus omnibus argumentis
+                <lb ed="#D" n="134"/>confirmatur valde haec conclusio. Sed specialiter
+                <pb ed="#D" n="473"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>probatur primo. Homo creatus est a Deo, vt
+                conse<lb ed="#D" n="2" break="no"/>queretur finem supernaturalem, ergo cum gratia, &amp;
+                <lb ed="#D" n="3"/>virtutibus, quibus posset illammereri &amp; consequi.
+                <lb ed="#D" n="4"/>Probatur consequentia. Alijs creaturis dedit Deus
+                <lb ed="#D" n="5"/>semen &amp; virtutes iuxta genus suum, vt
+                conseque<lb ed="#D" n="6" break="no"/>rentur fines suos, sed in homine istud semen &amp;
+                vir<lb ed="#D" n="7" break="no"/>tus est gratia &amp; charitas, vt patet ex illo 1. Ioan. 3.
+                <lb ed="#D" n="8"/>Semen ipsius in eo manet, ergo. Secundo,
+                Iu<lb ed="#D" n="9" break="no"/>stitia originalis exclusa est per primum peccatum
+                <lb ed="#D" n="10"/>Adae, ergo non erat sine gratia gratum faciente.
+                <lb ed="#D" n="11"/>Probatur consequentia, quoniam peccatum
+                a<lb ed="#D" n="12" break="no"/>ctualiter contrariatur, immediate ipsi gratiae, &amp;
+                <lb ed="#D" n="13"/>cam primo excludit. Tertio. Filij, qui
+                nasceren<lb ed="#D" n="14" break="no"/>tur ex Adam, si ille perseuerasset in statu
+                innpcen<lb ed="#D" n="15" break="no"/>tiae, nascituri erant cum iustitia &amp; gratia gratum
+                fa<lb ed="#D" n="16" break="no"/>ciente, vt patet quaestione 100. art. 1 ergo &amp; A.
+                <lb ed="#D" n="17"/>dam cum illa creatus est, quoniam primus parens
+                <lb ed="#D" n="18"/>non habuit minora dona Dei in sua creatione
+                <lb ed="#D" n="19"/>quam habuissent filij eius in sua generatione.
+                Quar<lb ed="#D" n="20" break="no"/>to. Quoniam illa testimonia: Eccles 7. Fecit
+                <lb ed="#D" n="21"/>Deus hominem rectum, &amp; Eccle 17. Creauit Deus
+                <lb ed="#D" n="22"/>hominem de terra secundum imaginem suam fecit
+                <lb ed="#D" n="23"/>illum, &amp; caetera omnia, quae ibi ponuntur, multo
+                <lb ed="#D" n="24"/>melius &amp; probabilius explicantur secundum
+                sen<lb ed="#D" n="25" break="no"/>tentiam D. Tho. quoniam in Sacra scriptura nullus
+                <lb ed="#D" n="26"/>vocatur absolute rectus, nisi habeat gratiam gratum
+                <lb ed="#D" n="27"/>facientem, maxime vero quoniam id quod Genes. 1.
+                <lb ed="#D" n="28"/>dicitur: Fecit hominem ad similitudinem suam,
+                <lb ed="#D" n="29"/>multi Sanctorum patrum referunt ad gratiam
+                cha<lb ed="#D" n="30" break="no"/>ritatem, potissime D. Basil. hom. 10. &amp; 11.
+                Hexame<lb ed="#D" n="31" break="no"/>ron, &amp; D. Ambro, lib o Hexam cap. 7. &amp; 8.
+                De<lb ed="#D" n="32" break="no"/>nique D. August. libro de correct &amp; gratia cap II.
+                <lb ed="#D" n="33"/>expresse dicit, quod Adam a principio habuit
+                ma<lb ed="#D" n="34" break="no"/>gnam Dei gratiam, &amp; bonam voluntatem, &amp;
+                adiu<lb ed="#D" n="35" break="no"/>torium Dei, quo posset perseuerare, si vellet.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e786">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="37"/>prima solutio est, quam habet D. Tho. in
+                ar<lb ed="#D" n="38" break="no"/>ticulo ad secundum potest esse secunda ex ipso
+                con<lb ed="#D" n="39" break="no"/>textu, quod O. Augustinus nunquam negat
+                habuis<lb ed="#D" n="40" break="no"/>se Adam Spiritum sanctum, sed quod non habuit
+                <lb ed="#D" n="41"/>illum, vt quidam fratres affirmabant, ad hoc vt esset
+                <lb ed="#D" n="42"/>perfectus in suo esse naturali, &amp; in genere suo,
+                Si<lb ed="#D" n="43" break="no"/>cut enim Deus fecit alias creaturas perfedtas in
+                ge<lb ed="#D" n="44" break="no"/>nere suo, ita etiam fecit hominem, &amp; ad hoc non
+                <lb ed="#D" n="45"/>indigebat Spiritu sancto, quamuis ad
+                supernatura<lb ed="#D" n="46" break="no"/>lia indigeret gratia Spiritus sancti: maxime vero
+                <lb ed="#D" n="47"/>quoniam, sicut contendit Erasmus, fortassis ille
+                <lb ed="#D" n="48"/>liber non est D. Augustini. Ad illud vero
+                testimo<lb ed="#D" n="49" break="no"/>nium ex 1. Corint. 15. Diu. Thom ibi lect. 7.
+                adhi<lb ed="#D" n="50" break="no"/>bet egregiam solutionem, &amp; in hoc articulo ad pri.
+                <lb ed="#D" n="51"/>mum adhibet aliam, quae desumpta est ex D. Aug.
+                <lb ed="#D" n="52"/>in epistola 1a6. ad Consentium.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e826">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum prima solutio est communis
+                Do<lb ed="#D" n="54" break="no"/>ctoribus in illa distin. 29. negando consequentiam,
+                <lb ed="#D" n="55"/>quoniam iustitia originalis data est primo homini
+                <lb ed="#D" n="56"/>pro tota natura, &amp; hac lege, si perseueraret in
+                obe<lb ed="#D" n="57" break="no"/>dientia absque peccato. Quapropter per primum
+                <lb ed="#D" n="58"/>peccatum Adae sic est deperdita, quod amplius non
+                <lb ed="#D" n="59"/>potuit reparari. At vero gratia gratum faciens
+                da<lb ed="#D" n="60" break="no"/>ta est homini absque vlla lege &amp; ipsi personae.
+                Qua<lb ed="#D" n="61" break="no"/>re quamuis per peccatum deperdita sit, potuit
+                ta<lb ed="#D" n="62" break="no"/>men recuperari per poenitentiam. Respondetur
+                se<lb ed="#D" n="63" break="no"/>cundo, nullo modo esse dubitandum, quod Adam
+                <lb ed="#D" n="64"/>per poenitentiam recuperauerit diuinam gratiam
+                <lb ed="#D" n="65"/>&amp; quod consequutus sit aeternam salutem. Id enim
+                <lb ed="#D" n="66"/>docet aperte D. Irenaeus libro; contra haeres. cap
+                <lb ed="#D" n="67"/>3a. &amp; sequentibus &amp; est communis doctrina
+                om<lb ed="#D" n="68" break="no"/>nium. Sanctorum, sic adeo vt Castro lib. 2. cont.
+                <lb ed="#D" n="69"/>haeres, titulo Adam haeres. 1. connumeret inter
+                <lb ed="#D" n="70"/>haereses oppositam sententiam, maxime propter
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>illud Sap. io. vbi dicitur de primo homine, quod
+                <lb ed="#D" n="72"/>diuina sapientia custodiuit illum, &amp; eduxit illum a
+                <lb ed="#D" n="73"/>dilecto suo.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e877">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium dupliciter potest responderi
+                secun<lb ed="#D" n="75" break="no"/>dum duas opiniones discipulorum D. Tho. Prima
+                <lb ed="#D" n="76"/>est, quam sequitur Soto lib. 1. de natura &amp; gratiae.
+                <lb ed="#D" n="77"/>5. circa finem, quod Deus primo homini contulit
+                <lb ed="#D" n="78"/>gratiam per modum naturae, &amp; nulla praerequisita
+                <lb ed="#D" n="79"/>dispositione liberi arbitrij. Quae sententia potest
+                <lb ed="#D" n="80"/>probari ex D Tho. in u1. 2. quaest. 5. artic. 2. ad
+                se<lb ed="#D" n="81" break="no"/>cundum vbi dicit, quod Deus primas creaturas
+                fe<lb ed="#D" n="82" break="no"/>cit perfectas absque aliqua dispositione vel
+                praepa<lb ed="#D" n="83" break="no"/>ratione ipsius creaturae praecedente. Item ratione.
+                <lb ed="#D" n="84"/>Iustitia originalis &amp; scientia. &amp; alia dona gratuita
+                <lb ed="#D" n="85"/>data sunt primo homini absque vlla dispositione,
+                <lb ed="#D" n="86"/>ergo etiam gratia. Consequentia patet ex paritate
+                <lb ed="#D" n="87"/>rationis. Et secundum hanc opinionem
+                responde<lb ed="#D" n="88" break="no"/>tur ad argumentum negando maiorem
+                Quando<lb ed="#D" n="89" break="no"/>cunque enim datur gratia per modum naturae, &amp;
+                <lb ed="#D" n="90"/>in ipsa creatione, non habet verum, quod sit
+                neces<lb ed="#D" n="91" break="no"/>saria dispositio ex parte liberi arbitrii.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e920">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Secunda sententia est, quod angelo &amp; homini
+                <lb ed="#D" n="93"/>data est gratia in ipsa creatione; mediante tamen
+                <lb ed="#D" n="94"/>dispositione liberi arbitrij, quam docet Caietanus in
+                <lb ed="#D" n="95"/>2. 2. quaest. 24. art. 3 ad tertium, &amp; plurimi alij
+                dis<lb ed="#D" n="96" break="no"/>cipulorum D. Tho imo vero videtur expressa
+                sen<lb ed="#D" n="97" break="no"/>tentia ipsius D. Thom. 3 par. quaest 34. art. 3. vbi
+                <lb ed="#D" n="98"/>dicit, quod Christo in primo instanti data est gratia
+                <lb ed="#D" n="99"/>ad modum adultorum mediante dispositione
+                libe<lb ed="#D" n="100" break="no"/>ri arbitrij, &amp; in 2. dist. 29. quaestione vnica artic. 2.
+                <lb ed="#D" n="101"/>dicit, quod homo in primo instanti suae creationis
+                <lb ed="#D" n="102"/>ad Deum conuersus, gratiam consequutus est. Et
+                <lb ed="#D" n="103"/>probatur ratione. Primus homo creatus est a Deo
+                <lb ed="#D" n="104"/>cum libero vsu rationis, ergo iustificatus est per
+                <lb ed="#D" n="105"/>propriam dispositionem Probatur consequentia.
+                <lb ed="#D" n="106"/>Quoniam iste est modus proprius, quo iustificantur
+                <lb ed="#D" n="107"/>adulti habentes vsum rationis. Haec sententia
+                (si<lb ed="#D" n="108" break="no"/>cut etiam de angelorum gratia diximus) nobis
+                vi<lb ed="#D" n="109" break="no"/>detur probabilior, &amp; magis ad mentem D. Thom.
+                <lb ed="#D" n="110"/>&amp; ita iuxta eam respondetur cum ipso D. Tho. in
+                <lb ed="#D" n="111"/>hoc articulo ad quintum, quod cum illa iustificatio
+                <lb ed="#D" n="112"/>Adae facta fuerit in instanti, dispositio liberi
+                arbi<lb ed="#D" n="113" break="no"/>trij potuit simul esse cum ipsa gratia, quamuis
+                prae<lb ed="#D" n="114" break="no"/>cedat illam prioritate naturae in genere causae
+                ma<lb ed="#D" n="115" break="no"/>terialis &amp; dispositiuae. Sicut quandocunque
+                iusti<lb ed="#D" n="116" break="no"/>ficatur adultus, illa iustificatio fit in instanti, &amp;
+                pro<lb ed="#D" n="117" break="no"/>pterea simul sunt dispositio liberi arbitrij, &amp;
+                infu<lb ed="#D" n="118" break="no"/>sio gratiae, quamuis prioritate naturae in genere
+                cau<lb ed="#D" n="119" break="no"/>sae dispositiuae praecedat dispositio, sicut D. Thor
+                <lb ed="#D" n="120"/>docet in quaest. 28. de veritate art. 8. &amp; in 1. 2. qu
+                <lb ed="#D" n="121"/>13. art 8.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e989">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod petit
+                difficulta<lb ed="#D" n="123" break="no"/>tem grauem de distinctione inter iustitiam
+                origina<lb ed="#D" n="124" break="no"/>lem, &amp; gratiam gratum facientem.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b2l9oi-Dd1e1000">
+              <head xml:id="dbzsth-b2l9oi-Hd1e1002">Dubium 2</head>
+              <head xml:id="dbzsth-b2l9oi-Hd1e1004" type="question-title">Utrum iustitia originalis et gratia gratum faciens sint habitus realiter distincti</head>
+              <p xml:id="dbzsth-b2l9oi-d1e1007">
+                <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="initial"/> Qvare dubitatur secundo. Vtrum iustitia
+                ori<lb ed="#D" n="126" break="no"/>ginalis, &amp; gratia gratum faciens, sint habitus
+                <lb ed="#D" n="127"/>realiter distincti? an vero sint idem habitus
+                secun<lb ed="#D" n="128" break="no"/>dum rem, distincti vero secundum ratiohem per
+                <lb ed="#D" n="129"/>ordinem ad diuersos effectus?
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1021">
+                <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> Et videtur, quod sint idem habitus. Primo ex
+                <lb ed="#D" n="131"/>D. Thom. hic dicente. Ex quo datur intelligi, quod
+                <lb ed="#D" n="132"/>si deserente diuina gratia, soluta est obedientia
+                car<lb ed="#D" n="133" break="no"/>nis ad animam, quod per gratiam in anima
+                exi<lb ed="#D" n="134" break="no"/>stentem inferiora illi subdebantur: sed subiectio
+                <lb ed="#D" n="135"/>animae ad Deum fiebat per iustitiam originalem,
+                <lb ed="#D" n="136"/>ergo erat idem habitus. Confirmatur primo: Diu.
+                <lb ed="#D" n="137"/>Thom. in 1. 2. quaestio. 83, art. 2. ad secundum
+                do<lb ed="#D" n="138" break="no"/>cet, quod iustitia originalis est habitus inhaerens
+                <lb ed="#D" n="139"/>ipsi essentiae animae: sed hoc ipsum dicit postea de
+                <lb ed="#D" n="140"/>gratia gratum faciente in eadem 1. 2. quaestio. 119.
+                <pb ed="#D" n="474"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>artic. 4. Confirmatur secundo D. Tho. docet in 2.
+                <lb ed="#D" n="2"/>dist. 32. quaest. 1. art. 1. ad primum &amp; secundum, &amp;
+                <lb ed="#D" n="3"/>in quaest. 4. de malo artic. 6. ad quartum, quod
+                iu<lb ed="#D" n="4" break="no"/>stitia originalis restituitur nobis per baptismum,
+                <lb ed="#D" n="5"/>quantum ad suum formale, quod est subiectio
+                ani<lb ed="#D" n="6" break="no"/>mae ad Deum, ergo idem est effectus formalis
+                iusti<lb ed="#D" n="7" break="no"/>tiae originalis, &amp; consequenter est idem habitus.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1068">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. In Concilio Tridentino Sef. 5.
+                Cano<lb ed="#D" n="9" break="no"/>ne1. &amp; 2. dicitur, quod Adam per peccatum amisit
+                <lb ed="#D" n="10"/>iustitiam &amp; sanctitatem, sed sola gratia gratum
+                fa<lb ed="#D" n="11" break="no"/>ciens est, quae efficit homines iustos &amp; sanctos,
+                er<lb ed="#D" n="12" break="no"/>go idem est habitus. Probatur consequentia.
+                Quo<lb ed="#D" n="13" break="no"/>niam non oportet habitus multiplicare realiter,
+                <lb ed="#D" n="14"/>quando sufficit distinctio secundum rationem.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1088">
+                <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Idem effectus formalis non potest esse
+                <lb ed="#D" n="16"/>a diuersis habitibus, sed illam subiectionem animae
+                <lb ed="#D" n="17"/>ad Deum, quam a principio efficiebat iustitia
+                ori<lb ed="#D" n="18" break="no"/>ginalis, efficit modo gratia gratum faciens, ergo
+                <lb ed="#D" n="19"/>tunc etiam efficiebat eam subiectionem ipsa
+                gra<lb ed="#D" n="20" break="no"/>tia, &amp; ex consequenti ex ea parte erat idem habitus.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1105">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio Magister Sotoi. de natura &amp;
+                gra<lb ed="#D" n="22" break="no"/>tia cap. 5. opinatur esse eundem habitum, &amp;
+                diffe<lb ed="#D" n="23" break="no"/>rentiam esse secundum rationem: propterea quod
+                <lb ed="#D" n="24"/>inquantum iustitia originalis habuit aliquos
+                effe<lb ed="#D" n="25" break="no"/>ctus, quos non habet inquantum gratia gratum
+                fa<lb ed="#D" n="26" break="no"/>ciens. Hanc eandem sententiam videtur supponere
+                <lb ed="#D" n="27"/>tanquam certam Magister Medina in 1. 2. q. 83. art.
+                <lb ed="#D" n="28"/>2. &amp; pro ea adducit D. Tho. licet non dicat locum,
+                <lb ed="#D" n="29"/>in quo id asserat. Haec sententia potest explicari
+                ali<lb ed="#D" n="30" break="no"/>quibus exemplis ex Theologia. Primo ex D. Tho.
+                <lb ed="#D" n="31"/>5. par. q. 8. art. 5. qui ait, quod in Christo, gratia
+                <lb ed="#D" n="32"/>capitis &amp; habitualis, est idem habitus, &amp;
+                differen<lb ed="#D" n="33" break="no"/>tia est secundum rationem per ordinem ad diuersos
+                <lb ed="#D" n="34"/>effectus. Secundo. In ead. 3. par. q. 62. artic. 2.
+                do<lb ed="#D" n="35" break="no"/>cet, quod gratia sacramentalis &amp; habitualis idem
+                <lb ed="#D" n="36"/>habitus est, sed differunt secundum rationem in
+                or<lb ed="#D" n="37" break="no"/>dine ad diuersos effectus. Aliqui etiam ex
+                Doctori<lb ed="#D" n="38" break="no"/>bus Theologis antiquioribus, sicut refert
+                Richar<lb ed="#D" n="39" break="no"/>dus 2. dist. 30. artic. 3. q. 2. affirmant propter
+                ter<lb ed="#D" n="40" break="no"/>tium argumentum, quod quantum ad effectum
+                su<lb ed="#D" n="41" break="no"/>periorem, scilicet, subiectionem animae ad Deum,
+                <lb ed="#D" n="42"/>iustitia originalis erat ipsa gratia gratum faciens.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1156">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Oppositam sententiam, quod iustitia
+                origina<lb ed="#D" n="44" break="no"/>lis sit habitus realiter distinctus a gratia gratum
+                fa<lb ed="#D" n="45" break="no"/>ciente, docent vniuersi Doctores Scholastici tam ex
+                <lb ed="#D" n="46"/>antiquis quam ex recentioribus. Ita docet
+                Henri<lb ed="#D" n="47" break="no"/>cus quodli. 6. q. 11. &amp; Durandus in 2. dist. 20. q. r.
+                <lb ed="#D" n="48"/>art. 1, &amp; AEgidius distinct. 29. par. 1. quaestione 2. &amp;
+                <lb ed="#D" n="49"/>Scotus eadem distinct, quaestione vnica, ad
+                quar<lb ed="#D" n="50" break="no"/>tum, &amp; Gabr. distinct. 30. quaest. 2. articu. 5. dub. 2.
+                <lb ed="#D" n="51"/>Caietanus in hoc articulo, &amp; Ferra. 4. cont. gent.
+                <lb ed="#D" n="52"/>cap. 52. &amp; caeteri discipuli D. Thom. Sit
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1181">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1187">
+                <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Sententia est D. Thom. manifesta, quod
+                iusti<lb ed="#D" n="55" break="no"/>tia originalis est habitus realiter distinctus a gratia
+                <lb ed="#D" n="56"/>gratum faciente. Probatur ex D. Tho. infra quaest.
+                <lb ed="#D" n="57"/>100. ar. 1. ad secundum, vbi reijcit opinionem
+                illo<lb ed="#D" n="58" break="no"/>rum, qui asserebant, quod filij Adam, si
+                permansis<lb ed="#D" n="59" break="no"/>set status innocentiae, nascerentur cum iustitia
+                ori<lb ed="#D" n="60" break="no"/>ginali, non autem cum gratia gratum faciente, &amp;
+                <lb ed="#D" n="61"/>subdit, quod si pueri nati fuissent cum iustitia
+                ori<lb ed="#D" n="62" break="no"/>ginali, similiter etiam nati fuissent eum gratia
+                gra<lb ed="#D" n="63" break="no"/>tum faciente, quoniam gratia gratum faciens, est
+                <lb ed="#D" n="64"/>radix iustitiae originalis, ergo intelligit esse
+                distin<lb ed="#D" n="65" break="no"/>ctos habitus. Secundo. D. Thom. docet in 1. 2. q
+                <lb ed="#D" n="66"/>109. art. 3. &amp; 4. quod homo in statu naturae integrae
+                <lb ed="#D" n="67"/>non indigebat dono gratiae superadditae bonis
+                na<lb ed="#D" n="68" break="no"/>tu talibus ad diligendum Deum super omnia
+                dile<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>ctione naturali, &amp; ad implenda mandata legis
+                quan<lb ed="#D" n="70" break="no"/>tum ad substantiam, bene tamen indigebat dono
+                <lb ed="#D" n="71"/>gratiae superadditae ad diligendum Deum, &amp;
+                im<lb ed="#D" n="72" break="no"/>plendum diuina mandata ex charitate, ergo
+                intel<lb ed="#D" n="73" break="no"/>ligit habitum gratiae esse superadditum integritati
+                <lb ed="#D" n="74"/>iustitiae originalis.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1237">
+                Tertio probatur ex quaest. 4. de
+                <lb ed="#D" n="75"/>malo art. 2. ad 17. vbi dicit, quod iustitia originalis
+                <lb ed="#D" n="76"/>includit gratiam gratum facientem, si tamen non
+                <lb ed="#D" n="77"/>includit eam, non propter hoc excluditur, quin
+                ca<lb ed="#D" n="78" break="no"/>rentia iustitiae originalis habeat rationem culpae,
+                <lb ed="#D" n="79"/>&amp;c. deinde q. 5. art. 1. ad 13. dicit: Ratio illa
+                proce<lb ed="#D" n="80" break="no"/>dit secundum opinionem ponentium, quod iustitia
+                <lb ed="#D" n="81"/>originalis non includit gratiam gratum facientem,
+                <lb ed="#D" n="82"/>quod tamen credo falsum &amp; infra subdit, quod
+                li<lb ed="#D" n="83" break="no"/>cet non includeret gratiam, erat tamen quaedam
+                <lb ed="#D" n="84"/>dispositio, quae praeexigebatur ad gratiam gratum
+                <lb ed="#D" n="85"/>facientem.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1264">
+                <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="87"/>Absolute &amp; simpliciter loquendo multo
+                ve<lb ed="#D" n="88" break="no"/>rior &amp; probabilior sententia est, quod iustitia
+                ori<lb ed="#D" n="89" break="no"/>ginalis distinguitur realiter a gratia gratum
+                fa<lb ed="#D" n="90" break="no"/>ciente.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1278">
+                Probatur primo: Sicut D. Tho. docet infra
+                <lb ed="#D" n="91"/>quaest. 100. art. 1. iustitia originalis est habitus, qui
+                <lb ed="#D" n="92"/>ex sua ratione erat dispositio naturae humanae, non
+                <lb ed="#D" n="93"/>autem personae, sed gratia gratum faciens respicit
+                <lb ed="#D" n="94"/>personam primo &amp; per se, ergo. Probatur
+                conse<lb ed="#D" n="95" break="no"/>quentia. Quia non potest esse idem habitus, qui
+                <lb ed="#D" n="96"/>respicit naturam primo, &amp; per se, &amp; personam
+                pri<lb ed="#D" n="97" break="no"/>mo &amp; per se.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1296">
+                Confirmatur primo. Peccatum
+                ori<lb ed="#D" n="98" break="no"/>ginale propterea distinguitur secundum rem a
+                pec<lb ed="#D" n="99" break="no"/>cato actuali, quoniam originale est peccatum
+                na<lb ed="#D" n="100" break="no"/>turae primo &amp; per se, actuale vero est peccatum
+                <lb ed="#D" n="101"/>personae primo &amp; per se, ergo.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1307">
+                Confirmatur
+                secun<lb ed="#D" n="102" break="no"/>do. Quoniam, vt docet D. Thom. 3. par. quaest. 8.
+                <lb ed="#D" n="103"/>arti. 5. propterea in Christo gratia capitis non
+                di<lb ed="#D" n="104" break="no"/>stinguitur realiter a gratia habituali gratum
+                facien<lb ed="#D" n="105" break="no"/>te, quoniam in illo gratia respicit immediate
+                per<lb ed="#D" n="106" break="no"/>sonam &amp; non naturam, sed iustitia originalis
+                res<lb ed="#D" n="107" break="no"/>picit immediate naturam, &amp; non personam, ergo.
+                <lb ed="#D" n="108"/>Secundo: Iustitia originalis ex sua ratione habet
+                <lb ed="#D" n="109"/>rectifieare hominem in ordine ad finem
+                natura<lb ed="#D" n="110" break="no"/>fem, sicut aperte colligitur ex testimonio D. Tho.
+                <lb ed="#D" n="111"/>citato 1. 2. quaestione 109. arti. 3. &amp; 4. &amp; ita docent
+                <lb ed="#D" n="112"/>omnes authores supra citati, quamuis ipsa iustitia
+                <lb ed="#D" n="113"/>sit donum Dei gratuitum, &amp; gratia gratis data: sed
+                <lb ed="#D" n="114"/>gratia gratum faciens ex sua ratione habet
+                rectifi<lb ed="#D" n="115" break="no"/>care hominem in ordine ad Deum finem
+                superna<lb ed="#D" n="116" break="no"/>turalem, &amp; esse principium merendi &amp; operandi
+                <lb ed="#D" n="117"/>ex charitate, ergo impossibile est, quod sint idem
+                <lb ed="#D" n="118"/>habitus. Probatur consequentia. Quoniam
+                habi<lb ed="#D" n="119" break="no"/>tus, qui respicit finem naturalem, &amp; qui respicit
+                <lb ed="#D" n="120"/>supernaturalem, non possunt identificari. Tertio.
+                <lb ed="#D" n="121"/>Adam per poenitentiam nunquam recuperauit
+                ha<lb ed="#D" n="122" break="no"/>bitum iustitiae originalis, vt notissimum est, constat
+                <lb ed="#D" n="123"/>autem, vt diximus dubio praecedenti ad secundum,
+                <lb ed="#D" n="124"/>quod recuperauit gratiam gratum facientem, ergo
+                <lb ed="#D" n="125"/>erant habitus distincti, quoniam ad hoc non potest
+                <lb ed="#D" n="126"/>sufficere distinctio rationis.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1364">
+                <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="128"/>per gratiam gratum facientem, quae erat
+                ra<lb ed="#D" n="129" break="no"/>dix iustitiae originalis, subdebantur Deo superiora
+                <lb ed="#D" n="130"/>tanquam authori &amp; fini supernaturali; per iustitiam
+                <lb ed="#D" n="131"/>autem originalem subdebantur superiora Deo
+                tan<lb ed="#D" n="132" break="no"/>quam fini naturali. Vnde non sequitur, quod
+                gra<lb ed="#D" n="133" break="no"/>tia &amp; iustitia essent idem habitus, sed quod iustitia
+                <lb ed="#D" n="134"/>includeret gratiam, &amp; hoc intendebat D. Thom. in
+                <lb ed="#D" n="135"/>hoc articulo. Ad primam confirmationem
+                respon<lb ed="#D" n="136" break="no"/>detur, quod quamuis iustitia originalis &amp; gratia
+                <pb ed="#D" n="475"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>gratum faciens fubiectentur immediate in anima,
+                <lb ed="#D" n="2"/>sunt tamen distincti habitus, &amp; habent distinctos
+                <lb ed="#D" n="3"/>effectus formales, &amp; diuersas rectificationes. Nam
+                <lb ed="#D" n="4"/>iustitia originalis rectificat primo &amp; per se naturam
+                <lb ed="#D" n="5"/>in ordine ad Deum finem naturalem; gratia vero
+                <lb ed="#D" n="6"/>rectificat primo, &amp; per se non naturam sed
+                perso<lb ed="#D" n="7" break="no"/>nam, &amp; hoc in ordine ad Deum finem
+                supernatu<lb ed="#D" n="8" break="no"/>ralem. Quapropter nullo pacto dicendum est, quod
+                <lb ed="#D" n="9"/>sit idem effectus formalis vtriusque actus. Ad
+                se<lb ed="#D" n="10" break="no"/>cundam confirmationem respondetur, quod solum
+                <lb ed="#D" n="11"/>probat illam rectitudinem animae ad Deum finem
+                <lb ed="#D" n="12"/>naturalem, quam efficiebat in illo statu iustitia
+                ori<lb ed="#D" n="13" break="no"/>ginalis, efficere modo gratiam, ad quam pertinet
+                <lb ed="#D" n="14"/>rectificare animam non solum in ordine ad finem
+                <lb ed="#D" n="15"/>supernaturalem, sed etiam in ordine ad finem
+                na<lb ed="#D" n="16" break="no"/>turalem.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1428">
+                <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod ad explicanda
+                <lb ed="#D" n="18"/>illa verba Concilij Tridentini quantum attinet ad
+                <lb ed="#D" n="19"/>praesentem difficultatem; satis est dicere, quod
+                iu<lb ed="#D" n="20" break="no"/>stitia originalis &amp; gratia erant habitus
+                inseparabi<lb ed="#D" n="21" break="no"/>les in Adam, quamuis inter se distinguerentur
+                rea<lb ed="#D" n="22" break="no"/>liter.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1446">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium patet ex solutione ad primam
+                con<lb ed="#D" n="24" break="no"/>firmationem argumenti primi.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1454">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> His positis respondetur ad quartum principale
+                <lb ed="#D" n="26"/>in primo dubio, occasione cuius hoc dubium
+                se<lb ed="#D" n="27" break="no"/>cundum disputauimus, quod quamuis ita sit, quod
+                <lb ed="#D" n="28"/>iustitia originalis, &amp; gratia non sint idem habitus
+                <lb ed="#D" n="29"/>realiter, tamen quia ipsa iustitia dependebat a
+                gra<lb ed="#D" n="30" break="no"/>tia gratum faciente, amissa gratia per peccatum,
+                si<lb ed="#D" n="31" break="no"/>mul etiam est amissa iustitia originalis in muliere,
+                <lb ed="#D" n="32"/>non quidem totaliter, vt bene dicit Caietanus, sed
+                <lb ed="#D" n="33"/>quantum ad effectus superiores: quantum vero ad
+                <lb ed="#D" n="34"/>effectus inferiores mansit in muliere ex diuina
+                pro<lb ed="#D" n="35" break="no"/>uidentia vsque ad primum peccatum viri, vt
+                do<lb ed="#D" n="36" break="no"/>num quod collatum erat toti naturae, amitteretur
+                <lb ed="#D" n="37"/>totaliter per peccatum viri, qui erat parens totius
+                <lb ed="#D" n="38"/>naturae. Vel sicut docet Abulens. Gen. 3. Id factum
+                <lb ed="#D" n="39"/>est ex diuina permissione, vt haberet mulier locum
+                <lb ed="#D" n="40"/>tentandi virum; quod tamen non fecisset, si statim
+                <lb ed="#D" n="41"/>vt peccauit experiretur motus inordmatos &amp;
+                eru<lb ed="#D" n="42" break="no"/>besceret.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2l9oi-Dd1e1501">
+          <head xml:id="dbzsth-b2l9oi-Hd1e1503">Articulus 2</head>
+          <head xml:id="dbzsth-b2l9oi-Hd1e1505" type="question-title">Utrum in primo homine fuerint animae passiones</head>
+          <p xml:id="dbzsth-b2l9oi-d1e1508">
+            <lb ed="#D" n="43"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="44"/>Vtrum in primo homine fuerint animae passiones?
+          </p>
+          <div xml:id="dbzsth-b2l9oi-Dd1e1515">
+            <head xml:id="dbzsth-b2l9oi-Hd1e1517">Summa textus</head>
+            <p xml:id="dbzsth-b2l9oi-d1e1519">
+              <lb ed="#D" n="45"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e1524">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Illae passiones, quae respiciunt malum,
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e1530">
+              <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="centred"/> Nt timor &amp;xc, non fueruntin Adam.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e1536">
+              <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Illae passiones, quae respiciunt
+              <lb ed="#D" n="49"/>bonum non habitum, &amp; statim habendum, vt
+              tupiduas<lb ed="#D" n="50" break="no"/>aestuans, non erant in Adam.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e1547">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Illae passiones, quae respiciunt bonum
+              <lb ed="#D" n="52"/>futurum habendum suo tempore, vt desiderium &amp; spes non
+              <lb ed="#D" n="53"/>affligens, erant in Adam.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e1557">
+              <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio. In illo statu non erant passiones
+              <lb ed="#D" n="55"/>praeuententes vsum rationis, sed omnes erant consequentes
+              <lb ed="#D" n="56"/>iudicium rationis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2l9oi-Dd1e1568">
+            <head xml:id="dbzsth-b2l9oi-Hd1e1570">Commentarium</head>
+            <p xml:id="dbzsth-b2l9oi-d1e1572">
+              <lb ed="#D" n="57"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2l9oi-Dd1e1577">
+              <head xml:id="dbzsth-b2l9oi-Hd1e1579">Dubium 1</head>
+              <head xml:id="dbzsth-b2l9oi-Hd1e1581" type="question-title">Utrum in Adam fuerint passiones animae</head>
+              <p xml:id="dbzsth-b2l9oi-d1e1584">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="initial"/> In primis hoc articulo videtur, quod in Adam
+                <lb ed="#D" n="59"/>nullae fuerint passiones animae? Primo. Nam vt
+                <lb ed="#D" n="60"/>dicit Cicero lib. de Tuscul. quaestionibus q. 4
+                cir<lb ed="#D" n="61" break="no"/>ca principium, passiones animae sunt quaedam
+                ae<lb ed="#D" n="62" break="no"/>gritudines, sed in Adam ante peccatum nulla fuit
+                <lb ed="#D" n="63"/>aegritudo: nam aegritudo animae sequitur
+                pecca<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>tum, iuxta illud Psal. 40. Sana animam meam quia
+                <lb ed="#D" n="65"/>peccaui tibi, ergo in Adam non fuerunt passiones.
+                <lb ed="#D" n="66"/>Confirmatur. Nam D. August. 6. de ciuitate Dei
+                <lb ed="#D" n="67"/>cap. 4. in principio, &amp; lib. 14. cap. o. dicit, quod
+                <lb ed="#D" n="68"/>passiones animae quidam vocant morbos, vel
+                per<lb ed="#D" n="69" break="no"/>turbationes animae, sed nullus morbus, aut
+                pertur<lb ed="#D" n="70" break="no"/>batio animae poterat esse in illo statu, ergo.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1617">
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Nam sicut D. Damasc. dicit li. 2.
+                Or<lb ed="#D" n="72" break="no"/>thod. fidei cap. 22. operatio est, quae secandum
+                na<lb ed="#D" n="73" break="no"/>turam motus est, passio vero quae praeter naturam;
+                <lb ed="#D" n="74"/>sed nihil, quod sit praeter naturam, poterat esse in
+                <lb ed="#D" n="75"/>illo statu in motibus animae, ergo. Confirmatur.
+                <lb ed="#D" n="76"/>Nam huiusmodi passiones inducunt maxime
+                homi<lb ed="#D" n="77" break="no"/>nemad peccatum, vnde ad Roma. 7. dicuntur
+                pas<lb ed="#D" n="78" break="no"/>siones peccatorum, ergo
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1638">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Id, quod perturbat rationis iudicium,
+                nul<lb ed="#D" n="80" break="no"/>lo modo potuit esse in illo statu, sed omnes mnimi
+                <lb ed="#D" n="81"/>passiones perturbant rationis iudicium, vt
+                commu<lb ed="#D" n="82" break="no"/>niter solet dici &amp; D. Hieronymus videtur
+                appro<lb ed="#D" n="83" break="no"/>bare in illud Matth. Qui viderit mulierem, &amp;c.
+                <lb ed="#D" n="84"/>&amp; Sallustius etiam ait: omnes, qui de rebus dubijs
+                <lb ed="#D" n="85"/>consultant, ab ira, odio, &amp;c. vacuos esse debere,
+                er<lb ed="#D" n="86" break="no"/>go Confirmatur. Passio enim est quaedam animae
+                <lb ed="#D" n="87"/>perturbatio a recta ratione auersa, id namque
+                si<lb ed="#D" n="88" break="no"/>gnificat hoc nomen passio, sed in illo statu non
+                <lb ed="#D" n="89"/>poterat esse huiusmodi animae perturbatio, ergo.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1666">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Corpus hominis in illo statu si
+                perseue<lb ed="#D" n="91" break="no"/>rasset fuisset impassibile, ergo, &amp; multo magis anima
+                <lb ed="#D" n="92"/>fuisset impassibilis, ac per consequens in ea non
+                <lb ed="#D" n="93"/>fuissent passiones, cum de earum ratione sit suscipi
+                <lb ed="#D" n="94"/>in subiecto passibili Confirmatur. Nam in omni
+                <lb ed="#D" n="95"/>passione additur aliquid vel minuitur a motu
+                na<lb ed="#D" n="96" break="no"/>turali cordis, mouetur enim cor vel vehementius,
+                <lb ed="#D" n="97"/>vel remissius dilatione vel constrictione, &amp; oportet
+                <lb ed="#D" n="98"/>etiam quod omnis passio sit cum transmutatione
+                <lb ed="#D" n="99"/>corporali, &amp; si talis transmutatio fuerit nociua,
+                ha<lb ed="#D" n="100" break="no"/>bebit magis de ratione passionis, vt saepe ait D. Tho.
+                <lb ed="#D" n="101"/>in 1. 2. in materia de passionibus; haec autem omnia
+                <lb ed="#D" n="102"/>repugnant statui innocentiae, ergo.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1698">
+                <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Aduertendum est primo, quod passiones sunt
+                <lb ed="#D" n="104"/>in duplici differentia. Aliae quidem sunt rationales
+                <lb ed="#D" n="105"/>existentes in voluntate, vt gaudium &amp; delectatio
+                <lb ed="#D" n="106"/>secundum quod sequuntur cognitionem
+                intelle<lb ed="#D" n="107" break="no"/>ctus: aliae vero sunt animales. Primae quidem non
+                <lb ed="#D" n="108"/>sunt ita proprie passiones sicuti secundae, quae
+                qui<lb ed="#D" n="109" break="no"/>dem sic diffiniri solent. Passio animalis est motus
+                <lb ed="#D" n="110"/>siue transmutatio corporis ex cognitione
+                conue<lb ed="#D" n="111" break="no"/>nientis proueniens, existens in parte sensitiua. In
+                <lb ed="#D" n="112"/>praesenti articulo D. Tho. praecipue loquitur de
+                <lb ed="#D" n="113"/>de passionibus secundi generis, licet etiam possit
+                <lb ed="#D" n="114"/>intelligi de primis.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1728">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> e duertendum est secundo, quod licet D.
+                Hie<lb ed="#D" n="116" break="no"/>ronymus in loco citato in argumento tertio
+                distin<lb ed="#D" n="117" break="no"/>guat de passione, quod passio est, quae dominatur
+                <lb ed="#D" n="118"/>in animo, vt aliquid faciat contra rationem,
+                pro<lb ed="#D" n="119" break="no"/>passio vero est motus appetitus sensitiui, non vt est
+                <lb ed="#D" n="120"/>contra rationem, sed simplex motus ipsius, quam
+                <lb ed="#D" n="121"/>etiam distinctionem approbat D. Thom. 3. parte
+                <lb ed="#D" n="122"/>quaest. 15. art. 4. nihilominus tamen in communi
+                <lb ed="#D" n="123"/>modo loquendi hoc nomen passio non semper
+                si<lb ed="#D" n="124" break="no"/>gnificat motum prauum &amp; inordinatum, sed
+                signi<lb ed="#D" n="125" break="no"/>ficat etiam motum simplicem passionis sine aliquo
+                <lb ed="#D" n="126"/>vitio, quod pater quia sancti vt Damascenus lib. 3.
+                <lb ed="#D" n="127"/>de fide orthod. cap. 20. &amp; alij sancti concedunt
+                ab<lb ed="#D" n="128" break="no"/>solute passiones in Christo, quas tamen absolute
+                <lb ed="#D" n="129"/>&amp; sine distinctione non concessissent, si passio
+                il<lb ed="#D" n="130" break="no"/>lam animi perturbationem ex sua ratione
+                impor<lb ed="#D" n="131" break="no"/>taret.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1768">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> Tertio est aduertendum ex D. Thom. 3. par.
+                <lb ed="#D" n="133"/>quaest. 15. art. 4. quod animam in corpore
+                consti<pb ed="#D" n="476"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>tutam dupliciter contingit potest. Vno modo
+                passio<lb ed="#D" n="2" break="no"/>ne corporali, alio modo passione animali. Passione
+                <lb ed="#D" n="3"/>quidem corporali patitur per corporis laesionem.
+                <lb ed="#D" n="4"/>Cum enim anima sit forma corporis, consequens
+                <lb ed="#D" n="5"/>est, quod vnum sit esse animae &amp; corporis, &amp; ideo
+                <lb ed="#D" n="6"/>corpore perturbato per aliquam corpoream
+                passio<lb ed="#D" n="7" break="no"/>nem, necesse est quod anima per accidens
+                pertur<lb ed="#D" n="8" break="no"/>betur, scilicet, quantum ad esse quod habet in
+                cor<lb ed="#D" n="9" break="no"/>pore. Passione animali pati dicitur anima
+                secun<lb ed="#D" n="10" break="no"/>dum operationem, quae vel est propria animae, vel
+                <lb ed="#D" n="11"/>principalius est animae quam corporis. Et quamuis
+                <lb ed="#D" n="12"/>secundum intelligere &amp; sentire, dicatur hoc modo
+                <lb ed="#D" n="13"/>anima aliquid pati, tamen proprijssime dicuntur
+                <lb ed="#D" n="14"/>passiones animae, affectiones appetitus sensitiui.
+                <lb ed="#D" n="15"/>His positis est
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1811">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="17"/>Omnes illae passiones tam appetitus rationalis
+                <lb ed="#D" n="18"/>quam sensitiui, quae non repugnabant cum statu
+                in<lb ed="#D" n="19" break="no"/>nocentiae, erant in Adam, &amp; fuissent in eius filijs,
+                <lb ed="#D" n="20"/>si ille status perseuerasset. Haec conclusio est
+                com<lb ed="#D" n="21" break="no"/>munis omnibus Theologis in 2. dist. 29. &amp; 30. &amp;
+                <lb ed="#D" n="22"/>eam hic habet D. Thom. &amp; probatur. Nam
+                huius<lb ed="#D" n="23" break="no"/>modi passiones sunt a naturam, &amp; si sint secundum
+                <lb ed="#D" n="24"/>rationem, maxima laude dignae, ergo erant in illo
+                <lb ed="#D" n="25"/>statu. Quae autem sint illae passiones quae repugnant
+                <lb ed="#D" n="26"/>cum illo statu, quae vero non, optime explicauit
+                <lb ed="#D" n="27"/>D. Thom. in articulo, per quatuor conclusiones,
+                <lb ed="#D" n="28"/>&amp; de illis quae repugnant nos etiam dicemus dubio
+                <lb ed="#D" n="29"/>sequenti.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1845">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="31"/>Illae passiones, quae fuissent in illo statu, neque
+                <lb ed="#D" n="32"/>haberent corporalem passionem &amp; laesiuam, sed
+                <lb ed="#D" n="33"/>tantum animalem; neque essent cum aliqua
+                per<lb ed="#D" n="34" break="no"/>turbatione communi, sed cum maxima
+                rectitudi<lb ed="#D" n="35" break="no"/>ne. Probatur prima pars. Nam, vt videbimus qu.
+                <lb ed="#D" n="36"/>97. articulo 2. homo in illo statu non fuisset
+                passibi<lb ed="#D" n="37" break="no"/>lis aliqua passione laesiua, &amp; corruptiua, sed tantum
+                <lb ed="#D" n="38"/>perfectiua, ergo. Secunda vero pars est Thomae in
+                <lb ed="#D" n="39"/>articulo, quam etiam probat optima ratione.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1871">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum patet ex secunda
+                <lb ed="#D" n="41"/>parte praecedentis conclusionis, &amp; notabili
+                secun<lb ed="#D" n="42" break="no"/>do. Illae enim passiones existentes in Adam erant
+                <lb ed="#D" n="43"/>absque omni perturbatione rationis, aut animi
+                ae<lb ed="#D" n="44" break="no"/>gritudine, quam passio importat ex sua ratione.
+                <lb ed="#D" n="45"/>Tullius autem in loco citato loquitur secundum
+                <lb ed="#D" n="46"/>opinionem Stoicorum, qui non vocabant passiones
+                <lb ed="#D" n="47"/>quoscunque motus appetitus sensitiui, sed solum
+                <lb ed="#D" n="48"/>inordinatos, tales autem passiones iam diximus
+                <lb ed="#D" n="49"/>non fuisse in Adam. Ad Diuum Augustinum
+                res<lb ed="#D" n="50" break="no"/>pondetur, quod citat ibi philosophos Stoicos. De
+                <lb ed="#D" n="51"/>quo vide D. Tho. in 1. 2. q. 24. art. 2.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1901">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod in illo statu,
+                <lb ed="#D" n="53"/>vt diximus in eadem secunda conclusione, fuissent
+                <lb ed="#D" n="54"/>passiones sine aliqua transmutatione corporali
+                lae<lb ed="#D" n="55" break="no"/>siua.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1913">
+                Ad confirmationem vero dicitui, quod
+                pas<lb ed="#D" n="56" break="no"/>siones animae inquantum sunt praeter ordinem
+                ra<lb ed="#D" n="57" break="no"/>tionis, inclinant ad peccatum. Iam autem patet ex
+                <lb ed="#D" n="58"/>dictis, quod fuissent passiones tunc sine ista
+                deor<lb ed="#D" n="59" break="no"/>dinatione, sicuti etiam in Christo fuerunt
+                huiusmo<lb ed="#D" n="60" break="no"/>di fine tali deordinatione, vt dicit D. Thomas in3.
+                <lb ed="#D" n="61"/>parte vbi supra, ex quo etiam patet ad tertium, &amp;
+                <lb ed="#D" n="62"/>ad quartum.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b2l9oi-Dd1e1932">
+              <head xml:id="dbzsth-b2l9oi-Hd1e1934">Dubium 2</head>
+              <head xml:id="dbzsth-b2l9oi-Hd1e1936" type="question-title">Utrum in statu innocentiae fuissent aliquae passiones respicientes malum, ut dolor, timor etc.</head>
+              <p xml:id="dbzsth-b2l9oi-d1e1939">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo. Vtrum in illo statu fuissent
+                <lb ed="#D" n="64"/>aliquae passiones respicientes malum, vt
+                do<lb ed="#D" n="65" break="no"/>lor timor, &amp;c?
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1949">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Et videtur quod sic. Primo. Nam Adam in illo
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="67"/>statu poterat videre aliquod deforme, vel
+                gusta<lb ed="#D" n="68" break="no"/>re aliquid amarum: sed ex his proueniret illi aliqua
+                <lb ed="#D" n="69"/>tristitia, ergo.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1963">
+                <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Adam sciebat, quod quacunque dic
+                <lb ed="#D" n="71"/>peccaret, incurreret poenam mortis, Genes. 2. sed
+                <lb ed="#D" n="72"/>aliunde sciebat, quod poterat per peccatum
+                defice<lb ed="#D" n="73" break="no"/>re ab illo statu, ergo hac cogitatione poterat
+                time<lb ed="#D" n="74" break="no"/>re mortem, &amp; peccatum; sed timor poenam habet,
+                <lb ed="#D" n="75"/>vt dicitur 1. Ioan. a. ergo.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1981">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. In Christo Domino &amp; in beatis est
+                ti<lb ed="#D" n="77" break="no"/>mor, ergo &amp; in Adam. Probatur consequentia quia
+                <lb ed="#D" n="78"/>tantum repugnat, imo &amp; multo magis Christo &amp;
+                <lb ed="#D" n="79"/>beatis malum, quam Adam ergo.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e1993">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> In hac re Scotus in 2. distinctione 29. q. vnica,
+                <lb ed="#D" n="81"/>nullum reputat inconueniens, quod in illo statu
+                es<lb ed="#D" n="82" break="no"/>Tet aliquis dolor, vel tristitia in appetitu, qui tamen
+                <lb ed="#D" n="83"/>semper moderaretur per iudicium rationis; &amp;
+                con<lb ed="#D" n="84" break="no"/>sentit cum Scoto Gabr. dist. 30. q. 1. dub. 1.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2007">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Nihilominus tamen opposita sententia est. D.
+                <lb ed="#D" n="86"/>Thom. quae quidem est certa &amp; communis
+                Docto<lb ed="#D" n="87" break="no"/>ribus. Durando in 2. dist. 19 q. 2. &amp; Richard. dist.
+                <lb ed="#D" n="88"/>30. ar. 4. q. 1. Et probatur primo ex D. Aug. lib. 14.
+                <lb ed="#D" n="89"/>de ciuit. cap. 10. vbi docet optimis verbis, quod in
+                <lb ed="#D" n="90"/>illo foelicissimo statu homines nullo dolore vel
+                ti<lb ed="#D" n="91" break="no"/>more vel malo affici poterant, in quo erat
+                tranquil<lb ed="#D" n="92" break="no"/>la deuitatio peccati. Secundo probatur. Dolor &amp;
+                <lb ed="#D" n="93"/>tristitia sunt poenae, quae ortum habuerunt ex primo
+                <lb ed="#D" n="94"/>peccato Adae vt ostendit D. Tho. in 1. 2. q. 85. ar. 6. &amp;
+                <lb ed="#D" n="95"/>D. Chrys. homil. 5. ad populum, vbi docet, quod
+                si<lb ed="#D" n="96" break="no"/>cut ex ligno oritur vermis, qui ipsum corrodit, ita
+                <lb ed="#D" n="97"/>etiam ex peccato ortum habuit tristitia, quae ipsum
+                <lb ed="#D" n="98"/>consumit, ergo ybi nullum peccatum erat, nulla
+                <lb ed="#D" n="99"/>potuit esse tristitia.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2043">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="101"/>vt Caiet. dicit, quando primis parentibus aliquod
+                <lb ed="#D" n="102"/>obiectum disconueniens vel contristans occurreret
+                <lb ed="#D" n="103"/>nullo modo figerent sensum in illo, sed potius
+                auer<lb ed="#D" n="104" break="no"/>terent statim, ne inde sequeretur aliqua tristitia vel
+                <lb ed="#D" n="105"/>dolor, maxime vero quoniam ad Dei prouidentiam
+                <lb ed="#D" n="106"/>spectabat, praeseruare illos ab omni passione, quae
+                <lb ed="#D" n="107"/>repugnabat cum faelicitate illius status.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2064">
+                <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum negatur consequentia, quoniam
+                <lb ed="#D" n="109"/>timor non est de quocunque malo futuro, sed de
+                <lb ed="#D" n="110"/>malo imminenti &amp; arduo, sicut docet D. Thom. in
+                <lb ed="#D" n="111"/>1. 2. q. A1. arti. 2. &amp;. primis vero parentibus facile
+                <lb ed="#D" n="112"/>erat superare omnia occurrentia, quandiu
+                perseue<lb ed="#D" n="113" break="no"/>rasset integritas illius status. Quapropter sicut non
+                <lb ed="#D" n="114"/>poterat esse tristitia in illo statu, ita neque timor de
+                <lb ed="#D" n="115"/>malo futuro.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2085">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod in Christo
+                Do<lb ed="#D" n="117" break="no"/>mino &amp; fuit timor, qui est donum Spiritus sancti,
+                <lb ed="#D" n="118"/>Ide quoD. Tho. in 3. parte q. 7. artic. 6. &amp; fuit etiam
+                <lb ed="#D" n="119"/>timor, qui est passio, de quo in eadem scilicet parte q. 15.
+                <lb ed="#D" n="120"/>ar. 7. quia licet Christus esset beatus ab instanti suae
+                <lb ed="#D" n="121"/>conceptionis, nihilominus habebat corpus passibile
+                <lb ed="#D" n="122"/>etiam passione corporali &amp; laesiua. At vero in beatis
+                <lb ed="#D" n="123"/>quamuis sit timor, qui est donum Spiritus sancti;
+                <lb ed="#D" n="124"/>non tamen est timor, qui est passio, quia habent
+                cor<lb ed="#D" n="125" break="no"/>pora gloriosa &amp; impassibilia, &amp; nullum eis imminet
+                <lb ed="#D" n="126"/>malum. Similiter etiam dicimus de Adam; quod
+                ha<lb ed="#D" n="127" break="no"/>buit timorem, qui est donum Spiritus sancti hic
+                e<lb ed="#D" n="128" break="no"/>nim timor est virtus &amp; non passio: non autem
+                ha<lb ed="#D" n="129" break="no"/>buit timorem, qui est passio, quia nullum
+                immine<lb ed="#D" n="130" break="no"/>bat ei malum in illo statu, quod posset timere.
+                <lb ed="#D" n="131"/>Quem autem actum haberet timor, qui est virtus
+                <lb ed="#D" n="132"/>in Adam, patet ex his, quae solent dici in 3. parte
+                <lb ed="#D" n="133"/>locis citatis, &amp; in 2. 2. quaest. 19. art. 2. &amp; II. &amp;
+                pa<lb ed="#D" n="134" break="no"/>tebit etiam ex his, quae dicemus articulo sequenti
+                <lb ed="#D" n="135"/>de alijs virtutibus, quae versantur circa malum.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2l9oi-Dd1e2135">
+          <head xml:id="dbzsth-b2l9oi-Hd1e2137">Articulus 3</head>
+          <head xml:id="dbzsth-b2l9oi-Hd1e2139" type="question-title">Utrum Adam habuerit omnes virtutes</head>
+          <p xml:id="dbzsth-b2l9oi-d1e2142">
+            <pb ed="#D" n="477"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="2"/>Vtrum Adam habuerit omnes virtutes?
+          </p>
+          <div xml:id="dbzsth-b2l9oi-Dd1e2153">
+            <head xml:id="dbzsth-b2l9oi-Hd1e2155">Summa textus</head>
+            <p xml:id="dbzsth-b2l9oi-d1e2157">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e2162">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Adam in flatu innocentiae
+              aliquali<lb ed="#D" n="5" break="no"/>ter habuit omnes virtutes.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e2170">
+              <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Illae virtutes, quae nullam
+              <lb ed="#D" n="7"/>important imperfectionem, ut charitas, iustitia, &amp; c. erant
+              <lb ed="#D" n="8"/>in Adam secundum habitum &amp; actum.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e2180">
+              <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Illae virtutes, quae important alique uam
+              <lb ed="#D" n="10"/>imperfectionem, quae non repugnat cum statu innocentiae,
+              <lb ed="#D" n="11"/>erant in Adam secundum habitum &amp; actum, vt fide
+              <lb ed="#D" n="12"/>&amp; spes.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e2193">
+              <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio. Illa virtutes, qua important
+              ali<lb ed="#D" n="14" break="no"/>quam imperfectionem repugnantem perfectioni illius
+              sta<lb ed="#D" n="15" break="no"/>tus, erant in dam secundum habitum, non autem
+              se<lb ed="#D" n="16" break="no"/>cundum actum, vt trrus poenitentiae &amp; misericordiae.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e2205">
+              <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="indent"/> Quinta conclusio ad secundum. Virtutes morales quae
+              <lb ed="#D" n="18"/>versantur circa passiones vt temperantia &amp; fortitudo, erant
+              <lb ed="#D" n="19"/>in Adam secundum actum &amp; habitum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2l9oi-Dd1e2216">
+            <head xml:id="dbzsth-b2l9oi-Hd1e2218">Commentarium</head>
+            <p xml:id="dbzsth-b2l9oi-d1e2220">
+              <lb ed="#D" n="20"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2l9oi-Dd1e2225">
+              <head xml:id="dbzsth-b2l9oi-Hd1e2227">Dubium 1</head>
+              <head xml:id="dbzsth-b2l9oi-Hd1e2229" type="question-title">An quarta et quinta conclusio sint verae</head>
+              <p xml:id="dbzsth-b2l9oi-d1e2232">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="initial"/> Dubium potissimum in hoc articulo est circa
+                <lb ed="#D" n="22"/>quartam &amp; quintam conclusionem; An sint
+                <lb ed="#D" n="23"/>verae? Er videtur, quod non Primo. Virtutes
+                mo<lb ed="#D" n="24" break="no"/>rales ponuntur in appetitu sensitiuo ad
+                moderan<lb ed="#D" n="25" break="no"/>das passiones; sed in illo statu essent passiones
+                ad<lb ed="#D" n="26" break="no"/>modum moderatae per iustitiam originalem, &amp;
+                <lb ed="#D" n="27"/>essent cum maximo iudicio &amp; deliberatione
+                ratio<lb ed="#D" n="28" break="no"/>nis, vt patet ex articulo praecedenti, ergo.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2253">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Propterea in beatis non ponitur
+                vir<lb ed="#D" n="30" break="no"/>tus poenitentiae, quoniam actus illius non potest
+                <lb ed="#D" n="31"/>stare cum statu beatifico; sed similiter non poterat
+                <lb ed="#D" n="32"/>stare actus illius cum falicitate status innocentiae,
+                <lb ed="#D" n="33"/>vt ipse D. Tho. fatetur in articulo. Confirmatur.
+                <lb ed="#D" n="34"/>Nam habitus ordinantur ad actus tanquam ad
+                fi<lb ed="#D" n="35" break="no"/>nes, ergo vbi non possunt esse actus, non possunt
+                <lb ed="#D" n="36"/>esse habitus.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2274">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. In illo statu non erat neque poterat esse
+                <lb ed="#D" n="38"/>ratio formalis obiecti. v. g. misericordiae aut
+                paeni<lb ed="#D" n="39" break="no"/>tentiae, ergo neque habitus. Probatur
+                consequen<lb ed="#D" n="40" break="no"/>tia. Quia habitus specificatur a ratione sua formali.
+                <lb ed="#D" n="41"/>Antecedens autem probatur. Quia ratio formalis
+                <lb ed="#D" n="42"/>misericordiae est subleuatio alienae miseriae, ratio
+                <lb ed="#D" n="43"/>autem formalis poenitentiae est peccatum
+                detestan<lb ed="#D" n="44" break="no"/>dum, sed in illo statu non poterat esse aut miseria
+                <lb ed="#D" n="45"/>aut peccatum, ergo.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2298">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. In Adam esset superflua virtus
+                poeni<lb ed="#D" n="47" break="no"/>tentiae in illo statu, quoniam si Adam non
+                peccas<lb ed="#D" n="48" break="no"/>set, nunquam haberet actum poenitentiae, si vero
+                <lb ed="#D" n="49"/>peccasset, statim amisisset illam virtutem cum
+                ip<lb ed="#D" n="50" break="no"/>sa gratia, antequam exiret in actum, ergo.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2312">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Quinto. Nam vel istae conclusiones D. Tho.
+                <lb ed="#D" n="52"/>intelliguntur de solo Adam, vel etiam de eius filijs.
+                <lb ed="#D" n="53"/>Non de solo Adam quia D. Tho. de statu illo
+                lo<lb ed="#D" n="54" break="no"/>quitur. Neque de filijs eius, nam Deus solum Adae
+                <lb ed="#D" n="55"/>infudit omnes habitus &amp; virtutes, at vero filij eius
+                <lb ed="#D" n="56"/>decursu temporis acquirere debebant illas. Sed hos
+                <lb ed="#D" n="57"/>habitus non poterant acquirere. v. g.
+                misericor<lb ed="#D" n="58" break="no"/>diam, &amp; poenitentiam, quia isti habitus, si erant
+                ac<lb ed="#D" n="59" break="no"/>quirendi, per actus erant acquirendi, sicut &amp;
+                om<lb ed="#D" n="60" break="no"/>nes alij habitus, sed tales actus non poterant esse, vt
+                <lb ed="#D" n="61"/>ctiam D. Thom. concedit, ergo.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2339">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="initial"/> Durandus in 2. dist. 29. quaest. 2. negat, quod
+                <lb ed="#D" n="63"/>in statu, innocentiae essent virtutes, quae
+                im<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>mediate versantur circa passiones, vt temperantia
+                <lb ed="#D" n="65"/>&amp; fortitudo. Alijs vero videtur, quod in illo statu
+                <lb ed="#D" n="66"/>non potuit esse virtus poenitentiae. Nihilominus
+                ta<lb ed="#D" n="67" break="no"/>men sententia D. Tho. est certissima, &amp;
+                conuinci<lb ed="#D" n="68" break="no"/>tur probationibus eius, &amp; est fere communis
+                do<lb ed="#D" n="69" break="no"/>ctrina Theologorum, in illa dist. 29. Richar. art. I.
+                <lb ed="#D" n="70"/>quaest. 3 &amp; Gab. q. vnica dub3.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2363">
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="72"/>illa moderatio passionum non poterat esse a sola
+                <lb ed="#D" n="73"/>iustitia originali sine virtutibus moralibus,
+                propte<lb ed="#D" n="74" break="no"/>rea quod iustitia originalis non est habitus
+                opera<lb ed="#D" n="75" break="no"/>tiuus, sed immediate inhaerens ipsi essentiae animae,
+                <lb ed="#D" n="76"/>vt ostendimus ex Diuo Thoma in articulo 1. dub.
+                <lb ed="#D" n="77"/>2. Itaque sicut in nobis gratia gratum faciens
+                recti<lb ed="#D" n="78" break="no"/>ficat potentias medijs virtutibus: ita etiam in illo
+                <lb ed="#D" n="79"/>statu rectificabat iustitia originalis mediantibus
+                <lb ed="#D" n="80"/>virtutibus Quapropter etiam in Christo, in quo
+                <lb ed="#D" n="81"/>erat summa gratia, &amp; passiones maxime redactae
+                <lb ed="#D" n="82"/>ad mediocritatem, ponuntur virtutes morales in
+                <lb ed="#D" n="83"/>parte appetitiua, vt D. Tho. ostendit in 3. parte q.
+                <lb ed="#D" n="84"/>7. art. 2.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2397">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum negatur maior, imo in beatis
+                ma<lb ed="#D" n="86" break="no"/>net virtus poenitentiae secundum habitum, vt docet
+                <lb ed="#D" n="87"/>Diuus Thomas expresse in a. di. 14. q. 1. articulo3.
+                <lb ed="#D" n="88"/>quaestiuncula z vbi dicit, quod in beatis manet
+                vir<lb ed="#D" n="89" break="no"/>tus poenitentiae secundum habitum, &amp; secundum
+                <lb ed="#D" n="90"/>actum gratias agendi Deo, non autem secundum
+                <lb ed="#D" n="91"/>actum qui est dolor de peccatis, sicut est in
+                viatori<lb ed="#D" n="92" break="no"/>bus. Vnde a fortiori haec virtus esset in illo statu
+                <lb ed="#D" n="93"/>innocentiae, qui status erat amissibilis per peccatum,
+                <lb ed="#D" n="94"/>cum tamen status beatificus sit omnino
+                inamissibi<lb ed="#D" n="95" break="no"/>lis. In angelis vero non potuit esse virtus
+                poeniten<lb ed="#D" n="96" break="no"/>tiae, vt D. Thomas docet in eodem loco,
+                quaestiun<lb ed="#D" n="97" break="no"/>cula. a. quoniam angelus ex sua natura, est
+                inade<lb ed="#D" n="98" break="no"/>ptiuus poenitentiae, vt dicit Damasce. 2 de fide
+                or<lb ed="#D" n="99" break="no"/>thodo. capit 3. propterea quod est inuertibilis post
+                <lb ed="#D" n="100"/>plenam deliberationem. Similiter non potuit esse
+                <lb ed="#D" n="101"/>haec virtus poenitentiae in Christo, quoniam illud
+                <lb ed="#D" n="102"/>suppositum ex sua natura erat impeccabile etiam de
+                <lb ed="#D" n="103"/>potentia Dei absoluta, non solum in natura diuina,
+                <lb ed="#D" n="104"/>sed etiam in natura humana, &amp; ex consequenti erat
+                <lb ed="#D" n="105"/>incapax poenitentiae. Et ita Diuus Thomas negat
+                <lb ed="#D" n="106"/>virtutem poenitentiae fuisse in Christo in 3. parte
+                <lb ed="#D" n="107"/>quaestione 84. articulo 7 ad quartum, &amp; consentit
+                <lb ed="#D" n="108"/>huic doctrinae huius solutionis Richardus in 4.
+                di<lb ed="#D" n="109" break="no"/>stinctione ta. articulo. 3. quaestione. 2. Ad
+                confir<lb ed="#D" n="110" break="no"/>mationem respondetur, quod licet stante illo statu
+                <lb ed="#D" n="111"/>non poterant esse illi actus, absolute tamen
+                pote<lb ed="#D" n="112" break="no"/>rant esse respiciendo naturam humanam. Habitus
+                <lb ed="#D" n="113"/>autem, &amp; virtutes necessariae sunt ad id, quod
+                abso<lb ed="#D" n="114" break="no"/>lute est &amp; simpliciter. Ex quo patet etiam
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2466">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium. Nam licet durante illo statu non
+                <lb ed="#D" n="116"/>poterant esse, neque miseria, neque peccatum,
+                ab<lb ed="#D" n="117" break="no"/>solute tamen respiciendo naturam hominum
+                pote<lb ed="#D" n="118" break="no"/>rant illa esse, atque ita a suauissima &amp; omnipotenti
+                <lb ed="#D" n="119"/>prouidentia Dei, huic absolute necessitati, per illas
+                <lb ed="#D" n="120"/>virtutes est prouisum, quod amplius explicabitur
+                <lb ed="#D" n="121"/>ad quartum.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2486">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Ad quod negatur antecedens, &amp; ad
+                probation<lb ed="#D" n="123" break="no"/>nem respondetur, quod quamuis de facto Adam
+                a<lb ed="#D" n="124" break="no"/>missurus erat illam virtutem per peccatum, tamen
+                <lb ed="#D" n="125"/>Deus attendebat id, quod erat per se &amp; illi
+                conue<lb ed="#D" n="126" break="no"/>niens supposita infusione gratiae, ad quam per se
+                lo<lb ed="#D" n="127" break="no"/>quendo, consequuntur virtutes morales infusae,
+                <lb ed="#D" n="128"/>quarum vna est virtus poenitentiae, per accidens
+                ve<lb ed="#D" n="129" break="no"/>ro est, quod homo sit illam amissurus per
+                pecca<lb ed="#D" n="130" break="no"/>tum, antequam exeat in actum. Quod possumus
+                ex<lb ed="#D" n="131" break="no"/>plicare manifesto exemplo: Deus in Baptismo
+                par<lb ed="#D" n="132" break="no"/>uulis simul cum gratia infundit virtutes, vt non
+                ca<lb ed="#D" n="133" break="no"/>reant legitimo effectu illius Sacramenti, quamuis
+                <pb ed="#D" n="478"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>sciat aliquos illorum, cum venerint ad vsum
+                ratio<lb ed="#D" n="2" break="no"/>nis, statim peccaturos, &amp; amissuros ex
+                consequen<lb ed="#D" n="3" break="no"/>ti illas virtutes, antequam habeant vsum illarum.
+                <lb ed="#D" n="4"/>Similiter ipsi primo homini ex sua prouidentia
+                con<lb ed="#D" n="5" break="no"/>tulit gratiam, quam sciebat illum statim esse
+                amis<lb ed="#D" n="6" break="no"/>surum; quoniam, sicut bene dicit Gabriel. in illa
+                <lb ed="#D" n="7"/>distinctione 29. quaestione vnica dubio 2.
+                attende<lb ed="#D" n="8" break="no"/>bat Deus non euentum futurum, sed praesentem
+                <lb ed="#D" n="9"/>congruentiam &amp; idoneitatem. Sicut etiam Diuus
+                <lb ed="#D" n="10"/>Augustinus docet libro 12. de ciuitate capite
+                capi<lb ed="#D" n="11" break="no"/>te. 21. &amp; 27. quod Deus sapienter creauit hominem,
+                <lb ed="#D" n="12"/>quem tamen sciebat statim esse peccarurum; &amp; ex
+                <lb ed="#D" n="13"/>Sacra scriptura constat, quod collocauit illum in
+                <lb ed="#D" n="14"/>paradiso voluptatis, ex quo loco statim erat
+                eijci<lb ed="#D" n="15" break="no"/>endus. Vide Magistrum Soto in a. distinctione 14.
+                <lb ed="#D" n="16"/>quaestio. 2. articulos.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2555">
+                <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum respondetur, quod omnes isti
+                <lb ed="#D" n="18"/>habitus infundebantur filijs Adae in sua creatione.
+                <lb ed="#D" n="19"/>Et si instes, quod pueri non fuissent nati cum
+                scien<lb ed="#D" n="20" break="no"/>tijs, sed eas successu temporis acquirerent, vt Di.
+                <lb ed="#D" n="21"/>Thom. dicit, infra quaestio. 101. articulo 1. ergo
+                <lb ed="#D" n="22"/>neque nati fuissent cum his virtutibus, sed eas
+                de<lb ed="#D" n="23" break="no"/>berent acquirere successu temporis, quia eadem
+                <lb ed="#D" n="24"/>videtur ratio: Respondetur, quod ratio disparitatis
+                <lb ed="#D" n="25"/>est, quod, vt dicit Di. Thom. infra quaestione 100.
+                <lb ed="#D" n="26"/>articulo r. ad secundum, pueri nascerentur cum
+                <lb ed="#D" n="27"/>gratia, quae non potest esse sine alijs omnibus
+                virtu<lb ed="#D" n="28" break="no"/>tibus, quia ab ea sicuti passiones ab essentia fluunt,
+                <lb ed="#D" n="29"/>atque ita Deus, qui dabat gratiam consequenter
+                <lb ed="#D" n="30"/>etiam infundebat reliquas virtutes, sicut modo in
+                <lb ed="#D" n="31"/>pueris baptizatis contingit.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2l9oi-Dd1e2594">
+          <head xml:id="dbzsth-b2l9oi-Hd1e2596">Articulus 4</head>
+          <head xml:id="dbzsth-b2l9oi-Hd1e2598" type="question-title">Utrum opera primi hominis fuerint minus efficacia ad merendum, quam opera nostra</head>
+          <p xml:id="dbzsth-b2l9oi-d1e2601">
+            <lb ed="#D" n="32"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="33"/>Vtrum opera primi hominis fuerint minus efficacia ad
+            <lb ed="#D" n="34"/>merendum, quam opera nostra:
+          </p>
+          <div xml:id="dbzsth-b2l9oi-Dd1e2610">
+            <head xml:id="dbzsth-b2l9oi-Hd1e2612">Summa textus</head>
+            <p xml:id="dbzsth-b2l9oi-d1e2614">
+              <lb ed="#D" n="35"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e2619">
+              <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Quantitas meriti ex radice
+              chari<lb ed="#D" n="37" break="no"/>fatis &amp; gratiae, respondet praemio essentiali, quod
+              <lb ed="#D" n="38"/>consistit in Dei fruitione. Ratio est. Nam qui ex
+              ma<lb ed="#D" n="39" break="no"/>iori charitate aliquid facit, perfectius Deo fruitur.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e2631">
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Quantitas meriti ex quantitate
+              ope<lb ed="#D" n="41" break="no"/>ris, siue absoluta, siue proportionali, respondet praemio
+              acci<lb ed="#D" n="42" break="no"/>dentali, quod est gaudium de bono creato.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e2641">
+              <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio principalis &amp; respondens titulo
+              quae<lb ed="#D" n="44" break="no"/>stionis. Efficaciora fuissent hominis opera ad merendum
+              <lb ed="#D" n="45"/>in statu innocentiae, siue attendatur quantitas meriti
+              <lb ed="#D" n="46"/>ex parte gratiae, siue ex quantitate absoluta operis.
+              Ra<lb ed="#D" n="47" break="no"/>tio est, quia tunc copiosior fuisset gratia, &amp; homo esset
+              maio<lb ed="#D" n="48" break="no"/>ris virtutis.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e2659">
+              <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio, etiam principalis. Si consideretur
+              <lb ed="#D" n="50"/>quantitas operis proportionalis, maior inuenitur ratio
+              me<lb ed="#D" n="51" break="no"/>riti post peccatum. Ratio est, quia propter imbecillitatem
+              <lb ed="#D" n="52"/>hominis, magis excedit paruum opus potestatem eius, qui
+              <lb ed="#D" n="53"/>cum difficultate operatur illud, quam opus magnum,
+              pe<lb ed="#D" n="54" break="no"/>restarem eius, qui sine difficultate operatur.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2l9oi-Dd1e2677">
+            <head xml:id="dbzsth-b2l9oi-Hd1e2679">Commentarium</head>
+            <p xml:id="dbzsth-b2l9oi-d1e2681">
+              <lb ed="#D" n="55"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2l9oi-d1e2686">
+              <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="initial"/> Duo sunt, quae difficultatem habent in
+              doctri<lb ed="#D" n="57" break="no"/>na huius artic. vnum quidem, quod
+              praesup<lb ed="#D" n="58" break="no"/>ponitur aD. Tho in duabus prioribus
+              conclusio<lb ed="#D" n="59" break="no"/>nibus: Alterum quod asseritur in alijs duabus
+              dire<lb ed="#D" n="60" break="no"/>cte respondendo titulo articuli. Illud quidem, prius
+              <lb ed="#D" n="61"/>abunde satis a nobis explicatum est in comm. super
+              <lb ed="#D" n="62"/>2. 2. S. Thom. q. 24. art. 6. vbi ostendimus,
+              quo<lb ed="#D" n="63" break="no"/>modo praemium essentiale correspondens bonis
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="64"/>operibus, commensuratur quantum ad
+              quantita<lb ed="#D" n="65" break="no"/>tem, cum quantitate charitatis, a qua procedunt &amp;
+              <lb ed="#D" n="66"/>imperantur. Ita sane vt siue opus sit magnum,
+              qua<lb ed="#D" n="67" break="no"/>le est martyrium, siue paruulum sicut est dare
+              po<lb ed="#D" n="68" break="no"/>tum aquae frigidae sitienti, si tamen ex aequali
+              chari<lb ed="#D" n="69" break="no"/>tate imperantur, non dabitur operanti maius
+              prae<lb ed="#D" n="70" break="no"/>mium essentiale propter vnum opus, quam propter
+              <lb ed="#D" n="71"/>aliud: quamuis martyr excedat quantum ad
+              prae<lb ed="#D" n="72" break="no"/>mium accidentale: vt expressissime colligitur ex
+              do<lb ed="#D" n="73" break="no"/>ctrina D. Thomae in solutione ad secundum in hoc
+              <lb ed="#D" n="74"/>articulo. Sed quoniam non desunt, qui etiam super
+              <lb ed="#D" n="75"/>hunc articulum velint fingere commenta, do ctrine
+              <lb ed="#D" n="76"/>Diui Tho- contraria, &amp; eum vocetenus
+              praecepto<lb ed="#D" n="77" break="no"/>rem appellare; statim dicemus aliquid, vnde
+              illo<lb ed="#D" n="78" break="no"/>rum imaginatio, quam sit doctrinae Di. Thoma
+              <lb ed="#D" n="79"/>contraria intelligatur. Prius tamen explicemus
+              le<lb ed="#D" n="80" break="no"/>gitimam difficultatem huius articuli, ne videamur
+              <lb ed="#D" n="81"/>extra chorum canere, sicut quidam Theologorum
+              <lb ed="#D" n="82"/>consueuerunt, qui vbi opus est tacent ac
+              dissimu<lb ed="#D" n="83" break="no"/>lant difficultates: vbi autem non erat opus, ibi
+              ni<lb ed="#D" n="84" break="no"/>mia prolixitate, sua commenta importune
+              inter<lb ed="#D" n="85" break="no"/>ponunt.
+            </p>
+            <div xml:id="dbzsth-b2l9oi-Dd1e2757">
+              <head xml:id="dbzsth-b2l9oi-Hd1e2759">Dubium 1</head>
+              <head xml:id="dbzsth-b2l9oi-Hd1e2761" type="question-title">An simpliciter loquendo homo in statu innocentiae plus meruisset quam mereantur homines in statu naturae lapsae</head>
+              <p xml:id="dbzsth-b2l9oi-d1e2764">
+                <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur ergo. An simpliciter loquendo
+                asse<lb ed="#D" n="87" break="no"/>rendum sit, quod homo in statu innocentiae
+                <lb ed="#D" n="88"/>plus meruisset, quantum ad praemium essentiale,
+                <lb ed="#D" n="89"/>imo &amp; quantum ad accidentale secundum
+                quanti<lb ed="#D" n="90" break="no"/>tatem absolutam operum, quam mereantur
+                homi<lb ed="#D" n="91" break="no"/>nes in statu naturae lapsae iustificati per Christi
+                gra<lb ed="#D" n="92" break="no"/>tiam, qui dicitur secundus Adam;
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2783">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Ratio dubitandi est, quia D. Tho. in 4.
+                con<lb ed="#D" n="94" break="no"/>clusione solum videtur hanc excellentiam tribuere
+                <lb ed="#D" n="95"/>regeneratis in Christo, quod plus mereantur de
+                <lb ed="#D" n="96"/>praemio accidentali, &amp; hoc quidem non absolute,
+                <lb ed="#D" n="97"/>sed secundum quantitatem proportionalem
+                ope<lb ed="#D" n="98" break="no"/>ris. Hoc sane maiorem difficultatem mihi ingerit,
+                <lb ed="#D" n="99"/>quam quod in duabus prioribus conclusionibus
+                <lb ed="#D" n="100"/>praesupponit.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2804">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur ergo primo pro parte negatinua, ex
+                <lb ed="#D" n="102"/>doctrinam Apostoli ad Rom. 5. vbi commendans
+                a<lb ed="#D" n="103" break="no"/>bundantiam gratiae, quae datur nobis per Christum,
+                <lb ed="#D" n="104"/>dicit, Non sicut delictum, ita &amp; donum. Si enim
+                <lb ed="#D" n="105"/>vnius delicto multi mortui sunt, multo magis
+                gra<lb ed="#D" n="106" break="no"/>tia Dei &amp; donum, in gratia vnius hominis Iesu
+                <lb ed="#D" n="107"/>Christi in plures abundauit. Super quem locum
+                ad<lb ed="#D" n="108" break="no"/>uertunt doctores, quod haec abundantia Christi
+                <lb ed="#D" n="109"/>Domini non in eo ostenditur, quod plures sint, qui
+                <lb ed="#D" n="110"/>salutem in Christo consequantur, quam qui ex
+                de<lb ed="#D" n="111" break="no"/>licto Adae pereunt. Particula enim (Plures) non
+                <lb ed="#D" n="112"/>accipitur comparatiue, sed duntaxat pluralem
+                nu<lb ed="#D" n="113" break="no"/>merum designat; est enim eadem vox in illo loco in
+                <lb ed="#D" n="114"/>graeco, quae praecesserat cum dixerat. Si enim vnius
+                <lb ed="#D" n="115"/>dilicto multi: sed omnino haec abundantia in co
+                <lb ed="#D" n="116"/>videtur ab Apostolo posita &amp; collocata, quod
+                ma<lb ed="#D" n="117" break="no"/>iorem effectum efficiat in bonum regeneratorum
+                <lb ed="#D" n="118"/>in Christo, quam delictum Adae fecerat in malo,
+                <lb ed="#D" n="119"/>ergo maior gratia collata est per Christum, quam
+                <lb ed="#D" n="120"/>fuisset gratia conferenda per Adam, alioquin
+                ma<lb ed="#D" n="121" break="no"/>ius damnum fecisset delictum Adae, quam bonum
+                <lb ed="#D" n="122"/>gratiae &amp; meritum Christi.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2856">
+                Confirmatur ex co,
+                <lb ed="#D" n="123"/>quod ibidem dicit Apostolus. Si enim vnius delicto
+                <lb ed="#D" n="124"/>mors regnauit per vnum; multo magis
+                abundan<lb ed="#D" n="125" break="no"/>tiam gratiae &amp; donationis &amp; iustitiae accipientes, in
+                <lb ed="#D" n="126"/>vita regnabunt per vnum Iesum Christum, ergo
+                <lb ed="#D" n="127"/>maiorem gloriam absolute consequentur
+                regene<lb ed="#D" n="128" break="no"/>rati in Christo, quam essent accepturi, si Adam in
+                <lb ed="#D" n="129"/>statu innocentiae perseuerasset. Atque ita
+                adim<lb ed="#D" n="130" break="no"/>plebitur, quod ibidem dicit Apostolus. Vbi autem
+                <lb ed="#D" n="131"/>abundauit delictum, superabundauit gratia.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2878">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo ratione. Deus non permittit
+                <lb ed="#D" n="133"/>peccatum quod est maximum malum, nisi quia
+                <pb ed="#D" n="479"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>vsque adeo ipse bonus est, vt occasione peccati ma-!
+                <lb ed="#D" n="2"/>ius bonum efficiat: At vero si in statu innocentiae
+                <lb ed="#D" n="3"/>homines maiorem gratiam &amp; gloriam essent
+                habi<lb ed="#D" n="4" break="no"/>turi, frustra permissum fuisset Adae peccatum.
+                Con<lb ed="#D" n="5" break="no"/>firmatur. Quonsam Deus occasione peccati voluit
+                <lb ed="#D" n="6"/>ostendere maxime omnia sua attributa scilicet
+                sapien<lb ed="#D" n="7" break="no"/>tiam, omnipotentiam, iustitiam, &amp; misericordiam.
+                <lb ed="#D" n="8"/>At vero nisi post peccatum abundantiores fuissent
+                <lb ed="#D" n="9"/>effectus horum attributorum, magis ostenderetur
+                <lb ed="#D" n="10"/>illorum magnitudo in statu innocentiae, nec plene
+                <lb ed="#D" n="11"/>verificaretur, quod Apostolus dicit ad Roman. 9
+                <lb ed="#D" n="12"/>Quod si Deus volens ostendere iram &amp; notam
+                fa<lb ed="#D" n="13" break="no"/>cere potentiam suam sustinuit in multa patientia
+                <lb ed="#D" n="14"/>vasaitae apta in interitum, vt ostenderet diuitias
+                glo<lb ed="#D" n="15" break="no"/>riae suae, in vasa misericordiae, quae praeparauit in
+                <lb ed="#D" n="16"/>gloriam, ergo Deus permittit &amp; sustinet peccatum,
+                <lb ed="#D" n="17"/>vt magis ostendat diuitias gloriae suae. Quod si
+                bea<lb ed="#D" n="18" break="no"/>tiores futuri erant homines in statu innocentiae,
+                <lb ed="#D" n="19"/>non magis ostenderet Deus post peccatum diuitias
+                <lb ed="#D" n="20"/>gloriae suae.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2934">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Si Adam non peccasset,
+                nul<lb ed="#D" n="22" break="no"/>lus homo creditur exaltandus in beatitudine supra
+                <lb ed="#D" n="23"/>omnes angelos: at vero post peccatum non solus
+                <lb ed="#D" n="24"/>Christus, qui est caput angelorum, sed etiam beata
+                <lb ed="#D" n="25"/>Virgo mater eius super omnes choros angelorum
+                <lb ed="#D" n="26"/>exaltata est, ergo a toto genere maiora sunt
+                homi<lb ed="#D" n="27" break="no"/>num merita post peccatum, quam futura fuissent
+                <lb ed="#D" n="28"/>in statu innocentiae. Et confirmatur. Quoniam
+                A<lb ed="#D" n="29" break="no"/>postoli, qui in die Pentecostes abundantissime
+                Spi<lb ed="#D" n="30" break="no"/>ritu sancto repleti sunt, merito creduntur inter
+                <lb ed="#D" n="31"/>Cherubinos &amp; Seraphinos collocati ex co quod
+                <lb ed="#D" n="32"/>fuerunt idonei ministri noui testamenti primitias
+                <lb ed="#D" n="33"/>spiritus habentes, &amp; Dei cooperatores effecti in co
+                <lb ed="#D" n="34"/>opere, in quo Deus maxime voluit ostendere
+                om<lb ed="#D" n="35" break="no"/>nipotentiam suam. Nam &amp; angeli gloriantur, quod
+                <lb ed="#D" n="36"/>sunt administratorij spiritus in ministerium missi
+                <lb ed="#D" n="37"/>propter cos, qui haereditatem capiunt salutis
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e2974">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto ex dignitate capitis eorum,
+                <lb ed="#D" n="39"/>qui post peccatum iustificantur. Est enim
+                argumen<lb ed="#D" n="40" break="no"/>tum: Christus, qui est caput regeneratorum, in
+                in<lb ed="#D" n="41" break="no"/>finitum excedit dignitatem Adae, qui futurus erat
+                ca<lb ed="#D" n="42" break="no"/>put hominum, si status ille innocentiae integer
+                con<lb ed="#D" n="43" break="no"/>sisteret, ergo membra Christi a toto genere
+                perfe<lb ed="#D" n="44" break="no"/>ciora sunt futura, quam essent membra
+                protopa<lb ed="#D" n="45" break="no"/>rentis adae. Volo dicere non quod quodlibet
+                mem<lb ed="#D" n="46" break="no"/>brum Christi abundantiorem gratiam &amp; gloriam
+                <lb ed="#D" n="47"/>assequatur, quam quodlibet membrum primi
+                paren<lb ed="#D" n="48" break="no"/>tis, sed proportionabiliter, &amp; instar humani
+                corpo<lb ed="#D" n="49" break="no"/>ris, quod quidam homines, qui sunt magis
+                propin<lb ed="#D" n="50" break="no"/>qui capiti Christo, sint sanctiores, quam illi qui
+                fu<lb ed="#D" n="51" break="no"/>turi erant magis similes in iustitia protoparenti.
+                <lb ed="#D" n="52"/>Merito enim creditur, quod ipse Adam in illo statu
+                <lb ed="#D" n="53"/>futurus erat sicut omnium caput, ita &amp; omnium
+                <lb ed="#D" n="54"/>sanctissimus. Deinceps vero si comparemus aliquos
+                <lb ed="#D" n="55"/>de regeneratis in Christo infimae classis, non opus
+                <lb ed="#D" n="56"/>est, vt sanctiores &amp; beatiotes sint futuri, quam
+                san<lb ed="#D" n="57" break="no"/>ctissimi quique futuri in illo statu innocentiae, sed
+                <lb ed="#D" n="58"/>erunt sanctiores, quam alij minimi illius status.
+                Ve<lb ed="#D" n="59" break="no"/>nit enim Christus, vt ipse ait, vt vitam habeant, &amp;
+                <lb ed="#D" n="60"/>vt abundantius habeant, ergo totum corpus
+                mysti<lb ed="#D" n="61" break="no"/>cum Christi maiorem sanctitatem &amp;
+                pulchritudi<lb ed="#D" n="62" break="no"/>nem est habiturum, quam totum corpus Adae
+                ha<lb ed="#D" n="63" break="no"/>biturum erat, si status ille perseuerasset.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3034">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quinto ex doctrina Diui Augustini
+                li<lb ed="#D" n="65" break="no"/>bro 13. de ciuitate capite a. vbi ait loquens de statu
+                <lb ed="#D" n="66"/>regenerationis in Christo. Nunc maiore &amp;
+                admi<lb ed="#D" n="67" break="no"/>rabiliore gratia Saluatoris in vsus iustitiae peccati
+                <lb ed="#D" n="68"/>poena conuersa est.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3048">
+                At vero quomodo maior &amp;
+                ad<lb ed="#D" n="69" break="no"/>mirabilior gratia Saluatoris, si abundatiorem &amp;
+                <lb ed="#D" n="70"/>mirabiliorem salutem non conferat, quam
+                habi<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>turi erant homines ante peccatum? Et cap. 7. dicit:
+                <lb ed="#D" n="72"/>Pretiosa in conspectu pomini mors sanctorum
+                e<lb ed="#D" n="73" break="no"/>ius. Quid n. pretiosius, quam mors, per quam fit, vt
+                <lb ed="#D" n="74"/>etiam delicta omnia dimittantur, &amp; merita
+                cumu<lb ed="#D" n="75" break="no"/>latius augeantur?
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3068">
+                Item capite 20. docet, quod caro
+                <lb ed="#D" n="76"/>Sanctorum, quae nunc requiescit in spe, in
+                melio<lb ed="#D" n="77" break="no"/>rem reparanda sit qualitatem, quam fuit primorum
+                <lb ed="#D" n="78"/>hominum ante peccatum. Vnde possumus
+                desu<lb ed="#D" n="79" break="no"/>mere argumentum. Si corpora regeneratorum in
+                <lb ed="#D" n="80"/>Christo configuranda sunt corpori claritatis eius, &amp;
+                <lb ed="#D" n="81"/>futura sunt gloriosiora &amp; pulchriora, quam fuissent
+                <lb ed="#D" n="82"/>non peccante Adam, ergo multo magis animae
+                bea<lb ed="#D" n="83" break="no"/>tiores sunt futurae, ex quarum gloria redundabit
+                <lb ed="#D" n="84"/>corporum pulchritudo Di. etiam Bonauentura in
+                <lb ed="#D" n="85"/>secundum sententiarum distinctione 29. articul. 3.
+                <lb ed="#D" n="86"/>quaestione 2. asserit, quod simpliciter loquendo
+                ma<lb ed="#D" n="87" break="no"/>gis meretur homo in statu naturae lapsae. Cuius
+                sen<lb ed="#D" n="88" break="no"/>tentiam sequitur Gabriel in eadem distinctione
+                <lb ed="#D" n="89"/>quaestione vnica articulo 2. &amp; aliqui ex modernis
+                <lb ed="#D" n="90"/>Theologis, quorum potissima ratio fundatur in
+                <lb ed="#D" n="91"/>hoc, quod in statu naturae lapsae est maior
+                difficul<lb ed="#D" n="92" break="no"/>tas. Sed isti non bene penetrant rationem
+                dignita<lb ed="#D" n="93" break="no"/>tis in merito apud Deum, quae profecto potissime
+                <lb ed="#D" n="94"/>desumitur ex gratia &amp; charitate, &amp; dignitate
+                ope<lb ed="#D" n="95" break="no"/>trantis, vt patet in merito Christi &amp; beatae Virginis,
+                <lb ed="#D" n="96"/>in quibus nulla erat repugnantia ex parte appetitus
+                <lb ed="#D" n="97"/>sensitiui. Et quamuis virtus versetur circa difficile;
+                <lb ed="#D" n="98"/>non est intelligendum, quod haec difficultas se
+                te<lb ed="#D" n="99" break="no"/>neat ex parte operantis, imo ad perfectam virtutem
+                <lb ed="#D" n="100"/>requiritur, quod prompte, &amp; delectabiliter
+                opere<lb ed="#D" n="101" break="no"/>tur: sed difficultas illa consideranda est ex parte
+                ob<lb ed="#D" n="102" break="no"/>iecti excellentis &amp; excedentis vim naturae humanae
+                <lb ed="#D" n="103"/>secundum se consideratae:
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3131">
+                At vero, quod ipsa
+                natu<lb ed="#D" n="104" break="no"/>ra perficiatur gratia, &amp; virtutibus, nihil diminuit
+                <lb ed="#D" n="105"/>dignitatem meriti, propterea quod homo absque
+                <lb ed="#D" n="106"/>difficultate operetur, sicut operabatur in statu
+                natu<lb ed="#D" n="107" break="no"/>rae integrae, &amp; sicut operabatur beata Virgo, in qua
+                <lb ed="#D" n="108"/>concupiscentiae fomes erat extinctus, &amp;
+                nihilomi<lb ed="#D" n="109" break="no"/>nus magis merebatur caste viuendo, quam vniuersae
+                <lb ed="#D" n="110"/>virgines, quae cum concupiscentia certantes
+                trium<lb ed="#D" n="111" break="no"/>pharunt.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3151">
+                <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur denique ex abundantia gratiae, quam
+                <lb ed="#D" n="113"/>sacramenta nouae legis conferunt ex opere
+                opera<lb ed="#D" n="114" break="no"/>to, per quam homines specialiter perficiuntur ad
+                <lb ed="#D" n="115"/>bene operandum. At vero in statu naturae integrae
+                <lb ed="#D" n="116"/>solum augeretur gratia ex merito operantis, ergo
+                <lb ed="#D" n="117"/>saltem ex hac radice merita nostra erunt maiora,
+                <lb ed="#D" n="118"/>quam merita futura in statu naturae integrae.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3170">
+                <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="initial"/> Durandus in2 sententiarum distinct. 29. quest.
+                <lb ed="#D" n="120"/>3. multa dicit examinatione digna. Primum
+                <lb ed="#D" n="121"/>est, quod comparatio meritorum dupliciter potest
+                <lb ed="#D" n="122"/>fieri. Vno modo comparando statum nostrum ad
+                <lb ed="#D" n="123"/>illum statum innocentiae, &amp; totam multitudinem
+                <lb ed="#D" n="124"/>vnius status ad multitudinem alterius. Secundo,
+                <lb ed="#D" n="125"/>fieri potest comparatio haec meritorum, secundum
+                <lb ed="#D" n="126"/>particulares personas vtriusque status. Si igitur
+                <lb ed="#D" n="127"/>comparatio fiat priori modo, (inquit) quod
+                me<lb ed="#D" n="128" break="no"/>rita vtriusque status essent aequalia. Quod quidem
+                <lb ed="#D" n="129"/>probat, quoniam homines sunt creati ad
+                reparatio<lb ed="#D" n="130" break="no"/>nem ruinae angelorum, ergo siue homines
+                perseue<lb ed="#D" n="131" break="no"/>rassent in statu innocentiae, siue non
+                perseueral<lb ed="#D" n="132" break="no"/>sent, sicut non perseuerauerunt; non
+                responde<lb ed="#D" n="133" break="no"/>bit hominum multitudini maius vel minus
+                prae<lb ed="#D" n="134" break="no"/>mium, quam toti multitudini angelorum, qui
+                pec<lb ed="#D" n="135" break="no"/>cauerunt; ac proinde merita vtriusque status
+                aequa<lb ed="#D" n="136" break="no"/>lia essent simul sumpta. Dicit secundo Durandus,
+                <lb ed="#D" n="137"/>quod si in statu posteriori includamus merita
+                Chri<lb ed="#D" n="138" break="no"/>sti, manifestum est, quod merita huius status
+                plu<lb ed="#D" n="139" break="no"/>rimum excedunt omnem dignitatem, quae in statu
+                <lb ed="#D" n="140"/>innocentiae futura erat. Dicit tertio, quod si cont
+                <pb ed="#D" n="480"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>paracio fiat quantum ad meritum praemij
+                acciden<lb ed="#D" n="2" break="no"/>talis, quod respondet difficultati operis, vt
+                contin<lb ed="#D" n="3" break="no"/>git in martyrio &amp; virginitate, isto modo merita
+                no<lb ed="#D" n="4" break="no"/>stri status excedunt merita quae fuissent in priori
+                <lb ed="#D" n="5"/>statu. Dicit quarto, quod si fiat meritorum
+                compa<lb ed="#D" n="6" break="no"/>ratio inter singulares personas alterius status ad
+                al<lb ed="#D" n="7" break="no"/>terum, si tantum possunt mereri homines in hoc
+                <lb ed="#D" n="8"/>statu, quantum mererentur in illo, quamuis non
+                <lb ed="#D" n="9"/>tam facile propter rebellionem carnis ad spiritum.
+                <lb ed="#D" n="10"/>Quae quidem difficultas, quia procedit ex mala
+                <lb ed="#D" n="11"/>conditione operantis, vel non auget meritum, vel si
+                <lb ed="#D" n="12"/>auget, erit respectu primij accidentalis.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3252">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Primum quidem dictum Durandi non est
+                ve<lb ed="#D" n="14" break="no"/>rum, neque fundamentum habet Quamuis enim
+                <lb ed="#D" n="15"/>homines de facto angelorum ruinam reparent
+                gra<lb ed="#D" n="16" break="no"/>tia Dei, non tamen cum illa aequalitate, quam
+                Du<lb ed="#D" n="17" break="no"/>randus imaginauit. Constat enim, quod beata virgo
+                <lb ed="#D" n="18"/>superexcedit omnem angelicam dignitate,
+                etiam<lb ed="#D" n="19" break="no"/>si nullus angelorum cecidisset. Deinde inter
+                homi<lb ed="#D" n="20" break="no"/>nes multi erunt aequaliter beati saltem paruuli, qui
+                <lb ed="#D" n="21"/>baptizati moriuntur: at vero inter angelos maxime
+                <lb ed="#D" n="22"/>in opinione Diui Thomae, sicut non est aequalitas
+                <lb ed="#D" n="23"/>in natura, ita nec in gratia &amp; gloria. Secundum
+                di<lb ed="#D" n="24" break="no"/>ctum Durandi verissimum est. Tertium vero
+                di<lb ed="#D" n="25" break="no"/>ctum Durandi ambiguum est. Si enim intelligat,
+                <lb ed="#D" n="26"/>quod praemium accidentale absolute loquendo est
+                <lb ed="#D" n="27"/>maius in statu naturae lapsae, contradicit Diuo
+                Tho<lb ed="#D" n="28" break="no"/>mae in hoc articulo asserenti, quod quantum ad
+                <lb ed="#D" n="29"/>quantitatem absolutam operis, cui etiam respondet
+                <lb ed="#D" n="30"/>praemium accidentale, maiora futura essent merita
+                <lb ed="#D" n="31"/>in illo statu quam in isto. Si autem intelligat de
+                dif<lb ed="#D" n="32" break="no"/>ficultate, &amp; magnitudine operis proportionali,
+                ve<lb ed="#D" n="33" break="no"/>rum dicit. Est enim conclusio Diui Thomae.
+                Quar<lb ed="#D" n="34" break="no"/>tum denique dictum etiam verum mihi videtur,
+                <lb ed="#D" n="35"/>si de possibili loquatur, at vero de facto, quod plus
+                <lb ed="#D" n="36"/>mereantur homines in isto statu, quam
+                meren<lb ed="#D" n="37" break="no"/>tur in illo, videtur contrarium doctrinae D.
+                Tho<lb ed="#D" n="38" break="no"/>mae, quam propositis praedictis argumentis
+                impu<lb ed="#D" n="39" break="no"/>gnabimus.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3314">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Et idcirco ad intelligentiam doctrinae huius
+                ar<lb ed="#D" n="41" break="no"/>ticuli procedendum est notando, quod praedicta
+                <lb ed="#D" n="42"/>comparatio dupliciter fieri potest. Vno modo
+                con<lb ed="#D" n="43" break="no"/>siderando absolute conditionem vtriusque status
+                <lb ed="#D" n="44"/>cum gratia Dei, absolute etiam considerando
+                gra<lb ed="#D" n="45" break="no"/>tiam. Altero modo considerari potest facta
+                compa<lb ed="#D" n="46" break="no"/>ratio secundum alias circunstantias perficientes
+                <lb ed="#D" n="47"/>vtrumque statum. v. g. si consideremus in statu
+                <lb ed="#D" n="48"/>naturae lapsae virtutem capitis Christi, quae influit
+                <lb ed="#D" n="49"/>abundantiam gratiae, &amp; meritorum plenitudinem
+                <lb ed="#D" n="50"/>in membra. Si priori modo fiat comparatio, vera
+                <lb ed="#D" n="51"/>est tertia conclusio Diui Thomae, &amp; rationes illius
+                <lb ed="#D" n="52"/>optime procedunt: si autem secundo modo fiat
+                <lb ed="#D" n="53"/>comparatio, fateor non me posse intelligere,
+                quo<lb ed="#D" n="54" break="no"/>modo non sint maiora merita in statu naturae lapse,
+                <lb ed="#D" n="55"/>quam fuissent futura, si Adam non peccasset. Hoc
+                <lb ed="#D" n="56"/>assertum probant argumenta facta in principio
+                du<lb ed="#D" n="57" break="no"/>bij, quae me conuincunt Potest aliter explicari mens
+                <lb ed="#D" n="58"/>Diui Thomae, si quis dicat, quod doctrina Diui
+                <lb ed="#D" n="59"/>Thomae verum habet, non quidem si comparemus
+                <lb ed="#D" n="60"/>excellentes personas noui testamenti, cum
+                excel<lb ed="#D" n="61" break="no"/>lentibus futuris in statu innocentiae; sic enim multo
+                <lb ed="#D" n="62"/>maiora sunt omnibus modis merita Genitricis Dei,
+                <lb ed="#D" n="63"/>&amp; apostolorum, &amp; magnorum martyrum, quam
+                <lb ed="#D" n="64"/>futura essent merita protoparentum, &amp; aliorum
+                <lb ed="#D" n="65"/>procerura illius status.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3375">
+                At vero si comparemus
+                me<lb ed="#D" n="66" break="no"/>rita multitudinis vulgi Christianorum, qui propter
+                <lb ed="#D" n="67"/>carnis rebellionem &amp; plurimas concupiscentias, &amp;
+                <lb ed="#D" n="68"/>temporalis vitae solicitudinem, nimis tepide
+                ope<lb ed="#D" n="69" break="no"/>rantur: isto modo valde vero simile est, quod
+                vul<lb ed="#D" n="70" break="no"/>gus hominum in statu innocentiae magis mereretur
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>uxta doctrinam Diui Thomae in tertia
+                conclusio<lb ed="#D" n="72" break="no"/>ne, &amp; nostrum vulgus solum excedit in quodam
+                <lb ed="#D" n="73"/>merito praemij accidentalis, quod respondet
+                quan<lb ed="#D" n="74" break="no"/>titati operis proportionali, non absolutae. Neque
+                <lb ed="#D" n="75"/>huic doctrinae contradicit Apostolicum
+                testimo<lb ed="#D" n="76" break="no"/>nium ad Romanos; citatum, quoniam illud
+                veri<lb ed="#D" n="77" break="no"/>ficatur in abundantia gratiae noui testamenti, in
+                <lb ed="#D" n="78"/>quo plurimi inueniuntur adeo excellentes, vt
+                pro<lb ed="#D" n="79" break="no"/>toparentum gratiam excedant, non autem oportet,
+                <lb ed="#D" n="80"/>quod singuli istius status excedant singulos
+                alte<lb ed="#D" n="81" break="no"/>rius. Hactenus de hac legitima huius loci
+                difficul<lb ed="#D" n="82" break="no"/>tate dictum sit.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3417">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="initial"/> Altera difficultas a nobis insinuata est circa
+                <lb ed="#D" n="84"/>primam &amp; secundam conclusiones
+                funda<lb ed="#D" n="85" break="no"/>mentales huius articuli. Verum videlicet, qui cum
+                <lb ed="#D" n="86"/>aequali charitate operatur magna opera alterius
+                <lb ed="#D" n="87"/>virtutis: plus mereatur de praemio essentiali, quam
+                <lb ed="#D" n="88"/>qui cum aequali charitate dat potum aquae frigidae?
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3434">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Et quidem quid Diuus Thomas sentiat in hoc
+                <lb ed="#D" n="90"/>articulo, &amp; in solutione ad secundum
+                argumen<lb ed="#D" n="91" break="no"/>tum, coecus est qui non videat. Me profecto puder
+                <lb ed="#D" n="92"/>repetere verba Diui Thomae legat illa candidus
+                le<lb ed="#D" n="93" break="no"/>ctor, &amp; cognoscet, quomodo qui aliter
+                commen<lb ed="#D" n="94" break="no"/>tatur hunc locum destruat doctrinam Sancti
+                prae<lb ed="#D" n="95" break="no"/>ceptoris. Tota itaque quantitas praemij essentialis.
+                <lb ed="#D" n="96"/>quod debetur bonis operibus siue magnis siue
+                par<lb ed="#D" n="97" break="no"/>uis, commensuratur cum quantitate &amp;
+                magnitudi<lb ed="#D" n="98" break="no"/>ne charitatis actus, a quo imperantur siue
+                forma<lb ed="#D" n="99" break="no"/>liter siue virtualiter. Quam conclusionem ego
+                plu<lb ed="#D" n="100" break="no"/>rimis argumentis demonstraui esse de mente Diui
+                <lb ed="#D" n="101"/>Thomae in 2. 2. quaestione 24. articulo 6. dubio 5.
+                <lb ed="#D" n="102"/>vbi sermonem fecit de actibus imperatis a
+                charita<lb ed="#D" n="103" break="no"/>te. Et veritatem huius doctrinae ostendi,
+                rationi<lb ed="#D" n="104" break="no"/>bus &amp; Sanctorum autoritatibus. Sed nunc demum
+                <lb ed="#D" n="105"/>inueni egregium testimonium Diu. Antonini
+                Ar<lb ed="#D" n="106" break="no"/>chiepiscopi Florentini. Is in vita beati Gregorij
+                Pa<lb ed="#D" n="107" break="no"/>pae, quae habetur in z. parte historiali, titulo n.
+                ca<lb ed="#D" n="108" break="no"/>pitu. 3. S. 30. sic ait. Dum viueret Gregorius fuit
+                qui<lb ed="#D" n="109" break="no"/>dam Eremita vir magnae virtutis, qui omnia
+                prop<lb ed="#D" n="110" break="no"/>ter Deum reliquerat &amp; nil praeter vnam
+                catelam<lb ed="#D" n="111" break="no"/>possidebat, quam blandiens crebro quasi
+                cohabita<lb ed="#D" n="112" break="no"/>tricem in suis gremijs refouebat. Orauit igitur ad
+                <lb ed="#D" n="113"/>Nominum vt sibi ostenderet cum quo futurae
+                re<lb ed="#D" n="114" break="no"/>munerationis mansionem sperare debuisset, qui
+                <lb ed="#D" n="115"/>illius amore nil ex saeculi diuitijs possideret.
+                Qua<lb ed="#D" n="116" break="no"/>dam igitur nocte sibi reuelatur vt cum Gregorio
+                <lb ed="#D" n="117"/>Romano Pontifice mansionem sibi sperare
+                debe<lb ed="#D" n="118" break="no"/>ret. At ille fortiter ingemiscens parum sibi
+                volun<lb ed="#D" n="119" break="no"/>tariam paupertatem profuisse putabat, si cum eo
+                <lb ed="#D" n="120"/>remunerationem reciperet, qui tantis
+                mundialibus<lb ed="#D" n="121" break="no"/>diuitijs abundaret. Cum ergo Gregorij diuitias suae
+                <lb ed="#D" n="122"/>paupertati die noctuque suspirando conferret, vna
+                <lb ed="#D" n="123"/>nocte audiuit Dominum dicentem: Cum diuitem
+                <lb ed="#D" n="124"/>non possessio diuitiarum faciat, sed cupido,
+                quo<lb ed="#D" n="125" break="no"/>modo audes paupertatem tuam Gregorij diuitijs
+                <lb ed="#D" n="126"/>comparare, qui magis illam catelam quam habes
+                <lb ed="#D" n="127"/>quotidie palpando diligere comprobaris, quam ille
+                <lb ed="#D" n="128"/>tantas diuitias, quas non amando, sed
+                contemnen<lb ed="#D" n="129" break="no"/>do cunctisque liberaliter largiendo dispergit?
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3526">
+                Ita<lb ed="#D" n="130" break="no"/>que solitarius Deo gratias retulit: &amp; qui meritum
+                <lb ed="#D" n="131"/>suum amisisse putauerat, si Gregorio aequaretur,
+                <lb ed="#D" n="132"/>orare coepit vt cum eo mansionem percipere
+                mere<lb ed="#D" n="133" break="no"/>retur. Miratus est iste Eremita, quod Gregorius
+                Pa<lb ed="#D" n="134" break="no"/>pa ei aequaretur in gloria: Ego autem vt pusillus
+                in<lb ed="#D" n="135" break="no"/>genio vehementer stuperem, quod Eremita idiota
+                <lb ed="#D" n="136"/>&amp; simplex quieti suae solum vacans, non doctrinae
+                <lb ed="#D" n="137"/>proximorum, aequaretur Gregorio in gloria, qui
+                <lb ed="#D" n="138"/>summo Pontifi catu fungens in tanta humilitate, vt
+                <lb ed="#D" n="139"/>pene nullus humilior, tanta liberalitate profusus,
+                <lb ed="#D" n="140"/>in tantis diuitijs, vt nullius inopis obliuisceretut
+                <pb ed="#D" n="481"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>tanta deuotione fungens, vt officium &amp; cantum
+                <lb ed="#D" n="2"/>Ecclesiasticum ordinaret, tanta doctrina repletus
+                <lb ed="#D" n="3"/>cum miraculis, vt tot libros, &amp; tam vtiles
+                compo<lb ed="#D" n="4" break="no"/>neret, tantis aduersitatibus Longobardorum &amp;
+                <lb ed="#D" n="5"/>Imperatorum lacessitus, tot corporis continuis
+                <lb ed="#D" n="6"/>quasi doloribus vexatus, patientissime omnia
+                suf<lb ed="#D" n="7" break="no"/>ferret, nisi mente tenerem quia spirituum
+                ponde<lb ed="#D" n="8" break="no"/>rator est Dominus, qui sua munera vt vult diuidit,
+                <lb ed="#D" n="9"/>dat cui vult, &amp; quantum vult sine cuiuscunque
+                <lb ed="#D" n="10"/>acceptione personae. Nec enim pro qualitate
+                nobi<lb ed="#D" n="11" break="no"/>litatis, nec quantitate dignitatis, aut scientiae, vel
+                <lb ed="#D" n="12"/>doctrinae, &amp; fructificationis in populo, vel labore
+                <lb ed="#D" n="13"/>corporis, praemij magnitudinem essentialis reddit:
+                <lb ed="#D" n="14"/>sed secundum amplitudinem charitatis. Et cum
+                <lb ed="#D" n="15"/>eodem gradu charitatis vnus infimae conditionis
+                <lb ed="#D" n="16"/>&amp; modicae scientiae pauaea ad extra operatur,
+                al<lb ed="#D" n="17" break="no"/>ter vero in magna dignitate etiam Ecclesiastica
+                <lb ed="#D" n="18"/>plurima agit proximis vtilissima, &amp; cum
+                conuer<lb ed="#D" n="19" break="no"/>sione multorum sua doctrina &amp; miraculis,
+                secun<lb ed="#D" n="20" break="no"/>dum regulam diuinae iustitiae aequali praemio
+                essen<lb ed="#D" n="21" break="no"/>tiali ambo perfruentur.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3602">Nec ab hac sententia
+                do<lb ed="#D" n="22" break="no"/>ctorum dissonat quod ait Apostolus 1. Corint. 3.
+                Vnus<lb ed="#D" n="23" break="no"/>quisque secundum suum laborem mercedem
+                acci<lb ed="#D" n="24" break="no"/>piet. Hoc est verum, quantum ad praemium
+                acci<lb ed="#D" n="25" break="no"/>dentale, vt qui plus laborauerit &amp; fructificauerit,
+                <lb ed="#D" n="26"/>plus praemij accidentalis percipiet. Hactenus Diu.
+                <lb ed="#D" n="27"/>Antoninus. Qui vero plura videre voluerit de hac
+                <lb ed="#D" n="28"/>certissima veritate, legat nostra commentaria quae
+                <lb ed="#D" n="29"/>paulo ante citauimus. Inepte ergo &amp; perperam
+                ci<lb ed="#D" n="30" break="no"/>tant aduersus hanc sententiam, canones Concilij
+                <lb ed="#D" n="31"/>Tridentini, in quibus contra Lutheranos definitum
+                <lb ed="#D" n="32"/>est in Sess. 6. in can. 24. Si quis dixerit iustitiam
+                ac<lb ed="#D" n="33" break="no"/>ceptam non conseruari atque etiam augeri coram
+                <lb ed="#D" n="34"/>Deo per bona opera, sed opera ipsa fructus
+                solum<lb ed="#D" n="35" break="no"/>modo, &amp; signa esse iustificationis adeptae, non autem
+                <lb ed="#D" n="36"/>ipsius augendae causam, anathema sit. Etenim
+                Con<lb ed="#D" n="37" break="no"/>cilium non condistinguit opera quae imperantur ab
+                <lb ed="#D" n="38"/>actu charitatis, ab ipso actu charitatis a quo
+                impe<lb ed="#D" n="39" break="no"/>rantur. Habent enim se adinuicem sicut corpus &amp;
+                ani<lb ed="#D" n="40" break="no"/>ma. Ita prorsus vt nomine boni operis vtrumque
+                <lb ed="#D" n="41"/>simul oporteat intelligere. Est enim charitas vita
+                bo<lb ed="#D" n="42" break="no"/>norum operum cum faciat ipsa attingere finem
+                vl<lb ed="#D" n="43" break="no"/>timum. Et idcirco, quo maior est dilectio,
+                pretio<lb ed="#D" n="44" break="no"/>siora sunt opera ad assecutionem praemij essentialis,
+                <lb ed="#D" n="45"/>quod consistit in fruitione vltimi finis: quamuis ex
+                <lb ed="#D" n="46"/>proprio obiecto non sint tam excellentia sicut alia
+                <lb ed="#D" n="47"/>opera, quae cum aliquali charitate aut etiam
+                mino<lb ed="#D" n="48" break="no"/>ri fiunt. Quod quidem, exemplo posito verificatur.
+                <lb ed="#D" n="49"/>Si quise n. dederit potum aquae frigidae cum
+                dile<lb ed="#D" n="50" break="no"/>ctione vt decem, &amp; alius patiatur martyrium cum
+                <lb ed="#D" n="51"/>aequali dilectione, aequales erunt in praemio
+                essen<lb ed="#D" n="52" break="no"/>tiali: quamuis in praemio accidentali excedat martyr
+                <lb ed="#D" n="53"/>propter executionem, &amp; difficultatem operis.
+                Af<lb ed="#D" n="54" break="no"/>ferunt etiam alium canonem;2. vbi dicitur. Siquis
+                <lb ed="#D" n="55"/>dizerit hominis iustificati bona opera, ita esse dona
+                <lb ed="#D" n="56"/>Dei, vt non sint etiam bona ipsius iustificati merita,
+                <lb ed="#D" n="57"/>aut ipsum iustificatum operibus, quae ab eo per Dei
+                <lb ed="#D" n="58"/>gratiam &amp; Iesu Christi meritum, cuius viuum
+                <lb ed="#D" n="59"/>membrum est, fiunt, non vere mereri augmentum
+                <lb ed="#D" n="60"/>gratiae, vitam aeternam, &amp; ipsius vitae aeternae, (si
+                ta<lb ed="#D" n="61" break="no"/>men in gratia decesserit) consequutionem, atque
+                <lb ed="#D" n="62"/>ctiam gloriae augmentum, Anathema sit. Hic ca
+                <lb ed="#D" n="63"/>non quatenus affertur aduersus praedictam
+                doctri<lb ed="#D" n="64" break="no"/>nam de operibus imperatis a charitate, similem
+                ha<lb ed="#D" n="65" break="no"/>bet &amp; planissimam intelligentiam, ei quam
+                assigna<lb ed="#D" n="66" break="no"/>uimus modo canoni 24.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3702">
+                At vero quatenus a
+                qui<lb ed="#D" n="67" break="no"/>busdam affertur aduersus doctrinam D. Tho. quam
+                <lb ed="#D" n="68"/>tenuit in secundo libro Sententiarum d. 27. quest. 1.
+                <lb ed="#D" n="69"/>ar. 5. ad secundum. Vbi ait, quod non quilibet actus
+                <lb ed="#D" n="70"/>charitatis meretur augmentum gratiae videlicet si
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>sit remissior, quam habitus praeexistens; quam
+                qui<lb ed="#D" n="72" break="no"/>dem sententiam in praedictis meis commentarijs in
+                <lb ed="#D" n="73"/>2. 2. quaestione 24 art. 6. dub. 2. col. 894. reruli,
+                <lb ed="#D" n="74"/>simul cum alia, ex lib. 1. sententiarum d. 17. q. 2. ar.
+                <lb ed="#D" n="75"/>5. vbi inter alia expresse dicit in solutione ad
+                quin<lb ed="#D" n="76" break="no"/>tum, quod quando est talis actus charitatis, qualis
+                <lb ed="#D" n="77"/>requiritur ad augmentum charitatis, tunc etiam
+                <lb ed="#D" n="78"/>augetur praemium substantiale, quod debetur
+                cha<lb ed="#D" n="79" break="no"/>ritati maiori. Non autem omnes actus charitatis
+                <lb ed="#D" n="80"/>sunt tales, &amp; ideo ad multitudinem actuum non
+                <lb ed="#D" n="81"/>sequitur de necessitate augmentum praemij
+                sub<lb ed="#D" n="82" break="no"/>stantialis. Haec Diuus Thomas quam sententiam,
+                <lb ed="#D" n="83"/>seu potius, quem modum loquendi, ego non sum
+                <lb ed="#D" n="84"/>sequutus in praedictis commentarijs: sed solum in
+                <lb ed="#D" n="85"/>quadam secunda conclusione resolutionis
+                difficul<lb ed="#D" n="86" break="no"/>tatis contendo eripere illam ab errore aut
+                temeri<lb ed="#D" n="87" break="no"/>tate, quamuis non tam proprie loquatur &amp; tam
+                <lb ed="#D" n="88"/>conformiter cum modo loquendi praedidi
+                ca<lb ed="#D" n="89" break="no"/>nonis 32. vt satis illic explicaui in tertia
+                conclu<lb ed="#D" n="90" break="no"/>sione.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3760">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Non possum ergo non mirari, quod quidam
+                <lb ed="#D" n="92"/>Theologus in suis commentarijs interpollatis, quae
+                <lb ed="#D" n="93"/>in primam partem edidit tot excitat tragoedias, yt
+                <lb ed="#D" n="94"/>sententiam sancti Thomae praedictam velit
+                proba<lb ed="#D" n="95" break="no"/>re, non posse salua fide sustineri, quod quidem
+                mi<lb ed="#D" n="96" break="no"/>hi ridiculum est, Veneror enim doctrinam D. Th.
+                <lb ed="#D" n="97"/>in ijs quae ad dogmata pertinent: vtpote a Summo
+                <lb ed="#D" n="98"/>Pont. in Bulla canonizationis illius canonizatam.
+                <lb ed="#D" n="99"/>Ait enim Pontifex, quod nemo qui illam sequutus est
+                <lb ed="#D" n="100"/>in errorem incidit. Solutio igitur quae a nobis in
+                <lb ed="#D" n="101"/>praefato loco assignata est, legitima est. Concilium.
+                <lb ed="#D" n="102"/>n. nihil intendit determinare contra opiniones
+                <lb ed="#D" n="103"/>quae inter Catholicos doctores de augmento
+                cha<lb ed="#D" n="104" break="no"/>ritatis &amp; gratiae versabantur. Sed obijcit
+                praedi<lb ed="#D" n="105" break="no"/>ctus commentator se quidem ita fateri, quod
+                ni<lb ed="#D" n="106" break="no"/>hil determinat Concilium contra opiniones.
+                Caeto<lb ed="#D" n="107" break="no"/>rum illa non esse opinionem, sed temeritatem. Ego
+                <lb ed="#D" n="108"/>vero maiorem temeritatem existimo doctrinam
+                <lb ed="#D" n="109"/>Diui Thomae, temeritatis arguere. Iterum etiam
+                <lb ed="#D" n="110"/>mirabilem responsionem profert aduersus quandam
+                <lb ed="#D" n="111"/>communem doctrinam Theologorum. Videlicet,
+                <lb ed="#D" n="112"/>quod mens Conciliorum &amp; canonum sumi debet
+                <lb ed="#D" n="113"/>ex intelligentia erroris, quem damnare intendunt.
+                <lb ed="#D" n="114"/>Cum igitur Lutheranorum error sit quod omnes
+                <lb ed="#D" n="115"/>iusti sunt aequaliter iusti per iustitiam Christi
+                ex<lb ed="#D" n="116" break="no"/>trinsecus imputatam &amp; quod opera iustorum
+                so<lb ed="#D" n="117" break="no"/>lummodo sunt signa adeptae iustificationis, talem
+                <lb ed="#D" n="118"/>errorem sufficienter destruit Concilium
+                Triden<lb ed="#D" n="119" break="no"/>tinum, etiamsi vera esset opinio, quod actibus
+                <lb ed="#D" n="120"/>charitatis remissis non meretur homo
+                augmen<lb ed="#D" n="121" break="no"/>tum charitatis &amp; gratiae, vel praemij essentialis,
+                <lb ed="#D" n="122"/>Respondet itaque praedictus Theologus, quod
+                e<lb ed="#D" n="123" break="no"/>tiam Lutherani errant in eo quod aiunt, quod in
+                <lb ed="#D" n="124"/>quolibet opere homo iustus peccat, &amp; quod
+                con<lb ed="#D" n="125" break="no"/>tra hunc errorem etiam praedictus canon statuitur.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3839">
+                <lb ed="#D" n="126"/>Attende obsecro, Candide Lector, quomodo iste
+                <lb ed="#D" n="127"/>error expressissime in canone 25. damnetur, vbi
+                di<lb ed="#D" n="128" break="no"/>citur: Siquis in quolibet bono opere iustum
+                sal<lb ed="#D" n="129" break="no"/>tem venialiter peccare dixerit, aut (quod
+                intoleram<lb ed="#D" n="130" break="no"/>bilius est) mortaliter, atque ideo poenas aeternas
+                <lb ed="#D" n="131"/>mereri, tantumque ob id non damnari, quia Deus
+                <lb ed="#D" n="132"/>ca operasnon imputet ad damnationem, Anathema
+                <lb ed="#D" n="133"/>sit. Non igitur intelligentia canonisa, ea est, quam
+                <lb ed="#D" n="134"/>praedictus Theologus fingit, scilicet, quod homo
+                <lb ed="#D" n="135"/>iustus tantum abest vt peccet in huiusmodi
+                operi<lb ed="#D" n="136" break="no"/>bus, quod etiam in omnibus illis mereatur
+                augmen<lb ed="#D" n="137" break="no"/>tum gratiae &amp; gloriae. Est itaque legitima
+                intelligen<lb ed="#D" n="138" break="no"/>tia Concilij, quam nos in loco supra citato
+                assigna<lb ed="#D" n="139" break="no"/>uimus. Quemadmodum enil in capitulo, a
+                quo<lb ed="#D" n="140" break="no"/>dam ludeo de consecratione, distinctione 4. definit
+                <pb ed="#D" n="482"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Pontifex, quod si Iudaeus in nomine sanctae Trini.
+                <lb ed="#D" n="2"/>tatis, vel tantum in Christi nomine baptizauit
+                <lb ed="#D" n="3"/>quosdam, constat eos non esse de nouo
+                baptizan<lb ed="#D" n="4" break="no"/>dos: non intendit definire sufficientem esse formam
+                <lb ed="#D" n="5"/>baptismi in nomine Christi: sed solum
+                interroga<lb ed="#D" n="6" break="no"/>batur, si valeret baptismus, quoniam a Iudaeo
+                col<lb ed="#D" n="7" break="no"/>latus fuerat. Et propterea dicunt Theologi, quod
+                <lb ed="#D" n="8"/>non definit suffeientem esse formam baptismi,
+                tan<lb ed="#D" n="9" break="no"/>eum in nomine Christi. Sic etiam non mirum est,
+                <lb ed="#D" n="10"/>si praedicti Canonis 32. intelligentiam asseramus,
+                <lb ed="#D" n="11"/>non contrarianri Theologorum opinionibus. Fuisse
+                <lb ed="#D" n="12"/>autem opinionem communem, quod non quolibet
+                <lb ed="#D" n="13"/>actu charitatis meretur homo charitatis
+                augmen<lb ed="#D" n="14" break="no"/>tum, constat. Siquidem Diuus Thomas illam
+                te<lb ed="#D" n="15" break="no"/>nuit in sententijs, vbi communes opiniones
+                seque<lb ed="#D" n="16" break="no"/>batur. Quam etiam sententiam sequutus suit
+                Du<lb ed="#D" n="17" break="no"/>randus in1. sententiarum distinct. 17. quaestio. 8.
+                <lb ed="#D" n="18"/>&amp; Magister Cano praecepror meus, qui legerat
+                Ses<lb ed="#D" n="19" break="no"/>sionem sextam Concilij Tridentini, dictauit in
+                <lb ed="#D" n="20"/>gymnasio Salmanticensi, probabile esse, secundum
+                <lb ed="#D" n="21"/>sententiam S. Thomae, quod per actus remissos
+                <lb ed="#D" n="22"/>charitatis non meretur homo augmentum gloriae
+                <lb ed="#D" n="23"/>essentialis.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e3928">
+                Caeterum ego teneo cum D. Th. in sua
+                <lb ed="#D" n="24"/>summa Theologica quod quolibet actu charitatis
+                <lb ed="#D" n="25"/>meretur homo augmentum charitatis &amp; gratiae, &amp;
+                <lb ed="#D" n="26"/>gloriae: sed tamen non quolibet actu charitatis
+                au<lb ed="#D" n="27" break="no"/>getur charitas &amp; gratia, sed solum per actus
+                inten<lb ed="#D" n="28" break="no"/>siores, quam habitus praeexistens Quomodo autem
+                <lb ed="#D" n="29"/>haec inter sese cohaereant abunde satis explicatum
+                <lb ed="#D" n="30"/>dedimus super articulum sextum, quaestionis 24 in
+                <lb ed="#D" n="31"/>2. 2. Quam nostram sententiam doctissimi
+                Theo<lb ed="#D" n="32" break="no"/>logi in Hispania (exceptis aemulis) dixerunt esse
+                <lb ed="#D" n="33"/>sententiam antiquorum Thomistarum. Alij vero
+                <lb ed="#D" n="34"/>me demonstratignem fecisse quod haec sit sententia
+                <lb ed="#D" n="35"/>D. Thomae in sua summa Theologica, &amp; ita in
+                <lb ed="#D" n="36"/>contmentarijs super Paulum. Id quod ego ita
+                om<lb ed="#D" n="37" break="no"/>nino existimo. Alij vero aiunt valde probabile esse,
+                <lb ed="#D" n="38"/>hanc esse sententiam S. Thomae, quamuis ipsi
+                ali<lb ed="#D" n="39" break="no"/>ter opinantur. Alij tandem ex nostris discipulis
+                <lb ed="#D" n="40"/>facrae Theologiae praeceptores acutissimi &amp;
+                do<lb ed="#D" n="41" break="no"/>ctissimi omnes fere hanc sententiam
+                amplectun<lb ed="#D" n="42" break="no"/>tur, &amp; docent, &amp; in publicis disputatiombus
+                de<lb ed="#D" n="43" break="no"/>fendunt. Quid ergo est quod praedictus I
+                heolo<lb ed="#D" n="44" break="no"/>gus ait se tenere sententiam cum Catholicis
+                Theo<lb ed="#D" n="45" break="no"/>logis? Quasi vero isti non sint. Sed operaepretium
+                <lb ed="#D" n="46"/>est in gratiam discipulorum aduertere, quomodo
+                <lb ed="#D" n="47"/>in constructione literae canonis praedicti 52. velint
+                <lb ed="#D" n="48"/>aemuli caecutire. Cum enim dicitur in illo canone per
+                <lb ed="#D" n="49"/>parentesim (si tamen in gratia decesserit) volunt ea
+                <lb ed="#D" n="50"/>verba accommodare ad alia quae sequuntur,
+                At<lb ed="#D" n="51" break="no"/>que etiam gloriae augmentum. Et aiunt, quod in
+                <lb ed="#D" n="52"/>alia vita recipiet iustus augmentum gloriae
+                essen<lb ed="#D" n="53" break="no"/>tialis, quam per quaelibet opera etiam ex
+                charita<lb ed="#D" n="54" break="no"/>te remissa, facta meruit. Cum tamen id quod
+                dici<lb ed="#D" n="55" break="no"/>tur, atque etiam gloriae augmentum, obiectum sit
+                <lb ed="#D" n="56"/>verbi mereri, sic enim habet canon. Non vere mereri
+                <lb ed="#D" n="57"/>augmentum gratiae vitam aeternam &amp; ipsius vitae
+                ae<lb ed="#D" n="58" break="no"/>ternae (si tamen in gratia decesserit)
+                consecutio<lb ed="#D" n="59" break="no"/>nem, atque etiam gloriae augmentum, anathema sit.
+              </p>
+              <p xml:id="dbzsth-b2l9oi-d1e4009">
+                <lb ed="#D" n="60"/>Itaque illud (Si tamen in gratia decesserit)
+                determi<lb ed="#D" n="61" break="no"/>nat consequutionem vitae aeternae. Caeterum illud,
+                <lb ed="#D" n="62"/>Atque etiam gloriae augmentum, non potest
+                con<lb ed="#D" n="63" break="no"/>gruo in bona grammatica referri ad
+                consequutio<lb ed="#D" n="64" break="no"/>nem, Non enim congrua loquutio est, meretur
+                ho<lb ed="#D" n="65" break="no"/>mo consequutionem gloriae augmentum, sed
+                opor<lb ed="#D" n="66" break="no"/>tebat dicere, meretur homo consequutionem
+                au<lb ed="#D" n="67" break="no"/>gmenti gloriae. Praedictus etiam Theologus in
+                octa<lb ed="#D" n="68" break="no"/>ua conclusione, non refert fideliter verba Concilij
+                <lb ed="#D" n="69"/>dicit enim ille in s. 2. in fine. Et in Concil.
+                Triden<lb ed="#D" n="70" break="no"/>tino loco citato, expresse, &amp; euidenter dicitur,
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>quod quolibet opere meritorio meretur homo
+                au<lb ed="#D" n="72" break="no"/>gmentum gloriae &amp; vitae aeternae, &amp; eiusdem
+                au<lb ed="#D" n="73" break="no"/>gmenti consequutionem, si tamen in gratia
+                deces<lb ed="#D" n="74" break="no"/>serit. Haec ille. Cum tamen in canone non
+                habea<lb ed="#D" n="75" break="no"/>tur quolibet, neque dicitur augmentum vitae
+                aeter<lb ed="#D" n="76" break="no"/>nae; sed vitae aeternae consequutionem, neque
+                dici<lb ed="#D" n="77" break="no"/>tur, eiusdem augmenti consequutionem, sed quod
+                <lb ed="#D" n="78"/>meretur homo gloriae augmentum. Vnde constat,
+                <lb ed="#D" n="79"/>quam pro suo libito Canonem nouum fecerit, &amp;
+                <lb ed="#D" n="80"/>explicare intenderit. Et qui verba Concilij ita
+                in<lb ed="#D" n="81" break="no"/>uertit, non mirum est, si nostram sententiam
+                inter<lb ed="#D" n="82" break="no"/>dum aliter referat, &amp; licet verum esset, quod in
+                con<lb ed="#D" n="83" break="no"/>cilio diceretur quod per quodlibet bonum opus
+                me<lb ed="#D" n="84" break="no"/>reretur homo, si tamen in gratia decesserit; non solum
+                <lb ed="#D" n="85"/>gloriae consequutionem; sed etiam augmenti gloriae
+                <lb ed="#D" n="86"/>consecutionem, non statim sequitur, quod fit
+                conse<lb ed="#D" n="87" break="no"/>cutio augmenti gloriae essentialis. Etenim nomine
+                <lb ed="#D" n="88"/>gloriae non solum essentialis, sed etiam accidentalis
+                po<lb ed="#D" n="89" break="no"/>test mrelligi. Nos autem cum D. Th. cuilibet operi
+                <lb ed="#D" n="90"/>bono asserimus correspondere praeter praemium
+                es<lb ed="#D" n="91" break="no"/>sentiale, quod commensuratur charitati, etiam
+                acci<lb ed="#D" n="92" break="no"/>dentale, quod respondet operibus aliarum
+                virtu<lb ed="#D" n="93" break="no"/>tum ex obiecto proprio specifico &amp; propter
+                execu<lb ed="#D" n="94" break="no"/>tionem &amp; exercitium operis. Atque ita semper
+                ve<lb ed="#D" n="95" break="no"/>ricabatur, quod qui cum aequali charitate plura
+                <lb ed="#D" n="96"/>vel maiora opera facit, quam alter, habebit
+                ma<lb ed="#D" n="97" break="no"/>iorem gloriam saltem accidentalem. Reliqua quae
+                <lb ed="#D" n="98"/>in hac difficultate dubiranda occurrerint,
+                inue<lb ed="#D" n="99" break="no"/>niet lector in nostris commentarijs super 2. 2. Nec
+                <lb ed="#D" n="100"/>enim hoc in loco de augmento charitatis
+                mentio<lb ed="#D" n="101" break="no"/>ne fecissem nisi aduersariorum calumniae me
+                co<lb ed="#D" n="102" break="no"/>gerent simplicibus Theologis satisfacere, &amp; sancti
+                <lb ed="#D" n="103"/>Doctoris doctrinam a temeritate calumniatorum
+                <lb ed="#D" n="104"/>defendere. Quod si aliquis ex nostrae familiae iam
+                <lb ed="#D" n="105"/>defunctis aliter senserit &amp; nimius censor extiterit,
+                <lb ed="#D" n="106"/>nihil mea interest: non enim ille nostra scripta
+                le<lb ed="#D" n="107" break="no"/>gerat, neque testimonia Diu. Thomae
+                aduerte<lb ed="#D" n="108" break="no"/>rat. Quin etiam oppono sapientissimi Magistri
+                <lb ed="#D" n="109"/>Fratris Didaci de Chaues olim praeceptoris mei,
+                <lb ed="#D" n="110"/>nunc autem Catholici Regis Philippi I I. a sacris
+                <lb ed="#D" n="111"/>confessionibus, censuram, qui mea commentaria
+                <lb ed="#D" n="112"/>ex Regio mandato vidit &amp; approbauit,
+                speciali<lb ed="#D" n="113" break="no"/>ter in hoc puncto de augmento charitatis,
+                testi<lb ed="#D" n="114" break="no"/>monijs Diu. Thom. conuictus. Sed de his plus
+                <lb ed="#D" n="115"/>satis.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

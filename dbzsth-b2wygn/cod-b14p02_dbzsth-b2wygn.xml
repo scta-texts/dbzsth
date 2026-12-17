@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 109</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 109</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="535"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2wygn"><!-- p1q109 -->
+        <head xml:id="dbzsth-b2wygn-Hd1e101">Quaestio 109</head>
+        <head xml:id="dbzsth-b2wygn-Hd1e103" type="question-title">De ordinatione malorum angelorum</head>
+        <p xml:id="dbzsth-b2wygn-d1e106">
+          <lb ed="#D" n="41"/>QVAESTIO CIX.
+          <lb ed="#D" n="42"/>De ordinatione malorum
+          <lb ed="#D" n="43"/>angelorum.
+        </p>
+        <p xml:id="dbzsth-b2wygn-d1e115">
+          <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est de ordinatione
+          <lb ed="#D" n="45"/>malorum angelorum.
+        </p>
+        <div xml:id="dbzsth-b2wygn-Dd1e123">
+          <head xml:id="dbzsth-b2wygn-Hd1e125">Expositio quaestionis</head>
+          <p xml:id="dbzsth-b2wygn-d1e127">
+            <lb ed="#D" n="46"/>Expositio Quaestionis.
+          </p>
+          <p xml:id="dbzsth-b2wygn-d1e132">
+            <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="initial"/> Collige quatuor conclusiones ex tota
+            quae<lb ed="#D" n="48" break="no"/>stione.
+          </p>
+          <p xml:id="dbzsth-b2wygn-d1e140">
+            <lb ed="#D" n="49"/>PRIMA CONCLVSIO.
+            <lb ed="#D" n="50"/>Si considerentur ordines secundum id quod
+            <lb ed="#D" n="51"/>est naturae, daemones adhuc sunt in ordinibus quia
+            <lb ed="#D" n="52"/>naturalia non amiserunt.
+          </p>
+          <p xml:id="dbzsth-b2wygn-d1e151">
+            <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+            <lb ed="#D" n="54"/>Quae sequitur ex praecedenti. In daemonibus
+            <lb ed="#D" n="55"/>est praelatio superiorum in inferiores.
+          </p>
+          <p xml:id="dbzsth-b2wygn-d1e162">
+            <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+          </p>
+          <p xml:id="dbzsth-b2wygn-d1e168">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> In daemonibus proprie loquendo non est
+            illu<lb ed="#D" n="58" break="no"/>minatio quia nullus intendit ordinare alium in
+            <lb ed="#D" n="59"/>Deum.
+          </p>
+          <p xml:id="dbzsth-b2wygn-d1e180">
+            <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> QVARTA CONCLVSIO.
+            <lb ed="#D" n="61"/>Omnes angeli boni habent praelationem supra
+            <lb ed="#D" n="62"/>daemones.
+          </p>
+          <div xml:id="dbzsth-b2wygn-Dd1e190">
+            <head xml:id="dbzsth-b2wygn-Hd1e192">Dubium 1</head>
+            <head xml:id="dbzsth-b2wygn-Hd1e194" type="question-title">An secundum naturales perfectiones sit unus ordo malorum et bonorum angelorum</head>
+            <p xml:id="dbzsth-b2wygn-d1e197">
+              <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Circa primam conclusionem quaeri potest, An
+              <lb ed="#D" n="64"/>secundum naturales perfectiones sit vnus
+              or<lb ed="#D" n="65" break="no"/>do malorum &amp; bonorum angelorum? Arguitur
+              pri<lb ed="#D" n="66" break="no"/>mo pro parte affirmatiua. Quia secundum naturam
+              <lb ed="#D" n="67"/>non sunt angeli mutati: sed secundum naturam
+              <lb ed="#D" n="68"/>suam a principio omnis exercitus angelorum
+              adu<lb ed="#D" n="69" break="no"/>nabatur secundum suos ordines naturales, ergo &amp;
+              <lb ed="#D" n="70"/>nunc manet idem ordo naturae.
+            </p>
+            <p xml:id="dbzsth-b2wygn-d1e218">
+              <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Angeli boni olim fuerunt inferiores
+              <lb ed="#D" n="72"/>secundum naturam alijs qui ceciderunt, ergo &amp;
+              <lb ed="#D" n="73"/>nunc manent inferiores, ac per consequens, vnus
+              <lb ed="#D" n="74"/>erit ordo secundum naturam, iuxta quem videtur,
+              <lb ed="#D" n="75"/>quod nunc etiam illuminentur boni angeli a malis
+              <lb ed="#D" n="76"/>sicut olim illuminabantur. Sed in oppositum est,
+              <lb ed="#D" n="77"/>quod videretur indecentissimum vt boni angeli &amp;
+              <lb ed="#D" n="78"/>beati ab inimicis Dei illuminarentur in aliquo.
+            </p>
+            <p xml:id="dbzsth-b2wygn-d1e239">
+              <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc breuiter respondetur, quod ordines
+              <lb ed="#D" n="80"/>angelorum dupliciter possunt considerari. Vno
+              mo<lb ed="#D" n="81" break="no"/>do quantum ad officia &amp; functiones: Altero modo
+              <lb ed="#D" n="82"/>possunt considerari radicaliter quantum ad primam
+              <lb ed="#D" n="83"/>naturae perfectionem, scilicet, quantum ad essentias
+              <lb ed="#D" n="84"/>&amp; potentias naturales. Dico igitur, quod si
+              prio<lb ed="#D" n="85" break="no"/>re modo considerentur, diuersi sunt ordines
+              om<lb ed="#D" n="86" break="no"/>nes bonorum &amp; malorum angelorum, ita vt
+              nul<lb ed="#D" n="87" break="no"/>lus bonus pertineat ad ordinem mali. Probatur
+              <lb ed="#D" n="88"/>Quia minimus angelus bonus habet praelationem
+              <lb ed="#D" n="89"/>super omnes malos, ergo quantum ad exercitium
+              <lb ed="#D" n="90"/>operationum non poterit illuminari a malo
+              ange<lb ed="#D" n="91" break="no"/>lo. Deinde probatur. Quoniam pertinet ad poenam
+              <lb ed="#D" n="92"/>daemonum vt etiam in naturalibus actionibus
+              pri<lb ed="#D" n="93" break="no"/>uati sint a consortio bonorum angelorum, sicut
+              o<lb ed="#D" n="94" break="no"/>dio habent ipsum naturae authorem. Solum igitur
+              <lb ed="#D" n="95"/>angeli boni poterunt demones coercere &amp; affligere
+              <lb ed="#D" n="96"/>vt ministri Dei, non autem ab eis quidquam
+              reci<lb ed="#D" n="97" break="no"/>piunt. Dico secundo, quod si ordines
+              consideren<lb ed="#D" n="98" break="no"/>tur secundo illo modo, potest dici quod boni &amp;
+              <lb ed="#D" n="99"/>mali pertinent ad eosdem ordines. Sed quia
+              simpli<lb ed="#D" n="100" break="no"/>citer loquendo ordines &amp; hierarchie distinguuntur
+              <lb ed="#D" n="101"/>ex officijs, ideo boni &amp; mali angeli non pertinent
+              <lb ed="#D" n="102"/>ad eosdem ordines.
+            </p>
+            <p xml:id="dbzsth-b2wygn-d1e296">
+              <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur, quod
+              <lb ed="#D" n="104"/>quamuis daemones non amiserint naturalia
+              quan<lb ed="#D" n="105" break="no"/>tum ad substantiam, tamen, quantum ad
+              operatio<lb ed="#D" n="106" break="no"/>nes impediti sunt in multis, tum ex malitia sua, tum
+              <lb ed="#D" n="107"/>etiam propter ordinem iustitiae diuinae v. g. antea
+              <lb ed="#D" n="108"/>poterant diligere Deum amore naturali bono, iam
+              <lb ed="#D" n="109"/>vero propter malitiam suam in qua sunt obstinati
+              <lb ed="#D" n="110"/>odio habent illum. Similiter propter ordinem
+              di<lb ed="#D" n="111" break="no"/>uinae iustitiae priuantur, ne exerceant operationes
+              <lb ed="#D" n="112"/>in alios angelos, quas naturaliter poterant
+              exer<lb ed="#D" n="113" break="no"/>cere.
+            </p>
+            <p xml:id="dbzsth-b2wygn-d1e323">
+              <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur quod quantum
+              at<lb ed="#D" n="115" break="no"/>tinet ad naturalem illuminationem eo pacto quo
+              <lb ed="#D" n="116"/>circa naturalia supra diximus, angelos ab angelis
+              <lb ed="#D" n="117"/>illuminari posse, iam olim quando simul creati sunt
+              <lb ed="#D" n="118"/>talem illuminationem receperunt, &amp; deinde dono
+              <lb ed="#D" n="119"/>gratiae &amp; gloriae factum est, vt etiam cadentibus
+              su<lb ed="#D" n="120" break="no"/>perioribus angelis, inferiores boni nihil ex illorum
+              <lb ed="#D" n="121"/>casu amisissent.
+            </p>
+            <p xml:id="dbzsth-b2wygn-d1e344">
+              <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Circa tertiam conclusionem potest esse
+              obie<lb ed="#D" n="123" break="no"/>ctio. Quoniam sequitur ex illa, quod homo malus
+              <lb ed="#D" n="124"/>non dicatur illuminare populum Christianum,
+              <pb ed="#D" n="536"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>etiamsi Euangelicam doctrinam praedicet &amp;
+              expli<lb ed="#D" n="2" break="no"/>cet. Probatur a simili ratione, quia malus homo non
+              <lb ed="#D" n="3"/>linrendit ordinare alios in Deum, sed solum habet
+              <lb ed="#D" n="4"/>pro vltimo fine vanam gloriam, vel bona
+              tempora<lb ed="#D" n="5" break="no"/>lia. Ad hoc respondetur, quod malus homo
+              prae<lb ed="#D" n="6" break="no"/>dicans Euangelium dupliciter se potest habere.
+              V<lb ed="#D" n="7" break="no"/>no modo non intendens aliquem malum finem sua
+              <lb ed="#D" n="8"/>praedicatione, &amp; tunc cius praedicatio bonum opus
+              <lb ed="#D" n="9"/>est ex obiecto, neque vitiatur aliqua mala
+              circunstan<lb ed="#D" n="10" break="no"/>tia, quamuis non sit meritorium vitae aeternae, quia
+              <lb ed="#D" n="11"/>operans nom est in gratia. Altero modo potest se
+              <lb ed="#D" n="12"/>habererintendendo aliquem malum finem, &amp; hoc
+              <lb ed="#D" n="13"/>dupliciter, vno modo vt praedicator intendat
+              va<lb ed="#D" n="14" break="no"/>nar gloriam, vel aliquod aliud bonum sibi,
+              tan<lb ed="#D" n="15" break="no"/>quam vltimum finem, &amp; tunc erit mortale
+              pecca<lb ed="#D" n="16" break="no"/>tum eius praedicatio propter malam circunstantiam
+              <lb ed="#D" n="17"/>finis. Potest etiam sua praedicatione intendere
+              a<lb ed="#D" n="18" break="no"/>uertere homines a Deo dicendo aliqua vera, vt
+              po<lb ed="#D" n="19" break="no"/>stea inducat ad falsitatem vel ad peccatum.
+              Dicen<lb ed="#D" n="20" break="no"/>dum ergo videtur quod primo illo modo talis
+              prae<lb ed="#D" n="21" break="no"/>dicator illuminat populum, &amp; probari potest ex
+              il<lb ed="#D" n="22" break="no"/>lo Apostoli ad Philippenses I. Quidam quidem &amp;
+              <lb ed="#D" n="23"/>propter inuidiam &amp; contentionem, quidam autem
+              <lb ed="#D" n="24"/>&amp; propter bonam voluntatem Christum
+              praedi<lb ed="#D" n="25" break="no"/>cant. Quid enim? dum omni modo siue per
+              occa<lb ed="#D" n="26" break="no"/>sionem, siue per veritatem Christus annuntietur,
+              <lb ed="#D" n="27"/>&amp; in hoc gaudeo &amp; gaudebo. Ex hoc sequitur,
+              <lb ed="#D" n="28"/>quod non solum quando homo peccator bona
+              in<lb ed="#D" n="29" break="no"/>tentione praedicat Christum, sed etiam quando
+              <lb ed="#D" n="30"/>propter inuidiam &amp; contentionem, potest
+              illumi<lb ed="#D" n="31" break="no"/>nare populum.
+            </p>
+            <p xml:id="dbzsth-b2wygn-d1e426">
+              Caeterum, quando per suam
+              praedi<lb ed="#D" n="32" break="no"/>cationem intendit auertere homines a Deo summo
+              <lb ed="#D" n="33"/>bono, vel summa veritate, non est dicendus
+              illumi<lb ed="#D" n="34" break="no"/>nare, sed potius exercere officium Satanae, qui
+              <lb ed="#D" n="35"/>rransfigurat se in angelum lucis, vt inducat
+              falsita<lb ed="#D" n="36" break="no"/>tem.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

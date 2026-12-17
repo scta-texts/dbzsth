@@ -1,0 +1,848 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 7</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 7</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="130"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a24gg1"><!-- p1q7 -->
+        <head xml:id="dbzsth-a24gg1-Hd1e101">Quaestio 7</head>
+        <head xml:id="dbzsth-a24gg1-Hd1e103" type="question-title">De infinitate Dei</head>
+        <p xml:id="dbzsth-a24gg1-d1e106">
+          <lb ed="#D" n="73"/>QVAESTIO VII.
+          <lb ed="#D" n="74"/>De infinitate Dei.
+        </p>
+        <div xml:id="dbzsth-a24gg1-Dd1e113">
+          <head xml:id="dbzsth-a24gg1-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a24gg1-Hd1e117" type="question-title">Utrum Deus sit infinitus</head>
+          <p xml:id="dbzsth-a24gg1-d1e120">
+            <lb ed="#D" n="75"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="76"/>Vtrum Deus sit infinitus?
+          </p>
+          <div xml:id="dbzsth-a24gg1-Dd1e127">
+            <head xml:id="dbzsth-a24gg1-Hd1e129">Summa textus</head>
+            <p xml:id="dbzsth-a24gg1-d1e131">
+              <lb ed="#D" n="77"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a24gg1-d1e136">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio. Deus est infinitus, &amp; perfectus.
+              Ra<lb ed="#D" n="79" break="no"/>tio est, quia omnium maxime formale est
+              ip<lb ed="#D" n="80" break="no"/>Ium esse, sea Deus est ipsummet esse subsistens
+              <lb ed="#D" n="81"/>non vecepram in aliquo, ergo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a24gg1-Dd1e149">
+            <head xml:id="dbzsth-a24gg1-Hd1e151">Commentarium</head>
+            <p xml:id="dbzsth-a24gg1-d1e153">
+              <lb ed="#D" n="82"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a24gg1-d1e158">
+              <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="initial"/> Haec ratio D Thom. fundatur in hoc, quod
+              <lb ed="#D" n="84"/>quamuis materia &amp; forma ad inuicem fini.
+              <lb ed="#D" n="85"/>antur: tamen materia perficitur, dum finitur per
+              <lb ed="#D" n="86"/>formam, forma autem dum finitur per materiam,
+              <lb ed="#D" n="87"/>non perficitur, quin potius eius amplitudo
+              coar<lb ed="#D" n="88" break="no"/>ctatur. Vnde sequitur, quod infinitum ex parte
+              <lb ed="#D" n="89"/>formae habet rationem imperfecti, infinitum autem
+              <lb ed="#D" n="90"/>ex parte materiae habet rationem perfecti. Hinc
+              <lb ed="#D" n="91"/>ergo manifestatur vis rationis D. Tho. subsumendo
+              <lb ed="#D" n="92"/>sub praedicto fundamento sic. Infinitum ex parte
+              <lb ed="#D" n="93"/>ipsius esse, est infinitum ex parte potissimae formae
+              <lb ed="#D" n="94"/>&amp; actualitatis, ergo si Deus est ipsum esse non
+              re<lb ed="#D" n="95" break="no"/>ceptum nec limitatum, erit infinitus &amp; perfectus.
+            </p>
+            <p xml:id="dbzsth-a24gg1-d1e190">
+              <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Caietanus in explicatione huius articuli aliqua
+              <lb ed="#D" n="97"/>subtiliter &amp; obscure dicit, sed in definiendo dubio
+              <lb ed="#D" n="98"/>sequenti explicabuntur omnia.
+            </p>
+            <div xml:id="dbzsth-a24gg1-Dd1e200">
+              <head xml:id="dbzsth-a24gg1-Hd1e202">Dubium 1</head>
+              <head xml:id="dbzsth-a24gg1-Hd1e204" type="question-title">An conclusio D. Thomae vera sit</head>
+              <p xml:id="dbzsth-a24gg1-d1e207">
+                <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Est igitur dubium, an conclusio D. Thom. vera
+                <lb ed="#D" n="100"/>sit. Pro parte negatiua arguitur primo.
+                <lb ed="#D" n="101"/>Infinitum accipitur priuatiue vel negatiue sed
+                <lb ed="#D" n="102"/>neutro modo competit Deo, ergo falsa est
+                conclu<lb ed="#D" n="103" break="no"/>sio. Minor probatur. Quia infinitum priuatiue
+                di<lb ed="#D" n="104" break="no"/>cit imperfectionem. s quod aliquid sit aptum
+                fi<lb ed="#D" n="105" break="no"/>niri, &amp; non finiatur. Negatiue vero nullam dicit
+                <lb ed="#D" n="106"/>perfectionem, ergo non est diuinum attributum.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e228">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Si Deus est infinitus in
+                per<lb ed="#D" n="108" break="no"/>fectione essentialiter, sequitur, quod omnes
+                crea<lb ed="#D" n="109" break="no"/>torae sint aequales in perfectione: hoc autem est
+                <lb ed="#D" n="110"/>falsum, ergo. Sequela probatur. quia maior vel
+                <lb ed="#D" n="111"/>minor perfectio creaturarum attenditur per
+                maio<lb ed="#D" n="112" break="no"/>rem vel minorem distantiam a Deo: sed si Deus est
+                <lb ed="#D" n="113"/>infinite perfectus, omnis creatura distat infinite ab
+                <lb ed="#D" n="114"/>ipso Deo, ergo nulla distat magis quam alia.
+                Pro<lb ed="#D" n="115" break="no"/>batur conseque quia distantia infinita non est maior
+                <lb ed="#D" n="116"/>vna quam alia, ac per consequens omnes creaturae
+                <lb ed="#D" n="117"/>aequaliter distant, &amp; aequaliter sunt perfectae.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e255">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Si qua ratione ostenderetur
+                <lb ed="#D" n="119"/>Deus infinitus, maxime ratione D. Tho. sed ea est
+                <lb ed="#D" n="120"/>insufficiens, ergo. Probatur minor. Quia illa ratio
+                <lb ed="#D" n="121"/>praesupponit quod forma finitur per materiam.
+                <lb ed="#D" n="122"/>sed hoc est falsum, ergo. Minor probatur. Quia
+                <lb ed="#D" n="123"/>tomnis forma finita, est finita in se ipsa, vt
+                praein<pb ed="#D" n="131"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>telligitur ante comparationem ad materiam, ergo
+                <lb ed="#D" n="2"/>non finitur per materiam. Est argumentum Scoti
+                <lb ed="#D" n="3"/>in 1. d. 2. q. 1.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e281">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Confirmatur, quia ex illo fundamento
+                seque<lb ed="#D" n="5" break="no"/>retur, quod formae immateriales, quales sunt
+                an<lb ed="#D" n="6" break="no"/>gelicae, essent infinitae. Probatur sequela. Quia non
+                <lb ed="#D" n="7"/>recipiuntur in materia nec Physica nec
+                Metaphy<lb ed="#D" n="8" break="no"/>sica, eo quod essentia angeli potius se habet vt
+                re<lb ed="#D" n="9" break="no"/>cipiens ipsum esse, quam vt recepta.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e298">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur contra id quod in
+                fundamen<lb ed="#D" n="11" break="no"/>to rationis dicitur, quod forma non perficitur per
+                <lb ed="#D" n="12"/>hoc, quod recipitur in materia: hoc videtur
+                fal<lb ed="#D" n="13" break="no"/>sum. quia omnis forma receptibilis in materia
+                ap<lb ed="#D" n="14" break="no"/>petit se conseruare in materia, ergo perfectio eius
+                <lb ed="#D" n="15"/>est esse in materia, &amp; haec ratio etiam procedit de
+                <lb ed="#D" n="16"/>anima rationali, quae cum sit extra corpus
+                deside<lb ed="#D" n="17" break="no"/>rat reuniri corpori Confirmatur. quia tales formae
+                <lb ed="#D" n="18"/>indigent materia ad exercendas proprias
+                operatio<lb ed="#D" n="19" break="no"/>nes suae speciei, &amp; etiam anima rationalis, quae
+                ha<lb ed="#D" n="20" break="no"/>bet intelligere per abstractionem specierum, a
+                ma<lb ed="#D" n="21" break="no"/>teria.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e328">
+                <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Pro intelligentia est prima conclusio certa
+                se<lb ed="#D" n="23" break="no"/>cundum fidem. Deus est infinitus secundum
+                sub<lb ed="#D" n="24" break="no"/>stantiam, &amp; essentiam perfectissimam Probatur ex
+                <lb ed="#D" n="25"/>illo Baruc. 3. c. Magnus Dominus. &amp; non habet
+                <lb ed="#D" n="26"/>finem excelsus &amp; immensus. Et Psal. 47. Magnus
+                <lb ed="#D" n="27"/>Dominus &amp; laudabilis nimis, &amp;c.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e345">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Haec veritas ita pertinet ad
+                <lb ed="#D" n="29"/>fidem, quod demonstrari potest per rationem
+                na<lb ed="#D" n="30" break="no"/>turalem. Haec est contra Augustinum Ny phum in
+                quae<lb ed="#D" n="31" break="no"/>stione de infinitate primi motoris, vbi ait, quod
+                ra<lb ed="#D" n="32" break="no"/>tionibus probabilibus potest suaderi, Deum esse
+                in<lb ed="#D" n="33" break="no"/>finitum: negat tamen posse efficaci ratione
+                probari<lb ed="#D" n="34" break="no"/>Cuius sententia falsissima est, &amp; contra omnes
+                <lb ed="#D" n="35"/>Theologos in 1. d. 43. ac proinde nobis temeraria
+                <lb ed="#D" n="36"/>videtur. Quia temerarium est in re graui absque
+                <lb ed="#D" n="37"/>conueniente ratione discedere a communi
+                senten<lb ed="#D" n="38" break="no"/>tia scholasticorum. Et arguitur contra istam
+                sen<lb ed="#D" n="39" break="no"/>tentiam. Quia secundum fidem certum est posse
+                <lb ed="#D" n="40"/>demonstrari Deum esse, iuxta illud Rom. 1.
+                Inui<lb ed="#D" n="41" break="no"/>sibilia enim ipsius, &amp; c. ergo potest etiam
+                demon<lb ed="#D" n="42" break="no"/>strari, Deum esse infinitum. Consequentia patet.
+                <lb ed="#D" n="43"/>Quia asserere Deum esse, &amp; esse finitum, est
+                repu<lb ed="#D" n="44" break="no"/>gnantia. Nam si finitus est ab aliquo alio finitur,
+                <lb ed="#D" n="45"/>neque erit purus actus. Consequentia patet. Quia
+                <lb ed="#D" n="46"/>quanto aliqua res plus habet potentialitatis, tanto
+                <lb ed="#D" n="47"/>imperfectior est, &amp; quanto minus habet
+                potentia<lb ed="#D" n="48" break="no"/>litatis, tanto est perfectior, vt patet inductiue ab
+                <lb ed="#D" n="49"/>infima creatura, vsque ad supremum angelum
+                dis<lb ed="#D" n="50" break="no"/>currendo, ergo quod caret omni potentialitate,
+                <lb ed="#D" n="51"/>cum sit purus actus, vt sit infinite perfectum
+                neces<lb ed="#D" n="52" break="no"/>se est. Secundo, Deus est extra omne genus, ergo
+                <lb ed="#D" n="53"/>est infinitus. Antecedens probatur supra q. 3.
+                Con<lb ed="#D" n="54" break="no"/>sequentia probatur. Quia id, quod non clauditur
+                <lb ed="#D" n="55"/>terminis substantialibus alicuius generis, necesse
+                <lb ed="#D" n="56"/>est esse infinitum secundum substantiam. Tertio.
+                <lb ed="#D" n="57"/>Deus produxit res ex nihilo, ergo est infinitus
+                An<lb ed="#D" n="58" break="no"/>tecedens est de fide, vt patet ex c. firmiter.
+                Conse<lb ed="#D" n="59" break="no"/>quentia ostenditur infra aD. Tho. q 45. ar. 5 quia
+                <lb ed="#D" n="60"/>quanto minor potentia est in passo ad recipiendam
+                <lb ed="#D" n="61"/>formam agentis, tanto maior virtus requiritur in
+                <lb ed="#D" n="62"/>agente: sed in creatione nulla prorsus potentia pre
+                <lb ed="#D" n="63"/>supponitur esse in passo, ergo creatio requirit
+                in<lb ed="#D" n="64" break="no"/>finitam virtutem in creante, Patet consequentia.
+                <lb ed="#D" n="65"/>Quia nulla proportio est inter nullam potentiam
+                <lb ed="#D" n="66"/>&amp; aliquam potentiam, quam praesupponit finita
+                <lb ed="#D" n="67"/>virtus agentis in passo, ergo nulla proportio erit
+                <lb ed="#D" n="68"/>inter agentem ex nulla potentia, &amp; agentem
+                <lb ed="#D" n="69"/>ex aliqua potentia passi. Quarto. Quacunque
+                <lb ed="#D" n="70"/>Tpecie rerum producta potest Deus adhuc
+                per<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>fectiorem producere, ergo ipse est infinitus in
+                <lb ed="#D" n="72"/>perfectione essentialiter. Probatur consequentia.
+                <lb ed="#D" n="73"/>Quia non est intelligibile quod agens finitae
+                perfe<lb ed="#D" n="74" break="no"/>ctionis in seipso possit in infinitum producere
+                per<lb ed="#D" n="75" break="no"/>fectiorem, &amp; perfectiorem effectum. Quinta
+                ra<lb ed="#D" n="76" break="no"/>tio &amp; potissima est, quam D. Thom. facit in hoc
+                <lb ed="#D" n="77"/>articulo, quae procedit ex illo fundamento, quod
+                <lb ed="#D" n="78"/>Deus est per essentiam suum esse non receptum in
+                <lb ed="#D" n="79"/>aliquo.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e462">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Sed quia haec ratio non ab omnibus
+                penetra<lb ed="#D" n="81" break="no"/>tur, oportet respondere ad argumenta in oppositum
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e470">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum dicitur, quod infinitum secundum
+                <lb ed="#D" n="83"/>quod attribuitur Deo sumitur negatiue, &amp;
+                quam<lb ed="#D" n="84" break="no"/>uis negatio formaliter &amp; absolute loquendo non
+                <lb ed="#D" n="85"/>sit perfectio: tamen quaedam negationes dicuntur
+                <lb ed="#D" n="86"/>de Deo, quae praesupponunt fundamentaliter
+                ma<lb ed="#D" n="87" break="no"/>ximam perfectionem in ipso, vt quod sit
+                immuta<lb ed="#D" n="88" break="no"/>bilis, incomprehensibilis ab intellectu creato, &amp;c.
+                <lb ed="#D" n="89"/>Et isto modo Deum esse infinitum est maxima
+                per<lb ed="#D" n="90" break="no"/>fectio.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e494">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum nego sequelam. Ad
+                probatio<lb ed="#D" n="92" break="no"/>nem respondet Greg. in 1. sent. d. 43. q. 2. quod
+                <lb ed="#D" n="93"/>perfectio rerum creatarum, non attenditur penes
+                <lb ed="#D" n="94"/>accessum ad summum, quando illud est infinite
+                <lb ed="#D" n="95"/>perfectum, sed attenditur penes maiorem &amp;
+                mi<lb ed="#D" n="96" break="no"/>norem participationem ab illo summo deriuatam.
+                <lb ed="#D" n="97"/>Respondetur secundo ex Caiet. in tract. de
+                mfini<lb ed="#D" n="98" break="no"/>tate Dei. Quod si aliquid est infinitum ex omni
+                <lb ed="#D" n="99"/>parte, tunc non datur vnum infinitum maius alio.
+                <lb ed="#D" n="100"/>Si autem detur infinitum ex vna parte, &amp; ex alia sit
+                <lb ed="#D" n="101"/>finitum, bene poterit ex ea parte, qua est finitum,
+                <lb ed="#D" n="102"/>esse maius vel minus. Distantia enim inter Deum
+                <lb ed="#D" n="103"/>&amp; creaturam est infinita ex vna parte, scilicet ex
+                <lb ed="#D" n="104"/>parte Dei, ex parte vero creaturae finita distantia est:
+                <lb ed="#D" n="105"/>vnde poterit esse maior, vel minor. quapropter
+                <lb ed="#D" n="106"/>vna creatura est propinquior Deo quam alia
+                quem<lb ed="#D" n="107" break="no"/>admodum si tempus fuisset ab aeterno, dies
+                hodier<lb ed="#D" n="108" break="no"/>nus magis distaret ab aeternitate quam est
+                hester<lb ed="#D" n="109" break="no"/>nus. Tertio respondetur &amp; melius, quod
+                perfe<lb ed="#D" n="110" break="no"/>ctio creaturarum attenditur penes aliquod
+                intrin<lb ed="#D" n="111" break="no"/>secum, per quod assimilantur Deo, non autem
+                at<lb ed="#D" n="112" break="no"/>tenditur formaliter per elongationem &amp;
+                dissimili<lb ed="#D" n="113" break="no"/>tudinem ab ipso Deo. Haec enim infinita distantia
+                <lb ed="#D" n="114"/>est, sed assimilatio non est infinita. Vnde potest
+                es<lb ed="#D" n="115" break="no"/>se maior vel minor. Ratio huius esse potest, quia
+                <lb ed="#D" n="116"/>quamuis eadem creatura sit similis &amp; dissimilis Deo,
+                <lb ed="#D" n="117"/>tamen similitudo attenditur penes actum essendi
+                <lb ed="#D" n="118"/>receptum &amp; limitatum in tali forma: at
+                dissimilitu<lb ed="#D" n="119" break="no"/>do &amp; distantia consideratur penes hoc quod
+                crea<lb ed="#D" n="120" break="no"/>tura est ex nihilo, in quo non est magis &amp; minus.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e563">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur nego minorem. Ad
+                <lb ed="#D" n="122"/>probationem dicitur, quod forma receptibilis in
+                <lb ed="#D" n="123"/>materia non potest intelligi secundum propriam
+                <lb ed="#D" n="124"/>rationem finita sine intrinseco ordine ad
+                mate<lb ed="#D" n="125" break="no"/>riam, quamuis possit intelligi finita, antequam
+                in<lb ed="#D" n="126" break="no"/>telligatur vnita materiae.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e580">
+                Ad confirmationem
+                res<lb ed="#D" n="127" break="no"/>pondetur, quod forma angelica eo quod nullum
+                <lb ed="#D" n="128"/>ordinem dicat ad materiam, consequenter nullam
+                <lb ed="#D" n="129"/>habet limitationem, quae coarcter aliquo modo
+                <lb ed="#D" n="130"/>amplitudinem speciei angelicae: &amp; ita quilibet
+                an<lb ed="#D" n="131" break="no"/>gelus habet absque limite omnem perfectionem
+                <lb ed="#D" n="132"/>possibilem suae speciei. Et hinc est, quod intra
+                v<lb ed="#D" n="133" break="no"/>nam speciem non possit intelligi nec esse, nisi
+                v<lb ed="#D" n="134" break="no"/>num suppositum. Ad argumentum ergo in
+                for<lb ed="#D" n="135" break="no"/>ma, negatur sequela, si intelligatur de infinito
+                sim<lb ed="#D" n="136" break="no"/>pliciter, si autem de infinito secundum quid,
+                tran<lb ed="#D" n="137" break="no"/>seat, vt patet articulo sequenti. Etenim forma
+                an<lb ed="#D" n="138" break="no"/>gelica intra propriam speciem, eo quod habet
+                om<lb ed="#D" n="139" break="no"/>nem perfectionem possibilem etiam indiuidualem,
+                <lb ed="#D" n="140"/>quae per se ipsam est indiuisibilis, dicitur infinita.
+                <pb ed="#D" n="132"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Caeterum D. Tho. in suo fundamento non
+                inten<lb ed="#D" n="2" break="no"/>dit, quod omnis forma sit finita simpliciter per hoc
+                <lb ed="#D" n="3"/>solum, quod recipitur in materia, sed ex eo quod
+                <lb ed="#D" n="4"/>forma receptibilis in materia finitur, quia recipitur
+                <lb ed="#D" n="5"/>un materia, intendit colligere quod id quod est
+                ma<lb ed="#D" n="6" break="no"/>xime formale, scilicet, ipsum esse, sit simpliciter
+                in<lb ed="#D" n="7" break="no"/>finitum, siquidem non fuerit receptibile in aliquo,
+                <lb ed="#D" n="8"/>quale est esse diuinum.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e635">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod aliud est loqui
+                <lb ed="#D" n="10"/>de forma &amp; actu, quatenus est forma &amp; actus &amp;
+                <lb ed="#D" n="11"/>aliud est loqui de tali forma, quatenus talis est.
+                Pri<lb ed="#D" n="12" break="no"/>mo modo, nullus actus perficitur per hoc quod
+                re<lb ed="#D" n="13" break="no"/>cipitur in aliquo: at vero secundo modo non est
+                in<lb ed="#D" n="14" break="no"/>conueniens, quod forma perficiatur, dum vnitur
+                <lb ed="#D" n="15"/>materiae, non quia vnitur, sed quia ex tali vnione
+                <lb ed="#D" n="16"/>resultat quoddam totum perfectum in specie,
+                quod<lb ed="#D" n="17" break="no"/>que potest operari proprias naturalesque
+                operatio<lb ed="#D" n="18" break="no"/>nes, &amp; hoc pacto anima rationalis perfectius est in
+                <lb ed="#D" n="19"/>corpore, quam extra illud. Priori vero modo,
+                ani<lb ed="#D" n="20" break="no"/>ma rationalis perfectiori modo est extra corpus
+                <lb ed="#D" n="21"/>quam intra, quia operatur iuxta modum operandi
+                <lb ed="#D" n="22"/>substantiarum separatarum a materia. De hoc
+                vi<lb ed="#D" n="23" break="no"/>de D. Tho. 1. 2. q. a art. 5. ad 1. &amp; 2. &amp; ad 5. &amp; in
+                <lb ed="#D" n="24"/>additionibus ad 3. p. q. 73. art. 1. ad 5. Et per hoc
+                <lb ed="#D" n="25"/>patet ad confirmationem Concedimus enim quod
+                <lb ed="#D" n="26"/>secundo illo modo perficitur talis forma, dum
+                v<lb ed="#D" n="27" break="no"/>nitur materiae, quia comparantur ad propriam
+                ope<lb ed="#D" n="28" break="no"/>rationem suae speciei.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a24gg1-Dd1e685">
+          <head xml:id="dbzsth-a24gg1-Hd1e687">Articulus 2</head>
+          <head xml:id="dbzsth-a24gg1-Hd1e689" type="question-title">Utrum aliquid aliud quam Deus possit esse infinitum per essentiam</head>
+          <p xml:id="dbzsth-a24gg1-d1e692">
+            <lb ed="#D" n="29"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="30"/>Vtrum aliquid aliud quam Deus, possit esse
+            <lb ed="#D" n="31"/>infinitum per essentiam?
+          </p>
+          <div xml:id="dbzsth-a24gg1-Dd1e701">
+            <head xml:id="dbzsth-a24gg1-Hd1e703">Summa textus</head>
+            <p xml:id="dbzsth-a24gg1-d1e705">
+              <lb ed="#D" n="32"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a24gg1-d1e710">
+              <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est Aliquid praeter Deum potest esse
+              in<lb ed="#D" n="34" break="no"/>finitum secundum quid, sed non simpliciter. Hanc
+              <lb ed="#D" n="35"/>probat D. Thomas inductiue, tam de infinito quod
+              <lb ed="#D" n="36"/>competit materiae, quam de infinito quod competit formae
+              re<lb ed="#D" n="37" break="no"/>ceptibili in materia, vel non receptibili.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a24gg1-Dd1e727">
+          <head xml:id="dbzsth-a24gg1-Hd1e729">Articulus 3</head>
+          <head xml:id="dbzsth-a24gg1-Hd1e731" type="question-title">Utrum possit esse infinitum aliquid secundum magnitudinem</head>
+          <p xml:id="dbzsth-a24gg1-d1e734">
+            <lb ed="#D" n="38"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="39"/>Vtrum possit esse infinitum aliquid secundam
+            <lb ed="#D" n="40"/>magnitudinem?
+          </p>
+          <div xml:id="dbzsth-a24gg1-Dd1e743">
+            <head xml:id="dbzsth-a24gg1-Hd1e745">Summa textus</head>
+            <p xml:id="dbzsth-a24gg1-d1e747">
+              <lb ed="#D" n="41"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a24gg1-d1e752">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio Nullum corpus naturale potest esse
+              infini<lb ed="#D" n="43" break="no"/>tum in actu. Ratio prima est. Quia omne corpus
+              <lb ed="#D" n="44"/>naturale habet formam determinatam, ad quam
+              <lb ed="#D" n="45"/>necesse est consequi determinata accidentia, quorum vnum
+              <lb ed="#D" n="46"/>est quantitas. Secunda ratio est. Quia omne corpus
+              natu<lb ed="#D" n="47" break="no"/>rale habet aliquem motum naturalem: sed corpus
+              infini<lb ed="#D" n="48" break="no"/>tum non posset moueri motu recto vel circulari, ergo.
+              Mi<lb ed="#D" n="49" break="no"/>nor probatur Quia cum occupet omnem locum, non posset
+              <lb ed="#D" n="50"/>moueri motu recto, &amp; quia lineae deductae a centro, versus
+              <lb ed="#D" n="51"/>circumferentiam in infinitum distarent, non posset moueri
+              <lb ed="#D" n="52"/>circulariter, quia nulla pars alteri succederet.
+            </p>
+            <p xml:id="dbzsth-a24gg1-d1e779">
+              <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> secunda conclusio Corpus mathematicum non
+              po<lb ed="#D" n="54" break="no"/>test esse actu infinitum. Ratio est, quia si tale corpus
+              existe<lb ed="#D" n="55" break="no"/>ret actu, oporteret ipsum esse sub aliqua forma, sed
+              for<lb ed="#D" n="56" break="no"/>ma quanti est figura, quae termino vel terminis clauditur,
+              <lb ed="#D" n="57"/>ergo.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a24gg1-Dd1e795">
+          <head xml:id="dbzsth-a24gg1-Hd1e797">Articulus 4</head>
+          <head xml:id="dbzsth-a24gg1-Hd1e799" type="question-title">Utrum possit esse infinitum in rebus secundum multitudinem</head>
+          <p xml:id="dbzsth-a24gg1-d1e802">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="58"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="59"/>Vtrum possit esse infinitum in rebus secundum
+            <lb ed="#D" n="60"/>muttuud: nem?
+          </p>
+          <div xml:id="dbzsth-a24gg1-Dd1e813">
+            <head xml:id="dbzsth-a24gg1-Hd1e815">Summa textus</head>
+            <p xml:id="dbzsth-a24gg1-d1e817">
+              <lb ed="#D" n="61"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a24gg1-d1e822">
+              <lb ed="#D" n="62"/>Conclusio prima. Impossibile est esse infinitum in
+              a<lb ed="#D" n="63" break="no"/>ctu secundum multitudinem neque per se nec per
+              <lb ed="#D" n="64"/>accidens. Ratio prima, quia illa multitudo deberet
+              <lb ed="#D" n="65"/>esse in aliqua specie multitudinis, species autem
+              multitudi<lb ed="#D" n="66" break="no"/>nis est determinata per vnum. Secunda ratio, quia illa
+              mul<lb ed="#D" n="67" break="no"/>titudo deberet esse creata, ergo sub aliqua certa intentione
+              <lb ed="#D" n="68"/>creantis, acper consequens finita.
+            </p>
+            <p xml:id="dbzsth-a24gg1-d1e840">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Infinitum in potentia secundum
+              <lb ed="#D" n="70"/>multitudinem datur in rebus Ratio est. Quia augmentum
+              <lb ed="#D" n="71"/>multitudinis sequitur ad diuisionem continui, quae procedit
+              <lb ed="#D" n="72"/>in infinitum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a24gg1-Dd1e853">
+            <head xml:id="dbzsth-a24gg1-Hd1e855">Commentarium</head>
+            <p xml:id="dbzsth-a24gg1-d1e857">
+              <lb ed="#D" n="73"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a24gg1-Dd1e862">
+              <head xml:id="dbzsth-a24gg1-Hd1e864">Dubium 1</head>
+              <head xml:id="dbzsth-a24gg1-Hd1e866" type="question-title">An in naturalibus vel secundum potentiam supernaturalem Dei possit dari infinitum in actu</head>
+              <p xml:id="dbzsth-a24gg1-d1e869">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="initial"/> Circa hos tres articulos dubitatur, an in
+                natu<lb ed="#D" n="75" break="no"/>ralibus, vel secundum potentiam
+                supernatu<lb ed="#D" n="76" break="no"/>ralem Dei possit dari infinitum in actu aut
+                infini<lb ed="#D" n="77" break="no"/>tum simpliciter siue secundum substantiam rei siue
+                <lb ed="#D" n="78"/>secundum quantitatem continuam, vel discretam,
+                <lb ed="#D" n="79"/>siue ctiam secundum multitudinem spirituum. Et
+                <lb ed="#D" n="80"/>quidem communis sententia negatiua est. Quam
+                <lb ed="#D" n="81"/>tenet D. Tho. in articulis &amp; quodl. 9. ar. 1.
+                Dura<lb ed="#D" n="82" break="no"/>&amp; D. Bonau, in 1. sent. d. 4. q 2. Scotus d. 2. q. 3
+                <lb ed="#D" n="83"/>Mars. q 42. Sed oppositam sententiam quantum ad
+                <lb ed="#D" n="84"/>multitudinem &amp; magnitudinem tenet Ochan. in
+                <lb ed="#D" n="85"/>2. q. 8. in responsione ad secundam rationem. &amp;
+                <lb ed="#D" n="86"/>Greg. in 1. dist. 43. Gabriel autem in 2. dist. 1. q. 3.
+                <lb ed="#D" n="87"/>reputat vtramque opinionem esse probabilem.
+                <lb ed="#D" n="88"/>Sed vt doctrina D. Thom magis explicetur
+                ar<lb ed="#D" n="89" break="no"/>guitur multipliciter pro parte affirmatua.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e907">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Primo, Deus vnico actu cognoscit distincte
+                in<lb ed="#D" n="91" break="no"/>finitas species angelorum possibilium, ergo potest
+                <lb ed="#D" n="92"/>velle illas esse. Antecedens ab omnibus
+                concedi<lb ed="#D" n="93" break="no"/>tur. Consequentia probatur, quia diuina voluntas
+                <lb ed="#D" n="94"/>potest velle simul omnia quae diuinus intellectus
+                <lb ed="#D" n="95"/>simul cognoscit factibilia esse, per suam potentiam:
+                <lb ed="#D" n="96"/>sed ex diuina voluntate procedit existentia rerum,
+                <lb ed="#D" n="97"/>ergo poterunt simul esse infinitae rerum species,
+                <lb ed="#D" n="98"/>quin potius aliquid infinitum secundum essentiam,
+                <lb ed="#D" n="99"/>scilicet, supremus angelus creatus qui excederet in
+                <lb ed="#D" n="100"/>infinitum reliquos.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e934">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo, Gratia vnionis verbi ad
+                hu<lb ed="#D" n="102" break="no"/>manitatem est facta a Deo: sed illa est simpliciter
+                <lb ed="#D" n="103"/>infinita in actu. Maior probatur, quia gratia
+                vnio<lb ed="#D" n="104" break="no"/>nis non est ab aeterno. Minor probatur, quia
+                hu<lb ed="#D" n="105" break="no"/>manitas eleuatur per gratiam vnionis ad esse verbi
+                <lb ed="#D" n="106"/>Dei personale, quod est infinitum in actu.
+                Confir<lb ed="#D" n="107" break="no"/>matur, Meritum Christi ab omnibus Theologis
+                as<lb ed="#D" n="108" break="no"/>seritur infinitum: sed non est infinitum in potentia
+                <lb ed="#D" n="109"/>tantum, ergo est in actu. Minor probatur. quia de
+                <lb ed="#D" n="110"/>facto meruit de condigno ad aequalitatem iustitiae,
+                <lb ed="#D" n="111"/>remissionem omnium peccatorum, ergo.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e962">
+                <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Deus cognoscit infinitas partes
+                <lb ed="#D" n="113"/>aequales distinctas existentes in continuo, neque
+                <lb ed="#D" n="114"/>participantes ad inuicem, ergo poterit illas realiter
+                <lb ed="#D" n="115"/>separare, &amp; tunc dabitur infinitum in actu
+                secun<lb ed="#D" n="116" break="no"/>dum multitudinem. Antecedens probatur. Quia
+                <lb ed="#D" n="117"/>non sunt finitae omnes partes aequales, si enim
+                fi<lb ed="#D" n="118" break="no"/>nitae sunt, designentur quot sunt verbi gratia mille
+                <lb ed="#D" n="119"/>Tunc quaelibet pars poterit diuidi in duas partes
+                <lb ed="#D" n="120"/>aequales, &amp; tunc erunt bis mille, &amp; ita consequen
+                <pb ed="#D" n="133"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>tes nunquam signabuntur tot partes aequales, quin
+                <lb ed="#D" n="2"/>plures sint in continuo existentes.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e994">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Quantitas continua sequitur
+                <lb ed="#D" n="4"/>materiam, sed materia de se est infinita, ergo potest
+                <lb ed="#D" n="5"/>dari quantitas infinita secundum magnitudinem
+                <lb ed="#D" n="6"/>saltem in potentia, quod est contra D. Tho. in
+                ar<lb ed="#D" n="7" break="no"/>tic. 3. ad tertium.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1008">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quinto. Inter substantiam prout est
+                <lb ed="#D" n="9"/>genus generalissimum, &amp; hominem prout est
+                spe<lb ed="#D" n="10" break="no"/>cies atoma sunt infiniti gradus perfectionis: sed
+                <lb ed="#D" n="11"/>homo est perfectior illis omnibus, ergo est infinite
+                <lb ed="#D" n="12"/>perfectus. Antecedens probatur. Nam Deus
+                po<lb ed="#D" n="13" break="no"/>test producere infinitas species inter hominem &amp;
+                <lb ed="#D" n="14"/>substantiam corpoream.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1027">
+                <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur sexto. Deus potuit creare mundum
+                <lb ed="#D" n="16"/>ab aeterno, &amp; singulis diebus, vel singulis annis
+                crea<lb ed="#D" n="17" break="no"/>re vnum angelum, vel vnam animam, ergo modo
+                es<lb ed="#D" n="18" break="no"/>sent infiniti angeli, &amp; consequenter posset esse
+                in<lb ed="#D" n="19" break="no"/>finitum secundum multitudinem. Consequentia
+                <lb ed="#D" n="20"/>patet. quia angeli &amp; animae sunt immortales.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1044">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur septimo. Si infinita combustibilia
+                appli<lb ed="#D" n="22" break="no"/>carentur eidem igni, ille produceret infinitos
+                calo<lb ed="#D" n="23" break="no"/>res, imo augeretur in infinitum, ergo nec est
+                deter<lb ed="#D" n="24" break="no"/>minatus quantum ad magnitudinem, nec
+                quan<lb ed="#D" n="25" break="no"/>tum ad virtutem, sed habet eam infinitam.
+                Con<lb ed="#D" n="26" break="no"/>sequentia probatur. Quia per applicationem nihil
+                <lb ed="#D" n="27"/>virtutis accedit ipsuigni.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1063">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur octauo. Si Deus ageret ex necessitate
+                <lb ed="#D" n="29"/>naturae, produceret infinitum effectum, eo quod
+                <lb ed="#D" n="30"/>ageret secundum vltimum suae potentiae, quae est
+                <lb ed="#D" n="31"/>infinita, ergo etiamsi libere agat poterit producere
+                <lb ed="#D" n="32"/>infinitum effectum. Confeque probatur. Quia non
+                <lb ed="#D" n="33"/>est minoris virtutis Deus ex eo quod sit agens
+                libe<lb ed="#D" n="34" break="no"/>rum quam si esset agens ex necessitate nature.
+                Con<lb ed="#D" n="35" break="no"/>firmatur. Quod non implicat, Deus potest facere:
+                <lb ed="#D" n="36"/>sed non implicat esse infinitam multitudinem
+                re<lb ed="#D" n="37" break="no"/>rum aut magnitudinem infinitam, ergo. Minor
+                <lb ed="#D" n="38"/>probatur. Quia rationes D. Tho. sunt omnium
+                op<lb ed="#D" n="39" break="no"/>timae, &amp; non sunt demonstratoriae.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1094">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Pro decisione huius quaestionis nota, quod
+                <lb ed="#D" n="41"/>Deus potest dupliciter considerari respectu eorum,
+                <lb ed="#D" n="42"/>quae dicitur posse, vel non posse facere. Vno modo
+                <lb ed="#D" n="43"/>quatenus potest operari per infinitam potentiam
+                <lb ed="#D" n="44"/>abstrahendo ab ordine sapientiae diuinae, &amp;
+                bonita<lb ed="#D" n="45" break="no"/>tis, qui ordo desumitur ex fine intento. Altero
+                mo<lb ed="#D" n="46" break="no"/>do potest considerari quatenus operari potest
+                po<lb ed="#D" n="47" break="no"/>tenter non solum, sed sapienter &amp; perfecte. Si
+                pri<lb ed="#D" n="48" break="no"/>mo modo consideretur, multa potest Deus facere,
+                <lb ed="#D" n="49"/>quae non decent ordinem sapientiae &amp; bonitatis
+                <lb ed="#D" n="50"/>Dei v. g. Poterat producere mundum sine aliqua
+                <lb ed="#D" n="51"/>creatura intellectuali, quae tamen operatio non
+                vi<lb ed="#D" n="52" break="no"/>deretur decere diuinam sapientiam: siquidem non
+                <lb ed="#D" n="53"/>manifestaretur alicui diuina potestas, &amp; bonitas.
+                <lb ed="#D" n="54"/>Item poterat condere animas hominum absque
+                po<lb ed="#D" n="55" break="no"/>tentijs. Secundo vero modo omnia, quae Deus facit
+                <lb ed="#D" n="56"/>necesse est, vt fiant secundum ordinem diuinae
+                sa<lb ed="#D" n="57" break="no"/>pientiae &amp; bonitatis respectu manifestationis
+                glo<lb ed="#D" n="58" break="no"/>riae suae.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1139">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Ex hoc sequitur, quod impossibile potest etiam
+                <lb ed="#D" n="60"/>dupliciter accipi. Vno modo vt opponitur
+                possibi<lb ed="#D" n="61" break="no"/>li per absolutam Dei potentiam priori modo. Et
+                <lb ed="#D" n="62"/>ita illud solum dicitur impossibile, quod implicat,
+                <lb ed="#D" n="63"/>&amp; ex consequenti est extra naturam entis, &amp; extra
+                <lb ed="#D" n="64"/>naturam verbi, hoc est conceptionis spiritualis: co
+                <lb ed="#D" n="65"/>quod intellectus non potest concipere duas
+                con<lb ed="#D" n="66" break="no"/>tradictorias simul veras, vt inquit, Arist. 4.
+                Meta<lb ed="#D" n="67" break="no"/>phy. Et sic intelligendum est illud Luc. 1. Non erit
+                <lb ed="#D" n="68"/>impossibile apud Deum omne verbum, idest,
+                om<lb ed="#D" n="69" break="no"/>ne illud quod cadit sub conceptu mentis. Altero
+                <lb ed="#D" n="70"/>modo dicitur impossibile, quod quamuis non
+                im<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>plicat si secundum se consideretur, tamen non
+                de<lb ed="#D" n="72" break="no"/>cet ordinem diuinae sapientiae &amp; bonitatis,
+                secun<lb ed="#D" n="73" break="no"/>dum quem ordinem omnia necesse est fieri in
+                <lb ed="#D" n="74"/>mensura &amp; pondere.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1178">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> His suppositis sit prima conclusio. Manifeste
+                <lb ed="#D" n="76"/>implicat, quod aliquid sit factum, vel creatum, &amp;
+                <lb ed="#D" n="77"/>sit infinitum secundum essentiam. Hanc
+                demon<lb ed="#D" n="78" break="no"/>strat D. Tho. hic art. 2. ad1.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1190">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Impossibile est, saltem
+                se<lb ed="#D" n="80" break="no"/>cundum ordinem diuinae sapientiae, fieri infinitum
+                <lb ed="#D" n="81"/>secundum magnitudinem, vel multitudinem.
+                Pro<lb ed="#D" n="82" break="no"/>batur. Quia ordo diuinae sapientiae postulat, vt res
+                <lb ed="#D" n="83"/>creatae habeant inter se aliquem ordinem &amp;
+                pro<lb ed="#D" n="84" break="no"/>portionem: sed tale infinitum nullum haberet in se
+                <lb ed="#D" n="85"/>ordinem, esset enim veluti Chaos, &amp; confusio
+                que<lb ed="#D" n="86" break="no"/>dam rerum infinitarum &amp; magnitudinis infinitae.
+                <lb ed="#D" n="87"/>Confirmatur. Quia omnis ordo rerum reducitur
+                <lb ed="#D" n="88"/>ad vnitatem &amp; proportionem, sed in infinito nulla
+                <lb ed="#D" n="89"/>esset proportio haec vnitas, ad quam reduceretur
+                <lb ed="#D" n="90"/>infinitum. Nec enim esset duplum ad suam
+                medie<lb ed="#D" n="91" break="no"/>tatem, neque aliquam aliam proportionem
+                ha<lb ed="#D" n="92" break="no"/>beret.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1224">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Rationes D. Tho. in art. 3. &amp;
+                <lb ed="#D" n="94"/>4. absolute probant, esse impossibile dari infinitum
+                <lb ed="#D" n="95"/>secundum magnitudinem aut multitudinem in
+                a<lb ed="#D" n="96" break="no"/>ctu. Et praeterea probatur. Quia oppositum est
+                sim<lb ed="#D" n="97" break="no"/>pliciter inintelligibile. De qua re vide Soto q: vlt.
+                <lb ed="#D" n="98"/>3. Physi. Vbi plurima inconuenientia refert, quae
+                se<lb ed="#D" n="99" break="no"/>querentur ex positione infiniti. Tota ergo
+                difficul<lb ed="#D" n="100" break="no"/>tas est in solutione argumentorum in oppositum.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1245">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta ergo respondetur.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1252">
+                <lb ed="#D" n="102"/>Ad primum nego consequentiam, &amp; ad
+                proba<lb ed="#D" n="103" break="no"/>tionem dicitur quod actus diuinae voluntatis non
+                <lb ed="#D" n="104"/>potest ferri in totam collectionem rerum
+                possibi<lb ed="#D" n="105" break="no"/>lium, ita vt velit illam esse. Cuius ratio est. Quia
+                <lb ed="#D" n="106"/>quamuis intellectus illa intelligat, intelligendo
+                na<lb ed="#D" n="107" break="no"/>turaliter diuinam essentiam, ea tamen intellectio
+                <lb ed="#D" n="108"/>nihil communicat rebus possibilibus intellectis &amp;
+                <lb ed="#D" n="109"/>existentibus tantum in virtute causae infinitae. At
+                <lb ed="#D" n="110"/>vero actus diuinae voluntatis causa est libera
+                existen<lb ed="#D" n="111" break="no"/>tiae rerum ad extra. Vnde nunquam dirigitur ad
+                <lb ed="#D" n="112"/>totam collectionem rerum intellectarum in diuina
+                <lb ed="#D" n="113"/>essentia, alias exhauriretur omnipotentia Dei
+                neq<lb ed="#D" n="114" break="no"/>vltra posset vnum angelum creare.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1283">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur ex D. Thom. in 3.
+                <lb ed="#D" n="116"/>p. q. 7. art. 11. quod gratia vnionis est infinita,
+                se<lb ed="#D" n="117" break="no"/>cundum quod persona verbi est infinita. Et nota,
+                <lb ed="#D" n="118"/>quod ipsum verbum diuinum fuit maximum
+                bo<lb ed="#D" n="119" break="no"/>num concessum humanae naturae, vt esset illi
+                perso<lb ed="#D" n="120" break="no"/>na terminans dependentiam humanitatis quantum
+                <lb ed="#D" n="121"/>ad hoc, quod est suppofitari.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1302">
+                Caeterum quod
+                gra<lb ed="#D" n="122" break="no"/>tia vnionis dicatur facta, non ponit aliquam
+                muta<lb ed="#D" n="123" break="no"/>tionem in ipso dono, quod est verbum diuinum, sed
+                <lb ed="#D" n="124"/>in humanitate, quae assumpta est, vt vniretur, hoc
+                e<lb ed="#D" n="125" break="no"/>nim modo loquendi dicimus, Deus refugium
+                fa<lb ed="#D" n="126" break="no"/>ctus est nobis, &amp; columna fit mihi dextra, sine
+                mu<lb ed="#D" n="127" break="no"/>tatione sui, per meam mutationem. Vnde ad
+                argu<lb ed="#D" n="128" break="no"/>mentum in forma dicitur, quod illa consequentia
+                <lb ed="#D" n="129"/>nihil valet, Deus fecit in tempore gratiam vnionis,
+                <lb ed="#D" n="130"/>ergo fecit infinitum: sed solum sequitur, quod id
+                <lb ed="#D" n="131"/>quod antea erat infinitum, fecit gratiam vnionis,
+                <lb ed="#D" n="132"/>idest, donum cui vniretur humana natura. At
+                ve<lb ed="#D" n="133" break="no"/>ro de gratia habituali Christi quomodo sit infinita,
+                <lb ed="#D" n="134"/>non est hic locus disputandi sed vbi supra. Nunc
+                <lb ed="#D" n="135"/>autem nobis placet sententia, quae asserit esse
+                infi<lb ed="#D" n="136" break="no"/>nitam gratiam Christi habitualem in actu, sed
+                <lb ed="#D" n="137"/>secundum quid, scilicet in esse gratiae habitualis,
+                <lb ed="#D" n="138"/>non in ratione entis. Sicut species angelica
+                dici<lb ed="#D" n="139" break="no"/>tur infinita in actu, sed secundum quid quia
+                ha<lb ed="#D" n="140" break="no"/>bet omnem perfectionem possibilem suae speciei:
+                <pb ed="#D" n="134"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>ira gratia habitualis Christi habet omnem
+                perfe<lb ed="#D" n="2" break="no"/>ctionem, quae potest pertinere ad rationem gratiae
+                <lb ed="#D" n="3"/>habitualis, secundum ordinem diuinae sapientiae,
+                <lb ed="#D" n="4"/>iuxta illud Ioann. 3, non enim ad mensuram dat
+                <lb ed="#D" n="5"/>Deus spiritum, idest, dona spiritus sancti, vbi ait
+                <lb ed="#D" n="6"/>Augustinus. Homini Christo; eo quod Christo
+                do<lb ed="#D" n="7" break="no"/>mino datae sunt omnes gratiae habituales tanquam
+                <lb ed="#D" n="8"/>capiti, vnde deriuarentur ad membra. Altero
+                mo<lb ed="#D" n="9" break="no"/>do potest dici infinita eo quod est principium
+                con<lb ed="#D" n="10" break="no"/>currens ad meritum infinitum quale fuit meritum
+                <lb ed="#D" n="11"/>Christi. Et hoc modo etiam habitus charitatis in
+                <lb ed="#D" n="12"/>Christo potest dici infinita charitas, quatenus est
+                <lb ed="#D" n="13"/>principium meriti infiniti. Meritum autem
+                Chri<lb ed="#D" n="14" break="no"/>sti dicitur infinitum non solum quatenus est actus,
+                <lb ed="#D" n="15"/>qui proficiscitur ab habitu charitatis &amp; a gratia
+                ha<lb ed="#D" n="16" break="no"/>bituali, sed quatenus tam charitas quam gratia
+                ha<lb ed="#D" n="17" break="no"/>bitualis fundantur &amp; radicantur in gratia vnionis,
+                <lb ed="#D" n="18"/>eo quod isti habitus perficiuntur in tali esse gratiae
+                <lb ed="#D" n="19"/>&amp; meritoriae charitatis ab ipso subiecto, scilicet ab
+                <lb ed="#D" n="20"/>anima, quae existit, per existentiam verbi Dei,
+                alio<lb ed="#D" n="21" break="no"/>quin non esset principium proportionatum
+                habi<lb ed="#D" n="22" break="no"/>tus gratiae &amp; charitatis cum effectu quantum ad
+                in<lb ed="#D" n="23" break="no"/>finitatem, quamuis esset proportio quantum ad
+                <lb ed="#D" n="24"/>substantiam actus meritorij Ex quo sequitur, quod
+                <lb ed="#D" n="25"/>respectu infinitatis meriti Christi gratia habitualis
+                <lb ed="#D" n="26"/>&amp; charitas concurrunt instrumentaliter, &amp; non vt
+                <lb ed="#D" n="27"/>principium formale, per quod agens est in actu ad
+                <lb ed="#D" n="28"/>tantum meritum infinitum. Et per hoc patet ad
+                <lb ed="#D" n="29"/>confirmationem. Non enim meritum Christi est
+                a<lb ed="#D" n="30" break="no"/>liquid simpliciter infinitum in actu, sed in ratione
+                <lb ed="#D" n="31"/>meriti quatenus acceptatur ad satisfactionem de
+                <lb ed="#D" n="32"/>condigno pro peccatis.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1419">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium concedo antecedens: &amp; nego
+                con<lb ed="#D" n="34" break="no"/>sequentiam. Ratio est. Quia cognitio diuina, non
+                <lb ed="#D" n="35"/>facit illas partes esse entia in actu, diuisions vero
+                <lb ed="#D" n="36"/>fiunt entia in actu, &amp; ideo simul diuidi non possunt
+                <lb ed="#D" n="37"/>Ceterum quamuis concedatur haec propositio,
+                infi<lb ed="#D" n="38" break="no"/>nitae partes aequales sunt in continuo, tamen nulli
+                <lb ed="#D" n="39"/>parti signatae dantur infinitae aequales alias
+                magni<lb ed="#D" n="40" break="no"/>tudo esset infinita in actu.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1440">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur ex Caieta. hoc in
+                lo<lb ed="#D" n="42" break="no"/>co, quod quantitas continua dupliciter potest
+                con<lb ed="#D" n="43" break="no"/>siderari. Vno modo secundum illud, quod est in
+                <lb ed="#D" n="44"/>ea de actu, &amp; sic sequitur formam. Altero modo
+                <lb ed="#D" n="45"/>secundum id, quod est in ea de potentia, &amp; sic
+                se<lb ed="#D" n="46" break="no"/>quitur materiam. Et quoniam plurimum est in ea
+                <lb ed="#D" n="47"/>de potentia per quod ad materiam spectat
+                (defini<lb ed="#D" n="48" break="no"/>tur enim, Quantum, ab Aristotele 5. Meta: est
+                diuisi<lb ed="#D" n="49" break="no"/>bile in ea, quae insunt &amp;c. ideo simpliciter
+                loquen<lb ed="#D" n="50" break="no"/>do quantitas est accidens, quod sequitur
+                composi<lb ed="#D" n="51" break="no"/>tum ratione materiae, nam materiam immediate
+                <lb ed="#D" n="52"/>nullum accidens consequitur: oportet enim prius
+                <lb ed="#D" n="53"/>informari forma substantiali. At vero quia D.
+                <lb ed="#D" n="54"/>Tho. loquebatur in art. 3. de infinito in actu,
+                ne<lb ed="#D" n="55" break="no"/>gans esse possibile in corpore naturali, ideo
+                quanti<lb ed="#D" n="56" break="no"/>tatem accepit secundum illud quo est in actu &amp; ita
+                <lb ed="#D" n="57"/>sequitur limitationem formae.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1480">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum responden. dupliciter. Primo
+                ne<lb ed="#D" n="59" break="no"/>go maiorem: imo inter substantiam corpoream &amp;
+                <lb ed="#D" n="60"/>hominem non possunt dari infinitae species
+                substan<lb ed="#D" n="61" break="no"/>tiae cognoscibiles, quia homo est perfectissima
+                spe<lb ed="#D" n="62" break="no"/>cies possibilis illius generis, substantiae corporeae.
+                <lb ed="#D" n="63"/>Item terra est infima species substantiae corporeae.
+                <lb ed="#D" n="64"/>Cum igitur detur perfectissimum &amp; infimum, seu
+                <lb ed="#D" n="65"/>primum &amp; vltimum sub illo genere possibili, non
+                <lb ed="#D" n="66"/>erunt infinitae species intermediae. Secundo
+                res<lb ed="#D" n="67" break="no"/>pondetur, nego consequentiam. Quia tales gradus
+                <lb ed="#D" n="68"/>perfectionis possibiles fieri a Deo non sunt
+                com<lb ed="#D" n="69" break="no"/>mensurabiles inter se secundum proportionem
+                <lb ed="#D" n="70"/>determinatam ita vt v. g. equus sit in duplo
+                perfe<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>dior quam asinus, sed erunt inter se
+                commensu<lb ed="#D" n="72" break="no"/>rabiles secundum proportionem Geometricam, in
+                <lb ed="#D" n="73"/>qua non datur minimus gradus, &amp; ita concedimus,
+                <lb ed="#D" n="74"/>quod citra hominem poterunt virtute Dei infiniti
+                <lb ed="#D" n="75"/>gradus etiam animalium multiplicari in infinitum,
+                <lb ed="#D" n="76"/>sicut diuiditur quantitas continua in infinitum.
+                <lb ed="#D" n="77"/>Esto exemplum in Mathematicis. Figura circularis
+                <lb ed="#D" n="78"/>est omnium possibilium perfectissima, &amp;
+                nihilomi<lb ed="#D" n="79" break="no"/>nus figurarum species citra illam, possunt in
+                infini<lb ed="#D" n="80" break="no"/>tum multiplicari etiam a nobis. Similiter etiam
+                an<lb ed="#D" n="81" break="no"/>gulus contingentiae, qui resultat ex contactu
+                circu<lb ed="#D" n="82" break="no"/>li super lineam rectam potest crescere in
+                infini<lb ed="#D" n="83" break="no"/>tum, &amp; fieri maior, &amp; maior, quanto circulus
+                fue<lb ed="#D" n="84" break="no"/>rit minor &amp; minor, nunquam tamen perueniet ad
+                <lb ed="#D" n="85"/>quantitatem minimi anguli recti linei.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1546">
+                <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum vide D. Tho. infra q. 46. art. 1 &amp; 2.
+                <lb ed="#D" n="87"/>ad octauum. Nunc autem respondetur primo,
+                <lb ed="#D" n="88"/>quod tempus non potuit esse ab aeterno, eo quod
+                <lb ed="#D" n="89"/>sequitur motum localem alicuius substantiae,
+                sub<lb ed="#D" n="90" break="no"/>stantia autem habet totum suum esse simul, motus
+                <lb ed="#D" n="91"/>vero successiue: necesse est igitur vt substantia
+                di<lb ed="#D" n="92" break="no"/>manet a Deo, tota simul, motus autem sit
+                poste<lb ed="#D" n="93" break="no"/>rior quam substantia: vbi vero est prius &amp;
+                poste<lb ed="#D" n="94" break="no"/>rius, necesse est esse initium essendi. Et
+                confirma<lb ed="#D" n="95" break="no"/>tur. Quia substantia solis creari non potuit nisi in
+                <lb ed="#D" n="96"/>vno loco v. g. sit in Ariete creatus sol ab aeterno,
+                <lb ed="#D" n="97"/>tunc necesse est, quod antea non fuerit in alio signo:
+                <lb ed="#D" n="98"/>consequenter etiam necesse est, vt ab Ariete
+                transie<lb ed="#D" n="99" break="no"/>rit vsque ad Libram &amp; rursus a Libra vsque ad
+                Arie<lb ed="#D" n="100" break="no"/>tem, &amp; sic dabitur prima circulatio, &amp; datur vltima,
+                <lb ed="#D" n="101"/>ergo non potuit tempus esse ab aeterno, siquidem
+                <lb ed="#D" n="102"/>non transierunt infinitae circulationes. Secundo
+                res<lb ed="#D" n="103" break="no"/>pondetur quod quamuis tempus fuisset ab aeterno,
+                <lb ed="#D" n="104"/>&amp; singulis diebus potuisset Deus vnum angelum
+                <lb ed="#D" n="105"/>creare, non tamen in omnibus collectiue, quia
+                im<lb ed="#D" n="106" break="no"/>plicat, quod detur infinita multitudo in actu.
+                Ter<lb ed="#D" n="107" break="no"/>tio respondetur ex Soto;. Physi, q. 4. ad 5. quod
+                po<lb ed="#D" n="108" break="no"/>tuisset quidem Deus collectiue creasse vnum
+                ange<lb ed="#D" n="109" break="no"/>lum, ita vt nullus fuisset dies, in quo non creasset: non
+                <lb ed="#D" n="110"/>tamen potuisset omnes conseruare, sed oporteret
+                an<lb ed="#D" n="111" break="no"/>nihilare infinitos angelos successiue.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1606">
+                Sed contra hoc
+                <lb ed="#D" n="112"/>videtur esse. Primo quod annihilatio angeli est
+                mi<lb ed="#D" n="113" break="no"/>raculum, &amp; praeter naturam angeli Deinde videtur
+                <lb ed="#D" n="114"/>absurdum, quod Deus non potuerit conseruare
+                sub<lb ed="#D" n="115" break="no"/>stantiam quam semel creauit si aliam esset creaturus.
+                <lb ed="#D" n="116"/>Et tandem probatur quod nullum annihilasset, ne
+                <lb ed="#D" n="117"/>daretur infinitum, quia quando annihilaret istum
+                an<lb ed="#D" n="118" break="no"/>gelum singularem in hoc die determinato, aut sunt
+                <lb ed="#D" n="119"/>infiniti angeli, vel non. Si primum, ergo tunc non
+                <lb ed="#D" n="120"/>desinit esse infinitum in actu per annihilationem
+                <lb ed="#D" n="121"/>istius angeli, si autem nondum erant infiniti. Quare
+                <lb ed="#D" n="122"/>iste angelus annihilaretur a Deo? vnde I. &amp; 2. solut.
+                <lb ed="#D" n="123"/>magis satisfacit argumento.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1635">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Ad septimum respondetur, quod non
+                ostendi<lb ed="#D" n="125" break="no"/>tur infinita virtus alicuius agentis, ex eo, quod
+                infi<lb ed="#D" n="126" break="no"/>nitos effectus eiusdem speciei produceret, si
+                appli<lb ed="#D" n="127" break="no"/>carentur infinita passibilia, eo quod illa multitudo
+                <lb ed="#D" n="128"/>effectuum proficiscitur non ex virtute agentis, sed
+                <lb ed="#D" n="129"/>ex infinita applicatione materiae. Caeterum quod
+                <lb ed="#D" n="130"/>ignis naturaliter non possit crescere in infinitum
+                <lb ed="#D" n="131"/>syncathegorematice, prouenit ex ordine vniuersi,
+                <lb ed="#D" n="132"/>eo quod orbis lunae finitus est. Ad quem ordinem
+                <lb ed="#D" n="133"/>vniuersi, etiam singulae partes vniuersi
+                inclinatio<lb ed="#D" n="134" break="no"/>nem habent naturalem. Sicut aqua naturaliter
+                as<lb ed="#D" n="135" break="no"/>cendit sursum ne detur vacaum, quamuis
+                huius<lb ed="#D" n="136" break="no"/>modi motus non competat aquae secundum
+                par<lb ed="#D" n="137" break="no"/>ticularem inclinationem suae speciei, sed
+                inquan<lb ed="#D" n="138" break="no"/>tum est pars vniuersi. Caiet. autem super art. 3. ait,
+                <lb ed="#D" n="139"/>quod ignis per se vnus non potest crescere in
+                infi<lb ed="#D" n="140" break="no"/>nitum, ignis autem per accidens vnus non habet
+                <pb ed="#D" n="135"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>terminum augmenti ab intrinseco, sed ex ordine
+                <lb ed="#D" n="2"/>vniuersi, quod est ab extrinseco. Appellat autem
+                <lb ed="#D" n="3"/>ignem per se vnum, qui non potest diuidi in duos
+                <lb ed="#D" n="4"/>ignes, quia requiritur quantitas determinata
+                quan<lb ed="#D" n="5" break="no"/>tum ad paruitatem vt conseruetur ignis. Vnde
+                po<lb ed="#D" n="6" break="no"/>test esse tam paruus ignis, quod non possit diuidi in
+                <lb ed="#D" n="7"/>duos ignes. quando vero ignis habet tantam
+                quan<lb ed="#D" n="8" break="no"/>titatem, vt possit diuidi in plures ignes, dicitur a
+                <lb ed="#D" n="9"/>Caiet. per accidens vnus ignis.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1699">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Ad octauum respondetur, quod solum probat
+                <lb ed="#D" n="11"/>esse impossibile quod Deus agat ad extra ex
+                neces<lb ed="#D" n="12" break="no"/>sitate naturae. Vnde non mirum est, si admisso
+                v<lb ed="#D" n="13" break="no"/>no impossibili, sequatur aliud. Nihilominus
+                nega<lb ed="#D" n="14" break="no"/>ri potest consequentia Et ratio discriminis est, quia
+                <lb ed="#D" n="15"/>agens ex libero arbitrio necesse est, vt determinet
+                <lb ed="#D" n="16"/>intentionem suam ad certum &amp; determinatum
+                ef<lb ed="#D" n="17" break="no"/>fectum.
+              </p>
+              <p xml:id="dbzsth-a24gg1-d1e1720">
+                Ad confirmationem dicitur, quod rationes
+                <lb ed="#D" n="18"/>D. Tho. quae procedunt de multitudine &amp;
+                magni<lb ed="#D" n="19" break="no"/>tudine nobis videntur demonstrationes: implicat
+                <lb ed="#D" n="20"/>enim, quod aliquid sit in genere, &amp; non in aliqua
+                <lb ed="#D" n="21"/>specie, ergo si aliquod totum quantum existit,
+                de<lb ed="#D" n="22" break="no"/>bet esse in aliqua specie quantitatis, ergo in aliqua
+                <lb ed="#D" n="23"/>specie mensurae, Similiter si aliqua multitudo rerum
+                <lb ed="#D" n="24"/>est, oportet esse in specie multitudinis mensurabilis
+                <lb ed="#D" n="25"/>vnitate.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

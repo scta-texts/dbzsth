@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 41</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 41</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="549"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c2dhaz"><!-- p2p2q41 -->
+        <head xml:id="dbzsth-c2dhaz-Hd1e101">Quaestio 41</head>
+        <head xml:id="dbzsth-c2dhaz-Hd1e103" type="question-title">De rixa</head>
+        <p xml:id="dbzsth-c2dhaz-d1e106">
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="67"/>QUAESTIO XLI.
+          <lb ed="#D" n="68"/>De Rixa.
+        </p>
+        <p xml:id="dbzsth-c2dhaz-d1e115">
+          <lb ed="#D" n="69"/>Deinde considerandum est de rixa.
+        </p>
+        <div xml:id="dbzsth-c2dhaz-Dd1e120">
+          <head xml:id="dbzsth-c2dhaz-Hd1e122">Articulus 1</head>
+          <head xml:id="dbzsth-c2dhaz-Hd1e124" type="question-title">Utrum rixa sit semper peccatum</head>
+          <p xml:id="dbzsth-c2dhaz-d1e127">
+            <lb ed="#D" n="70"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="71"/>Ferum rixa sit semper peccatum?
+          </p>
+          <div xml:id="dbzsth-c2dhaz-Dd1e134">
+            <head xml:id="dbzsth-c2dhaz-Hd1e136">Summa textus</head>
+            <p xml:id="dbzsth-c2dhaz-d1e138">
+              <lb ed="#D" n="72"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2dhaz-d1e143">
+              <lb ed="#D" n="73"/>Y onclusio est affirmatiua, &amp; ratio manifesta in
+              <lb ed="#D" n="74"/>a litera.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c2dhaz-Dd1e153">
+          <head xml:id="dbzsth-c2dhaz-Hd1e155">Articulus 2</head>
+          <head xml:id="dbzsth-c2dhaz-Hd1e157" type="question-title">Utrum rixa sit filia irae</head>
+          <p xml:id="dbzsth-c2dhaz-d1e160">
+            <lb ed="#D" n="75"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="76"/>Vtrum rixa sit filia irae?
+          </p>
+          <div xml:id="dbzsth-c2dhaz-Dd1e167">
+            <head xml:id="dbzsth-c2dhaz-Hd1e169">Summa textus</head>
+            <p xml:id="dbzsth-c2dhaz-d1e171">
+              <lb ed="#D" n="77"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2dhaz-d1e176">
+              <lb ed="#D" n="78"/>Conclusio est affirmatiua, &amp; ratio eius aperta in
+              li<lb ed="#D" n="79" break="no"/>tera, &amp; solutiones argumentorum notandae valde
+              <lb ed="#D" n="80"/>in quibus explicantur quinque loca sacrae Scripturae.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

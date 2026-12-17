@@ -1,0 +1,1174 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 106</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 106</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="520"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2twdc"><!-- p1q106 -->
+        <head xml:id="dbzsth-b2twdc-Hd1e101">Quaestio 106</head>
+        <head xml:id="dbzsth-b2twdc-Hd1e103" type="question-title">Quomodo una creatura aliam moveat et de angelorum illuminatione</head>
+        <p xml:id="dbzsth-b2twdc-d1e106">
+          <lb ed="#D" n="17"/>QVAESTIO CVI.
+          <lb ed="#D" n="18"/>Quomodo vna creatura aliam
+          <lb ed="#D" n="19"/>moueat, &amp; de angelorum
+          <lb ed="#D" n="20"/>illuminatione.
+        </p>
+        <p xml:id="dbzsth-b2twdc-d1e117">
+          <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est quomodo vna
+          <lb ed="#D" n="22"/>creatura moueat aliam. Erit autem haec
+          con<lb ed="#D" n="23" break="no"/>sideratio tripartita, yt primo consideremus,
+          quo<lb ed="#D" n="24" break="no"/>modo angeli moueant, qui sunt creaturae pure
+          spi<lb ed="#D" n="25" break="no"/>rituales. Secundo, quomodo corpora moueant.
+          <lb ed="#D" n="26"/>Tertio, quomodo homines, qui sunt ex spirituali
+          <lb ed="#D" n="27"/>&amp; corporali natura compositi.
+        </p>
+        <div xml:id="dbzsth-b2twdc-Dd1e136">
+          <head xml:id="dbzsth-b2twdc-Hd1e138">Articulus 1</head>
+          <head xml:id="dbzsth-b2twdc-Hd1e140" type="question-title">Utrum unus angelus illuminet alium</head>
+          <p xml:id="dbzsth-b2twdc-d1e143">
+            <lb ed="#D" n="28"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="29"/>Etrum vnus angelus illuminet alium?
+          </p>
+          <div xml:id="dbzsth-b2twdc-Dd1e150">
+            <head xml:id="dbzsth-b2twdc-Hd1e152">Summa textus</head>
+            <p xml:id="dbzsth-b2twdc-d1e154">
+              <lb ed="#D" n="30"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2twdc-d1e159">
+              <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est affirmatiua. Nunc
+              pro<lb ed="#D" n="32" break="no"/>bat D. Tho autoritate D. Dionisij &amp; ex
+              <lb ed="#D" n="33"/>diffinitione illuminationis secundum quod
+              <lb ed="#D" n="34"/>ad intellectum pertinet.
+            </p>
+            <p xml:id="dbzsth-b2twdc-d1e171">
+              <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="initial"/> Secunda conclusio. Angelus illuminat
+              <lb ed="#D" n="36"/>coxclam dupliciter, feilicet; confortando
+              <lb ed="#D" n="37"/>virratem intellectiuam ipsius, &amp; proponendo illi
+              verita<lb ed="#D" n="38" break="no"/>tem secundum eius capacitatem.
+            </p>
+            <p xml:id="dbzsth-b2twdc-d1e183">
+              <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio ad primum. Nullus angelus illuminat
+              <lb ed="#D" n="40"/>alium quantam ad visionem diuinae essentiae, sed quantum
+              <lb ed="#D" n="41"/>ad rationes diuinorum operum, quarum plures superior
+              an<lb ed="#D" n="42" break="no"/>gelus cognoscit, &amp; de illis inferiorem illuminat.
+            </p>
+            <p xml:id="dbzsth-b2twdc-d1e196">
+              <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio ad secundum argamentum. Vnus
+              <lb ed="#D" n="44"/>angelus illuminat alium confortando lumen naturale
+              ip<lb ed="#D" n="45" break="no"/>sius, &amp; manifestando ei veritatem de his quae pertinent
+              <lb ed="#D" n="46"/>ad statum naturae &amp; gratiae &amp; gloriae.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2twdc-Dd1e209">
+            <head xml:id="dbzsth-b2twdc-Hd1e211">Commentarium</head>
+            <p xml:id="dbzsth-b2twdc-d1e213">
+              <lb ed="#D" n="47"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2twdc-Dd1e218">
+              <head xml:id="dbzsth-b2twdc-Hd1e220">Dubium 1</head>
+              <head xml:id="dbzsth-b2twdc-Hd1e222" type="question-title">An prima conclusio sit certa secundum fidem</head>
+              <p xml:id="dbzsth-b2twdc-d1e225">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur primo circa primam conclusionem,
+                <lb ed="#D" n="49"/>an sit certa secundom fidem? Arguitur primo
+                <lb ed="#D" n="50"/>pro parte negatiua. Quia non est aliquod
+                testimo<lb ed="#D" n="51" break="no"/>nium, vel ratio conuincens hanc esse certam
+                verita<lb ed="#D" n="52" break="no"/>tem. Secundo: Angelorum illuminatio ad ipsorum
+                <lb ed="#D" n="53"/>beatitudinem saltem accidentalem pertinet, ergo
+                <lb ed="#D" n="54"/>solus Deus illuminat angelos. Probatur
+                consequen<lb ed="#D" n="55" break="no"/>tia. Quoniam beatificare ad praemiatorem spectat,
+                <lb ed="#D" n="56"/>qui solus Deus est.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e248">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dubium breuiter respondetur, quod
+                <lb ed="#D" n="58"/>non caret temeritate negare primam
+                conclusio<cb ed="#D" n="b"/><lb ed="#D" n="59" break="no"/>em, Primo quidem, quia illa est expressa
+                senten<lb ed="#D" n="60" break="no"/>tia D. Diony. lib. de diui. nom. c. 4. &amp; 5. &amp; lib. de
+                <lb ed="#D" n="61"/>caelest. hier. c. 7. &amp; 8. cuius verba refert D. Tho.
+                <lb ed="#D" n="62"/>l in hoc art. Deinde haec sententia habet non leue
+                <lb ed="#D" n="63"/>fundamentum in sacra scriptura Isa. 63. Quis est iste
+                <lb ed="#D" n="64"/>qui venit de Edon, &amp;c. &amp; Ps. 23. Quis est iste rez
+                <lb ed="#D" n="65"/>gloriae. Quae testimonia grauissimi ex Patribus
+                in<lb ed="#D" n="66" break="no"/>terpretantur, ita vt illa verba proferantur ex parte
+                <lb ed="#D" n="67"/>inferiorum angelorum admirantium Christi
+                glo<lb ed="#D" n="68" break="no"/>riam &amp; triumphum ascendentis in caelum, &amp;
+                idcir<lb ed="#D" n="69" break="no"/>co interrogant superiores angelos. Quis est iste qui
+                <lb ed="#D" n="70"/>venit de Edon, &amp;c. &amp; similiter, Quis est iste rex
+                <lb ed="#D" n="71"/>gloriae. Ita intelligit D. Hieron. super illum locum
+                <lb ed="#D" n="72"/>Isa. &amp; D. Aug. sermone 1. de Ascensi. Domi. &amp;
+                O<lb ed="#D" n="73" break="no"/>rig. super Matt. c. 15. &amp; Ambro. in li. de insti. virg.
+                <lb ed="#D" n="74"/>c. 5.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e292">
+                Praeterea, scholasticorum communis sententia
+                <lb ed="#D" n="75"/>est in 2. Sen. dist. 11. vno excepto Durando, qui
+                quo<lb ed="#D" n="76" break="no"/>niam fatetur se non intelligere modum huiusmodi
+                <lb ed="#D" n="77"/>illuminationis, negat reipsa talem illuminationem,
+                <lb ed="#D" n="78"/>quamuis verbo tenus videatur illam asserere; Ait n.
+                <lb ed="#D" n="79"/>ille, quod angeli inferiores dicuntur illuminari
+                me<lb ed="#D" n="80" break="no"/>diantibus superioribus; non quidem mediatione
+                <lb ed="#D" n="81"/>causalitatis, (sic enim solus Deus est immediata
+                <lb ed="#D" n="82"/>causa illuminans omnes angelos) sed mediatione
+                di<lb ed="#D" n="83" break="no"/>gnitatis &amp; ordinis, quatenus diuina illuminatio
+                <lb ed="#D" n="84"/>prius natura attingitur &amp; perficit angelos
+                superio<lb ed="#D" n="85" break="no"/>res, quam inferiores propter illorum dignitatem.
+                <lb ed="#D" n="86"/>Et ita Durandus interpretatur D. Dionys. At vero
+                ni<lb ed="#D" n="87" break="no"/>hil potest dici magis contra mentem D. Dionysij, vt
+                <lb ed="#D" n="88"/>patebit legenti testimonia citata.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e326">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="90"/>testimonia citata in fauorem conclusionis
+                sufficien<lb ed="#D" n="91" break="no"/>ter probant oppositum esse temerarium.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e336">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum (quod est Duran.) respondetur,
+                <lb ed="#D" n="93"/>quod ad praemium quidem essentiale sicut solus
+                <lb ed="#D" n="94"/>Deus concurrit obiectiue, ita solus concurrit
+                effe<lb ed="#D" n="95" break="no"/>ctiue conferendo lumen gloriae, quod est
+                princi<lb ed="#D" n="96" break="no"/>pium visionis beatae. At vero quoniam praemium
+                <lb ed="#D" n="97"/>accidentale, seu beatitudo accidentalis, est gaudium
+                <lb ed="#D" n="98"/>de bono creato, vt late diximus in 2. 2. quaest. 24.
+                <lb ed="#D" n="99"/>art. 6. dub. 5. fundamento 2. non mirum est si
+                crea<lb ed="#D" n="100" break="no"/>tura possit etiam concurrere effectiue ad aliquid
+                <lb ed="#D" n="101"/>quod pertinet ad praemium accidentale.
+                Nihilo<lb ed="#D" n="102" break="no"/>minus quia totum hoc ex diuina ordinatione
+                pro<lb ed="#D" n="103" break="no"/>uenit, idcirco Deus dicitur praemiator, qui est rex
+                <lb ed="#D" n="104"/>supernae ciuitatis disponens &amp; distribuens singulis
+                <lb ed="#D" n="105"/>secundum meritum &amp; proportionem suae
+                dignita<lb ed="#D" n="106" break="no"/>tis. Conueniunt autem omnes beati in hoc, quod
+                <lb ed="#D" n="107"/>cum meruerint suam beatitudinem essentialem,
+                <lb ed="#D" n="108"/>consequenter etiam meruerunt vt beatitudinis
+                <lb ed="#D" n="109"/>aliorum quorumcunque essent participes,
+                gaude<lb ed="#D" n="110" break="no"/>rentque adinuicem sicut ciues vnius reipubli. de
+                <lb ed="#D" n="111"/>aliorum faelicitate. Caeterum qui in beatitudine
+                es<lb ed="#D" n="112" break="no"/>sentiali sunt excellentiores, communicant
+                noti<lb ed="#D" n="113" break="no"/>tiam, ratione plurium rerum quas vident in diuina
+                <lb ed="#D" n="114"/>essentia minus beatis, eo modo quo sibi possibile
+                <lb ed="#D" n="115"/>est communicare. Et hanc communicationem
+                ap<lb ed="#D" n="116" break="no"/>pellamus illuminationem, vt Sanctus Thomas explicat in
+                <lb ed="#D" n="117"/>solutione ad primum.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b2twdc-Dd1e397">
+              <head xml:id="dbzsth-b2twdc-Hd1e399">Dubium 2</head>
+              <head xml:id="dbzsth-b2twdc-Hd1e401" type="question-title">Quomodo fiat illuminatio angelica, an fiat duobus modis explicatis a D. Thoma</head>
+              <p xml:id="dbzsth-b2twdc-d1e404">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo circa secundam
+                conclusio<lb ed="#D" n="119" break="no"/>nem, quomodo fiat illuminatio angelica, an
+                <lb ed="#D" n="120"/>siat illis duobus modis explicatis a Diuo Tho.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e414">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo pro parte negatiua, &amp;
+                proba<lb ed="#D" n="122" break="no"/>tur, quod non fiat per confortationem luminis &amp;
+                <lb ed="#D" n="123"/>virtutis intellectiuae ipsius angeli qui illuminatur,
+                <lb ed="#D" n="124"/>Confortatio virtutis intellectiuae inferioris angeli
+                <lb ed="#D" n="125"/>fieri non potest nisi per aliquam actionem qua
+                su<lb ed="#D" n="126" break="no"/>perior operetur in mente inferioris: sed superior
+                <lb ed="#D" n="127"/>angelus non operatur in intellectu inferioris, nec
+                <lb ed="#D" n="128"/>aliquid efficit in illo, ergo talis confortatio est
+                im<pb ed="#D" n="521"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>possibilis. Probatur &amp; explicatur maior ipsomet
+                <lb ed="#D" n="2"/>exemplo quo S. Thom. in hoc artic. vtitur. Etenim
+                <lb ed="#D" n="3"/>magis calidum non aliter perficit &amp; confortat
+                mi<lb ed="#D" n="4" break="no"/>nus calidum, nisi quatenus agit in ipsum
+                inten<lb ed="#D" n="5" break="no"/>dendo eius calorem. Minor autem probatur.
+                Quo<lb ed="#D" n="6" break="no"/>niam angelus illuminans non efficit nouum lumen
+                <lb ed="#D" n="7"/>neque intendit vel auget quod praeexistebat in
+                <lb ed="#D" n="8"/>intellectu inferioris angeli. Quod quidem
+                pro<lb ed="#D" n="9" break="no"/>batur, constat enim naturale lumen inferioris
+                ange<lb ed="#D" n="10" break="no"/>li, quod est propria passio naturae angelicae non
+                <lb ed="#D" n="11"/>intendi vel remitti. Similiter supernaturale
+                lu<lb ed="#D" n="12" break="no"/>men a solo Deo est producibile &amp; augmentabile,
+                <lb ed="#D" n="13"/>sicut virtutes infusae in nobis, ergo angelus
+                supe<lb ed="#D" n="14" break="no"/>rior non potest esse causa perficiens illud lumen:
+                <lb ed="#D" n="15"/>Oicere autem quod angelus superior illuminet
+                <lb ed="#D" n="16"/>inferiorem non vt causa, sed vt instrumentum
+                <lb ed="#D" n="17"/>Dei illuminantis, irrationabile est, neque
+                quis<lb ed="#D" n="18" break="no"/>quam hoc adhuc asseruit, neque esset magna
+                di<lb ed="#D" n="19" break="no"/>gnitas superiorum angelorum, quoniam
+                concur<lb ed="#D" n="20" break="no"/>sus ille instrumentalis ad illuminandas mentes
+                ho<lb ed="#D" n="21" break="no"/>minum potest competere rebus sensibilibus, sicut
+                <lb ed="#D" n="22"/>aqua baptismi instrumentum est ad illuminandas
+                <lb ed="#D" n="23"/>mentes hominum baptizatorum per infusionem
+                <lb ed="#D" n="24"/>gratiae, &amp; virtutum. Angelis ergo ad illuminandum
+                <lb ed="#D" n="25"/>inferiores, modum causalitatis oportet tribuere,
+                <lb ed="#D" n="26"/>saltem talem qualem solemus doctoribus &amp;
+                ma<lb ed="#D" n="27" break="no"/>gistris erga discipulos deferre.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e496">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Si angelus superior dum
+                <lb ed="#D" n="29"/>illuminat inferiorem, operatur aliquid intra
+                intel<lb ed="#D" n="30" break="no"/>lectum illuminati, sequitur quod illabitur intra
+                <lb ed="#D" n="31"/>mentem ipsius, quod solius Dei proprium est, vt
+                <lb ed="#D" n="32"/>infra dicetur. Sequela probatur. Quoniam
+                ange<lb ed="#D" n="33" break="no"/>lus illic est vbi operatur, ergo si operatur intra
+                in<lb ed="#D" n="34" break="no"/>tellectum alterius angeli, necesse est quod sit intra
+                <lb ed="#D" n="35"/>intellectum illius.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e518">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio contra alterum modum qui
+                poni<lb ed="#D" n="37" break="no"/>tur aD. Thom. in 2. conclusione, videlicet, quod
+                <lb ed="#D" n="38"/>angelus superior proponit obiectum modo
+                pro<lb ed="#D" n="39" break="no"/>portionato virtuti intellectiuae inferoris, ita sane,
+                <lb ed="#D" n="40"/>quod angelus superior eam veritatem quam
+                vni<lb ed="#D" n="41" break="no"/>uersaliori modo &amp; simpliciori nouit, distinguit, &amp;
+                <lb ed="#D" n="42"/>quasi diuidit particulatim vt ab inferiori capi
+                pos<lb ed="#D" n="43" break="no"/>sit. Est igitur argumentum: Huiusmodi distinctio
+                <lb ed="#D" n="44"/>&amp; particularizatio vix potest aut nullo modo
+                in<lb ed="#D" n="45" break="no"/>telligi, nisi quatenus superior angelus format
+                con<lb ed="#D" n="46" break="no"/>ceptus particulares, &amp; magis determinatos iuxta
+                <lb ed="#D" n="47"/>proportionem angelici intellectus inferioris
+                ange<lb ed="#D" n="48" break="no"/>li; sed hoc non est possibile, quoniam angelus non
+                <lb ed="#D" n="49"/>potest mutare proprium, &amp; naturalem sibi modum
+                <lb ed="#D" n="50"/>cognoscendi per rationes vniuersales &amp;
+                simplicio<lb ed="#D" n="51" break="no"/>res, ergo non potest se accommodare cum modo
+                <lb ed="#D" n="52"/>cognoscem di inferioris angeli. Confirmatur: Angelo
+                <lb ed="#D" n="53"/>pugnat discursus, sed illa diuisio &amp; particularizatio
+                <lb ed="#D" n="54"/>cognitae veritatis, fieri non potest absque medio
+                <lb ed="#D" n="55"/>discursu. Quemadmodum magister per discursum,
+                <lb ed="#D" n="56"/>&amp; ratiocinationem distinguit &amp; particularizat
+                ve<lb ed="#D" n="57" break="no"/>ritatem, quam ipse in vniuersaliori principio
+                co<lb ed="#D" n="58" break="no"/>gnoscit, vt capiatur a discipulo: ergo.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e571">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Circa modum explicandi angelicam
+                illumina<lb ed="#D" n="60" break="no"/>tionem sunt variae Theologorum sententiae, omnes
+                <lb ed="#D" n="61"/>quidem conueniunt in hoc, quod illuminatio nihil
+                <lb ed="#D" n="62"/>aliud est quam manifestatio veritatis alicui facta,
+                <lb ed="#D" n="63"/>quae alias sibi ignota erat. Prima itaque sententia
+                <lb ed="#D" n="64"/>est, quod angelus superior excitat &amp; disponit
+                me<lb ed="#D" n="65" break="no"/>diata quadam dispositione intellectum inferioris,
+                <lb ed="#D" n="66"/>vt conuertat se ad contemplandum in verbo
+                ali<lb ed="#D" n="67" break="no"/>quot veritates particulares, quas antea non
+                intue<lb ed="#D" n="68" break="no"/>batur in ipso verbo. Hanc sententiam refert Hern.
+                <lb ed="#D" n="69"/>in 2. de 9. &amp; illi assentitur Marsil. in 2. quaest. 7.
+                <lb ed="#D" n="70"/>Sed haec sententia merito reprobatur ab Herueo
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>&amp; alijs, quoniam iuxta illam oportet concedere,
+                <lb ed="#D" n="72"/>quod angeli beati quotidie crescunt in cognitione
+                <lb ed="#D" n="73"/>beatifica verbi, cuius oppositum supra est
+                demon<lb ed="#D" n="74" break="no"/>stratum quaest. 12. Et quidem licet sit falsum, quod
+                <lb ed="#D" n="75"/>beatitudo essentialis augescat in beatis, adhuc
+                mul<lb ed="#D" n="76" break="no"/>to falsius est asserere, quod crescat ex virtute
+                a<lb ed="#D" n="77" break="no"/>ctionis alicuius creaturae, nempe ex illuminatione
+                <lb ed="#D" n="78"/>facta ab angelo superiori, quoniam visio clara Dei
+                <lb ed="#D" n="79"/>quae est essentialis beatitudo, tantum respicit
+                lu<lb ed="#D" n="80" break="no"/>men gloriae, &amp; essentiae diuinae vitae in ratione
+                <lb ed="#D" n="81"/>speciei, quae sunt principia propria visionis
+                bea<lb ed="#D" n="82" break="no"/>tae. Haec autem principia non possunt mutari nec
+                <lb ed="#D" n="83"/>minui, nec augeri per actionem alicuius creaturae,
+                <lb ed="#D" n="84"/>ergo, &amp;c.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e633">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Secunda sententia est, quod haec illuminatio
+                <lb ed="#D" n="86"/>fit per nouam intensionem luminis, ita quod
+                ange<lb ed="#D" n="87" break="no"/>lus illuminans auget &amp; intendit lumen praeexistens
+                <lb ed="#D" n="88"/>in intellectu angeli inferioris, &amp; iuxta hunc
+                mo<lb ed="#D" n="89" break="no"/>dum dicendi, facile intelligitur quod S. Th.
+                do<lb ed="#D" n="90" break="no"/>cet in 2. conclu. secundum virtutem intellectiuam
+                <lb ed="#D" n="91"/>angelum inferiorem confortari, &amp; corroborari per
+                <lb ed="#D" n="92"/>conuersionem, qua angelus superior se conuertit
+                <lb ed="#D" n="93"/>supra intellectum inferioris, quoniam haec
+                conuer<lb ed="#D" n="94" break="no"/>sio iuxta hunc modum est intensiua luminis, quae
+                <lb ed="#D" n="95"/>est virtus intellectualis. Sed tamen haec sententia
+                <lb ed="#D" n="96"/>satis confutatur primo argumento posito in hoc
+                <lb ed="#D" n="97"/>dubio.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e665">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Tertia sententia est quae placuit Capreol. in 2.
+                <lb ed="#D" n="99"/>distinct. 11. q. 2. artic. 3. quod angelus illuminans
+                <lb ed="#D" n="100"/>causat in intellectu angeli quem illuminat,
+                quan<lb ed="#D" n="101" break="no"/>dam participationem sui luminis in esse quodam
+                <lb ed="#D" n="102"/>intentionali, &amp; lumen angeli illuminati
+                conforta<lb ed="#D" n="103" break="no"/>tur ex hac participatione intentionali non
+                intensi<lb ed="#D" n="104" break="no"/>ue sed extensiue, efficiturque quasi vnum principium
+                <lb ed="#D" n="105"/>ex lumine angeli illuminati &amp; ex participatione
+                <lb ed="#D" n="106"/>luminis angeli illuminantis, qui debet esse
+                supe<lb ed="#D" n="107" break="no"/>rior. Explicatque Capreo. rem istam exemplo
+                <lb ed="#D" n="108"/>phantasmatum, quae a lumine intellectus agentis
+                <lb ed="#D" n="109"/>participant vim quandam intelligibilem secundum
+                <lb ed="#D" n="110"/>esse intentionale ad producendas species in
+                intelle<lb ed="#D" n="111" break="no"/>ctu possibili. Sed hic modus dicendi est difficilis
+                <lb ed="#D" n="112"/>intellectu, quia difficile explicatur quaenam sit illa
+                <lb ed="#D" n="113"/>participatio luminis, nam reuera vel est
+                intelle<lb ed="#D" n="114" break="no"/>ctuale lumen, vel non. Primum non potest dici, vt
+                <lb ed="#D" n="115"/>probant duo argumenta facta a principio dubij.
+                <lb ed="#D" n="116"/>Si secundum, tunc explicandum superest quo
+                pa<lb ed="#D" n="117" break="no"/>cto illa participatio luminis causet nouam
+                cogni<lb ed="#D" n="118" break="no"/>tionem, &amp; notitiam in intellectu angeli
+                illuminan<lb ed="#D" n="119" break="no"/>tis, cum reuera non lit lumen.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e716">
+                Praeterea hic
+                mo<lb ed="#D" n="120" break="no"/>dus dicendi non effugit illapsum angeli
+                illuminan<lb ed="#D" n="121" break="no"/>tis in intellectum illuminati, cum admittat realem
+                <lb ed="#D" n="122"/>actionem, per quam angelus illuminans confert
+                <lb ed="#D" n="123"/>nouam virtutem intellectui angeli illuminati.
+                <lb ed="#D" n="124"/>Illud autem simile de phantasmatibus, in multis
+                <lb ed="#D" n="125"/>deficit, praeterquam quod supponit falsum, nempe
+                <lb ed="#D" n="126"/>phantasmata participare in semetipsis aliquam
+                <lb ed="#D" n="127"/>vim intelligibilem ad productionem specierum.
+                <lb ed="#D" n="128"/>Quarta sententia est, quam insinuat Caietanus
+                <lb ed="#D" n="129"/>hic, quod angelus illuminans non auget nec
+                per<lb ed="#D" n="130" break="no"/>ficit lumen angeli illuminati in semetipso, sed
+                <lb ed="#D" n="131"/>duntaxat per ordinem ad effectum, secundum
+                <lb ed="#D" n="132"/>cognitionem veritatis reuelatae, quatenus lumen
+                <lb ed="#D" n="133"/>angeli illuminantis coniungitur in esse
+                intelligi<lb ed="#D" n="134" break="no"/>bili cum lumine angeli illuminati, &amp; vtrumque
+                <lb ed="#D" n="135"/>simul concurrit ad producendam illam
+                cogni<lb ed="#D" n="136" break="no"/>tionem per modum vnius principij totalis. Et hoc
+                <lb ed="#D" n="137"/>pacto lumen inferioris angeli dicitur confortari
+                <lb ed="#D" n="138"/>a lumine superioris, sicuti potentia minoris
+                vir<lb ed="#D" n="139" break="no"/>tutis adiuuata ab al a potentia virtutis efficacioris
+                <lb ed="#D" n="140"/>ad productionem alicuius effectus, dicetur con
+                <pb ed="#D" n="522"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>fortari ab illa per ordinem ad illum effectum, licet
+                <lb ed="#D" n="2"/>in semetipsa maneat immutata. Haec sententia
+                e<lb ed="#D" n="3" break="no"/>tiam est ddifficilis propter duo argumenta, quae
+                im<lb ed="#D" n="4" break="no"/>pugnant illam. Primum habetur hic in Caictano,
+                <lb ed="#D" n="5"/>scilicet. Impossibile est, quod duo intellectus &amp;
+                lu<lb ed="#D" n="6" break="no"/>mina inter se separata producant eandem
+                intelle<lb ed="#D" n="7" break="no"/>ctionem, eo quod intellectio est actio immanens,
+                <lb ed="#D" n="8"/>&amp; ita si producitur a duobus intelle tibus, vel
+                v<lb ed="#D" n="9" break="no"/>num &amp; idem accidens esset in duobus subiectis scilicet
+                <lb ed="#D" n="10"/>vnica intellectio in duobus intellectibus, quod est
+                <lb ed="#D" n="11"/>impossibile, vel essent reuera duae intellectiones,
+                <lb ed="#D" n="12"/>altera elicita ab angelo superiori, &amp; altera ab
+                infe<lb ed="#D" n="13" break="no"/>riori, quod non esset illuminatio. Secundo.
+                Seque<lb ed="#D" n="14" break="no"/>retur ex hac sententia, quod illuminatio suscepta
+                <lb ed="#D" n="15"/>passiue, dependeret ab angelo illuminante, non
+                so<lb ed="#D" n="16" break="no"/>lum in fieri, sed in conseruari, ita quod angelus
+                in<lb ed="#D" n="17" break="no"/>ferior postquam semel illuminatus est de aliqua
+                ve<lb ed="#D" n="18" break="no"/>ritate non possit exire quando velit in actum
+                cogni<lb ed="#D" n="19" break="no"/>tionis illius veritatis, sed semper egeret actuali
+                il<lb ed="#D" n="20" break="no"/>luminatione angeli superioris, consequens apparet
+                <lb ed="#D" n="21"/>falsissimum, quia ad cognoscendam veritatem
+                reue<lb ed="#D" n="22" break="no"/>latam requiritur concursus vtriusque luminis
+                su<lb ed="#D" n="23" break="no"/>perioris &amp; inferioris, ergo, &amp;c. Si quam habet
+                ve<lb ed="#D" n="24" break="no"/>ritatem haec sententia, inferius explicabitur.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e820">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Vltimus modus dicendi quem hic assignat
+                <lb ed="#D" n="26"/>Caietanus, &amp; non displicuit Capreolo vbi supra
+                <lb ed="#D" n="27"/>est, quod angelus illuminans operatur aliquid in
+                <lb ed="#D" n="28"/>illuminatione inferioris, &amp; confortat lumen eius,
+                <lb ed="#D" n="29"/>hoc tamen facit non per modum naturae, sed per
+                <lb ed="#D" n="30"/>modum artis cooperantis naturali lumini angeli
+                <lb ed="#D" n="31"/>inferioris. Pro huius intelligentia nota primo, quod
+                <lb ed="#D" n="32"/>ars est duplex, altera quae producit totaliter
+                effe<lb ed="#D" n="33" break="no"/>ctum sola praesupposita materia ex qua, eiusmodi
+                <lb ed="#D" n="34"/>est ars fabrilis, &amp; de hac arte non loquimur
+                mo<lb ed="#D" n="35" break="no"/>do. Altera ars est, quae non producit totaliter
+                effe<lb ed="#D" n="36" break="no"/>ctum, sed tantum habet iuuare naturam, cui
+                potis<lb ed="#D" n="37" break="no"/>simum tribuitur effectus. Huius generis est
+                medi<lb ed="#D" n="38" break="no"/>cina; Sanitas enim potius est effectus naturalis
+                vir<lb ed="#D" n="39" break="no"/>tutis, quam medicinae. Et in eodem genere artis
+                <lb ed="#D" n="40"/>collocatur doctrina; Magister enim per artem
+                do<lb ed="#D" n="41" break="no"/>cendi causat eruditionem discipuli adiuuando
+                lu<lb ed="#D" n="42" break="no"/>men naturale intellectus illius, cui potissimum
+                eru<lb ed="#D" n="43" break="no"/>ditio discipuli passiua est ascribenda. De eiusmodi
+                <lb ed="#D" n="44"/>arte loquimur in praesentia, &amp; dicimus superiorem
+                <lb ed="#D" n="45"/>angelum illuminare inferiorem per modum
+                do<lb ed="#D" n="46" break="no"/>centis, &amp; adiuuantis lumen angeli inferioris modo
+                <lb ed="#D" n="47"/>quodam artificioso. Secundo nota, quod cum ad
+                <lb ed="#D" n="48"/>cognitionem veritatis duo requirantur, seilieet,
+                ap<lb ed="#D" n="49" break="no"/>prehensio &amp; iudicium: veritas aliqua poterit
+                oc<lb ed="#D" n="50" break="no"/>cultari intellectui, vel quia intellectus non valet
+                il<lb ed="#D" n="51" break="no"/>lam apprehendere, quia non proponitur ei modo
+                <lb ed="#D" n="52"/>sibi proportionato, vel quia non potest ferre
+                cer<lb ed="#D" n="53" break="no"/>tum iudicium circa illam propter defectum
+                lumi<lb ed="#D" n="54" break="no"/>nis, quod est proprium &amp; per se principium ad
+                iu<lb ed="#D" n="55" break="no"/>dicandum. Ex quo sequitur, quod manifestatio
+                oc<lb ed="#D" n="56" break="no"/>cultae veritatis potest fieri dupliciter, vel ex parte
+                <lb ed="#D" n="57"/>apprehensionis, vt quando magister docet
+                discipu<lb ed="#D" n="58" break="no"/>lum formare proprium conceptum alicuius
+                con<lb ed="#D" n="59" break="no"/>clusionis vtendo exemplis, similibus
+                distinctioni<lb ed="#D" n="60" break="no"/>bus, &amp;c. Vel ex parte iudicij, vt cum magister
+                pro<lb ed="#D" n="61" break="no"/>ponit discipulo principia, &amp; media, sub quibus
+                in<lb ed="#D" n="62" break="no"/>tellectus potest iudicare de conclusionibus Etenim
+                <lb ed="#D" n="63"/>vt docet Sanctus Thomas 2. 2. quaest. 15. art. 1. Principium
+                <lb ed="#D" n="64"/>intelligibile ad quod resoluitur conclusio, habet
+                <lb ed="#D" n="65"/>rationem luminis intellectualis, sub quo intellectus
+                <lb ed="#D" n="66"/>iudicat de veritate conclusionis, &amp; in quaest. 9. de
+                <lb ed="#D" n="67"/>veritate art. 1. ad secundum, hoc ipsum docet. Et
+                <lb ed="#D" n="68"/>dicit praeterea cum Commentatore, quod
+                princi<lb ed="#D" n="69" break="no"/>pia ex quibus constat demonstratio, sunt
+                instrumen<lb ed="#D" n="70" break="no"/>ta luminis naturalis, quatenus naturale lumen
+                in<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>tellectus agentis, intellectum possibile ad assensum
+                <lb ed="#D" n="72"/>conclusionis sub illis principijs, resoluendo
+                conclu<lb ed="#D" n="73" break="no"/>sionem ad ipsa prima principia deducit. Ex his
+                sequi<lb ed="#D" n="74" break="no"/>tur primo, quod magister proponendo discipulo
+                <lb ed="#D" n="75"/>principia &amp; media, sub quibus assentiatur
+                conclusio<lb ed="#D" n="76" break="no"/>nibus, proprie dicitur confortate lumen naturale
+                dis<lb ed="#D" n="77" break="no"/>cipuli, non quidem augedo illud intensiue sed quasi
+                <lb ed="#D" n="78"/>extensiue, ex eo quod lumen naturale adiuncto
+                prin<lb ed="#D" n="79" break="no"/>cipio, &amp; medio sibi proposito a magistro, potest
+                exi<lb ed="#D" n="80" break="no"/>re in actum iudicandi.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e947">
+                Itaque ex lumine naturali
+                <lb ed="#D" n="81"/>&amp; ex ipso principio &amp; medio intelligibili, efficitur
+                <lb ed="#D" n="82"/>vna integra virtus iudicatiua conclusionis Non
+                di<lb ed="#D" n="83" break="no"/>co quod principium elicit effectiue assensum
+                con<lb ed="#D" n="84" break="no"/>clusionis, hoc enim est per accidens ad nostrum
+                <lb ed="#D" n="85"/>propositum, sed assero quod concurrit vt ratio for.
+                <lb ed="#D" n="86"/>malis sub qua intellectus &amp; lumen naturale elicit
+                <lb ed="#D" n="87"/>assensum. Et haec ratio tenet se potius ex parte
+                po<lb ed="#D" n="88" break="no"/>tentiae &amp; luminis intellectualis quam ex parte ob.
+                <lb ed="#D" n="89"/>iecti Et hanc causam appellat instrumentum
+                lumi<lb ed="#D" n="90" break="no"/>nis naturalis, instrumentum inquam formale, &amp;
+                <lb ed="#D" n="91"/>dicitur confortare lumen. Huius rei exemplum
+                af<lb ed="#D" n="92" break="no"/>ferri potest in potentia visiua, quae percipit
+                colo<lb ed="#D" n="93" break="no"/>res sub lumine visibili tanquam sub ratione quae se
+                <lb ed="#D" n="94"/>tenet non solum ex parte obiecti visi, verum etiam
+                <lb ed="#D" n="95"/>ex parte potentiae visiuae. Et idcirco S. Tho. q. 9.
+                <lb ed="#D" n="96"/>citata articul. 1. &amp; multi alij Philosophi dicunt
+                po<lb ed="#D" n="97" break="no"/>tentiam visiuam confortari per coniunctionem ad
+                <lb ed="#D" n="98"/>lumen visibile quod non est ita intelligendum, quod
+                <lb ed="#D" n="99"/>potentia visiua in semetipsa aliquam nouam
+                vir<lb ed="#D" n="100" break="no"/>tutem intrinsecam acquirat, sed quatenus
+                actua<lb ed="#D" n="101" break="no"/>tur &amp; completur per lumen visibile tanquam per
+                <lb ed="#D" n="102"/>rationem formalem sub qua in ordine ad
+                produ<lb ed="#D" n="103" break="no"/>cendam. visionem, non inconuenit, quod aliqua
+                <lb ed="#D" n="104"/>potentia &amp; virtus naturalis compleatur formaliter
+                <lb ed="#D" n="105"/>&amp; actualiter per formam extrinsecam in ordine ad
+                <lb ed="#D" n="106"/>propriam operationem; quoniam potentia seu
+                vir<lb ed="#D" n="107" break="no"/>tus habet naturalem subordinationem ad illam
+                <lb ed="#D" n="108"/>formam extrinsecam, sicut potentia visiua ad
+                lu<lb ed="#D" n="109" break="no"/>cem, quia potentia visiua est quaedam participatio
+                <lb ed="#D" n="110"/>lucis, &amp; ita naturaliter subordinatur ipsi formali.
+                <lb ed="#D" n="111"/>Similiter color qui est quaedam lux terminata seu
+                <lb ed="#D" n="112"/>adumbrata naturalem habet subordinationem ad
+                <lb ed="#D" n="113"/>formalem lucem, &amp; ita licet lux non inhaereat
+                co<lb ed="#D" n="114" break="no"/>Iori, actuat tamen ipsum in esse visibili, constituens
+                <lb ed="#D" n="115"/>illum actu visibilem. Ex dictis sequitur secundo,
+                <lb ed="#D" n="116"/>quod optime D. Thomas explicuit in secunda
+                con<lb ed="#D" n="117" break="no"/>clusione modum illuminat ionis angelicae &amp; ex
+                par<lb ed="#D" n="118" break="no"/>te apprehensionis, quatenus superior angelus
+                pro<lb ed="#D" n="119" break="no"/>ponit inferiori veritatem quam ipse in vniuersali
+                <lb ed="#D" n="120"/>cognoscit dearticulate &amp; distincte, &amp;
+                proportiona<lb ed="#D" n="121" break="no"/>biliter ad intellectum inferioris, vt possit formare
+                <lb ed="#D" n="122"/>proprium conceptum eius, &amp; ex parte iudicij,
+                qua<lb ed="#D" n="123" break="no"/>tenus superior proponit illam veritatem inferiori,
+                <lb ed="#D" n="124"/>non vtcunque sed sub alio principio &amp; medio
+                in<lb ed="#D" n="125" break="no"/>telligibili, quod habet rationem luminis
+                confor<lb ed="#D" n="126" break="no"/>tantis lumen angeli inferioris modo supra
+                exposi<lb ed="#D" n="127" break="no"/>to. Et quoniam istud principium intelligibile fuit
+                <lb ed="#D" n="128"/>primo cognitum &amp; illustratum lumine superioris
+                <lb ed="#D" n="129"/>angeli, &amp; virtute illius luminis accommodatur
+                in<lb ed="#D" n="130" break="no"/>tellectui angeli inferioris; idcirco lumini angeli
+                su<lb ed="#D" n="131" break="no"/>perioris attribuitur eiusmodi confortatio facta
+                in<lb ed="#D" n="132" break="no"/>feriori. Et hoc est quod dicit Caieta. angelum
+                su<lb ed="#D" n="133" break="no"/>periorem proponere inferiori veritatem non nude
+                <lb ed="#D" n="134"/>&amp; absolute; sed vt cognitam &amp; illuminatam lumine
+                <lb ed="#D" n="135"/>superiori. Et huc etiam tendit, quod dicit Diuus
+                <lb ed="#D" n="136"/>Thomas in artic, illuminare non esse aliud quam
+                <lb ed="#D" n="137"/>tradere manifestationem agnitae veritatis,
+                manife<lb ed="#D" n="138" break="no"/>stationem, id est principium intelligibile sub quo
+                <lb ed="#D" n="139"/>manifestatur in lumine angeli superioris.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1077">
+                <lb ed="#D" n="140"/><milestone ed="#D" unit="p" rend="indent"/> Ex his soluuntur argumenta posita. Ad
+                pri<pb ed="#D" n="523"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>mum &amp; secundum dicitur quod angelus
+                illumi<lb ed="#D" n="2" break="no"/>nans non operatur aliquid per modum causae
+                phy<lb ed="#D" n="3" break="no"/>sicae intra intellectum inferioris, sed confortat
+                lu<lb ed="#D" n="4" break="no"/>men eius per modum magistri, &amp; artificiose vt
+                di<lb ed="#D" n="5" break="no"/>ximus, &amp; ita nullus interuenit illapsus.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1096">
+                Ad tertium
+                <lb ed="#D" n="6"/>respondetur, quod vt dici solet supra in quaestione
+                <lb ed="#D" n="7"/>58. artic. 2. angelus qui cognoscit per speciem
+                vni<lb ed="#D" n="8" break="no"/>uersalem repraesentantem naturam genericam, ver
+                <lb ed="#D" n="9"/>gratia. animalis, potest pro sua voluntate formare
+                v<lb ed="#D" n="10" break="no"/>num conceptum formalem adaequat um ipsi speciei,
+                <lb ed="#D" n="11"/>&amp; potest etiam si velit formare plures conceptus
+                <lb ed="#D" n="12"/>inadae quatos speciei, ita vt per vnum cognoscat
+                natu<lb ed="#D" n="13" break="no"/>ram equi &amp; per alium naturam leonis, &amp; hoc modo
+                <lb ed="#D" n="14"/>angelus superior veritatem quam habet sibi
+                reprae<lb ed="#D" n="15" break="no"/>sentatam in vniuersali, potest accommodare iuxta
+                <lb ed="#D" n="16"/>proportionem intellectus angeli inferioris, neque
+                <lb ed="#D" n="17"/>hoc mutat naturalem modum suae cognitionis. Ad
+                <lb ed="#D" n="18"/>confirmationem respondetur, quod ibi nullus
+                in<lb ed="#D" n="19" break="no"/>teruenit discursus, nam angelus absque aliquo
+                dis<lb ed="#D" n="20" break="no"/>cursu potest formare conceptus particulares sub
+                <lb ed="#D" n="21"/>illa ratione vniuersali repraesentata per speciem.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1133">
+                <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Sed adhuc contra modum illuminationis
+                ex<lb ed="#D" n="23" break="no"/>positum ex Caietano arguitur ex sententia Sancti Thomae.
+                <lb ed="#D" n="24"/>inf. quaestione 107. arti. 1. vbi dicit, quod vnus
+                ho<lb ed="#D" n="25" break="no"/>mo docens alium confortat quidem lumen eius,
+                <lb ed="#D" n="26"/>proponendo principia &amp; media, per quae possit
+                iu<lb ed="#D" n="27" break="no"/>dicare de conclusione, non tamen aliqua virtute
+                a<lb ed="#D" n="28" break="no"/>ctum naturae, vt contingit in illuminatione
+                ange<lb ed="#D" n="29" break="no"/>lorum, ergo secundum mentem Di. Thom.
+                confor<lb ed="#D" n="30" break="no"/>tatio luminis angeli inferioris non solum est
+                atten<lb ed="#D" n="31" break="no"/>denda respectu principij intelligibilis, sub quo
+                ma<lb ed="#D" n="32" break="no"/>nifestatur veritas, sed respectu alicuius actionis
+                <lb ed="#D" n="33"/>procedentis a virtute actiua angeli superioris in
+                in<lb ed="#D" n="34" break="no"/>tellectum inferioris. Secundo ex eodem S. Thom.
+                <lb ed="#D" n="35"/>infra quaestione 108, artic. 7. ad secundum, vbi
+                di<lb ed="#D" n="36" break="no"/>citur, quod illuminatio angeli inferioris non solum
+                <lb ed="#D" n="37"/>pendet in fieri ab angelo superiori, sed etiam in
+                <lb ed="#D" n="38"/>conseruari: ita quod cognitio veritatis reuelatae ita
+                <lb ed="#D" n="39"/>pendet ab actuali reuelatione angeli illuminantis,
+                <lb ed="#D" n="40"/>sicuti scientifica cognitio conclusionis pendet ab
+                a<lb ed="#D" n="41" break="no"/>ctuali cognitione principiorum, ergo secundum
+                <lb ed="#D" n="42"/>mentem Di. Tho. illuminatio non consistit in sola
+                <lb ed="#D" n="43"/>manifestatione veritatis sub principio intelligibili,
+                <lb ed="#D" n="44"/>sed requirit praeterea aliquem naturalem influxum
+                lu<lb ed="#D" n="45" break="no"/>minis superioris in intellectu angeli illuminati, nam
+                <lb ed="#D" n="46"/>alias illuminatio in fieri tantum, penderet, non in
+                <lb ed="#D" n="47"/>conseruari, sicut doctrina magistri in discipulo
+                tan<lb ed="#D" n="48" break="no"/>tum pendet in fieri ab ipso magistro.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1195">
+                Ad primum
+                <lb ed="#D" n="49"/>testimonium Sancti Thomae potest dici, quod angelus
+                su<lb ed="#D" n="50" break="no"/>perior potest manifestare inferiori principium
+                ali<lb ed="#D" n="51" break="no"/>quod intelligibile per se&amp;ex sua natura excedens
+                lu<lb ed="#D" n="52" break="no"/>men inferioris angeli &amp; proportionatum superiori
+                <lb ed="#D" n="53"/>lumini ipsius angeli illuminantis. Caeterum
+                magi<lb ed="#D" n="54" break="no"/>ster proponit discipulo principium intelligibile,
+                <lb ed="#D" n="55"/>quod erat illi per accidens ignotum, &amp; ad quod se
+                <lb ed="#D" n="56"/>potest extendere per se loquendo naturale lumen
+                <lb ed="#D" n="57"/>discipuli. Et in hoc sensu est accipiendum illud
+                dis<lb ed="#D" n="58" break="no"/>crimen assignatum aD. Tho. inter illuminationem
+                <lb ed="#D" n="59"/>factam ab angelo superiori, &amp; eam quam facit
+                ma<lb ed="#D" n="60" break="no"/>gister in discipulo.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1224">
+                Ad secundum testimonium.
+                <lb ed="#D" n="61"/>Caieta. ibi nihil aliud respondet, nisi quod
+                accipi<lb ed="#D" n="62" break="no"/>enda est cum veneratione illa doctrina D. Tho.
+                <lb ed="#D" n="63"/>quamuis eius ratio nos lateat, quia versatur circa
+                su<lb ed="#D" n="64" break="no"/>pernaturalia &amp; difficillima, illuminationes enim
+                an<lb ed="#D" n="65" break="no"/>gelorum fiunt de mysterijs supernaturalibus. Sed
+                <lb ed="#D" n="66"/>hoc est succumbere difficultati.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1241">
+                <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="indent"/> Insuper contra solutionem primi testimonij est
+                <lb ed="#D" n="68"/>etiam argumentum. Nam si angelus superior
+                pro<lb ed="#D" n="69" break="no"/>ponit inferiori principium intelligibile, quod
+                <lb ed="#D" n="70"/>per se &amp; ex sua natura excellit lumen angeli
+                infe<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>rioris, ergo si lumen angeli inferioris non
+                acqui<lb ed="#D" n="72" break="no"/>rit nouam virtutem per illuminationem factam a
+                <lb ed="#D" n="73"/>superiori non poterit manifestare illud principium,
+                <lb ed="#D" n="74"/>neque sub illo veritatem de qua illuminatur. Patet
+                <lb ed="#D" n="75"/>haec consequentia. Quia semper manet illud
+                prin<lb ed="#D" n="76" break="no"/>cipium improportionatum lumini inferior i,
+                ipsum<lb ed="#D" n="77" break="no"/>que excedit.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1270">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Igitur quantum ego opinor, mens Sancti Thomae &amp;
+                <lb ed="#D" n="79"/>in hoc artic. &amp; in q. 9. de veri citata, &amp; in 2. d. 9.
+                <lb ed="#D" n="80"/>q. 1. art. 2. est, quod illuminatione angeli
+                inferio<lb ed="#D" n="81" break="no"/>ris eius lumen confortatur non solum per modum
+                <lb ed="#D" n="82"/>magisterij iam expositum, sed alio modo
+                efficacio<lb ed="#D" n="83" break="no"/>ri, s: per coniunctionem &amp; vnionem intelligibilem,
+                <lb ed="#D" n="84"/>qua lumen angeli superioris vnitur cum lumine
+                an<lb ed="#D" n="85" break="no"/>geli inferioris, &amp; efficit vnum principium
+                quo<lb ed="#D" n="86" break="no"/>dammodo cum illo ad cognitionem illius veritatis
+                <lb ed="#D" n="87"/>reuelatae. Pro quo notandum est primo, quod
+                vir<lb ed="#D" n="88" break="no"/>tus superior ex natura sua se habet vt actus, &amp;
+                for<lb ed="#D" n="89" break="no"/>ma virtutis inferioris, ita vt per quandam vnionem
+                <lb ed="#D" n="90"/>etiam seclusa reali inhaerentia in eodem subiecto,
+                <lb ed="#D" n="91"/>seu in eadem potentia, potest efficere vnum
+                prin<lb ed="#D" n="92" break="no"/>cipium completum, &amp; perfectum alicuius
+                opera<lb ed="#D" n="93" break="no"/>tionis simul cum ipsa inferiori virtute. v. g. lux
+                vi<lb ed="#D" n="94" break="no"/>sibilis licet non inhaereat realiter colori, quia color
+                <lb ed="#D" n="95"/>est in pariete, lux vero in aere circunstante
+                consti<lb ed="#D" n="96" break="no"/>tuit ipsum colorem actu visibilem, non solum in
+                <lb ed="#D" n="97"/>ratione obiecti terminatiui visus sed etiam in
+                ra<lb ed="#D" n="98" break="no"/>tione obiecti motiui.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1319">
+                Itaque color illustratus est
+                <lb ed="#D" n="99"/>vnicum principium integrum immutatiuum visus
+                <lb ed="#D" n="100"/>per species visibiles, &amp; hoc non ob aliud nisi
+                pro<lb ed="#D" n="101" break="no"/>pter naturalem subordinationem quam in esse visi.
+                <lb ed="#D" n="102"/>bili habet color respectu lucis, eo quod color est
+                <lb ed="#D" n="103"/>lux imperfecta obumbrata, &amp; terminata, &amp; ita
+                na<lb ed="#D" n="104" break="no"/>turaliter subordinatur ipsi luci formali. Similiter
+                <lb ed="#D" n="105"/>iuxta sententiam illam quam aliqui reputant
+                pro<lb ed="#D" n="106" break="no"/>babilem, bonitas apprehensa vt apprehensio, est
+                <lb ed="#D" n="107"/>formalis ratio sub qua obiecti voluntatis, &amp; est
+                for<lb ed="#D" n="108" break="no"/>ma &amp; actus ipsiusmet voluntatis constituens cum
+                <lb ed="#D" n="109"/>illa vnum integrum principium volitionis,
+                concur<lb ed="#D" n="110" break="no"/>rens cum illa ad speciem volitionis producendam,
+                <lb ed="#D" n="111"/>licet non inhaereat realiter voluntati, &amp; hoc non ob
+                <lb ed="#D" n="112"/>aliud nisi propter naturalem subordinationem
+                <lb ed="#D" n="113"/>quam habet voluntas respectu intellectus. Simile
+                <lb ed="#D" n="114"/>exemplum potest afferri in phantasmate, &amp; lumine
+                <lb ed="#D" n="115"/>intellectus agentis, quae efficiunt vnum integrum
+                <lb ed="#D" n="116"/>principium speciei intelligibilis; cum tamen lumen
+                <lb ed="#D" n="117"/>intellectus agentis non inhaereat phantasmati, nec
+                <lb ed="#D" n="118"/>aliquid reale aliud intrinsecum causet in eo.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1365">
+                Secun<lb ed="#D" n="119" break="no"/>do est notandum, quod quando ex aliqua potentia
+                <lb ed="#D" n="120"/>&amp; eiusmodi forma superiori non inhaerente
+                poten<lb ed="#D" n="121" break="no"/>tiae, efficitur vnum principium operationis vel
+                effe<lb ed="#D" n="122" break="no"/>ctus, virtus potentiae crescit quidem &amp; confortatur
+                <lb ed="#D" n="123"/>non tamen lintensiue &amp; intrinsece in semetipsa, sed
+                <lb ed="#D" n="124"/>quasi extensiue per ordinem ad operationem effectuum.
+                <lb ed="#D" n="125"/>Tertio est notandum, quod quando ita fit vnum
+                <lb ed="#D" n="126"/>principium ex potentia &amp; forma extrinseca
+                supe<lb ed="#D" n="127" break="no"/>riore in ordine ad operationem vitalem, sola
+                poten<lb ed="#D" n="128" break="no"/>tia est quae vitaliter elicit illam operationem, forma
+                <lb ed="#D" n="129"/>vero extrinseca concurrit coadiuuando potentiam
+                <lb ed="#D" n="130"/>efficienter, non tamen elicit operationem, sicut
+                <lb ed="#D" n="131"/>supposita illa opinione probabili, quae asserit
+                diui<lb ed="#D" n="132" break="no"/>nam essentiam vnitam intellectui creato in ratione
+                <lb ed="#D" n="133"/>speciei concurrere effectiue ad visionem; tenemur
+                <lb ed="#D" n="134"/>dicere quod solus intellectus illustratus lumine
+                <lb ed="#D" n="135"/>gloriae elicit virtualiter visionem beatam, diuina
+                <lb ed="#D" n="136"/>autem essentia concurrit effectiue adiuuando
+                in<lb ed="#D" n="137" break="no"/>tellectum, confortando lumen gloriae, &amp; ipsum
+                a<lb ed="#D" n="138" break="no"/>ctuando in ordine ad visionem tanquam forma
+                su<lb ed="#D" n="139" break="no"/>perior &amp; eminentior. De quo vide quae superius
+                <lb ed="#D" n="140"/>dicta sunt quaest. 56. articu. 1.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1415">
+                Ex his omnibus
+                col<pb ed="#D" n="524"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>ligitur, quod illuminatio angelica non solum fit
+                <lb ed="#D" n="2"/>per modum magisterij, vt expositum est ex
+                Caie<lb ed="#D" n="3" break="no"/>tano, sed etiam per vnionem spiritualem &amp;
+                intel<lb ed="#D" n="4" break="no"/>ligibilem luminis superioris cum inferiori. Ex hoc
+                <lb ed="#D" n="5"/>insinuat Diuus Thomas in art. cum dicit, quod
+                an<lb ed="#D" n="6" break="no"/>gelus superior illuminat inferiorem, conuertendo
+                <lb ed="#D" n="7"/>se supra eius intellectum. Hanc conuersionem
+                exi<lb ed="#D" n="8" break="no"/>stimamus nihil aliud esse quam vnionem
+                spiritua<lb ed="#D" n="9" break="no"/>lem iam expositam. Sed aduerte, quod sola
+                illumi<lb ed="#D" n="10" break="no"/>natio facta per modum magisterij, sufficiens
+                qui<lb ed="#D" n="11" break="no"/>dem esset vt angelus inferior posset cognoscere
+                il<lb ed="#D" n="12" break="no"/>Iam veritatem, de qua illuminatur a superiori, sed
+                <lb ed="#D" n="13"/>tamen talis cognitio nisi lumen superioris angeli
+                <lb ed="#D" n="14"/>vniretur cum inferiori esset imperfecta propter
+                ex<lb ed="#D" n="15" break="no"/>cellentiam veritatis reuelatae, &amp; illius principij
+                in<lb ed="#D" n="16" break="no"/>telligibilis sub quo reuelatur, est enim
+                impropor<lb ed="#D" n="17" break="no"/>tionatum lumini inferioris angeli, vt supra
+                conten<lb ed="#D" n="18" break="no"/>debamus in replica facta contra explicationem
+                pri<lb ed="#D" n="19" break="no"/>mi testimonij Diui Thomae. Sequitur ex hoc, quod
+                <lb ed="#D" n="20"/>cum dicit Diuus Thomas in testimonio secundo
+                <lb ed="#D" n="21"/>loco citato illuminationem pendere ab angelo
+                il<lb ed="#D" n="22" break="no"/>luminante, non solum in fieri, sed &amp; in esse
+                con<lb ed="#D" n="23" break="no"/>seruari, est intelligendus quantum ad perfectam, &amp;
+                <lb ed="#D" n="24"/>exactam cognitionem veritatis reuelatae; Nam
+                sim<lb ed="#D" n="25" break="no"/>pliciter loquendo, cognitio veritatis reuelatae
+                an<lb ed="#D" n="26" break="no"/>gelo inferiori, tantum pendet in fieri ab angelo
+                su<lb ed="#D" n="27" break="no"/>periori reuelante.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b2twdc-Dd1e1479">
+              <head xml:id="dbzsth-b2twdc-Hd1e1481">Dubium 3</head>
+              <head xml:id="dbzsth-b2twdc-Hd1e1483" type="question-title">Utrum superior angelus non illuminet inferiorem de his quae inferior videt immediate in divina essentia</head>
+              <p xml:id="dbzsth-b2twdc-d1e1486">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur tertio circa tertiam conclusionem
+                <lb ed="#D" n="29"/>in solutione ad primum, &amp; secundum, vbi
+                <lb ed="#D" n="30"/>Diuus Thomas docet, quod superior angelus non
+                <lb ed="#D" n="31"/>illuminat inferiorem de his quae inferior videt
+                <lb ed="#D" n="32"/>immediate in diuina essentia, sed illuminat de
+                <lb ed="#D" n="33"/>his quae pertinent ad statum naturae, gratiae &amp;
+                glo<lb ed="#D" n="34" break="no"/>riae, quae inferior non videt in diuina essentia, sicut
+                <lb ed="#D" n="35"/>superior in diuina essentia cognoscit plures
+                ratio<lb ed="#D" n="36" break="no"/>nes rerum, de quibus illuminat inferiorem.
+                Ean<lb ed="#D" n="37" break="no"/>dem doctrinam tenet in 2. Sentent. distinct. 9.
+                que<lb ed="#D" n="38" break="no"/>stione r. articulo 2. ad tertium. Dubitatur, inquam,
+                <lb ed="#D" n="39"/>an haec ita se habeant?
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1516">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo pro parte negatiua ex D. Tho.
+                <lb ed="#D" n="41"/>quaest. 9. de veritate, ar. 1. ad 13 vbi illud Apocal.
+                <lb ed="#D" n="42"/>21. Ciuitas non eget sole neque luna vt luceant in
+                <lb ed="#D" n="43"/>ea, nam claritas Dei illuminat, eam explicat de his
+                <lb ed="#D" n="44"/>quae pertinent ad cognitionem beatitudinis, ergo
+                <lb ed="#D" n="45"/>de his quae pertinent ad statum gloriae non
+                illumi<lb ed="#D" n="46" break="no"/>nantur angeli.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1535">
+                <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> Secundo, quia Diuus Thomas articu. sequenti
+                <lb ed="#D" n="48"/>ad tertium videtur sentire, quod angeli tantum
+                il<lb ed="#D" n="49" break="no"/>luminantur de ijs quae pertinent ad statum gratiae,
+                <lb ed="#D" n="50"/>&amp; salutis electorum, ergo non de ijs quae pertinent
+                <lb ed="#D" n="51"/>ad statum naturae &amp; gloriae. Confirmatur, Quia
+                in<lb ed="#D" n="52" break="no"/>fra q. 119. art. 2. &amp; 3. ait D. Thom. quod
+                secun<lb ed="#D" n="53" break="no"/>dum ea quae ad naturalem cognitionem pertinent
+                <lb ed="#D" n="54"/>non est necessaria manifestatio veritatis, neque in
+                <lb ed="#D" n="55"/>angelis neque in daemonibus.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1559">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Tertio ratione, Quoniam in his quae ad
+                natura<lb ed="#D" n="57" break="no"/>lem cognitionem pertinent, angelus a principio
+                <lb ed="#D" n="58"/>perfectus est, ergo non indiget illuminari ab alio
+                <lb ed="#D" n="59"/>angelo. Et ita docet Diuus Thomas quaest. 9. de
+                ve<lb ed="#D" n="60" break="no"/>rit. artic. 1. ad nonum, quod cognitio perfecta &amp;
+                <lb ed="#D" n="61"/>comprehensiua rerum omnium naturalium pertinet
+                <lb ed="#D" n="62"/>ad naturalem perfectionem cuiussibet intellectus
+                an<lb ed="#D" n="63" break="no"/>gelici, ergo ad cognoscendas huiusmodi veritates
+                <lb ed="#D" n="64"/>superflua est superioris angeli illuminatio. Ad hoc
+                <lb ed="#D" n="65"/>dubium Durand. vbi supra asserit illuminationem
+                <lb ed="#D" n="66"/>tantum esse de ijs quae pertinent ad statum
+                beatitu<lb ed="#D" n="67" break="no"/>dinis quantum ad accidentalem cognitionem. Alij
+                <lb ed="#D" n="68"/>vero aliter &amp; multipliciter explicant huiusmodi
+                <lb ed="#D" n="69"/>difficultatem. Pro decisione ergo sit
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="70"/>PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1597">
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Nullus angelus illuminat inferiorem, vt
+                perfe<lb ed="#D" n="72" break="no"/>ctius videat diunam essentiam. Probatur. Quia illa
+                <lb ed="#D" n="73"/>visio est immutabilis secundum quantitatem
+                lumi<lb ed="#D" n="74" break="no"/>nis cuiuscunque beati. Et Diuus Thomas ita docet
+                <lb ed="#D" n="75"/>in hoc articulo ad primum. Confirmatur. Quia
+                to<lb ed="#D" n="76" break="no"/>ta perfectio visionis beatae quantum ad extensio.
+                <lb ed="#D" n="77"/>nem, imo &amp; quantum ad extensionem
+                commensu<lb ed="#D" n="78" break="no"/>ratur cum quantitate luminis gloriae, per quod
+                <lb ed="#D" n="79"/>quisque beatus tanto perfectius videt Deum, &amp;
+                <lb ed="#D" n="80"/>tanto plures rationes aliarum rerum cognoscit,
+                <lb ed="#D" n="81"/>quanto lumen ipsum perfectius est: sed nullus
+                an<lb ed="#D" n="82" break="no"/>gelus potest tale lumen perficere, ergo nullus
+                po<lb ed="#D" n="83" break="no"/>test alium illuminare quantum ad visionem Dei,
+                <lb ed="#D" n="84"/>&amp; cognitionem eorum quae videntur ab
+                inferiori<lb ed="#D" n="85" break="no"/>bus in diuina essentia.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1633">
+                <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="87"/>De ijs quae vident superiores angeli in diuina
+                <lb ed="#D" n="88"/>essentia, quae non vident inferiores, bene possunt
+                <lb ed="#D" n="89"/>illuminare, imo illuminant ipsos inferiores. Haec
+                <lb ed="#D" n="90"/>conclusio plane colligitur ex Diuo Dionysio de
+                cae<lb ed="#D" n="91" break="no"/>lest. hierarch. capite 15. vbi ait, Vnaquaeque
+                sub<lb ed="#D" n="92" break="no"/>stantia intellectualis datam sibi a diuiniore
+                vnifor<lb ed="#D" n="93" break="no"/>mem intelligentiam prouida virtute diuidit, &amp;
+                <lb ed="#D" n="94"/>multiplicat ad inferioris sursum ductricem
+                analo<lb ed="#D" n="95" break="no"/>giam. Et Diuus Thomas ita sentit in solutione ad
+                <lb ed="#D" n="96"/>primum, dicit enim expresse, quod superior
+                ange<lb ed="#D" n="97" break="no"/>lus plura in Deo de rationibus diuinorum operum
+                <lb ed="#D" n="98"/>cognoscit quam inferior, &amp; de his eum illuminat.
+                <lb ed="#D" n="99"/>Sed est aduertendum, quod haec illuminatio
+                exer<lb ed="#D" n="100" break="no"/>cetut a superiori angelo non immediate in ipsa
+                vi<lb ed="#D" n="101" break="no"/>sione beatifica, sed vt inquit Dionysius vbi supra,
+                <lb ed="#D" n="102"/>prouida virtute diuidens &amp; multiplicans secundum
+                <lb ed="#D" n="103"/>proportionem virtutis intellectiuae inferioris
+                an<lb ed="#D" n="104" break="no"/>geli.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1678">
+                Itaque eadem quae superior cognoscit in
+                diui<lb ed="#D" n="105" break="no"/>na essentia, dum intendit de illis illuminare
+                infe<lb ed="#D" n="106" break="no"/>riorem, conuertit se ad illa cognoscenda per
+                pro<lb ed="#D" n="107" break="no"/>prias species taliter vt ab inferiori possint intelligi
+                <lb ed="#D" n="108"/>extra visionem diuinae essentiae propter
+                illumina<lb ed="#D" n="109" break="no"/>tionem superioris angeli Haec autem
+                communica<lb ed="#D" n="110" break="no"/>tio notitiae eorum quae superiores cognoscunt
+                per<lb ed="#D" n="111" break="no"/>tinet ad statum gloriae in caelesti hierarchia, vbi
+                de<lb ed="#D" n="112" break="no"/>cet quod quamuis superiores multa excellenter
+                co<lb ed="#D" n="113" break="no"/>gnoscant, tamen nihil singulariter, ita seorsum
+                pos<lb ed="#D" n="114" break="no"/>sideant vt inferioribus modo possibili non
+                commu<lb ed="#D" n="115" break="no"/>nicent, vt caelestis curiae status sit perfectus in
+                vni<lb ed="#D" n="116" break="no"/>tate, &amp; communicatione omnium bonorum
+                ad<lb ed="#D" n="117" break="no"/>inuicem.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1709">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1715">
+                <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Veritates quae maxime pertinent ad
+                illumina<lb ed="#D" n="120" break="no"/>tionem angelicam sunt illae quae spectant ad statum
+                <lb ed="#D" n="121"/>Ecclesiae militantis, quas quidem ipse Deus
+                succes<lb ed="#D" n="122" break="no"/>siue manifestauit, vel manifestat angelis
+                superiori<lb ed="#D" n="123" break="no"/>bus, vel certe supremo angelo vt illo mediante
+                ma<lb ed="#D" n="124" break="no"/>nifestentur inferioribus suo ordine, ita vt
+                illumina<lb ed="#D" n="125" break="no"/>tus alium illuminet, &amp; sic deinceps quoadusque ad
+                <lb ed="#D" n="126"/>infimum pertingat huiusmodi illuminatio. Haec
+                <lb ed="#D" n="127"/>conclusio videtur expresse colligi ex testimonijs D.
+                <lb ed="#D" n="128"/>Dionysij citatis in articulo, &amp; ex his quae nos
+                ad<lb ed="#D" n="129" break="no"/>duximus in decisione primi dubij. Et haec est
+                com<lb ed="#D" n="130" break="no"/>munis sententia Theologorum dum aiunt, quod
+                <lb ed="#D" n="131"/>post diem iudicij Angelicae reuelationes cessabunt,
+                <lb ed="#D" n="132"/>co quod tunc cessabit status militantis Ecclesiae.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1750">
+                <pb ed="#D" n="525"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>QVARTA CONCLVSIO.
+                <lb ed="#D" n="2"/>De naturalibus etiam illuminari dicuntur
+                an<lb ed="#D" n="3" break="no"/>geli a superioribus, quatenus superiores per species
+                <lb ed="#D" n="4"/>sibi naturaliter inditas perfectis cognoscunt
+                eas<lb ed="#D" n="5" break="no"/>dem veritates quae notae sunt inferioribus. Not
+                an<lb ed="#D" n="6" break="no"/>dum autem pro intelligentia huius conclusionis,
+                <lb ed="#D" n="7"/>quod illuminatio dupliciter potest considerari.
+                <lb ed="#D" n="8"/>Vno modo vt est immutatio illuminati, qua fit ex
+                <lb ed="#D" n="9"/>non intelligente aliquam veritatem de nouo
+                intel<lb ed="#D" n="10" break="no"/>ligens. Altero modo potest considerari illuminatio,
+                <lb ed="#D" n="11"/>vt est perfestio inferioris a superiore
+                continuatio<lb ed="#D" n="12" break="no"/>ne quadam deriuata. Supposita igitur hac
+                distin<lb ed="#D" n="13" break="no"/>ctione probatur conclusio, nam priori modo
+                supe<lb ed="#D" n="14" break="no"/>riores angeli non illuminant inferiores de
+                natura<lb ed="#D" n="15" break="no"/>libus, quia omnia omnibus nota sunt per species
+                <lb ed="#D" n="16"/>naturaliter inditas. At secundo modo bene possunt
+                <lb ed="#D" n="17"/>superiores illuminare inferiores, eo quod superior
+                <lb ed="#D" n="18"/>quisque perfectius cognoscit seipsum &amp; alia quam
+                <lb ed="#D" n="19"/>inferiores, vnde per quandam continuationem
+                ac<lb ed="#D" n="20" break="no"/>cedit perfectio cognitioni quae est in inferiori
+                an<lb ed="#D" n="21" break="no"/>gelo. Per hunc etiam modum ait Diuus Thomas
+                <lb ed="#D" n="22"/>infra quaestione 198. articulo. 7. ad secundum, quod
+                <lb ed="#D" n="23"/>superiores angeli semper illuminabunt inferiores
+                <lb ed="#D" n="24"/>de mysterijs gratiae iam olim cognitis ab
+                inferiori<lb ed="#D" n="25" break="no"/>bus. Si quis autem obijciat contra praedictam
+                con<lb ed="#D" n="26" break="no"/>clusionem, quod ex illa sequitur apud demones esse
+                <lb ed="#D" n="27"/>illuminationem circa naturaliter cognita. Negatur
+                <lb ed="#D" n="28"/>sequela. Tum quia ad rationem illuminationis
+                re<lb ed="#D" n="29" break="no"/>quiritur, quod qui illuminat intendat perducere
+                <lb ed="#D" n="30"/>illuminatum ad Deum, qui est prima lux. Quod
+                <lb ed="#D" n="31"/>quidem non intendit malus angelus. Et idcirco
+                Di<lb ed="#D" n="32" break="no"/>uus Thomas infra quaest. 109. artic. 3e negat in
+                dae<lb ed="#D" n="33" break="no"/>monibus esse illuminationem. Tum etiam quia
+                <lb ed="#D" n="34"/>quamuis in singulis daemonibus naturalis cognitio
+                <lb ed="#D" n="35"/>integra manserit, tamen fortassis perfectio quae ex
+                <lb ed="#D" n="36"/>ordinata naturaliter angelorum republica singulis
+                <lb ed="#D" n="37"/>accedebat, perdita est propter peccatum, &amp; omnis
+                <lb ed="#D" n="38"/>ordo inter eos perturbatus est, qui ad pacem &amp;
+                vni<lb ed="#D" n="39" break="no"/>tatem communitatis pertinebat.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1841">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta in-oppositum. Ad primum
+                res<lb ed="#D" n="41" break="no"/>pondetur ex doctrina primae conclusionis.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1849">
+                <lb ed="#D" n="42"/>Ad secundum respondetur, quod Diuus
+                Tho<lb ed="#D" n="43" break="no"/>mas loquitur de potissima illuminatione &amp;
+                maxi<lb ed="#D" n="44" break="no"/>me propria, quae est in angelis.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1858">
+                Ad confirmationem
+                <lb ed="#D" n="45"/>respondetur, quod loquitur Diuus Thomas de
+                il<lb ed="#D" n="46" break="no"/>luminatione quae est mutatio angeli, ita vt ex non
+                <lb ed="#D" n="47"/>cognoscente fiat cognoscens.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1867">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="initial"/> Ad tertium patet solutio ex eadem doctrina.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b2twdc-Dd1e1875">
+              <head xml:id="dbzsth-b2twdc-Hd1e1877">Dubium 4</head>
+              <head xml:id="dbzsth-b2twdc-Hd1e1879" type="question-title">Utrum angelus illuminans efficiat aliquid in intellectu illuminati</head>
+              <p xml:id="dbzsth-b2twdc-d1e1882">
+                <lb ed="#D" n="49"/>Dubitatur quarto, Vtrum angelus illuminans
+                <lb ed="#D" n="50"/>efficiat aliquid in intellectu illuminati, verbi
+                <lb ed="#D" n="51"/>gratia, speciem intelligibilem. Ad hoc breuiter
+                re<lb ed="#D" n="52" break="no"/>spondetur negatiue. Et ratio est, quia alias angelus
+                <lb ed="#D" n="53"/>illaberetur in intellectum angeli illuminati,
+                siqui<lb ed="#D" n="54" break="no"/>dem intus operaretur.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1898">
+                Caeterum per quam speciem
+                <lb ed="#D" n="55"/>angelus illuminatus apprehendat veritatem de qua
+                <lb ed="#D" n="56"/>illuminatur, explicandum erit in quaestione
+                sequen<lb ed="#D" n="57" break="no"/>ti. Quod si quis obijciat contra rationem nostrae
+                re<lb ed="#D" n="58" break="no"/>sponsionis, quod idem inconueniens sequitur ex
+                <lb ed="#D" n="59"/>hoc quod vnus angelus illuminet alium per suum
+                <lb ed="#D" n="60"/>intellectuale lumen, dum per illud vnitur
+                intelle<lb ed="#D" n="61" break="no"/>ctui inferioris angeli, ac proinde videtur, quod
+                il<lb ed="#D" n="62" break="no"/>labitur in ipsum. Ad hoc respondetur, nego
+                conse<lb ed="#D" n="63" break="no"/>quentiam. Ratio autem discriminis est, quoniam
+                <lb ed="#D" n="64"/>species intelligibilis est propria forma, &amp; virtus
+                in<lb ed="#D" n="65" break="no"/>tellectiuae potentiae, per quam obiectum
+                coniungi<lb ed="#D" n="66" break="no"/>tur potentiae intime in esse intellectiuo, &amp; per quam
+                <lb ed="#D" n="67"/>postea operatur tanquam per formam eius.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1929">
+                Caete<lb ed="#D" n="68" break="no"/>rum illuminatione angeli illuminati, habet suum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>proprium lumen intrinsecum quae est propria eius
+                <lb ed="#D" n="70"/>virtus. Lumen vero angeli illuminantis vnitur illi,
+                <lb ed="#D" n="71"/>non tanquam virtus eius propria, sed tanquam
+                ad<lb ed="#D" n="72" break="no"/>iuuans &amp; confortans virtutem intrinsecam per
+                <lb ed="#D" n="73"/>quandam assistentiam, sicut lux visibilis confortat
+                <lb ed="#D" n="74"/>virtutem coloris ad producendas species per
+                quan<lb ed="#D" n="75" break="no"/>dam assistentiam quasi extrinsecam secluso omni
+                <lb ed="#D" n="76"/>illapsu &amp; inhaerentia, &amp; hoc propter connaturalem
+                <lb ed="#D" n="77"/>subordinationem quam habent colores ad lucem,
+                <lb ed="#D" n="78"/>&amp; similiter lumen angeli inferioris ad lumen
+                ange<lb ed="#D" n="79" break="no"/>li superioris.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e1961">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Aduertendum tamen est, quod cum diximus
+                <lb ed="#D" n="81"/>hactenus lumen angeli superioris vniri in esse
+                in<lb ed="#D" n="82" break="no"/>telligibili cum lumine inferioris angeli, non est
+                sen<lb ed="#D" n="83" break="no"/>sus, quod ex lumine superioris resultet aliqua
+                qua<lb ed="#D" n="84" break="no"/>litas intelligibilis &amp; intentionalis in lumine
+                infe<lb ed="#D" n="85" break="no"/>rioris, quia haec fuit imaginatio Capreoli supra
+                im<lb ed="#D" n="86" break="no"/>pugnata: Sed sensus est, quod lumen superius
+                se<lb ed="#D" n="87" break="no"/>ipso, nulla qualitate mediante vnitur
+                intelligibili<lb ed="#D" n="88" break="no"/>ter cum lumine inferioris, sicut lux visibilis
+                ynitur<lb ed="#D" n="89" break="no"/>colori in esse visibilis seclusa omni inhaerentia, &amp;
+                <lb ed="#D" n="90"/>illapsu.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b2twdc-Dd1e1989">
+              <head xml:id="dbzsth-b2twdc-Hd1e1991">Dubium 5</head>
+              <head xml:id="dbzsth-b2twdc-Hd1e1993" type="question-title">Quid intelligat D. Dionysius cum dicit angelum superiorem purgare, illuminare et perficere inferiorem</head>
+              <p xml:id="dbzsth-b2twdc-d1e1996">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur quinto, Quid intelligat Diuus
+                Dio<lb ed="#D" n="92" break="no"/>nysius citatus in argumento sed contra, cum
+                <lb ed="#D" n="93"/>dicit angelura superiorem purgare, illuminare, &amp;
+                <lb ed="#D" n="94"/>perficere inferiorem. Quaeritur quomodo haec tria
+                <lb ed="#D" n="95"/>distinguantur.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e2010">
+                Respondetur quod haec tria
+                distin<lb ed="#D" n="96" break="no"/>guuntur sola ratione, &amp; distinguuntur modo
+                expo<lb ed="#D" n="97" break="no"/>sito a Diuo Thoma articulo sequenti ad primum
+                <lb ed="#D" n="98"/>vbi ait, quod angelus illuminans dicitur purgare
+                <lb ed="#D" n="99"/>intellectum inferioris angeli, quatenus tollit
+                ne<lb ed="#D" n="100" break="no"/>scientiam illius veritatis de qua fit illuminatio:
+                ne<lb ed="#D" n="101" break="no"/>scientiam enim quam habebat angelus inferior
+                li<lb ed="#D" n="102" break="no"/>cet non esset culpa neque poena, quia non erat
+                res<lb ed="#D" n="103" break="no"/>pectu eius veritatis, quam angelus tenetur scire,
+                <lb ed="#D" n="104"/>aut posset per solas vires naturae, &amp; idcirco non
+                <lb ed="#D" n="105"/>appellatur ignorantia quae sonat quid malum sed
+                <lb ed="#D" n="106"/>nescientia; censetur tamen impuritas quaedam, id est
+                <lb ed="#D" n="107"/>potentialitas, &amp; ita illuminatio quatenus tollit hanc
+                <lb ed="#D" n="108"/>impuritatem ab inferiori, purificatio appellatur.
+                <lb ed="#D" n="109"/>Dicitur autem illuminare, quatenus confert lumen
+                <lb ed="#D" n="110"/>modo iam exposito quo possit cognoscere
+                verita<lb ed="#D" n="111" break="no"/>tem reuelatam. Denique dicitur perficere quatenus
+                <lb ed="#D" n="112"/>inducit eius intellectum ad cognitionem actualem
+                <lb ed="#D" n="113"/>veritatis reuelatae, quae omnia facit vnico lumine,
+                <lb ed="#D" n="114"/>&amp; vnica actione. Hugo de Sancto Victore super
+                <lb ed="#D" n="115"/>caput. 7. Dionysij aliter hoc exponit. Dicit enim
+                <lb ed="#D" n="116"/>quod angelus superior dicitur illuminare
+                inferio<lb ed="#D" n="117" break="no"/>rem quatenus causat in illo cognitionem
+                specula<lb ed="#D" n="118" break="no"/>tiuam veritatis reuelatae. Dicitur autem perficere
+                <lb ed="#D" n="119"/>quatenus causat cognitionem practicam quae
+                ordi<lb ed="#D" n="120" break="no"/>dinat ad opus, scilicet, ad amorem diuinum, vel ad
+                <lb ed="#D" n="121"/>aliquod ministerium exequendum crrca hominum
+                <lb ed="#D" n="122"/>salutem.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b2twdc-Dd1e2072">
+              <head xml:id="dbzsth-b2twdc-Hd1e2074">Dubium 6</head>
+              <head xml:id="dbzsth-b2twdc-Hd1e2076" type="question-title">Utrum quicumque angelus superior illuminet quemcumque inferiorem</head>
+              <p xml:id="dbzsth-b2twdc-d1e2079">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur sexto. Vtrum quicunque angelus
+                <lb ed="#D" n="124"/>superior illuminet quemcunque inferiorem?
+                <lb ed="#D" n="125"/>Respondetur cum Alberro Magno super caput
+                ci<lb ed="#D" n="126" break="no"/>tatum Diui Dionysij, quod omnes angeli primae
+                <lb ed="#D" n="127"/>hierarchiae illuminantur immediate a Deo Et ita
+                <lb ed="#D" n="128"/>Diuus Dionysius dicit ibi omnem hierarchiam esse
+                <lb ed="#D" n="129"/>aequiformem, id est, immediate formari, &amp;
+                illumi<lb ed="#D" n="130" break="no"/>nari, &amp; perfici. Et ita prima illuminatur immediate
+                <lb ed="#D" n="131"/>a solo Deo, secunda illuminatur immediate a
+                pri<lb ed="#D" n="132" break="no"/>ma, tertia vero illuminatur a secunda Ex quo
+                se<lb ed="#D" n="133" break="no"/>quitur, quod licet angeli vnius hierarchiae, sint
+                in<lb ed="#D" n="134" break="no"/>aequales in perfectione specifica, sed non habent
+                <lb ed="#D" n="135"/>inter sese subordinationem in percipiendis
+                reuela<lb ed="#D" n="136" break="no"/>tionibus, &amp; illuminationibus, sed omnes
+                imme<lb ed="#D" n="137" break="no"/>diate, &amp; ex aequo illuminantur a suprema
+                hierar<lb ed="#D" n="138" break="no"/>chia. Huius ratio est quoniam vt inquit Diuus
+                <pb ed="#D" n="526"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Thomas infra quaestione centesima odtaua,
+                articu<lb ed="#D" n="2" break="no"/>lo primo. Omnes angeli vnius hierarchiae
+                cognos<lb ed="#D" n="3" break="no"/>cunt veritates sibi reuelatas per eadem principia, &amp;
+                <lb ed="#D" n="4"/>per easdem illuminationes, ergo cum illuminatio
+                <lb ed="#D" n="5"/>potissimum consistat in manifestatione principij, &amp;
+                <lb ed="#D" n="6"/>rationis sub qua cognoscitur veritas reuelata;
+                ma<lb ed="#D" n="7" break="no"/>nifestum est quod angeli vnius hierarchiae non
+                ha<lb ed="#D" n="8" break="no"/>bent inter sese subordinationem, quod ad
+                illumina<lb ed="#D" n="9" break="no"/>tionem pertinet, quamuis vnus perfectiori modo
+                <lb ed="#D" n="10"/>cognoscat veritates reuelatas quam alius. Sed sunt
+                <lb ed="#D" n="11"/>duo aduertenda. Primum, quod illuminatio facta
+                <lb ed="#D" n="12"/>a prima hierarchia in secundam, &amp; a secunda in
+                <lb ed="#D" n="13"/>tertiam, ita est intelligenda, quod infimus angelus
+                <lb ed="#D" n="14"/>primae hierarchiae, quasi vicem gerens totius suae
+                <lb ed="#D" n="15"/>hierarchiae, illuminat omnes angelos inferioris
+                hie<lb ed="#D" n="16" break="no"/>rarchiae, &amp; qui habet maius symbolum, &amp;
+                maio<lb ed="#D" n="17" break="no"/>rem conuenientiam cum illis, iuxta illam regulam;
+                <lb ed="#D" n="18"/>supremum infimi attingit infimum supremi, &amp;
+                e<lb ed="#D" n="19" break="no"/>contra. Notandum secundo, quod ista quae
+                dixi<lb ed="#D" n="20" break="no"/>mus in hoc dubio verificantur in illuminatione
+                il<lb ed="#D" n="21" break="no"/>larum veritatum quae pertinent ad statum
+                presen<lb ed="#D" n="22" break="no"/>tis Ecclesiae &amp; hominum salutem, quae sunt propria
+                <lb ed="#D" n="23"/>&amp; per se materia illuminationis angelicae, vt
+                dixi<lb ed="#D" n="24" break="no"/>mus. Etenim si loquamur de illis rebus, quae
+                per<lb ed="#D" n="25" break="no"/>tinent ad statum gloriae probabiliter dicetur, quod
+                <lb ed="#D" n="26"/>quicunque angelus beatior, potest illuminare
+                an<lb ed="#D" n="27" break="no"/>gelum minus beatum, manifestando illi modo
+                su<lb ed="#D" n="28" break="no"/>pra exposito illas rationes &amp; creaturas, quas ipse
+                <lb ed="#D" n="29"/>intuetur verbo, &amp; quae ab inferiori non videntur.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2twdc-Dd1e2188">
+          <head xml:id="dbzsth-b2twdc-Hd1e2190">Articulus 2</head>
+          <head xml:id="dbzsth-b2twdc-Hd1e2192" type="question-title">An unus angelus moveat voluntatem alterius</head>
+          <p xml:id="dbzsth-b2twdc-d1e2195">
+            <lb ed="#D" n="30"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="31"/>An vnus angelus moueat voluntatem
+            <lb ed="#D" n="32"/>alterius?
+          </p>
+          <div xml:id="dbzsth-b2twdc-Dd1e2204">
+            <head xml:id="dbzsth-b2twdc-Hd1e2206">Summa textus</head>
+            <p xml:id="dbzsth-b2twdc-d1e2208">
+              <lb ed="#D" n="33"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2twdc-d1e2213">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="initial"/> Nima conclesio. Eae parte obiecti potest vnus angelus
+              <lb ed="#D" n="35"/>mouere alzemas voluntatem.
+              <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Ex parte potentiae vnus
+              ange<lb ed="#D" n="37" break="no"/>lus non potest mouere voluntatem alterius.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2twdc-Dd1e2227">
+            <head xml:id="dbzsth-b2twdc-Hd1e2229">Commentarium</head>
+            <p xml:id="dbzsth-b2twdc-d1e2231">
+              <lb ed="#D" n="38"/>COM MENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2twdc-Dd1e2236">
+              <head xml:id="dbzsth-b2twdc-Hd1e2238">Dubium 1</head>
+              <head xml:id="dbzsth-b2twdc-Hd1e2240" type="question-title">An secunda conclusio sit vera</head>
+              <p xml:id="dbzsth-b2twdc-d1e2243">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="initial"/> Vbium est hic de secunda conclusione.
+                Ar<lb ed="#D" n="40" break="no"/>guitur enim primo contra illam. Vnus
+                ange<lb ed="#D" n="41" break="no"/>lus potest mouere intellectum alterius ex parte
+                po<lb ed="#D" n="42" break="no"/>tentiae, vt constat ex articulo precedenti ergo etiam
+                <lb ed="#D" n="43"/>voluntatem.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e2257">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Potest creatura inferior, v. g. homo
+                <lb ed="#D" n="45"/>mouere lapidem contra eius inclinationem, ergo
+                <lb ed="#D" n="46"/>poterit vnus angelus mouere voluntatem alterius
+                <lb ed="#D" n="47"/>contra eius inclinationem, atque adeo ex parte
+                po<lb ed="#D" n="48" break="no"/>tentiae vnus angelus poterit mouere voluntatem
+                <lb ed="#D" n="49"/>alterius.
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e2274">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur ad primum, quod in
+                illumina<lb ed="#D" n="51" break="no"/>tione intellectus angeli inferioris, taliter mouetur
+                <lb ed="#D" n="52"/>angelus ex parte potentiae, quod virtus potentiae in
+                <lb ed="#D" n="53"/>nihilo mutatur in semcripsa, sed confortatur per
+                <lb ed="#D" n="54"/>ordinem ad operationem ex assistentia extrinseca
+                <lb ed="#D" n="55"/>luminis superioris, &amp; ex manifestatione principij
+                <lb ed="#D" n="56"/>&amp; medij intelligibilis: at si voluntas moueretur ex
+                <lb ed="#D" n="57"/>parte potentiae, necessum esset, quod eius virtus
+                <lb ed="#D" n="58"/>intrinseca aliqualiter mutaretur in semetipsa, co
+                <lb ed="#D" n="59"/>quod voluntas operatur per modum inclinationis,
+                <lb ed="#D" n="60"/>inclinatio autem procedit a virtute intrinseca.
+                Vn<lb ed="#D" n="61" break="no"/>de ad argumentum negatur consequentia:
+              </p>
+              <p xml:id="dbzsth-b2twdc-d1e2305">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum negatur consequentia propter
+                <lb ed="#D" n="63"/>duas rationes. Prima, Quoniam vt ostenditur aD.
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="64"/>Thom. in 1. 2. q. 6. 9. &amp; 19. impossibile est
+                volun<lb ed="#D" n="65" break="no"/>tatem cogi &amp; violentari licet possit necessitari, nam
+                <lb ed="#D" n="66"/>hoc tenet se ex parte obiecti, illud autem ex parte
+                <lb ed="#D" n="67"/>principij immutantis naturam eius quod est
+                im<lb ed="#D" n="68" break="no"/>possibile, nam actus eius est volitio Secus est autem
+                <lb ed="#D" n="69"/>in rebus corporalibus. Secunda ratio est-Quoniam
+                <lb ed="#D" n="70"/>voluntas propter suam immaterialitatem, &amp;
+                vni<lb ed="#D" n="71" break="no"/>uersalitatem sui obiecti, soli Deo est subiecta, at res
+                <lb ed="#D" n="72"/>corporea subijcitur causis naturalibus &amp; corporeis.
+                <lb ed="#D" n="73"/>Et potest ab ipsis immutari.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2twdc-Dd1e2340">
+          <head xml:id="dbzsth-b2twdc-Hd1e2342">Articulus 3</head>
+          <head xml:id="dbzsth-b2twdc-Hd1e2344" type="question-title">Utrum angelus inferior superiorem illuminare possit</head>
+          <p xml:id="dbzsth-b2twdc-d1e2347">
+            <lb ed="#D" n="74"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="75"/>Vtrum angelus inferior superiorem illuminare
+            <lb ed="#D" n="76"/>possit:
+          </p>
+          <div xml:id="dbzsth-b2twdc-Dd1e2356">
+            <head xml:id="dbzsth-b2twdc-Hd1e2358">Summa textus</head>
+            <p xml:id="dbzsth-b2twdc-d1e2360">
+              <lb ed="#D" n="77"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2twdc-d1e2365">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est negatiua. Ratio est Quia ita postulat
+              de<lb ed="#D" n="79" break="no"/>bitus ordo naturae &amp; vniuersi.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2twdc-Dd1e2375">
+          <head xml:id="dbzsth-b2twdc-Hd1e2377">Articulus 4</head>
+          <head xml:id="dbzsth-b2twdc-Hd1e2379" type="question-title">Utrum angelus superior illuminet inferiorem</head>
+          <p xml:id="dbzsth-b2twdc-d1e2382">
+            <lb ed="#D" n="80"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="81"/>Virum angelus superior illuminet inferiorem?
+          </p>
+          <div xml:id="dbzsth-b2twdc-Dd1e2389">
+            <head xml:id="dbzsth-b2twdc-Hd1e2391">Summa textus</head>
+            <p xml:id="dbzsth-b2twdc-d1e2393">
+              <lb ed="#D" n="82"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2twdc-d1e2398">
+              <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est. Quia omne
+              bo<lb ed="#D" n="84" break="no"/>num est diffusiuum &amp; communicatiuum sui.
+              In<lb ed="#D" n="85" break="no"/>telligenda est conclusio principaliter de his qua
+              <lb ed="#D" n="86"/>pertinent ad ordinem gratiae &amp; non naturae. Hi duo articuli
+              <lb ed="#D" n="87"/>sunt intelligendi attendendo ad suauem rerum
+              dispositio<lb ed="#D" n="88" break="no"/>nem, nam Deus potest immutare- istum ordinem pro suc
+              <lb ed="#D" n="89"/>arbitrio.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

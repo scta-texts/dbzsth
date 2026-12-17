@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 117</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 117</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="562"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b34spd"><!-- p1q117 -->
+        <head xml:id="dbzsth-b34spd-Hd1e101">Quaestio 117</head>
+        <head xml:id="dbzsth-b34spd-Hd1e103" type="question-title">De pertinentibus ad hominis actionem</head>
+        <p xml:id="dbzsth-b34spd-d1e106">
+          <lb ed="#D" n="39"/>QVAESTIO CXVII.
+          <lb ed="#D" n="40"/>De pertinentibus ad hominis
+          <lb ed="#D" n="41"/>actionem?
+        </p>
+        <p xml:id="dbzsth-b34spd-d1e115">
+          <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="initial"/> Postea considerandum est de his quae pertinent
+          <lb ed="#D" n="43"/>ad actionem hominis, qui est compositus ex
+          <lb ed="#D" n="44"/>spirituali &amp; corporali creatura. Et primo
+          conside<lb ed="#D" n="45" break="no"/>randum est de actione hominis. Secundo, de
+          pro<lb ed="#D" n="46" break="no"/>pagatione, hominis ex homine.
+        </p>
+        <div xml:id="dbzsth-b34spd-Dd1e129">
+          <head xml:id="dbzsth-b34spd-Hd1e131">Articulus 1</head>
+          <head xml:id="dbzsth-b34spd-Hd1e133" type="question-title">Utrum unus homo possit alium docere</head>
+          <p xml:id="dbzsth-b34spd-d1e136">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="47"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="48"/>Vtrum vnus homo possit alium docere?
+          </p>
+          <div xml:id="dbzsth-b34spd-Dd1e145">
+            <head xml:id="dbzsth-b34spd-Hd1e147">Summa textus</head>
+            <p xml:id="dbzsth-b34spd-d1e149">
+              <lb ed="#D" n="49"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b34spd-d1e154">
+              <lb ed="#D" n="50"/>Prima conclusio. Docens causat scientiam in
+              ad<lb ed="#D" n="51" break="no"/>discente, reducendo ipsum de potentia in actum.
+            </p>
+            <p xml:id="dbzsth-b34spd-d1e161">
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Secunda concl. Magister ducit discipulum
+            </p>
+            <p xml:id="dbzsth-b34spd-d1e167">
+              <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> En cognitionem ignotorum, dupliciter, no mod,
+              <lb ed="#D" n="54"/>proponendo ei aliqua auxilia vel instrumenta, quibus
+              in<lb ed="#D" n="55" break="no"/>tellectus eius vtatur ad scientiam, secundo modo
+              confortan<lb ed="#D" n="56" break="no"/>do intellectum eius, non quidem aliqua virtute actiua
+              su<lb ed="#D" n="57" break="no"/>perioris naturae, sed inquantum proponit ordinem
+              principio<lb ed="#D" n="58" break="no"/>rum ad conclusiones.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b34spd-Dd1e185">
+            <head xml:id="dbzsth-b34spd-Hd1e187">Commentarium</head>
+            <p xml:id="dbzsth-b34spd-d1e189">
+              <lb ed="#D" n="59"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b34spd-d1e194">
+              <lb ed="#D" n="60"/>Circa secundam conclusionem nota duo:
+              Pri<lb ed="#D" n="61" break="no"/>mum est, quod modus ille primus non
+              suffi<lb ed="#D" n="62" break="no"/>cit, vt vnus homo dicatur alterum illuminare,
+              quo<lb ed="#D" n="63" break="no"/>niam ille modus inuenitur etiam in minori
+              respe<lb ed="#D" n="64" break="no"/>ctu superioris. Potest n. minus doctus doctiori
+              <lb ed="#D" n="65"/>proponere aliqua, quibus intellectus superioris
+              v<lb ed="#D" n="66" break="no"/>tatur ad actualem sententiam vniuersalium, &amp;
+              sim<lb ed="#D" n="67" break="no"/>pliciter ad cognitionem singularium. Alterum est,
+              <lb ed="#D" n="68"/>quod quantum ad rationem confortationis, non
+              <lb ed="#D" n="69"/>differunt angelus &amp; homo in hoc, quod angelus
+              <lb ed="#D" n="70"/>virtute actiua ad modum causae physicae
+              confor<lb ed="#D" n="71" break="no"/>tet intellectum inferioris: homo vero vt causa
+              ar<lb ed="#D" n="72" break="no"/>tificialis. Sed in hoc est differentia, quod cum
+              an<lb ed="#D" n="73" break="no"/>gelus sit superioris naturae, melius disponit
+              subie<lb ed="#D" n="74" break="no"/>ctum &amp; ordinat respectu inferioris angeli, quam
+              <lb ed="#D" n="75"/>homo respectu hominis, qui est eiusdem speciei.
+              <lb ed="#D" n="76"/>Vtraque tamen causa confortatiua est artificialis in
+              <lb ed="#D" n="77"/>illuminando.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b34spd-Dd1e239">
+          <head xml:id="dbzsth-b34spd-Hd1e241">Articulus 2</head>
+          <head xml:id="dbzsth-b34spd-Hd1e243" type="question-title">Utrum homines possint docere angelos</head>
+          <p xml:id="dbzsth-b34spd-d1e246">
+            <lb ed="#D" n="78"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="79"/>Vtrum homines possint docere angelos?
+          </p>
+          <div xml:id="dbzsth-b34spd-Dd1e253">
+            <head xml:id="dbzsth-b34spd-Hd1e255">Summa textus</head>
+            <p xml:id="dbzsth-b34spd-d1e257">
+              <lb ed="#D" n="80"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b34spd-d1e262">
+              <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est negatiua. Et intelligieur de hominibus
+              <lb ed="#D" n="82"/>viatoribus, nam beati si beatiores sunt angelis
+              pos<lb ed="#D" n="83" break="no"/>sunt angelos minus beatos illuminare &amp; docere, ut
+              <lb ed="#D" n="84"/>q. 108. art. 8. dictum est.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b34spd-Dd1e275">
+            <head xml:id="dbzsth-b34spd-Hd1e277">Commentarium</head>
+            <p xml:id="dbzsth-b34spd-d1e279">
+              <lb ed="#D" n="85"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b34spd-d1e284">
+              <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="initial"/> Nota in solut. ad 1. argu duplicem
+              explicatio<lb ed="#D" n="87" break="no"/>nem egregiam illius loci ad Eph. 3. Vt
+              inno<lb ed="#D" n="88" break="no"/>tescat principibus, &amp; potestatibus &amp;c. Et quidem de
+              <lb ed="#D" n="89"/>priori explicatione plura dicit D. Th. super illum
+              <lb ed="#D" n="90"/>locum Apostoli in comm. Verum pro secunda
+              ex<lb ed="#D" n="91" break="no"/>plicatione facit quod ait Apos. 1. ad Timo. 3.
+              Ma<lb ed="#D" n="92" break="no"/>gnum est pietatis sacramentum quod manifestatum
+              <lb ed="#D" n="93"/>est in carne, iustificatum est in spiritu, apparuit
+              An<lb ed="#D" n="94" break="no"/>gelis, praedicatum est gentibus Quamuis hunc locum
+              <lb ed="#D" n="95"/>explicet D. Gre. li. 33. mo. c. 4. non quidem de
+              <lb ed="#D" n="96"/>spiritibus angelicis, sed de hominibus qui fuerunt
+              <lb ed="#D" n="97"/>nuntij Euangelij, &amp; ideo appellantur angeli
+              iux<lb ed="#D" n="98" break="no"/>ta illud Malac. 2. Labia sacerdotis custodient
+              scien<lb ed="#D" n="99" break="no"/>tiam &amp; legem requirent ex ore eius, quia angelus
+              <lb ed="#D" n="100"/>Domini exercituum est.
+            </p>
+            <p xml:id="dbzsth-b34spd-d1e320">
+              <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="initial"/> Dubium breue se offert circa id quod asserit D.
+              <lb ed="#D" n="102"/>Thom. in solut. ad 2. arg. vbi ait, quod
+              Apo<pb ed="#D" n="563"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>stoli instruebantur immediate a verbo Dei, non
+              se<lb ed="#D" n="2" break="no"/>cun dum eius diuinitatem, sed inquantum eius
+              hu<lb ed="#D" n="3" break="no"/>manitas loquebatur. Arguitur n. contra hoc
+              pri<lb ed="#D" n="4" break="no"/>mo, quia Spiritus Sanct. immnediate docuit
+              Aposto<lb ed="#D" n="5" break="no"/>los explicans illis mysterium verbi incarnati, iuxta
+              <lb ed="#D" n="6"/>illud lo. 14. &amp; 16. Paracletus autem Spiritus Sanct.
+              <lb ed="#D" n="7"/>quem mittet pater in nomine meo, ille vos docebit
+              <lb ed="#D" n="8"/>omnia, &amp; suggeret vobis omnia quaecunque dixero
+              <lb ed="#D" n="9"/>vobis, ergo Apostoli immediate fuerunt a Deo
+              il<lb ed="#D" n="10" break="no"/>luminati, ac proinde propter defectum huius
+              digni<lb ed="#D" n="11" break="no"/>tatis, negandum non est, quod Apostoli potuerint
+              <lb ed="#D" n="12"/>Angelos illuminare.
+            </p>
+            <p xml:id="dbzsth-b34spd-d1e356">
+              Item beata virgo haud
+              du<lb ed="#D" n="13" break="no"/>bium quin habuerit explicatissimam
+              cognitio<lb ed="#D" n="14" break="no"/>nem mysterit incarnationis, iam inde a
+              conceptio<lb ed="#D" n="15" break="no"/>ne Christi priusquam angelis mysterij
+              secretiora<lb ed="#D" n="16" break="no"/>reuelarentur, ergo ipsa potuit angelos docere. Ad
+              <lb ed="#D" n="17"/>hoc breuiter, respondetur, quod quamuis
+              Aposto<lb ed="#D" n="18" break="no"/>lis prius sint reuelata secreta quaedam diuina
+              myste<lb ed="#D" n="19" break="no"/>ria, quam angelis, tamen proprie loquendo non
+              <lb ed="#D" n="20"/>sunt dicendi docuisse Angelos, quoniam ad
+              ratio<lb ed="#D" n="21" break="no"/>nem docendi &amp; illuminandi, non solum pertinet,
+              <lb ed="#D" n="22"/>quod proponatur obiectum alijs absconditum, sed
+              <lb ed="#D" n="23"/>requiritur, quod disponatur taliter &amp; ordinetur, vt
+              <lb ed="#D" n="24"/>is qui docendus est &amp; illuminandus confortetur
+              <lb ed="#D" n="25"/>ad cognoscendum quod sibi proponitur.
+            </p>
+            <p xml:id="dbzsth-b34spd-d1e388">
+              At vero
+              <lb ed="#D" n="26"/>praedicantibus Apostolis tantum proponebatur
+              ob<lb ed="#D" n="27" break="no"/>iectum, ratio autem cognoscendi inerat angelis ab
+              <lb ed="#D" n="28"/>ipso Deo, vel in visione diuinae essentiae, vel per
+              spe<lb ed="#D" n="29" break="no"/>cies infusas, aut lumen infusum Qui modus
+              cogno<lb ed="#D" n="30" break="no"/>scendi perfectior est quam ille quem habuerunt
+              <lb ed="#D" n="31"/>Apostoli, dum viatores fuerunt. Ad id vero quod
+              <lb ed="#D" n="32"/>in oppositum obijciebatur respondetur, quod
+              Spi<lb ed="#D" n="33" break="no"/>ritus S. non per cognitionem sui apertam
+              manife<lb ed="#D" n="34" break="no"/>stauit Apostolis omnem veritatem, sed sub
+              simili<lb ed="#D" n="35" break="no"/>tudinibus rerum visibilium. Et idem dicendum est
+              <lb ed="#D" n="36"/>de beata Virgine. Et idcirco neque Apostoli neque
+              <lb ed="#D" n="37"/>beata virgo illuminarunt Angelos, sed solum
+              po<lb ed="#D" n="38" break="no"/>tuerunt proponere obiecta, quibus visis angeli
+              plu<lb ed="#D" n="39" break="no"/>ra cognoscebant, quam antea. Quemadmodum si
+              <lb ed="#D" n="40"/>quis artifex domum quam in mente habet,
+              aedifi<lb ed="#D" n="41" break="no"/>cet: tunc sane ille artifex non dicitur illuminare
+              <lb ed="#D" n="42"/>eos qui propria virtute cognoscunt artificiatum.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b34spd-Dd1e429">
+          <head xml:id="dbzsth-b34spd-Hd1e431">Articulus 3</head>
+          <head xml:id="dbzsth-b34spd-Hd1e433" type="question-title">Utrum homo per virtutem animae possit corporalem materiam immutare</head>
+          <p xml:id="dbzsth-b34spd-d1e436">
+            <lb ed="#D" n="43"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="44"/>Vtrum homo per virtutem animae possit corporalem
+            <lb ed="#D" n="45"/>materiam immutare
+          </p>
+          <div xml:id="dbzsth-b34spd-Dd1e445">
+            <head xml:id="dbzsth-b34spd-Hd1e447">Summa textus</head>
+            <p xml:id="dbzsth-b34spd-d1e449">
+              <lb ed="#D" n="46"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b34spd-d1e454">
+              <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Anima multo minus quam angeli
+              <lb ed="#D" n="48"/>sua virtute naturali potest immutare materiam
+              <lb ed="#D" n="49"/>corporalem, nisi mediantibus aliquibus
+              corpori<lb ed="#D" n="50" break="no"/>bus.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b34spd-Dd1e467">
+            <head xml:id="dbzsth-b34spd-Hd1e469">Commentarium</head>
+            <p xml:id="dbzsth-b34spd-d1e471">
+              <lb ed="#D" n="51"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b34spd-d1e476">
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="initial"/> Nota valde solutionem ad secundum
+              argu<lb ed="#D" n="53" break="no"/>mentum, contra cos qui ridiculum
+              opinan<lb ed="#D" n="54" break="no"/>tur esse fascinationem, quod vulgo dicitur, Mal de
+              <lb ed="#D" n="55"/>ojo, diffinit enim D. Tho. &amp; esse fascinationem, &amp;
+              ra<lb ed="#D" n="56" break="no"/>tionem duplicem illius, alteram naturalem,
+              alte<lb ed="#D" n="57" break="no"/>ram ex permissione diuina.
+            </p>
+            <p xml:id="dbzsth-b34spd-d1e493">
+              <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Nota etiam in solutione ad tertium cum Caiet.
+              <lb ed="#D" n="59"/>quod anima, neque corpus proprium, directe
+              im<lb ed="#D" n="60" break="no"/>mutare potest formali immutatione, &amp; ratio est,
+              <lb ed="#D" n="61"/>quoniam anima non est directe principium
+              alicu<lb ed="#D" n="62" break="no"/>ius mutationis, videlicet alterationis,
+              augmenta<lb ed="#D" n="63" break="no"/>tionis, &amp; generationis. Nihil enim istorum efficit per
+              <lb ed="#D" n="64"/>operationem animalem, i. apprehensio nem aut
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="65"/>volitionem directe; Non enim est tanta efficacia, seo
+              <lb ed="#D" n="66"/>vt ait D. Thom. ad apprehensionem animae sequi
+              <lb ed="#D" n="67"/>cur actus appetitus sensitiui, videlicet timoris &amp;
+              <lb ed="#D" n="68"/>concupiscentiae. Et tunc concomitatur aliqua
+              com<lb ed="#D" n="69" break="no"/>motio humoris, &amp; sic indirecte anima humana
+              im<lb ed="#D" n="70" break="no"/>mutat corpus proprium. Sed iudicio meo melius
+              <lb ed="#D" n="71"/>dicetur quod non immediate potest anima
+              immu<lb ed="#D" n="72" break="no"/>tare etiam proprium corpus, quam quod non
+              dire<lb ed="#D" n="73" break="no"/>cte. Est enim etiam in causis superioribus virtus quae
+              <lb ed="#D" n="74"/>directe mediantibus alijs inferioribus attingit
+              effe<lb ed="#D" n="75" break="no"/>ctum vltimum. Ac proinde apprehensio animae
+              <lb ed="#D" n="76"/>non per accidens, sed per se &amp; directe attingit ad
+              <lb ed="#D" n="77"/>immutationem corporis, quae necessario &amp; per se
+              <lb ed="#D" n="78"/>quamuis materialiter concomitatur affectum irae
+              <lb ed="#D" n="79"/>vel timoris.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b34spd-Dd1e548">
+          <head xml:id="dbzsth-b34spd-Hd1e550">Articulus 4</head>
+          <head xml:id="dbzsth-b34spd-Hd1e552" type="question-title">Utrum anima hominis separata possit corpora saltem localiter movere</head>
+          <p xml:id="dbzsth-b34spd-d1e555">
+            <lb ed="#D" n="80"/>ARTICVLVS QVARTVS
+            <lb ed="#D" n="81"/>Vtrum anima hominis separata possit corpora saltem
+            <lb ed="#D" n="82"/>localiter mouere?
+          </p>
+          <div xml:id="dbzsth-b34spd-Dd1e564">
+            <head xml:id="dbzsth-b34spd-Hd1e566">Summa textus</head>
+            <p xml:id="dbzsth-b34spd-d1e568">
+              <lb ed="#D" n="83"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b34spd-d1e573">
+              <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est negatiua. Et ratio in articulo egregia, &amp;
+              <lb ed="#D" n="85"/>procedit de anima secundum naturalem virtutem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b34spd-Dd1e582">
+            <head xml:id="dbzsth-b34spd-Hd1e584">Commentarium</head>
+            <p xml:id="dbzsth-b34spd-d1e586">
+              <lb ed="#D" n="86"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b34spd-Dd1e591">
+              <head xml:id="dbzsth-b34spd-Hd1e593">Dubium 1</head>
+              <head xml:id="dbzsth-b34spd-Hd1e595" type="question-title">An idem sit iudicium de anima separata et coniuncta</head>
+              <p xml:id="dbzsth-b34spd-d1e598">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="initial"/> Dubitat Caietanus circa rationem Diu. Tho.
+                <lb ed="#D" n="88"/>quae praesupponit idem esse iudicium de
+                ani<lb ed="#D" n="89" break="no"/>ma separata &amp; coniuncta. Hoc autem falsum
+                vide<lb ed="#D" n="90" break="no"/>tur. Et probatur a simili. Haec enim consequentia
+                <lb ed="#D" n="91"/>non valet: Anima coniuncta corpori non intelligit
+                <lb ed="#D" n="92"/>aliquid nisi per conuersionem ad phantasmata,
+                er<lb ed="#D" n="93" break="no"/>go neque separata quicquam intelligit, cum
+                ani<lb ed="#D" n="94" break="no"/>mae separatae nulla phantasmata obijciantur. Haec
+                <lb ed="#D" n="95"/>autem consequentia negabirur ab omnibus, quia
+                <lb ed="#D" n="96"/>non est eadem ratio de anima separata &amp;coniuncta,
+                <lb ed="#D" n="97"/>ergo neque consequentia facta aD. Th. in articulo
+                <lb ed="#D" n="98"/>valida erit. Ad hoc prima facie dici potest, quod
+                <lb ed="#D" n="99"/>quia anima separata non est maioris virtutis
+                moti<lb ed="#D" n="100" break="no"/>uae, quam coniuncta: idcirco consequentia tenet.
+              </p>
+              <p xml:id="dbzsth-b34spd-d1e632">
+                <lb ed="#D" n="101"/>Sed contra hanc responsionem obijcitur primo,
+                <lb ed="#D" n="102"/>quod non est maioris virtutis mouere lapillum,
+                <lb ed="#D" n="103"/>quam corpus coniunctum. Secundo quod licet
+                a<lb ed="#D" n="104" break="no"/>nima separata, non sit maioris virtutis, est tamen
+                <lb ed="#D" n="105"/>alterius modi vtendi illa virtute, sicut est alterius
+                <lb ed="#D" n="106"/>modi essendi, &amp; intelligendi, &amp; propterea
+                coniun<lb ed="#D" n="107" break="no"/>cta mouet viuificando, separata autem non
+                viuifi<lb ed="#D" n="108" break="no"/>cando. Vnde dicendum est, quod consequentia
+                <lb ed="#D" n="109"/>fundatur super vna propositione priore
+                anteceden<lb ed="#D" n="110" break="no"/>te, &amp; implicite declarata in illo, &amp; explicata in
+                res<lb ed="#D" n="111" break="no"/>ponsione ad primum, &amp; est ista, Anima humana
+                <lb ed="#D" n="112"/>est ex propria natura determinata ad mouendum
+                <lb ed="#D" n="113"/>corpus a se viuificatum tantum. Ex hac enim
+                opti<lb ed="#D" n="114" break="no"/>me valet consequentia, quoniam quod conuenit ei
+                <lb ed="#D" n="115"/>ex natura, non variatur ex vario modo essendi.
+              </p>
+              <p xml:id="dbzsth-b34spd-d1e667">
+                <lb ed="#D" n="116"/>Haec autem clauditur, &amp; declaratur in antecedente
+                <lb ed="#D" n="117"/>assumpto. Clauditur quidem quia cum vis motiua
+                <lb ed="#D" n="118"/>vt sic respiciat corpus, quia respicit mobile, quod
+                <lb ed="#D" n="119"/>oportet esse corpus iuxta doctrinam o, Physi. text.
+                <lb ed="#D" n="120"/>32. &amp; anima secundum statum coniunctionis
+                re<lb ed="#D" n="121" break="no"/>spiciat etiam corpus: consequens est, quod omnis
+                <lb ed="#D" n="122"/>vis motiua, statu coniunctionis concludatur.
+                De<lb ed="#D" n="123" break="no"/>claratur autem quia patefacto quod anima in statu
+                <lb ed="#D" n="124"/>coniunctionis determinata est ad corpus viuum
+                pa<lb ed="#D" n="125" break="no"/>lam sit quod anima absolute est virtutis limitatae
+                <lb ed="#D" n="126"/>ad mouendum tale corpus. Et ad instantiam quae
+                <lb ed="#D" n="127"/>fit de diuersitate modi intelligendi, dicendum est
+                <pb ed="#D" n="564"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>lex differentia inter virtutem motiuam, ac
+                intelle<lb ed="#D" n="2" break="no"/>ctiuam, &amp; volitiuam vt sic: Intellectus enim
+                secun<lb ed="#D" n="3" break="no"/>dum torum genus suum, habet pro obiecto ens
+                in<lb ed="#D" n="4" break="no"/>quantum ens, neque est contractus ad aliquod
+                par<lb ed="#D" n="5" break="no"/>ticulare ens, siue in genere siue in specie. Virtus
+                au<lb ed="#D" n="6" break="no"/>tem motiua ex propria ratione habet pro obiecto
+                <lb ed="#D" n="7"/>certum ens, scilicet, corpus mobile. Et propterea
+                <lb ed="#D" n="8"/>intellectum coniunctum qui non potest attingere
+                <lb ed="#D" n="9"/>ens nisi phantasiatum, oportet separatum habere
+                a<lb ed="#D" n="10" break="no"/>Hium modum intelligendi quo proprium obiectum
+                <lb ed="#D" n="11"/>possit attingere, ex quo obiectum adaequatum suum
+                <lb ed="#D" n="12"/>non erat ens phantasiatum; virtus autem motiua
+                <lb ed="#D" n="13"/>cum ex genere suo ad certum ens, scilicet, corpus
+                <lb ed="#D" n="14"/>determinetur, consequens est quod secundum
+                spe<lb ed="#D" n="15" break="no"/>cies suas ad certas species corporis determinetur: &amp;
+                <lb ed="#D" n="16"/>sic cum suprema vis motiua ad corpus determinata,
+                <lb ed="#D" n="17"/>Fnon tamen ad multitudinem, nec magnitudinem
+                <lb ed="#D" n="18"/>eius limitetur, quia est infinitas consequens est quod
+                <lb ed="#D" n="19"/>paulatim descendendo, infima vis motiua ad
+                cor<lb ed="#D" n="20" break="no"/>pus minimum multitudine &amp; magnitudine
+                deter<lb ed="#D" n="21" break="no"/>minata sit. Constat autem quod anima humana est
+                <lb ed="#D" n="22"/>vltimus motor inter spiritus: igitur eius vis ad
+                cor<lb ed="#D" n="23" break="no"/>pus humanum quod est paruissimum respectu
+                mo<lb ed="#D" n="24" break="no"/>bilium ab angelis, &amp; vnicum corpus humanum,
+                <lb ed="#D" n="25"/>scilicet, vinisicatum a se, determinatur: aliter non
+                <lb ed="#D" n="26"/>effet in infimo gradu limitationis. Et propterea
+                <lb ed="#D" n="27"/>non potest rationabiliter distingui modus
+                mouen<lb ed="#D" n="28" break="no"/>di iuxta modum essendi &amp; intelligendi, non enim
+                <lb ed="#D" n="29"/>remanet in anima separata habitudo ad obiectum
+                <lb ed="#D" n="30"/>potentiae motiuae, quia non est vniuersale, sicut
+                in<lb ed="#D" n="31" break="no"/>tellectus. Et ideo optime litera ex efficacia animae
+                <lb ed="#D" n="32"/>coniunctae subintelligens efficaciam illius simplici.
+                <lb ed="#D" n="33"/>ter quoad vim motiuam intulit, quod non potest
+                <lb ed="#D" n="34"/>separata mouere, quod potest coniuncta.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

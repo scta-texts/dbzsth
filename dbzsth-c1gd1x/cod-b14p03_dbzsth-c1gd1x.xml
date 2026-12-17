@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 9</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 9</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="240"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c1gd1x"><!-- p2p2q9 -->
+        <head xml:id="dbzsth-c1gd1x-Hd1e101">Quaestio 9</head>
+        <head xml:id="dbzsth-c1gd1x-Hd1e103" type="question-title">De dono scientiae</head>
+        <p xml:id="dbzsth-c1gd1x-d1e106">
+          <lb ed="#D" n="25"/>QUAESTIO IX.
+          <lb ed="#D" n="26"/>De dono scientiae.
+        </p>
+        <p xml:id="dbzsth-c1gd1x-d1e113">
+          <lb ed="#D" n="27"/>Deinde considerandum est de dono
+          scien<lb ed="#D" n="28" break="no"/>niae
+        </p>
+        <div xml:id="dbzsth-c1gd1x-Dd1e120">
+          <head xml:id="dbzsth-c1gd1x-Hd1e122">Articulus 1</head>
+          <head xml:id="dbzsth-c1gd1x-Hd1e124" type="question-title">Utrum scientia sit donum</head>
+          <p xml:id="dbzsth-c1gd1x-d1e127">
+            <lb ed="#D" n="29"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="30"/>Vtrum scientia sit donum?
+          </p>
+          <div xml:id="dbzsth-c1gd1x-Dd1e134">
+            <head xml:id="dbzsth-c1gd1x-Hd1e136">Summa textus</head>
+            <p xml:id="dbzsth-c1gd1x-d1e138">
+              <lb ed="#D" n="31"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1gd1x-d1e143">
+              <lb ed="#D" n="32"/>Conclusio est affirmatiua?
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1gd1x-Dd1e149">
+            <head xml:id="dbzsth-c1gd1x-Hd1e151">Commentarium</head>
+            <p xml:id="dbzsth-c1gd1x-d1e153">
+              <lb ed="#D" n="33"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1gd1x-d1e158">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> In solutione ad primum notandum est, quod
+              <lb ed="#D" n="35"/>donum scientiae non est habitus discursiuus.
+              <lb ed="#D" n="36"/>Quia, vt inquit D. Tho participatio quaedam est
+              <lb ed="#D" n="37"/>diuinae scientiae, quae non est ratiocinatiua. Et
+              no<lb ed="#D" n="38" break="no"/>tandum est proportionabiliter dicendum esse de
+              <lb ed="#D" n="39"/>dono sapientiae quantum ad hoc, quod est non esse
+              <lb ed="#D" n="40"/>discursiuum. Vbi denique notandum est, quod
+              om<lb ed="#D" n="41" break="no"/>nis discursus, qui habetur a Christiano Theologo
+              <lb ed="#D" n="42"/>ex rebus supernaturaliter cognitis per fidem, vel
+              <lb ed="#D" n="43"/>per donum scientiae, vel sapientiae, pertinet vel ad
+              <lb ed="#D" n="44"/>scientiam Theologiae acquisitam, vel ad gratias
+              <lb ed="#D" n="45"/>gratis datas ad erudiendum alios, vel ad
+              responden<lb ed="#D" n="46" break="no"/>dum contrarijs dissoluendo eorum argumenta,
+              <lb ed="#D" n="47"/>quod quidem non pertinet ad singulos fideles. Et
+              <lb ed="#D" n="48"/>ideo sufficit illis donum scientiae, &amp; sapientiae, vt
+              <lb ed="#D" n="49"/>simplici quodam assensu distinguant credenda a
+              <lb ed="#D" n="50"/>non credendis, &amp; permaneant in illis. Haec
+              haben<lb ed="#D" n="51" break="no"/>tur ad secundum. Sed in solutione ad primum
+              no<cb ed="#D" n="b"/><lb ed="#D" n="52" break="no"/>I tandum est, quod dona ordinantur ad
+              perfectio<lb ed="#D" n="53" break="no"/>nem Theologicarum virtutum sicuti ad finem.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1gd1x-Dd1e209">
+          <head xml:id="dbzsth-c1gd1x-Hd1e211">Articulus 2</head>
+          <head xml:id="dbzsth-c1gd1x-Hd1e213" type="question-title">Utrum scientiae donum sit circa res divinas</head>
+          <p xml:id="dbzsth-c1gd1x-d1e216">
+            <lb ed="#D" n="54"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="55"/>Vtrum scientiae donum sit circa res diuinas.
+          </p>
+          <div xml:id="dbzsth-c1gd1x-Dd1e223">
+            <head xml:id="dbzsth-c1gd1x-Hd1e225">Summa textus</head>
+            <p xml:id="dbzsth-c1gd1x-d1e227">
+              <lb ed="#D" n="56"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1gd1x-d1e232">
+              <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="initial"/> Bonum scientiae est circa res humanas, sicut sapien:
+              <lb ed="#D" n="58"/>tia est circa diuina, vel circa creaturas; quatenus
+              <lb ed="#D" n="59"/>deys per altissimam causam iudicatur.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1gd1x-Dd1e244">
+          <head xml:id="dbzsth-c1gd1x-Hd1e246">Articulus 3</head>
+          <head xml:id="dbzsth-c1gd1x-Hd1e248" type="question-title">Utrum scientiae donum sit scientia practica</head>
+          <p xml:id="dbzsth-c1gd1x-d1e251">
+            <lb ed="#D" n="60"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="61"/>Vtrum scientia donum sit scientia practica.
+          </p>
+          <div xml:id="dbzsth-c1gd1x-Dd1e258">
+            <head xml:id="dbzsth-c1gd1x-Hd1e260">Summa textus</head>
+            <p xml:id="dbzsth-c1gd1x-d1e262">
+              <lb ed="#D" n="62"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1gd1x-d1e267">
+              <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="initial"/> Scientia donum magis &amp; principalius speculationnem
+              <lb ed="#D" n="64"/>respicit, qua homo scit quae fide tenere debeat;
+              secunda<lb ed="#D" n="65" break="no"/>rio autem extendit se ad operationem, secundum quod
+              credi<lb ed="#D" n="66" break="no"/>bilium scientia in agendis dirigimur.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1gd1x-Dd1e281">
+          <head xml:id="dbzsth-c1gd1x-Hd1e283">Articulus 4</head>
+          <head xml:id="dbzsth-c1gd1x-Hd1e285" type="question-title">Utrum dono scientiae respondeat tertia beatitudo, scilicet: Beati qui lugent, etc</head>
+          <p xml:id="dbzsth-c1gd1x-d1e288">
+            <lb ed="#D" n="67"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="68"/>Vtrum dono scientiae, respondeat tertia beatitudo,
+            <lb ed="#D" n="69"/>scilicet: Beati qui lugent &amp;c.
+          </p>
+          <div xml:id="dbzsth-c1gd1x-Dd1e297">
+            <head xml:id="dbzsth-c1gd1x-Hd1e299">Summa textus</head>
+            <p xml:id="dbzsth-c1gd1x-d1e301">
+              <lb ed="#D" n="70"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1gd1x-d1e306">
+              <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua. Quae est Diui Augustini.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1gd1x-Dd1e313">
+            <head xml:id="dbzsth-c1gd1x-Hd1e315">Commentarium</head>
+            <p xml:id="dbzsth-c1gd1x-d1e317">
+              <lb ed="#D" n="72"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c1gd1x-Dd1e322">
+              <head xml:id="dbzsth-c1gd1x-Hd1e324">Dubium 1</head>
+              <head xml:id="dbzsth-c1gd1x-Hd1e326" type="question-title">An quotiescumque in gratia existens credit per fidem infusam exerceat simul donum intellectus et scientiae</head>
+              <p xml:id="dbzsth-c1gd1x-d1e329">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est circa hos articulos, an &amp;
+                quoties<lb ed="#D" n="74" break="no"/>cunque in gratia existens credit per fidem
+                in<lb ed="#D" n="75" break="no"/>fusam, exerceat simul donum intellectus &amp;
+                scien<lb ed="#D" n="76" break="no"/>tiae. Respondetur non esse necessarium, quod
+                exer<lb ed="#D" n="77" break="no"/>ceat haec dona, quando ita credit. Explicatur hoc.
+                <lb ed="#D" n="78"/>Quia sicut possibile est, quod Christianus dum
+                cre<lb ed="#D" n="79" break="no"/>dit res fidei, credat per solam fidem acquisitam non
+                <lb ed="#D" n="80"/>exercendo fidem infusam, sic etiam dum exercet
+                <lb ed="#D" n="81"/>habitum fidei infusum, possibile est non exerceat
+                <lb ed="#D" n="82"/>habitum charitatis, etiamsi habeat illum: ac per
+                <lb ed="#D" n="83"/>consequens exercet dona Spiritus sancti. Sicut
+                pos<lb ed="#D" n="84" break="no"/>sibile est, quod aliquis habens habitum charitatis
+                <lb ed="#D" n="85"/>intensum vt decem habeat actum remissiorem: &amp;
+                <lb ed="#D" n="86"/>tamen ille actus non videtur habere minorem
+                con<lb ed="#D" n="87" break="no"/>nexionem cum habitu charitatis, quam dona intel.
+                <lb ed="#D" n="88"/>lectus cum habitu fidei.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 17</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 17</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="233"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2ebjm"><!-- p1q17 -->
+        <head xml:id="dbzsth-a2ebjm-Hd1e101">Quaestio 17</head>
+        <head xml:id="dbzsth-a2ebjm-Hd1e103" type="question-title">De falsitate</head>
+        <p xml:id="dbzsth-a2ebjm-d1e106">
+          <lb ed="#D" n="113"/>QVAESTIO XVII.
+          <lb ed="#D" n="114"/>De falsitate.
+        </p>
+        <div xml:id="dbzsth-a2ebjm-Dd1e113">
+          <head xml:id="dbzsth-a2ebjm-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a2ebjm-Hd1e117" type="question-title">Utrum falsitas sit in rebus</head>
+          <p xml:id="dbzsth-a2ebjm-d1e120">
+            <lb ed="#D" n="115"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="116"/>Vtrum falsitas sit in rebus?
+          </p>
+          <div xml:id="dbzsth-a2ebjm-Dd1e127">
+            <head xml:id="dbzsth-a2ebjm-Hd1e129">Summa textus</head>
+            <p xml:id="dbzsth-a2ebjm-d1e131">
+              <lb ed="#D" n="117"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2ebjm-d1e136">
+              <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio prima. In artificialibus inuenitur
+              <lb ed="#D" n="119"/>falsitas secundum quod opus ipsum deficit
+              <lb ed="#D" n="120"/>forma artis. Probatur ex commune modo
+              <lb ed="#D" n="121"/>loquendi.
+              <lb ed="#D" n="122"/>Conclusio secunda. Res naturalis perse
+              <lb ed="#D" n="123"/>loquendo non potest esse, aut dici falsa. Probatur. Quia res
+              <lb ed="#D" n="124"/>naturalis per se dependet ab intellectu diuino, in ordine ad
+              <lb ed="#D" n="125"/>quem non potest esse falsitas in rebus, quid quicquid fit in
+              <lb ed="#D" n="126"/>naturalibus est conforme ideae existenti in Deo.
+            </p>
+            <p xml:id="dbzsth-a2ebjm-d1e159">
+              <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio tertia. In actibus aoluntarijs reperitur
+              falsi<lb ed="#D" n="128" break="no"/>tas, &amp; per ordinem ad intellectum diuinum, &amp; in ordine
+              <lb ed="#D" n="129"/>ad nostrum. Ratio est. Quia huiusmodi operationes possunt
+              <lb ed="#D" n="130"/>esse contrariae rationi diuinae: in ordine autem ad nos, quia est
+              <lb ed="#D" n="131"/>falsum dictamen, quod a recta ratione discordat, &amp; male
+              <lb ed="#D" n="132"/>dirigit.
+            </p>
+            <p xml:id="dbzsth-a2ebjm-d1e176">
+              <pb ed="#D" n="234"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio quarta. Res naturales possunt dici falsae se-]
+              <lb ed="#D" n="2"/>cundum quid &amp; non simpliciter, si comparentur ad
+              intelle<lb ed="#D" n="3" break="no"/>ctum nosfrum. Et hoc dupliciter, scilicet &amp; in ratione
+              si<lb ed="#D" n="4" break="no"/>gnificati, quatenus significantur per falsam
+              enunciatio<lb ed="#D" n="5" break="no"/>nem, ut si dicamus, quod diameter est falsum
+              commen<lb ed="#D" n="6" break="no"/>surabile costae, alio modo quia causant in nobis iudicium
+              <lb ed="#D" n="7"/>falsum
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2ebjm-Dd1e200">
+            <head xml:id="dbzsth-a2ebjm-Hd1e202">Commentarium</head>
+            <p xml:id="dbzsth-a2ebjm-d1e204">
+              <lb ed="#D" n="8"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2ebjm-d1e209">
+              <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="initial"/> Nota circa hunc art, quod veritas &amp; falsitas
+              <lb ed="#D" n="10"/>opponuntur contrarie, sicut albedo &amp;
+              nigre<lb ed="#D" n="11" break="no"/>do. Cuius ratio est. Quia falsitas non dicit solam
+              <lb ed="#D" n="12"/>negationem veritatis, sed importat difformitatem
+              <lb ed="#D" n="13"/>oppositam contrarie conformitati, in qua consistit
+              <lb ed="#D" n="14"/>veritas. Ex quo sequitur, quod cum contraria apta
+              <lb ed="#D" n="15"/>nata sint fieri circa idem, oportet quod in eis rebus,
+              <lb ed="#D" n="16"/>in quibus veritas inuenitur, reperiri possit falsitas,
+              <lb ed="#D" n="17"/>vt in rebus, &amp; in intellectu. Non tamen oportet,
+              <lb ed="#D" n="18"/>quod in omnibus &amp; singulis rebus, in quibus
+              inue<lb ed="#D" n="19" break="no"/>nitur veritas, reperiatur etiam falsitas nam in Deo
+              <lb ed="#D" n="20"/>non est falsitas. Irem in intellectu respectu
+              primo<lb ed="#D" n="21" break="no"/>rum principiorum, &amp; respectu simplicis
+              quiddita<lb ed="#D" n="22" break="no"/>tis nequit esse falsitas. Ratio est. quia haec
+              attin<lb ed="#D" n="23" break="no"/>git intellectus immediate lumine naturali, quod est
+              <lb ed="#D" n="24"/>a Deo. Sicut ergo albedo &amp; nigredo sunt
+              contra<lb ed="#D" n="25" break="no"/>ria, non tamen in quocunque corpore vbi
+              inue<lb ed="#D" n="26" break="no"/>nitur nigredo, oportet vt possit reperiri albedo: sic
+              <lb ed="#D" n="27"/>etiam non oportet reperiri falsitatem, vbicunque
+              <lb ed="#D" n="28"/>inuenitur veritas.
+            </p>
+            <div xml:id="dbzsth-a2ebjm-Dd1e256">
+              <head xml:id="dbzsth-a2ebjm-Hd1e258">Dubium 1</head>
+              <head xml:id="dbzsth-a2ebjm-Hd1e260" type="question-title">An secunda conclusio sit vera</head>
+              <p xml:id="dbzsth-a2ebjm-d1e263">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur tamen breuiter circa secundam
+                <lb ed="#D" n="30"/>conclusionem. Videtur enim falsa. Nam
+                <lb ed="#D" n="31"/>quando in rerum natura contingit monstrum, vt
+                <lb ed="#D" n="32"/>homo biceps, illud non respondet ideae, quae est in
+                <lb ed="#D" n="33"/>mente diuina, ergo aliqua res naturalis potest esse
+                <lb ed="#D" n="34"/>falsa per ordinem ad intellectum diuinum.
+                Ante<lb ed="#D" n="35" break="no"/>cedens probatur. Nam idea hominis, quae est in
+                <lb ed="#D" n="36"/>Deo, est repraesentatiua naturae humanae in
+                homi<lb ed="#D" n="37" break="no"/>nibus habentibus vnum caput, quod expostulat
+                <lb ed="#D" n="38"/>ordo naturalis, ergo monstrum illud non
+                respon<lb ed="#D" n="39" break="no"/>det ideae diuinae. Prima vero consequentia
+                proba<lb ed="#D" n="40" break="no"/>tur ex similitudine artificialium. Nam si aliquod
+                <lb ed="#D" n="41"/>artificiosum deficit a forma artis, quae est in mente
+                <lb ed="#D" n="42"/>artificis dicitur simpliciter falsum, vt docet D. Tho.
+                <lb ed="#D" n="43"/>in prima conclusione.
+              </p>
+              <p xml:id="dbzsth-a2ebjm-d1e299">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur, quod ad hoc, vt in rebus
+                artifi<lb ed="#D" n="45" break="no"/>ciatis artificiatum non sit falsum, duo requiruntur.
+                <lb ed="#D" n="46"/>Primum, quod artificiatum correspondeat ideae
+                ar<lb ed="#D" n="47" break="no"/>tificis. Alterum, quod res artificiosa non acquirat
+                <lb ed="#D" n="48"/>talem formam praeter intentionem agentis &amp;
+                arti<lb ed="#D" n="49" break="no"/>ficis. Nam si artifex pro sua voluntate praetendit
+                <lb ed="#D" n="50"/>depingere monstrum, illud artificiatum non est
+                fal<lb ed="#D" n="51" break="no"/>sum, sed verissimum, &amp; respondens regulis artis.
+                <lb ed="#D" n="52"/>quia ergo monstra quae producuntur in rerum
+                na<lb ed="#D" n="53" break="no"/>tura, quamuis sint praeter intentionem agentis
+                par<lb ed="#D" n="54" break="no"/>ticularis, non tamen praeter intentionem causae
+                <lb ed="#D" n="55"/>primae, ideo in ordine ad diuinum intellectum non
+                <lb ed="#D" n="56"/>sunt falsa.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2ebjm-Dd1e334">
+          <head xml:id="dbzsth-a2ebjm-Hd1e336">Articulus 2</head>
+          <head xml:id="dbzsth-a2ebjm-Hd1e338" type="question-title">Utrum falsitas sit in sensu</head>
+          <p xml:id="dbzsth-a2ebjm-d1e341">
+            <lb ed="#D" n="57"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="58"/>Ftrum falsitas sit in sensu?
+          </p>
+          <div xml:id="dbzsth-a2ebjm-Dd1e348">
+            <head xml:id="dbzsth-a2ebjm-Hd1e350">Summa textus</head>
+            <p xml:id="dbzsth-a2ebjm-d1e352">
+              <lb ed="#D" n="59"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2ebjm-d1e357">
+              <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Veritas &amp; falsitas non sunt in sensu,
+              <lb ed="#D" n="61"/>tanquam in cognoscente veritatem aut falsitatem,
+              <lb ed="#D" n="62"/>est tamen veritas quatenus sensus apprehendit, vel
+              <lb ed="#D" n="63"/>iudicat res secundum quod in se sunt, &amp; falsitas est in sensu,
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="64"/>quia apprehendit, vel iudicat res aliter quam sint.
+            </p>
+            <p xml:id="dbzsth-a2ebjm-d1e374">
+              <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. In sensu non est falsitas circa proprium
+              <lb ed="#D" n="66"/>sensibille, nist per accidens &amp; in paucioribus.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2ebjm-Dd1e385">
+          <head xml:id="dbzsth-a2ebjm-Hd1e387">Articulus 3</head>
+          <head xml:id="dbzsth-a2ebjm-Hd1e389" type="question-title">Utrum falsitas sit in intellectu</head>
+          <p xml:id="dbzsth-a2ebjm-d1e392">
+            <lb ed="#D" n="67"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="68"/>Vtrum falsitas sit in intellectu?
+          </p>
+          <div xml:id="dbzsth-a2ebjm-Dd1e399">
+            <head xml:id="dbzsth-a2ebjm-Hd1e401">Summa textus</head>
+            <p xml:id="dbzsth-a2ebjm-d1e403">
+              <lb ed="#D" n="69"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2ebjm-d1e408">
+              <lb ed="#D" n="70"/>Prima conclusio. Falsitas non est in intellectu quod
+              <lb ed="#D" n="71"/>quid est. Probatur. Quia intellactus non deficit a
+              co<lb ed="#D" n="72" break="no"/>gnitione illius rei, cuius similituqine informatur,
+              er<lb ed="#D" n="73" break="no"/>90 circa quod quid est non decipitur, quia informatur
+              simi<lb ed="#D" n="74" break="no"/>litadine quidditatis.
+            </p>
+            <p xml:id="dbzsth-a2ebjm-d1e421">
+              <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Falsitas estrin intellectu componente
+              <lb ed="#D" n="76"/>&amp; diuidente. Probatur. Quia ibidem est veritas. Vnde
+              <lb ed="#D" n="77"/>sicut in intellectu componente &amp; diuidente est veritas
+              du<lb ed="#D" n="78" break="no"/>pliciter. scilicet formaliter &amp; obiectiue, sic etiam falsitas.
+            </p>
+            <p xml:id="dbzsth-a2ebjm-d1e433">
+              <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Per accidens potest esse falsitas in
+              opera<lb ed="#D" n="80" break="no"/>tione, qua intellectus cognoscit quod quid est, in quantum
+              <lb ed="#D" n="81"/>ibi admiscetur compositio intellectus, vt si v. g.
+              diffinitio<lb ed="#D" n="82" break="no"/>nem vnius tribuat alteri, vel partes diffinitionis coniungat,
+              <lb ed="#D" n="83"/>quae simul sociari non possunt.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2ebjm-Dd1e448">
+            <head xml:id="dbzsth-a2ebjm-Hd1e450">Commentarium</head>
+            <p xml:id="dbzsth-a2ebjm-d1e452">
+              <lb ed="#D" n="84"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2ebjm-d1e457">
+              <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="initial"/> Nota circa hos art. quam dissimili ratione
+              in<lb ed="#D" n="86" break="no"/>ueniatur veritas &amp; falsitas in sensu &amp; in
+              in<lb ed="#D" n="87" break="no"/>tellectu, sicut inuenitur veritas, quia intellectus
+              <lb ed="#D" n="88"/>cognoscit conformitatem sui ad rem, sic etiam
+              in<lb ed="#D" n="89" break="no"/>uenitur in ipso falsitas, quia cognoscit
+              difformita<lb ed="#D" n="90" break="no"/>tem sui ad rem, non quidem per actum reflexum,
+              <lb ed="#D" n="91"/>quo cognoscat se dissimilari rebus, nam sic non
+              fal<lb ed="#D" n="92" break="no"/>leretur: sed per actum directum iudicando rem
+              a<lb ed="#D" n="93" break="no"/>liter quam est. Sensus autem dicitur verus, non
+              <lb ed="#D" n="94"/>quia veritatem cognoscat, sed quia informatur
+              si<lb ed="#D" n="95" break="no"/>militudine sui obiecti.
+            </p>
+            <div xml:id="dbzsth-a2ebjm-Dd1e484">
+              <head xml:id="dbzsth-a2ebjm-Hd1e486">Dubium 1</head>
+              <head xml:id="dbzsth-a2ebjm-Hd1e488" type="question-title">An possit esse falsitas in sensu</head>
+              <p xml:id="dbzsth-a2ebjm-d1e491">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Sed circa hoc oritur dubium. Nam ex hoc
+                se<lb ed="#D" n="97" break="no"/>quitur, quod nec per se, nec per accidens possit esse
+                <lb ed="#D" n="98"/>falsitas in sensu, cuius contrarium docet D. Th. in
+                <lb ed="#D" n="99"/>2. conclu. ar. 2. Probatur sequela. Nam semper
+                <lb ed="#D" n="100"/>sensus recipit speciem &amp; formam rei
+                cognoscen<lb ed="#D" n="101" break="no"/>dae. Ad hoc varie solet responderi, diuersis
+                diuersi<lb ed="#D" n="102" break="no"/>mode explicantibus qualiter sensus fallatur circa
+                <lb ed="#D" n="103"/>proprium sensibile, vt v. g. quando aliquod album
+                <lb ed="#D" n="104"/>inspectum per vitrum rubeum iudicatur rubei
+                co<lb ed="#D" n="105" break="no"/>loris. Dicunt ergo quidam, quod tunc non
+                recipi<lb ed="#D" n="106" break="no"/>tur in sensu species albedinis, sed tantum
+                rubedi<lb ed="#D" n="107" break="no"/>nis, alio quin produceret sensus notitiam albi, &amp; ita
+                <lb ed="#D" n="108"/>saluant, quod sit falsitas in sensu: quoniam species
+                <lb ed="#D" n="109"/>rubei non concordant albo. Alij vero dicunt, quod
+                <lb ed="#D" n="110"/>ex illis duabus speciebus producitur quaedam
+                ter<lb ed="#D" n="111" break="no"/>tia species, per quam cognoscitur res alba tanquam
+                <lb ed="#D" n="112"/>rubea. Sed haec explicatio videtur commenticia.
+                <lb ed="#D" n="113"/>Nam vel illa species est rubei, vel albi, vel alicuius
+                <lb ed="#D" n="114"/>tertij. Si primum, ergo frustra ponitur tertia
+                distin<lb ed="#D" n="115" break="no"/>cta ab specie rubei &amp; albi. Si secundum, quaero a
+                <lb ed="#D" n="116"/>quo producta est? Certe non videtur a quo possit
+                es<lb ed="#D" n="117" break="no"/>se producta, nam rubeum solum potest producere
+                <lb ed="#D" n="118"/>rubei specie &amp; album speciem albi, quia vnumquodque
+                <lb ed="#D" n="119"/>tale operatur, quale ipsum est. Praeterea, quia in
+                ae<lb ed="#D" n="120" break="no"/>groto qui dulce iudicat amarum, non facile
+                expli<lb ed="#D" n="121" break="no"/>catur quomodo producatur illa tertia species.
+              </p>
+              <p xml:id="dbzsth-a2ebjm-d1e551">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Dicendum est ergo altero ex duobus modis.
+                <lb ed="#D" n="123"/>Primus est, qui placet viris doctis, scilicet quod in
+                <lb ed="#D" n="124"/>sensu in illo casu solum est species rubei, &amp; species
+                <lb ed="#D" n="125"/>albi, nam semper obiectum per medium
+                diapha<lb ed="#D" n="126" break="no"/>num transmittit species sui vsque ad potentiam,
+                <pb ed="#D" n="235"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>sed tamen illae duae species in sensu receptae mutuo
+                <lb ed="#D" n="2"/>se impediunt, &amp; sic impeditur vera cognitio
+                sen<lb ed="#D" n="3" break="no"/>sus. Et idem dicunt de specie bilis, quae est in lingua
+                <lb ed="#D" n="4"/>aegroti, &amp; specie quam producit mel in gustu, nam
+                <lb ed="#D" n="5"/>vtraque in sensu recipitur, sed mutuo se
+                impe<lb ed="#D" n="6" break="no"/>diunt, &amp; sic fallitur sensus propter mutuum
+                impe<lb ed="#D" n="7" break="no"/>dimentum specierum, eo quod mouet ad iudicium
+                <lb ed="#D" n="8"/>falsum. Et ita respondetur ad argumentum factum
+                <lb ed="#D" n="9"/>a principio negando sequelam: nam licet in sensu
+                <lb ed="#D" n="10"/>semper propria species obiecti recipiatur, quia
+                ta<lb ed="#D" n="11" break="no"/>men aliquando impeditur, vel propter
+                refractio<lb ed="#D" n="12" break="no"/>nem specierum, vel propter contrarias species
+                <lb ed="#D" n="13"/>in eodem sensu receptas; ideo non semper sensus
+                <lb ed="#D" n="14"/>est verus.
+                <lb ed="#D" n="15"/>Ego vero aliter explico qualiter sensus fallatur in
+                <lb ed="#D" n="16"/>eo casu circa proprium sensibile, non quidem quia
+                il<lb ed="#D" n="17" break="no"/>lae species receptae in sensu mutuo se impediunt nam
+                <lb ed="#D" n="18"/>alias sicut impeditur sensatio albi ab specie rubei, ita
+                <lb ed="#D" n="19"/>e conuerso. Et consequenter rubeum non perciperetur
+                <lb ed="#D" n="20"/>a potentia visiua, cuius contrarium experimur. Et
+                simi<lb ed="#D" n="21" break="no"/>le argumentum fit de aegroto, fentiente
+                amaritudi<lb ed="#D" n="22" break="no"/>nem &amp; non dulcedinem. Fallitur ergo sensus in eo
+                <lb ed="#D" n="23"/>casu, quia non recipit speciem eo modo, quo
+                <lb ed="#D" n="24"/>emittitur ab obiecto, propter indispositionem
+                <lb ed="#D" n="25"/>medij. Nam ex co quod medium afficitur alio
+                co<lb ed="#D" n="26" break="no"/>lore, necessum est quod species transmissae per
+                il<lb ed="#D" n="27" break="no"/>lud medium perueniant ad potentiam
+                praeoccu<lb ed="#D" n="28" break="no"/>patam illo colore medij, &amp; quia intus existens
+                pro<lb ed="#D" n="29" break="no"/>hibet extraneum 3. de anima tex. 4. hinc fit, quod
+                <lb ed="#D" n="30"/>potentia visiua affecta specie coloris rubei non
+                <lb ed="#D" n="31"/>possit alium colorem percipere, nisi rubeum. ouod
+                <lb ed="#D" n="32"/>adhuc clarius apparet in aegroto, cuius lingua bili
+                <lb ed="#D" n="33"/>inficitur, nam bilis intus existens, &amp; non
+                determi<lb ed="#D" n="34" break="no"/>nabilis per species aliorum saporum prohibet sen.
+                <lb ed="#D" n="35"/>sationem aliorum saporum. Vide Caiet. q. 56. ar. 2.
+                <lb ed="#D" n="36"/>&amp; expositores Aristo. 3. de anima vbi supra, &amp;
+                spe<lb ed="#D" n="37" break="no"/>cialiter z de anima tex. 63. vbi ex professo disputari
+                <lb ed="#D" n="38"/>solet, quomodo sensus non fallatur circa proprium
+                <lb ed="#D" n="39"/>sensibile.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a2ebjm-Dd1e655">
+              <head xml:id="dbzsth-a2ebjm-Hd1e657">Dubium 2</head>
+              <head xml:id="dbzsth-a2ebjm-Hd1e659" type="question-title">An in sensu sit iudicium</head>
+              <p xml:id="dbzsth-a2ebjm-d1e662">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="initial"/> Dubium tamen est circa illud, quod dicit D.
+                <lb ed="#D" n="41"/>Th. in ar. 2. conclu. 1. quod scilicet fallitur
+                <lb ed="#D" n="42"/>sensus, ex eo quod interdum iudicat res aliter quam
+                <lb ed="#D" n="43"/>sint. Videtur enim quod in sensu non sit iudicium.
+              </p>
+              <p xml:id="dbzsth-a2ebjm-d1e674">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Primo, nam D. Tho. ita asserit hic ad tertium
+                <lb ed="#D" n="45"/>argumentum. Et praeterea, quia &amp; in quaestione
+                <lb ed="#D" n="46"/>praecedenti, art. 2. &amp; in hoc loco docuit S. Thom.
+                <lb ed="#D" n="47"/>ideo in intellectu componente &amp; diuidente esse
+                <lb ed="#D" n="48"/>veritatem, sicut in cognoscente, quia intellectus est
+                <lb ed="#D" n="49"/>qui iudicat conformitatem sui ad rem, ergo in
+                sen<lb ed="#D" n="50" break="no"/>su non est iudicium.
+              </p>
+              <p xml:id="dbzsth-a2ebjm-d1e693">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondetur primo, quod cum Sancto Thoma.
+                <lb ed="#D" n="52"/>dicit sensum iudicare de suo obiecto, non est
+                intel<lb ed="#D" n="53" break="no"/>ligendum, quod iudicium sit subiectiue in sensu,
+                <lb ed="#D" n="54"/>sed est locutio causalis quia sensus causat in
+                intel<lb ed="#D" n="55" break="no"/>lectu iudicium de suo obiecto, quatenus mens
+                vti<lb ed="#D" n="56" break="no"/>tur apprehensione sensuum ad phantasmata
+                specu<lb ed="#D" n="57" break="no"/>landum.
+              </p>
+              <p xml:id="dbzsth-a2ebjm-d1e713">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Dicitur secundo, quod forte secundum
+                doctri<lb ed="#D" n="59" break="no"/>nam Sanctus Thomas absolute asserendum est, in sensu
+                in<lb ed="#D" n="60" break="no"/>teriori esse iudicium. Nam iuxta mentem ipsius in
+                <lb ed="#D" n="61"/>imaginatiua sunt quaedam propositiones singulares,
+                <lb ed="#D" n="62"/>&amp; prudentiales, ergo similiter in sensu interiori
+                <lb ed="#D" n="63"/>bruti asserendum est proportionale quoddam
+                iudi<lb ed="#D" n="64" break="no"/>cium. Est autem magna differentia inter iudicium
+                <lb ed="#D" n="65"/>nostri intellectus, &amp; illud quod in bruto
+                inueni<lb ed="#D" n="66" break="no"/>tur. Nam noster intellectus accipit modo
+                subie<lb ed="#D" n="67" break="no"/>ctum, deinde praedicatum, &amp; vnum alteri
+                coniun<lb ed="#D" n="68" break="no"/>git: at bruta instinctu quodam naturali producunt
+                <lb ed="#D" n="69"/>sua iudicia similia nostris. Item nos percipimus
+                <lb ed="#D" n="70"/>conformitatem vnius ad alterum, bruta nequaquam.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2ebjm-Dd1e748">
+          <head xml:id="dbzsth-a2ebjm-Hd1e750">Articulus 4</head>
+          <head xml:id="dbzsth-a2ebjm-Hd1e752" type="question-title">Utrum verum et falsum sint contraria</head>
+          <p xml:id="dbzsth-a2ebjm-d1e755">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="71"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="72"/>Ftrum verum, &amp; falsum sint contraria?
+          </p>
+          <div xml:id="dbzsth-a2ebjm-Dd1e764">
+            <head xml:id="dbzsth-a2ebjm-Hd1e766">Summa textus</head>
+            <p xml:id="dbzsth-a2ebjm-d1e768">
+              <lb ed="#D" n="73"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2ebjm-d1e773">
+              <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Probatur. Quia non
+              op<lb ed="#D" n="75" break="no"/>ponuntur contradictorie, vel sicut affirmatio &amp;
+              ne<lb ed="#D" n="76" break="no"/>gatio, nec priuatiue, ergo contrarte. Ytraque pars
+              <lb ed="#D" n="77"/>antecedentis probatur. Quia negatio, nec priuatio ponunt
+              <lb ed="#D" n="78"/>aliquid in subiecto, at vero falsitas aliquid ponit, ex eo quod
+              <lb ed="#D" n="79"/>dicitur aut videtur aliquid esse quod non est, vel non esse quod
+              <lb ed="#D" n="80"/>est, vt docet Aristoteles 4. Metaphy. 1ex. 27.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2ebjm-Dd1e793">
+            <head xml:id="dbzsth-a2ebjm-Hd1e795">Commentarium</head>
+            <p xml:id="dbzsth-a2ebjm-d1e797">
+              <lb ed="#D" n="81"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2ebjm-d1e802">
+              <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="initial"/> Nota in hoc art. quomodo reliquerit. S. Tho.
+              <lb ed="#D" n="83"/>hic tanquam certum, verum &amp; falsum non
+              <lb ed="#D" n="84"/>opponi relatiue. Ex quo infertur, quod nos
+              deter<lb ed="#D" n="85" break="no"/>minauimus supra, esse ad mentem Sancti Thomae
+              scili<lb ed="#D" n="86" break="no"/>cet verum importare aliquid absolutum &amp; non
+              <lb ed="#D" n="87"/>principaliter relationem, vt dixit Caiet. &amp; multo
+              <lb ed="#D" n="88"/>minus relationem rationis, vt Dur. ait.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

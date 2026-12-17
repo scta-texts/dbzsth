@@ -1,0 +1,1793 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 69</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 69</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p04">Douai, 1615, Vol. 4</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="225"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-d1x4ck"><!-- p2p2q69 -->
+        <head xml:id="dbzsth-d1x4ck-Hd1e101">Quaestio 69</head>
+        <head xml:id="dbzsth-d1x4ck-Hd1e103" type="question-title">De rei, seu accusati iniustitia</head>
+        <p xml:id="dbzsth-d1x4ck-d1e106">
+          <lb ed="#D" n="100"/>QUAESTIO LXIX.
+          <lb ed="#D" n="101"/>De rei, seu accusati iniustitia,
+        </p>
+        <p xml:id="dbzsth-d1x4ck-d1e113">
+          <lb ed="#D" n="102"/>Deinde considerandum est de
+          <lb ed="#D" n="103"/>peccatis, quae sunt contra
+          iu<lb ed="#D" n="104" break="no"/>stitiam ex parte rei. Et circa
+          <lb ed="#D" n="105"/>hoc quaeruntur quatuor.
+        </p>
+        <p xml:id="dbzsth-d1x4ck-d1e124">
+          <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="initial"/> De ista materia agitur in iure, in titulo de
+          accu<lb ed="#D" n="107" break="no"/>sationibus. Et in titul. de quaestionibus. Et in
+          <lb ed="#D" n="108"/>titul. de confess. Et Theologi in 4. dist. 1 9.
+          Summi<lb ed="#D" n="109" break="no"/>stae in verbo, Inquisitio. &amp; in verbo, confessio
+          cri<lb ed="#D" n="110" break="no"/>minalis. Soto in relect. citata, membro. 2. quaestio.
+          <lb ed="#D" n="111"/>5. &amp; in lib. 5. de Iustitia. quaest. 6.
+        </p>
+        <div xml:id="dbzsth-d1x4ck-Dd1e142">
+          <head xml:id="dbzsth-d1x4ck-Hd1e144">Articulus 1</head>
+          <head xml:id="dbzsth-d1x4ck-Hd1e146" type="question-title">Utrum absque peccato mortali possit accusatus veritatem negare, per quam condemnaretur</head>
+          <p xml:id="dbzsth-d1x4ck-d1e149">
+            <pb ed="#D" n="226"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="2"/>Verum absque percato mortali possit accusatus veritatem
+            <lb ed="#D" n="3"/>negare, per quam condemnaretur?
+          </p>
+          <div xml:id="dbzsth-d1x4ck-Dd1e162">
+            <head xml:id="dbzsth-d1x4ck-Hd1e164">Summa textus</head>
+            <p xml:id="dbzsth-d1x4ck-d1e166">
+              <lb ed="#D" n="4"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1x4ck-d1e171">
+              <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Quando accusatus interrogatar
+              <lb ed="#D" n="6"/>secundum ordinem iaris, peccat mortaliter si
+              ve<lb ed="#D" n="7" break="no"/>ritatem non fateatur.
+            </p>
+            <p xml:id="dbzsth-d1x4ck-d1e181">
+              Secunda conclusio. Si
+              iu<lb ed="#D" n="8" break="no"/>dex exquirit quod non potest, secundum
+              ordi<lb ed="#D" n="9" break="no"/>nem iuris, accusatus non tenetur respondere. Tertia
+              conclu<lb ed="#D" n="10" break="no"/>so. In tali casu accusatus poterit per appellationem
+              subter<lb ed="#D" n="11" break="no"/>fugere, vel alio modo Veritatem occultare: nunquam
+              ta<lb ed="#D" n="12" break="no"/>men mendacium dicere.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1x4ck-Dd1e196">
+          <head xml:id="dbzsth-d1x4ck-Hd1e198">Articulus 2</head>
+          <head xml:id="dbzsth-d1x4ck-Hd1e200" type="question-title">Utrum accusato liceat calumniose se defendere</head>
+          <p xml:id="dbzsth-d1x4ck-d1e203">
+            <lb ed="#D" n="13"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="14"/>Vtrum accusato liceat calumniose se defendere?
+          </p>
+          <div xml:id="dbzsth-d1x4ck-Dd1e210">
+            <head xml:id="dbzsth-d1x4ck-Hd1e212">Summa textus</head>
+            <p xml:id="dbzsth-d1x4ck-d1e214">
+              <lb ed="#D" n="15"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1x4ck-d1e219">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Etiamsi accusatus interrogetur contra
+              <lb ed="#D" n="17"/>ordinem iuris, non lices ei fraadem, &amp; dolum
+              adhi<lb ed="#D" n="18" break="no"/>bere. Ratio est, quia hoc pertinet ad mendacium.
+            </p>
+            <p xml:id="dbzsth-d1x4ck-d1e229">
+              <lb ed="#D" n="19"/>Secunda conclusio. Tunc iudex procedit secundum
+              <lb ed="#D" n="20"/>ordinem iuris quando praecesserit infamia super crimine,
+              <lb ed="#D" n="21"/>vel aliqua expressa indicia apparuerint: vel praecesserit
+              se<lb ed="#D" n="22" break="no"/>miplena probatio.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1x4ck-Dd1e241">
+            <head xml:id="dbzsth-d1x4ck-Hd1e243">Commentarium</head>
+            <p xml:id="dbzsth-d1x4ck-d1e245">
+              <lb ed="#D" n="23"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d1x4ck-d1e250">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="initial"/> Circa materiam horum articulorum texendus
+              <lb ed="#D" n="25"/>est nobis tractatus de modo procedendi
+              iudi<lb ed="#D" n="26" break="no"/>cum licito vel illicito ad interrogandum reum. Et
+              <lb ed="#D" n="27"/>similiter de modo defensionis ipsius rei. Et
+              diuide<lb ed="#D" n="28" break="no"/>tur iste tractatus in quinque partes. Prima pars erit
+              <lb ed="#D" n="29"/>de his, quae fieri debent, vt iudex procedat
+              secun<lb ed="#D" n="30" break="no"/>dum ordinem iuris. Pro cuius explicatione sit
+              pri<lb ed="#D" n="31" break="no"/>mum fundamentum. Via accusationis vel
+              denun<lb ed="#D" n="32" break="no"/>tiationis tunc iuste procedit iudex, quando
+              praeces<lb ed="#D" n="33" break="no"/>sit semiplena probatio, vel indicia manifesta.
+              Ex<lb ed="#D" n="34" break="no"/>plicatur hoc fundamentum. Dicitur semiplena
+              pro<lb ed="#D" n="35" break="no"/>batio testimonium vnius testis omni exceptione
+              su<lb ed="#D" n="36" break="no"/>perioris.
+            </p>
+            <p xml:id="dbzsth-d1x4ck-d1e282">
+              Item dicimus indicia in numero plurali:
+              <lb ed="#D" n="37"/>quia raro sufficit vnum indicium, nisi sit
+              sufficien<lb ed="#D" n="38" break="no"/>tissimum, &amp; vrgentissimum. Diximus etiam
+              expres<lb ed="#D" n="39" break="no"/>sa, &amp; manifesta: quia debent esse euidentia tam
+              <lb ed="#D" n="40"/>respectu criminis, quam respectu personae.
+            </p>
+            <p xml:id="dbzsth-d1x4ck-d1e293">
+              Item
+              <lb ed="#D" n="41"/>debent esse nota iuridice, hoc est scripta in processu
+              <lb ed="#D" n="42"/>&amp; notificata ipsi reo: ita vt constet illi, quod talia
+              <lb ed="#D" n="43"/>indicia funt sufficienter probata contra ipsum: alias
+              <lb ed="#D" n="44"/>non tenebitur respondere, neque credere iudici
+              di<lb ed="#D" n="45" break="no"/>centi, quod habet contra illum indicia manifesta.
+              <lb ed="#D" n="46"/>Hoc fundamentum sic explicatum est communis
+              <lb ed="#D" n="47"/>sententia Theologorum, &amp; Iurisperitorum in locis
+              <lb ed="#D" n="48"/>citatis. Vide Caietanum hic in artic, 2. Innocen.
+              <lb ed="#D" n="49"/>Quartum, cap. 2. de confessis. Secundum
+              funda<lb ed="#D" n="50" break="no"/>mentum sit quod inquisitio generalis omnino
+              po<lb ed="#D" n="51" break="no"/>test fieri a iudice, nulla praecedente infamia, nulla
+              <lb ed="#D" n="52"/>probatione, nullis indicijs praecedentibus. Pro
+              cu<lb ed="#D" n="53" break="no"/>ius explicatione nota, quod inquisitio quaedam est
+              <lb ed="#D" n="54"/>omnino generalis, quando, scilicet, non quaerit
+              iu<lb ed="#D" n="55" break="no"/>dex de aliquo delicto in particulari, vel de aliqua
+              <lb ed="#D" n="56"/>persona in particulari, sed tantum in communi. An
+              <lb ed="#D" n="57"/>sint delicta in aliqua communitate, vel republica.
+              <lb ed="#D" n="58"/>Alia est particularis inquisitio omnino, seu
+              specia<cb ed="#D" n="b"/><lb ed="#D" n="59" break="no"/>Iis. Quando scilicet quaerit iudex an Petrus sit ad.
+              <lb ed="#D" n="60"/>ulter? An occiderit Paulum? Alia est inquisitio
+              mix<lb ed="#D" n="61" break="no"/>ta. Quando. scilicet iudex quaerit de persona in
+              particu<lb ed="#D" n="62" break="no"/>lari, &amp; de delicto in communi. An Petrus sit
+              crimi<lb ed="#D" n="63" break="no"/>nosus? vel e contra, de delicto in particulari, &amp; de
+              <lb ed="#D" n="64"/>persona in communi. Vt v. g. An istum hominem.
+              <lb ed="#D" n="65"/>quis occiderit, sciatur? Dicimus ergo quod de
+              pri<lb ed="#D" n="66" break="no"/>mi generis inquisitione intelligitur hoc
+              fundamen<lb ed="#D" n="67" break="no"/>tum, &amp; habetur expresse in c. relata. &amp; c. placuit. 1.
+              <lb ed="#D" n="68"/>q. 1. &amp; in c. 1. de officio ordinarij. Et vsus communis
+              <lb ed="#D" n="69"/>iudicum tam ecclesiasticorum, quam secularium
+              <lb ed="#D" n="70"/>confirmat fundamentum positum.
+            </p>
+            <div xml:id="dbzsth-d1x4ck-Dd1e363">
+              <head xml:id="dbzsth-d1x4ck-Hd1e365">Dubium 1</head>
+              <head xml:id="dbzsth-d1x4ck-Hd1e367" type="question-title">An quando iudex procedit per viam inquisitionis sit necessarium ut praecesserit infamia</head>
+              <p xml:id="dbzsth-d1x4ck-d1e370">
+                <lb ed="#D" n="71"/>Dubitatur primo. An quando index procedit pet
+                <lb ed="#D" n="72"/>viam inquisitionis omnino specialis, vel mixte,
+                par<lb ed="#D" n="73" break="no"/>ticularis tamen ex parte personae: sit necessarium, vt
+                <lb ed="#D" n="74"/>praecesserit infamia, vel clamorosa insinuatio
+                con<lb ed="#D" n="75" break="no"/>tra illum reum, qui interrogatur. Pro parte
+                negati<lb ed="#D" n="76" break="no"/>ua arguitur primo. Ex Diuo Grego in libr. 5. epist.
+                <lb ed="#D" n="77"/>Epistola 30. &amp; habetur 5. quaestione I. cap. quidam
+                <lb ed="#D" n="78"/>maligni. Vbi praecepit Grego. sub
+                excommunica<lb ed="#D" n="79" break="no"/>tionis poena, vt qui libellum infamatorium fecerat,
+                <lb ed="#D" n="80"/>se proderet. Cum tamen re vera ille esset occultus.
+                <lb ed="#D" n="81"/>Ergo non requiritur infamia praecedens. Et
+                confir<lb ed="#D" n="82" break="no"/>matur. Nam D. Thom. in articu. 2. inquit, sufficere
+                <lb ed="#D" n="83"/>ad interrogandum, &amp; inquirendum semiplenam
+                <lb ed="#D" n="84"/>probationem, vel indicia, vel infamiam. Ergo non
+                <lb ed="#D" n="85"/>est necessarium, vt praecedat infamia. Et
+                confirma<lb ed="#D" n="86" break="no"/>tur secundo. Nam Bartolus. in l. 2. ff ad legem
+                Iu<lb ed="#D" n="87" break="no"/>liam de adult. &amp; supra extrauagan. ad reprimendum
+                <lb ed="#D" n="88"/>numerat septem casus, in quibus licitum est
+                inqui<lb ed="#D" n="89" break="no"/>rere speciali inquisitione absque infamia, vel
+                cla<lb ed="#D" n="90" break="no"/>morosa insinuatione, vel indicijs, vel probatione.
+                <lb ed="#D" n="91"/>Quos casus refert Soto in relect. de ratione tegendi,
+                <lb ed="#D" n="92"/>membro. 2. quaest. 6. conclu. 3. &amp; Iurisperiti
+                se<lb ed="#D" n="93" break="no"/>quuntur Bartol. in cap. inquisitioni. cap. qualiter
+                <lb ed="#D" n="94"/>&amp; quando. el. 2. de accusationibus. Arguitur
+                se<lb ed="#D" n="95" break="no"/>cundo. Reus conuictus potest interrrogari de
+                so<lb ed="#D" n="96" break="no"/>cijs de quibus nulla est infamia, vt habet vsus
+                om<lb ed="#D" n="97" break="no"/>nium iudicum secularium ergo. Tertio. Reus
+                infa<lb ed="#D" n="98" break="no"/>mis de vno delicto &amp; conuictus, potest
+                interroga<lb ed="#D" n="99" break="no"/>ri de alijs delictis, de quibus non est infamis, ergo.
+                <lb ed="#D" n="100"/>Quarto. Quando delictum est publicum. v. g. si
+                ap<lb ed="#D" n="101" break="no"/>pareat cadauer hominis occisi in foro, tunc iudex
+                <lb ed="#D" n="102"/>licite interrogat quemlibet occurrentem, an sciat
+                <lb ed="#D" n="103"/>quis occiderit illum hominem: &amp; tunc forte
+                occur<lb ed="#D" n="104" break="no"/>rit ipse reus, ergo non requiritur infamia, vt
+                inter<lb ed="#D" n="105" break="no"/>rogetur ipse reus.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e448">
+                Et confirmatur. Nam in
+                visitatio<lb ed="#D" n="106" break="no"/>nibus generalibus iuste proceditur a visitatore ad
+                <lb ed="#D" n="107"/>inquirendum crimina in particulari, alias inutilis
+                <lb ed="#D" n="108"/>esset visitatio, ergo nulla praecedens infamia requi.
+                <lb ed="#D" n="109"/>ritur. Pro decisione sit
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e459">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e466">
+                <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Ad intetrogandum reum de quouis delicto per
+                <lb ed="#D" n="112"/>viam inquisitionis, qui neque est denunciatus, nec
+                <lb ed="#D" n="113"/>accusatus, necessario requiritur infamia, vel
+                clamo<lb ed="#D" n="114" break="no"/>rosa insinuatio. Pro cuius explicatione nota, quod
+                <lb ed="#D" n="115"/>infamia est rumor de crimine contra aliquem,
+                or<lb ed="#D" n="116" break="no"/>tus non a maledicis, &amp; malignis, sed a probis, &amp;
+                ho<lb ed="#D" n="117" break="no"/>nestis viris: qui sparsus est per maiorem partem
+                vni<lb ed="#D" n="118" break="no"/>uersitatis, aut viciniae aut collegij, vbi aliquis
+                com<lb ed="#D" n="119" break="no"/>moratur. Haec diffinitio habetur in capit. citatis de
+                <lb ed="#D" n="120"/>accusationibus.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e491">
+                Caeterum arbitrio prudentis
+                relip<lb ed="#D" n="121" break="no"/>quitur iudicandum, quando rumor ille sit dicendus
+                <lb ed="#D" n="122"/>sparsus. Item etiam clamorosa insinuatio a
+                quibus<lb ed="#D" n="123" break="no"/>dam censetur esse idem cum infamia: vt a Soto vbil
+                <lb ed="#D" n="124"/>super. &amp; ab Innoc. &amp; Panormit. in cap. qualiter. vbi
+                <lb ed="#D" n="125"/>supra. Alij vero dicunt infamiam differre a
+                clamo<lb ed="#D" n="126" break="no"/>rosa insinuatione, quod infamia debeat esse scripta,
+                <pb ed="#D" n="227"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>probata coram indice. Ira dicit Arctius in cap. ius
+                <lb ed="#D" n="2"/>quisitionis. &amp; in cap. qualiter. vbi super. In quibus
+                <lb ed="#D" n="3"/>capitulis Innoc. 3. definit nostram conclusionem,
+                <lb ed="#D" n="4"/>&amp; etiam in c. cum oporteat. ibidem. Et probatur
+                <lb ed="#D" n="5"/>ratione. Iudex non potest procedere contra aliquos
+                <lb ed="#D" n="6"/>sine accusatore vel supplente vicem accusatoris: sed
+                <lb ed="#D" n="7"/>secundum iura sola infamia supplet vicem
+                accusa<lb ed="#D" n="8" break="no"/>toris ad inquirendum, ergo, &amp;c. Maior est
+                demon<lb ed="#D" n="9" break="no"/>strata in quaest. 67.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e530">
+                Item probatur. Magis nocet
+                <lb ed="#D" n="10"/>reipublicae, qui occulta delicta reuelat, quam
+                pro<lb ed="#D" n="11" break="no"/>sit ille, qui punit iam reuelata. Nam qui reuelat,
+                de<lb ed="#D" n="12" break="no"/>struit honorem ciuium, &amp; profert in publicum
+                ma<lb ed="#D" n="13" break="no"/>lum exemplum: per punitionem autem omnia haec
+                <lb ed="#D" n="14"/>incommoda non omnino reparantur, ergo vbi iam
+                <lb ed="#D" n="15"/>infamia non clamat contra aliquem, non est
+                inqui<lb ed="#D" n="16" break="no"/>rendum contra illum: nisi forte iam sit accusatus
+                <lb ed="#D" n="17"/>vel denunciatus coram iudice. Haec conclusio est
+                <lb ed="#D" n="18"/>contra gloss. in cap. 2. de accusatignibus, in 6.
+                De<lb ed="#D" n="19" break="no"/>cretal. &amp; contra Ioan. Andr. in c. olim. de accusat.
+                <lb ed="#D" n="20"/>&amp; contra Alciat. vbi super. qui dicunt contra
+                religio<lb ed="#D" n="21" break="no"/>sos posse procedi a suis praelatis sine infamia.
+                Vide<lb ed="#D" n="22" break="no"/>tur etiam esse contra Soto lib. 5. de iustitia. quaest.
+                <lb ed="#D" n="23"/>6. art. 2. &amp; in relect. citata. q. 6. conclus. 3. vbi
+                <lb ed="#D" n="24"/>videtur asserere sufficere indicia sine infamia ad
+                in<lb ed="#D" n="25" break="no"/>terrogandum ipsum reum. Et Caietanus videtur
+                <lb ed="#D" n="26"/>hic idipsum dicere. Nihilominus nostra conclusio
+                <lb ed="#D" n="27"/>absque aliqua exceptione vera est. Et ostenditur ex
+                <lb ed="#D" n="28"/>diffinitione Innocent. in cap. inquisitionis, iam
+                ci<lb ed="#D" n="29" break="no"/>tato, vbi inquit, quod etiam tres testes iurati &amp;
+                ocu<lb ed="#D" n="30" break="no"/>lati non sufficiunt ad inquirendum contra aliquem:
+                <lb ed="#D" n="31"/>quia non praecesserat infamia, ergo multo minus
+                <lb ed="#D" n="32"/>sufficiet semiplena probatio vel indicia absque
+                infa<lb ed="#D" n="33" break="no"/>mia ad procedendum per viam purae inquisitionis.
+                <lb ed="#D" n="34"/>Fortassis autem praedicti doctores intelligendi sunt
+                <lb ed="#D" n="35"/>quando aliquis inquiritur vt testis. Tunc enim
+                ali<lb ed="#D" n="36" break="no"/>quando tenebitur ipse testis respondere: quando
+                <lb ed="#D" n="37"/>non tenebitur ipse reus: vt dicemus quest. sequenti.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e593">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="39"/>Quando reus iuste interrogatur de aliquo
+                cri<lb ed="#D" n="40" break="no"/>mine, non propterea statim interrogatur de
+                com<lb ed="#D" n="41" break="no"/>plicibus, nisi quando ille alias tenebatur
+                denuncia<lb ed="#D" n="42" break="no"/>re de illis propter bonum reipublicae, vel illi etiam
+                <lb ed="#D" n="43"/>laborant infamia. Ista conclusio definita est in cap.
+                <lb ed="#D" n="44"/>1. de confessis. &amp; cap. veniens. de testib. &amp; 15. q.
+                <lb ed="#D" n="45"/>3. in cap. nemini. &amp; in l. fina. C. de
+                accusationi<lb ed="#D" n="46" break="no"/>bus. &amp; asseritur a Caiet. hic in opusculo. 17.
+                quae<lb ed="#D" n="47" break="no"/>stionum. respons. 5. &amp; a Soto vbi super. Et ratione
+                <lb ed="#D" n="48"/>probatur: Nam inquisitio non potest fieri contra
+                <lb ed="#D" n="49"/>aliquem, nisi qui laborat infamia: sed complices non
+                <lb ed="#D" n="50"/>laborant infamia. ergo non potest fieri inquisitio
+                <lb ed="#D" n="51"/>contra illos.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e627">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e633">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Reus interrogatus de vno crimine, &amp;
+                conui<lb ed="#D" n="54" break="no"/>ctus quantumlibet graui, non potest interrogari de
+                <lb ed="#D" n="55"/>alio de quo non est infamatus. Ista conclusio est D.
+                <lb ed="#D" n="56"/>Tho. quaest. seq. art. 1. &amp; Caiet. &amp; Soto vbi super.
+                <lb ed="#D" n="57"/>&amp; Adria. quodlibus 1r. q. 1. Et probatur ratione
+                <lb ed="#D" n="58"/>sumpta ex capitulis citatis, in quibus exigitur
+                infa<lb ed="#D" n="59" break="no"/>mia ad inquirendum reum in pafticulari de aliquo
+                <lb ed="#D" n="60"/>crimine: sed in casu posito reus non est infamatus
+                <lb ed="#D" n="61"/>de alio crimine, ergo, &amp;c. Confirmatur. Nam alias
+                <lb ed="#D" n="62"/>de quolibet crimine posset interrogari. v. g. latro
+                <lb ed="#D" n="63"/>posset interrogari. An sit haereticus.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e661">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Iudicia occulta non subiacent
+                homi<lb ed="#D" n="65" break="no"/>num iudicio sed Dei, ergo de illis non est aliquis
+                in<lb ed="#D" n="66" break="no"/>quirendus, si non sit infamatus. Ista conclusio
+                ha<cb ed="#D" n="b"/><lb ed="#D" n="67" break="no"/>bet duas exceptiones. Vna est, quando aliud
+                deli<lb ed="#D" n="68" break="no"/>ctum est coniunctum realiter, &amp; manifeste cum
+                il<lb ed="#D" n="69" break="no"/>lo, de quo est conuictus, aut infamatus. v. g.
+                in<lb ed="#D" n="70" break="no"/>uenitur cadauer hominis occisi, &amp; spoliati, poterit
+                <lb ed="#D" n="71"/>tunc reus, qui conuictus est, &amp; infamatus de
+                occi<lb ed="#D" n="72" break="no"/>sione, interrogari etiam, an ipse spoliauerit illum.
+                <lb ed="#D" n="73"/>Haec conclusio sic explicata est contra Paludanum in
+                <lb ed="#D" n="74"/>4. dist. 19, quaest. a. circa finem. &amp; contra Syluest.
+                <lb ed="#D" n="75"/>verbo, inquisitio. 1. quaest. 3. par. 4. &amp; q. 4. par.
+                <lb ed="#D" n="76"/>2. Denique nota, quod ea quae diximus de
+                inquisi<lb ed="#D" n="77" break="no"/>tione omnino speciali, verificantussetiam de
+                inqui<lb ed="#D" n="78" break="no"/>sitione mixta, quando ex parte personae est
+                parti<lb ed="#D" n="79" break="no"/>cularis. Nam tunc cadem est ratio atque de
+                inqui<lb ed="#D" n="80" break="no"/>sitione omnino particulari. Caeterum quando
+                in<lb ed="#D" n="81" break="no"/>quisitio fuerit mixta, ita vtex parte personae fuerit
+                <lb ed="#D" n="82"/>generalis, tunc quia non interrogatur reus, vt reus
+                <lb ed="#D" n="83"/>est, sed vt testis: pertinet ista disputatio ad quaest.
+                <lb ed="#D" n="84"/>sequentem septuagesimam.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e711">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta respondetur. Ad primum
+                responde<lb ed="#D" n="86" break="no"/>tur quantum attinet ad testimonium D. Greg. dicemus
+                <lb ed="#D" n="87"/>quaest. sequenti, quia pertinet ad inquisitsonem
+                gene<lb ed="#D" n="88" break="no"/>ralem ex parte personae. Ad D. Tho. respondetur,
+                <lb ed="#D" n="89"/>quod numerauit disiunctiue omnia quae sufficere
+                <lb ed="#D" n="90"/>possunt ad interrogandum reum: non tamen voluit
+                <lb ed="#D" n="91"/>quod ad quamlibet viam procedendi, quodlibet
+                il<lb ed="#D" n="92" break="no"/>lorum sufficeret, sed aliter, &amp; aliter secundum
+                va<lb ed="#D" n="93" break="no"/>rium modum procedendi, vt distinximus in ipsis
+                <lb ed="#D" n="94"/>conclusionibus. Ad Bartolum vero &amp; sequaces
+                di<lb ed="#D" n="95" break="no"/>cemus q. 70. Nam casus illi quos excipiunt potius
+                <lb ed="#D" n="96"/>pertinent ad interrogandum testem, quam reum:
+                <lb ed="#D" n="97"/>vel etiam quando est euidentia patrati sceleris. Tunc
+                <lb ed="#D" n="98"/>enim etiam nos fatemur, quod reus potest puniri
+                <lb ed="#D" n="99"/>absque interrogatione. Nam illa euidentia supplet
+                <lb ed="#D" n="100"/>vices non solum accusatoris, sed etiam totius
+                pro<lb ed="#D" n="101" break="no"/>cessus. Nos autem modo disputamus quando
+                ne<lb ed="#D" n="102" break="no"/>cesse est interrogare ipsum reum, vt post
+                confessio<lb ed="#D" n="103" break="no"/>nem suam puniatur.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e756">
+                Ad secundum argumentum
+                <lb ed="#D" n="104"/>patet ex secunda conclusione. Sed quia interdum reus
+                <lb ed="#D" n="105"/>interrogatur de complicibus vt testis: dicemus latius
+                <lb ed="#D" n="106"/>quaest. sequenti.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e765">
+                Ad tertium patet ex tertia
+                conclu<lb ed="#D" n="107" break="no"/>sione. Ad quartum vero &amp; confirmationem dicemus
+                <lb ed="#D" n="108"/>q sequenti, quia illae interrogationes fiunt testibus.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d1x4ck-Dd1e773">
+              <head xml:id="dbzsth-d1x4ck-Hd1e775">Dubium 2</head>
+              <head xml:id="dbzsth-d1x4ck-Hd1e777" type="question-title">An cum iudex dubitat procedatne iuste vel iniuste ad inquirendum possit interrogare reum</head>
+              <p xml:id="dbzsth-d1x4ck-d1e780">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Dubium secundum huic annezum est, an cum
+                <lb ed="#D" n="110"/>iudex dubitat procedat ne iuste vel iniuste ad
+                in<lb ed="#D" n="111" break="no"/>quirendum, possit interrogare reum, &amp; an ipse reus
+                <lb ed="#D" n="112"/>in eodem dubio teneatur respondere? Probatur pars
+                <lb ed="#D" n="113"/>affirmatiua. Princeps iuste praecipit seruare suas
+                le<lb ed="#D" n="114" break="no"/>ges, etiam si sit dubium, An sint iustae, ergo &amp; iudex
+                <lb ed="#D" n="115"/>iuste praecipit, vt sibi obediatur interroganti, etiam
+                <lb ed="#D" n="116"/>si sit dubium, An iuste interroget vel non?
+                Secun<lb ed="#D" n="117" break="no"/>do. Testis in tali casu aliquando tenetur
+                responde<lb ed="#D" n="118" break="no"/>re, vt ostendetur quaest. sequen. ergo, &amp;c. Tertio
+                <lb ed="#D" n="119"/>Miles tenetur quando dubium est, an bellum sit
+                iu<lb ed="#D" n="120" break="no"/>stum, vel iniustum, obedire Principi, &amp; bellare,
+                er<lb ed="#D" n="121" break="no"/>go ctiam quilibet homo reipublicae, siue testis sit
+                <lb ed="#D" n="122"/>seu reus tenebitur in dubio respondere iudici
+                inter<lb ed="#D" n="123" break="no"/>roganti. Ad hoc dubium respondetur &amp; sit
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e816">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="125"/>In casu posito non licet iudici interrogare:
+                ne<lb ed="#D" n="126" break="no"/>que reus tenetur respondere. Probatur ista secunda
+                <lb ed="#D" n="127"/>pars. In dubijs melior est conditio possidentis, sed
+                <lb ed="#D" n="128"/>reus possidet honorem, vitam, &amp;c. ergo in dubio
+                <lb ed="#D" n="129"/>non tenetur cedere iuri suo. Probatur vero prima
+                <lb ed="#D" n="130"/>pars. Omnis homo praesumitur bonus antequam
+                <lb ed="#D" n="131"/>probetur malus: sed antequam iudex ostendat reo
+                <lb ed="#D" n="132"/>se iuridice interrogare, adhuc praesumitur reus
+                bo<lb ed="#D" n="133" break="no"/>nus omnino, ergo iudex non potest illum
+                ipterro<lb ed="#D" n="134" break="no"/>gare tanquam suspectum de crimine. Item probatur.
+                <pb ed="#D" n="228"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Nam si reus, vt diximus non tenetur respondere,
+                <lb ed="#D" n="2"/>ergo neque iudex potest illum interrogare
+                cogen<lb ed="#D" n="3" break="no"/>do eum. Probatur consequentia. Nam alias daretur
+                <lb ed="#D" n="4"/>bellum iustum ex vtraque parte: Ista ratio non
+                om<lb ed="#D" n="5" break="no"/>nino conuincit, quia supposita ignorantia aliqua,
+                <lb ed="#D" n="6"/>bene potest esse bellum iustum ex vtraque parte.
+                <lb ed="#D" n="7"/>Vnde sit
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e863">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="9"/>Quando iudex dubitat, An possit interrogare
+                <lb ed="#D" n="10"/>vel non, &amp;, an teneatur interrogare vel non, tunc si
+                <lb ed="#D" n="11"/>ex altera parte imminet periculum iniustitiae
+                con<lb ed="#D" n="12" break="no"/>tra reum, &amp; ex altera periculum contra
+                rempubli<lb ed="#D" n="13" break="no"/>cam: debet deponere dubium, &amp; inclinare in
+                fauo<lb ed="#D" n="14" break="no"/>rem reipublicae. Probatur, quia iudex est custos
+                bo<lb ed="#D" n="15" break="no"/>ni publici ex officio, ergo in dubio debet potius
+                fa<lb ed="#D" n="16" break="no"/>uere reipublicae, quam reo. Et confirmatur. Quia
+                <lb ed="#D" n="17"/>in dubijs tutior pars est eligenda, sed in illo casu
+                tu<lb ed="#D" n="18" break="no"/>tior pars est cauere periculum reipublicae, ergo
+                po<lb ed="#D" n="19" break="no"/>terit reum interrogare.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e894">
+                <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e900">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> In eodem casu reus non tenebitur respondere.
+                <lb ed="#D" n="22"/>Ratio est, quia in dubijs melior est conditio
+                possi<lb ed="#D" n="23" break="no"/>dentis. Item si qua ratione teneretur reus
+                respon<lb ed="#D" n="24" break="no"/>dere, esset propter periculum quod instat
+                reipubli<lb ed="#D" n="25" break="no"/>cae, sed huic periculo ipse reus aliter potest
+                proui<lb ed="#D" n="26" break="no"/>dere, scilicet, cessando a malo quod est in eius
+                vo<lb ed="#D" n="27" break="no"/>luntate positum, ergo non tenebitur respondere.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e919">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in contrarium respondetur. Ad
+                <lb ed="#D" n="29"/>primum respondetur nego consequentiam. Et
+                ra<lb ed="#D" n="30" break="no"/>tio discriminis est: quia dum reus interrogatur a
+                <lb ed="#D" n="31"/>iudice, agitur de ipsius delicto, &amp; consequenter de
+                <lb ed="#D" n="32"/>capite, de honore, vel de re familiari, quae bona ille
+                <lb ed="#D" n="33"/>iuste possidet, donec iuridice spolietur. Et ideo
+                lici<lb ed="#D" n="34" break="no"/>tum est illi tacere, &amp; defendere suam possessionem
+                <lb ed="#D" n="35"/>in dubio. Item est alia ratio. Quia pertinet ad
+                bo<lb ed="#D" n="36" break="no"/>num reipublicae vt leges principum seruentur, etiam
+                <lb ed="#D" n="37"/>si dubium sit de illarum iustitia. Caeterum non
+                per<lb ed="#D" n="38" break="no"/>tinet ad bonum reipublicae, quod praecepto
+                parti<lb ed="#D" n="39" break="no"/>culari iudicis obediatur a reo, quando dubium est,
+                <lb ed="#D" n="40"/>an interroget iuridice.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e951">
+                Ad secundum nego
+                conse<lb ed="#D" n="41" break="no"/>quentiam. Nam testis in aliquo casu non potest
+                a<lb ed="#D" n="42" break="no"/>liter prouidere bono reipublicae, nisi respondendo.
+                <lb ed="#D" n="43"/>Reus autem poterit prouidere aliter, scilicet,
+                cessan<lb ed="#D" n="44" break="no"/>do a malo. Caeterum si bonum commune non
+                peri<lb ed="#D" n="45" break="no"/>clitatur, vel testis potest aliter prouidere, scilicet,
+                <lb ed="#D" n="46"/>per correctionem fraternam: tunc in casu dubij non
+                <lb ed="#D" n="47"/>tenebitur respondere.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e969">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium negatur consequentia. Et ratio
+                dis<lb ed="#D" n="49" break="no"/>criminis est, quia miles est tantum instrumentalis
+                <lb ed="#D" n="50"/>causa, sicut minister executiuus iustitiae, qui
+                dici<lb ed="#D" n="51" break="no"/>tur, el verdugo. At yero testis, &amp; reus non est causa
+                <lb ed="#D" n="52"/>instrumentalis: sed principalis in genere moris ad
+                <lb ed="#D" n="53"/>faciendum processum. Vnde ad illos pertinet
+                ope<lb ed="#D" n="54" break="no"/>rari secundum propriam formam moralem scilicet per
+                <lb ed="#D" n="55"/>iudicium de ipsa causa, An sit licita vel illicita. Haec
+                <lb ed="#D" n="56"/>sententia est contra Palud. vbi supra.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d1x4ck-Dd1e993">
+              <head xml:id="dbzsth-d1x4ck-Hd1e995">Dubium 1</head>
+              <head xml:id="dbzsth-d1x4ck-Hd1e997" type="question-title">An teneatur respondere quando ex ipsius confessione est occidendus</head>
+              <p xml:id="dbzsth-d1x4ck-d1e1000">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> In secunda parte tractatus agemus de reo dum
+                <lb ed="#D" n="58"/>legitime interrogatur. Dubium primum est, An
+                te<lb ed="#D" n="59" break="no"/>neatur respondere quando ex ipsius confessione est
+                <lb ed="#D" n="60"/>occidendus. Pro parte negatiua arguitur primo.
+                <lb ed="#D" n="61"/>Omnia peccata, quae sunt contra iustitiam, possunt
+                <lb ed="#D" n="62"/>fieri venialia ex paruitate materiae: sed reus non
+                re<lb ed="#D" n="63" break="no"/>spondendo, parum nocet reipublicae, aut iudici,
+                er<lb ed="#D" n="64" break="no"/>go non tenetur respondere, saltem sub peccato
+                <lb ed="#D" n="65"/>mortali. Secundo. Fateri veritatem cum periculo
+                <lb ed="#D" n="66"/>vitae est actus heroicus, ergo non quilibet debet ad
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="67"/>hoc obligari, ergo leges humanae non debent
+                ne<lb ed="#D" n="68" break="no"/>que possunt obligare ad dicendum veritatem cum
+                <lb ed="#D" n="69"/>periculo vitae. Tertio sequeretur ex opposita
+                sen<lb ed="#D" n="70" break="no"/>tentia, quod reus, qui negauit veritatem
+                coramiu<lb ed="#D" n="71" break="no"/>dice interrogante iuridice, non esset absoluendus
+                <lb ed="#D" n="72"/>in foro conscientiae, nisi iterum compareret coram
+                <lb ed="#D" n="73"/>iudice &amp; diceret veritatem. Probatur sequela. Quia
+                <lb ed="#D" n="74"/>ille permanet in peccato mortali quamdiu non
+                re<lb ed="#D" n="75" break="no"/>spondet, cum sit tempus respondendi. Pro
+                decisio<lb ed="#D" n="76" break="no"/>ne quaestionis sit
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1049">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1055">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> In casu posito tenetur reus respondere
+                verita<lb ed="#D" n="79" break="no"/>tem. Hac est communis sententia. Et ratio est
+                <lb ed="#D" n="80"/>Quia respublica habet potestatem ad punienda
+                cri<lb ed="#D" n="81" break="no"/>mina secundum leges: sed est necessarium ad talem
+                <lb ed="#D" n="82"/>punitionem, vt possit obligare reum iuridice
+                interro<lb ed="#D" n="83" break="no"/>gatum ad respondendum veritatem, ergo, &amp;c. alias
+                <lb ed="#D" n="84"/>potestas illa vana esset &amp; inefficax.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1075">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="86"/>Non respondere iudici, vel falsum dicere etiam
+                <lb ed="#D" n="87"/>iuridice interroganti potest esse peccatum veniale,
+                <lb ed="#D" n="88"/>ex leuitate materiae: dummodo non interueniat
+                iu<lb ed="#D" n="89" break="no"/>ramentum. Haec conclusio est contra Caiet. hic, &amp;
+                <lb ed="#D" n="90"/>in verbo, confessio, conditione 4. qui tenet
+                vhiuer<lb ed="#D" n="91" break="no"/>saliter, quod omne mendacium in iudicio tam
+                ex<lb ed="#D" n="92" break="no"/>teriori quam in foro conscientiae est peccatum
+                mor<lb ed="#D" n="93" break="no"/>tale, etiam circa illa ad quae reus non tenetur
+                res<lb ed="#D" n="94" break="no"/>pondere: sed si respondet debet dicere veritatem sub
+                <lb ed="#D" n="95"/>poena peccati mortalis. Ratio Caieta. est, quia sicut
+                <lb ed="#D" n="96"/>mendacium sub iuramento semper est peccatum
+                <lb ed="#D" n="97"/>mortale propter honorem diuini nominis, sicque
+                <lb ed="#D" n="98"/>materia grauis est: ita mendacium si consideretur vt
+                <lb ed="#D" n="99"/>est in iudicio, grauis materia est, semperque iudex
+                <lb ed="#D" n="100"/>tenet locum Dei: maxime in sacramento
+                confessio<lb ed="#D" n="101" break="no"/>pis. Syluest. etiam in verbo, mendacium. S. 3. tenet
+                <lb ed="#D" n="102"/>fere eandem sententiam. Sed limitat illam de
+                men<lb ed="#D" n="103" break="no"/>dacio circa ea, ad quae quis tenetur respondere. Et
+                <lb ed="#D" n="104"/>citat Durandum in hanc sententiam. Sed certe Durand.
+                <lb ed="#D" n="105"/>in 4. dist. 38. quaest. 2. nihil amplius dicit quod hic
+                <lb ed="#D" n="106"/>D. Tho. art. I. ad 3. scilicet, mendacium in iudicio,
+                <lb ed="#D" n="107"/>quantum est ex parte obiecti est peccatum mortale.
+                <lb ed="#D" n="108"/>Sic enim est intelligendus D. Thom. Sed nostra
+                <lb ed="#D" n="109"/>conclusio est communis aliorum sententia. De
+                qua<lb ed="#D" n="110" break="no"/>re vide Soto relect. de ratione regendi, quaest. 7. Et
+                <lb ed="#D" n="111"/>probatur conclusio. Mendacium in iudicio
+                imme<lb ed="#D" n="112" break="no"/>diate est contra iustitiam, vel contra religionem:
+                <lb ed="#D" n="113"/>sed in vitijs contra iustitiam aut religionem potest,
+                <lb ed="#D" n="114"/>inueniri leuis materia, vt patet si aliquis furatur
+                <lb ed="#D" n="115"/>etiam a loco sacro rem parui momenti, aut si quis
+                <lb ed="#D" n="116"/>consecrando praetermittat particulam, enim, ergo
+                <lb ed="#D" n="117"/>non co ipso quod est mendacium in iudicio, erit
+                <lb ed="#D" n="118"/>peccatum mortale. Neque est eadem ratio de
+                men<lb ed="#D" n="119" break="no"/>dacio sub iuramento: quia iuramentum habet
+                specia<lb ed="#D" n="120" break="no"/>lem rationem, scilicet, quod affertur Deus ipse, vt
+                <lb ed="#D" n="121"/>testis, &amp; autor mendacij, quod est graussimum
+                deli<lb ed="#D" n="122" break="no"/>ctum contra honorem diuinum.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1161">
+                Haec autem ratio
+                <lb ed="#D" n="123"/>non inuenitur vniuersaliter in alijs peccatis contra
+                <lb ed="#D" n="124"/>religionem: sed tota deformitas alicuius mendacij
+                <lb ed="#D" n="125"/>etiam in confessione refunditur imipsum
+                confiten<lb ed="#D" n="126" break="no"/>tem, neque ipsum sacramentem grauiter violatur.
+                <lb ed="#D" n="127"/>Quia ille, qui in re leui mentitur, ministrat alias
+                <lb ed="#D" n="128"/>sufficientem materiam sacramento, dicendo alia
+                <lb ed="#D" n="129"/>peccata. Notandum est tamen, quod grauitas, aut
+                <lb ed="#D" n="130"/>leuitas materiae in iudicijs ex duplici capite potest
+                <lb ed="#D" n="131"/>pensari. Primo quidem &amp; per se ex parte iuris quod
+                <lb ed="#D" n="132"/>habet iudex ad interrogandu. St enim iudex tenetur
+                <pb ed="#D" n="229"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Illo iure sub poena peccati mortalis ab
+                interrogan<lb ed="#D" n="2" break="no"/>dam aliquid, quicquid illud sit, tenebitur etiam
+                <lb ed="#D" n="3"/>reus sub poena peccati mortalis respondere
+                verita<lb ed="#D" n="4" break="no"/>tem.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1198">
+                Si autem iudex licite quidem interrogat, sed
+                <lb ed="#D" n="5"/>non tenebatur interrogare: quia non multum
+                per<lb ed="#D" n="6" break="no"/>tinebat ad causam talis interrogatio: tunc reus non
+                <lb ed="#D" n="7"/>tenebitur respondere veritatem sub poena peccati
+                <lb ed="#D" n="8"/>mortalis. Hinc sequitur vnum corollarium, quod
+                re<lb ed="#D" n="9" break="no"/>ligiosus tenetur respondere visitatori sub poena
+                pec<lb ed="#D" n="10" break="no"/>cati mortalis interroganti de obseruantia
+                caeremo<lb ed="#D" n="11" break="no"/>niarum: quia ipse visitator tenetur sub poena peccati
+                <lb ed="#D" n="12"/>mortalis inquirere de huiusmodi caeremonijs,
+                et<lb ed="#D" n="13" break="no"/>iamsi quilibet religiosus, in particulari non
+                pec<lb ed="#D" n="14" break="no"/>cet venialiter frangendo silentium. Ex alia
+                par<lb ed="#D" n="15" break="no"/>te potest considerari grauitas aut leuitas materiae
+                <lb ed="#D" n="16"/>mendacij in iudicio, tanquam ex circunstantia,
+                <lb ed="#D" n="17"/>scilicet, ex iniuria quam patitur ipse
+                accusa<lb ed="#D" n="18" break="no"/>tor, aut testis, qui iuridice, vel accusabat, vel
+                <lb ed="#D" n="19"/>testificabatur.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1233">
+                <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1239">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Qui iuridice interrogatus non respondet
+                veri<lb ed="#D" n="22" break="no"/>tatem', non est absoluendus sacramentaliter
+                quam<lb ed="#D" n="23" break="no"/>diu manet in iudicio: nisi prius confiteatur
+                verita<lb ed="#D" n="24" break="no"/>tem iudici. Ratio est, quia ille permanet in peccato
+                <lb ed="#D" n="25"/>quamdiu interrogatur, &amp; non respondet, sed
+                quam<lb ed="#D" n="26" break="no"/>diu non fertur sententia absolutionis interrogatur
+                <lb ed="#D" n="27"/>virtualiter, &amp; est tempus respondendi, ergo est in
+                <lb ed="#D" n="28"/>peccato mortali quamdiu non respondet.
+                Notan<lb ed="#D" n="29" break="no"/>dum est tamen, quod si postquam reus negauit
+                ve<lb ed="#D" n="30" break="no"/>ritatem coram iudice, postea tamen si ex eo quod
+                <lb ed="#D" n="31"/>confiteatur illam, incurrat in nouam poenam
+                con<lb ed="#D" n="32" break="no"/>uictus de noua culpa periurij, non tenebitur iterum
+                <lb ed="#D" n="33"/>confiteri veritatem. Ratio est, quia in illo casu, ille
+                <lb ed="#D" n="34"/>se prodit tanquam reum de noua culpa, quod
+                ne<lb ed="#D" n="35" break="no"/>mo tenetur facere. Si autem non incurrit nouam
+                <lb ed="#D" n="36"/>poenam, quam antea incurreret, tenebitur
+                confi<lb ed="#D" n="37" break="no"/>teri veritatem quam negauit. Et hoc ipsum
+                dice<lb ed="#D" n="38" break="no"/>mus de teste, qui noluit testificari veritatem, cum
+                <lb ed="#D" n="39"/>teneretur, scilicet, quod tenetur illam testificari,
+                <lb ed="#D" n="40"/>quamdiu pendet sententia, nisi ex eo sequatur illi
+                <lb ed="#D" n="41"/>noua poena. Item est notandum, quod id, quod
+                di<lb ed="#D" n="42" break="no"/>cimus in tertia conclusione, multo magis
+                verifican<lb ed="#D" n="43" break="no"/>dum est, quando iam reus est condemnatus alias
+                <lb ed="#D" n="44"/>conuictus per testes: tunc enim nisi confiteatur
+                ve<lb ed="#D" n="45" break="no"/>ritatem, condemnat ipse suo silentio iudicem, vel
+                <lb ed="#D" n="46"/>testes tanquam iniquos.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1299">
+                <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="centred"/> QVARTA CONCLVSIO
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1306">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Postquam semel reus per sententiam est
+                abso<lb ed="#D" n="49" break="no"/>lutus, ex eo quod ipse negauit veritatem, quam
+                te<lb ed="#D" n="50" break="no"/>nebatur confiteri: non tenetur vltra comparere
+                co<lb ed="#D" n="51" break="no"/>ram iudice, &amp; dicere veritatem. Ratio est, quia ille
+                <lb ed="#D" n="52"/>tantum violauit iustitiam legalem, ergo non tenetur
+                <lb ed="#D" n="53"/>ad restitutionem prodendo seipsum. Notandum est
+                <lb ed="#D" n="54"/>tamen circa istam conclusionem, quod si pars
+                con<lb ed="#D" n="55" break="no"/>traria laesa est ex delicto de quo accusabatur reus: &amp;
+                <lb ed="#D" n="56"/>ex eius negatione maius incommodum incurrit: tunc
+                <lb ed="#D" n="57"/>tenebitur reus ad restitutionem totius damni
+                re<lb ed="#D" n="58" break="no"/>spectu partis contrarie, scilicet, ad restitutionem
+                ex<lb ed="#D" n="59" break="no"/>pensarum, quas fecit in prosecutione litis. Ratio est,
+                <lb ed="#D" n="60"/>quia respectu partis contrariae peccat reus contra
+                <lb ed="#D" n="61"/>iustitiam commutatiuam.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1340">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum in contrarium respondetur, nego
+                <lb ed="#D" n="63"/>minorem. Nam est grauis materia, quando iudex
+                te<lb ed="#D" n="64" break="no"/>netur interrogare reum, &amp; ita peccat mortaliter reus
+                <lb ed="#D" n="65"/>negando veritatem.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1352">
+                Ad secundum respondetur, quod
+                <lb ed="#D" n="66"/>quando actus heroicus cadit sub concilio non
+                qui<cb ed="#D" n="b"/><lb ed="#D" n="67" break="no"/>libet tenetur ad illum exercendum: at quando opus
+                <lb ed="#D" n="68"/>heroicum cadit sub praecepto, vt verbi gratia,
+                mar<lb ed="#D" n="69" break="no"/>yrium tempore necessitatis, quilibet tenetur illud
+                <lb ed="#D" n="70"/>pati. Caeterum illa obligatio dicendi veritatem in
+                il<lb ed="#D" n="71" break="no"/>lo casu, non oritur ex lege humana, sed ex lege
+                natu<lb ed="#D" n="72" break="no"/>rali, &amp; diuina: quia talis confessio necessaria est ad
+                <lb ed="#D" n="73"/>bonum commune. Ad tertium patet ex tertia &amp;
+                <lb ed="#D" n="74"/>quarta conclusione.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d1x4ck-Dd1e1376">
+              <head xml:id="dbzsth-d1x4ck-Hd1e1378">Dubium 2</head>
+              <head xml:id="dbzsth-d1x4ck-Hd1e1380" type="question-title">An reus qui iuridice interrogatus negavit veritatem teneatur ad restitutionem poenae pecuniariae</head>
+              <p xml:id="dbzsth-d1x4ck-d1e1383">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="initial"/> Dubium secundum est, An reus qui iuridice
+                in<lb ed="#D" n="76" break="no"/>terrogatus negauit veritate, vnde factum est,
+                <lb ed="#D" n="77"/>quod iudez eum absoluereti: teneatur ad
+                restitutio<lb ed="#D" n="78" break="no"/>nem illius poenae pecuniariae, quae reddenda erat
+                fis<lb ed="#D" n="79" break="no"/>co. Vt verbi gratia, an haereticus in illo casu
+                tenea<lb ed="#D" n="80" break="no"/>tur bona sua tradere fisco? Pro parte affirmatiua
+                ar<lb ed="#D" n="81" break="no"/>guitur primo ex cap. fin. de iniurijs, &amp; damno dato.
+                <lb ed="#D" n="82"/>vbi dicitur, si tua culpa damnum datum est aut
+                in<lb ed="#D" n="83" break="no"/>iuria irrogata, iure te super his satisfacere oportet.
+                <lb ed="#D" n="84"/>Sed in casu dicto ex culpa rei datum est damnum ipsi
+                <lb ed="#D" n="85"/>fisco, ergo tenetur ad satisfactionem. Secundo. Si
+                <lb ed="#D" n="86"/>quis per mendacium aut fraudem impediat, ne
+                ali<lb ed="#D" n="87" break="no"/>quis faciat eleemosynam pauperi tenetur ad
+                resti<lb ed="#D" n="88" break="no"/>tutionem faciendam pauperi, ergo etiam in casu
+                <lb ed="#D" n="89"/>posito, reus per mendacium impediuit lucrum, quod
+                <lb ed="#D" n="90"/>obueniret fisco: tenebitur ad restitutionem
+                facien<lb ed="#D" n="91" break="no"/>dam fisco. Tertio. Si ex negatione iniqua rei
+                sequi<lb ed="#D" n="92" break="no"/>tur aliquod nocumentum iudici, vel accusatoti, vel
+                <lb ed="#D" n="93"/>testi in bonis, quae antea habebat, vt v. g. si incurrunt
+                <lb ed="#D" n="94"/>infamiam, vel amittunt bona temporalia, quae
+                habe<lb ed="#D" n="95" break="no"/>bant, tenetur reus ad restitutionem illius
+                nocumen<lb ed="#D" n="96" break="no"/>ti, ergo eadem ratio est quando amittunt lucrum,
+                <lb ed="#D" n="97"/>quod erant acquisituri, si reus diceret veritatem.
+                <lb ed="#D" n="98"/>Quarto. Haeres institutus per testamentum minus
+                <lb ed="#D" n="99"/>solenne, si requiratur in iudicio iuridice vt dicat
+                ve<lb ed="#D" n="100" break="no"/>ritatem, &amp; neget illam, tenebitur ad restituenda
+                bo<lb ed="#D" n="101" break="no"/>na testatoris haeredi succedenti ab intestato, ergo
+                <lb ed="#D" n="102"/>etiam reus, qui negat veritatem in casu posito,
+                tene<lb ed="#D" n="103" break="no"/>bitur restituere fisco. Patet consequentia. Quia
+                vter<lb ed="#D" n="104" break="no"/>que videtur peccare immediate contra iustitiam
+                le<lb ed="#D" n="105" break="no"/>galem: eo quod non dicit veritatem in iudicio, &amp; ex
+                <lb ed="#D" n="106"/>consequenti contra iustitiam commutatiuam: quia
+                <lb ed="#D" n="107"/>ex eius negatione sequitur alteri damnum. Quinto.
+                <lb ed="#D" n="108"/>Testis qui in casu posito iuuaret reum, teneretur ad
+                <lb ed="#D" n="109"/>restitutionem faciendam fisco: ergo multo magis
+                ip<lb ed="#D" n="110" break="no"/>se reus, qui est causa principalis. Vltimo. Leges
+                poe<lb ed="#D" n="111" break="no"/>nales obligant in conscientia ad soluendam poenam
+                <lb ed="#D" n="112"/>pecuniariam post condennationem, ergo qui per
+                ini<lb ed="#D" n="113" break="no"/>quitatem impedit condemnationem, tenebitur ad
+                <lb ed="#D" n="114"/>restitutionem illius poenae, ipsi fisco faciendam. De
+                <lb ed="#D" n="115"/>hoc dubio extat sententia Mag Soto lib. 1. de iustit.
+                <lb ed="#D" n="116"/>&amp; iure, quest. 6. art. 6. ante quintam conclusionem,
+                <lb ed="#D" n="117"/>vbi expresse tenet partem affirmatiuam Pro
+                deci<lb ed="#D" n="118" break="no"/>sione quaestionis est
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1482">
+                <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1488">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Pars negatiua est multo probabilior. Probatur.
+                <lb ed="#D" n="121"/>primo. Lex poenalis respicit per se primo, &amp;
+                imme<lb ed="#D" n="122" break="no"/>diate punitionem criminis, consequenter vero, &amp;
+                <lb ed="#D" n="123"/>per accidens commodum accusatoris &amp; fisci, quod
+                <lb ed="#D" n="124"/>sequitur ex condemnatione criminis, ergo vbi
+                cri<lb ed="#D" n="125" break="no"/>men non condemnatur, non tenebitur reus ad
+                re<lb ed="#D" n="126" break="no"/>stitutionem illius poenae. Confirmatur. Reus, qui per
+                <lb ed="#D" n="127"/>legem poenalem solum obligatur ad sustinendam
+                poe<lb ed="#D" n="128" break="no"/>nam, quae infligitur in vltionem criminis de quo
+                <lb ed="#D" n="129"/>conuincitur, &amp; condemnatur, nulla ratione tenetur
+                <lb ed="#D" n="130"/>ante condemnationem soluere poenam illam
+                pecu<lb ed="#D" n="131" break="no"/>niariam antequam condemnetur, ergo non tenetur.
+                <lb ed="#D" n="132"/>Secundo. Reus negando veritatem in casu posito,
+                <lb ed="#D" n="133"/>solum peccat contra iustitiam legalem: ergo ad
+                nul<lb ed="#D" n="134" break="no"/>lam restitutione tenetur. Probatur antecedens. Quia
+                <pb ed="#D" n="230"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>si non esset lex poenalis illa pecuniaria, solum
+                pec<lb ed="#D" n="2" break="no"/>caret contra iustitiam legalem, ergo, &amp; modo etiam
+                <lb ed="#D" n="3"/>posita lege. Probatur consequentia. Quia lex
+                poena<lb ed="#D" n="4" break="no"/>lis non obligat nouo vinculo virtutis ipsum reum
+                <lb ed="#D" n="5"/>ad dicendam veritatem. Tertio. Ex opposita
+                sen<lb ed="#D" n="6" break="no"/>tentia sequitur, quod ipsemet reus sit executor suae
+                <lb ed="#D" n="7"/>poenae, quod certe durissimum est: vt nullo
+                postu<lb ed="#D" n="8" break="no"/>lante reddat omnia bona suo fisco. Item
+                sequere<lb ed="#D" n="9" break="no"/>tur quod beneficiatus negans veritatem in iudicio
+                <lb ed="#D" n="10"/>interrogatus iuridice, propter quod spoliandus esset
+                <lb ed="#D" n="11"/>beneficio, teneretur postea renuntiare beneficio.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1553">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in contrarium respondetur. Ad
+                <lb ed="#D" n="13"/>primum respondetur, quod non tenetur reus
+                res<lb ed="#D" n="14" break="no"/>pondere veritatem, vt fiscus non amittat lucrum,
+                <lb ed="#D" n="15"/>sed ex debito iustitiae legalis. Vnde non oritur
+                obli<lb ed="#D" n="16" break="no"/>gatio ad restitutionem: quia non sua culpa
+                dam<lb ed="#D" n="17" break="no"/>num datum est nisi per accidens.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1570">
+                Ad secundum
+                <lb ed="#D" n="18"/>negatur consequentia. Differentia enim est: quia ille,
+                <lb ed="#D" n="19"/>qui impedit eleemosynam pauperi fieri per
+                menda<lb ed="#D" n="20" break="no"/>cium, peccat contra iustitiam commutatiuam: &amp;
+                <lb ed="#D" n="21"/>ideo tenetur ad restitutionem damni, quod
+                sequi<lb ed="#D" n="22" break="no"/>tur ex actione iniuriosa.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1583">
+                Ad tertium fortassis posset
+                <lb ed="#D" n="23"/>negari antecedens, eo quod illa nocumenta per
+                ac<lb ed="#D" n="24" break="no"/>cidens sequuntur ad negationem rei. Sed melius
+                <lb ed="#D" n="25"/>respondetur, concedo antecedens: co quod reuera
+                <lb ed="#D" n="26"/>vnusquisque tenetur ex iustitia commutatiua
+                vita<lb ed="#D" n="27" break="no"/>re actionem ad quam non habet ius, si ex illa
+                se<lb ed="#D" n="28" break="no"/>quatur aliquod nocumentum proximo. Vt verbi
+                <lb ed="#D" n="29"/>gratia, si ex verbo iocoso video sequi homicidium:
+                <lb ed="#D" n="30"/>tencor non dicere illud verbum, alioquin cro
+                ho<lb ed="#D" n="31" break="no"/>micida. Ita in casu argumenti, reus praeuidens, vel
+                <lb ed="#D" n="32"/>praeuidere debens, quod ex sua negatione iniqua
+                <lb ed="#D" n="33"/>sequitur nocumentum iudici, vel accusatori in bonis
+                <lb ed="#D" n="34"/>ad quae habebant ius: tenetur ex iustitia
+                commuta<lb ed="#D" n="35" break="no"/>tiua euitare negationem iniquam. Igitur ad
+                argu<lb ed="#D" n="36" break="no"/>mentum in forma negatur consequentia.
+                Differen<lb ed="#D" n="37" break="no"/>tia est: quia reus non tenetur ex iustitia
+                commuta<lb ed="#D" n="38" break="no"/>tiua dare sua bona fisco antequam condemnaretur:
+                <lb ed="#D" n="39"/>at vero tenetur ex iustitia commutatiua, non
+                aufer<lb ed="#D" n="40" break="no"/>re, quae fiscus habet.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1625">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum negatur consequentia Quia heres
+                <lb ed="#D" n="42"/>institutus testamento minus solenni, negando in
+                iu<lb ed="#D" n="43" break="no"/>dicio iuridice interrogatus: peccat contra iustitiam
+                <lb ed="#D" n="44"/>commutatiuam contrariae partis, eo quod haeres ab
+                <lb ed="#D" n="45"/>intestato habet ius immediate ad bona testatoris,
+                <lb ed="#D" n="46"/>petenda in iudicio ab eo, qui successit per testamen
+                <lb ed="#D" n="47"/>tum minus solenne.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1644">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum respondetur primo, nego
+                antece<lb ed="#D" n="49" break="no"/>dens. Non enim tenetur testis ex iustitia
+                commuta<lb ed="#D" n="50" break="no"/>tiua dicere crimen ipsius rei, sed solum ex legali.
+                Cae<lb ed="#D" n="51" break="no"/>terum si ex falso testimonio illius, damnificetut
+                al<lb ed="#D" n="52" break="no"/>tera pars in iure quod postulat, vel iudex
+                acci<lb ed="#D" n="53" break="no"/>piat nocumentum in bonis quae possidet, vel
+                et<lb ed="#D" n="54" break="no"/>iam accusator: tenebitur tunc testis ad
+                restitutio<lb ed="#D" n="55" break="no"/>nem: quia iam peccat contra iustitiam
+                commutati<lb ed="#D" n="56" break="no"/>uam, sicut ipse reus: non autem tenebitur ad
+                resti<lb ed="#D" n="57" break="no"/>tuendam poenam ad quam condemnaretur ipse reus
+                <lb ed="#D" n="58"/>si diceret veritatem. Secundo respondetur, nego
+                <lb ed="#D" n="59"/>consequentiam: quia reus respectu poenae punitiue,
+                <lb ed="#D" n="60"/>passiue se habet: testis vero in officio suo habet se
+                <lb ed="#D" n="61"/>actiue testificando: quapropter suo mendacio
+                im<lb ed="#D" n="62" break="no"/>pedit ne fiscus lucrum acquirat. Sed tamen prima
+                <lb ed="#D" n="63"/>solutio multo melior est: alias sequeretur quod si
+                <lb ed="#D" n="64"/>reus testem rogauit, vt eum iuuaret testimonio suo,
+                <lb ed="#D" n="65"/>teneretur ad eandem restitutionem.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1687">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum respondetur negando
+                consequen<lb ed="#D" n="67" break="no"/>tiam. Quia impedimentum quod praestat reus non
+                <lb ed="#D" n="68"/>est contra iustitiam commutatiuam, sed tantum
+                con<lb ed="#D" n="69" break="no"/>tra iustitiam legalem, vt supra ostensum est.
+                Hacte<lb ed="#D" n="70" break="no"/>nus de secunda parte.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1702">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> In tertia parte dicendum est, quomodo reus
+                <lb ed="#D" n="72"/>se geret quando interrogatur contra ordinem iuris
+                <lb ed="#D" n="73"/>Pro cuius explicatione supponenda sunt
+                funda<lb ed="#D" n="74" break="no"/>menta certissima Primum fundamentum est, quod
+                <lb ed="#D" n="75"/>reus in tali casu non tenetur respondere. Secundum
+                <lb ed="#D" n="76"/>est, si respondeat licitum est illi, vti ratione
+                amphi<lb ed="#D" n="77" break="no"/>bologica in vno sensu: licet iudex accipiat eam in
+                <lb ed="#D" n="78"/>altero sensu: neque hoc est fallere iudicem, sed
+                tan<lb ed="#D" n="79" break="no"/>tum permittere, vt iudex fallatur: quia non tenetur
+                <lb ed="#D" n="80"/>reus explicare amphibologiam. Tertium
+                fundame<lb ed="#D" n="81" break="no"/>tum est, cum iudex interrogat contra ordinem
+                iu<lb ed="#D" n="82" break="no"/>ris, siue reum, siue testem, an sciat aliquid: licitum
+                <lb ed="#D" n="83"/>est respondere, nescio, &amp; iurare, quod nescit:
+                et<lb ed="#D" n="84" break="no"/>iamsi secreto cognouerit. Ratio huius fundamenti
+                <lb ed="#D" n="85"/>est: quia apud omnes receptum est, vt illud
+                dica<lb ed="#D" n="86" break="no"/>mus nos nescire, quod secreto nouimus. Et habet
+                <lb ed="#D" n="87"/>hoc dictum fundamentum in Euangelio Marci 17.
+                <lb ed="#D" n="88"/>De die illo nemo scit neque filius hominis: quod
+                <lb ed="#D" n="89"/>intelligitur vtreuelet. Sotovbi supra dicit, quod
+                ra<lb ed="#D" n="90" break="no"/>tio huius locutionis est, quia scientia ordinatur ad
+                <lb ed="#D" n="91"/>dicendum, vnde infert, quod potest respondere non
+                <lb ed="#D" n="92"/>memini, quia memoria ordinatur etiam ad
+                dicen<lb ed="#D" n="93" break="no"/>dum: sed non potest dicere non vidi, quia visio non
+                <lb ed="#D" n="94"/>ordinatur ad dicendum, sed potest dicere non
+                audi<lb ed="#D" n="95" break="no"/>ui, quia auditio ordinatur ad dicendum. Sed
+                quan<lb ed="#D" n="96" break="no"/>tum ponderis habeat ista ratio, non est facile
+                in<lb ed="#D" n="97" break="no"/>telligere.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d1x4ck-Dd1e1767">
+              <head xml:id="dbzsth-d1x4ck-Hd1e1769">Dubium 1</head>
+              <head xml:id="dbzsth-d1x4ck-Hd1e1771" type="question-title">An cum reus interrogatur contra ordinem iuris licitum sit illi respondere, non feci</head>
+              <p xml:id="dbzsth-d1x4ck-d1e1774">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur ergo his suppositis, An cum reus
+                in<lb ed="#D" n="99" break="no"/>terrogatur contra ordinem iuris, An fecerit
+                a<lb ed="#D" n="100" break="no"/>liquod delictum, quod reuera fecit: licitum sit illi
+                <lb ed="#D" n="101"/>respondere, non feci. Pro parte negatiua arguitur
+                <lb ed="#D" n="102"/>primo. Si reus respondeat ego feci, ego occidi,
+                di<lb ed="#D" n="103" break="no"/>cit verum, ergo si dicit, ego non feci, dicit falsum.
+                <lb ed="#D" n="104"/>Patet consequentia: quia sunt contradictoriae.
+                Se<lb ed="#D" n="105" break="no"/>cundo. Si respondet non ita est, diceret falsum:
+                er<lb ed="#D" n="106" break="no"/>go si dicit, non feci dicit falsum. Patet consequentia
+                <lb ed="#D" n="107"/>quia sunt aequiualentes. Tertio. Si extra iudicium
+                <lb ed="#D" n="108"/>diceret ille, ego non occidi, falsum diceret,
+                er<lb ed="#D" n="109" break="no"/>go etiam in iudicio. Patet consequentia, quia non
+                <lb ed="#D" n="110"/>mutat illa propositio suam significationem per hoc
+                <lb ed="#D" n="111"/>quod dicatur in iudicio. Quarto. Si licitum esset
+                <lb ed="#D" n="112"/>respondere illo modo, sequeretur vanam esse
+                ad<lb ed="#D" n="113" break="no"/>monitionem doctorum admonentium, non esse
+                <lb ed="#D" n="114"/>licitum mentiri, cum sic interrogatur reus. Sequela
+                <lb ed="#D" n="115"/>probatur: quia ille non potest mentiri Nam fi aliquo
+                <lb ed="#D" n="116"/>modo posset, maxime dicendo, Non feci, non occidi
+                <lb ed="#D" n="117"/>ergo si isto modo non mentitur, vanum est admonere
+                <lb ed="#D" n="118"/>illum ne mentiatur. De hoc dubio solet citari Scotus
+                <lb ed="#D" n="119"/>quod non solum in iudicio, sed etiam extra iudicium
+                <lb ed="#D" n="120"/>licitum est adulterae si interrogetur a marito, an
+                co<lb ed="#D" n="121" break="no"/>miserit adulterium, respondere non commisi. Sed
+                ta<lb ed="#D" n="122" break="no"/>men haec sententia non inuenietur in Scoto, ille
+                <lb ed="#D" n="123"/>namque in a. dist 15. quaest. a. membr. 3. dicit, quod
+                <lb ed="#D" n="124"/>saltem in iudicio licitum esset quantum videtur,
+                re<lb ed="#D" n="125" break="no"/>spondere illo modo: sed tandem concludit, quod qui
+                <lb ed="#D" n="126"/>ita respondet debet poenitere in communi, &amp; in
+                con<lb ed="#D" n="127" break="no"/>fuso, si forte fuerit culpa illa mortalis, &amp; grauis.
+                So<lb ed="#D" n="128" break="no"/>to in relectione citata, membr. 2. q. 7. inquit, quod
+                <lb ed="#D" n="129"/>si reus praestito iuramento in communi de dicenda
+                <lb ed="#D" n="130"/>veritate ad omnia, quae fuerit interrogatus, postea
+                <lb ed="#D" n="131"/>interrogetur de aliquo particulari contra ordinem
+                <lb ed="#D" n="132"/>iuris: quod tunc poterit sine periculo respondere,
+                <lb ed="#D" n="133"/>Non feci, licet venialiter peccat mentiendo. Ratio
+                <lb ed="#D" n="134"/>est, quia iuramentum praestitum in communi, erat
+                <lb ed="#D" n="135"/>intelligendum de illis, quae iuridice esset
+                interro<lb ed="#D" n="136" break="no"/>gandus. Secundo dicit, quod si reus interrogetur
+                <lb ed="#D" n="137"/>praestiro iuramento in particulari de dicenda
+                veri<lb ed="#D" n="138" break="no"/>tate, an occiderit, vel non occiderit, non potest
+                re<lb ed="#D" n="139" break="no"/>spondere non occidi, erit enim periurus. Eandem
+                <lb ed="#D" n="140"/>sententiam tenet libr. 5 de iustitia quaest. 6. artic. 2.
+                <pb ed="#D" n="231"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>&amp; dieu oppositam sententiam nullo modo esse
+                su<lb ed="#D" n="2" break="no"/>stentabilem. Pro decisione sit
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1879">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1885">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Probabilissima sententia est, quod reus
+                interro<lb ed="#D" n="5" break="no"/>gatuscontra ordinem iuris, potest respondere sine
+                <lb ed="#D" n="6"/>mendacio, &amp; sine periurio, Non feci, non occidi.
+                <lb ed="#D" n="7"/>Hanc sententiam tenet expresse Adrianus. in 4. in
+                <lb ed="#D" n="8"/>quaest. de sigillo confessionis, &amp; putat esse
+                commu<lb ed="#D" n="9" break="no"/>nem sententiam, &amp; fortassis illo tempore ira erat.
+                <lb ed="#D" n="10"/>Videtur etiam esse sententia Caietani in opusculo
+                <lb ed="#D" n="11"/>17. responsionum, responsor scilicet vbi expresse dicit,
+                <lb ed="#D" n="12"/>quod interrogatus contra ordinem iuris an habeat
+                <lb ed="#D" n="13"/>complices, potest respondere, Non habeo, ergo
+                si<lb ed="#D" n="14" break="no"/>militer potest respondere, non feci. Hanc etiam
+                sen<lb ed="#D" n="15" break="no"/>tentiam docuit in hac schola Salmantina Poena. Hanc
+                <lb ed="#D" n="16"/>etiam tenetst multi nostris temporibus, pro cuius
+                <lb ed="#D" n="17"/>probatione multa possent diei. Sed tamen arguitur
+                <lb ed="#D" n="18"/>primo. Si reus in casu posito diceret in hunc
+                mo<lb ed="#D" n="19" break="no"/>dum, Ego subditus tuae interrogationi iuridice, non
+                <lb ed="#D" n="20"/>occidi hominem, diceret verum: sed eundem
+                sen<lb ed="#D" n="21" break="no"/>sum facit, si tunc, dicat ego non occidi, ergo diceret
+                <lb ed="#D" n="22"/>verum. Consequentia est manifesta, &amp; probatur
+                ma<lb ed="#D" n="23" break="no"/>ior: quia illa propositio est negatiua de subiecto non
+                <lb ed="#D" n="24"/>supponente. Minor vero probatur. Quando in
+                ali<lb ed="#D" n="25" break="no"/>qua proposittone possunt intelligi &amp; suppleri
+                ali<lb ed="#D" n="26" break="no"/>quae particulae ex circunstantia, &amp; temporis, &amp;
+                per<lb ed="#D" n="27" break="no"/>sonarum, idem est, quod ponantur expresse illae
+                <lb ed="#D" n="28"/>particulae in propositione, vel quod ponantur
+                quan<lb ed="#D" n="29" break="no"/>tum attinet ad veritatem, vel falsitatem
+                proposi<lb ed="#D" n="30" break="no"/>tionis: sed in casu posito omnes illae particulae
+                in<lb ed="#D" n="31" break="no"/>telliguntur ex circunstantia personarum, ergo vela
+                <lb ed="#D" n="32"/>est illa propositio. Ergo non feci. Maior
+                explica<lb ed="#D" n="33" break="no"/>tur, &amp; probatur. Si aliquis venditor publice
+                fru<lb ed="#D" n="34" break="no"/>menti, vendiderit iam totum frumentum quod
+                e<lb ed="#D" n="35" break="no"/>rat venditurus, reseruato sibi necessario, &amp; veniat
+                <lb ed="#D" n="36"/>ad illum emptor frumenti interrogans illum, An
+                <lb ed="#D" n="37"/>habeat frumentum, verissime respondet, non
+                ha<lb ed="#D" n="38" break="no"/>beo frumentum, etiam sub iuramento: quia
+                sa<lb ed="#D" n="39" break="no"/>ne ex circunstantia personarum intelligitur ad
+                ven<lb ed="#D" n="40" break="no"/>dendum. Sic ergo in nostro proposito, Venit
+                iu<lb ed="#D" n="41" break="no"/>dex in figura personae publicae, interrogaturus ex
+                <lb ed="#D" n="42"/>parte reipublicae secundum legem aliquem vt
+                <lb ed="#D" n="43"/>reum, vel vt testem de aliquo crimine: poterit
+                <lb ed="#D" n="44"/>ergo respondere reus, si non iuridice interrogatur:
+                <lb ed="#D" n="45"/>non feci, non commisi crimen: quia intelligitur
+                <lb ed="#D" n="46"/>ex circunstantia personae, Non commisi crimen de
+                <lb ed="#D" n="47"/>quo tu interrogas vt persona publica secundum
+                le<lb ed="#D" n="48" break="no"/>ges, vel aliter potest verificari propositio, ex
+                cir<lb ed="#D" n="49" break="no"/>cunstantia personae respondentis, scilicet, ego
+                sub<lb ed="#D" n="50" break="no"/>ditus tuae interrogationi iuridice, Non occidi
+                ho<lb ed="#D" n="51" break="no"/>minem.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e1994">
+                Praeterea probatur illa maior, scilicet, quod
+                <lb ed="#D" n="52"/>ex circunstantijs suppleantur aliquae dictiones in
+                <lb ed="#D" n="53"/>locutione. Nam Christus Dominus, Matth. 9.
+                di<lb ed="#D" n="54" break="no"/>xit, Non est mortua puella sed dormit: &amp; tamen
+                <lb ed="#D" n="55"/>reuera puella erat defuncta per separationem
+                ani<lb ed="#D" n="56" break="no"/>mae a corpore. Quod ergo dicit Dom nus, Non est
+                <lb ed="#D" n="57"/>mortua, intelligitur scilicet respectumeae
+                potesta<lb ed="#D" n="58" break="no"/>tis, atque voluntatis, respectu cuius perinde se
+                ha<lb ed="#D" n="59" break="no"/>bet atque si non esset mortua, &amp; dormiret, quae
+                <lb ed="#D" n="60"/>omnia supplentur in illa locutione ey circunstantia
+                <lb ed="#D" n="61"/>personae Christi, qui vocatus erat al
+                suscitandam<lb ed="#D" n="62" break="no"/>puellam.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2020">
+                Praeterea probatur concluso principalis.
+                <lb ed="#D" n="63"/>Iuramentum praestitum de dicenda veritate ad
+                om<lb ed="#D" n="64" break="no"/>nia interrogata, intelligendum est ad omnia
+                inter<lb ed="#D" n="65" break="no"/>rogata iuridice: ergo etiam iuramentum praestitum
+                <lb ed="#D" n="66"/>de dicenda veritate circa aliquod negotium
+                parti<lb ed="#D" n="67" break="no"/>culare intelligendum est quantum ad iuridicam
+                <lb ed="#D" n="68"/>interrogationem.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2036">
+                Item probatur conclusio.
+                Quan<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>Iudex sciens aliquem esse mnocentem condemnat
+                <lb ed="#D" n="70"/>illum, quia probatur nocens secundum allegata,
+                <lb ed="#D" n="71"/>&amp; probata, vere fert sententiam, dicendo,
+                Con<lb ed="#D" n="72" break="no"/>demno istum homicidam vt occidatur, quia certe
+                <lb ed="#D" n="73"/>intelligitur ex circunstantijs, Condemno istum
+                <lb ed="#D" n="74"/>homicidam secundum allegata, &amp; probata: ergo
+                <lb ed="#D" n="75"/>pari modo in casu nostro verificatur nostra
+                conclu<lb ed="#D" n="76" break="no"/>sio. Irem est aliud exemplum optimum. Quando
+                <lb ed="#D" n="77"/>aliquis iam est confessus in foro conscientiae
+                homi<lb ed="#D" n="78" break="no"/>cidium quod fecit, &amp; postea in alia confessione
+                in<lb ed="#D" n="79" break="no"/>terrogatur a confessore, An commiserit
+                homici<lb ed="#D" n="80" break="no"/>dium, vere respondet, ego non commisi
+                homici<lb ed="#D" n="81" break="no"/>dium, quia intelligitur ex circunstantijs quod
+                per<lb ed="#D" n="82" break="no"/>tineat ad tuum forum modo.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2070">
+                Caeterum si idem
+                <lb ed="#D" n="83"/>confessor interrogaret illum extra sacramentum,
+                <lb ed="#D" n="84"/>An occiderit aliquem hominem, certe mentiretur
+                <lb ed="#D" n="85"/>si diceret non occidi, quia tunc ex circunstantijs,
+                <lb ed="#D" n="86"/>non possunt intelligi illae particulae. Ex dictis
+                se<lb ed="#D" n="87" break="no"/>quitur, quod si aliquis occidit hominem
+                defenden<lb ed="#D" n="88" break="no"/>do se cum moderamine, &amp; interrogatur iuridice a
+                <lb ed="#D" n="89"/>iudice, An occiderit illum hominem, potest
+                res<lb ed="#D" n="90" break="no"/>pondere etiam cum iuramento non occidi
+                homi<lb ed="#D" n="91" break="no"/>nem istum: quia ex circunstantia etiam negotij de
+                <lb ed="#D" n="92"/>quo agitur, intelligitur de occisione criminosa: nam
+                <lb ed="#D" n="93"/>iudex non interrogat neque interrogare potest,
+                ni<lb ed="#D" n="94" break="no"/>si de crimine. Sed quid si adhuc iudex instet
+                inter<lb ed="#D" n="95" break="no"/>rogare, An reus fecerit delictum secretum, quid
+                pos<lb ed="#D" n="96" break="no"/>sit dicere siue iuridice, siue non iuridice
+                interroga<lb ed="#D" n="97" break="no"/>tus? Respondetur, &amp; sit
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2105">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="99"/>Nihilominus respondere poterit ipse reus,
+                <lb ed="#D" n="100"/>Non feci. Ratio est. Quia semper intelliguntur
+                dicte<lb ed="#D" n="101" break="no"/>particule ex circunstantijs. Confirmatur illa
+                doctri<lb ed="#D" n="102" break="no"/>na ex D. Thom. 2. 2. quaest. 89. articul. 7. ad quartum
+                <lb ed="#D" n="103"/>vbi ait, quod quando non est eadem intentio
+                iuran<lb ed="#D" n="104" break="no"/>tis, &amp; eius, cui fit iuramentum, si fuerit dolus ex
+                <lb ed="#D" n="105"/>parte iurantis, iuramentum debet seruari secundum
+                <lb ed="#D" n="106"/>intentionem eius, cui praestatur, si autem non sit
+                <lb ed="#D" n="107"/>dolus ex parte iurantis: tunc iuramentum debet
+                <lb ed="#D" n="108"/>seruari secundum intentionem ipsius iurantis. Et
+                <lb ed="#D" n="109"/>nota obiter, quod ista doctrina Diui Thomae
+                intel<lb ed="#D" n="110" break="no"/>ligitur, quando verba jurantis sint amphibologica,
+                <lb ed="#D" n="111"/>ita vt possint accipi secundum intentionem
+                vtrius<lb ed="#D" n="112" break="no"/>que partis, vel ex vi verborum, vel ex circunstantijs.
+                <lb ed="#D" n="113"/>Nunc ergo sic arguitur ex doctrina D. Tho. In casu
+                <lb ed="#D" n="114"/>proposito non est dolus ex parte iurantis, sed potius
+                <lb ed="#D" n="115"/>ex parte iudicis qui contra ordinem iuris, sub
+                spe<lb ed="#D" n="116" break="no"/>cie potestatis publicae vult exigere crimen, &amp;
+                con<lb ed="#D" n="117" break="no"/>demnare contra intentionem legis, ergo qui iurat
+                <lb ed="#D" n="118"/>non tenetur verificare iuramentum secundum
+                in<lb ed="#D" n="119" break="no"/>tentionem iudicis, sed sufficit verificare secundum
+                <lb ed="#D" n="120"/>propriam intentionem, supposito quod verba ipsa
+                <lb ed="#D" n="121"/>possunt accipi in illo sensu es circunstantijs.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2161">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in contrarium respondetur, Ad
+                <lb ed="#D" n="123"/>primum respondetur, distinguo antecedens. Nam fi
+                <lb ed="#D" n="124"/>illa propositio, Ego occidi, accipiatur in eodem
+                sen<lb ed="#D" n="125" break="no"/>su ex parte subiecti, sicut accipitur negatiua,
+                scili<lb ed="#D" n="126" break="no"/>cet, cum eadem restrictione, ego subditus tuae
+                in<lb ed="#D" n="127" break="no"/>terrogationi, falsa est. Nam est affirmatiua de
+                sub<lb ed="#D" n="128" break="no"/>iecto non supponente: si autem accipiatur talis
+                pro<lb ed="#D" n="129" break="no"/>positio in alio sensu, ita vt subiectum illud stet sine
+                <lb ed="#D" n="130"/>restrictione, vera est propositio affirmatiua: sed non
+                <lb ed="#D" n="131"/>est contradictoria negatiuae: quia non seruatur
+                ca<lb ed="#D" n="132" break="no"/>dem restrictio.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2189">
+                <lb ed="#D" n="133"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum negatur antecedens,
+                quam<lb ed="#D" n="134" break="no"/>quam Soto, tanquam verissimum supporat illud
+                v<lb ed="#D" n="135" break="no"/>bi supra. Ratio est, quia dicere, non itatst, habet
+                <pb ed="#D" n="232"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>hunc sensum ex circunstantijs personarum, scilicet,
+                <lb ed="#D" n="2"/>Non ita est quod ego subditus tuae interrogationi
+                <lb ed="#D" n="3"/>occidi.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2210">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur nego consequentiam.
+                <lb ed="#D" n="5"/>Ratio est, quia extra iudicium non sunt ille
+                circun<lb ed="#D" n="6" break="no"/>stantiae quae sunt in iudicio ad verificandum illam
+                <lb ed="#D" n="7"/>propositionem negatiuam.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2222">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod prudenter Diu.
+                <lb ed="#D" n="9"/>Thom. &amp; doctores admonent, vt reus non
+                mentia<lb ed="#D" n="10" break="no"/>tur in iudicio: quia est magna occasio mentiendi
+                <lb ed="#D" n="11"/>ex timore poenae: sed simul admonet, vt vtatur
+                <lb ed="#D" n="12"/>amphibologica locutione, quae possit verificari
+                se<lb ed="#D" n="13" break="no"/>cundum suam mentem. Non ergo in fauorem
+                in<lb ed="#D" n="14" break="no"/>nocentium, ostendimus modum verissimum,
+                quo<lb ed="#D" n="15" break="no"/>modo possit reus negare quod interrogatur
+                con<lb ed="#D" n="16" break="no"/>tra ordinem iuris. Caeterum quomodo possit
+                men<lb ed="#D" n="17" break="no"/>tiri si velit, facile est explicare, scilicet, si habeat
+                <lb ed="#D" n="18"/>intentionem accipiendi subiectum absolute sine
+                <lb ed="#D" n="19"/>restrictione: tunc enim falsa est propositio, Ego
+                <lb ed="#D" n="20"/>non occidi. Iam vero ex definitis dubio
+                praece<lb ed="#D" n="21" break="no"/>denti, erit facilis &amp; breuis solutio ad secundum
+                <lb ed="#D" n="22"/>dubium.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d1x4ck-Dd1e2259">
+              <head xml:id="dbzsth-d1x4ck-Hd1e2261">Dubium 2</head>
+              <head xml:id="dbzsth-d1x4ck-Hd1e2263" type="question-title">An reus qui interrogatur contra ordinem iuris et negat se fecisse crimen teneatur ad restitutionem famae accusatoris</head>
+              <p xml:id="dbzsth-d1x4ck-d1e2266">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="initial"/> Dubium secundum est, an reus qui
+                interroga<lb ed="#D" n="24" break="no"/>tur contra ordinem iuris, &amp; negat se fecisse
+                <lb ed="#D" n="25"/>crimen: teneatur ad restitutionem famae
+                accusato<lb ed="#D" n="26" break="no"/>ris, qui ex negatione rei infamatur? Pro parte
+                affir<lb ed="#D" n="27" break="no"/>matiua est argumentum. Non est licitum reddere
+                <lb ed="#D" n="28"/>malum pro malo, ergo etiamsi accusator faciat mihi
+                <lb ed="#D" n="29"/>iniuriam, non erit mihi licitum obijcere illi peccatum
+                <lb ed="#D" n="30"/>criminatoris.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2287">
+                Et confirmatur. Secundum opinionem
+                <lb ed="#D" n="31"/>illorum, qui dicunt, quod reus mentitur si
+                respon<lb ed="#D" n="32" break="no"/>deat, ego non feci. Est argumentum. Ille per
+                men<lb ed="#D" n="33" break="no"/>dacium aufert famam proximi, ergo tenetur
+                resti<lb ed="#D" n="34" break="no"/>tuere. Ad hoc dubium, Scotus in 4. dist. 15. quaest. 4
+                <lb ed="#D" n="35"/>artic. 3. Inquit, quod tenetur reus restituere famam
+                <lb ed="#D" n="36"/>accusatori, non tamen reuocando quod dixerat, sed
+                <lb ed="#D" n="37"/>dicendo sic. Non habeatis accusatorem pro
+                calum<lb ed="#D" n="38" break="no"/>niatore, putabat enim se posse probare, &amp; deceptus
+                <lb ed="#D" n="39"/>est. Hanc sententiam sequitur Ioan. de Basolis in
+                ea<lb ed="#D" n="40" break="no"/>dem dist. quest. 2. &amp; Gabriel, quest. 16. &amp; D. Antoni.
+                <lb ed="#D" n="41"/>in 2. part. tit. 2.. c. 2. S. 3. Sed Caiet. in 2. 2. quaest. 62.
+                <lb ed="#D" n="42"/>artic. 2. inquit, quod si infamia accusatoris sequuta
+                <lb ed="#D" n="43"/>est ex co, quod reus negauit mendaciter crimen sibi
+                <lb ed="#D" n="44"/>impositum: tenetur ad restitutionem: si autem
+                se<lb ed="#D" n="45" break="no"/>quuta est ex co, quod reus, dixit neque nego, neque
+                <lb ed="#D" n="46"/>concedo probet ille: non tenetur ad restitutionem:
+                <lb ed="#D" n="47"/>sed Syluester in verb, restitutio. 3. S. 3. tenet absolute
+                <lb ed="#D" n="48"/>partem negatiuam quam sententiam sequitur Soto
+                <lb ed="#D" n="49"/>lb. a. de Iustitia quaest. 2. articul. 2. &amp; Ricardus in 4
+                <lb ed="#D" n="50"/>dist. 15. articul. 5. quaest. 3e quanquam communiter
+                <lb ed="#D" n="51"/>probetur contraria sententia a Magistro Soto, &amp;
+                <lb ed="#D" n="52"/>Caietano, &amp; haec sententia est fere communis, &amp;
+                <lb ed="#D" n="53"/>probatur secundum nostrum modum dicendi in
+                <lb ed="#D" n="54"/>dubio praecedenti. Quia ille reus non mentitur
+                ne<lb ed="#D" n="55" break="no"/>gando, ergo defendit se cum moderamine
+                incul<lb ed="#D" n="56" break="no"/>patae tutelae.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2346">
+                Secundo probatur etiam secundum
+                o<lb ed="#D" n="57" break="no"/>pinionem illorum, qui tenent quod mentitur, vt
+                <lb ed="#D" n="58"/>Soto: quia illud mendacium non est contra
+                iusti<lb ed="#D" n="59" break="no"/>tiam in ordine ad accusatorem, respectu cuius non
+                <lb ed="#D" n="60"/>tenetur reus concedere, sed potest se defendere.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2358">
+                <lb ed="#D" n="61"/>Et confirmatur, si quis non posset effugere
+                ma<lb ed="#D" n="62" break="no"/>nus inuasoris, nisi dicendo vnum mendacium non
+                <lb ed="#D" n="63"/>erit homicidia, etiamsi mediante mendacio
+                occi<lb ed="#D" n="64" break="no"/>derit hominem: quia ille habebat ius ad
+                defensio<lb ed="#D" n="65" break="no"/>nem suam, mendacium autem ex sua natura non
+                <lb ed="#D" n="66"/>est contra iustitiam, nisi quando homo tenetur ex
+                <lb ed="#D" n="67"/>iustitia dicere veritatem. Cuius oppositum
+                suppo<lb ed="#D" n="68" break="no"/>nimus a casum. Vltimo, modus ille respondendi
+                <lb ed="#D" n="69"/>Scoti, &amp; Caietani, potius est confiteri crimen
+                <lb ed="#D" n="70"/>Propriuu, quam euadere accusationem iniquam.
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>Adrargumentum in oppositum respondetur, quod
+                <lb ed="#D" n="72"/>reus non reddit malum pro malo, sed iuste se
+                defen<lb ed="#D" n="73" break="no"/>dit: per accidens autem sequitur infamia iniusti
+                ac<lb ed="#D" n="74" break="no"/>cusatoris, sicut sequitur mors iniqui inuasotis, ex
+                <lb ed="#D" n="75"/>defesione mea. Et hactenus de tertia parte. In
+                quar<lb ed="#D" n="76" break="no"/>ta vero parte, disputanda erat quaestio. An iudex
+                <lb ed="#D" n="77"/>qui per iniuriam eztorsit confessionem a reo, possit
+                <lb ed="#D" n="78"/>procedere ad illius punitionem. Sed quia similis
+                <lb ed="#D" n="79"/>quaestio tractabitur de teste in quaestione sequenti,
+                <lb ed="#D" n="80"/>simul definietur ista.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1x4ck-Dd1e2409">
+          <head xml:id="dbzsth-d1x4ck-Hd1e2411">Articulus 3</head>
+          <head xml:id="dbzsth-d1x4ck-Hd1e2413" type="question-title">Utrum reo liceat iudicium per appellationem declinare</head>
+          <p xml:id="dbzsth-d1x4ck-d1e2416">
+            <lb ed="#D" n="81"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="82"/>Vtrum reo liceat iudicium per
+            appella<lb ed="#D" n="83" break="no"/>tionem declinare
+          </p>
+          <div xml:id="dbzsth-d1x4ck-Dd1e2425">
+            <head xml:id="dbzsth-d1x4ck-Hd1e2427">Summa textus</head>
+            <p xml:id="dbzsth-d1x4ck-d1e2429">
+              <lb ed="#D" n="84"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1x4ck-d1e2434">
+              <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Licitum est appellare ex confidentia
+              <lb ed="#D" n="86"/>iutae causae, quando aliquis grauatur a iudice.
+              <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Non est licitum appellare causa
+              <lb ed="#D" n="88"/>affererdae morae, ne contra ipsum sententia iusla priferatur.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1x4ck-Dd1e2448">
+            <head xml:id="dbzsth-d1x4ck-Hd1e2450">Commentarium</head>
+            <p xml:id="dbzsth-d1x4ck-d1e2452">
+              <lb ed="#D" n="89"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d1x4ck-d1e2457">
+              <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="initial"/> Conclusiones huius articuli habentur expresse
+              <lb ed="#D" n="91"/>2. quaest. 6. De materia huius articuli extant
+              ti<lb ed="#D" n="92" break="no"/>tuli in vtroque iure, de appellationibus, &amp;
+              Summi<lb ed="#D" n="93" break="no"/>stz ctiam tractant in verbo, appellatio. Nobis
+              ta<lb ed="#D" n="94" break="no"/>ren pro foro conscientiae pauca sufficient. Primo.
+              <lb ed="#D" n="95"/>Nota, differentiam esse inter appellationem, &amp;
+              super<lb ed="#D" n="96" break="no"/>plicationem: quod appellatio est ad superiorem
+              iu<lb ed="#D" n="97" break="no"/>licem, supplicatio vero est ad eundem iudicem qui
+              <lb ed="#D" n="98"/>aulit sententiam: quae quidem licita est, etiamsi
+              sen<lb ed="#D" n="99" break="no"/>entia fuerit iusta, quoniam finis illius est, vt iterum
+              <lb ed="#D" n="100"/>videatur causa, si forte sit locus misericordiae, aut
+              <lb ed="#D" n="101"/>mitigationis. Secundo. Nota, quod licitum est
+              ap<lb ed="#D" n="102" break="no"/>pellare a sententia iusta secundum allegata &amp;
+              pro<lb ed="#D" n="103" break="no"/>bata, quando reus habet nouam iuris aut facti
+              pro<lb ed="#D" n="104" break="no"/>bationem, quam non potuit in tempore
+              coramiu<lb ed="#D" n="105" break="no"/>dice inferiore proponere. Ratio huius est, quiaiste
+              <lb ed="#D" n="106"/>appellat, ex confidentia iustae causae, neque impedit
+              <lb ed="#D" n="107"/>officium iudicis, neque pertur bat iustitiam aduersarij.
+              <lb ed="#D" n="108"/>Tertio. Nota, quod qui appellat a sententia
+              inferio<lb ed="#D" n="109" break="no"/>ris iudicis, quae omni ex parte scitur esse iusta:
+              pec<lb ed="#D" n="110" break="no"/>cat contra iustitiam commutatiuam contra
+              iudi<lb ed="#D" n="111" break="no"/>cem ipsum, cuius officium impedit, &amp; contra
+              pat<lb ed="#D" n="112" break="no"/>tem contrariam cuius officium perturbat: &amp;
+              tene<lb ed="#D" n="113" break="no"/>bitur ad restitutionem totius damni, quod patitur,
+              <lb ed="#D" n="114"/>&amp; ipse iudex, &amp; pars contraria. Poenam autem
+              qua<lb ed="#D" n="115" break="no"/>drupli, quae habetur in capit, omnino. 2. quaestio. 6.
+              <lb ed="#D" n="116"/>non tenetur soluere, nisi condemnatus de iniusta
+              <lb ed="#D" n="117"/>appellatione.
+            </p>
+            <div xml:id="dbzsth-d1x4ck-Dd1e2521">
+              <head xml:id="dbzsth-d1x4ck-Hd1e2523">Dubium 1</head>
+              <head xml:id="dbzsth-d1x4ck-Hd1e2525" type="question-title">An sit licitum condemnato a iudice inferiore secundum opinionem probabilem appellare ad superiorem</head>
+              <p xml:id="dbzsth-d1x4ck-d1e2528">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est. An condemnatus a iudice
+                inferio<lb ed="#D" n="119" break="no"/>re secundum quandam opinionem
+                probabi<lb ed="#D" n="120" break="no"/>lem circa ius, sciat quod iudex superior habet
+                oppo<lb ed="#D" n="121" break="no"/>sitam opinionem: an sit licitum appellare illum.
+                <lb ed="#D" n="122"/>Pro parte negatiua est argumentum. Quia sic
+                ap<lb ed="#D" n="123" break="no"/>pellans imponit falsum crimen inferiori iudici,
+                sci<lb ed="#D" n="124" break="no"/>licet quod foeerit sibi iniuriam: ergo non est licitum.
+                <lb ed="#D" n="125"/>Ad hoc dubum, aliqui respondent vniuersaliter,
+                <lb ed="#D" n="126"/>quod non est licitum. Sed nobis aliter videtur
+                res<lb ed="#D" n="127" break="no"/>pondendum, &amp; sit
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2553">
+                <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2559">
+                <lb ed="#D" n="129"/><milestone ed="#D" unit="p" rend="indent"/> Si opinio, quam sequutus est iudex inferior, est
+                <lb ed="#D" n="130"/>minus probabilis, licitum est appellare. Ratio est:
+                <lb ed="#D" n="131"/>quia iudex inferior tenetur sequi opinionem
+                pro<pb ed="#D" n="233"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>babiltorem circa ius, vt ostendimus supra quest 63.
+                <lb ed="#D" n="2"/>artic. 3. Secundo probatur. Etiam supposita
+                opinio<lb ed="#D" n="3" break="no"/>ne illorum qui tenent, quod iudex licite potest
+                se<lb ed="#D" n="4" break="no"/>qui opinionem probabilem, relicta probabiliore.
+                Ar<lb ed="#D" n="5" break="no"/>guitur sic. Reus in tali casu appellat ex confidentia
+                <lb ed="#D" n="6"/>iustae causae, neque imponit falsum crimen iudici
+                in<lb ed="#D" n="7" break="no"/>feriori, sed tantum obijcit quod sequutus est
+                opi<lb ed="#D" n="8" break="no"/>nionem minus probabilem circa ius, &amp; quod vulu
+                <lb ed="#D" n="9"/>hoc examinari in superiori tribunali. Item non
+                per<lb ed="#D" n="10" break="no"/>tutbat iustitiam partis contrariae, sed intendit, vt sua
+                <lb ed="#D" n="11"/>iustitia fiat clarior.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2596">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="13"/>Si iudex inferior iudicet secundum opinionem
+                <lb ed="#D" n="14"/>probabiliorem, &amp; hoc constet ipsi condemnato, non
+                <lb ed="#D" n="15"/>est ei licitum appellare. Ratio est, quia iniuriam
+                fa<lb ed="#D" n="16" break="no"/>cit iudici-qui rectissime facit suum officium, &amp;
+                per<lb ed="#D" n="17" break="no"/>turbat iustitiam alterius partis.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2613">
+                <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="initial"/> TERTIA CONCLVSIO.
+                <lb ed="#D" n="19"/>Si opiniones circa ius fuerint eque probabiles,
+                <lb ed="#D" n="20"/>&amp; nullus sit in possessione, poterit tunc
+                condem<lb ed="#D" n="21" break="no"/>natus appellare superiorem iudicem. Primo, quia
+                <lb ed="#D" n="22"/>poterit allegare se pati iniuriam, nam in tali casu
+                <lb ed="#D" n="23"/>sententia iusta erat vt diuideretur substantia, de qua
+                <lb ed="#D" n="24"/>litigabatur, vt nos probauimus supra quaestione
+                <lb ed="#D" n="25"/>65. articulo tertio. Item poterit allegare absque
+                in<lb ed="#D" n="26" break="no"/>iuria iudicis, quod iudex tulit sententiam sibi
+                con<lb ed="#D" n="27" break="no"/>trariam secundum quandam opinionem iuris,
+                <lb ed="#D" n="28"/>quam reputat falsam, &amp; quod intendit, vt hoc
+                ex<lb ed="#D" n="29" break="no"/>aminetur a superiori tribunali. Notandum est
+                et<lb ed="#D" n="30" break="no"/>iam, quod populares litigantes, bona fide
+                appel<lb ed="#D" n="31" break="no"/>lant quando sequuntur sententiam sui aduocati:
+                <lb ed="#D" n="32"/>quia illi non tenentur scire subtilitates iuris.
+                Deni<lb ed="#D" n="33" break="no"/>que notandum est, religiosis omnibus interdictam
+                <lb ed="#D" n="34"/>esse appellationem a suis praelatis iure communi, vt
+                <lb ed="#D" n="35"/>patet in capit, ad nostram, &amp; in capit. repr
+                ehensibi<lb ed="#D" n="36" break="no"/>lis. &amp; capit. cum speciali. de appellationibus. Sed
+                <lb ed="#D" n="37"/>tamen singuli religiosi seruabunt suas
+                constitutio<lb ed="#D" n="38" break="no"/>nes. Ratio autem quare iure communi denegata sit
+                <lb ed="#D" n="39"/>appellat io religiosis, sumitur ex bono communi
+                re<lb ed="#D" n="40" break="no"/>ligionis, quod consistit in quadam simplicitate
+                obe<lb ed="#D" n="41" break="no"/>dientiae, &amp; tranquillitate: eo vel maxime, quod
+                re<lb ed="#D" n="42" break="no"/>ligiosi in sua professione renunciant iuri
+                appellan<lb ed="#D" n="43" break="no"/>di sicut renuntiant possessionibus: relinquitur
+                ta<lb ed="#D" n="44" break="no"/>men illis locus querelae.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1x4ck-Dd1e2678">
+          <head xml:id="dbzsth-d1x4ck-Hd1e2680">Articulus 4</head>
+          <head xml:id="dbzsth-d1x4ck-Hd1e2682" type="question-title">Utrum liceat condemnato ad mortem se defendere, si possit</head>
+          <p xml:id="dbzsth-d1x4ck-d1e2685">
+            <lb ed="#D" n="45"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="46"/>Vunim liceat condemnato ad mortem se
+            <lb ed="#D" n="47"/>defendere, si possit.
+          </p>
+          <div xml:id="dbzsth-d1x4ck-Dd1e2694">
+            <head xml:id="dbzsth-d1x4ck-Hd1e2696">Summa textus</head>
+            <p xml:id="dbzsth-d1x4ck-d1e2698">
+              <lb ed="#D" n="48"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1x4ck-d1e2703">
+              <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Si sententia est iusta, non est licitum
+              <lb ed="#D" n="50"/>se defendere. Probatur, Nam alias daretur bellum
+              iu<lb ed="#D" n="51" break="no"/>stum ex vrraa parte.
+            </p>
+            <p xml:id="dbzsth-d1x4ck-d1e2713">
+              <lb ed="#D" n="52"/>Secunda conclusio. Si sententia sit iniusta, licitum est se
+              <lb ed="#D" n="53"/>defendere, nisi graue scandalum sequeretur in republica,
+              <lb ed="#D" n="54"/>Rarlo est, quia ture naturae, vnicuique datum est, vim vi
+              <lb ed="#D" n="55"/>repellere.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1x4ck-Dd1e2725">
+            <head xml:id="dbzsth-d1x4ck-Hd1e2727">Commentarium</head>
+            <p xml:id="dbzsth-d1x4ck-d1e2729">
+              <lb ed="#D" n="56"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-d1x4ck-Dd1e2734">
+              <head xml:id="dbzsth-d1x4ck-Hd1e2736">Dubium 1</head>
+              <head xml:id="dbzsth-d1x4ck-Hd1e2738" type="question-title">An innocens damnatus ad mortem per sententiam secundum allegata et probata iustam possit seipsum defendere</head>
+              <p xml:id="dbzsth-d1x4ck-d1e2741">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur circa istas conclusiones, An innocens
+                <lb ed="#D" n="58"/>damnatus ad mortem per sententiam
+                secun<lb ed="#D" n="59" break="no"/>dum allegata, &amp; probata iustam, possit seipsum
+                de<cb ed="#D" n="b"/><lb ed="#D" n="60" break="no"/>¡fendere? Pro parte negatiua arguitur primo. Talis
+                <lb ed="#D" n="61"/>sententia est iusta: sed secundum doctrinam Diui
+                <lb ed="#D" n="62"/>Thomae in prima conclusione, quando sententia est
+                <lb ed="#D" n="63"/>iusta, nemo potest se defendere: ergo, &amp;c. Secundo.
+                <lb ed="#D" n="64"/>Iudex sciens innocentiam damnati per scientiam
+                <lb ed="#D" n="65"/>particularem, potest, imo tenetur exequi
+                senten<lb ed="#D" n="66" break="no"/>tiam datam: ergo innocens non potest se defendere.
+                <lb ed="#D" n="67"/>Patet consequentia! quia alias dabitur bellum
+                iu<lb ed="#D" n="68" break="no"/>stum ex vtraque parte seclusa omni ignorantia.
+                Ter<lb ed="#D" n="69" break="no"/>tio. Si innocens ille defendendo se, percutiat
+                iudi<lb ed="#D" n="70" break="no"/>cem, postea punietur, etiamsi constet de illius
+                in<lb ed="#D" n="71" break="no"/>nocentia, ergo. Quarto. In tali defensione, semper
+                <lb ed="#D" n="72"/>est scandalum, &amp; perturbatio reipublicae: ergo
+                <lb ed="#D" n="73"/>nunquam est licita talis defensio. Pro parte vero
+                af<lb ed="#D" n="74" break="no"/>firmatiua arguitur primo. D. Thom. dicit in
+                secun<lb ed="#D" n="75" break="no"/>da conclusione, quod quando sententia est iniusta,
+                <lb ed="#D" n="76"/>licitum est se defendere: sed in tali casu sententia
+                <lb ed="#D" n="77"/>secundum rem est iniusta, quia fundatur in falsa
+                <lb ed="#D" n="78"/>praesumptione: ergo, &amp;c. Secundo. Licitum est
+                v<lb ed="#D" n="79" break="no"/>nicuique innocenti se defendere, etiam ab altero
+                <lb ed="#D" n="80"/>innocente, qui per ignorantiam inuadit: ergo in
+                <lb ed="#D" n="81"/>illo casu licitum erit innocenti condemnato se
+                de<lb ed="#D" n="82" break="no"/>fendere a iudice, etiam innocenti. Tertio.
+                Innocen<lb ed="#D" n="83" break="no"/>tes, qui sunt in ciuitate, quae in bello iusto
+                impe<lb ed="#D" n="84" break="no"/>titur: possunt se defendere ab illis, qui iuste
+                pu<lb ed="#D" n="85" break="no"/>gnant: ergo etiam in casu posito. Quarto. Si iudex
+                <lb ed="#D" n="86"/>sciat innocentiam damnati, tenetur adhibere
+                om<lb ed="#D" n="87" break="no"/>nem diligentiam ad liherandum illum secluso
+                scan<lb ed="#D" n="88" break="no"/>dalo: ergo vbi non fuerit scandalum, iudex
+                pote<lb ed="#D" n="89" break="no"/>rit dissimulare, &amp; tenebitur, non impugnare
+                in<lb ed="#D" n="90" break="no"/>nocentem: alias erit in bellum iniustum ex parte
+                <lb ed="#D" n="91"/>iudicis. Ad hoc dubium respondet Soto libr. 5. de
+                <lb ed="#D" n="92"/>Iustitia. quaestion. 6. articul. 4. negatiue, sed Victoria
+                <lb ed="#D" n="93"/>praeceptor eiusdem, tenet partem affirmatiuam. Pro
+                <lb ed="#D" n="94"/>decisione, sit
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2828">
+                <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2834">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Nomine iniustae sententiae intelligit Diu.
+                Tho<lb ed="#D" n="97" break="no"/>mas sententiam, quae profertur contra ordinem
+                iu<lb ed="#D" n="98" break="no"/>ris. Probatur, quia comparat illam violentiae
+                latro<lb ed="#D" n="99" break="no"/>num, sententia autem quae profertur secundum
+                al<lb ed="#D" n="100" break="no"/>legata, &amp; probata, non potest comparari
+                violen<lb ed="#D" n="101" break="no"/>tiae latronum, etiamsi detur contra innocentes.
+                <lb ed="#D" n="102"/>Vnde relinquitur, quod nomine sententiae
+                iu<lb ed="#D" n="103" break="no"/>stae, in prima conclusione, intelligit sententiam,
+                <lb ed="#D" n="104"/>quae profertur secundum allegata, &amp; probata,
+                <lb ed="#D" n="105"/>siue detur contra innocentem, siue contra
+                no<lb ed="#D" n="106" break="no"/>centem.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2862">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="108"/>Damnatus innocens potest per se loquendo se
+                <lb ed="#D" n="109"/>defendere in casu dubij propositi. Probatur, quia
+                ta<lb ed="#D" n="110" break="no"/>lis sententia nulla est in foro conscientiae, neque
+                <lb ed="#D" n="111"/>confert verum ius accusatori aut iudici, vt habet
+                <lb ed="#D" n="112"/>communis opinio: ergo per se loquendo poterit
+                <lb ed="#D" n="113"/>condemnatus ille se defendere, nisi obstet aliqua
+                <lb ed="#D" n="114"/>circunstantia boni, vel mali publici. Secundo. Si per
+                <lb ed="#D" n="115"/>talem sententiam ille innocens esset condemnatus
+                <lb ed="#D" n="116"/>poena pecuniaria, poterit adhibere omnem
+                indu<lb ed="#D" n="117" break="no"/>striam, ne soluat pecunias, &amp; abscondere bona sua:
+                <lb ed="#D" n="118"/>ergo in casu vbi agitur de periculo vitae, poterit
+                se<lb ed="#D" n="119" break="no"/>defendere.! Et confirmatur, quia si semel soluerit
+                il<lb ed="#D" n="120" break="no"/>las pecunias, &amp; postea constiterit de illius
+                innocen<lb ed="#D" n="121" break="no"/>tia: tenebitur Fiscus restituere illi bona absque
+                <lb ed="#D" n="122"/>noua sententia: ergo prior sententia nulla fuit, ac
+                <lb ed="#D" n="123"/>per consequens poterit se defendere. Tertio,
+                sen<lb ed="#D" n="124" break="no"/>tentia excommunicationis, quae profertur
+                secun<lb ed="#D" n="125" break="no"/>dum allegata, &amp; probata, fundatur tamen in falsa
+                <pb ed="#D" n="234"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>praesumptione, non obligat in foro conscientiae,
+                <lb ed="#D" n="2"/>&amp; sic excommunicatus poterit se gerere vt non
+                ex<lb ed="#D" n="3" break="no"/>communicatus secluso scandalo, ergo. Eadem est
+                <lb ed="#D" n="4"/>tratio in casu posito. Ex quo sequitur corollarium,
+                <lb ed="#D" n="5"/>quod ille innocens poterit occidere iudicem in
+                <lb ed="#D" n="6"/>sui defensione, secluso scandalo: si vero fuerit
+                <lb ed="#D" n="7"/>scandalum, erit graue peccatum defendere se per
+                <lb ed="#D" n="8"/>vim, &amp; quia semper est eiusmodi scandalum,
+                <lb ed="#D" n="9"/>quando aliquis se defendit in casu proposito: ideo
+                <lb ed="#D" n="10"/>Diu. Thom. non apposuit illam exceptionem in
+                <lb ed="#D" n="11"/>prima conclusione, sed apposuit illam in
+                secun<lb ed="#D" n="12" break="no"/>da conclusione: quia in illo casu multoties non
+                <lb ed="#D" n="13"/>erit scandalum defendere se ab iniquo iudice, &amp;
+                <lb ed="#D" n="14"/>tyranno.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2941">
+                <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in contrarium. Ad primum
+                distin<lb ed="#D" n="16" break="no"/>guo maiorem: sententia illa est iusta secundum
+                alle<lb ed="#D" n="17" break="no"/>gata &amp; probata, quatenus fundatur in falsa
+                presum<lb ed="#D" n="18" break="no"/>prione concedo: sed secundum rem nego. Et ad
+                mi<lb ed="#D" n="19" break="no"/>norem respondetur, quod Diu. Thom. loquutus est
+                <lb ed="#D" n="20"/>vniuersaliter, comprehendendo etiam sententiam
+                <lb ed="#D" n="21"/>iustam secundum allegata &amp; probata: quia semper
+                <lb ed="#D" n="22"/>aut fere est scandalum, si quis se defendat contra
+                <lb ed="#D" n="23"/>huiusmodi sententiam.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2964">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum, nego antecedens. Si iudex
+                pote<lb ed="#D" n="25" break="no"/>rit sine scandalo sententiam non exequi: tunc enim
+                <lb ed="#D" n="26"/>erit bellum iniustum ex parte iudicis.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2974">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium. Concedo antecedens, quia prae
+                su<lb ed="#D" n="28" break="no"/>mitur culpa saltem scandali: sed negatur
+                consequen<lb ed="#D" n="29" break="no"/>tia: quia vt habetur in regula, Sine culpa de regulie
+                <lb ed="#D" n="30"/>iuris in sexto licite potest aliquis puniri, sine culpa
+                <lb ed="#D" n="31"/>non tamen sine causa.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2988">
+                <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Ad quaraum respondetur, quod quando fuerit
+                <lb ed="#D" n="33"/>scandalum, non erit licitum se defendere.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e2996">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta pro parte affirmatiua,
+                concedi<lb ed="#D" n="35" break="no"/>mus intentum, quatenus probant nostram
+                secun<lb ed="#D" n="36" break="no"/>dam conclusionem. Sed tamen circa solutionem ad
+                <lb ed="#D" n="37"/>secundum, disputat Caiet. quaestion. circa
+                condem<lb ed="#D" n="38" break="no"/>natum ad mortem, an possit fugere? Et circa
+                con<lb ed="#D" n="39" break="no"/>demnatum ad portionem veneni, an teneatur illam
+                <lb ed="#D" n="40"/>sumere: &amp; an condemnatus ad mortem famis
+                pos<lb ed="#D" n="41" break="no"/>sit licite comedere.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3018">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Nos autem per propositiones dicemus ad
+                sin<lb ed="#D" n="43" break="no"/>gula. Prima propositio. Licitum est cuilibet fugere
+                <lb ed="#D" n="44"/>de carcere: etiamsi ex fuga illius sequatur aliquod
+                <lb ed="#D" n="45"/>damnum custodibus carceris. Ratio est: quia illud
+                <lb ed="#D" n="46"/>damnum est effectus per accidens, &amp; praeter
+                inten<lb ed="#D" n="47" break="no"/>tionem fugientis, cum ipse vtatur iure suo.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3035">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Secunda propositio. Non est licitum fugere
+                <lb ed="#D" n="49"/>de carcere imougnando custodes. Ratio est, quia
+                <lb ed="#D" n="50"/>hoc esset repugnare iustitiae legali in suis
+                mi<lb ed="#D" n="51" break="no"/>nistris.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3047">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Tertia propositio. Licitum est fugere de
+                carce<lb ed="#D" n="53" break="no"/>re rumpendo vincula, &amp; parietes. Ratio est, quia sic
+                <lb ed="#D" n="54"/>fugiens non facit vim alicui, eo quod vis non fit
+                ni<lb ed="#D" n="55" break="no"/>si creaturae rationali. Vnde quemadmodum
+                dam<lb ed="#D" n="56" break="no"/>natus ad bestias, potest feram occidere: ita etiam
+                <lb ed="#D" n="57"/>detentus in carcere poterit rumpere carcerem,
+                <lb ed="#D" n="58"/>absque illatione violentiae. Ista conclusio est
+                con<lb ed="#D" n="59" break="no"/>tra Gandauum quodlibeto. 9. articulo 25. Dicunt
+                <lb ed="#D" n="60"/>tamen Caietanus, &amp; Soto, quod ita fugiens
+                tene<lb ed="#D" n="61" break="no"/>bitur ad restitutionem damni in carcere illati: sed
+                <lb ed="#D" n="62"/>certe si ille erat condemnatus ad mortem, vel
+                <lb ed="#D" n="63"/>ad abscissionem membri, non tenetur ad aliquam
+                <lb ed="#D" n="64"/>restitutionem: quia erat in extrema
+                necessita<lb ed="#D" n="65" break="no"/>te: in qua omnia sunt communia, sicut non
+                te<lb ed="#D" n="66" break="no"/>neretur ad restitutionem equi, quem fugiendo
+                <lb ed="#D" n="67"/>occidit.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3085">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Quarta propositio. Licitum est consulere
+                in<lb ed="#D" n="69" break="no"/>carcerato, vt fugiat, &amp; dare illi ad hoc industriam,
+                <lb ed="#D" n="70"/>&amp; instrumenta, quibus carcerem frangat. Excipit
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>Caietanus cos, quibus incumbit ex officio, &amp; statu
+                <lb ed="#D" n="72"/>tueri publicam potestatem, vt sunt ministri iustitiae
+                <lb ed="#D" n="73"/>&amp; in republica viri senatores. Ratio Caietani pro
+                <lb ed="#D" n="74"/>ista conclusione est: quia nullus prohibetur a coo.
+                <lb ed="#D" n="75"/>peratione actus, qui licitus est alteri, nisi per
+                ac<lb ed="#D" n="76" break="no"/>cidens ratione status, aut officij: sicut non est
+                lici<lb ed="#D" n="77" break="no"/>tum clerico cooperari ad causam sanguinis iustam
+                <lb ed="#D" n="78"/>Et si quis obijciat contra Caietanum, quod pari
+                ra<lb ed="#D" n="79" break="no"/>tione sequeretur, licitum esse rumpere carcerem, vt
+                <lb ed="#D" n="80"/>incarceratus fugiat: negat consequentiam. Nam
+                di<lb ed="#D" n="81" break="no"/>cit magnam esse differentiam, quod aliquis intus
+                <lb ed="#D" n="82"/>existens rumpat carcerem, vel quod aliquis extra
+                <lb ed="#D" n="83"/>existens rumpat domum carceris. Quia iste
+                offen<lb ed="#D" n="84" break="no"/>dit publicam potestatem immediate: ille autem
+                vti<lb ed="#D" n="85" break="no"/>tur iure fugiendi, &amp; per accidens rumpit carcerem,
+                <lb ed="#D" n="86"/>Hanc sententiam quantum ad secundam partem
+                <lb ed="#D" n="87"/>scilicet, quod est licitum dare instrumenta
+                incarce<lb ed="#D" n="88" break="no"/>rato, reijcit Soto libr. 5. de Iustitia quaest. 6. artic. 4.
+                <lb ed="#D" n="89"/>Dicit namque quod quamuis sit licitum consulere:
+                <lb ed="#D" n="90"/>tamen non est licitum dare illi instrumenta: quia
+                <lb ed="#D" n="91"/>non est licitum rumpere carcerem cum illo: ergo
+                <lb ed="#D" n="92"/>neque instrumenta praestare. Nauarro in Manuali
+                <lb ed="#D" n="93"/>capit. 25. numer. 38. refert vtramque opinionem, &amp;
+                <lb ed="#D" n="94"/>dicit opinionem Caietani esse tolerabilem ex
+                equi<lb ed="#D" n="95" break="no"/>tate quadam: sed opinionem Soti esse veriorem
+                se<lb ed="#D" n="96" break="no"/>cundum iuris rigorem. Et ratio illius est, quia ab
+                <lb ed="#D" n="97"/>omnibus iudicantur peccare infringentes carcerem,
+                <lb ed="#D" n="98"/>vt parent viam fugientibus: ergo etiam dantes ad
+                <lb ed="#D" n="99"/>hoc instrumenta. Sed ex hoc statim sequitur, quod
+                <lb ed="#D" n="100"/>ctiam peccant dantes consilium, &amp; industriam.
+                Pa<lb ed="#D" n="101" break="no"/>tet consequentia: quia magis influunt in effectum
+                <lb ed="#D" n="102"/>dantes consilium, &amp; industriam: quam dantes
+                in<lb ed="#D" n="103" break="no"/>strumenta.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3169">
+                Quamobrem, nobis verior est sententia
+                <lb ed="#D" n="104"/>Caietani: sed eius ratio indiget expofitione.
+                No<lb ed="#D" n="105" break="no"/>tandum ergo primo, quod licet quaedam opera si
+                <lb ed="#D" n="106"/>per se intenta sunt siue vt finis, siue vt medium ad
+                <lb ed="#D" n="107"/>finem sint illicita: efficiuntur licita, quia funt
+                effe<lb ed="#D" n="108" break="no"/>dtus per accidens alicuius bonae actionis. Vt verbi
+                <lb ed="#D" n="109"/>gratia occidere hominem est illicitum vt intentom
+                <lb ed="#D" n="110"/>per se, nisi ab autoritate publica: at vero si quis
+                oc<lb ed="#D" n="111" break="no"/>cidit hominem, exercens defensionem suam cum
+                <lb ed="#D" n="112"/>moderamine inculpatae tutelae: non est illicitum.
+                <lb ed="#D" n="113"/>Similiter si quis fugiens feram, incurrit in
+                homi<lb ed="#D" n="114" break="no"/>nem, &amp; praecipitat illum, non est homicida: quia
+                <lb ed="#D" n="115"/>exercet operationem fugiendi ad quam habebat
+                <lb ed="#D" n="116"/>ius: vnde prae cipitatio fuit effectus per accidens
+                se<lb ed="#D" n="117" break="no"/>quutus ex fuga. Si quis autem in codem casu
+                vi<lb ed="#D" n="118" break="no"/>dens amicum fugientem pra cipitaret eundem
+                ho<lb ed="#D" n="119" break="no"/>minem, vt pararet amico viam: esset homicidia,
+                <lb ed="#D" n="120"/>quia immediate exercet operationem illicitam.
+                Se<lb ed="#D" n="121" break="no"/>cundo notandum, quod aliquando effectus ille, qui
+                <lb ed="#D" n="122"/>est per accidens respectu operantis actionem sibi
+                <lb ed="#D" n="123"/>licitam, efficitur per se intentus respectu alterius, qui
+                <lb ed="#D" n="124"/>intendit adiuuare ad illam actionem, vt in exemplo
+                <lb ed="#D" n="125"/>secundo immediate posito. Ratio est, quia ista
+                fu<lb ed="#D" n="126" break="no"/>ga in illo casu est tantum operatio vnius fugientis,
+                <lb ed="#D" n="127"/>vnde respectu illius, tantum est effectus per
+                acci<lb ed="#D" n="128" break="no"/>dens, praecipitatio hominis:
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3226">
+                <lb ed="#D" n="129"/><milestone ed="#D" unit="p" rend="indent"/> Tertio notandum, non esse verum vniuersaliter
+                <lb ed="#D" n="130"/>vt si alicui est licita operatio, quod cuilibet sit
+                lici<lb ed="#D" n="131" break="no"/>tum operari cum illo, eandem actionem vt
+                concau<lb ed="#D" n="132" break="no"/>sa. Verbi gratia, marito adulterae condemnatae per
+                <lb ed="#D" n="133"/>sententiam iudicis, licitum est illam occidere: &amp;
+                ta<lb ed="#D" n="134" break="no"/>men nemini licitum est occidere illam simul cum
+                <lb ed="#D" n="135"/>illo quamuis sit licitom consulere, vt occidatur, &amp;
+                <lb ed="#D" n="136"/>dare instrumenta. Ratio igitur Caietani, ita
+                intelli<lb ed="#D" n="137" break="no"/>genda est, quod licitum sit adiuuare ad illam
+                opera<lb ed="#D" n="138" break="no"/>tionem, dando consilium, aut instrumenta: non
+                au<lb ed="#D" n="139" break="no"/>tem exercendo eandem actionem. Dicimus ergo,
+                <lb ed="#D" n="140"/>quod cum ipsi incarcerato sit licitum fugere
+                pote<pb ed="#D" n="235"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>rit quilibet consulere, vt fugiat, &amp; dare illi
+                instru<lb ed="#D" n="2" break="no"/>menta, quibus possit parare viam fugae, at nulli
+                li<lb ed="#D" n="3" break="no"/>cebit rumpere carceres, vt incarceratus fugiat.
+                Ra<lb ed="#D" n="4" break="no"/>tio est, quia ista operatio rumpendi carceres, solum
+                <lb ed="#D" n="5"/>erit licita quando fuerit effectus per accidens
+                alte<lb ed="#D" n="6" break="no"/>rius bonae actionis, ad quam homo habet ius.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3272">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Sed est argumentum contra tertiam, &amp; quartam
+                <lb ed="#D" n="8"/>conclusionem. Nam iure ciuili puniuntur poena
+                ca<lb ed="#D" n="9" break="no"/>pitis effractores carcerum, vt patet in l. de his ff. de
+                <lb ed="#D" n="10"/>effractoribus: ergo peccant mortaliter. Patet
+                con<lb ed="#D" n="11" break="no"/>sequentia, nam tanta poena non esset iusta, nisi
+                pro<lb ed="#D" n="12" break="no"/>peccato mortali. Ad hoc dicit Soto vbi supra,
+                <lb ed="#D" n="13"/>quod forte legislatores sequuti sunt opinionem
+                <lb ed="#D" n="14"/>illorum, qui dicunt esse illicitum carceres
+                rumpe<lb ed="#D" n="15" break="no"/>re. Vel secundo potest responderi, &amp; melius, quod
+                <lb ed="#D" n="16"/>leges aliquando praesumunt culpam, etiamsi nulla
+                <lb ed="#D" n="17"/>sit, &amp; ita lex illa praesumit violentiam factam esse
+                <lb ed="#D" n="18"/>custodibus, quod potest colligi ex eo, quod ibidem
+                <lb ed="#D" n="19"/>dicitur, qui conspiratione facta cum caeteris,
+                carce<lb ed="#D" n="20" break="no"/>res effregerint. Vbi insinuatur factam fuisse vim
+                <lb ed="#D" n="21"/>custodibus, &amp; subditur ibidem, qui per
+                negligen<lb ed="#D" n="22" break="no"/>tiam custodum euaserint, leuius puniuntur: quod
+                <lb ed="#D" n="23"/>tamen intelligit Soto, si ruperit vincula, alias,
+                in<lb ed="#D" n="24" break="no"/>quit, iniqua esset punitio.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3315">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3321">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> Condemnatus per sententiam iudicis iustam ad
+                <lb ed="#D" n="27"/>poenam carceris, non potest licite fugere. Ratio est,
+                <lb ed="#D" n="28"/>quia sicut tenetur exulare, qui condemnatur ad
+                <lb ed="#D" n="29"/>exilium, &amp; qui condemnatur, vt non exeat de
+                ciui<lb ed="#D" n="30" break="no"/>tate tenetur non exire: ita etiam, qui
+                condemna<lb ed="#D" n="31" break="no"/>tur ad poenam carceris, tenetur non exire. Ratio
+                <lb ed="#D" n="32"/>huius est, nam quilibet tenetur obedire iustitiae
+                le<lb ed="#D" n="33" break="no"/>gali, in illis actionibus, quas potest licite exercere,
+                <lb ed="#D" n="34"/>ergo etiam &amp;c. Ex hac vniuersalitate excipit Soto
+                <lb ed="#D" n="35"/>contra Caietanum, quando aliquis condemnatur
+                <lb ed="#D" n="36"/>ad carcerem dum morte plectendus erit, tunc enim
+                <lb ed="#D" n="37"/>poterit fugere. Quod probat ratio D. Thomae in
+                <lb ed="#D" n="38"/>solutione ad secundum. Vnde &amp; nos fecimus
+                a<lb ed="#D" n="39" break="no"/>liam exceptionem scilicet, quando quis damnatur
+                <lb ed="#D" n="40"/>ad carcerem perpetuum, vel ad durissimam
+                serui<lb ed="#D" n="41" break="no"/>tutem: vt si damnatur ad triremes. Ratio est, quia
+                <lb ed="#D" n="42"/>carcer perpetuus comparatur morti, vt habetur l.
+                <lb ed="#D" n="43"/>antepenultima. ff. de regulis iuris. Item
+                condem<lb ed="#D" n="44" break="no"/>natio ad triremes est acerbissimum tormentum.
+                <lb ed="#D" n="45"/>Ergo licitum est fugere, si potest absque resistentia
+                <lb ed="#D" n="46"/>administrantium. Item probatur, quia capti in
+                bel<lb ed="#D" n="47" break="no"/>lo iusto possunt licite fugere non obstante, quod
+                <lb ed="#D" n="48"/>sunt serui iure gentium. Ergo &amp; illi, qui
+                numeran<lb ed="#D" n="49" break="no"/>tur in nostro casu.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3377">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Circa praedictas conclusiones. Notandum,
+                <lb ed="#D" n="51"/>quod religiosis non est licitum fugere de carcere,
+                <lb ed="#D" n="52"/>quia illi sponte sua se abdicauerunt libertate
+                vagan<lb ed="#D" n="53" break="no"/>di: quare non debent esse melioris conditionis
+                <lb ed="#D" n="54"/>quantum ad hoc, qui sunt in carcere: quam alij
+                re<lb ed="#D" n="55" break="no"/>ligiosit sed isti non possunt fugere. Ergo neque illi.
+                <lb ed="#D" n="56"/>Hinc excipiunt aliqui, nisi forte ageretur de
+                peri<lb ed="#D" n="57" break="no"/>culo vitae ipsius religiosi: tunc enim licitum esset
+                il<lb ed="#D" n="58" break="no"/>li fugere. Et hoc probat ratio Diui Thomae in
+                so<lb ed="#D" n="59" break="no"/>Iutione ad secundum. Possumus etiam ponere aliam
+                <lb ed="#D" n="60"/>exceptionem, quando religiosus est condemnatus
+                <lb ed="#D" n="61"/>ad perpetuum carcerem, vel ad durissimam poenam
+                <lb ed="#D" n="62"/>tunc enim fugere licebit non ad vagandum, neque
+                <lb ed="#D" n="63"/>ad dimittendum habitum: sed ad quaerendum
+                ali<lb ed="#D" n="64" break="no"/>quod remedium a superiori praelato, vel a summo
+                <lb ed="#D" n="65"/>Pontifice. Ratio huius exceptionis est, quia
+                vide<lb ed="#D" n="66" break="no"/>tur nimis asperu m, &amp; inhumannm, priuare
+                religio<lb ed="#D" n="67" break="no"/>sos recursu ad supremum praelatum in tanta
+                angu<lb ed="#D" n="68" break="no"/>stia constitutosn satis enim erit in fauorem
+                religio<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>nis, &amp; voti solennis, quod non concedamus
+                <lb ed="#D" n="70"/>illis licentiam vagandi, sed quod teneantur
+                re<lb ed="#D" n="71" break="no"/>praesentare se superiori Praelato, aut Pontifici, vt
+                di<lb ed="#D" n="72" break="no"/>ctum est.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3432">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="initial"/> QVARTA CONCLVSIO.
+                <lb ed="#D" n="74"/>Non est licitum condemnare reum, vt ipsemet
+                <lb ed="#D" n="75"/>sumat potionem mortiferam. Probatur', quia
+                ne<lb ed="#D" n="76" break="no"/>mini licet se occidere: at qui illam potionem sumit
+                <lb ed="#D" n="77"/>se occidit, ergo, &amp;c. Quomodo autem
+                vniuersali<lb ed="#D" n="78" break="no"/>ter sit verum, nemini licere se ipsum occidere:
+                ex<lb ed="#D" n="79" break="no"/>plicuimus supra quaestione 04. art. 5. Haec
+                senten<lb ed="#D" n="80" break="no"/>tia est Caietani in hoc loco &amp; Soto libro 5. de
+                lu<lb ed="#D" n="81" break="no"/>stitia quaestione 6. art. 4. cuius oppositum tenuit
+                <lb ed="#D" n="82"/>Victoria in relectione de homicidio. num. 30. quia
+                <lb ed="#D" n="83"/>videbatur sibi quod non magis se occidit qui bibit
+                <lb ed="#D" n="84"/>venenum: quam, qui scandit scalas, vt se applicet
+                <lb ed="#D" n="85"/>ad actionem mortiferam, aut qui extendit collum
+                <lb ed="#D" n="86"/>ad ictum gladij. Item, quia si iudex potest
+                condem<lb ed="#D" n="87" break="no"/>nare reum, vt moriatur per venenum, &amp; cogere
+                il<lb ed="#D" n="88" break="no"/>lum vt aperiat os, &amp; velit, nolit, deglutiat
+                vene<lb ed="#D" n="89" break="no"/>num: non videtur esse ratio sufficiens, quae
+                osten<lb ed="#D" n="90" break="no"/>dat non esse licitum, quod ipsemet hauriat.
+                Ni<lb ed="#D" n="91" break="no"/>hilominus nobis probabilior videtur sententia
+                <lb ed="#D" n="92"/>Caietani, &amp; est communior, &amp; ratio non potest
+                <lb ed="#D" n="93"/>melior afferri, quam illa, quae adducta est: &amp; ad
+                ar<lb ed="#D" n="94" break="no"/>gumentum in contrarium respondetur, quod
+                ascen<lb ed="#D" n="95" break="no"/>dere in scalas, non est actio occisiua, &amp; extendere
+                <lb ed="#D" n="96"/>collum potius est pati, aut parare se ad actionem
+                mor<lb ed="#D" n="97" break="no"/>tis: at vero sumere venenum ex se actio occisiua est.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3490">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod sicut iudex
+                <lb ed="#D" n="99"/>potest per vim decollate reum, ipse autem reus non
+                <lb ed="#D" n="100"/>potest se decollare. Ita non potest reus venenum
+                <lb ed="#D" n="101"/>bibere, nisi forte inuitus, &amp; coactus. Sed maior
+                dif<lb ed="#D" n="102" break="no"/>ficultas est, vtrum sit licitum condemnato ad
+                mor<lb ed="#D" n="103" break="no"/>tem famis, non comedere cibos sibi oblatos?
+                Vide<lb ed="#D" n="104" break="no"/>tur quod teneatur comedere. Primo, nam Diuus
+                <lb ed="#D" n="105"/>Thomas in solutione ad secundum, dicit, quod non
+                <lb ed="#D" n="106"/>comedere esset seipsum occidere. Sed nemini licet
+                <lb ed="#D" n="107"/>seipsum occidere, quin potius tenetur quis propriam
+                <lb ed="#D" n="108"/>vitam tueri, ergo iste talis condemnatus ad
+                mor<lb ed="#D" n="109" break="no"/>tem famis tenetur comedere oblatos sibi cibos, vt
+                <lb ed="#D" n="110"/>propriam vitam tueatur. Secundo. Omnis homo
+                <lb ed="#D" n="111"/>tenetur vitam seruare per sumptionem cibi non
+                <lb ed="#D" n="112"/>prohibiti: sed ipse iudex non prohibet per
+                senten<lb ed="#D" n="113" break="no"/>tiam. vt ipse comedat, sed quod non dentur illi cibi,
+                <lb ed="#D" n="114"/>ergo, &amp;c. Haec sententia est Caietani in hoc loco, &amp;
+                <lb ed="#D" n="115"/>Victoriae vbi supra, numer. 2. Oppositum tenet
+                So<lb ed="#D" n="116" break="no"/>to loco citato: &amp; ratio eius est, quia reus potest non
+                <lb ed="#D" n="117"/>fugere de carcere, etiamsi sit licitum ei fugere, ergo
+                <lb ed="#D" n="118"/>poterit non comedere, etiamsi sit ei licitum
+                come<lb ed="#D" n="119" break="no"/>dere; Non enim videtur, quod magis se occidat iste,
+                <lb ed="#D" n="120"/>quam ille.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3544">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Item, quia non comedere potius est non
+                con<lb ed="#D" n="122" break="no"/>seruare vitam, quam se occidere: sed quando est
+                <lb ed="#D" n="123"/>causa iusta licitum est non conseruare vitam,
+                er<lb ed="#D" n="124" break="no"/>go, &amp;c. Probatur consequentia. Quia satis iusta
+                <lb ed="#D" n="125"/>videtur causa obedire sententiae ex virtute iustitiae
+                <lb ed="#D" n="126"/>legalis.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3561">
+                <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Nihilominus probabilior, &amp; verior videtur
+                <lb ed="#D" n="128"/>opinio domini Caietani: quamuis fortasse posset
+                v<lb ed="#D" n="129" break="no"/>trumque problematice sustineri. Ratio autem
+                no<lb ed="#D" n="130" break="no"/>stra est, quia vix potest responderi ad verba D. Th.
+                <lb ed="#D" n="131"/>allata. Item, quia secundum ompium sententiam,
+                <lb ed="#D" n="132"/>licitum est in illo casu comedere. At vero
+                difficuil<lb ed="#D" n="133" break="no"/>tas est inter Doctores, An sit peccatum mortale
+                <lb ed="#D" n="134"/>non comedere: ergo tutius est comedere, ergo hoc
+                <lb ed="#D" n="135"/>debet facere.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3584">
+                <lb ed="#D" n="136"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum in oppositum nego cousequeque
+                <pb ed="#D" n="236"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>tiam, &amp; est discrimen quod non fugere est
+                expecta<lb ed="#D" n="2" break="no"/>re mortem ab extrinseco infligendam: at vero non
+                <lb ed="#D" n="3"/>comedere, est expectare mortem ab intrinseco
+                effi<lb ed="#D" n="4" break="no"/>ciendam, absque aliqua causa virtutis iusta.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3603">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod non est ibi
+                <lb ed="#D" n="6"/>causa virtutis obedientiae ad iustitiam legalem: quia
+                <lb ed="#D" n="7"/>sententia non praecipit, vt ego non comedam: esset
+                <lb ed="#D" n="8"/>enim iniqua talis sententia: sed tantum praecipit, vt
+                <lb ed="#D" n="9"/>nemo mihi cibos ministret.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3617">
+                Sed contra, ergo alij
+                te<lb ed="#D" n="10" break="no"/>nentur dare illi cibum. Patet sequela. Quia licitum
+                <lb ed="#D" n="11"/>est illi date cibum, &amp; ille est in extrema
+                neces<lb ed="#D" n="12" break="no"/>sitate, ergo tenentur. Respondetur, nego
+                seque<lb ed="#D" n="13" break="no"/>lam &amp; consequentiam: &amp; ratio est, quia sententia
+                <lb ed="#D" n="14"/>prohibet dare cibos condemnato, &amp; quamuis per
+                <lb ed="#D" n="15"/>se non obliget nisi ministros iustitiae ad
+                exequutio<lb ed="#D" n="16" break="no"/>nem sententiae: tamen ipso facto deobligat omnes
+                <lb ed="#D" n="17"/>alios, ita vr non teneantur succurrere illi damnato,
+                <lb ed="#D" n="18"/>&amp; liceat illis permittere, vt sententia
+                exequutioni<lb ed="#D" n="19" break="no"/>mandetur. De qua re vide D. Thom. 2. 2, quaest.
+                <lb ed="#D" n="20"/>31. artic. 2. ad tertium, vbi dicitur, quod non
+                te<lb ed="#D" n="21" break="no"/>nemur dare cibum ei, qui secundum iustitiam
+                pati<lb ed="#D" n="22" break="no"/>tur famem.
+              </p>
+              <p xml:id="dbzsth-d1x4ck-d1e3648">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Sed adhuc superest difficultas circa eandem
+                so<lb ed="#D" n="24" break="no"/>lutionem ad secundum, An teneatur fugere
+                dam<lb ed="#D" n="25" break="no"/>natus ad mortem, si commode potest? Videtur,
+                <lb ed="#D" n="26"/>quod teneatur. Nam D. Thom. dicit, Nemo ita
+                <lb ed="#D" n="27"/>condemnatur, vt ipse sibi inferat mortem, sed vt
+                <lb ed="#D" n="28"/>mortem patiatur: &amp; ideo non tenetur facere id,
+                vn<lb ed="#D" n="29" break="no"/>de mors sequitur, quod est manere in loco vnde
+                <lb ed="#D" n="30"/>ducatur ad mortem. Hinc infertur, quod manere
+                <lb ed="#D" n="31"/>in illo loco esset seipsum interficere, ergo &amp;c.
+                Res<lb ed="#D" n="32" break="no"/>pondetur, quod D. Thom. duo dicit, Alterum est
+                <lb ed="#D" n="33"/>quod nemo potest ita condemnari, vt seipsum
+                in<lb ed="#D" n="34" break="no"/>terficiat: alterum est, quod potest obligari, vt
+                patia<lb ed="#D" n="35" break="no"/>tur mortem. Ex hoc secundo infert D. Thom. quod
+                <lb ed="#D" n="36"/>licitum est fugere, &amp; quod non tenetur manere in
+                <lb ed="#D" n="37"/>carcere, quando potest fugere sine resistentia ad
+                <lb ed="#D" n="38"/>ministros iustitiae. Et ratio est, quia tunc ipsum
+                <lb ed="#D" n="39"/>manere non est passio illata a ministro iustitiae,
+                vn<lb ed="#D" n="40" break="no"/>de non tenebitur manere nisi quando per
+                actua<lb ed="#D" n="41" break="no"/>lem actionem cogitur manere. Et haec de ista
+                quae<lb ed="#D" n="42" break="no"/>stione.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

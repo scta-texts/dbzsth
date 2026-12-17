@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 49</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 49</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="452"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a3d4jl"><!-- p1q49 -->
+        <head xml:id="dbzsth-a3d4jl-Hd1e101">Quaestio 49</head>
+        <head xml:id="dbzsth-a3d4jl-Hd1e103" type="question-title">De causa mali</head>
+        <p xml:id="dbzsth-a3d4jl-d1e106">
+          <lb ed="#D" n="25"/>QVAESTIO XLIX.
+          <lb ed="#D" n="26"/>De causa mali.
+        </p>
+        <div xml:id="dbzsth-a3d4jl-Dd1e113">
+          <head xml:id="dbzsth-a3d4jl-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a3d4jl-Hd1e117" type="question-title">Utrum bonum possit esse causa mali</head>
+          <p xml:id="dbzsth-a3d4jl-d1e120">
+            <lb ed="#D" n="27"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="28"/>Ftrum bonum possit esse causa mali?
+          </p>
+          <div xml:id="dbzsth-a3d4jl-Dd1e127">
+            <head xml:id="dbzsth-a3d4jl-Hd1e129">Summa textus</head>
+            <p xml:id="dbzsth-a3d4jl-d1e131">
+              <lb ed="#D" n="29"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e136">
+              <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="initial"/> Prima condusio affirmatiua. Bonum per accidens est
+              <lb ed="#D" n="31"/>causa mali. Ratio est. Quia esse causam non potest
+              con<lb ed="#D" n="32" break="no"/>uenire nisi bono, quia nihil est causa nisi inquantum ens,
+              <lb ed="#D" n="33"/>quod inquantum huiusmodi semper est bonum, ergo.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e148">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Bonum est causa materialis mali,
+              <lb ed="#D" n="35"/>videlicet, subiectum mali. Probatur ex quaest. praeced. art.
+              <lb ed="#D" n="36"/>4. vbi diffinitum est bonum esse subiectum mali.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e158">
+              <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Malum non habet causam
+              forma<lb ed="#D" n="38" break="no"/>lem, vel finalem. Ratio est. Quia malum est priuatio
+              for<lb ed="#D" n="39" break="no"/>mae, &amp; priuatio ordinis ad finem debitum, ergo.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e169">
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio. Malum habet causam agentem, non
+              <lb ed="#D" n="41"/>per se, sed per accidens. Ratio est. Quia causa efficiens
+              sem<lb ed="#D" n="42" break="no"/>per intendit bonum, ergo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3d4jl-Dd1e180">
+            <head xml:id="dbzsth-a3d4jl-Hd1e182">Commentarium</head>
+            <p xml:id="dbzsth-a3d4jl-d1e184">
+              <lb ed="#D" n="43"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e189">
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="initial"/> De hoc art. videndus est S. Thom. q. 1. de
+              <lb ed="#D" n="45"/>malo. art. 3. Sed notandum est ex D. Thom.
+              <lb ed="#D" n="46"/>3. cont. gen. c. 10. Quod malum quandoque
+              pro<lb ed="#D" n="47" break="no"/>uenit per accidens ex parte effectus, vel ex
+              indispo<lb ed="#D" n="48" break="no"/>sitione materiae, quae non est apta suscipere
+              impres<lb ed="#D" n="49" break="no"/>sionem agentis, &amp; ita contingunt monstra, vel ex
+              <lb ed="#D" n="50"/>parte formae, quae non compatitur secum formam
+              <lb ed="#D" n="51"/>contrariam, &amp; ex hac parte proueniunt
+              corruptio<lb ed="#D" n="52" break="no"/>nes, sicut ad introductionem formae ignis
+              necessa<lb ed="#D" n="53" break="no"/>rio consequitur destructio formae aquae. Alio
+              mo<lb ed="#D" n="54" break="no"/>do potest prouenire malum ex parte agentis,
+              scili<lb ed="#D" n="55" break="no"/>cet ex defectu virtutis ipsius agentis, aut
+              instru<lb ed="#D" n="56" break="no"/>menti, per quod operatur, vt claudicatio in motu
+              <lb ed="#D" n="57"/>progressiuo, quae prouenit ex defectu tibiae.
+              Vtro<lb ed="#D" n="58" break="no"/>que tamen modo malum causatur per accidens a
+              <lb ed="#D" n="59"/>bono, quia non intenditur ab ipso operante, sed
+              <lb ed="#D" n="60"/>consequitur ad eius effectum, vel ex parte materiae,
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="61"/>vel ex parte formae. Si vero posteriori modo
+              con<lb ed="#D" n="62" break="no"/>tingat, causatur per accidens, quatenus ille
+              defe<lb ed="#D" n="63" break="no"/>ctus, qui reperitur in agente per accidens se habet
+              <lb ed="#D" n="64"/>ad illam actionem, defectus enim tibiae per
+              acci<lb ed="#D" n="65" break="no"/>dens se habet respectu virtutis motiuae ad
+              mo<lb ed="#D" n="66" break="no"/>tum progressiuum, &amp; ita claudicatio, quae ex de.
+              <lb ed="#D" n="67"/>fectu tibiae prouenit, per accidens causatur a
+              vir<lb ed="#D" n="68" break="no"/>tute motiua. Hoc posteriori modo contingit
+              ma<lb ed="#D" n="69" break="no"/>lum morale, prouenit enim ex voluntate, quatenus
+              <lb ed="#D" n="70"/>in ipsa voluntate est quidam defectus, scilicet non
+              <lb ed="#D" n="71"/>debita subiectio ad regulam rationis, vt hic explicat
+              <lb ed="#D" n="72"/>D. Thom. ad 3. &amp; solet disputari 1. 2. q. 79. Vide
+              <lb ed="#D" n="73"/>Soto. 1. lib. de. nat. &amp; grat. c. 8. &amp; Cano. in
+              re<lb ed="#D" n="74" break="no"/>lectione de sacramentis in 4. parte.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e262">
+              <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad tertium nota valde,
+              radi<lb ed="#D" n="76" break="no"/>cem omnis peccati, &amp; mali culpae esse liberum
+              ar<lb ed="#D" n="77" break="no"/>bitrium non regulatum recta regula in actu: &amp; hoc
+              <lb ed="#D" n="78"/>non est peccatum, si seorsum consideretur, quia
+              <lb ed="#D" n="79"/>non potest, nec tenetur semper actualiter subijci
+              <lb ed="#D" n="80"/>suae regulae, sed tenetur non operari sine tali
+              subie<lb ed="#D" n="81" break="no"/>ctione, &amp; tunc est peccatum &amp; culpa non subijci,
+              <lb ed="#D" n="82"/>quia tunc est auersio. Affert exemplum S. Thom.
+              <lb ed="#D" n="83"/>super. Artifex cuius manus non est prima regula
+              re<lb ed="#D" n="84" break="no"/>de scindendi non errat, quia non habet semper
+              <lb ed="#D" n="85"/>regulam in manu, sed quia scindit lignum non
+              ha<lb ed="#D" n="86" break="no"/>bens regulam.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e292">
+              <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Aduerte etiam, quod in peccato omissionis est
+              <lb ed="#D" n="88"/>culna non solum, quia non actu se su bijcit regulae,
+              <lb ed="#D" n="89"/>sed quia tenetur operari, &amp; non operatur, in
+              pec<lb ed="#D" n="90" break="no"/>cato vero commissionis, quia operatur homo sine
+              <lb ed="#D" n="91"/>subiectione actuali. Itaque non est differentia inter
+              <lb ed="#D" n="92"/>peccatum omissionis, &amp; commissionis quantum ad
+              <lb ed="#D" n="93"/>rationem auersionis &amp; culpae in communi, sed
+              <lb ed="#D" n="94"/>quantum ad obiectum, ad quod per se
+              conuerti<lb ed="#D" n="95" break="no"/>tur, qui committit, ad quod tamen non necessario
+              <lb ed="#D" n="96"/>&amp; per se conuertitur, qui omittit.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3d4jl-Dd1e319">
+          <head xml:id="dbzsth-a3d4jl-Hd1e321">Articulus 2</head>
+          <head xml:id="dbzsth-a3d4jl-Hd1e323" type="question-title">Utrum Deus sit causa mali</head>
+          <p xml:id="dbzsth-a3d4jl-d1e326">
+            <lb ed="#D" n="97"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="98"/>Vtrum Deus sit causa mali?
+          </p>
+          <div xml:id="dbzsth-a3d4jl-Dd1e333">
+            <head xml:id="dbzsth-a3d4jl-Hd1e335">Summa textus</head>
+            <p xml:id="dbzsth-a3d4jl-d1e337">
+              <lb ed="#D" n="99"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e342">
+              <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Deus est causa mali poenae.
+              Ra<lb ed="#D" n="101" break="no"/>tio est. Ad ordinem vniuersi pertinet ordo
+              iusti<lb ed="#D" n="102" break="no"/>tiae, qui requirit vt peccatoribus poena inferatur,
+              <lb ed="#D" n="103"/>lergo.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e354">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Deus non est causa mali
+              calpae<lb ed="#D" n="105" break="no"/>Ratio est, Malum quod in defectu actionis consistis, semper
+              <lb ed="#D" n="106"/>causatur ex defectu agentis: sed in Deo nullus potest esse
+              de<lb ed="#D" n="107" break="no"/>fectus, ergo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3d4jl-Dd1e367">
+            <head xml:id="dbzsth-a3d4jl-Hd1e369">Commentarium</head>
+            <p xml:id="dbzsth-a3d4jl-d1e371">
+              <lb ed="#D" n="108"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e376">
+              <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="initial"/> Vtraque conclusio est certa secundum fidem
+              <lb ed="#D" n="110"/>&amp; prima probatur ex illo Esa. 45. Ego
+              Do<lb ed="#D" n="111" break="no"/>minus creans lucem &amp; formans tenebras, faciens
+              <lb ed="#D" n="112"/>pacem, &amp; creans malum. &amp; 1. Reg. c. 2. ipse
+              mor<lb ed="#D" n="113" break="no"/>tificat, &amp; viuificat. Si erit malum in ciuitate quod
+              <lb ed="#D" n="114"/>Dominus non fecerit Amos 3.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e393">
+              <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Quidam haeretici qui vocabantur Colluthiani
+              <lb ed="#D" n="116"/>docuerunt contra istam conclusionem, vt refert D.
+              <lb ed="#D" n="117"/>Aug. lib. de haer. c. 65.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e403">
+              <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> Lactantius Firmianus in lib. 2. inst. c. 9. attente
+              <lb ed="#D" n="119"/>legendus est, fauet enim nonnihil huic errori.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e412">
+              <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Nihilominus circa hanc primam conclusionem
+              <lb ed="#D" n="121"/>aduertendum est, quod respectu mali poenae, si
+              lo<lb ed="#D" n="122" break="no"/>quamur in genere moris, Deus est absolute causa, &amp;
+              <lb ed="#D" n="123"/>probatur, quoniam ex sua prouidentia &amp; iustitia
+              <pb ed="#D" n="453"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>infligit poenas pro culpis, &amp; quandoque etiam abs.
+              <lb ed="#D" n="2"/>quae culpa propter gloriam Dei, vt contigit in coeco
+              <lb ed="#D" n="3"/>nato apud Io. c. o. aut propter manifestationem
+              ali<lb ed="#D" n="4" break="no"/>cuius virtutis eximiae, vt contigit Iob.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e437">
+              <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Loquimur autem in praesentia de malo poenae,
+              <lb ed="#D" n="6"/>quod non est simul malum culpae, etenim
+              quan<lb ed="#D" n="7" break="no"/>doque vnum peccatum est poena alterius, vt
+              dixi<lb ed="#D" n="8" break="no"/>mus supra, &amp; tunc illa poena non est volita a Deo,
+              <lb ed="#D" n="9"/>neque Deus est causa illius mali, nisi tantum
+              per<lb ed="#D" n="10" break="no"/>missiue.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e454">
+              Caeterum si loquamur de causalitate per
+              <lb ed="#D" n="11"/>modum naturae, Deus non semper est causa mali
+              <lb ed="#D" n="12"/>poenae, praesertim illius mali, quod prouenit ex
+              de<lb ed="#D" n="13" break="no"/>fectu agentis, vt est claudicatio. Etenim Deus est
+              <lb ed="#D" n="14"/>causa totius entitatis &amp; perfectionis, quae reperitur
+              <lb ed="#D" n="15"/>in quolibet operante; defectus autem &amp;
+              imperfe<lb ed="#D" n="16" break="no"/>ctio non debet referri ad Deum, sed ad causas
+              par<lb ed="#D" n="17" break="no"/>ticulares deficientes. Illius autem mali quod
+              pro<lb ed="#D" n="18" break="no"/>uenit ex parte effectus, videlicet, ex contrarietate
+              <lb ed="#D" n="19"/>formae, eo quod huiusmodi malum non prouenit
+              <lb ed="#D" n="20"/>ex defectu &amp; debilitate agentis, quin potius ex
+              per<lb ed="#D" n="21" break="no"/>fectione &amp; virtute eius (vt aduertit D. Thom. ar.
+              <lb ed="#D" n="22"/>praeced., cuiusmodi est corruptio, Deus dici potest
+              <lb ed="#D" n="23"/>causa per accidens, vt autor naturae. Veruntamen
+              <lb ed="#D" n="24"/>non in eo sensu dicitur causa per accidens
+              huius<lb ed="#D" n="25" break="no"/>modi mali quia contingat praeter eius voluntatem
+              <lb ed="#D" n="26"/>&amp; intentionem, sed quia Deus, vt autor naturae
+              <lb ed="#D" n="27"/>non intendit per se illud malum, sed ratione boni
+              <lb ed="#D" n="28"/>naturalis cui illud malum adiungitur. Corruptio,
+              <lb ed="#D" n="29"/>enim non est volita propter se, sed propter
+              genera<lb ed="#D" n="30" break="no"/>tionem, cui adiungitur. Illorum vero malorum quae
+              <lb ed="#D" n="31"/>contingunt ex defectu agentis, posset etiam dici
+              <lb ed="#D" n="32"/>Deus in hoc eodem sensu causa per accidens
+              remo<lb ed="#D" n="33" break="no"/>ta, solum ex hoc, quod omnis defectus qui
+              reperi<lb ed="#D" n="34" break="no"/>tur in quocunque operante naturaliter, tandem
+              <lb ed="#D" n="35"/>prouenit ex aliqua qualitate positiua quae
+              corrum<lb ed="#D" n="36" break="no"/>pit aliam qualitatem sibi contrariam, quae
+              pertine<lb ed="#D" n="37" break="no"/>bat ad bonam dispositionem illius causae naturalis.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e515">
+              <lb ed="#D" n="38"/>Quocirca sicut corruptio aque in generatione ignis
+              <lb ed="#D" n="39"/>tribuitur Deo, vt causae per accidens, ita defectus
+              <lb ed="#D" n="40"/>virtutis tibiae, ex quo prouenit claudicatio, potest
+              <lb ed="#D" n="41"/>enam tanquam ad causam remotam reduci ad
+              <lb ed="#D" n="42"/>Deum. Et haec est ratio propter quam potest esse
+              <lb ed="#D" n="43"/>Deus causa moralis cuiuscunque defectus naturae,
+              <lb ed="#D" n="44"/>quia potest esse causa naturalis saltim per accidens
+              <lb ed="#D" n="45"/>cuiuscunque naturalis defectus, &amp; ita potest illos
+              <lb ed="#D" n="46"/>rererre ad finem moralem.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e537">
+              <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> Secunda etiam conclusio est de fide, &amp;
+              mani<lb ed="#D" n="48" break="no"/>festior, quam quae probatione egeat. Nam si Deus
+              <lb ed="#D" n="49"/>est causa peccati, &amp; mali culpae, Deus esset contra
+              <lb ed="#D" n="50"/>e. Sed probatur Rom. 9. Nunquid iniquitas est
+              <lb ed="#D" n="51"/>apud Deum? Absit. Et alibi, Quae conuentio lucis
+              <lb ed="#D" n="52"/>ad tenebras? Et Sap. 11. Nihil odisti eorum quae
+              fe<lb ed="#D" n="53" break="no"/>cisti. Et C. 14. Odio sunt Deo impius &amp; impietas
+              e<lb ed="#D" n="54" break="no"/>ius, ergo Deus non est causa mali culpae. Probatur
+              <lb ed="#D" n="55"/>Osee. 13. Perditio tua Israel, tantummodo in me
+              <lb ed="#D" n="56"/>auxilium tuum. Vbi est aduertendum quod
+              respe<lb ed="#D" n="57" break="no"/>ctu mali culpae, Deus nullo modo est causa, neque
+              <lb ed="#D" n="58"/>per se, neque per accidens, quoniam tota ratio mali
+              <lb ed="#D" n="59"/>hutusmodi consequitur ex defectu voluntatis, &amp;
+              <lb ed="#D" n="60"/>non ex entitate eius positiua, quam habet ipsa
+              vo<lb ed="#D" n="61" break="no"/>luntas a Deo, neque Deus est causa huius mali
+              in<lb ed="#D" n="62" break="no"/>directe, quod pure negatiue se habet quatenus non
+              <lb ed="#D" n="63"/>confert auxilium efficax, quo posito non
+              sequere<lb ed="#D" n="64" break="no"/>tur malum culpae quoniam impediretur a Deo. At
+              <lb ed="#D" n="65"/>quoniam Deus non tenetur conferre istud
+              auxi<lb ed="#D" n="66" break="no"/>lium, non est concedendum, quod sit ipse causa
+              <lb ed="#D" n="67"/>mali indirecte, quoniam causa indirecta alicuius
+              <lb ed="#D" n="68"/>effectus apud morales philosophos, illa
+              cense<lb ed="#D" n="69" break="no"/>tur, quae non facit aliquod opus, vel non impedit,
+              <lb ed="#D" n="70"/>quando potest, &amp; tenetur facere vel impedire.
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>¡ Circaustum articulum duplex poterat esse
+              ditpu<lb ed="#D" n="72" break="no"/>tatio. Altera Metaphysica, quomodo, scilicet, cum
+              <lb ed="#D" n="73"/>Deus sit causa omnis entitatis, &amp; peccatum sit
+              ma<lb ed="#D" n="74" break="no"/>lum morale, quod est aliquod positiuum, vt S.
+              <lb ed="#D" n="75"/>Thomas, supra q 48. ar. i. ad secundum docuit,
+              <lb ed="#D" n="76"/>quod non sit Deus causa peccati? Altera
+              dispu<lb ed="#D" n="77" break="no"/>tatio esset cum Lutheranis, qui blasphemantes
+              <lb ed="#D" n="78"/>aiunt Deum non minus esse causam traditionis
+              <lb ed="#D" n="79"/>Iudae, quam conuersionis Magdalenae. At vtraque
+              <lb ed="#D" n="80"/>disputatio locum habet situm in 1. 2. q. 79.
+              Nihilo<lb ed="#D" n="81" break="no"/>minus operaepretium erit hic breuiter quaedam
+              an<lb ed="#D" n="82" break="no"/>notare, vnde interim argumenta contra has
+              veri<lb ed="#D" n="83" break="no"/>tates facta possint facile solui. Vide tamen Cano.
+              <lb ed="#D" n="84"/>lib. 2. de locis. c. 4. ad 7. &amp; Soto lib. 1. de nat. &amp;
+              <lb ed="#D" n="85"/>gratia. C. 18.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e627">
+              <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Nota ergo primo, quod malum in genere
+              signi<lb ed="#D" n="87" break="no"/>ficat formaliter priuationem &amp; non aliquid
+              posi<lb ed="#D" n="88" break="no"/>tiuum, iam hoc artic. 1. q. 48. diximus.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e638">
+              <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo quod priuatio dupliciter solet
+              <lb ed="#D" n="90"/>distingui in naturalibus ab alia priuatione. Vno
+              <lb ed="#D" n="91"/>modo ex parte formae qua priuat v. g caecitas &amp;
+              <lb ed="#D" n="92"/>surditas. Altero modo ex parte formae ad quam
+              ne<lb ed="#D" n="93" break="no"/>cessario consequitur talis priuatio. v. g. infirmitas
+              <lb ed="#D" n="94"/>est priuatio sanitatis, sed alia est infirmitas
+              para<lb ed="#D" n="95" break="no"/>Iysis, alia hydropesiae ex differentia humoris, ad
+              <lb ed="#D" n="96"/>quem sequitur priuatio sanitatis.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e659">
+              <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Nota tertio quod omnia peccata quae sunt
+              ma<lb ed="#D" n="98" break="no"/>la moraliter conueniunt in hoc, quod sunt
+              priua<lb ed="#D" n="99" break="no"/>tiones boni moralis, scilicet conformitatis ad
+              re<lb ed="#D" n="100" break="no"/>ctam rationem, &amp; legem Dei, per quam
+              priuatio<lb ed="#D" n="101" break="no"/>nem homo auertitur a Deo. Ex hac ergo parte non
+              <lb ed="#D" n="102"/>distinguuntur peccata scilicet ex parte formae, qua
+              <lb ed="#D" n="103"/>priuant neque etiam ex parte auersionis, sed
+              diffe<lb ed="#D" n="104" break="no"/>rentia est ex parte conuersionis ad bonum
+              particu<lb ed="#D" n="105" break="no"/>lare creatum, cui annexa est priuatio rectitudinis
+              <lb ed="#D" n="106"/>respectu voluntatis creatae cui est prohibitum tale
+              <lb ed="#D" n="107"/>obiectum. Vbi enim non est lex nec praeuaricatio.
+              <lb ed="#D" n="108"/>Tale ergo obiectum quamuis bonum sit
+              naturali<lb ed="#D" n="109" break="no"/>ter v. g. delectatio dicitur malum moraliter idest
+              <lb ed="#D" n="110"/>respectu voluntatis, cui prohibitum est. Et actus
+              <lb ed="#D" n="111"/>voluntatis ad tale obiectum dicitur malus mora
+              li<lb ed="#D" n="112" break="no"/>ter, quatenus procedit a voluntate libera, cui lex
+              <lb ed="#D" n="113"/>est ne velit tale obiectum, Itaque qui dicit malum
+              <lb ed="#D" n="114"/>actum moralem, non solum dicit priuationem, sed
+              <lb ed="#D" n="115"/>actum positiuum rectae rationi difformem
+              secun<lb ed="#D" n="116" break="no"/>dum speciem moris.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e706">
+              <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Est ergo difficultas in hoc quomodo malum
+              <lb ed="#D" n="118"/>morale possit esse aliquid positiuum cuius Deus
+              <lb ed="#D" n="119"/>non sit causa, vel si est causa, videtur etiam quod
+              <lb ed="#D" n="120"/>sit causa peccati. Ad hoc aliqui asserunt, quod
+              pec<lb ed="#D" n="121" break="no"/>catum solam priuationem dicit formaliter, cuius
+              <lb ed="#D" n="122"/>Deus non est causa, &amp; ideo nec peccati. Sed haec
+              <lb ed="#D" n="123"/>solutio vera est de malo culpae in genere, &amp;
+              secun<lb ed="#D" n="124" break="no"/>dum hanc considerationem non differunt
+              pecca<lb ed="#D" n="125" break="no"/>tum omissionis, &amp; commissionis. Item non sunt
+              <lb ed="#D" n="126"/>species peccatorum multiplicande.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e731">
+              <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Alij vero dicunt quod quamuis peccatum
+              com<lb ed="#D" n="128" break="no"/>missionis &amp; species peccatorum importent aliquid
+              <lb ed="#D" n="129"/>aliud formaliter quam priuationem, &amp; Deus sit
+              <lb ed="#D" n="130"/>causa omnis rei positiuae in peccato, sed quia non
+              <lb ed="#D" n="131"/>est causa priuationis, ideo non est causa peccati. At
+              <lb ed="#D" n="132"/>isti non considerant actionem malam, nisi vt res
+              <lb ed="#D" n="133"/>quaedam est, &amp; natura, sed priuationem considerant,
+              <lb ed="#D" n="134"/>vt est priuatio boni moralis, &amp; non naturalis.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e752">
+              <lb ed="#D" n="135"/><milestone ed="#D" unit="p" rend="indent"/> Alij igitur, inter quos est Magister Cano. supra
+              <lb ed="#D" n="136"/>considerant &amp; obiectum &amp; actum peccati in specie
+              <lb ed="#D" n="137"/>non solum secundum naturalem entitatem, sed
+              <lb ed="#D" n="138"/>moraliter. Et dicunt quod non solum priuatio &amp;
+              <lb ed="#D" n="139"/>auersio a bono rationis &amp; legis est malum morale,
+              <lb ed="#D" n="140"/>cuius est causa liberum arbitrium, sed conuersio
+              <pb ed="#D" n="454"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>ipsa positiua, &amp; obiectum ad quod conuertitur, est
+              <lb ed="#D" n="2"/>malum secundum speciem moris, habens
+              diffor<lb ed="#D" n="3" break="no"/>mitatem positiuam, cuius Deus non est causa, sed
+              <lb ed="#D" n="4"/>voluntas creata. Nec putant esse inconueniens
+              da<lb ed="#D" n="5" break="no"/>ri aliquid morale positiuum, cuius Deus non sit
+              <lb ed="#D" n="6"/>causa moralis, quia nec consulit, nec praecipit, nec
+              <lb ed="#D" n="7"/>instigat sed prohibet potius, quamuis permittat. Et
+              <lb ed="#D" n="8"/>quia non tenetur Deus non permittere, ideo non
+              <lb ed="#D" n="9"/>est causa moralis talis actus moralis. Solent afferri
+              <lb ed="#D" n="10"/>exempla ad explicandum, quomodo Deus cum sit
+              <lb ed="#D" n="11"/>causa actionis in esse naturae &amp; rei, non tamen sit
+              <lb ed="#D" n="12"/>causa moralis v. g. cum quis claudicat actu
+              claudica<lb ed="#D" n="13" break="no"/>re non solum includit priuationem, sed etiam
+              mo<lb ed="#D" n="14" break="no"/>tum difformem positiue &amp; contrarium rectae
+              am<lb ed="#D" n="15" break="no"/>bulationi. Sic ergo defectus huius motus, &amp;
+              dif<lb ed="#D" n="16" break="no"/>formitas non refertur ad virtutem motiuam, sed
+              <lb ed="#D" n="17"/>ad curuitatem cruris, ita difformitas actionis, quae
+              <lb ed="#D" n="18"/>est peccatum, non refertur in Deum, sed in
+              vo<lb ed="#D" n="19" break="no"/>luntatem, quae non subijcitur regulae &amp; operatur.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e814">
+              <lb ed="#D" n="20"/>Item aliter explicatur, Deus est causa
+              ambulatio<lb ed="#D" n="21" break="no"/>nis, &amp; tamen non ambulat, quia ambulare
+              impor<lb ed="#D" n="22" break="no"/>tat relationem ad causam in qua recipitur talis
+              mo<lb ed="#D" n="23" break="no"/>tus in subiecto, sic quamuis Deus sit causa
+              natura<lb ed="#D" n="24" break="no"/>lis actus, qui est moraliter malus, quatenus
+              pro<lb ed="#D" n="25" break="no"/>cedit a voluntate creata non subiecta regulae, non
+              <lb ed="#D" n="26"/>tamen est causa moralis, &amp; ideo non peccat, quia
+              <lb ed="#D" n="27"/>peccare importat actum existentem in voluntate, a
+              <lb ed="#D" n="28"/>qua procedit, faciente contra legem. Explicatur
+              <lb ed="#D" n="29"/>hoc amplius. Si esse causam ambulandi, &amp;
+              ambu<lb ed="#D" n="30" break="no"/>lare, esset idem, Deus non esset causa ambulandi,
+              <lb ed="#D" n="31"/>quia non potest ambulare. Cum ergo quidquid est
+              <lb ed="#D" n="32"/>causa peccati, peccet: quia causam esse peccati,
+              sig<lb ed="#D" n="33" break="no"/>nificat esse causam moralem, cum ipsum peccatum
+              <lb ed="#D" n="34"/>sit effectus moralis, quatenus peccati nomine
+              si<lb ed="#D" n="35" break="no"/>gnificatur, consequens est vt quamuis Deus sit
+              cau<lb ed="#D" n="36" break="no"/>sa ipsius actus, secundum quod natura quaedam est,
+              <lb ed="#D" n="37"/>non tamen sit causa peccati, nec per accidens
+              qui<lb ed="#D" n="38" break="no"/>dem, quia ille defectus boni moralis non
+              consequi<lb ed="#D" n="39" break="no"/>tur ad aliquid, quod Deus per se velit, sed sequitur
+              <lb ed="#D" n="40"/>ad aliquod bonum, quod voluntas creata per se
+              <lb ed="#D" n="41"/>intendit, ipsa enim voluntas est, quae operatur,
+              <lb ed="#D" n="42"/>sine subiectione ad suam regulam. Et hic modus
+              <lb ed="#D" n="43"/>dicendi pro praesenti loco sufficiat.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3d4jl-Dd1e872">
+          <head xml:id="dbzsth-a3d4jl-Hd1e874">Articulus 3</head>
+          <head xml:id="dbzsth-a3d4jl-Hd1e876" type="question-title">Utrum sit unum summum malum quod est causa omnis mali</head>
+          <p xml:id="dbzsth-a3d4jl-d1e879">
+            <lb ed="#D" n="44"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="45"/>Vtrum sit vnum summum malum, quod
+            <lb ed="#D" n="46"/>est causa omnis mali?
+          </p>
+          <div xml:id="dbzsth-a3d4jl-Dd1e888">
+            <head xml:id="dbzsth-a3d4jl-Hd1e890">Summa textus</head>
+            <p xml:id="dbzsth-a3d4jl-d1e892">
+              <lb ed="#D" n="47"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e897">
+              <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est negatiua, &amp; certa secundum fidem &amp;
+              <lb ed="#D" n="49"/>oppsitum est error Manichaeorum contra quem supra
+              <lb ed="#D" n="50"/>dictum est. Item probatur ex articulo praecedenti,
+              <lb ed="#D" n="51"/>vbi definitum est, Deum esse causam mali poenae.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3d4jl-Dd1e910">
+            <head xml:id="dbzsth-a3d4jl-Hd1e912">Commentarium</head>
+            <p xml:id="dbzsth-a3d4jl-d1e914">
+              <lb ed="#D" n="52"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3d4jl-d1e919">
+              <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="initial"/> Circa solutionem ad secundum notat Caietan.
+              <lb ed="#D" n="54"/>quod quamuis artic. vltimo quaestionis
+              prae<lb ed="#D" n="55" break="no"/>cedentis dictum sit, quod malum culpae opponitur
+              <lb ed="#D" n="56"/>proprie bono increato, non vt in nobis, sed vt in
+              <lb ed="#D" n="57"/>seipso, hic autem dicitur quod bono increato
+              nul<lb ed="#D" n="58" break="no"/>lum malum opponitur. Haec tamen duo non
+              con<lb ed="#D" n="59" break="no"/>tradicunt sibi, quoniam hic intelligitur de formali
+              <lb ed="#D" n="60"/>oppositione, quae est inter ea, quae sunt circa idem
+              <lb ed="#D" n="61"/>subiectum, at artic. citato fit sermo de oppositione
+              <lb ed="#D" n="62"/>obiectiua, &amp; sic peccatum opponitur Deo. Circa
+              <lb ed="#D" n="63"/>solutionem ad quintum nota quod in Psab u.
+              cau<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>sam quare sint plures iniqui, quam boni, reijcit
+              Da<lb ed="#D" n="65" break="no"/>uid in profunditatem diuinae prouidentiae quae sic
+              <lb ed="#D" n="66"/>voluit permittere, ait enim. Secundum altitudinem
+              <lb ed="#D" n="67"/>tuam, multiplicasti filios hominum. Et Paulus
+              Ro<lb ed="#D" n="68" break="no"/>ma. C. 11. O altitudo diuitiarum &amp;c.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

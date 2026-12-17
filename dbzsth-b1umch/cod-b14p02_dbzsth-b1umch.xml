@@ -1,0 +1,1673 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 70</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 70</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="70"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b1umch"><!-- p1q70 -->
+        <head xml:id="dbzsth-b1umch-Hd1e101">Quaestio 70</head>
+        <head xml:id="dbzsth-b1umch-Hd1e103" type="question-title">De opere ornatus quantum ad quartam diem</head>
+        <p xml:id="dbzsth-b1umch-d1e106">
+          <lb ed="#D" n="95"/>QVAESTIO LXX.
+          <lb ed="#D" n="96"/>De opere ornatus quantum ad
+          <lb ed="#D" n="97"/>quartam diem.
+        </p>
+        <p xml:id="dbzsth-b1umch-d1e115">
+          <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="initial"/> Consequenter considerandum est de opere ot.
+          <lb ed="#D" n="99"/>natus. Et primo de singulis diebus secundum
+          <lb ed="#D" n="100"/>se. Secundo, de omnibus diebus in communi.
+        </p>
+        <div xml:id="dbzsth-b1umch-Dd1e125">
+          <head xml:id="dbzsth-b1umch-Hd1e127">Articulus 1</head>
+          <head xml:id="dbzsth-b1umch-Hd1e129" type="question-title">Utrum luminaria debuerint produci quarta die</head>
+          <p xml:id="dbzsth-b1umch-d1e132">
+            <lb ed="#D" n="101"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="102"/>Vtrum luminaria debuerint priduci quana dit.
+          </p>
+          <div xml:id="dbzsth-b1umch-Dd1e139">
+            <head xml:id="dbzsth-b1umch-Hd1e141">Summa textus</head>
+            <p xml:id="dbzsth-b1umch-d1e143">
+              <lb ed="#D" n="103"/>SVMMA TEXTVS
+            </p>
+            <p xml:id="dbzsth-b1umch-d1e148">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="initial"/> Ut ppinit D. Thom, triplex apus Dei,
+              cut<lb ed="#D" n="105" break="no"/>tionis, distinctionis, &amp; ornatus, quae
+              expli<lb ed="#D" n="106" break="no"/>cantur in ille Genes. 2 Igiturperfecti sant
+              <lb ed="#D" n="107"/>cali, &amp; terra &amp; omnis omatus coram.
+              <lb ed="#D" n="108"/>Pafetiia scilicet ¿fexdr diinciomon, non
+              <lb ed="#D" n="109"/>e ad intrinseca roele, &amp; tema, per quae ab alijs di
+              <lb ed="#D" n="110"/>singuirurs ornatus vero ad ea, quae suns ab eis distincha:
+              si<lb ed="#D" n="111" break="no"/>cut homo ematur per vestes. Et quia distinctionem efiendir
+              <lb ed="#D" n="112"/>motus localis, ideo ad opus ornatus pertinent illa quae
+              hi<lb ed="#D" n="113" break="no"/>bent motum in calo &amp; in terra.
+            </p>
+            <p xml:id="dbzsth-b1umch-d1e173">
+              <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Hoc supposito, conclusio est affirmatiua. Probatur.
+              Quet<lb ed="#D" n="115" break="no"/>ta die, qua est prima ornatus, debet omnari primum corpus,
+              <lb ed="#D" n="116"/>s: caelum, sicut secunda ornatur aqua, tertit tena, sed ac
+              <lb ed="#D" n="117"/>ornatum caeli pertinent luminaris qua mouentur incell,
+              <lb ed="#D" n="118"/>ergo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b1umch-Dd1e188">
+            <head xml:id="dbzsth-b1umch-Hd1e190">Commentarium</head>
+            <p xml:id="dbzsth-b1umch-d1e192">
+              <lb ed="#D" n="119"/>COMMENTARIVM
+            </p>
+            <div xml:id="dbzsth-b1umch-Dd1e197">
+              <head xml:id="dbzsth-b1umch-Hd1e199">Dubium 1</head>
+              <head xml:id="dbzsth-b1umch-Hd1e201" type="question-title">An conclusio sit vera</head>
+              <p xml:id="dbzsth-b1umch-d1e204">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur circa conclusionem, Arguitur primo
+                <lb ed="#D" n="121"/>contra illam. Sol cum suo motu distinguente
+                <lb ed="#D" n="122"/>lucem a tenebris, &amp; diem a nocte, producitur
+                pri<lb ed="#D" n="123" break="no"/>mo die, vt diximus supra quaestio. 67. artic. 4. sec
+                <lb ed="#D" n="124"/>hoc pertinet ad opus ornatus caeli: ergo male
+                dici<lb ed="#D" n="125" break="no"/>tur quod quarta die debet ornari coelum per
+                lumi<lb ed="#D" n="126" break="no"/>naria. Probatur minor. Illa enim dicuntur
+                pertine<lb ed="#D" n="127" break="no"/>re ad ornatum caeli, quae habent motum in caelo, ve
+                <lb ed="#D" n="128"/>docet D. Thom. hic in articul.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e227">
+                <pb ed="#D" n="71"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Ea quae habent proprium
+                <lb ed="#D" n="2"/>motum in aqua, terra, &amp; aere codem die
+                produ<lb ed="#D" n="3" break="no"/>cuntur quoad substantiam, &amp; quoad suas
+                deter<lb ed="#D" n="4" break="no"/>minatas virtutes ergo similiter in caelo sol, &amp;
+                caete<lb ed="#D" n="5" break="no"/>ra astra in principio creata quoad substantiam,
+                eo<lb ed="#D" n="6" break="no"/>dem tempore debuerunt produci quoad suas
+                de<lb ed="#D" n="7" break="no"/>terminatas virtutes. Confirmatur hoc quoniam
+                <lb ed="#D" n="8"/>ista luminaria secundum communem opinionem,
+                <lb ed="#D" n="9"/>non habent distinctum motum a suis orbibus, vt
+                <lb ed="#D" n="10"/>docet D. Thom. hic ad tertium ex Arist, ergo non
+                <lb ed="#D" n="11"/>pertinent ad ornatum caeli, neque eorum productio
+                <lb ed="#D" n="12"/>conuenienter narratur quarto die. Patet
+                conse<lb ed="#D" n="13" break="no"/>quentia, quia ad ornatum caeli &amp; terrae non
+                perti<lb ed="#D" n="14" break="no"/>nent nisi illa quae habent distinctum motum ab
+                ip<lb ed="#D" n="15" break="no"/>sis, vt patet in arboribus, de quibus hac ratione
+                di<lb ed="#D" n="16" break="no"/>ximus pertinere ad opus distinctionis.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e270">
+                <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Omnia corpora quae per creationem
+                <lb ed="#D" n="18"/>producuntur facta sunt simul in principio, vt
+                dixi<lb ed="#D" n="19" break="no"/>mus supra, ergo &amp; stellae in principio sunt factae.
+                <lb ed="#D" n="20"/>Ergo male dicitur, illas factas esse quarta die: nam
+                <lb ed="#D" n="21"/>acquisitio virtutis cuiusdam accidentalis non
+                suffi<lb ed="#D" n="22" break="no"/>cit vt dicantur tunc factae. Quod probatur, nam
+                <lb ed="#D" n="23"/>quod aqua acquisierit nouum quoddam accidens
+                <lb ed="#D" n="24"/>in sua congregatione (de quo diximus supra) non
+                <lb ed="#D" n="25"/>sufficit vt illa dicatur fieri: vnde in opere secundae
+                <lb ed="#D" n="26"/>diei non dicitur fiat, &amp;caet. ergo idem est de
+                acqui<lb ed="#D" n="27" break="no"/>sitione virtutis accidentalis in stellis.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e298">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Arguitur eodem quarto argumento
+                <lb ed="#D" n="29"/>Di. Thom. in articulo.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e306">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Quinto arguitur. Non omnes stellae sunt in
+                fir<lb ed="#D" n="31" break="no"/>mamento, scilicet octaua sphaera, vt patet de
+                Pla<lb ed="#D" n="32" break="no"/>netis, Sole, &amp; Luna, &amp; alijs: ergo male dicitur, Fiant
+                <lb ed="#D" n="33"/>luminaria in firmamento caeli.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e318">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Sexto arguitur quinto argumento D. Thom.
+                <lb ed="#D" n="35"/>in articulo.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e326">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio dissoluendo varij sunt modi
+                di<lb ed="#D" n="37" break="no"/>cendi. Primus est Augustini Eugubini in sua
+                <lb ed="#D" n="38"/>Cosmopaeia, qui docet quod eisdem duobus
+                die<lb ed="#D" n="39" break="no"/>bus secundo &amp; tertio, quibus Deus distinguebat &amp;
+                <lb ed="#D" n="40"/>perficiebat aquam &amp; terram, simul Deus
+                exorna<lb ed="#D" n="41" break="no"/>bat caelos stellis &amp; luminaribus; &amp; quod dicuntur
+                <lb ed="#D" n="42"/>quarto die facta, quia tunc compleuit Deus illud
+                <lb ed="#D" n="43"/>opus, quod primo die incepit. Inquit enim quod,
+                <lb ed="#D" n="44"/>creato sole primo die, duo ordines rerum simul
+                pul<lb ed="#D" n="45" break="no"/>lularunt, caelestium &amp; terrestrium; quorum
+                vter<lb ed="#D" n="46" break="no"/>que cum explicandus esset a Moyse, nec res simul
+                <lb ed="#D" n="47"/>natas simul posset explicare, sed alterum post
+                alte<lb ed="#D" n="48" break="no"/>rum, ideo aggressus ordinem terrestrium, illum
+                <lb ed="#D" n="49"/>absoluit: &amp; postea reuertitur ad ordinem
+                caele<lb ed="#D" n="50" break="no"/>stium rerum explicandum, qui tamen simul
+                cuu<lb ed="#D" n="51" break="no"/>terrestri condebatur. Ita quando Deus siccabat
+                ari<lb ed="#D" n="52" break="no"/>dam, producebat herbas &amp;c. simul caelum
+                lumina<lb ed="#D" n="53" break="no"/>ribus llustrabar, quibus absolutis &amp; creatis quarta
+                <lb ed="#D" n="54"/>dies absoluta &amp; circumacta est, non in ipsa
+                stel<lb ed="#D" n="55" break="no"/>lae creatae.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e373">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Secundus modus dicendi est Caietani in hoc
+                <lb ed="#D" n="57"/>loco: qui ait quod dicuntur fieri luminaria, quia
+                <lb ed="#D" n="58"/>lux primo die creata, quae erat lux solis describitur
+                <lb ed="#D" n="59"/>distincta in plura illa luminaria siue per
+                diffusio<lb ed="#D" n="60" break="no"/>nem illius lucis, siue quouis alio modo, Ita quod
+                <lb ed="#D" n="61"/>opus quartae diei nullum aliud erit, nisi lucem illam
+                <lb ed="#D" n="62"/>primi diei communicare caeteris luminaribus
+                se<lb ed="#D" n="63" break="no"/>cundum diuersa munia, quae explicantur in litera
+                <lb ed="#D" n="64"/>Genes. Fundat hanc suam positionem in hoc quod
+                <lb ed="#D" n="65"/>in Hebraeo vbi nos legimus, Fiant luminaria,
+                legi<lb ed="#D" n="66" break="no"/>tur, Erit, in singulari, &amp; luminaria, in plurali: vt
+                <lb ed="#D" n="67"/>significetur quod illa primi diei lux, erit ipsa
+                lumi<lb ed="#D" n="68" break="no"/>naria, vel constituet ipsa luminaria in ordine ad haec
+                <lb ed="#D" n="69"/>officia. Atque iuxta hunc modum explicandum est,
+                <lb ed="#D" n="70"/>quod ait Theodoret. quod sicut dic tertia Deus
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>aquas diuisit; ita die quarta lucem illam quam
+                pri<lb ed="#D" n="72" break="no"/>mo die creauit, diuidens vt voluit, luminaria
+                ma<lb ed="#D" n="73" break="no"/>gna &amp; parua in caelo collocauit.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e418">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Tertius modus dicendi supponit astra esse
+                eius<lb ed="#D" n="75" break="no"/>dem speciei cum suis orbibus esseque partes
+                den<lb ed="#D" n="76" break="no"/>siores suorum orbium, quales sunt nodi in tabulis,
+                <lb ed="#D" n="77"/>qui tamen distinguuntur a caeteris partibus tabulae,
+                <lb ed="#D" n="78"/>quia sunt densiores: Sic (inquiunt) astra sunt
+                den<lb ed="#D" n="79" break="no"/>siores partes eiusdem orbis. Atque inde prouenit
+                <lb ed="#D" n="80"/>quod non lucente orbe propter suam raritatem
+                ip<lb ed="#D" n="81" break="no"/>sa luceant propter suam densitatem. Hoc
+                supposi<lb ed="#D" n="82" break="no"/>to, dicunt quidam, quod opus quartae, diei, fuit
+                <lb ed="#D" n="83"/>quasdam partes caeli rarefacere &amp; alias condensare
+                <lb ed="#D" n="84"/>vt ibi fierent astra lucentia super terram.
+                Quomo<lb ed="#D" n="85" break="no"/>do inquiunt in die iudicij magis condensabit
+                ma<lb ed="#D" n="86" break="no"/>teriam solis &amp; lunae rarefactis alijs partibus suorum
+                <lb ed="#D" n="87"/>orbium: vt sol iuxta vaticinium Isaiae c. 30. Luceat
+                <lb ed="#D" n="88"/>septempliciter, propter suam maiorem densitatem.
+                <lb ed="#D" n="89"/>Et luna luceat sicut modo lucet sol, vel ex maiori
+                <lb ed="#D" n="90"/>densitate, vel ex maiori influxu lucis a sole.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e459">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Quartus modus dicendi supponit omnia astra esse
+                <lb ed="#D" n="92"/>diuersarum specierum inter se &amp; cum suis
+                orbi<lb ed="#D" n="93" break="no"/>bus; sed ait quod quarto die ex virtute diuinae
+                om<lb ed="#D" n="94" break="no"/>nipotentiae productae sunt stellae quo ad suam
+                sub<lb ed="#D" n="95" break="no"/>stantiam, vel per creationem, vel ex aliqua
+                praeia<lb ed="#D" n="96" break="no"/>cente materia, in qua (dicunt) virtute latebant astra,
+                <lb ed="#D" n="97"/>ita vt hac ratione merito olim praedixerit Poeta.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e478">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Vix ita limitibus discreuerat omnia certis.
+                <lb ed="#D" n="99"/>Cum quae pressa diu massa latuere sub ipsa
+                <lb ed="#D" n="100"/>Sydera coeperunt toto efferuescere caelo.
+                <lb ed="#D" n="101"/>Ac si dicat Poeta, In materia illa e qua
+                educe<lb ed="#D" n="102" break="no"/>bantur astra veluti latitabant &amp; sua vi &amp; sponte
+                <lb ed="#D" n="103"/>nascebantur &amp; prodibant sicut germina e terra.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e495">
+                <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Quintus modus dicendi est D. Thom. hic ad
+                <lb ed="#D" n="105"/>primum, quod substantia omnium luminarium &amp;
+                <lb ed="#D" n="106"/>eorum essentia fuit primo die de nihilo producta:
+                <lb ed="#D" n="107"/>dicuntur vero fieri quarto die, propterea quod
+                <lb ed="#D" n="108"/>tunc acquisierunt aliquam determinatam virtutem
+                <lb ed="#D" n="109"/>ad aliquos particulares effectus.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e512">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Inter haec diiudicare, difficillimum est.
+                Nihilo<lb ed="#D" n="111" break="no"/>minus cum modestia haec expendemus. Primus
+                <lb ed="#D" n="112"/>modus dicedi non potest esse verus, nam tunc
+                opor<lb ed="#D" n="113" break="no"/>tet fateri, opera distinctionis non praecedere opus
+                <lb ed="#D" n="114"/>ornatus contra communem explicationem
+                san<lb ed="#D" n="115" break="no"/>ctorum. Patet sequela. Nam simul cum
+                forma<lb ed="#D" n="116" break="no"/>tione aquae &amp; terrae ornabatur caelum, simul etiam
+                <lb ed="#D" n="117"/>oportebat fateri opera secundae &amp; tertiae diei non
+                <lb ed="#D" n="118"/>esse ea tantum, quae Scriptura refert, nam &amp; illis
+                <lb ed="#D" n="119"/>diebus condebantur sydera, quod tamen non
+                re<lb ed="#D" n="120" break="no"/>fertur. Tertio. Quia quodlibet corpus simplex
+                <lb ed="#D" n="121"/>vno die ornatur, vt patet in aqua &amp; aere &amp;
+                inter<lb ed="#D" n="122" break="no"/>ra; ergo similiter caelum vno die &amp; non pluribus
+                <lb ed="#D" n="123"/>debuit ornari: eo vel maxime, quod cum iste
+                <lb ed="#D" n="124"/>ornatus procedat ex infinita Dei omnipotentia,
+                <lb ed="#D" n="125"/>quae nescit tarda molimina, non tandiu duraret in
+                <lb ed="#D" n="126"/>eius productione. De secunda sententia postea
+                <lb ed="#D" n="127"/>dicemus.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e555">
+                <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="indent"/> Tertia vero sententia &amp; falsa est, &amp; etiam cius
+                <lb ed="#D" n="129"/>fundamentum falsum est. Est quidem in se falsa,
+                <lb ed="#D" n="130"/>quia vr dicitur Iob 38. Quando disponebat
+                funda<lb ed="#D" n="131" break="no"/>menta terrae laudabant eum astra matutina; ergo
+                si<lb ed="#D" n="132" break="no"/>mulcum terra producta sunt astra, sed terra
+                produ<lb ed="#D" n="133" break="no"/>cta est in principiosergo &amp; astra.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e572">
+                Confirmatur ex his
+                <lb ed="#D" n="134"/>quae supra diximus, omnia corpora fim plicia &amp;
+                in<lb ed="#D" n="135" break="no"/>corruptibilia in principio temporis sunt producta;
+                <lb ed="#D" n="136"/>sed huiusmodi sunt sydera &amp; astra vt patet ex supra
+                <lb ed="#D" n="137"/>dictis; ergo. Et istae rationes ostendunt etiam
+                falsi<lb ed="#D" n="138" break="no"/>tatem quarti modi dicendi. Nam fi quarto die
+                <lb ed="#D" n="139"/>creata sunt astra, non laudarent Deum quando
+                fun<lb ed="#D" n="140" break="no"/>daretur terra, neque vero omnia corpora simplicia
+                <pb ed="#D" n="72"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>simul essent creata. Quod vero fundamentum
+                il<lb ed="#D" n="2" break="no"/>lius tertiae sententiae sit falsum, quod scilicet stellae
+                <lb ed="#D" n="3"/>&amp; orbes sint eiusdem rationis, ostendit Sonzi. 12.
+                <lb ed="#D" n="4"/>Metaphy. quaest. 10. ad tertium. ex diuersitate
+                ef<lb ed="#D" n="5" break="no"/>fectuum contrariorum &amp; diuersorum quos habent.
+                <lb ed="#D" n="6"/>Restat ergo vt explicemus secundum &amp; tertium
+                <lb ed="#D" n="7"/>modum dicendi: &amp; quis ex illis maiorem habeat
+                <lb ed="#D" n="8"/>probabilitatem. Et quidem si secundus modus sic
+                <lb ed="#D" n="9"/>intelligatur, quod quarta die sol communicauit
+                <lb ed="#D" n="10"/>suam lucem stellis: id non videbitur omnino
+                ve<lb ed="#D" n="11" break="no"/>rum, si intelligatur de luce vt sic, &amp; secundum
+                com<lb ed="#D" n="12" break="no"/>munem rationem lucis. Primo. Quia videtur
+                qui<lb ed="#D" n="13" break="no"/>busdam non esse certum, quod stellae &amp; planctae
+                <lb ed="#D" n="14"/>omnes, excepta luna, participent lumen a sole. Si
+                <lb ed="#D" n="15"/>nanque ab illo reciperent lucem, cerneretur in eis
+                <lb ed="#D" n="16"/>incrementum &amp; decrementum, prout magis
+                acce<lb ed="#D" n="17" break="no"/>derent vel recederent a sole, sicut videmus in luna,
+                <lb ed="#D" n="18"/>quod tamen est contra experientiam. Sed haec ratio
+                <lb ed="#D" n="19"/>non st efficax, eo quod luna est corpus opacum:
+                <lb ed="#D" n="20"/>&amp; idcirco in ea nostris aspectibus apparent diuersi
+                <lb ed="#D" n="21"/>vultus. At stellae sunt transparentes, nec terrae
+                vm<lb ed="#D" n="22" break="no"/>bra ad eas pertingit, vt possint eclypsari.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e643">
+                Item
+                <lb ed="#D" n="23"/>quamuis hoc admittamus cum D. Thom. in 2.
+                di<lb ed="#D" n="24" break="no"/>stinct. 15. quaest 1. art. 1. ad quartum sequutus
+                Phi<lb ed="#D" n="25" break="no"/>losophos &amp; Dionysium capitu a. de diuinis
+                nomi<lb ed="#D" n="26" break="no"/>nibus tamen vt patet ex supra dictis, quod lux
+                com<lb ed="#D" n="27" break="no"/>petat astris prius naturae ordine est, quam opera
+                se<lb ed="#D" n="28" break="no"/>cundae vel tertiae diei: nam per lucem fit aliqua
+                di<lb ed="#D" n="29" break="no"/>stinctio corporum lucentium a nobis lucentibus, vt
+                <lb ed="#D" n="30"/>patet in sole, prior autem debet esse distinctio
+                in<lb ed="#D" n="31" break="no"/>corruptibilium partium vniuersi, quales sunt astra,
+                <lb ed="#D" n="32"/>quam distinctio corporum inferiorum: ergo primo
+                <lb ed="#D" n="33"/>die communicata fuit lux ipsis astris secundum
+                <lb ed="#D" n="34"/>communem rationem lucis.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e672">
+                Confirmatur, quia
+                col<lb ed="#D" n="35" break="no"/>latio virtutum generaliter &amp; vniuersaliter
+                influen<lb ed="#D" n="36" break="no"/>tium pertinet ad opus distinctionis, collatio
+                virtu<lb ed="#D" n="37" break="no"/>tum particularium ad determinatos effectus,
+                per<lb ed="#D" n="38" break="no"/>tinet ad opus ornatus, vt docet Diu. Thom saepe;
+                <lb ed="#D" n="39"/>sed lux vt lux habet communem quandam &amp;
+                ge<lb ed="#D" n="40" break="no"/>neralem influentiam supra haec inferiora; ergo
+                il<lb ed="#D" n="41" break="no"/>lius collatio pertinet ad opus distinctionis. Tertio.
+                <lb ed="#D" n="42"/>Quoniam primo die iubetur sol lucere &amp;
+                illumi<lb ed="#D" n="43" break="no"/>nare omnia diaphana; ergo ne ponamus Deum per
+                <lb ed="#D" n="44"/>miraculum impediuisse, ne astra sic a sole
+                illumi<lb ed="#D" n="45" break="no"/>narentur; dicendum est, ea etiam primo die suum
+                <lb ed="#D" n="46"/>lumen a sole recepisse. Si vero intelligatur de luce
+                <lb ed="#D" n="47"/>non secundum communem rationem lucis, sed
+                <lb ed="#D" n="48"/>secundum alias virtutes particulares, (lux
+                e<lb ed="#D" n="49" break="no"/>nim solis est eminenter multiplex virtus) ita vt
+                il<lb ed="#D" n="50" break="no"/>lam suam multiplicem perfectionem, quam
+                emi<lb ed="#D" n="51" break="no"/>nenter &amp; vnite praehabebat Sol, diuisit &amp; sparsit
+                <lb ed="#D" n="52"/>per stellas communicando eis diuersas
+                propricta<lb ed="#D" n="53" break="no"/>tes secundum varias eorum naturas. Sic etiam non
+                <lb ed="#D" n="54"/>improbabilis apparet illa forma explicandi opus
+                <lb ed="#D" n="55"/>quartae diei; imo videtur coincidere cum quinto
+                <lb ed="#D" n="56"/>modo dicendi D. Tho. iuxta ea quae diximus supra
+                <lb ed="#D" n="57"/>quaest. 67. nam tunc formatur sol per collationem
+                <lb ed="#D" n="58"/>determinatae virtutis, non quidem intrinsece, sed
+                <lb ed="#D" n="59"/>extrinsece, quatenus per virtutes particulares
+                <lb ed="#D" n="60"/>communicatas astris determinata est eius virtus
+                v<lb ed="#D" n="61" break="no"/>niuersalis ad particulares effectus producendos: &amp;
+                <lb ed="#D" n="62"/>ratione huius determinatae virtutis, quam tunc
+                ac<lb ed="#D" n="63" break="no"/>cepit modo praedicto dicitur fieri sol, qui antea
+                se<lb ed="#D" n="64" break="no"/>cundum substantiam iam fuerat productus. Quia
+                <lb ed="#D" n="65"/>quaecunque perfectio superaddita alicui rei sufficit
+                <lb ed="#D" n="66"/>vt secundum phrasim Scripturae dicatur illa res
+                <lb ed="#D" n="67"/>fieri, vt dicitur: Haec est Babylon quam ego
+                aedifi<lb ed="#D" n="68" break="no"/>caui, quia eam reparauit. Et ecce ego creo caelos
+                <lb ed="#D" n="69"/>nouos &amp; terram nouam: Quia haec perficiebat. Et
+                <lb ed="#D" n="70"/>Ecclesiastici. 16. Caeli vocantur opera Angelorum,
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>quia Angeli efficiunt in cis aliquid accidentale,
+                <lb ed="#D" n="72"/>scilicet, motum.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e759">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum ergo argumentum respondetur;
+                <lb ed="#D" n="74"/>quod ca quae habent proprium motum in
+                <lb ed="#D" n="75"/>caelo iam perfecto &amp; distincto &amp; in terra iam
+                per<lb ed="#D" n="76" break="no"/>fecta &amp; distincta, dicuntur pertinere ad opus
+                or<lb ed="#D" n="77" break="no"/>natus; &amp; sol &amp; stellae, licet habeant proprium
+                mo<lb ed="#D" n="78" break="no"/>tum in caelo, non tamen in caelo iam distincto &amp;
+                <lb ed="#D" n="79"/>perfecto, sed in caelo quod per lucem stellarum &amp;
+                <lb ed="#D" n="80"/>solis perficitur &amp; distinguitur: &amp; ideo non pertinet
+                <lb ed="#D" n="81"/>illorum productio ad opus ornatus.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e782">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum negatur consequentia. Disparitas
+                <lb ed="#D" n="83"/>est, nam ea quae producuntur in aqua &amp; terra iam
+                <lb ed="#D" n="84"/>distinctis, possunt produci per generationem; Stelle
+                <lb ed="#D" n="85"/>vero non nisi per creationem: opus vero creationis
+                <lb ed="#D" n="86"/>absolutum fuit in principio temporis: &amp; ideo
+                sub<lb ed="#D" n="87" break="no"/>stantia eorum quae creantur, non potuit produci
+                <lb ed="#D" n="88"/>nisi in principio temporis.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e801">
+                Ad confirmationem
+                <lb ed="#D" n="89"/>respondetur, quod ad opus ornatus pertinent ea
+                <lb ed="#D" n="90"/>quae habent vel videntur habere distinctum
+                mo<lb ed="#D" n="91" break="no"/>tum; &amp; quia plantae nec illum habent, nec
+                viden<lb ed="#D" n="92" break="no"/>tur habere; ideo nullo modo pertinent ad opus
+                or<lb ed="#D" n="93" break="no"/>natus. Potest etiam dici, quod satis est vt aliquid
+                <lb ed="#D" n="94"/>pertineat ad opus ornatus, quod moueatur in caelo
+                <lb ed="#D" n="95"/>vel in terra per se vel per accidens; stellae autem
+                <lb ed="#D" n="96"/>mouentur per accidens ad motum suorum orbium,
+                <lb ed="#D" n="97"/>plantae vero nec per se nec per accidens eum alio
+                <lb ed="#D" n="98"/>mouentur.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e825">
+                <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium dictum est, quomodo accidentalis
+                <lb ed="#D" n="100"/>forma superaddita sufficit, vt aliquid dicatur fieri
+                <lb ed="#D" n="101"/>De aqua vero id non dicitur; quoniam acquisiuit
+                <lb ed="#D" n="102"/>suam perfectionem in opere distinctionis per
+                mo<lb ed="#D" n="103" break="no"/>tum localem &amp; congregationem in vnum locum:
+                <lb ed="#D" n="104"/>&amp; hoc non sonat aliquid permanens, verbum
+                au<lb ed="#D" n="105" break="no"/>tem facere aut fieri significat aliquid stabile &amp;
+                f<lb ed="#D" n="106" break="no"/>xum &amp; permanens. Solutio est D. Thom. supra
+                <lb ed="#D" n="107"/>quaest. 69. artic. 1. ad primum.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e849">
+                <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum praeter solutionem D. Thom vide
+                <lb ed="#D" n="109"/>aliam solutionem, quam nos adhibuimus supri
+                <lb ed="#D" n="110"/>quaest. 69. artic. 2. dubio. 1. ad tertium.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e859">
+                <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum Augustinus lib. de Genes. ad
+                lit<lb ed="#D" n="112" break="no"/>teram imperfect. ait, quod sicut totum superius
+                <lb ed="#D" n="113"/>corpus vocamus caelum, licet sint multa corpora
+                <lb ed="#D" n="114"/>caelestia; ita tota aetherea substantia
+                compraehen<lb ed="#D" n="115" break="no"/>dens plura corpora caelestia, vocatur firmamentum
+                <lb ed="#D" n="116"/>caeli: &amp; in hoc firmamento, idest, in istis pluribus
+                <lb ed="#D" n="117"/>orbibus caelestibus, ponuntur stellae, sydera, &amp;
+                Pla<lb ed="#D" n="118" break="no"/>netae. Quomodo autem in Scriptura pro his
+                omni<lb ed="#D" n="119" break="no"/>bus accipiatur dictum est supra.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e882">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum vt respondeamus, prius sciendum
+                <lb ed="#D" n="121"/>est inter alios errores Iudaeorum hunc docuisse in
+                <lb ed="#D" n="122"/>suo Thalmud. ordine. 4. tracta. 6. distinct. 1. Quod
+                <lb ed="#D" n="123"/>Deus a principio solem &amp; lunam fecit aequalis lucis
+                <lb ed="#D" n="124"/>&amp; virtutis, &amp; quod luna appetens singularem
+                ex<lb ed="#D" n="125" break="no"/>cellentiam supra solem, suggessit Deo vt
+                diminue<lb ed="#D" n="126" break="no"/>ret lucem solis, &amp; propterea Deus puniuit cam
+                di<lb ed="#D" n="127" break="no"/>minuendo de luce eius. Postea vero Deus
+                poent<lb ed="#D" n="128" break="no"/>tens de hoc peccato, praecepit Iudaeis vt singulo
+                <lb ed="#D" n="129"/>quoque nouilunio sacrificium expiationis
+                perage<lb ed="#D" n="130" break="no"/>rent, vt expiaretur scelus quod Deus fecit
+                aufe<lb ed="#D" n="131" break="no"/>rendo hoc lumen a luna. Probantque suam
+                sen<lb ed="#D" n="132" break="no"/>tentiam, quia prius dicitur, Fecit Deus duo
+                lumi<lb ed="#D" n="133" break="no"/>naria magna, quasi principio ambo essent aequalia.
+                <lb ed="#D" n="134"/>Sed iste blasphemus error facile depraehenditur.
+                <lb ed="#D" n="135"/>Nam Deus fecit lunam vt praeesset nocti, ergo
+                fe<lb ed="#D" n="136" break="no"/>cit eam cum minori lumine quam habebat sol: alias
+                <lb ed="#D" n="137"/>totum tempus esset dies. Secundo Quoniam, vt
+                di<lb ed="#D" n="138" break="no"/>cetur infra, luminaria caeli sunt inanimata, non
+                er<lb ed="#D" n="139" break="no"/>go potuerunt Deo loqui &amp;c. Quod autem dicitur,
+                <lb ed="#D" n="140"/>Duo luminaria magna, dicitur respectu ad caetera,
+                <pb ed="#D" n="73"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>licet inter fe non sint aequalia. Illud autem quodi
+                <lb ed="#D" n="2"/>addunt de peccato Dei, blasphaemia est.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e940">
+                Ad sextum
+                <lb ed="#D" n="3"/>ergo, Augustinus Eugubinus in sua Cosmopaeia
+                <lb ed="#D" n="4"/>existimat solem &amp; lunam esse maiores omnibus
+                <lb ed="#D" n="5"/>stellis &amp; planeris: alias, inquit, cum tot sint stellae
+                <lb ed="#D" n="6"/>earum lux &amp; color multo esset manifestior
+                homi<lb ed="#D" n="7" break="no"/>nibus.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e953">
+                Item nam ad illuminandum terras sat erant
+                <lb ed="#D" n="8"/>sol &amp; luna, non ergo debuerunt fieri ad haec
+                mu<lb ed="#D" n="9" break="no"/>nia luminaria maiora. Imo dicit solem non esse
+                <lb ed="#D" n="10"/>terra maiorem, qua ad illuminandum eam &amp;
+                to<lb ed="#D" n="11" break="no"/>rum caelum sufficit multo minor magnitudo, sicut
+                <lb ed="#D" n="12"/>&amp; vna parua lucerna totum cubile inclarescit, &amp;
+                v<lb ed="#D" n="13" break="no"/>na parua nubecala nocte incensa subito illuminat
+                <lb ed="#D" n="14"/>circunstantem terram &amp; caelum. Non ergo
+                opor<lb ed="#D" n="15" break="no"/>tuit ad haec collustranda tam immensum efficere
+                <lb ed="#D" n="16"/>solem, ve terra maior esset.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e975">
+                Caeterum contrariam
+                <lb ed="#D" n="17"/>sententiam tenent &amp; Philosophi &amp; Theologi. Nam
+                <lb ed="#D" n="18"/>Plato in Epimenide, ait, Solem totum tota terra
+                <lb ed="#D" n="19"/>maiorem recte nos arbitrari posse. Marcusque
+                il<lb ed="#D" n="20" break="no"/>lum sequutus, ex erhere inquit innumerabiles
+                flam<lb ed="#D" n="21" break="no"/>mae syderum existunt, quorum est princeps sol,
+                <lb ed="#D" n="22"/>omnia clarissima luce collustrans multis partibus
+                <lb ed="#D" n="23"/>maiorque vniuersa terra Et Anaximander solem
+                <lb ed="#D" n="24"/>dicit existimasse. 28. vicibus terra maiorem. Hoc
+                <lb ed="#D" n="25"/>etiam videtur suadere lucis &amp; caloris eius
+                magnitu<lb ed="#D" n="26" break="no"/>do. Rupertus etiam admittit secundum sententias
+                <lb ed="#D" n="27"/>Philosophorum, quod sol est octo vicibus maior
+                <lb ed="#D" n="28"/>terra. Alij teste Caietano dicunt solem ita terram
+                <lb ed="#D" n="29"/>excedere, vt comparata ad illum, sit centesima
+                octo<lb ed="#D" n="30" break="no"/>gesima pars. Luna vero, ad terram, sit vigesima
+                <lb ed="#D" n="31"/>pars. Cicero de natura Deorum ait a priscis
+                Mathe<lb ed="#D" n="32" break="no"/>maticis aliter hoc esse conclusum; &amp; de luna
+                te<lb ed="#D" n="33" break="no"/>statur dimidia parte terrae esse maiorem. Basilius
+                <lb ed="#D" n="34"/>&amp; alij non sibi consentiunt. Quidam ex lutheranis
+                <lb ed="#D" n="35"/>ait solem iuxta Mathematicos continere
+                magnitu<lb ed="#D" n="36" break="no"/>dinem terrae centies sexagies sexcies, terram vero
+                <lb ed="#D" n="37"/>excedere Lunae magnitudinem trigesies nouies.
+                <lb ed="#D" n="38"/>Stellas maiores ait habere magnitudinem terrae
+                <lb ed="#D" n="39"/>centies &amp; septies &amp; ferme sextae vnius. Ex
+                qui<lb ed="#D" n="40" break="no"/>bus videtur sequi quod sol sit maior omnibus
+                stel<lb ed="#D" n="41" break="no"/>lis. Quam sententiam videtur habere D. Thom.
+                <lb ed="#D" n="42"/>qui super Dionysium ca. 4. de diuinis nomini.
+                le<lb ed="#D" n="43" break="no"/>ctio. 3. docet, solem esse maiorem in quantitate
+                <lb ed="#D" n="44"/>omnibus corporibus caelestibus. Quidquid sit de
+                <lb ed="#D" n="45"/>hoc bene respondet D. Tho. ad argumentum, quod
+                <lb ed="#D" n="46"/>illa luminaria dicuntur magna magnitudine
+                vir<lb ed="#D" n="47" break="no"/>tutis non quantitatis. Quanta autem sit virtus
+                So<lb ed="#D" n="48" break="no"/>lis &amp; Lunae explicant eleganter Ambros. Basil, &amp;
+                <lb ed="#D" n="49"/>Chrysostom, in istum locum, &amp; similiter Iunilius.
+                <lb ed="#D" n="50"/>Sed huic sententiae obstat non contemnendum
+                ar<lb ed="#D" n="51" break="no"/>gumentum D. Tho, nam caelum quo superius,
+                tan<lb ed="#D" n="52" break="no"/>to formalius respectu inferioris &amp; maioris
+                vniuer<lb ed="#D" n="53" break="no"/>saliorisque virtutis estergo caetera corpora caelestia
+                <lb ed="#D" n="54"/>superiora Sole debent habere maiorem
+                vniuersa<lb ed="#D" n="55" break="no"/>lioremque virtutem.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1063">
+                Et confirmatur. Quoniam
+                ce<lb ed="#D" n="56" break="no"/>teri caeli suncriores mouentur a superioribus
+                An<lb ed="#D" n="57" break="no"/>gelis, ergo debent habere maiorem &amp; perfectiorem
+                <lb ed="#D" n="58"/>influentiam, non enim fieri potest vt ab Angelo
+                di<lb ed="#D" n="59" break="no"/>gniori emanet virtus imperfectior.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1074">
+                Confirmatur
+                <lb ed="#D" n="60"/>secundo. Nam locus &amp; corpus quo superius &amp;
+                <lb ed="#D" n="61"/>continens alium, eo videtur esse formalius &amp;
+                per<lb ed="#D" n="62" break="no"/>fectius, ergo superiores stellae maioris virtutis erant
+                <lb ed="#D" n="63"/>quam Sol. Caeterum de hoc vide ipsum D. Thom.
+                <lb ed="#D" n="64"/>12. Meth. lectione nona, vbi de hoc disputat.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1087">
+                <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="initial"/> In solutione ad secundum huius art nota, quod
+                <lb ed="#D" n="66"/>licet Philosophi Peripatetici &amp; Astronomi &amp;
+                <lb ed="#D" n="67"/>Doctores Theologi dicant astra moueri ad motum
+                <lb ed="#D" n="68"/>sui orbis, &amp; contrarium putent esse erroneum.
+                Phi<lb ed="#D" n="69" break="no"/>last. Epis. Brixien: tamen, Chrisosto. homil. 6. &amp;
+                <lb ed="#D" n="70"/>B. in Genes. &amp; homil. 12. ad Populum, &amp; Orige.
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>libro 1. Periarch. cap. 7. &amp; Fusebius Emissenus
+                <lb ed="#D" n="72"/>Episcopus &amp; Diodorus Tarsen. Episcopus
+                praece<lb ed="#D" n="73" break="no"/>ptores Chrysostomi super Genes. capite primo. &amp;
+                <lb ed="#D" n="74"/>August. 2. de Genes. ad literam capit. primo. &amp; Dur.
+                <lb ed="#D" n="75"/>in secundum dist. 13. quaest. 3. &amp; Ptolomeus, &amp; alij
+                <lb ed="#D" n="76"/>Astrologi tanquam certum reputant, quod caelo
+                <lb ed="#D" n="77"/>immobiliter permanente astra mouentur per suos
+                <lb ed="#D" n="78"/>eccentricos, &amp; epicielos: sed haec disputatio ad
+                A<lb ed="#D" n="79" break="no"/>strologiam relegetur.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b1umch-Dd1e1129">
+          <head xml:id="dbzsth-b1umch-Hd1e1131">Articulus 2</head>
+          <head xml:id="dbzsth-b1umch-Hd1e1133" type="question-title">Utrum convenienter causa productionis luminarium describatur</head>
+          <p xml:id="dbzsth-b1umch-d1e1136">
+            <lb ed="#D" n="80"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="81"/>Vtrum conuenienter causa productionis
+            <lb ed="#D" n="82"/>luminarium describatur?
+          </p>
+          <div xml:id="dbzsth-b1umch-Dd1e1145">
+            <head xml:id="dbzsth-b1umch-Hd1e1147">Summa textus</head>
+            <p xml:id="dbzsth-b1umch-d1e1149">
+              <lb ed="#D" n="83"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b1umch-d1e1154">
+              <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Probatur. Nam cum sint
+              <lb ed="#D" n="85"/>facta vel propter proprium actum, vel propter
+              a<lb ed="#D" n="86" break="no"/>liam creaturam, vel propter totum vniuersum, vel
+              <lb ed="#D" n="87"/>propter gloriam Dei, conuenienter Moyses vt rudem populum
+              <lb ed="#D" n="88"/>ab idololatria reuocaret, illam solum causam tetigit,
+              secun<lb ed="#D" n="89" break="no"/>dum quam sunt factae propter vtilitatem hominum, ut sic
+              <lb ed="#D" n="90"/>ab eorum cultu illum auocaret: vt habetur Deut. 4.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b1umch-Dd1e1174">
+            <head xml:id="dbzsth-b1umch-Hd1e1176">Commentarium</head>
+            <p xml:id="dbzsth-b1umch-d1e1178">
+              <lb ed="#D" n="91"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b1umch-Dd1e1183">
+              <head xml:id="dbzsth-b1umch-Hd1e1185">Dubium 1</head>
+              <head xml:id="dbzsth-b1umch-Hd1e1187" type="question-title">An conclusio sit vera</head>
+              <p xml:id="dbzsth-b1umch-d1e1190">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur primo circa hanc conclusionem
+                Ar<lb ed="#D" n="93" break="no"/>guitur primo contra illam ex Rup. Iam Deus
+                <lb ed="#D" n="94"/>per seipsum primo die diuiserat inter diem &amp;
+                no<lb ed="#D" n="95" break="no"/>ctem, vel saltim per lucem tunc creatam ergo ad
+                <lb ed="#D" n="96"/>hunc effectum non oportuit producere luminaria.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1204">
+                <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Sol &amp; Luna non tantum illuminant,
+                <lb ed="#D" n="98"/>sed etiam calefaciunt, &amp; mouentur super terram,
+                <lb ed="#D" n="99"/>&amp; gignunt plantas; vnde docet Aristoteles quod in
+                ple<lb ed="#D" n="100" break="no"/>nilunijs noctes sunt calidiores, &amp; in lib. 2. de
+                Gene<lb ed="#D" n="101" break="no"/>ratione demonstrat quomodo secundum varium
+                <lb ed="#D" n="102"/>motum Solis intereant res vel oriantur; ergo cum
+                <lb ed="#D" n="103"/>hoc maxime cedat in vtilitatem hominum, hoc
+                de<lb ed="#D" n="104" break="no"/>beret etiam exprimi. Confirmatur. Quia illud
+                offi<lb ed="#D" n="105" break="no"/>cium: Vt illuminent terram habuit sol primo die, &amp;
+                <lb ed="#D" n="106"/>sequentibus, alias tertia die maneret terra obscura;
+                <lb ed="#D" n="107"/>ergo inconuenienter hoc munus assignatur ei
+                <lb ed="#D" n="108"/>quarto die.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1234">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Tertio Per haec luminaria distinguuntur etiam
+                <lb ed="#D" n="110"/>menses maxime apud Hebraeos, qui illos
+                computa<lb ed="#D" n="111" break="no"/>bant secundum cursum Lunae, male ergo
+                praeter<lb ed="#D" n="112" break="no"/>mittuntur, cum dies, tempora, &amp; anni ponantur
+                di<lb ed="#D" n="113" break="no"/>stingui per haec luminaria.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1249">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="initial"/> Ad haec breuiter respondetur: nam conclusio
+                <lb ed="#D" n="115"/>D. Tho. omnino certa est.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1257">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum ergo aliqui putant solis
+                productio<lb ed="#D" n="117" break="no"/>nem atque distinctionem inter diem &amp; noctem per
+                <lb ed="#D" n="118"/>recapitulationem hic describi, vt simul ponantur
+                <lb ed="#D" n="119"/>omnia luminaria producta &amp; eorum munia. Nam
+                <lb ed="#D" n="120"/>secundum se, dicunt, pertinent ad primum diem,
+                <lb ed="#D" n="121"/>nam pertinent ad distinctionem partium vniuersi,
+                <lb ed="#D" n="122"/>&amp; non significant aliquam virtutem superadditam.
+                <lb ed="#D" n="123"/>Ita Catherinus &amp; Augusti. Eugu. Alij vt Burgen.
+                <lb ed="#D" n="124"/>addit. 1. ad 1. ca Gen. dicunt, quod primo die
+                distin<lb ed="#D" n="125" break="no"/>guitur inter noctem &amp; diem, quia per effusionem
+                <lb ed="#D" n="126"/>&amp; contractionem lucis factam immediate a Deo
+                <lb ed="#D" n="127"/>fiebat illa distinctio noctis &amp; diei: quarta vero die
+                <lb ed="#D" n="128"/>sit illa distinctio per motum proprium ipsorum
+                <lb ed="#D" n="129"/>luminarium: vnde (inquit) in prima die dicitur.
+                <lb ed="#D" n="130"/>Et diuisit Deus lucem a tenebris, &amp;c. hic vero
+                di<lb ed="#D" n="131" break="no"/>citur: Vt diuidant &amp;c. Alij, vt Ambrosius libro 4.
+                <lb ed="#D" n="132"/>Examer. &amp; Gloss. ordinaria ibi, Vt lucerent super
+                <lb ed="#D" n="133"/>terram. Et Aug. quaest. 106. ex vtroque testamento
+                <pb ed="#D" n="74"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>mixtim &amp; Chrys. docent quod Sol quarto die
+                or<lb ed="#D" n="2" break="no"/>bem illustrauit vberiori lumine quam habuit in
+                pri<lb ed="#D" n="3" break="no"/>mo: putant enim quod sicut in aurora lux quidem
+                <lb ed="#D" n="4"/>est, quae tamen augetur &amp; crescit vsque ad
+                meridia<lb ed="#D" n="5" break="no"/>num fulgorem per solis aduentum, quod videtur
+                <lb ed="#D" n="6"/>significari in illo Psigo. Educet sicut lucem iustitiam
+                <lb ed="#D" n="7"/>tuam, &amp; iudicium sicut meridiem, Ita primo die lux
+                <lb ed="#D" n="8"/>quidem erat, sed exigua: per aduentum autem solis
+                <lb ed="#D" n="9"/>aucta est. Similiter inquit Chryso. de Luna, quod
+                <lb ed="#D" n="10"/>nox ante creationem Lunae solum significabat lucis
+                <lb ed="#D" n="11"/>absentiam, &amp; priuationem. Et sumendo isto modo
+                <lb ed="#D" n="12"/>noctem tres noctes praecesserunt formationem
+                Lu<lb ed="#D" n="13" break="no"/>nae.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1332">
+                At vero nox cum quadam sua claritate qualis
+                <lb ed="#D" n="14"/>modo reperitur (inquit) fit a Luna illuminante
+                no<lb ed="#D" n="15" break="no"/>ctem &amp; praesidente illi. Cui consentire etiam
+                vide<lb ed="#D" n="16" break="no"/>tur Basilius &amp; Iunilius Ambro. vero rursus alio
+                <lb ed="#D" n="17"/>modo procedit, quod scilicet Beus duo voluit
+                po<lb ed="#D" n="18" break="no"/>nere indicia distinctionis diei &amp; noctis: nam lux
+                <lb ed="#D" n="19"/>constituit diem, &amp; similiter sol, &amp; similiter lucis
+                <lb ed="#D" n="20"/>defectus &amp; stellarum exortus noctem designant.
+                <lb ed="#D" n="21"/>Augustinus vero docet, quod primus dies &amp;
+                pri<lb ed="#D" n="22" break="no"/>ma nox significant eam speciem quam Deus
+                impri<lb ed="#D" n="23" break="no"/>mebat informitati materiae, &amp; ipsam informitatem:
+                <lb ed="#D" n="24"/>at vero dies, &amp; nox qui quarto die a Sole diuiditur,
+                <lb ed="#D" n="25"/>significat illam lucis vicissitudinem, quae contingit
+                <lb ed="#D" n="26"/>lex caelorum reuolutione. Rupertus vero primam
+                <lb ed="#D" n="27"/>distinctionem lucis &amp; tenebrarum, diei &amp; noctis
+                <lb ed="#D" n="28"/>lad spirituales tenebras &amp; lucem refert, scilicet,
+                <lb ed="#D" n="29"/>Angelos &amp; daemones: istam vero quae fit quarto die
+                <lb ed="#D" n="30"/>ad distinctionem lucis, diei &amp; noctis, quae sensu
+                per<lb ed="#D" n="31" break="no"/>cipiuntur.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1374">
+                <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="initial"/> Sed his omnibus &amp; alijs explicationibus omissis,
+                <lb ed="#D" n="33"/>cum ad opus ornatus pertineat producere
+                de<lb ed="#D" n="34" break="no"/>terminatas virtutes, &amp; peculiares: ad opus vero
+                <lb ed="#D" n="35"/>distinctionis virtutes in communi, &amp; generales:
+                <lb ed="#D" n="36"/>ideo dicendum est, quod licet primo die facta sit
+                <lb ed="#D" n="37"/>distinctio inter diem &amp; noctem secundum quandam
+                <lb ed="#D" n="38"/>communem rationem lucis, &amp; tenebrarum,
+                quar<lb ed="#D" n="39" break="no"/>to tamen die facta est distinctio secundum quod
+                <lb ed="#D" n="40"/>dies est calidior nocte &amp;c. vt habet D. Tho. hic ad
+                <lb ed="#D" n="41"/>quartum, vnde Iunilius, Beda, &amp; glossa hic ait, quod
+                <lb ed="#D" n="42"/>primis tribus diebus nihil caloris habuit sol: vel
+                di<lb ed="#D" n="43" break="no"/>cendum, quod nox &amp; dies habent suas influentias
+                <lb ed="#D" n="44"/>peculiares, quatenus &amp; nox somnos suadet, dies
+                ve<lb ed="#D" n="45" break="no"/>ro ad laborem excitat homines. Econtra vero in
+                <lb ed="#D" n="46"/>brutis iuxta illud Psal. 103. Sol cognouit occasum
+                <lb ed="#D" n="47"/>suum: posuisti tenebras, &amp; facta est nox: in ipsa
+                tran<lb ed="#D" n="48" break="no"/>sibunt omnes bestiae siluae: Catuli leonum rugientes
+                <lb ed="#D" n="49"/>vt rapiant, &amp; quaerant a Deo escam sibi: Ortus est
+                <lb ed="#D" n="50"/>sol &amp; congregati sunt, &amp; in cabilibus suis
+                colloca<lb ed="#D" n="51" break="no"/>buntur: exibit homo ad opus suum, &amp; ad
+                opera<lb ed="#D" n="52" break="no"/>tionem suam vsque ad vesperam. Quibus verbis
+                si<lb ed="#D" n="53" break="no"/>gnificantur, &amp; noctis &amp; diei vtilitates in ordine ad
+                <lb ed="#D" n="54"/>opus, &amp; quietem animalium. Haec explicatio
+                vide<lb ed="#D" n="55" break="no"/>tur Chrysostomi. Illud autem quod subditur in
+                ar<lb ed="#D" n="56" break="no"/>gumento, quod Deus ipse prima die diuisit inter
+                <lb ed="#D" n="57"/>lucem, &amp; tenebras negandum est, non enim Deus nisi
+                <lb ed="#D" n="58"/>media luce diuisit. In prima autem die tribuitur
+                <lb ed="#D" n="59"/>Deo; in quarta autem ipsis luminaribus, quia docet
+                <lb ed="#D" n="60"/>Philosophia, quod opera alicuius corporis geniti
+                <lb ed="#D" n="61"/>antequam ipsum perueniat ad suam perfectionem
+                <lb ed="#D" n="62"/>debent tribui autori naturae, opera vero eius iam
+                <lb ed="#D" n="63"/>perfecti sibi debent tribui. Et quia sol primo die
+                <lb ed="#D" n="64"/>nondum erat perfectus sed informis, eius operatio
+                <lb ed="#D" n="65"/>Deo tribuitur: in quarta vero die iam erat
+                perfe<lb ed="#D" n="66" break="no"/>ctus, &amp; ideo talis diuisio tribuitur ei.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1453">
+                <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod consuetudo
+                <lb ed="#D" n="68"/>Scripturae est non omnia, sed principaliora referre,
+                <lb ed="#D" n="69"/>vt diximus supra de plantis, &amp; inter illa lux est
+                prin<lb ed="#D" n="70" break="no"/>cipalior; imo causa caeterorum, motus vero solum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>est conditio per quam applicatur illi virtus Angeli
+                <lb ed="#D" n="72"/>mouentis. Ideo tantum ponitur illuminatio
+                tan<lb ed="#D" n="73" break="no"/>quam pra stantior perfectio. Vnde Homer. de sole
+                <lb ed="#D" n="74"/>sic ait.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1476">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Formosi affulgent capiti radij ora genasa
+                <lb ed="#D" n="76"/>Insignit nitor, &amp; facies cum vertice crines
+                <lb ed="#D" n="77"/>Elucent splendorque &amp; gratia corpore toto est.
+                <lb ed="#D" n="78"/>Vbi solius lucis &amp; claritatis tanquam nobilissimae
+                <lb ed="#D" n="79"/>conditionis meminit, de Luna vero eadem subdita
+                <lb ed="#D" n="80"/>ait enim.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1494">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="initial"/> A qua telluri nitor emicat actus abaxe
+                <lb ed="#D" n="82"/>Vertice ab aeterno totus citatur &amp; orbis
+                <lb ed="#D" n="83"/>Lumins fulgenti, atque uer clarescit opacus.
+                <lb ed="#D" n="84"/>Quibus in locis nec motum nec calorem
+                agno<lb ed="#D" n="85" break="no"/>scit Homerus solius lucis memor, quod haec sit
+                cau<lb ed="#D" n="86" break="no"/>sa caloris, &amp; caeterarum virtutum: motus vero
+                da<lb ed="#D" n="87" break="no"/>tus sit propter deferendam lucem. Ad
+                confirmatio<lb ed="#D" n="88" break="no"/>nem Caietanus Genes. 1. docet, quod lux primo die
+                <lb ed="#D" n="89"/>condita non illuminabat terram, sed tantum aquas.
+                <lb ed="#D" n="90"/>Tantum enim expulit tenebras e loco, vbi erant
+                <lb ed="#D" n="91"/>super faciem Abyssi, ergo. Item nam tunc terra erat
+                <lb ed="#D" n="92"/>aquis cooperta: ergo non potuit illuminari a sole,
+                <lb ed="#D" n="93"/>hic autem (ait) datur virtus illuminandi ipsam
+                ter<lb ed="#D" n="94" break="no"/>ram. Caeterum haec sententia non potest probari;
+                <lb ed="#D" n="95"/>Alias tertia dies quando terra est discooperta, &amp;
+                re<lb ed="#D" n="96" break="no"/>pleta plantis non esset illuminata, &amp; sic illa dies
+                <lb ed="#D" n="97"/>non esset vniuoce dies cum caeteris. Secundo. Lux
+                <lb ed="#D" n="98"/>primae diei non est aucta in quarta die in ratione
+                lu<lb ed="#D" n="99" break="no"/>cis, vt ipsemet concedit: ergo si quarta die potest
+                il<lb ed="#D" n="100" break="no"/>luminare terram, id etiam poterat prima die.
+                Ter<lb ed="#D" n="101" break="no"/>tio. Quoniam quarto die dicuntur fieri luminaria,
+                <lb ed="#D" n="102"/>vt luceant in Firmamento caeli, &amp; tamen primo
+                <lb ed="#D" n="103"/>die etiam lucebant in firmamento: ergo sicut, hoc
+                <lb ed="#D" n="104"/>non obstante quarto die dicuntur fieri, vt luceant
+                <lb ed="#D" n="105"/>in firmamento, ita potuerunt dici tunc fieri, vt
+                <lb ed="#D" n="106"/>illuminent terram, licet antea illuminauerint.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1554">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Dicendum ergo quod ista illuminatio non
+                in<lb ed="#D" n="108" break="no"/>telligitur solum quoad communem rationem lucis,
+                <lb ed="#D" n="109"/>sed etiam quoad alios peculiares, &amp; determinatos
+                <lb ed="#D" n="110"/>effectus, quatenus radius solis aliam virtutem
+                ha<lb ed="#D" n="111" break="no"/>bet, aliam radius lunae, &amp; sic de caeteris.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1568">
+                <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium, forte in hoc quod dicitur, Sint in
+                <lb ed="#D" n="113"/>signa menses designantur. Nam Graecis ac Latinis
+                <lb ed="#D" n="114"/>signa dicuntur ea sydera, quibus menses, solisque
+                <lb ed="#D" n="115"/>efficiens diuersa tempora conuersio designatur, &amp;
+                <lb ed="#D" n="116"/>signifer circuitus quem sol annuis reuolutionibus
+                <lb ed="#D" n="117"/>tosum peragrat, signaque ea astra sub quibus
+                in<lb ed="#D" n="118" break="no"/>cedens sol menses distinguit, &amp; cum Ecclesiastici
+                <lb ed="#D" n="119"/>43. dicatur, A luna signum diei festi, &amp; dies festi per
+                <lb ed="#D" n="120"/>menses diuidantur, vt supra diximus, quando
+                dici<lb ed="#D" n="121" break="no"/>tur, sint in signa, admittunt aliqui inter alias
+                ex<lb ed="#D" n="122" break="no"/>positiones, i. in menses. Quidam aiunt, quod non
+                <lb ed="#D" n="123"/>oportet omnes partes temporis designare, satis est
+                <lb ed="#D" n="124"/>aliquot annotare. Neque enim horae
+                describun<lb ed="#D" n="125" break="no"/>tur: nihil ergo mirum quod menses etiam
+                praeter<lb ed="#D" n="126" break="no"/>mittantur. Potest dici tertio quod hic recensentur
+                <lb ed="#D" n="127"/>officia communia omnibus luminaribus celi
+                maio<lb ed="#D" n="128" break="no"/>ribus de minoribus: Omnis enim planeta &amp; stella
+                ha<lb ed="#D" n="129" break="no"/>bet suum proprium diem, scilicet, cum ipsa super
+                <lb ed="#D" n="130"/>terram fertur, &amp; noctem e conuerso Similiter
+                <lb ed="#D" n="131"/>saum habet annum, scilicet, totum illud tempus
+                <lb ed="#D" n="132"/>quod in cursu suo consumit. Vnde alij vocantur
+                <lb ed="#D" n="133"/>anni solares, alij lunares, alij faturnini, martiales.
+                <lb ed="#D" n="134"/>Et ideo non dicitur de sole specialiter, vt diuidat,
+                <lb ed="#D" n="135"/>&amp;c. Sed de omnibus luminaribus, vt diuidant,
+                <lb ed="#D" n="136"/>&amp;c. Quia vero non omnium est secundum nostram
+                <lb ed="#D" n="137"/>cognitionem diuidere menses aut horas; ideo hac
+                <lb ed="#D" n="138"/>praetermittuntur.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b1umch-Dd1e1631">
+              <head xml:id="dbzsth-b1umch-Hd1e1633">Dubium 2</head>
+              <head xml:id="dbzsth-b1umch-Hd1e1635" type="question-title">Utrum luminaria caeli ita facta sint in signa ut indicent futuros actus liberos hominum</head>
+              <p xml:id="dbzsth-b1umch-d1e1638">
+                <pb ed="#D" n="75"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo. Vtrum luminaria caeli itat
+                <lb ed="#D" n="2"/>facta sint in signa, vt indicent futuros actus
+                li<lb ed="#D" n="3" break="no"/>beros hominum. Argutur primo pro parte
+                affir<lb ed="#D" n="4" break="no"/>matiua. Nam ita tenet Orige in tomis super Genes.
+                <lb ed="#D" n="5"/>qui, ve refert Euseo, lib. 6. de praeparatione
+                Euan<lb ed="#D" n="6" break="no"/>gelicae 9. &amp; Procopius Gazeus cap. 1 Genes.
+                puta<lb ed="#D" n="7" break="no"/>uit in steRis descripta esse omnia futura etiam actus
+                <lb ed="#D" n="8"/>humanos, sine coactione tamen, vt ibi possint
+                co<lb ed="#D" n="9" break="no"/>gnosci. Et hoc probat ex isto loco Genes. Sint in
+                si<lb ed="#D" n="10" break="no"/>gna, &amp; ex libro qui dicitur, narratio Ioseph, siue
+                o<lb ed="#D" n="11" break="no"/>ratio vel sermo vel disputatio Ioseph. Vbi inducitur
+                <lb ed="#D" n="12"/>Ioseph dicens ad filios suos, Legi in tabulis coeli,
+                <lb ed="#D" n="13"/>quaecumque contingent vobis &amp; filijs vestris, Et ex
+                <lb ed="#D" n="14"/>illo quod habetur Apoc. 6. Coelum recessit sicut
+                li<lb ed="#D" n="15" break="no"/>bet inuolutus. Isai. 3a. complicabuntur sicut liber
+                <lb ed="#D" n="16"/>coeli, quo significatur, quod in fine mundi quando
+                <lb ed="#D" n="17"/>euenerint omnia, quae stellae humano generi
+                diui<lb ed="#D" n="18" break="no"/>nitus ordinata denunciant, tunc coeli cessabunt a
+                <lb ed="#D" n="19"/>significatione futurorum euentuum, nec vltra illos
+                <lb ed="#D" n="20"/>indicabunt Cui expositioni consonat Hicrony.
+                <lb ed="#D" n="21"/>mus qui ait: Coelos in die iudicij complicandos,
+                <lb ed="#D" n="22"/>quia post illum diem non vltra in eis scribentur
+                <lb ed="#D" n="23"/>peccata hominum. Et D. Thom. qui docet idco
+                <lb ed="#D" n="24"/>complicandos, quia sicut in libro complicato nihil
+                <lb ed="#D" n="25"/>potest legi, ita in coelo non poterunt videri
+                calami<lb ed="#D" n="26" break="no"/>tates superuenturae ex bellis &amp;c. Sed peccata
+                ho<lb ed="#D" n="27" break="no"/>minum &amp; ista bella sunt actus liberi, ergo si
+                mo<lb ed="#D" n="28" break="no"/>do scribuntur in caelo, &amp; postea non, signum est
+                <lb ed="#D" n="29"/>quod caelum eos significabat: non enim aliter
+                scri<lb ed="#D" n="30" break="no"/>buntur. Quinimo glossiordin. per libros istos
+                com<lb ed="#D" n="31" break="no"/>plicandos intelligit libros illos, de quibus Dan. 7
+                <lb ed="#D" n="32"/>Iudicium sedit, &amp; aperti sunt libri &amp;c. Sed in istis
+                <lb ed="#D" n="33"/>libris omnia peccata hominum &amp; actus meritorij
+                <lb ed="#D" n="34"/>describuntur: ergo &amp;c.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1720">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Corpora coeli sunt signa
+                in<lb ed="#D" n="36" break="no"/>dicantia id quod ex sola voluntate diuina
+                depen<lb ed="#D" n="37" break="no"/>det; ergo poterit etiam iudicari illud quod
+                depen<lb ed="#D" n="38" break="no"/>det ex sola humana voluntate. Antecedens (vt
+                pre<lb ed="#D" n="39" break="no"/>termittamus signa, quae miraculose Deus in
+                cor<lb ed="#D" n="40" break="no"/>poribus coelestibus operatus est ad aliquid
+                signifi<lb ed="#D" n="41" break="no"/>candum, vt retrocessio solis tempore Iosue &amp;c.)
+                <lb ed="#D" n="42"/>patet in Iride &amp; arcu coelesti, qui est signum, quod
+                <lb ed="#D" n="43"/>nunquam perdet Deus terram per diluuium, vt
+                <lb ed="#D" n="44"/>patet Genesi. 9. Hoc autem est quoddam futurum
+                <lb ed="#D" n="45"/>dependens a sola voluntate diuina.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1747">
+                Item
+                ipsum<lb ed="#D" n="46" break="no"/>met diluuium dependebat ex sola voluntate
+                di<lb ed="#D" n="47" break="no"/>uina &amp; peccatis hominum tanquam causa illius.
+                <lb ed="#D" n="48"/>Et tamen illud designarunt corpora coelestia, &amp;
+                <lb ed="#D" n="49"/>per illa potuit cognosci. Vnde Petrus Aliacus
+                <lb ed="#D" n="50"/>presbyter Cardinalis in quaestionibus in Genes.
+                <lb ed="#D" n="51"/>super illud Genes. 7. Cataractae caeli apertae sunt,
+                <lb ed="#D" n="52"/>asserit quod illud potuit praeuideri ex regulis
+                astro<lb ed="#D" n="53" break="no"/>nomicis, &amp; cognitione constellationum, quae
+                v<lb ed="#D" n="54" break="no"/>niuersalem illum cataclismum praesignarunt.
+                I<lb ed="#D" n="55" break="no"/>dem docet in volumine de sectis &amp; legibus &amp; in
+                <lb ed="#D" n="56"/>libro de astronomiae &amp; Theologiae concordia.
+                I<lb ed="#D" n="57" break="no"/>dem docuerat antea Guilielmus Parisien. in prima
+                <lb ed="#D" n="58"/>parte operis sui de vniuerso explicans cundem
+                <lb ed="#D" n="59"/>locum Genesi. &amp; Henricus Melcinius discipulus
+                <lb ed="#D" n="60"/>Alberti Magni in commentarijs in magnas
+                Albu<lb ed="#D" n="61" break="no"/>masaris coniunctiones, ait, quod illud significauit
+                <lb ed="#D" n="62"/>quaedam coniunctio astrorum vel iouis &amp;
+                Satur<lb ed="#D" n="63" break="no"/>ni in fine cancri e regione Argolicae nauis, per
+                <lb ed="#D" n="64"/>quam arca Nec significatur.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1792">
+                Item incarnatio
+                <lb ed="#D" n="65"/>Christi &amp; eius natiuitas opus fuit maxime
+                pen<lb ed="#D" n="66" break="no"/>dens ex eius libera voluntate, &amp; tamen ex sy
+                deri<lb ed="#D" n="67" break="no"/>bus potuit conijci, vt docet idem Petrus de Aliaco.
+                <lb ed="#D" n="68"/>quaestio. 30. in Genes. &amp; in lib. de legibus &amp; fectis
+                <lb ed="#D" n="69"/>super stella Magorum. Et Albertus Magnus in
+                li<lb ed="#D" n="70" break="no"/>bro, cuius titulus est, Speculum, &amp; Calcidius
+                Pla<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>tonicus in Commentarijs in Timeum Platonis: Imo
+                <lb ed="#D" n="72"/>Hier. I sai. 47. ibi: Sta cum incantatoribus, insinuat
+                <lb ed="#D" n="73"/>quosdam ex Astrologiae peritia cognouisse Domini
+                <lb ed="#D" n="74"/>natiuitatem.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1817">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur, motus coeli, &amp; corporum
+                su<lb ed="#D" n="76" break="no"/>periorum influentiae, causant multa futura
+                contin<lb ed="#D" n="77" break="no"/>gentia omnino casualia, &amp; multa dependentia ex
+                li<lb ed="#D" n="78" break="no"/>bero arbitrio hominum: ergo per cognitionem
+                illo<lb ed="#D" n="79" break="no"/>rum poterunt haec cognosci, Antecedens patet. Nam
+                <lb ed="#D" n="80"/>anima morti propinqua cognoscit futura cont
+                in<lb ed="#D" n="81" break="no"/>gentia libera, vt docet Gregorius 4 dialog. cap. 26. de
+                <lb ed="#D" n="82"/>illo qui praeuidit se fore sepeliendum in San. Sixto.
+                <lb ed="#D" n="83"/>Hoc autem, vt docent D. Thom. &amp; Caietan. 2. 2.
+                <lb ed="#D" n="84"/>quaestio. 172. articul. 1. ad primum, prouenit ex hoc
+                <lb ed="#D" n="85"/>quod corpora coelestia impresserunt quosdam
+                mo<lb ed="#D" n="86" break="no"/>tus in imaginatiua, quos subtilitate suae naturae
+                po<lb ed="#D" n="87" break="no"/>tuit percipere anima morti propinqua, ergo.
+                Con<lb ed="#D" n="88" break="no"/>firmatur. Nam ex influentia coelesti proueniunt
+                sae<lb ed="#D" n="89" break="no"/>pe somnia indicantia futurum contingens per
+                mo<lb ed="#D" n="90" break="no"/>dum cuiusdam proportionis, vt patet in somnijs
+                <lb ed="#D" n="91"/>pincernae &amp; pistoris, quae reuelauit Ioseph, haec
+                e<lb ed="#D" n="92" break="no"/>nim prouenisse ex caelesti influentia &amp; naturali
+                <lb ed="#D" n="93"/>causa asserit Caiet. 2. 2. q. 95. artic. 6. ergo cum
+                cor<lb ed="#D" n="94" break="no"/>pora caelestia significent id quod efficiunt; sequitur
+                <lb ed="#D" n="95"/>quod significent haec. Alia plura quae huc poterant
+                <lb ed="#D" n="96"/>adduci afferemns infra q. 115. artic. 4. &amp; solent
+                dis<lb ed="#D" n="97" break="no"/>putari. 2. 2. quaest. 95. artic. 5.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1870">
+                Sed contra est, Quod
+                <lb ed="#D" n="98"/>luminaria caeli non sunt causa humanorum
+                a<lb ed="#D" n="99" break="no"/>ctuum vt docet Damascenus lib. 2. fid. ortho. c. 7. ergo
+                <lb ed="#D" n="100"/>non significant illos, quia non significant nisi quae
+                <lb ed="#D" n="101"/>causant.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1881">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio multa possent afferri,
+                disputabun<lb ed="#D" n="103" break="no"/>tur tamen infra quest. 115 modo enim solum
+                mo<lb ed="#D" n="104" break="no"/>uetur haec quaestio vt explicemus locum illum
+                Scri<lb ed="#D" n="105" break="no"/>pturae, Vt sint in signa. Pro cuius explicatione sit
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1893">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="centred"/> CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1899">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Sydera non sunt signa certo indicantia euentus
+                <lb ed="#D" n="108"/>futuros, &amp; contingentes qui dependent ex libera
+                <lb ed="#D" n="109"/>hominum voluntate. Ista conclusio est de fide, vt
+                <lb ed="#D" n="110"/>locis citatis amplius explicabitur docentque eam
+                <lb ed="#D" n="111"/>passim Sancti doctores D. August. 2. de Genes. ad
+                <lb ed="#D" n="112"/>literamc. 17. &amp; 5. de ciuit. capite. 1. Chrys. Basi.
+                Am<lb ed="#D" n="113" break="no"/>bro. Hugo de sancto Victore in annotationibus in
+                <lb ed="#D" n="114"/>Genes. cap. 7. Theodoretus, Apollinarius &amp; alij
+                <lb ed="#D" n="115"/>huiusmodi super illum locum Genes. Et probant ex
+                <lb ed="#D" n="116"/>illo Hieremix. 10. A signis coeli quae gentes timent,
+                <lb ed="#D" n="117"/>nolite metuere. Et ex illo Isaiae. 47. vbi praedicitur
+                <lb ed="#D" n="118"/>Babylonis eucrsio, propterea quod huiusmodi
+                si<lb ed="#D" n="119" break="no"/>gna considerabantur, dicitur. Venient tibi duo haec
+                <lb ed="#D" n="120"/>subito, viduitas &amp; sterilitas vniuersa &amp;c. Et
+                ite<lb ed="#D" n="121" break="no"/>rum: Stent &amp; saluent te augures coeli qui
+                contem<lb ed="#D" n="122" break="no"/>plantur sydera &amp; supputabant menses vt ex eis
+                an<lb ed="#D" n="123" break="no"/>nunciarent ventura tibi.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1940">
+                Secundo probatur
+                ratio<lb ed="#D" n="124" break="no"/>nibus sanctorum Patrum, In primis Ambrosius sic
+                <lb ed="#D" n="125"/>arguit. Nam videmus multos a peccatis ad gratiam
+                <lb ed="#D" n="126"/>conuersos, vt Apostolos &amp; latronem, quos non
+                na<lb ed="#D" n="127" break="no"/>talis syderis influentia, sed Christi clementia ad
+                me<lb ed="#D" n="128" break="no"/>liora reduxit: nam effectum supernaturalem causare
+                <lb ed="#D" n="129"/>non potest virtus naturalis.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1956">
+                Item nam alias stellae
+                <lb ed="#D" n="130"/>praenunciarent Ionam submergendum, &amp;
+                deuoran<lb ed="#D" n="131" break="no"/>dum &amp; euomendum a cete, quod non stella, sed
+                <lb ed="#D" n="132"/>praeuaricatio, gratia, &amp; mysterium causauere. Item,
+                <lb ed="#D" n="133"/>quia resurrectio mortuorum quos Apostoli
+                susci<lb ed="#D" n="134" break="no"/>tarunt, liberatio Petri de carcere, Pauli a vipera &amp;
+                <lb ed="#D" n="135"/>naufragio, non remedijs natiuitatis, sed
+                deuotio<lb ed="#D" n="136" break="no"/>nis meritis prouenerunt. Arguit praeterea Basilius,
+                <lb ed="#D" n="137"/>quoniam si aliqua coeli virtus causat. v. g. quod iste
+                <lb ed="#D" n="138"/>sit Rex, cur non omnes codem tempore nati, &amp;
+                con<pb ed="#D" n="76"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>cepu cundem exitum habent? Et hoc est
+                argumen<lb ed="#D" n="2" break="no"/>tum Augustini, quo triumphat aduersus
+                mathema<lb ed="#D" n="3" break="no"/>ticos istos, nam gemini vt Iacob &amp; Esau eodem
+                <lb ed="#D" n="4"/>tempore nati &amp; concepti eisdem gaudentes
+                coelo<lb ed="#D" n="5" break="no"/>rum influentijs diuersissima studia sunt sequuti.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e1991">
+                <lb ed="#D" n="6"/>Tertio arguit idem Basilius. Quia alias; si certo &amp;
+                <lb ed="#D" n="7"/>infallibiliter stellae necessitarent ad actus humanos,
+                <lb ed="#D" n="8"/>ergo vacant leges, decreta, consilia, &amp; alia
+                huius<lb ed="#D" n="9" break="no"/>modi, quibus homines a prauis studijs auertuntur.
+                <lb ed="#D" n="10"/>Non enim libere sed stellarum necessitate
+                impel<lb ed="#D" n="11" break="no"/>lente ad haec ducerentur. Ex his sic arguitur, stelle in
+                <lb ed="#D" n="12"/>dicant sua signata causando illa, sed non causant
+                a<lb ed="#D" n="13" break="no"/>ctus humanos vt probatum est, ergo non indicant
+                <lb ed="#D" n="14"/>illos. Maiorem demonstrat D. Thom. quia signum
+                <lb ed="#D" n="15"/>naturale instrumentale, vel est causa vel effectus sui
+                <lb ed="#D" n="16"/>signati; corpora autem coelestia non sunt effectus
+                <lb ed="#D" n="17"/>sublunarium rerum, ergo sunt causae.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2020">
+                <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="19"/>Sydera &amp; corpora coelestia aliquando indicant
+                <lb ed="#D" n="20"/>aliquam inclinationem bonam vel malam
+                homi<lb ed="#D" n="21" break="no"/>nis, vel illum esse fortunatum vel infortunatum.
+                <lb ed="#D" n="22"/>Hanc conclusionem docet late Caictanus 2. 2.
+                <lb ed="#D" n="23"/>quaest. 95. art. 5. &amp; primam partem habet D. Tho.
+                <lb ed="#D" n="24"/>2. 2. vbi supra. Hugo etiam de sancto Victore vbi
+                <lb ed="#D" n="25"/>supra. Nam stellae possunt immutare corpora
+                no<lb ed="#D" n="26" break="no"/>stra &amp; habere effectum in illa; sed permutato
+                cor<lb ed="#D" n="27" break="no"/>pore, anima propter affinitatem quam habet cum
+                <lb ed="#D" n="28"/>eo, mutatur etiam in gaudium, tristitiam, &amp;c.
+                er<lb ed="#D" n="29" break="no"/>g0. Secundam etiam partem videtur docere D.
+                <lb ed="#D" n="30"/>Thom. 3. contra gen. cap. 22 &amp; hoc est quod
+                A<lb ed="#D" n="31" break="no"/>strologi possunt conijcere in natalibus aliquorum,
+                <lb ed="#D" n="32"/>quas, scilicet, dispositiones vel inclinationes
+                ha<lb ed="#D" n="33" break="no"/>beant secundum corporis complexionem &amp;
+                stel<lb ed="#D" n="34" break="no"/>lam dominantem, non tamen certo quae studia de
+                <lb ed="#D" n="35"/>beat infallibiliter sequi: nam vir sapiens &amp;
+                studio<lb ed="#D" n="36" break="no"/>sus dominabitur astris, &amp; inclinationibus ex illis
+                <lb ed="#D" n="37"/>prouenientibus.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2067">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2073">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Varie verificari potest, quod corpora coelestia
+                <lb ed="#D" n="40"/>facta sunt in signa. Nam vel intelligitur, quod
+                fa<lb ed="#D" n="41" break="no"/>cta sunt in signa permutationum naturalium,
+                im<lb ed="#D" n="42" break="no"/>brium, siccitatum, ventorum, tempestatum, &amp;c. Ita
+                <lb ed="#D" n="43"/>exponunt August. 2. de Gen. ad literam,
+                Chryso<lb ed="#D" n="44" break="no"/>sto. Apollinarius, Theodoretus, Hugo de sancto
+                <lb ed="#D" n="45"/>Victore vbi supra. Glo. interl. &amp; alij. Et potest hoc
+                <lb ed="#D" n="46"/>probari ex illo; Hodie tempestas erit, rutilat enim
+                <lb ed="#D" n="47"/>triste celum, &amp; ex eo quod iris ponitur a Deo Gen.
+                <lb ed="#D" n="48"/>c. in signum serenitatis Basil. etiam demonstrat ex
+                di<lb ed="#D" n="49" break="no"/>spositionibus, lunae, &amp; stellarum varias temporum
+                <lb ed="#D" n="50"/>qualitates. Secundo potest intelligi, quod sint in
+                <lb ed="#D" n="51"/>signa horarum, nam antea non erat quibus
+                indi<lb ed="#D" n="52" break="no"/>cijs horae temporum meridiana, matutina,
+                vesperti<lb ed="#D" n="53" break="no"/>na, &amp; aliae huiusmodi notarentur. Ita explicant
+                Iu<lb ed="#D" n="54" break="no"/>nilius, Beda, Eucherius, &amp; glo. ordin. Tertia
+                explica<lb ed="#D" n="55" break="no"/>tio est Ambrosij, Diodori, &amp; aliorum, quod non
+                <lb ed="#D" n="56"/>solum sunt naturalia signa euentuum naturalium,
+                <lb ed="#D" n="57"/>sed etiam sunt signa aliquarum rerum &amp; euentuum
+                <lb ed="#D" n="58"/>qui supernaturaliter &amp; miraculose contingunt, vt
+                <lb ed="#D" n="59"/>in passione Christi, &amp; tempore Iosue, &amp; Ezechiae,
+                <lb ed="#D" n="60"/>in die iudicij &amp; c. Sed haec explicatio non
+                vsquequa<lb ed="#D" n="61" break="no"/>que placet. Etenim in primis diebus condebat
+                <lb ed="#D" n="62"/>Deus res secundum suas naturas &amp; naturales
+                per<lb ed="#D" n="63" break="no"/>fectiones: significare autem hos supernaturales &amp;
+                <lb ed="#D" n="64"/>miraculosos euentus, non pertinet ad virtutem
+                na<lb ed="#D" n="65" break="no"/>turalem syderum, sed ad potentiam obedigntialem
+                <lb ed="#D" n="66"/>qua subsunt voluntati diuinae, &amp; ideo non debuit
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="67"/>hoc munus recenseri inter officia naturalia stella
+                <lb ed="#D" n="68"/>rum: maxime cum istam potentiam obedientialem
+                <lb ed="#D" n="69"/>babeant etiam elementa, &amp; in eis ostenderit Deus
+                <lb ed="#D" n="70"/>aliquando similia signa vt in aqua, lapidibus, terra
+                <lb ed="#D" n="71"/>&amp;c. &amp; tamen huiusmodi conditionis rerum nulla
+                <lb ed="#D" n="72"/>ratio habetur in prima creatione vniuersi. Alij y
+                <lb ed="#D" n="73"/>Caietanus, &amp; Eugubinus exponunt. Sint in signa
+                <lb ed="#D" n="74"/>Zodiaci. Alij quod dicuntur esse in signa festorum
+                <lb ed="#D" n="75"/>&amp; solemnitatum Iudaeorum, quod maxime
+                con<lb ed="#D" n="76" break="no"/>uenit lunae, secundum quam vt habetur in Exodo
+                <lb ed="#D" n="77"/>sumitur ratio solemnitatis paschalis &amp; aliarum
+                <lb ed="#D" n="78"/>Vnde Homerus in hymno in lunam sic ait, Iudicium
+                <lb ed="#D" n="79"/>fuit, &amp; signum mortalibus ipsa, vnde Ecclesiastici
+                <lb ed="#D" n="80"/>43. A luna signum diei festi. Mihi sane videtur,
+                <lb ed="#D" n="81"/>quod vna generalis intelligentia complectatur
+                om<lb ed="#D" n="82" break="no"/>nes praedictas. Sit ergo sensus: Sint in signa,
+                videli<lb ed="#D" n="83" break="no"/>cet ad omnem vtilitatem conuenientem hominum
+                <lb ed="#D" n="84"/>gubernationi. Idque in sequentibus explicatur, dum
+                <lb ed="#D" n="85"/>ait, Et tempora &amp; dies &amp; annos, vbi per tempora,
+                <lb ed="#D" n="86"/>festiuitates quibus Deus colendus erat, possunt
+                in<lb ed="#D" n="87" break="no"/>telligi ex voce Hebraea Moaadim, quae proprie non
+                <lb ed="#D" n="88"/>tempora naturalia vel mathematica, sed ab
+                homi<lb ed="#D" n="89" break="no"/>nibus statuta vel a Deo ad cultum religiosum. Hoc
+                <lb ed="#D" n="90"/>manifestum est Hebraicae linguae peritis ex
+                signifi<lb ed="#D" n="91" break="no"/>catione verbi, Iaad, &amp; quia vbi Scriptura mentionem
+                <lb ed="#D" n="92"/>facit festiuitatum, vtitur eadem voce.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2197">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta proposita respondetur. Ad
+                O<lb ed="#D" n="94" break="no"/>rigenem dicitur, quod eius sententia non
+                ad<lb ed="#D" n="95" break="no"/>mittitur, est enim contraria sanctis Patribus, illa
+                ve<lb ed="#D" n="96" break="no"/>ro narratio Iosephi inter Apocrypha computatur
+                <lb ed="#D" n="97"/>ab Athanasio in sua synopsi. Alia vero loca allata
+                <lb ed="#D" n="98"/>ex Isaia &amp; Apocaly. varie explicat ex sanctis
+                Patri<lb ed="#D" n="99" break="no"/>bus Sixtus Senen. lib. 2. suae Bibliothecae titulo,
+                ln<lb ed="#D" n="100" break="no"/>uolutus liber. Modo breuiter respondetur, quod
+                <lb ed="#D" n="101"/>duplici ratione dicuntur coeli inuolui sicut liber.
+                <lb ed="#D" n="102"/>Primo, vt significent summam tristitiam &amp;
+                calami<lb ed="#D" n="103" break="no"/>tatem superuenturam, nam haec designatur in
+                Scri<lb ed="#D" n="104" break="no"/>ptura per obscurationem solis &amp; lunae &amp; stellarum,
+                <lb ed="#D" n="105"/>vt patet Ezech. 32. Ioel. 2. &amp; 3. Lucae 21. &amp; alibi
+                sae<lb ed="#D" n="106" break="no"/>pe. Significatur autem haec obscuratio per
+                reuolu<lb ed="#D" n="107" break="no"/>tionem caeli, sicut voluitur liber. Quia sicut si
+                li<lb ed="#D" n="108" break="no"/>brum voluas literae non apparent, ita cum
+                lumino<lb ed="#D" n="109" break="no"/>sa corpora sint in caelo sicut literae, (sunt, nain signa
+                <lb ed="#D" n="110"/>temporis &amp;c.) si coelum voluas lux carum non
+                ap<lb ed="#D" n="111" break="no"/>parebit. Vbi etiam potentiam Dei indicare voluit
+                <lb ed="#D" n="112"/>quia non maiori negotio caelos (si libeat) complicet
+                <lb ed="#D" n="113"/>&amp; volunt, quam liber possit complicari. Secundo
+                di<lb ed="#D" n="114" break="no"/>cuntur caeli volui sicut liber, non secundum rei
+                ve<lb ed="#D" n="115" break="no"/>ritatem sed secundum opinionem hominum
+                dece<lb ed="#D" n="116" break="no"/>ptorum. Pro quo nota, ex Hieronymo Hier. 28. &amp; Oseae. 5.
+                <lb ed="#D" n="117"/>&amp; Matth. 14 &amp; Galat. 5. in illud; Quod si spiritu, &amp;
+                <lb ed="#D" n="118"/>capite. 6. ibi communicet. Theoph. Ioan. 14. Basil.
+                <lb ed="#D" n="119"/>Psal 48. ibi. Non videbit interitum, Et ex alijs
+                San<lb ed="#D" n="120" break="no"/>ctis saepenumero, quod Scriptura frequenter
+                loqui<lb ed="#D" n="121" break="no"/>tur de aliqua re secundum opinionem eorum
+                ho<lb ed="#D" n="122" break="no"/>minum ad quos loquitur, &amp; licet sint huius rei
+                in<lb ed="#D" n="123" break="no"/>numera exempla, sufficiant tamen ista Ioan enim
+                dici<lb ed="#D" n="124" break="no"/>tur. Inter natos mulierum non surrexit maior
+                Ioan<lb ed="#D" n="125" break="no"/>ne Baptista, qui autem minor est in regno
+                coelo<lb ed="#D" n="126" break="no"/>rum, idest, Christus, maior est illo. Christus
+                secun<lb ed="#D" n="127" break="no"/>dum veritatem non erat minor Ioanne, sed
+                secun<lb ed="#D" n="128" break="no"/>dum Iudaeorum opinionem minor erat illo: &amp; ideo
+                <lb ed="#D" n="129"/>appellat se absolute minorem. Ita explicat Chryso.
+                <lb ed="#D" n="130"/>hom. 27. in Matth. Similiter Ioan. 5. inquit Christus:
+                <lb ed="#D" n="131"/>Si ego testimonium perhibeo de meipso, testimonium
+                <lb ed="#D" n="132"/>meum non est verum: hoc non intelligitur
+                secun<lb ed="#D" n="133" break="no"/>dum rei veritatem, nam sic dicitur: Si ego
+                testimo<lb ed="#D" n="134" break="no"/>nium perhibeo de meipso testimonium meum
+                ve<lb ed="#D" n="135" break="no"/>rum est, sed intelligitur non esse verum secundum
+                <lb ed="#D" n="136"/>opinionem hominum. Ita exponunt Theophilactus,
+                <pb ed="#D" n="77"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>&amp; Euthi. Ireriam exponitunillud Mauth. Ir.
+                Absi<lb ed="#D" n="2" break="no"/>scondisti haec a sapientibus, idest, qui reputabantur
+                <lb ed="#D" n="3"/>sapientes. Et Angeliyvenienres ad Abraham &amp;
+                <lb ed="#D" n="4"/>Loth, vocanpur viri, quiaetales reputabantur. Ad
+                <lb ed="#D" n="5"/>propositum ergovapud Ethuicos &amp; Magos
+                puta<lb ed="#D" n="6" break="no"/>bantur omnia futura in caelis describi, &amp; ex
+                supe<lb ed="#D" n="7" break="no"/>rioribus corporibus omma certo volebant praedici:
+                <lb ed="#D" n="8"/>Ait ergo, quod tunc
+                quandosuperuenerituomnis<lb ed="#D" n="9" break="no"/>calamitas, caeli complicabuntur sicut liber, adest,
+                <lb ed="#D" n="10"/>caeli, qui apud cos habebantur vt libri indicantes
+                <lb ed="#D" n="11"/>futura, complicabuntur, vemihil possint praedicere.
+                <lb ed="#D" n="12"/>Et ita expont da fump caetera huiusmodi testimonia.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2326">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum negatum antecedens. Ad puimam
+                <lb ed="#D" n="14"/>probationem de Iride farilis esset solutio, si
+                tene<lb ed="#D" n="15" break="no"/>remus cuns Ammbrosi. libro de Noe capite 27. &amp;
+                <lb ed="#D" n="16"/>cum Philone Episcopo autore Graeco, arcum illum,
+                <lb ed="#D" n="17"/>symbolice chel; &amp; significare inuisibilem
+                Deipo<lb ed="#D" n="18" break="no"/>tentiam &amp; prouidentiam, qua moderatur cuncta
+                <lb ed="#D" n="19"/>&amp; disponit pluuias in tanta quantitate, vt vltra non
+                <lb ed="#D" n="20"/>possint disperdere terram. Sed quia opposita
+                sen<lb ed="#D" n="21" break="no"/>tentia est communis omnibus Sanctis, quod
+                loqui<lb ed="#D" n="22" break="no"/>tur de areu illo caelesti, vt docet blierony. Ezech. 1.
+                <lb ed="#D" n="23"/>&amp; AugustiniNo Chrysosto. &amp; alij passim, sensibile
+                <lb ed="#D" n="24"/>enim signum debuit dari hominibus, qui ex
+                sensi<lb ed="#D" n="25" break="no"/>bilibus accipiunt cognitionem. Propterea, &amp; vt
+                <lb ed="#D" n="26"/>Scripturae contextum literalem saluemut, aliter
+                <lb ed="#D" n="27"/>respondendumrest. Dicendum est enim cum
+                Abu<lb ed="#D" n="28" break="no"/>len. quod. Iris significat diluuium nunquam
+                futu<lb ed="#D" n="29" break="no"/>rum, hoc autem non significat ex natura sua, sed ad
+                <lb ed="#D" n="30"/>placitum ex diuina institutione &amp; pacto &amp;
+                explica<lb ed="#D" n="31" break="no"/>tione ipsius Dei.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2371">
+                Vnde licet ante
+                diluuiumappa<lb ed="#D" n="32" break="no"/>ruerit arcus, hoc tamen tunc non significabat; quia
+                <lb ed="#D" n="33"/>non erat assumptus ad id significandum, modo
+                ve<lb ed="#D" n="34" break="no"/>ro nullum est inconueniens, vt id significet: quia
+                <lb ed="#D" n="35"/>hoc non habet ex natura sua sed ex beneplacito
+                <lb ed="#D" n="36"/>Dei volentis per illud signum suam occultam
+                vo<lb ed="#D" n="37" break="no"/>luntatem significare. Nos autem id tantum
+                nega<lb ed="#D" n="38" break="no"/>mus, quod corpora caelestia secundum suas
+                natura<lb ed="#D" n="39" break="no"/>les virtutes &amp; proprietates habeant haec occulta
+                si<lb ed="#D" n="40" break="no"/>gnificare. Potest dicittertio cum D. Thom.
+                quod<lb ed="#D" n="41" break="no"/>lib. 3. art. 3. &amp; cum Caiet. hic &amp; alibi quod Iris
+                si<lb ed="#D" n="42" break="no"/>ue arcus, quando semel apparet solum significat,
+                <lb ed="#D" n="43"/>quod tunc non peribit terra per diluuiume Pro
+                <lb ed="#D" n="44"/>quo nota, quod arcus causatur ex victoria solis
+                su<lb ed="#D" n="45" break="no"/>per dispositionemm nubium ad pluuiam; diluuium
+                <lb ed="#D" n="46"/>autem non causatur nisi concurrente dispositione
+                <lb ed="#D" n="47"/>ad immensas pluuias, quo fit vt si arcus appareat
+                <lb ed="#D" n="48"/>per vniuersas generationes; habeatur signum
+                na<lb ed="#D" n="49" break="no"/>turale aeris non dispositi ad diluuium. Et
+                propte<lb ed="#D" n="50" break="no"/>rea dando Deus arcum in nubibus in generationes
+                <lb ed="#D" n="51"/>sempiternas, dat signum non futuri diluuij vnquam
+                <lb ed="#D" n="52"/>secundum dispositionem acris, &amp; illo vtitur Deus
+                <lb ed="#D" n="53"/>ad significandum quod nunquam vtetur sua
+                abso<lb ed="#D" n="54" break="no"/>luta &amp; supernaturali omnipotentia ad causandum
+                <lb ed="#D" n="55"/>diluuium. Hoc vero non poterat naturaliter
+                co<lb ed="#D" n="56" break="no"/>gnosci ex ipsa arcus cognitione. Ad secundam
+                pro<lb ed="#D" n="57" break="no"/>bationem negatur, quod hoc possit naturaliter
+                co<lb ed="#D" n="58" break="no"/>gnosci, licet n. tunc aliquae causae naturales
+                immen<lb ed="#D" n="59" break="no"/>sarum pluuiarum potuissent concurrere; &amp; licet
+                cau<lb ed="#D" n="60" break="no"/>sae naturales potuerint mihi praedicere aliquod
+                par<lb ed="#D" n="61" break="no"/>ticulare diluuium &amp; inundationem, qualis fuit
+                fa<lb ed="#D" n="62" break="no"/>cta tempore Ogigi Regis in Graecia, &amp; diluuium
+                <lb ed="#D" n="63"/>Deucalionis factum sub rege Deucalione in
+                Thes<lb ed="#D" n="64" break="no"/>salia, quia Planetae illis terris dominantes hoc
+                po<lb ed="#D" n="65" break="no"/>tuerunt efficere: tamen vniuersale diluuium &amp;
+                ca<lb ed="#D" n="66" break="no"/>thaclismum naturaliter fieri non potest. Docet
+                e<lb ed="#D" n="67" break="no"/>nim Aristo. esse impossibile per naturam tot
+                exha<lb ed="#D" n="68" break="no"/>lationes resolui, quot sufficiant ad vniuersale
+                dilu<lb ed="#D" n="69" break="no"/>uium, eo quod astra quae has causant, efficiunt illas
+                <lb ed="#D" n="70"/>in illa parte mundi quam respiciunt, &amp; non in alia
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>¡parte, quam non respiciunt: sed planetae quae sunt
+                <lb ed="#D" n="72"/>&amp; influunt aliquid in nostrum hemispherium, non
+                <lb ed="#D" n="73"/>respiciunt aliud hemispherium: ergo ibi nihil
+                pos<lb ed="#D" n="74" break="no"/>sunt causare. Secundo. Quia cum vniuersum sit
+                or<lb ed="#D" n="75" break="no"/>dinatissimum, non debet esse in co potentia ad
+                de<lb ed="#D" n="76" break="no"/>struendum totaliter terram, sine qua ipsum
+                vniuer<lb ed="#D" n="77" break="no"/>sum maneret imperfectum, &amp; non ita ordinatum.
+                <lb ed="#D" n="78"/>Tertio. Quia agentia naturalia non potuerunt tam
+                <lb ed="#D" n="79"/>excessiue educere aquam extra suum locum
+                natu<lb ed="#D" n="80" break="no"/>ralem; aquae autem in diluuio excesserunt locum
+                <lb ed="#D" n="81"/>suae sphaerae quindecim cubitis.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2484">
+                Item nec
+                potue<lb ed="#D" n="82" break="no"/>runt tantum acris conuertere in aquam, alias
+                ma<lb ed="#D" n="83" break="no"/>neret aer multo rarior, quam sua natura poscat,
+                <lb ed="#D" n="84"/>nam oportuit maximam eius partem condensari, vt
+                <lb ed="#D" n="85"/>ex illo fieret aqua. Per naturam autem non potest
+                <lb ed="#D" n="86"/>fieri, vt aliquod elementum perdat suam naturalem
+                <lb ed="#D" n="87"/>proprietatem.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2500">
+                Confirmatur hoc. Nam cadem
+                ra<lb ed="#D" n="88" break="no"/>tione posset dici ignem praecedentem diem iudicij
+                <lb ed="#D" n="89"/>posse causari ex influxu siccorum planetarum, quod
+                <lb ed="#D" n="90"/>aliqui etiam insanientes dixerunt, asserentes tantam
+                <lb ed="#D" n="91"/>tunc futuram siccitatem, quod per quadraginta
+                an<lb ed="#D" n="92" break="no"/>nos antea non apparebit arcus caelestis. Sed hoc est
+                <lb ed="#D" n="93"/>erroneum, nam secundum scientias naturales
+                nes<lb ed="#D" n="94" break="no"/>citur finis mundi.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2518">
+                Item secundum fidem nemo
+                po<lb ed="#D" n="95" break="no"/>test scire diem iudicij. Item nam-tempore
+                iudi<lb ed="#D" n="96" break="no"/>cijperunt homines edentes, &amp; bibentes, &amp;
+                nu<lb ed="#D" n="97" break="no"/>ptui tradentes &amp; in maximis voluptatibus, sicut
+                <lb ed="#D" n="98"/>in diebus Noes vt dicitur Lucae 17. tempore
+                au<lb ed="#D" n="99" break="no"/>tem tantae siccitatis non possent tantum indulgere
+                <lb ed="#D" n="100"/>voluptatibus; &amp; comessationibus. Tandem
+                pro<lb ed="#D" n="101" break="no"/>batur hocia Nam Scriptura dicit Genes. 7. Ecce
+                e<lb ed="#D" n="102" break="no"/>go pluam &amp;c. quo significat Deus, quod licet
+                plu<lb ed="#D" n="103" break="no"/>uia naturaliter fiat ex causa naturali, tamen tunc ex
+                <lb ed="#D" n="104"/>sola eius omnipotentia facta est.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2543">
+                Item illud, Rupti
+                <lb ed="#D" n="105"/>sunt fontes abyssi, hoc videtur indicare; Nam
+                ru<lb ed="#D" n="106" break="no"/>ptio ahcuius rei nonfit secundum naturam suam,
+                <lb ed="#D" n="107"/>quae secundum se resistit corrumpenti, &amp; curat
+                con<lb ed="#D" n="108" break="no"/>seruare vnitatem. Et ideo vt significaretur, quod
+                <lb ed="#D" n="109"/>cum ad diluuium concurrerint etiam aquae abyssi,
+                <lb ed="#D" n="110"/>&amp; hoc non secundum suam naturam sed per
+                impe<lb ed="#D" n="111" break="no"/>rium diuinum; ideo dicitur, Rupti sunt &amp;c. Ad
+                <lb ed="#D" n="112"/>tertiam probationem negatur etiam minor.
+                Incar<lb ed="#D" n="113" break="no"/>natio enim Christi fuit Sacramentum absconditum
+                <lb ed="#D" n="114"/>a seculis in Deo; &amp; ideo si per stellas potuisset
+                co<lb ed="#D" n="115" break="no"/>gnosci, Angeli illud intellexissent absque diuina
+                re<lb ed="#D" n="116" break="no"/>uelatione, nouerunt enim omnem naturalem
+                cae<lb ed="#D" n="117" break="no"/>lorum dispositionem. Ad Hierony, respondetur.
+                <lb ed="#D" n="118"/>Quod Magi cognouerunt illa, ex peculiari
+                reue<lb ed="#D" n="119" break="no"/>latione Dei facta in stellis, non ex naturali virtute
+                <lb ed="#D" n="120"/>earum.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2580">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum negatur antecedens,
+                <lb ed="#D" n="122"/>Ad probationem dicitur, quod anima etiam morti
+                <lb ed="#D" n="123"/>propinqua non cognoscit certo futura, vt ait
+                Au<lb ed="#D" n="124" break="no"/>gustinus 12. de Genesi ad literam capit. 1j. quod si
+                <lb ed="#D" n="125"/>ex motibus coelestibus aliquando illa praesentit,
+                <lb ed="#D" n="126"/>idest, per coniecturam. Nam verbi gratia, ille qui
+                <lb ed="#D" n="127"/>praeuidit se sepeliendum fore in S. Sixto ex influxu
+                <lb ed="#D" n="128"/>caelesti praesentit tempore funeris impedimentum
+                <lb ed="#D" n="129"/>imbrium ne cadauer asportar etur vltra S. Sixtum.
+                <lb ed="#D" n="130"/>Et ideo id praedixit, non quod id certo sciret, sed
+                <lb ed="#D" n="131"/>per coniecturam.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2607">
+                Ad confirmationem
+                responde<lb ed="#D" n="132" break="no"/>tur, quod si illa somnia non erant a Deo non
+                indi<lb ed="#D" n="133" break="no"/>cabant certo futurum euentum, sed solum per
+                con<lb ed="#D" n="134" break="no"/>iecturam tanquam effectus influxus caelestis
+                incli<lb ed="#D" n="135" break="no"/>nantis Pharaonem in odium pistoris &amp; amorem
+                <lb ed="#D" n="136"/>pincernae: licet Ioseph sciens ex diuina reuelatione
+                <lb ed="#D" n="137"/>futurum euentum illum certo praedixerit,
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b1umch-Dd1e2626">
+          <head xml:id="dbzsth-b1umch-Hd1e2628">Articulus 3</head>
+          <head xml:id="dbzsth-b1umch-Hd1e2630" type="question-title">Utrum luminaria caeli sint animata</head>
+          <p xml:id="dbzsth-b1umch-d1e2633">
+            <pb ed="#D" n="78"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="2"/>Vtrum luminaria caeli sint
+            <lb ed="#D" n="3"/>animata.
+          </p>
+          <div xml:id="dbzsth-b1umch-Dd1e2646">
+            <head xml:id="dbzsth-b1umch-Hd1e2648">Summa textus</head>
+            <p xml:id="dbzsth-b1umch-d1e2650">
+              <lb ed="#D" n="4"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b1umch-d1e2655">
+              <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio, Talis non vnitur anima vt forma.
+              <lb ed="#D" n="6"/>Probatur. omnis anima vnitur materiae propter suas
+              <lb ed="#D" n="7"/>operationes; sed anima cali non potest ei vniri propter
+              <lb ed="#D" n="8"/>operationes vegetatiuas, aut sensitiuas, aut intellectiuas, aut
+              <lb ed="#D" n="9"/>propter motum secundum locum, ergo nullo modo. Maior
+              <lb ed="#D" n="10"/>patet, nam forma cum sit nobilior, quam materia, non
+              vni<lb ed="#D" n="11" break="no"/>tur ei propter operationes materiae, erga propter suas. Minor
+              <lb ed="#D" n="12"/>vero quoad primam partem probatur, quia caelum est
+              incor<lb ed="#D" n="13" break="no"/>ruptibile. Quoad secundam, quia omnes sensus fundantur
+              <lb ed="#D" n="14"/>in tactu, quo carent caeli, quia carent primis qualitatibus.
+              <lb ed="#D" n="15"/>Quoad tertiam vero, quia cum intellectio fiat sine corpore,
+              <lb ed="#D" n="16"/>non indiget illo, nisi vt ministrentur ei phantasmata: sed
+              <lb ed="#D" n="17"/>caelum non habet sensus per quos accipiat phantasmata, ergo.
+              <lb ed="#D" n="18"/>Quoad quartam vero partem probatur, quia ad motionem
+              <lb ed="#D" n="19"/>sufficit, ut illi vniatur per contactum, vt habet Arist, 8.
+              <lb ed="#D" n="20"/>Physi tex. 42. &amp; 43.
+            </p>
+            <p xml:id="dbzsth-b1umch-d1e2693">
+              <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Corpora caelestia mouentur ab aliqua
+              <lb ed="#D" n="22"/>substantia apprehendente &amp; non a natura. Probatur, quia
+              <lb ed="#D" n="23"/>natura mouetur ad vnum, quo habito quiescit: hoc autem
+              <lb ed="#D" n="24"/>non competit caelo, ergo &amp;c.
+            </p>
+            <p xml:id="dbzsth-b1umch-d1e2705">
+              <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> tertia conclusio. Caeli sunt animati aequiuoce cum
+              vi<lb ed="#D" n="26" break="no"/>uentibus. Probatur, nam habent animam assistentem &amp;
+              <lb ed="#D" n="27"/>mouentem, licet non vnitam vt formam actuantem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b1umch-Dd1e2716">
+            <head xml:id="dbzsth-b1umch-Hd1e2718">Commentarium</head>
+            <p xml:id="dbzsth-b1umch-d1e2720">
+              <lb ed="#D" n="28"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b1umch-Dd1e2725">
+              <head xml:id="dbzsth-b1umch-Hd1e2727">Dubium 1</head>
+              <head xml:id="dbzsth-b1umch-Hd1e2729" type="question-title">An prima conclusio sit vera</head>
+              <p xml:id="dbzsth-b1umch-d1e2732">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur circa primam conclusionem.
+                Argui<lb ed="#D" n="30" break="no"/>tur primo contra illam Nam Ori 2. Periarch.
+                <lb ed="#D" n="31"/>c. 7. &amp; in Ezech. homil. 4. &amp; in 1.
+                Commentario<lb ed="#D" n="32" break="no"/>rum in Ioan. &amp; ex illo Iob. 15. Stellae non sunt
+                mun<lb ed="#D" n="33" break="no"/>dae in conspectu eius, &amp; gloss. ordin. &amp; Hierony.
+                <lb ed="#D" n="34"/>Ecclesiastae2 ibi, Lustrans vniuersa per gvrum, &amp;
+                <lb ed="#D" n="35"/>Isai. 1. Audite caeli. &amp; Platonici, tenuerunt, Solem
+                <lb ed="#D" n="36"/>&amp; stellas esse quaedam animalia, ac proinde
+                viuen<lb ed="#D" n="37" break="no"/>tia. Idem tenuit Philo in lib. de opificio sex dierum
+                <lb ed="#D" n="38"/>explicans illud, Faciamus hominem ad imaginem
+                <lb ed="#D" n="39"/>&amp; similitudihem, &amp;c &amp; in libro de Somnijs
+                expli<lb ed="#D" n="40" break="no"/>cans illud Genes. 28 de scala Iacob. Et in libro de
+                <lb ed="#D" n="41"/>plantatione Noe in principio. Et li. de Gigantibus
+                <lb ed="#D" n="42"/>a principio. &amp; Caieta. Psalm. 115. explicans illud,
+                <lb ed="#D" n="43"/>Fecit caelos in intellectu, idest, intellectuales. Et
+                a<lb ed="#D" n="44" break="no"/>lio loco obiter exponens illud, Caeli caelorumqne
+                <lb ed="#D" n="45"/>virtutes, socia exultatione concelebrant. Ad
+                ean<lb ed="#D" n="46" break="no"/>dem sententiam videtur alludere Ambros. in
+                Prae<lb ed="#D" n="47" break="no"/>fatione in Psalmos.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2777">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probatur, quod hoc sit de mente
+                Ari<lb ed="#D" n="49" break="no"/>stotel. Nam Diu. Thom. 2. contra gent. capit. 70.
+                <lb ed="#D" n="50"/>expresse docet, quod ita tenuit &amp; sensit Aristo. Et
+                <lb ed="#D" n="51"/>probatur ex eius dictis, nam 7. Physicor. text. 3. &amp;
+                <lb ed="#D" n="52"/>libro 8. text. 32. &amp; text. 70. &amp; 12. Metaphysic. text. 25.
+                <lb ed="#D" n="53"/>docet deueniendum esse ad vnum primum mobile
+                <lb ed="#D" n="54"/>quod seipsum moueat, atque distinguatur in
+                par<lb ed="#D" n="55" break="no"/>tem per se mouentem &amp; partem per se motam: sed
+                <lb ed="#D" n="56"/>tale mobile est animatum, ergo. Item 2. Caeli text.
+                <lb ed="#D" n="57"/>13 docet expresse, quod celum est animatum, &amp; hac
+                <lb ed="#D" n="58"/>ratione tribuit ei differentias positionis, quae non
+                <lb ed="#D" n="59"/>conueniunt nisi tantum eis quae sunt vere animata.
+                <lb ed="#D" n="60"/>&amp; text. 61. docet quod caelum est viuens Idem
+                <lb ed="#D" n="61"/>colligitur ex alijs locis Aristotelis vtque Physicorum
+                <lb ed="#D" n="62"/>textu 54 &amp; 2 de caelo, textu 2. 3. &amp; 4. Et secundo
+                <lb ed="#D" n="63"/>de anima textu 29. vbi docet, quod quibusdam
+                in<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>est intellectus, vt hominibus, &amp; si quid est
+                honora<lb ed="#D" n="65" break="no"/>bilius, scilicet, caelum.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2821">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur, tertio argumento Diui Thom.
+                <lb ed="#D" n="67"/>nec enim aliquid valet eius solutio, quod scilicet,
+                <lb ed="#D" n="68"/>caelum est causa instrumentalis viuentium, angeli
+                <lb ed="#D" n="69"/>vero motores sunt causae principales. Arguitur ex
+                <lb ed="#D" n="70"/>codem Diuo Thoma in hac I. parte, quaestione IIo.
+                <lb ed="#D" n="71"/>art. secundo. Vbi probat angelos per se non posse
+                <lb ed="#D" n="72"/>actiue informare materiam, nec esse causam
+                com<lb ed="#D" n="73" break="no"/>positorum, quia quod causat compositum, debet
+                <lb ed="#D" n="74"/>esse compositum, vt sit simile effectui: vel quod
+                to<lb ed="#D" n="75" break="no"/>tum compositum ratione materiae &amp; formae debet
+                <lb ed="#D" n="76"/>esse in virtute ipsius, quod est proprium Dei Ex
+                <lb ed="#D" n="77"/>hoc sic arguitur, Intelligentia illa est forma
+                sim<lb ed="#D" n="78" break="no"/>plex; ergo non potest causare composita. Ergo illa
+                <lb ed="#D" n="79"/>causantur a solo caelo. Confirmatur ex quinto
+                ar<lb ed="#D" n="80" break="no"/>gumento D. Thom. nec enim valet solutio eius,
+                a<lb ed="#D" n="81" break="no"/>lias eadem ratione posset dici quod plaustrum &amp;
+                <lb ed="#D" n="82"/>naues mouent seipsa, quatenus scilicet,
+                componun<lb ed="#D" n="83" break="no"/>tur ex ipsis mobilibus &amp; motoribus scilicet nantis
+                <lb ed="#D" n="84"/>vel bobus.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2867">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Perfectio non viuentium consistit in
+                <lb ed="#D" n="86"/>quiescere, perfectio caeli non consistit in quiete,
+                <lb ed="#D" n="87"/>ergo.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2877">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Quinto, Aristote. 2. de anima, vt probet quod
+                <lb ed="#D" n="89"/>anima est forma hominis actuans, facit hanc
+                con<lb ed="#D" n="90" break="no"/>sequentiam. Duorum quorum vtrumque dicuntur
+                <lb ed="#D" n="91"/>operari, alterum se habet vt forma, alterum vt
+                ma<lb ed="#D" n="92" break="no"/>teria Sic subsumo: sed caelum dicitur moueri
+                pro<lb ed="#D" n="93" break="no"/>pter orbem &amp; intelligentiam; ergo vnum se habet
+                <lb ed="#D" n="94"/>vt forma, alterum vt materia. Et sicut ibi colligitur
+                <lb ed="#D" n="95"/>animam esse actum corporis, quia corpus non po.
+                <lb ed="#D" n="96"/>test esse formaita colligetur Angelum esse formam
+                <lb ed="#D" n="97"/>caeli.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2902">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Sexto. Quoniam proprietates caelorum
+                cau<lb ed="#D" n="99" break="no"/>santur ab angelis; ergo sunt formae actuantes eos.
+                <lb ed="#D" n="100"/>Consequentia patet, nam proprie passiones alicuius
+                <lb ed="#D" n="101"/>rei causantur a forma illius. Antecedens autem
+                pro<lb ed="#D" n="102" break="no"/>bat late Aureolus ex sententia Commenta. Vt est
+                <lb ed="#D" n="103"/>videre apud Capreol in 2. dist. 9.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2919">
+                <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Septimo arguitur contra rationem D. Thom.
+                <lb ed="#D" n="105"/>scilicet, Forma non vnitur materiae propter
+                opera<lb ed="#D" n="106" break="no"/>tiones materiae, ergo vnitur propter suas
+                operatio<lb ed="#D" n="107" break="no"/>nes. Sic arguitur, Potest vniri propter operationes
+                <lb ed="#D" n="108"/>totius compositi, &amp; non alicuius singularis partis,
+                <lb ed="#D" n="109"/>sicut omnes animae non subsistentes non vniuntur
+                <lb ed="#D" n="110"/>propter operationes proprias, nam illae per se
+                sum<lb ed="#D" n="111" break="no"/>ptae nullas habent, sed propter operationes
+                ani<lb ed="#D" n="112" break="no"/>malium.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e2942">
+                <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="indent"/> Alia argumenta, vide apud Capreolum vbi supra,
+                <lb ed="#D" n="114"/>&amp; Fland. 12. metaph. quaest. 7. artic. 6. &amp; Sonzi.
+                <lb ed="#D" n="115"/>in eodem 12. metaph. quaest. II. &amp; 12. Specialiter
+                <lb ed="#D" n="116"/>autem vide Ferr. 2. contra gen. ca. 70. Vbi optime
+                <lb ed="#D" n="117"/>disputat, quid sit tenendum secundum sententiam
+                <lb ed="#D" n="118"/>Aristotel. Et multis argumentis vtrinque allatis
+                de<lb ed="#D" n="119" break="no"/>terminat veritatem. Vide &amp; Albertum Magnum
+                <lb ed="#D" n="120"/>12 Metaph. tractatu. 2. ca. 10. vbi de mente
+                om<lb ed="#D" n="121" break="no"/>nium Peripatheticorum, dicit esse, quod corpora
+                <lb ed="#D" n="122"/>caelestia sint animata. Et circa hoc refert tres
+                Philo<lb ed="#D" n="123" break="no"/>sophorum sententias. Prima est eorum qui dicunt,
+                <lb ed="#D" n="124"/>animas caeli gaudere intellectu, imaginatione, &amp;
+                <lb ed="#D" n="125"/>appetitu. Et huius sententiae fuit Auicenna. Altera
+                <lb ed="#D" n="126"/>est aliorum Arabum, vt Algacelis &amp; quorundam
+                <lb ed="#D" n="127"/>Rabinorum, quod caelum habet animam &amp;
+                nihilo<lb ed="#D" n="128" break="no"/>minus indiget intelligentia separata, quae sit motrix
+                <lb ed="#D" n="129"/>illius. Tertia est aliorum negantium, substantiam
+                <lb ed="#D" n="130"/>aliquam separatam motricem caelorum vel
+                ani<lb ed="#D" n="131" break="no"/>mam, per quam cum imaginatione efficeretur
+                mo<lb ed="#D" n="132" break="no"/>tus. Sed aiebant in caelis esse solam animam cum
+                in<lb ed="#D" n="133" break="no"/>tellectu vniuersaliter agente, &amp; cum appetitu.
+                <pb ed="#D" n="79"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Ut vero pro explicatione veritatis
+                praemit<lb ed="#D" n="2" break="no"/>tendum est breuiter duplicem esse formam,
+                <lb ed="#D" n="3"/>alteram actuantem, alteram assistentem,
+                differre<lb ed="#D" n="4" break="no"/>que in hoc, quod haec est quoddam totum &amp; ens
+                <lb ed="#D" n="5"/>per se, illa vero pars est alicuius totius Rursus
+                for<lb ed="#D" n="6" break="no"/>ma assistens non communicat suum esse illi cuius
+                <lb ed="#D" n="7"/>est formarat vero forma actuans communicat suum
+                <lb ed="#D" n="8"/>esse ei cuius est forma. Et denique forma assistens
+                <lb ed="#D" n="9"/>non facit vnum per se cum eo cuius est forma: illa
+                <lb ed="#D" n="10"/>vero quae est forma actuans constituit vnum per se
+                <lb ed="#D" n="11"/>&amp; in specie cum eo cuius est forma. Hoc
+                suppo<lb ed="#D" n="12" break="no"/>sito, sit
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3021">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3028">
+                <lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="indent"/> Neque celi, neque luminaria celestia habent
+                ani<lb ed="#D" n="15" break="no"/>mam tanquam formam actuantem. Haec conclusio
+                <lb ed="#D" n="16"/>quamuis a Diuo Augu, sub dubio relinquatur lib.
+                <lb ed="#D" n="17"/>2 de Genesi ad literam cap, 18 in Enchiridione cap.
+                <lb ed="#D" n="18"/>58. tamen defendit eam latissime Abul. q. 49. super
+                <lb ed="#D" n="19"/>cap. 23. Exodi, &amp; videtur esse Diui Hieronymi, qui
+                <lb ed="#D" n="20"/>in lib. 6. in Isai. 23. in illa verba, Super hoc cae lum
+                <lb ed="#D" n="21"/>concutiam, negat opinionem asserentium caelos
+                <lb ed="#D" n="22"/>esse animantia. Basilius etiam eandem sententiam
+                <lb ed="#D" n="23"/>sequitur homil. 3. Examer. Et Damas. lib. 2. de fide
+                <lb ed="#D" n="24"/>cap. 6.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3055">
+                Imo vero ipse Hieron. in epist. ad Auitum
+                <lb ed="#D" n="25"/>enumerat inter errores, quos in libris Periarchon
+                <lb ed="#D" n="26"/>Origenis, caueri admonet, assertionem de stellis
+                <lb ed="#D" n="27"/>animatis anima rationali. Item Epiphanius lib. 11.
+                <lb ed="#D" n="28"/>Pannarii, &amp; Irenaeus lib. 1. contra haereses,
+                contra<lb ed="#D" n="29" break="no"/>riam sententiam inter damnata Marcosiorum
+                dog<lb ed="#D" n="30" break="no"/>mata collocat. Et Basilius homilia 2. Examer. Et
+                <lb ed="#D" n="31"/>Ambro. in Examer, contemnunt eos qui sentiunt
+                <lb ed="#D" n="32"/>oppositum nostrae conclusionis. Mitto nunc quod
+                <lb ed="#D" n="33"/>Anaxagoras, cum olim lapis in AEgos Thraciae
+                flu<lb ed="#D" n="34" break="no"/>uium de caelo cecidisset (quod ipsemet futurum esse
+                <lb ed="#D" n="35"/>praedixerat) affirmauit caelum omne ex lapidibus
+                <lb ed="#D" n="36"/>constare: Solemque ipsum esse saxum candens,
+                ne<lb ed="#D" n="37" break="no"/>que vitam habere. Ac propterea Euripides illius
+                <lb ed="#D" n="38"/>discipulus in Phaetonte tragaedia, Solem auream
+                <lb ed="#D" n="39"/>glebam nominauit. Atque cam ob causam, vt refert
+                <lb ed="#D" n="40"/>Diogenes in successionibus, Anaxagoras impietatis
+                <lb ed="#D" n="41"/>fuit accusatus a Cleone, sed defensus a Pericle
+                disci<lb ed="#D" n="42" break="no"/>pulo talentis quinque. Et nihilominus exilio
+                mul<lb ed="#D" n="43" break="no"/>ctatus est. Poetae vero fingunt Iouem irritatum
+                im<lb ed="#D" n="44" break="no"/>pietate Anaxagorae in eum fulmen iaculasse: sed
+                <lb ed="#D" n="45"/>Anaxagoram Periclis protectione ictum
+                fulminis<lb ed="#D" n="46" break="no"/>euasisse. Sed his omissis, probatur conclusio
+                philo<lb ed="#D" n="47" break="no"/>sophice. Primo, quoniam alias, caelum haberet
+                par<lb ed="#D" n="48" break="no"/>tes organicas: siquidem anima est actus corporis
+                <lb ed="#D" n="49"/>physici organici. Consequens autem falsum esse
+                ap<lb ed="#D" n="50" break="no"/>paret, cum videamus totum caelum vndique esse
+                <lb ed="#D" n="51"/>vniforme. Hoc argumentum late prosequitur
+                <lb ed="#D" n="52"/>Abulen. vbi supra Secundo, quoniam alias primus
+                <lb ed="#D" n="53"/>motor moueretur per accidens. Probatur sequela,
+                <lb ed="#D" n="54"/>quoniam si motor caeli est anima actuans corpus,
+                ne<lb ed="#D" n="55" break="no"/>cesse est, moto corpore, moueatur etiam per
+                acci<lb ed="#D" n="56" break="no"/>dens quod est in eo tanquam actuans forma.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3127">
+                Confir<lb ed="#D" n="57" break="no"/>matur, quoniam sequeretur ex opposita sententia,
+                <lb ed="#D" n="58"/>quod inferiores celi haberent tres motores, scilicet,
+                <lb ed="#D" n="59"/>Deum Intelligentiam, &amp; Animam, quod merito
+                re<lb ed="#D" n="60" break="no"/>prehendit Commentator in lib. 12. metaphy. text.
+                <lb ed="#D" n="61"/>41.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3140">
+                Confirmatur secundo, Sequeretur enim ex
+                op<lb ed="#D" n="62" break="no"/>posita sententia nullius momenti esse rationes
+                Ari<lb ed="#D" n="63" break="no"/>stot quibus probat esse primum motorem, omnino
+                <lb ed="#D" n="64"/>immobilem. Diceret enim aduersarius non esse
+                ne<lb ed="#D" n="65" break="no"/>cessarium dari motorem separatum, quia cum
+                cae<lb ed="#D" n="66" break="no"/>lum sit animatum, mouet seipsum &amp; alia, &amp; in illo
+                <lb ed="#D" n="67"/>erit assignare partem per se mouentem &amp; partem
+                <lb ed="#D" n="68"/>per se motam, sicut in reliquis animalibus.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3158">
+                Confir<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>matur tertio. Si enim anima est quae mouet caelum:
+                <lb ed="#D" n="70"/>non oporteret illam esse certa parte signata, sed in
+                <lb ed="#D" n="71"/>toto caelo, quemadmodum anima hominis est in
+                to<lb ed="#D" n="72" break="no"/>to homines at vero Aristot. docet 8. Physico. text.
+                <lb ed="#D" n="73"/>84. Intelligentiam motricem esse, atque assistere in
+                <lb ed="#D" n="74"/>determinata parte caeli. Tertio, principaliter
+                proba<lb ed="#D" n="75" break="no"/>tur conclusio. Caelum non potest naturaliter per se
+                <lb ed="#D" n="76"/>quiescere, vt docet Aristoteles 2. de caelo, text. 17. at
+                ve<lb ed="#D" n="77" break="no"/>ro si anima actuaret, moueretque caelum per
+                appe<lb ed="#D" n="78" break="no"/>titum, sicut mouetur homo, posset naturaliter
+                ces<lb ed="#D" n="79" break="no"/>sare a motu, sicut cessat homo quando vult cessare
+                <lb ed="#D" n="80"/>a motu Quarto probatur conclusio. Quoniam si
+                <lb ed="#D" n="81"/>caeli essent animati, proculdubio illorum animae
+                in<lb ed="#D" n="82" break="no"/>tellectiuae essent, &amp; capaces beatitudinis, &amp; tunc
+                <lb ed="#D" n="83"/>procedit argumentum Abulensis, quod iam modo
+                <lb ed="#D" n="84"/>essent illae animae damnatae in inferno, siue iam
+                bea<lb ed="#D" n="85" break="no"/>te, ac proinde adorandae, vt deducit Augustinus in
+                <lb ed="#D" n="86"/>Enchirid. ca. 35.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3201">
+                Imo vero possemus nos fideles
+                cele<lb ed="#D" n="87" break="no"/>brare festum de Sole &amp; Luna, si illorum animae
+                bea<lb ed="#D" n="88" break="no"/>tae essent. Et denique ratio quae aD. Thom.
+                poni<lb ed="#D" n="89" break="no"/>tur in articul. optima est, &amp; quantum videtur
+                de<lb ed="#D" n="90" break="no"/>monstratoria.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3213">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="92"/>Caelum potest dici animatum anima assistente,
+                <lb ed="#D" n="93"/>non vniuoce cum alijs animatis. Ratio est, quoniam
+                <lb ed="#D" n="94"/>caelum habet formam, quae dat illi motum, &amp;
+                vni<lb ed="#D" n="95" break="no"/>tur illi secundum contactum virtutis, sed quia non
+                <lb ed="#D" n="96"/>constituit cum illo vnam speciem non vniuoce
+                di<lb ed="#D" n="97" break="no"/>citur animantum caelum, sicut reliqua animata.
+                At<lb ed="#D" n="98" break="no"/>que hoc pacto intelligendi sunt D. Hieron. &amp;
+                reli<lb ed="#D" n="99" break="no"/>qui doctores, qui aiunt caelos esse animatos.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3236">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta in oppositum. Ad primum
+                pa<lb ed="#D" n="101" break="no"/>tet ex praedictis.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3244">
+                Ad secundum vide Ferrar.
+                <lb ed="#D" n="102"/>vbi supra. Caietanus etiam hic explicat D. Thom.
+                <lb ed="#D" n="103"/>qui videtur contraria docere, quia modo asserit
+                A<lb ed="#D" n="104" break="no"/>rist sensisse caelum esse animatum, modo vero
+                sen<lb ed="#D" n="105" break="no"/>sisse esse inanimatum. Forte D. Tho. sensit
+                vtrum<lb ed="#D" n="106" break="no"/>que esse probabile in via Aristo. Et ideo ad loca
+                <lb ed="#D" n="107"/>eius, quae videntur insinuare caelum esse animatum,
+                <lb ed="#D" n="108"/>respondetur, quod intelliguntur de anima
+                assisten<lb ed="#D" n="109" break="no"/>te, iuxta doctrinam secundae conclusionis.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3264">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium, bona est solutio D. Thom. Ad
+                re<lb ed="#D" n="111" break="no"/>plicam respondetur, quod D. Thom. infra
+                loqui<lb ed="#D" n="112" break="no"/>tur de agente immediato. Ita Ferra. 3. contra gent.
+                <lb ed="#D" n="113"/>cap. 103. Et ita se videtur explicare D. Thom.
+                ibi<lb ed="#D" n="114" break="no"/>dem, &amp; de potent. quaest. 6. art. 3. Sed respondetur
+                <lb ed="#D" n="115"/>secundo &amp; melius, quod in viuente est duplex
+                com<lb ed="#D" n="116" break="no"/>positio; altera ex materia &amp; forma, altera ex sua
+                es<lb ed="#D" n="117" break="no"/>sentia &amp; vita. Ratione primae producitur a caelo vt
+                <lb ed="#D" n="118"/>a causa principali, quia est compositum ex materia
+                <lb ed="#D" n="119"/>&amp; forma, ratione secundae producitur ab angelo vt
+                <lb ed="#D" n="120"/>a causa principali, qui etiam habet talem
+                compo<lb ed="#D" n="121" break="no"/>sitionem. Et per hoc patet ad rationes Durand. in
+                <lb ed="#D" n="122"/>2. d. 7. quaestio. 4. contra illam rationem D. Tho.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3296">
+                <lb ed="#D" n="123"/>Ad confirmationem bona est solutio D. Thom. Ad
+                <lb ed="#D" n="124"/>replicam, Ferra. vbi supra assignat differentiam.
+                <lb ed="#D" n="125"/>Primo, quia motor orbis habet virtutem
+                determi<lb ed="#D" n="126" break="no"/>natam ad talem motum, non vero ceteri motores
+                <lb ed="#D" n="127"/>ad sua mobilia, &amp; ipsum caelum habet naturalem
+                <lb ed="#D" n="128"/>aptitudinem, vt moueatur a tali motore, quod non
+                <lb ed="#D" n="129"/>inuenitur in adductis instantijs. Secundo, quia in
+                <lb ed="#D" n="130"/>caelo contactus intelligentiae est secundum
+                virtu<lb ed="#D" n="131" break="no"/>tem, &amp; intimus rei quam tangit, ceterum in
+                instan<lb ed="#D" n="132" break="no"/>tijs, quae afferuntur, est contactus quantitatiuus &amp;
+                <lb ed="#D" n="133"/>extrinsecus: in caelo vero contactus ille est intimus,
+                <lb ed="#D" n="134"/>ac spropterea tangens est intra id quod tangitur:
+                <lb ed="#D" n="135"/>quo circa magis fit vnum ex huiusmodi motore &amp;
+                <lb ed="#D" n="136"/>mobili, quam ex illis motoribus &amp; mobilibus, quae
+                <pb ed="#D" n="80"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>m oppositum recitantur. Propter hanc ctiam ration
+                <lb ed="#D" n="2"/>nem perfectiolcali non consistit in quiescere,
+                quo<lb ed="#D" n="3" break="no"/>niam habet intimum mororem sui perfectiuum.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3340">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum patet ex dictis.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3347">
+                <lb ed="#D" n="5"/>Ad quintum, dicit Alexander &amp; Themistius,
+                <lb ed="#D" n="6"/>&amp; Philoponus, illam rationem tantum esse
+                proba<lb ed="#D" n="7" break="no"/>bilem, nam essentia diuina &amp; intellectu
+                intelligi<lb ed="#D" n="8" break="no"/>mus Deum, &amp; neutrum se habet, vt forma alterius.
+                <lb ed="#D" n="9"/>Caietanus vero ibidem aliter explicat. Sed nos
+                res<lb ed="#D" n="10" break="no"/>pondemus breuiter, quod Aristotel. tantum
+                loqui<lb ed="#D" n="11" break="no"/>tur, quando subiectum ipsum operatur, &amp; ad suam
+                <lb ed="#D" n="12"/>actionem concurrit actiuo principio: non tautem
+                <lb ed="#D" n="13"/>quando tantum mouetur ab alio &amp; ipsum tantum
+                <lb ed="#D" n="14"/>passiue se habet. Quia igitur caelum mouetur ab
+                <lb ed="#D" n="15"/>angelo, in qua motione solum praestat passiuum
+                <lb ed="#D" n="16"/>principium, idcirco non oportet, vt alterum
+                illo<lb ed="#D" n="17" break="no"/>rum se habeat vt
+                forma<lb ed="#D" n="18" break="no"/>Ad sextum negatur antecedens. Nam motus
+                <lb ed="#D" n="19"/>caeli non efficitur ab angelis vt a formis intrinsecis
+                <lb ed="#D" n="20"/>&amp; actuantibus, sed vt a motoribus assistentibus
+                <lb ed="#D" n="21"/>Commentator autem, sicut bene docet ibidem
+                Ca<lb ed="#D" n="22" break="no"/>preol. ex multis testimonijs D. Thom solum
+                inten<lb ed="#D" n="23" break="no"/>dit, quod motus caeli efficitur ab intelligentia vt a
+                <lb ed="#D" n="24"/>forma assistente, non autem actuante.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3393">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Ad septimum argumentum respondetur, quod
+                <lb ed="#D" n="26"/>quamuis partes compositi vniantur in toto propter
+                <lb ed="#D" n="27"/>bonum totius, tamen etiam inter ipsas, est quidam
+                <lb ed="#D" n="28"/>ordo quatenus materia per se ordinatur ad formam,
+                <lb ed="#D" n="29"/>tanquam ad aliquid oerfectiuum sui: forma vero non
+                <lb ed="#D" n="30"/>ordinatur ad materiam tanquam ad aliquid
+                perfe<lb ed="#D" n="31" break="no"/>ctiuum ipsius in ratione formae, quin potius
+                depri<lb ed="#D" n="32" break="no"/>mit illam &amp; humiliat contrahens quodammodo ad
+                <lb ed="#D" n="33"/>esse materiale.
+              </p>
+              <p xml:id="dbzsth-b1umch-d1e3416">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Reliqua vero plurima quae circa solutiones
+                ar<lb ed="#D" n="35" break="no"/>gumentorum articuli disputari possent de motibus
+                <lb ed="#D" n="36"/>caelorum, de industria praetermittimus, quoniam
+                <lb ed="#D" n="37"/>illa parum ad Theologos spectant, proprius vero ad
+                <lb ed="#D" n="38"/>Physicos &amp; astrologos pertinent.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

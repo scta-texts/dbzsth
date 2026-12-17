@@ -1,0 +1,2048 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 40</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 40</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="390"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a31teq"><!-- p1q40 -->
+        <head xml:id="dbzsth-a31teq-Hd1e101">Quaestio 40</head>
+        <head xml:id="dbzsth-a31teq-Hd1e103" type="question-title">De personis in comparatione ad proprietates et relationes personales</head>
+        <p xml:id="dbzsth-a31teq-d1e106">
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="66"/>QVAESTIO XL.
+          <lb ed="#D" n="67"/>De personis in comparatione ad
+          pro<lb ed="#D" n="68" break="no"/>prietates &amp; relationes personales.
+        </p>
+        <div xml:id="dbzsth-a31teq-Dd1e117">
+          <head xml:id="dbzsth-a31teq-Hd1e119">Articulus 1</head>
+          <head xml:id="dbzsth-a31teq-Hd1e121" type="question-title">Utrum relatio sit idem quod persona</head>
+          <p xml:id="dbzsth-a31teq-d1e124">
+            <lb ed="#D" n="69"/>ARTICVLVS' PRIMVS.
+            <lb ed="#D" n="70"/>Vtrum relatio sit idem quod persona?
+          </p>
+          <div xml:id="dbzsth-a31teq-Dd1e131">
+            <head xml:id="dbzsth-a31teq-Hd1e133">Summa textus</head>
+            <p xml:id="dbzsth-a31teq-d1e135">
+              <lb ed="#D" n="71"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e140">
+              <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusi est affirmatiua. Ratio est,
+              <lb ed="#D" n="73"/>quia est idem quod essentia.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e148">
+              <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Proprie conceditur,
+              <lb ed="#D" n="75"/>relationes &amp; proprietates personales esse in
+              <lb ed="#D" n="76"/>diuinis personis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a31teq-Dd1e159">
+            <head xml:id="dbzsth-a31teq-Hd1e161">Commentarium</head>
+            <p xml:id="dbzsth-a31teq-d1e163">
+              <lb ed="#D" n="77"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e168">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo circa primam conclusionem
+              <lb ed="#D" n="79"/>vide quae solent disputari supra q. 32. ar. 2. q. 39.
+              <lb ed="#D" n="80"/>Circa secundam conclusionem vide etiam, quae
+              <lb ed="#D" n="81"/>dicta sunt supra. q. 32. ar. 2. Contra quam
+              conclu<lb ed="#D" n="82" break="no"/>sionem docet Gregorius Arim. in 1. d. 26. q. vnica vbi
+              <lb ed="#D" n="83"/>sequens Praepositiuum inquit, in diuinis personis
+              <lb ed="#D" n="84"/>non reperiri relatiohes seu proprietates personales.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e187">
+              <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Et probatur primo haec sententia. Relatio seu
+              <lb ed="#D" n="86"/>proprietas personalis est idem cum persona &amp;
+              rea<lb ed="#D" n="87" break="no"/>liter &amp; formaliter, ergo improprie dicitur esse in
+              <lb ed="#D" n="88"/>persona. Patet consequentia. Quia hic modus
+              lo<lb ed="#D" n="89" break="no"/>quendi inuoluit distinctionem inter relationem, &amp;
+              <lb ed="#D" n="90"/>personam. Dices cum D. Thom. in hoc articulo
+              <lb ed="#D" n="91"/>quod relatio, &amp; persona, distinguuntur ex modo
+              <lb ed="#D" n="92"/>significandi terminorum, &amp; secundum rationem,
+              <lb ed="#D" n="93"/>&amp; considerationem nostram.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e210">
+              <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Tunc est argumentum. Sequitur quod relatio
+              <lb ed="#D" n="95"/>sit in persona non absolute, &amp; simpliciter, sed
+              se<lb ed="#D" n="96" break="no"/>cundum rationem &amp; considerationem nostram, &amp;
+              <lb ed="#D" n="97"/>secundum modum significandi terminorum, quod
+              <lb ed="#D" n="98"/>est esse secundum quid, consequens autem est
+              con<lb ed="#D" n="99" break="no"/>tra secundam conclusionem in qua absolute
+              con<lb ed="#D" n="100" break="no"/>ceditur, relationes esse in diuinis personis. Et
+              con<lb ed="#D" n="101" break="no"/>firmatur. Quamuis relatio diuina secundum
+              ratio<lb ed="#D" n="102" break="no"/>nem distinguatur a persona non absolute
+              conce<lb ed="#D" n="103" break="no"/>dendum est, relationem a persona distingui, sed
+              <lb ed="#D" n="104"/>cum limitatione &amp; addito, videlicet, quod
+              distin<lb ed="#D" n="105" break="no"/>guitur secundum rationem, &amp; considerationem
+              <lb ed="#D" n="106"/>nostram, ergo similiter non est concedendum
+              ab<lb ed="#D" n="107" break="no"/>solute &amp; simpliciter, relationem esse in persona, sed
+              <lb ed="#D" n="108"/>cum limitatione &amp; addito, videlicet, secundum
+              <lb ed="#D" n="109"/>considerationem nostram.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e249">
+              <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. In concilio Lateranensi
+              de<lb ed="#D" n="111" break="no"/>finitur, quod pater communicat filio omnem suam
+              <lb ed="#D" n="112"/>substantiam: ergo concedendum est, quod
+              com<lb ed="#D" n="113" break="no"/>municat illi omnem entitatem, quam habet, sed
+              <lb ed="#D" n="114"/>non communicat illi relationem paternitatis, alias
+              <lb ed="#D" n="115"/>filius esset pater, ergo pater non habet in se
+              relatio<lb ed="#D" n="116" break="no"/>nem paternitatis, ergo relatio paternitatis non est
+              <lb ed="#D" n="117"/>in patre.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e270">
+              <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> His tamen non obstantibus sententia Gregorij
+              <lb ed="#D" n="119"/>vel est error in fide, vel proxima errori. Probatur
+              <lb ed="#D" n="120"/>primo autoritate Magistri sent. in 1. d. 13. a
+              princi<lb ed="#D" n="121" break="no"/>pio. Vbi inquit, proprietates esse in diuinis
+              perso<lb ed="#D" n="122" break="no"/>nis nullus inficiari audet. Et probat primo
+              autori<lb ed="#D" n="123" break="no"/>tate Ecclesiae canentis in praefatione Sanctae
+              Trini<lb ed="#D" n="124" break="no"/>tatis, vt in essentia vnitas, &amp; in personis proprietas
+              <lb ed="#D" n="125"/>&amp;c. Huic argumento respondet Greg huiusmodi
+              <pb ed="#D" n="391"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>Ecclesiae locutionem impropriam esse. Sed ista
+              so<lb ed="#D" n="2" break="no"/>lutio tota est temeritate plena. Secundo probat
+              <lb ed="#D" n="3"/>Magister quoniam diuinae personae constituuntur
+              <lb ed="#D" n="4"/>&amp; distinguuntur proprietatibus personalibus, ergo
+              <lb ed="#D" n="5"/>proprietates personales funt in diuinis personis
+              <lb ed="#D" n="6"/>constituentes, &amp; distinguentes ipsas. Praeterea
+              pro<lb ed="#D" n="7" break="no"/>batur. Deitas est in Deo, ergo proprietas
+              persona<lb ed="#D" n="8" break="no"/>lis est in persona constituta. Vltimo probatur
+              ra<lb ed="#D" n="9" break="no"/>tione, quae colligitur ex hoc articulo: Forma est in
+              <lb ed="#D" n="10"/>eo, cuius est forma, sed proprietas personalis est
+              <lb ed="#D" n="11"/>forma diuinae personae, verbi gratia paternitas est
+              <lb ed="#D" n="12"/>forma patris, ergo.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e321">
+              <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum. Ad primum cum
+              <lb ed="#D" n="14"/>sua replica &amp; confirmatione respondetur, quod
+              <lb ed="#D" n="15"/>relatio &amp; persona in diuinis differunt quidem sola
+              <lb ed="#D" n="16"/>ratione, sed tamen distinctio habet quidem
+              ma<lb ed="#D" n="17" break="no"/>gnum fundamentum in re ipsa. Et fundamentum
+              <lb ed="#D" n="18"/>est eminentia diuinae entitatis &amp; perfectionis, quae
+              <lb ed="#D" n="19"/>vnica &amp; simplicissima cum sit, exequitur id quod
+              <lb ed="#D" n="20"/>est proprium personae &amp; hypostasis
+              incommunica<lb ed="#D" n="21" break="no"/>bilis &amp; per se subsistentis, &amp; etiam exequitur id,
+              <lb ed="#D" n="22"/>quod est proprium formae &amp; proprietatis
+              consti<lb ed="#D" n="23" break="no"/>tutiuae ipsius hypostasis. Et ita significatur a nobis
+              <lb ed="#D" n="24"/>commode diuersis vocibus. Eandem enim
+              entita<lb ed="#D" n="25" break="no"/>tem relatiuam significamus per hanc vocem pater,
+              <lb ed="#D" n="26"/>designantes hypostasim, &amp; per hanc vocem
+              pater<lb ed="#D" n="27" break="no"/>nitas, designantes formam &amp; proprietatem
+              perso<lb ed="#D" n="28" break="no"/>nalem Haec autem distinctio rationis fundata in re
+              <lb ed="#D" n="29"/>ipsa satisfuerit, vt absolute concedamus,
+              paterni<lb ed="#D" n="30" break="no"/>tatem esse in patre, &amp; in vniuersum quod relatio
+              <lb ed="#D" n="31"/>est in diuina persona. Sicut in naturalibus similis
+              <lb ed="#D" n="32"/>distinctio sufficit, vt concedamus, rationale esse in
+              <lb ed="#D" n="33"/>homine sicut formam, &amp; differentiam
+              constituti<lb ed="#D" n="34" break="no"/>uam hominis.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e372">
+              <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur quod pater
+              commu<lb ed="#D" n="36" break="no"/>nicat filio omnem entitatem, quam habet
+              absolu<lb ed="#D" n="37" break="no"/>tam &amp; essentialem. In quo sensu procedit definitio
+              <lb ed="#D" n="38"/>concilij, non autem communicat illi entitatem
+              re<lb ed="#D" n="39" break="no"/>latiuam.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a31teq-Dd1e388">
+          <head xml:id="dbzsth-a31teq-Hd1e390">Articulus 2</head>
+          <head xml:id="dbzsth-a31teq-Hd1e392" type="question-title">Utrum personae divinae constituantur relationibus</head>
+          <p xml:id="dbzsth-a31teq-d1e395">
+            <lb ed="#D" n="40"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="41"/>Vtrum personae diuine constituantur relationibus?
+          </p>
+          <div xml:id="dbzsth-a31teq-Dd1e402">
+            <head xml:id="dbzsth-a31teq-Hd1e404">Summa textus</head>
+            <p xml:id="dbzsth-a31teq-d1e406">
+              <lb ed="#D" n="42"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e411">
+              <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Necessum est Theologis inquirere
+              di<lb ed="#D" n="44" break="no"/>Stinctiuum diuinarum personarum. Ratio est, quia
+              <lb ed="#D" n="45"/>plures personae conueniunt in vna essentia.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e421">
+              <lb ed="#D" n="46"/>Secunda conclusio. Diuinae personae non constituuntur
+              <lb ed="#D" n="47"/>per se primo per origines, sed per relationes. Ratio duplex est
+              <lb ed="#D" n="48"/>aperta in articulo.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e430">
+              <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Nomina diuina significantia
+              relatio<lb ed="#D" n="50" break="no"/>nes vt Pater, Filius, Spiritus sanctus important per se
+              pri<lb ed="#D" n="51" break="no"/>mo hpostases diuinas, nomina vero significantia origines,
+              <lb ed="#D" n="52"/>ut genitor &amp; genitus non important per se primo hypostases,
+              <lb ed="#D" n="53"/>sed proprietates diuinas. Ratio est eadem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a31teq-Dd1e445">
+            <head xml:id="dbzsth-a31teq-Hd1e447">Commentarium</head>
+            <p xml:id="dbzsth-a31teq-d1e449">
+              <lb ed="#D" n="54"/>COMMENTARIYM.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e454">
+              <lb ed="#D" n="55"/>De materia huius articuli disputat schola cum
+              <lb ed="#D" n="56"/>magistro in 1. d. 26. &amp; 27.
+              <lb ed="#D" n="57"/>Notandum est primo, quod quamuis D. Tho.
+              <lb ed="#D" n="58"/>differat specialiter in hoc articulo de distinctione
+              <lb ed="#D" n="59"/>personarum, non tamen possumus non
+              permixtim<lb ed="#D" n="60" break="no"/>disserere de earum constitutione. De quo tamen
+              <lb ed="#D" n="61"/>dicendum est copiosius art. 4. sequenti.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e472">
+              <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Secundo est notandum, quod proprietates
+              per<lb ed="#D" n="63" break="no"/>sonales possunt esse &amp; absolutae, &amp; relatiuae. Et
+              qui<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>dem si accipiantur relatiuae dupliciter possunt
+              in<lb ed="#D" n="65" break="no"/>telligi. Primo quod sint formaliter &amp; per se primo
+              <lb ed="#D" n="66"/>relationes, vt paternitas filiatio &amp;c. Secunde quod
+              <lb ed="#D" n="67"/>per se primo sint origines, vt generatio &amp;
+              proces<lb ed="#D" n="68" break="no"/>sio, quae tamen secundario important relationem.
+              <lb ed="#D" n="69"/>Origines enim diuinae quamuis non significentur
+              <lb ed="#D" n="70"/>vt relationes ex modo significandi per se primo &amp;
+              <lb ed="#D" n="71"/>formaliter, important tamen illas intrinsece &amp;
+              essen<lb ed="#D" n="72" break="no"/>tialiter, quamuis secundario, &amp; quasi in obliquo.
+            </p>
+            <div xml:id="dbzsth-a31teq-Dd1e501">
+              <head xml:id="dbzsth-a31teq-Hd1e503">Dubium 1</head>
+              <head xml:id="dbzsth-a31teq-Hd1e505" type="question-title">Utrum divinae personae constituantur et distinguantur per proprietates absolutas</head>
+              <p xml:id="dbzsth-a31teq-d1e508">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> His suppositis dubium primum est, vtrum
+                di<lb ed="#D" n="74" break="no"/>uinae personae constituantur &amp; distinguantur per
+                <lb ed="#D" n="75"/>proprietates absolutas.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e518">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Et probatur primo pars affirmatiua ex illo
+                Prou<lb ed="#D" n="77" break="no"/>capit. 30. Quod est nomen eius aut nomen filii eius
+                <lb ed="#D" n="78"/>nosti? Ex quo sic arguitur. In hoc loco sapiens
+                <lb ed="#D" n="79"/>praesupponit nomen filij tanquam cognitum, &amp;
+                in<lb ed="#D" n="80" break="no"/>quirit aliud nomen eiusdem personae trinitatis,
+                er<lb ed="#D" n="81" break="no"/>go proprium nomen secundae personae trinitatis
+                <lb ed="#D" n="82"/>non est hoc nomen filius quod est relatiuum, sed
+                <lb ed="#D" n="83"/>aliud nomen absolutum, atque adeo proprietas
+                <lb ed="#D" n="84"/>personalis eius absoluta est.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e541">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur ex D. Aug. 7. de trini. a
+                prin<lb ed="#D" n="86" break="no"/>cipio, vbi ait, quod omne illud, quod dicitur
+                rela<lb ed="#D" n="87" break="no"/>tiue est aliquid absolutum excepta relatione, ergo
+                <lb ed="#D" n="88"/>diuina persona, quae dicitur relatiue, praeter ipsam
+                <lb ed="#D" n="89"/>relationem est aliquid absolutum, &amp; ex
+                consequen<lb ed="#D" n="90" break="no"/>ti, per se primo constituitur per absolutam
+                pro<lb ed="#D" n="91" break="no"/>prietatem.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e561">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Generatio actiua praesupponit
+                <lb ed="#D" n="93"/>nostro modo intelligendi personam patris
+                consti<lb ed="#D" n="94" break="no"/>tutam, sed non per relationem paternitatis, ergo
+                <lb ed="#D" n="95"/>per aliquam proprietatem absolutam Maior patet.
+                <lb ed="#D" n="96"/>Quia omnis actio procedens ab aliqua persona
+                <lb ed="#D" n="97"/>praesupponit illam constitutam in esse personali, sed
+                <lb ed="#D" n="98"/>generatio actiua procedit a persona patris, ergo
+                <lb ed="#D" n="99"/>praesupponit eam constitutam. Minor etiam
+                pro<lb ed="#D" n="100" break="no"/>batur. Quia relatio paternitatis nostro modo
+                intel<lb ed="#D" n="101" break="no"/>ligendi est posterior generatione, quia fundatur in
+                <lb ed="#D" n="102"/>illa, ergo. Et confirmatur ex D. Tho. in arti. 4. huius
+                <lb ed="#D" n="103"/>quaestionis ad vltimum argumentum, vbi inquit,
+                <lb ed="#D" n="104"/>quod generatio actiua praesupponit proprietatem
+                <lb ed="#D" n="105"/>personalem patris, ergo praesupponit per se
+                natu<lb ed="#D" n="106" break="no"/>ram patris constitutam. Hoc argumentum cum eius
+                <lb ed="#D" n="107"/>confirmatione est potissimum in hac difficultate sed
+                <lb ed="#D" n="108"/>non est plene dissoluendum vsque ad articulum
+                <lb ed="#D" n="109"/>quartum.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e604">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio Scotus in 1. d. 26, refert
+                Lynco<lb ed="#D" n="111" break="no"/>niensem, &amp; Ioannem de Ripa, qui docebant
+                diui<lb ed="#D" n="112" break="no"/>nas personas constitui proprietatibus absolutis,
+                <lb ed="#D" n="113"/>quas tamen proprietates consequebantur quaedam
+                <lb ed="#D" n="114"/>relationes quae extrinsece se habent ad
+                constitutio<lb ed="#D" n="115" break="no"/>nem diuinarum personarum. Eandem sententiam
+                <lb ed="#D" n="116"/>refert Marsilius in 1. q. 30. art. 1. &amp; quidem Scotus
+                <lb ed="#D" n="117"/>libenter subscriberet huic sententiae, nisi Ecclesiae
+                <lb ed="#D" n="118"/>censuram timeret. Imponit autem illam D. Bona.
+                <lb ed="#D" n="119"/>Sed Dominus Caietanus vindicat illum in hoc
+                ar<lb ed="#D" n="120" break="no"/>ticulo ab hac iniuria.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e631">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Pro solutione sit vnica conclusio. Diuinae
+                per<lb ed="#D" n="122" break="no"/>sonae neque distinguuntur, neque constituuntur
+                <lb ed="#D" n="123"/>proprietatibus absolutis, sed relatiuis. Prima pars
+                <lb ed="#D" n="124"/>conclusionis quae procedit de distinctione
+                perso<lb ed="#D" n="125" break="no"/>narum est adeo certa, vt oppositum sit manifesta
+                <lb ed="#D" n="126"/>haeresis. Probatur primum. Quotiescunque sacrae
+                <lb ed="#D" n="127"/>literae sermonem instituunt de diuinis personis,
+                ex<lb ed="#D" n="128" break="no"/>plicant illas nominibus relatiuis, vt patet Marci
+                vl<lb ed="#D" n="129" break="no"/>timo: Baptizantes eos in nomine patris, &amp; filij, &amp;
+                <lb ed="#D" n="130"/>Spiritus sancti.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e656">
+                Secundo probatur ex concilioII.
+                <lb ed="#D" n="131"/>Toletano statim a principio dicente, quod Sancta
+                <lb ed="#D" n="132"/>Trinitas nec recedit a numero, neque numero
+                <lb ed="#D" n="133"/>comprehenditur, in relationibus enim personarum
+                <pb ed="#D" n="392"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>cernitur numerus. Ecce vbi concilium ad solas
+                re<lb ed="#D" n="2" break="no"/>lationes refert numerum &amp; distinctionem
+                perso<lb ed="#D" n="3" break="no"/>narum. Et in concilio Florentino sess. i8. definitur,
+                <lb ed="#D" n="4"/>quod sola relatio multiplicat diuinas personas. Et
+                <lb ed="#D" n="5"/>confirmatur ex illo communi axiomate, quod
+                colli<lb ed="#D" n="6" break="no"/>gitur ex eodem concilio, in diuinis omnia sunt
+                <lb ed="#D" n="7"/>vnum, vbi non obuiat relationis oppositio.
+                Proba<lb ed="#D" n="8" break="no"/>tur ratione. Omnis entitas absoluta diuina, conuenit
+                <lb ed="#D" n="9"/>Deo vt Deus est, ergo per entitatem absolutam vna
+                <lb ed="#D" n="10"/>persona non distinguitur ab alia. Consequentia est
+                eui<lb ed="#D" n="11" break="no"/>dens. Quia id, quod conuenit Deo, vt Deus est,
+                <lb ed="#D" n="12"/>commune est omnibus diuinis personis.
+                Antece<lb ed="#D" n="13" break="no"/>dens vero probatur. Entitas absoluta diuina est
+                in<lb ed="#D" n="14" break="no"/>finita perfectio simpliciter, ergo conuenit Deo, vt
+                <lb ed="#D" n="15"/>Deus est.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e702">
+                Confirmatur. Pater per generationem
+                <lb ed="#D" n="16"/>communicat filio omnem suam perfectionem
+                ab<lb ed="#D" n="17" break="no"/>solutam, nam alias filius non esset aequalis
+                perfe<lb ed="#D" n="18" break="no"/>ctionis cum patre, ergo pater &amp; filius non distin.
+                <lb ed="#D" n="19"/>guuntut in aliqua proprietate &amp; perfectione
+                abso<lb ed="#D" n="20" break="no"/>luta.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e715">
+                Probatur secundo. Inintelligibile est quod
+                <lb ed="#D" n="21"/>duae proprietates absolutae, quae nullam
+                opposi<lb ed="#D" n="22" break="no"/>tionem habent relatiuam inter se, identificentur
+                <lb ed="#D" n="23"/>realiter &amp; formaliter cum diuina essentia, &amp; simul
+                <lb ed="#D" n="24"/>distinguantur realiter, sed omnis entitas absoluta
+                <lb ed="#D" n="25"/>in diuinis identificatur realiter &amp; formaliter cum
+                <lb ed="#D" n="26"/>diuina essentia, &amp; nullam habet oppositionem
+                <lb ed="#D" n="27"/>cum alia entitate absoluta, ergo. Et confirmatur.
+                <lb ed="#D" n="28"/>Impossibile est quod tres entitates absolutae, sint
+                <lb ed="#D" n="29"/>formaliter vna entitas absoluta, ergo.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e738">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Secunda pars conclusionis, quae procedit de
+                <lb ed="#D" n="31"/>constitutione diuinarum personarum, non est tam
+                <lb ed="#D" n="32"/>certa sicut praecedens. Quia definitiones
+                concilio<lb ed="#D" n="33" break="no"/>rum citatae nihil dicunt de constitutione
+                persona<lb ed="#D" n="34" break="no"/>rum, sed de distinctione tantum, est tamen adeo
+                <lb ed="#D" n="35"/>certa, vt oppositum sit error in fide, vel errori
+                pro<lb ed="#D" n="36" break="no"/>ximum. Probatur. Secundum fidem diuinte
+                per<lb ed="#D" n="37" break="no"/>sonae non distinguuntur personaliter per
+                proprie<lb ed="#D" n="38" break="no"/>tates absolutas, sed per proprietates relatiuas, sed
+                <lb ed="#D" n="39"/>secundum rationem naturalem idem est
+                princi<lb ed="#D" n="40" break="no"/>pium constituens &amp; distinguens personam, ergo.
+                <lb ed="#D" n="41"/>Secundo probatur. Si proprietas constituens
+                per<lb ed="#D" n="42" break="no"/>sonam patris est absoluta sequitur quod facit
+                rea<lb ed="#D" n="43" break="no"/>lem compositionem cum diuina essentia,
+                conse<lb ed="#D" n="44" break="no"/>quens autem aduersatur fidei, ergo. Sequela
+                vide<lb ed="#D" n="45" break="no"/>tur euidens.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e776">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Sed dicet quis. Hoc argumentum aeque
+                proce<lb ed="#D" n="47" break="no"/>dit contra nostram sententiam nam etiam videtur
+                <lb ed="#D" n="48"/>necessario dicendum, quod proprietas relatiua
+                fa<lb ed="#D" n="49" break="no"/>cit compositionem realem cum diuina essentia in
+                <lb ed="#D" n="50"/>persona constituta. Ad hoc argumentum negatur
+                <lb ed="#D" n="51"/>sequela cum D. Th. supra. q. 30. art. 1. ad tertium
+                <lb ed="#D" n="52"/>vbi assignat manifestum discrimen.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e795">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum respondetur.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e801">
+                <lb ed="#D" n="54"/>Ad primum respondetur primo cum domino
+                <lb ed="#D" n="55"/>Caietano in hoc articulo. Lege solutionem ibi, quae
+                <lb ed="#D" n="56"/>optima est. Secundo respondetur, quod sapiens in
+                <lb ed="#D" n="57"/>illo loco inquirebat aliud nomen secundae personae
+                <lb ed="#D" n="58"/>trinitatis non tamen absolutum, sed respectiuum,
+                <lb ed="#D" n="59"/>videlicet, illud nomen quod nos docuit D. Ioan.
+                <lb ed="#D" n="60"/>in primo cap. sui Euangelij scilicet. Verbum, quod
+                <lb ed="#D" n="61"/>fuerat incognitum in praecedentibus saeculis.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e821">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="63"/>diuina persona excepta proprietate relatiua est
+                ali<lb ed="#D" n="64" break="no"/>quid absolutum, sed illud absolutum non est
+                per<lb ed="#D" n="65" break="no"/>sonale, sed essentiale commune tribus personis
+                <lb ed="#D" n="66"/>videlicet, ipsa diuina essentia.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e835">
+                <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondebitur infra art. quarto.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a31teq-Dd1e843">
+              <head xml:id="dbzsth-a31teq-Hd1e845">Dubium 2</head>
+              <head xml:id="dbzsth-a31teq-Hd1e847" type="question-title">Utrum divinae personae distinguantur et constituantur seipsis, an potius proprietatibus personalibus</head>
+              <p xml:id="dbzsth-a31teq-d1e850">
+                <lb ed="#D" n="68"/>Dubium secundum sit. Vtrum diuinae
+                perso<lb ed="#D" n="69" break="no"/>nae distinguantur, &amp; constituantur seipsis,
+                <lb ed="#D" n="70"/>an potius proprietatibus personalibus. Hoc
+                du<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>Ibi um mouetur propter Gregorium Atim. qui
+                confor<lb ed="#D" n="72" break="no"/>miter ad ea, quae ex ipso retulimus in art.
+                praece<lb ed="#D" n="73" break="no"/>denti, docet ibidem, diuinas personas seipsis
+                distin<lb ed="#D" n="74" break="no"/>gui, &amp; non proprietatibus personalibus.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e869">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Sed antequam proponamus argumenta
+                no<lb ed="#D" n="76" break="no"/>tandum est, quod non potest salua fide dici, quod
+                <lb ed="#D" n="77"/>diuinae personae seipsis distinguuntur in hoc sensu,
+                <lb ed="#D" n="78"/>quod sint primo diuersae, &amp; se totis distinguantur.
+                <lb ed="#D" n="79"/>Quoniam secundum fidem personae diuinae
+                con<lb ed="#D" n="80" break="no"/>ueniunt in aliquo communi, scilicet in diuina
+                es<lb ed="#D" n="81" break="no"/>sentia. Et hoc est, quod definitur in concilio Later.
+                <lb ed="#D" n="82"/>&amp; refertur in cap. Firmiter de summa trinitate
+                <lb ed="#D" n="83"/>quod sancta trinitas secundum communem
+                essen<lb ed="#D" n="84" break="no"/>tiam indiuisa est, secundum vero proprietates
+                per<lb ed="#D" n="85" break="no"/>sonales discreta. Igitur in eo sensu quaerimus, an
+                <lb ed="#D" n="86"/>diuinae personae seipsis distinguantur vel potius
+                <lb ed="#D" n="87"/>proprietatibus personalibus, scilicet an pater per
+                <lb ed="#D" n="88"/>paternitatem in abstracto significatam
+                distingua<lb ed="#D" n="89" break="no"/>tur a filio an potius seipso, idest, per paternitatem
+                <lb ed="#D" n="90"/>significatam in concreto hac voce pater.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e907">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Et probatur, quod diuinae personae seipsis
+                di<lb ed="#D" n="92" break="no"/>stinguantur, &amp; non proprietatibus in abstracto
+                si<lb ed="#D" n="93" break="no"/>gnificatis. Diuinae personae sunt formae
+                simplicis<lb ed="#D" n="94" break="no"/>simae, ergo seipsis distinguuntur, sicuti vltimae
+                dif<lb ed="#D" n="95" break="no"/>ferentiae seipsis distinguuntur, eo quod sunt
+                sim<lb ed="#D" n="96" break="no"/>plicissimae.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e925">
+                <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probatur. Si patet paternitate
+                consti<lb ed="#D" n="98" break="no"/>tuitur, &amp; distinguitur a caeteris personis, sequitur,
+                <lb ed="#D" n="99"/>quod sit aliquid distinctum ab ipsa paternitate, &amp;
+                <lb ed="#D" n="100"/>praeterea sequitur, quod sit quid compositum ex
+                <lb ed="#D" n="101"/>paternitate &amp; ex aliquo alio, sed vtrumque conse.
+                <lb ed="#D" n="102"/>quens est falsum. Etenim in concilio Senonensi
+                <lb ed="#D" n="103"/>definitum est contra Petrum Abaylardum, diuinas
+                <lb ed="#D" n="104"/>personas nullo modo esse compositas, ergo. Sed
+                <lb ed="#D" n="105"/>probatur vtraque sequela. Quoniam ex
+                proprieta<lb ed="#D" n="106" break="no"/>te constituente, resultat aliquid vnum distinctum
+                <lb ed="#D" n="107"/>constitutum. Et praeterea omne constitutum ex
+                <lb ed="#D" n="108"/>aliqua proprietate induit aliqualem
+                compositio<lb ed="#D" n="109" break="no"/>nem, sicuti rationale constituens hominem, facit
+                <lb ed="#D" n="110"/>compositionem in homine, quamuis non
+                distin<lb ed="#D" n="111" break="no"/>guatur realiter ab homine. Et confirmatur. Si
+                pa<lb ed="#D" n="112" break="no"/>ternitas constituit personam patris, sequitur quod
+                <lb ed="#D" n="113"/>se habet vt forma respectu patris, consequens est
+                <lb ed="#D" n="114"/>falsum. Quia esset causa formalis ipsius patris.
+                <lb ed="#D" n="115"/>Nam omne, quod est forma alicuius, est causa
+                for<lb ed="#D" n="116" break="no"/>malis eius.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e972">
+                <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Pro decisione huius dubij sit prima conclusio.
+                <lb ed="#D" n="118"/>Diuinae personae non distinguuntur seipsis, sed
+                <lb ed="#D" n="119"/>proprietatibus personalibus &amp; distinguuntur, &amp;
+                <lb ed="#D" n="120"/>constituuntur. Prima pars conclusionis quae
+                pro<lb ed="#D" n="121" break="no"/>cedit de distinctione personarum adeo certa est vt
+                <lb ed="#D" n="122"/>oppositum non modo sit temerarium, sed &amp;
+                pro<lb ed="#D" n="123" break="no"/>ximum errori. Probatur primo ex illa definitione
+                <lb ed="#D" n="124"/>citata concilij Lateranensis, in qua asseritur,
+                diui<lb ed="#D" n="125" break="no"/>nas personas distingui proprietatibus
+                personali<lb ed="#D" n="126" break="no"/>bus. Et quamuis haec definitio concilij posset
+                vt<lb ed="#D" n="127" break="no"/>cunque explicari si dicamus concilium id tantum
+                <lb ed="#D" n="128"/>intendere, quod diuinae personae non
+                distinguun<lb ed="#D" n="129" break="no"/>tur secundum essentiam communem, sed per
+                pro<lb ed="#D" n="130" break="no"/>prietates personales, siue in concreto, siue in
+                ab<lb ed="#D" n="131" break="no"/>stracto, sumptas, ita vt satisfiat intentioni concilij,
+                <lb ed="#D" n="132"/>si dicamus, quod pater inquantum pater
+                distingui<lb ed="#D" n="133" break="no"/>tur a filio, quomodocunque id sit. Sed tamen cum
+                <lb ed="#D" n="134"/>concilium dicat, diuinas personas distingui
+                pro<lb ed="#D" n="135" break="no"/>prietatibus personalibus in abstracto, non videtur
+                <lb ed="#D" n="136"/>satisfieri huic definitioni nisi absolute fateamur,
+                <lb ed="#D" n="137"/>personas non distingui seipsis, sed per propritates
+                <lb ed="#D" n="138"/>personales.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1023">
+                <lb ed="#D" n="139"/><milestone ed="#D" unit="p" rend="indent"/> Praeterea probatur. Quia communis modus
+                <lb ed="#D" n="140"/>l loquendi Theologorum in distinctione citata
+                fa<pb ed="#D" n="393"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>uet huic conclusioni, imo &amp; sancti patres, quorum
+                <lb ed="#D" n="2"/>testimonia refert Magist. in distinctionibus citatis.
+                <lb ed="#D" n="3"/>26. &amp; 27. communiter dicunt, diuinas personas
+                di<lb ed="#D" n="4" break="no"/>stingui relationibus seu proprietatibus. Vltimo
+                <lb ed="#D" n="5"/>probatur ratione. Si pater seipso distinguitur ab
+                <lb ed="#D" n="6"/>alijs personis, sequitur, quod eadem ratione
+                di<lb ed="#D" n="7" break="no"/>stinguatur a Filio &amp; Spiritu sancto, quia seipto
+                <lb ed="#D" n="8"/>distinguitur ab vtroque consequens est falsissimum,
+                <lb ed="#D" n="9"/>nam a filio distinguitur secundum quod pater est
+                <lb ed="#D" n="10"/>&amp; Spiritu sancto secundum quod spirator est.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1055">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Secunda pars conclusionis non est tam certa
+                <lb ed="#D" n="12"/>sicut prima. Quia concilia, &amp; Sancti patres
+                expres<lb ed="#D" n="13" break="no"/>sius loquuntur de distinctione, quam de
+                constitu<lb ed="#D" n="14" break="no"/>tione personarum. Est tamen adeo certa, vt
+                oppo<lb ed="#D" n="15" break="no"/>situm sit temerarium; tum quia colligitur fere
+                eui<lb ed="#D" n="16" break="no"/>denter ex prima parte conclusionis. Idem enim est
+                <lb ed="#D" n="17"/>principium distinctiuum, &amp; constitutiuum
+                perso<lb ed="#D" n="18" break="no"/>nae; tum etiam quia est communis Theologorum
+                <lb ed="#D" n="19"/>sententia in citatis distinctionibus. Denique quia
+                <lb ed="#D" n="20"/>in concilio Florentino sess. 19. refertur
+                testimo<lb ed="#D" n="21" break="no"/>nium Patriarchae Constantinopolitani dicentis,
+                di<lb ed="#D" n="22" break="no"/>uinam personam constitui ex diuina substantia &amp;
+                <lb ed="#D" n="23"/>ex proprietate personali.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1087">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum respondendum
+                <lb ed="#D" n="25"/>est. Et pro eorum solutione aduerte ex Caietano
+                <lb ed="#D" n="26"/>in hoc articulo referente D. Th. in 1. d. 26 q. 2. ar. 1.
+                <lb ed="#D" n="27"/>ad 5. quod de diuinis personis possumus loqui
+                du<lb ed="#D" n="28" break="no"/>pliciter. Primo secundum esse, quod habent a
+                par<lb ed="#D" n="29" break="no"/>te rei, &amp; in hac consideratione dicit quod seipsis
+                <lb ed="#D" n="30"/>constituuntur, &amp; distinguuntur tanquam formae
+                <lb ed="#D" n="31"/>simplicissimae, &amp; hoc etiam insinuat D. Th. hic ad
+                <lb ed="#D" n="32"/>primum. Secundo possunt accipi, prout a nobis
+                <lb ed="#D" n="33"/>cognoscuntur &amp; nostris nominibus significantur,
+                <lb ed="#D" n="34"/>&amp; hoc modo non seipsis distinguuntur sed
+                pro<lb ed="#D" n="35" break="no"/>prietatibus relatiuis, &amp; in hoc sen su procedit
+                veri<lb ed="#D" n="36" break="no"/>tas nostrae conclusionis.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1119">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Sed circa hoc, nota primum, quod in hac nostra
+                <lb ed="#D" n="38"/>cognitione, &amp; significatione duo reperiuntur-
+                Al<lb ed="#D" n="39" break="no"/>terum est distinctio proprietatis personalis a
+                per<lb ed="#D" n="40" break="no"/>sona constituta, &amp; haec quidem habet illud
+                funda<lb ed="#D" n="41" break="no"/>mentum in reipsa, quod expositum est supra art. 1.
+                <lb ed="#D" n="42"/>huius quaestionis. Alterum vero est quaedam
+                im<lb ed="#D" n="43" break="no"/>perfectio, quae reperitur in modo cognitionis
+                no<lb ed="#D" n="44" break="no"/>strae. Cognoscimus enim proprietates personales
+                <lb ed="#D" n="45"/>ad modum formarum partialium, &amp; diuinas
+                per<lb ed="#D" n="46" break="no"/>sonas tanquam quaedam composita. Haec autem
+                <lb ed="#D" n="47"/>imperfectio nullum habet in re cognita
+                funda<lb ed="#D" n="48" break="no"/>mentum, sed duntaxat in modo cognitionis
+                no<lb ed="#D" n="49" break="no"/>strae, quia cognoscimus diuina ad modum nostrum,
+                <lb ed="#D" n="50"/>ac subinde imperfecte. Et quidem in re ipsa
+                nul<lb ed="#D" n="51" break="no"/>lum reperitur compositionis vestigium, quoniam
+                <lb ed="#D" n="52"/>Vt D. Tho. inquit in hoc articulo, &amp; explicat bene
+                <lb ed="#D" n="53"/>dominus Caietanus articulo sequenti,
+                proprieta<lb ed="#D" n="54" break="no"/>tes diuinae constituunt personas diuinas, quatenus
+                <lb ed="#D" n="55"/>sunt ipsae simplicissimae personae. Ex his facile
+                sol<lb ed="#D" n="56" break="no"/>uuntur argumenta.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1167">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Sed est secundo aduertendum, quod cum ad
+                <lb ed="#D" n="58"/>veritatem propositionis non solum respiciendum
+                <lb ed="#D" n="59"/>sit ad rem significatam, sed etiam ad modum quo
+                <lb ed="#D" n="60"/>significatur per voces; idcirco illa propositio:
+                per<lb ed="#D" n="61" break="no"/>sonae seipsis distinguuntur, omnino est neganda.
+                <lb ed="#D" n="62"/>Quia diuinae personae, vt a nobis concipiuntur &amp;
+                <lb ed="#D" n="63"/>significantur, non seipsis, sed proprietatibus
+                distin<lb ed="#D" n="64" break="no"/>guuntur &amp; constituuntur.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a31teq-Dd1e1189">
+              <head xml:id="dbzsth-a31teq-Hd1e1191">Dubium 3</head>
+              <head xml:id="dbzsth-a31teq-Hd1e1193" type="question-title">Utrum divinae personae constituantur per origines</head>
+              <p xml:id="dbzsth-a31teq-d1e1196">
+                <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="initial"/> Dubium tertium est vtrum diuinae personae
+                <lb ed="#D" n="66"/>constituantur per origines. D. Bona. in d.
+                ci<lb ed="#D" n="67" break="no"/>tata. 26. q. 3. &amp; Marfilius quaest. 30. art. 1. docent
+                <lb ed="#D" n="68"/>partem affirmatiuam &amp; addunt relationes
+                persona<lb ed="#D" n="69" break="no"/>les non quidem constituunt personas, ostendunt
+                <lb ed="#D" n="70"/>tamen illas constitatas.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1213">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Pro solutione nota quod etiam in hoc dubio
+                <lb ed="#D" n="72"/>loquimur de constitutione &amp; distinctione
+                perso<lb ed="#D" n="73" break="no"/>narum non secundum rem ipsam absolute, sed
+                <lb ed="#D" n="74"/>prout a nobis concipiuntur &amp; significantur. Etenim
+                <lb ed="#D" n="75"/>relatio, &amp; origo v. g. paternitas. &amp; generatio a
+                par<lb ed="#D" n="76" break="no"/>te rei eadem prorsus est relatio paternitatis
+                &amp;iden<lb ed="#D" n="77" break="no"/>tice &amp; formaliter, habet tamen fundamentum
+                pro<lb ed="#D" n="78" break="no"/>pter sui eminentiam, vt a nobis concipiatur, &amp; per
+                <lb ed="#D" n="79"/>modum relationis, &amp; per modum originis. Et
+                id<lb ed="#D" n="80" break="no"/>circo vt bene aduertit hic dominus Caietanus hic
+                <lb ed="#D" n="81"/>modus diuersus significandi &amp; per modum
+                relatio<lb ed="#D" n="82" break="no"/>nis &amp; per modum originis non est gramanticalis &amp;
+                <lb ed="#D" n="83"/>verbalis quia habet fundamentum in re ipsa. Hoc
+                <lb ed="#D" n="84"/>supposito sit
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1249">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="86"/>Diuinae personae primo, &amp; per se nec
+                constituun<lb ed="#D" n="87" break="no"/>tur, nec distinguuntur per origines. Probatur:
+                quo<lb ed="#D" n="88" break="no"/>niam sacrae literae dum nobis explicant diuinas
+                perso<lb ed="#D" n="89" break="no"/>nas, non vtuntur vocibus significantibus origines,
+                <lb ed="#D" n="90"/>sed significantibus relationes, scilicet Pater, Filius,
+                <lb ed="#D" n="91"/>Spiritus sanctus, ergo. Item concilia sacra eisdem
+                <lb ed="#D" n="92"/>vtuntur vocibus, &amp; in vniuersum dicunt, diuinas
+                <lb ed="#D" n="93"/>personas constitui &amp; distingui proprietatibus
+                rela<lb ed="#D" n="94" break="no"/>tiuis, &amp; nullam faciunt mentionem de originibus.
+                <lb ed="#D" n="95"/>Praeterea probatur conclusio ex rationibus D. Th.
+                <lb ed="#D" n="96"/>in hoc articulo, quae ad hanc reducuntur. Origines
+                <lb ed="#D" n="97"/>significantur, &amp; concipiuntur a nobis tanquam
+                <lb ed="#D" n="98"/>quid extrinsecum diuinis personis, ergo non
+                con<lb ed="#D" n="99" break="no"/>stituunt illas. Haec ratio ostendit, origines non
+                con<lb ed="#D" n="100" break="no"/>stituere personas etiam secundario, &amp; per ordinem
+                <lb ed="#D" n="101"/>ad nostram cognitionem. Nam omne constitutiuum
+                <lb ed="#D" n="102"/>personae siue primarium, siue secundarium, debet
+                <lb ed="#D" n="103"/>esse intrinsecum personae constitutae.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1295">
+                <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="105"/>Personae diuinae distinguuntur per origines
+                se<lb ed="#D" n="106" break="no"/>cundario, &amp; per ordinem ad nostram cognitionem,
+                <lb ed="#D" n="107"/>ita quod nos optime explicamus distinctionem
+                <lb ed="#D" n="108"/>personarum per origines, quatenus vna generat,
+                a<lb ed="#D" n="109" break="no"/>lia generatur, alia denique spiratione procedit.
+                <lb ed="#D" n="110"/>Probatur primo. Quia ita docet D. Tho. expresse
+                <lb ed="#D" n="111"/>in hoc articulo. Praeterea quia multi sancti patres
+                <lb ed="#D" n="112"/>praesertim Aug. in lib. de fide ad Petrum c. 1. &amp; 2.
+                <lb ed="#D" n="113"/>&amp; Damascenus in lib. 1. suae Theologicae c. 11.
+                di<lb ed="#D" n="114" break="no"/>stinctionem diuinarum personarum explicant per
+                <lb ed="#D" n="115"/>origines. Verum est, quod sancti patres possunt
+                ex<lb ed="#D" n="116" break="no"/>plicari, quod nomine originis intelligunt
+                relatio<lb ed="#D" n="117" break="no"/>nem. v. g. paternitatem explicant nomine
+                genera<lb ed="#D" n="118" break="no"/>tionis, eo quod origines, vt supra dixi, intrinsece
+                <lb ed="#D" n="119"/>includunt relationes personales.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a31teq-Dd1e1334">
+              <head xml:id="dbzsth-a31teq-Hd1e1336">Dubium 4</head>
+              <head xml:id="dbzsth-a31teq-Hd1e1338" type="question-title">Utrum proprietates constituentes personas abstrahant a relativo et absoluto</head>
+              <p xml:id="dbzsth-a31teq-d1e1341">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Vltimum dubium breue est, vtrum
+                proprieta<lb ed="#D" n="121" break="no"/>tes constituentes personas abstrahant a relatiuo &amp;
+                <lb ed="#D" n="122"/>absoluto. Mouetur hoc dubium propter quosdam
+                <lb ed="#D" n="123"/>Theologos, qui partem affirmatiuam docebant.
+                <lb ed="#D" n="124"/>Sed eorum sententia vel est error, vel errori
+                pro<lb ed="#D" n="125" break="no"/>xima. Et probatur. Quia vt constat ex dictis in
+                <lb ed="#D" n="126"/>primo dubio, concilia, &amp; sancti patres definiunt,
+                <lb ed="#D" n="127"/>personas diuinas relatiuis tantum proprietatibus
+                <lb ed="#D" n="128"/>distingui, &amp; numerari, ergo dicere diuinas
+                perso<lb ed="#D" n="129" break="no"/>nas constitui, &amp; distingui proprietatibus
+                abstra<lb ed="#D" n="130" break="no"/>hentibus a relatiuo &amp; absoluto non consentit
+                de<lb ed="#D" n="131" break="no"/>finitioni conciliorum &amp; patrum. Secundo
+                proba<lb ed="#D" n="132" break="no"/>tur. Ex illa sententia sequitur, diuinas personas
+                <lb ed="#D" n="133"/>non esse relatiuas simpliciter loquendo, sed
+                conse<lb ed="#D" n="134" break="no"/>quens aduersatur doctrine conciliorum &amp; patrum
+                <lb ed="#D" n="135"/>quae illas appellat relatiuas imo &amp; doctrinae
+                sacra<lb ed="#D" n="136" break="no"/>trum litterarum, in qua personae diuinae
+                explican<pb ed="#D" n="394"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>cur nominibus relatiuis, scilicet Pater, filius &amp;
+                <lb ed="#D" n="2"/>spiritus sanctus. Denique. Omne ens, vel est
+                rela<lb ed="#D" n="3" break="no"/>tiuum, vel absolutum, ergo figmentum est asserere,
+                <lb ed="#D" n="4"/>proprietates diuinas abstrahere a relatiuo &amp;
+                ab<lb ed="#D" n="5" break="no"/>soluto.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a31teq-Dd1e1398">
+          <head xml:id="dbzsth-a31teq-Hd1e1400">Articulus 3</head>
+          <head xml:id="dbzsth-a31teq-Hd1e1402" type="question-title">Utrum abstractis per intellectum relationibus a personis remaneant hypostases</head>
+          <p xml:id="dbzsth-a31teq-d1e1405">
+            <lb ed="#D" n="6"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="7"/>Firum abstractis per intellectum relationibus a
+            <lb ed="#D" n="8"/>personis remaneant hypostases?
+          </p>
+          <div xml:id="dbzsth-a31teq-Dd1e1414">
+            <head xml:id="dbzsth-a31teq-Hd1e1416">Summa textus</head>
+            <p xml:id="dbzsth-a31teq-d1e1418">
+              <lb ed="#D" n="9"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e1423">
+              <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Si abstractio fiat ad modum, quo
+              <lb ed="#D" n="11"/>vniuersale abstrahitur a particulari, relationibus
+              <lb ed="#D" n="12"/>abstractis per intellectum non remanent hypostases,
+              <lb ed="#D" n="13"/>sed natura communis tribus personis scilicet Deitas. Ratio
+              <lb ed="#D" n="14"/>est, quia remouetur proprium constitutiuum hypostasis.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e1437">
+              <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Si abstractio fiat ad eum modum,
+              <lb ed="#D" n="16"/>quo forma abstrahitur a materia, tunc opus est distinctione.
+              <lb ed="#D" n="17"/>Nam si fiat sermo de proprietatibus non personalibus, qualis
+              <lb ed="#D" n="18"/>est spiratio actiua communis Patri &amp; Filio, abstractis per
+              <lb ed="#D" n="19"/>intellectum relationibus, remanent hypostases, si vero fiat
+              <lb ed="#D" n="20"/>sermo de proprietatibus personalibus, illis abstractis non
+              re<lb ed="#D" n="21" break="no"/>manent hypostases. Haec patet ex dictis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a31teq-Dd1e1457">
+            <head xml:id="dbzsth-a31teq-Hd1e1459">Commentarium</head>
+            <p xml:id="dbzsth-a31teq-d1e1461">
+              <lb ed="#D" n="22"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a31teq-Dd1e1466">
+              <head xml:id="dbzsth-a31teq-Hd1e1468">Dubium 1</head>
+              <head xml:id="dbzsth-a31teq-Hd1e1470" type="question-title">Utrum, facta abstractione de qua loquitur prima conclusio, natura divina quae remanet sit vere persona</head>
+              <p xml:id="dbzsth-a31teq-d1e1473">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo est dubium circa primam
+                con<lb ed="#D" n="24" break="no"/>clusionem vtrum facta illa abstractione, de qua
+                <lb ed="#D" n="25"/>loquitur prima conclusio, natura diuina, quae
+                re<lb ed="#D" n="26" break="no"/>manet, sit vere persona.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1485">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Quidam Theologi dicunt, illam esse personam
+                <lb ed="#D" n="28"/>non sicut patrem, aut filium, sed sicut philosophi
+                <lb ed="#D" n="29"/>cognoscebant vnum Deum &amp; appellabant illum
+                <lb ed="#D" n="30"/>singularem personam. Et probant. Quia natura
+                di<lb ed="#D" n="31" break="no"/>uina facta illa abstractione est rationalis naturae
+                in<lb ed="#D" n="32" break="no"/>diuidua substantia, ergo est persona.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1502">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur quod abstractio vniuersalis a
+                par<lb ed="#D" n="34" break="no"/>ticulari potest esse negatiua &amp; praecisiua. Tunc
+                di<lb ed="#D" n="35" break="no"/>co, quod si fiat abstractio proprietatum a personis
+                <lb ed="#D" n="36"/>abstractione negatiua, tunc conuincit factum
+                argu<lb ed="#D" n="37" break="no"/>mentum, quod natura diuina, quae remanet, habet
+                <lb ed="#D" n="38"/>rationem personae, quia est omnino
+                incommu<lb ed="#D" n="39" break="no"/>nicabilis. Si vero abstractio sit praecisiua, illa
+                natu<lb ed="#D" n="40" break="no"/>ra non habet rationem personae. Quia non est
+                po<lb ed="#D" n="41" break="no"/>sitiue incommunicabilis, imo est communicabilis
+                <lb ed="#D" n="42"/>ex modo abstractionis.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a31teq-Dd1e1530">
+          <head xml:id="dbzsth-a31teq-Hd1e1532">Articulus 4</head>
+          <head xml:id="dbzsth-a31teq-Hd1e1534" type="question-title">Utrum actus notionales praesupponantur proprietatibus</head>
+          <p xml:id="dbzsth-a31teq-d1e1537">
+            <lb ed="#D" n="43"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="44"/>Vtrum actus notionales prasupponantur
+            <lb ed="#D" n="45"/>proprietatibus?
+          </p>
+          <div xml:id="dbzsth-a31teq-Dd1e1546">
+            <head xml:id="dbzsth-a31teq-Hd1e1548">Summa textus</head>
+            <p xml:id="dbzsth-a31teq-d1e1550">
+              <lb ed="#D" n="46"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e1555">
+              <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Secundum sententiam quae docet
+              <lb ed="#D" n="48"/>personas constitui per origines, ex consequenti
+              dicen<lb ed="#D" n="49" break="no"/>dum est, quod actus notionales praesupponuntur
+              rela<lb ed="#D" n="50" break="no"/>tionibus seu proprietatibus.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e1567">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Iuxta veram sententiam quae docet,
+              <lb ed="#D" n="52"/>personas non constitui per origines, sed per relationes, duplici
+              <lb ed="#D" n="53"/>distinctione vtendum est. Distinctio autem prima est ex
+              par<lb ed="#D" n="54" break="no"/>te actuum noeionalium. Quidam enim accipiuntur actiue,
+              <lb ed="#D" n="55"/>vt generatio actiua, &amp; spiratio. Quidam vero passiue, vr
+              <lb ed="#D" n="56"/>generatio passiua, &amp; processio spiritus sancti. Secunda
+              di<lb ed="#D" n="57" break="no"/>stinctio sumitur ex parte relationum, nam quaedam sunt
+              <lb ed="#D" n="58"/>constitutiuae personarum, ut paternitas, &amp; filiatio, quaedam
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="59"/>vero non sunt constitutiuae scilicet siratio communis, quae
+              <lb ed="#D" n="60"/>solet dici relatio innominata communis Patri &amp; Filio.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e1594">
+              <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> Tunc sit tertia conclusio. Si actus notionales passiue
+              su<lb ed="#D" n="62" break="no"/>mantur, praesupponuntur ad relationes personales etiam
+              con<lb ed="#D" n="63" break="no"/>stitutiuas personarum, ut generatio passiua praesupponitur ad
+              <lb ed="#D" n="64"/>filiationem. Ratio est, quia est via ad personam.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e1607">
+              <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio. Actus notionales actiue sumpti
+              prae<lb ed="#D" n="66" break="no"/>supponuntur ad relationem, quae non est constitutiua
+              perso<lb ed="#D" n="67" break="no"/>nae. Itaque spiratio actiua praesupponitur ad relationem
+              in<lb ed="#D" n="68" break="no"/>nominatam, communem Patri &amp; Filio.
+            </p>
+            <p xml:id="dbzsth-a31teq-d1e1619">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Quinta conclusio. Si actus notionalis actiue sumptus
+              <lb ed="#D" n="70"/>comparetur ad relationem constitutiuam personae, tunc
+              vten<lb ed="#D" n="71" break="no"/>dum est distinctione. Nam illa relatio potest considerari, ut
+              <lb ed="#D" n="72"/>proprietas est constitutiua, &amp; quatenus relatio est. Si
+              con<lb ed="#D" n="73" break="no"/>sideretur vt proprietas, non praesupponit actum notionalem,
+              <lb ed="#D" n="74"/>quin potius secundum nostrum intellectum praesupponitur ad
+              <lb ed="#D" n="75"/>illum. Si vero consideretur ut relatio, praesupponit
+              secun<lb ed="#D" n="76" break="no"/>dum nostrum modum intelligendi, ipsum actum notionalem.
+              <lb ed="#D" n="77"/>Itaque paternitas si consideretur, ut est proprietas
+              constitati<lb ed="#D" n="78" break="no"/>ua personae Patris, non praesupponit generationem, sed
+              prae<lb ed="#D" n="79" break="no"/>supponitur ad illam si vero consideretur, ut est relatio ad
+              Fi<lb ed="#D" n="80" break="no"/>lium, praesupponit generationem tanquam suum
+              fanda<lb ed="#D" n="81" break="no"/>mentum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a31teq-Dd1e1652">
+            <head xml:id="dbzsth-a31teq-Hd1e1654">Commentarium</head>
+            <p xml:id="dbzsth-a31teq-d1e1656">
+              <lb ed="#D" n="82"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a31teq-Dd1e1661">
+              <head xml:id="dbzsth-a31teq-Hd1e1663">Dubium 1</head>
+              <head xml:id="dbzsth-a31teq-Hd1e1665" type="question-title">Utrum relatio, inquantum relatio, sit constitutiva divinae personae</head>
+              <p xml:id="dbzsth-a31teq-d1e1668">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo circa quintam conclusionem
+                <lb ed="#D" n="84"/>est primum &amp; potissimum dubium. Vtrum
+                re<lb ed="#D" n="85" break="no"/>latio, inquantum relatio, sit constitutiua diuinae
+                <lb ed="#D" n="86"/>personae.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1680">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Et pro parte negatiua arguitur primo.
+                Quo<lb ed="#D" n="88" break="no"/>niam Diuus Thomas in quinta conclusione
+                distin<lb ed="#D" n="89" break="no"/>guit paternitatem inquantum est constitutiua
+                per<lb ed="#D" n="90" break="no"/>sone a semetipsa inquantum est relatio ergo vt
+                re<lb ed="#D" n="91" break="no"/>latio non est constitutiua.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1694">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Paternitas inquantum
+                re<lb ed="#D" n="93" break="no"/>latio praesupponit personam Patris constitutam
+                <lb ed="#D" n="94"/>ergo. Probatur antecedens. Quia vt docet D.
+                Tho<lb ed="#D" n="95" break="no"/>mas in eadem quinta conclusione, paternitas
+                in<lb ed="#D" n="96" break="no"/>quantum relatio praesupponit generationem
+                acti<lb ed="#D" n="97" break="no"/>uam, ergo &amp; personam Patris generantem. Et
+                con<lb ed="#D" n="98" break="no"/>firmatur. Paternitas vt relatio est, fundatur in
+                gene<lb ed="#D" n="99" break="no"/>ratione actiua, quod hic etiam docet D. Tho. ergo
+                <lb ed="#D" n="100"/>praesupponit illam.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1718">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Paternitas non constituit
+                per<lb ed="#D" n="102" break="no"/>sonam Patris, prout dicit, Ad, ergo non constituit
+                <lb ed="#D" n="103"/>personam Patris, prout est relatio. Consequentia
+                <lb ed="#D" n="104"/>pater. Quia relatio, vt relatio dicit, Ad. Probatur
+                <lb ed="#D" n="105"/>antecedens. Quia paternitas, vt dicit, Ad, non
+                po<lb ed="#D" n="106" break="no"/>nit aliquid in Patre, quia vt sic non est subsistens,
+                <lb ed="#D" n="107"/>sed assistens: at proprietas constitutiua personae
+                <lb ed="#D" n="108"/>ponit aliquid reale in ipsa persona, ergo. Et
+                confir<lb ed="#D" n="109" break="no"/>matur. Proprietas personalis diuina dicit
+                perfe<lb ed="#D" n="110" break="no"/>ctionem, &amp; quidem infinitam. Etenim diuina
+                per<lb ed="#D" n="111" break="no"/>sona vt persona, perfectum quid est, sed relatio,
+                <lb ed="#D" n="112"/>vt dicit, Ad, nullam dicit perfectionem, ergo.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1748">
+                <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. Si paternitas inquantum
+                re<lb ed="#D" n="114" break="no"/>latio constituit personam Patris, sequitur, quod
+                <lb ed="#D" n="115"/>persona Patris non prius intelligitur constituta.
+                <lb ed="#D" n="116"/>quam persona Filij. Consequens est falsum, ergo.
+                <lb ed="#D" n="117"/>Sequela patet. Quia vna persona relatiua non prius
+                <lb ed="#D" n="118"/>intelligitur constituta in esse relatiuo, quam alia
+                <lb ed="#D" n="119"/>persona illi correlatiua. Nam correlatiua sunt
+                si<lb ed="#D" n="120" break="no"/>mul natura &amp; intellectu. Probatur vero minor.
+                <lb ed="#D" n="121"/>Persona Patris est prius origine, quam persona
+                <lb ed="#D" n="122"/>filij, ergo est prior intellectu.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1773">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> In oppositum autem est, quod si paternitas non
+                <lb ed="#D" n="124"/>constituit personam patris prout est relatio,
+                sequi<lb ed="#D" n="125" break="no"/>tur, quod constituitur, prout est proprietas
+                abso<lb ed="#D" n="126" break="no"/>luta. Quia inter absolutum, &amp; relatiuum nullum
+                <pb ed="#D" n="395"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>datur medium, consequens autem aduersatur his,
+                <lb ed="#D" n="2"/>quae diximus in articulo secundo. Vbi probatum
+                <lb ed="#D" n="3"/>est, non esse fidei consentaneum dicere, diuinas
+                <lb ed="#D" n="4"/>personas constitui proprietatibus absolutis.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1798">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> In hac quaestione varia sunt Theologorum
+                pla<lb ed="#D" n="6" break="no"/>cita vt videre est in 1. d. 27. &amp; 28.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1806">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Prima sententia asserit, diuinas personas
+                con<lb ed="#D" n="8" break="no"/>stitui per relationem non actualem, sed
+                aptitudi<lb ed="#D" n="9" break="no"/>nalem. Itaque paternitas constituit personam
+                pa<lb ed="#D" n="10" break="no"/>tris non prout habet esse actu, sed in virtute, &amp;
+                <lb ed="#D" n="11"/>quasi in potentia: Hanc sententiam ita explicabat
+                <lb ed="#D" n="12"/>Magister sapientissimus Mantius, quod diuina
+                es<lb ed="#D" n="13" break="no"/>sentia quatenus in virtute, &amp; radice continet
+                rela<lb ed="#D" n="14" break="no"/>tionem paternitatis constituit personam patris. Et
+                <lb ed="#D" n="15"/>quatenus continet in radice &amp; virtute relationem
+                <lb ed="#D" n="16"/>filiationis constituit filij personam &amp;c. Haec
+                sen<lb ed="#D" n="17" break="no"/>tentia sic exposita placebat illi Magistro
+                sapientis<lb ed="#D" n="18" break="no"/>simo. Sed meo iudicio cum bona venia illius iure
+                <lb ed="#D" n="19"/>illam reprehendit Scotus in d. citata 28. q. vltima.
+                <lb ed="#D" n="20"/>Et arguitur contra illam. Essentia diuina, vt
+                conti<lb ed="#D" n="21" break="no"/>net in radice relationem paternitatis non est forma
+                <lb ed="#D" n="22"/>relatiua, sed absoluta simpliciter, sed persona patris
+                <lb ed="#D" n="23"/>non constituitur per proprietatem absolutam sed
+                <lb ed="#D" n="24"/>relatiuam, vt probatum est articulo 2. ergo. Maior
+                <lb ed="#D" n="25"/>est manifesta. Quia essentia vt sic praeintelligitur
+                <lb ed="#D" n="26"/>relationi, ergo vt sic non est forma relatiua, sed
+                ab<lb ed="#D" n="27" break="no"/>soluta. Et confirmatur. Relatio in radice, &amp; in
+                po<lb ed="#D" n="28" break="no"/>tentia non est simpliciter relatio, quia non est actu
+                <lb ed="#D" n="29"/>relatio, &amp; res est simpliciter talis, quatenus est actu
+                <lb ed="#D" n="30"/>talis, ergo si relatio constituit personam, prout est
+                <lb ed="#D" n="31"/>relatio tantum in radice &amp; potentia, non constituit
+                <lb ed="#D" n="32"/>personam, prout est relatio simpliciter atque adeo
+                <lb ed="#D" n="33"/>constituit prout est forma absoluta, quod non est
+                <lb ed="#D" n="34"/>dicendum.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1870">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Durandus in I. d. 27. q. 1. dicit, quod paternitas
+                <lb ed="#D" n="36"/>inquantum est relatio &amp; prout dicit habitudinem
+                <lb ed="#D" n="37"/>ad filium formaliter loquendo constituit
+                perso<lb ed="#D" n="38" break="no"/>nam patris. Ex quo infert, quod inter personam
+                <lb ed="#D" n="39"/>patris, &amp; personam filij, inter relationem
+                paterni<lb ed="#D" n="40" break="no"/>tatis, &amp; generationem, nullus est ordo prioritatis
+                <lb ed="#D" n="41"/>etiam secundum rationem, &amp; intellectum, sed
+                <lb ed="#D" n="42"/>omnia sunt simul, &amp; natura, &amp; intellectu. Ab hac
+                <lb ed="#D" n="43"/>opinione non recedit Scotus vbi supra. Nam licet
+                <lb ed="#D" n="44"/>constituat prioritatem originis inter diuinas
+                per<lb ed="#D" n="45" break="no"/>sonas dicit tamen ille, quod illa prioritas nihil
+                re<lb ed="#D" n="46" break="no"/>tulerit ad relationem. Quoniam id, quod est prius
+                <lb ed="#D" n="47"/>origine, non est necesse, quod sit prius natura aut
+                <lb ed="#D" n="48"/>intellectu. Haec sententia quam habeat
+                probabili<lb ed="#D" n="49" break="no"/>tatem explicabitur infra. Nam si de re ipsa fiat
+                ser<lb ed="#D" n="50" break="no"/>mo seclusa nostra imperfecta cognitione, citra
+                du<lb ed="#D" n="51" break="no"/>bium haec sententia continet veritatem.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1911">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Sapientissimus Torres super hanc quaestionem
+                <lb ed="#D" n="53"/>putans se sequi Durandum tertiam docuit
+                senten<lb ed="#D" n="54" break="no"/>tiam, quae omnino differt a sententia Durandi. Est
+                <lb ed="#D" n="55"/>igitur tertia sententia, quod personae diuinae
+                con<lb ed="#D" n="56" break="no"/>stituuntur per relationem, non tamen quatenus
+                <lb ed="#D" n="57"/>relatio actu refert personam constitutam ad aliam
+                <lb ed="#D" n="58"/>personam, sed quatenus est forma relatiua, quae ex
+                <lb ed="#D" n="59"/>sua natura est apta nata referre illud extremum in
+                <lb ed="#D" n="60"/>quo est, ad aliud extremum correlatiuum, verbi
+                <lb ed="#D" n="61"/>gratia paternitas constituit personam patris, non
+                <lb ed="#D" n="62"/>prout actu refert patrem ad filium, sed prout est
+                <lb ed="#D" n="63"/>forma relatiua, quae apta nata est secundum se
+                re<lb ed="#D" n="64" break="no"/>ferre actu patrem ad filium.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1943">
+                <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Ista sententia, vt opinor, coincidit cum
+                senten<lb ed="#D" n="66" break="no"/>tia domini Caietani dicentis in hoc articulo, quod
+                <lb ed="#D" n="67"/>relatio constituit personam prout est relatio
+                con<lb ed="#D" n="68" break="no"/>cepta, &amp; non prout est relatio exercita. Quod
+                ali<lb ed="#D" n="69" break="no"/>qui ita explicant ac si diceret, quod paternitas
+                <lb ed="#D" n="70"/>prout concipitur forma relatiua, quae apta nata est
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>referre patrem ad filium, constituit personam
+                pa<lb ed="#D" n="72" break="no"/>tris, non autem constituit prout exercet actu
+                offi<lb ed="#D" n="73" break="no"/>cium referendi patrem ad filium, sed sub hac
+                se<lb ed="#D" n="74" break="no"/>cunda consideratione praesupponit seipsam in
+                pri<lb ed="#D" n="75" break="no"/>ma consideratione sumptam, &amp; praesupponit etiam
+                <lb ed="#D" n="76"/>personam patris constitutam. Sed ego sic intelligo,
+                <lb ed="#D" n="77"/>quod paternitas vt constituit est relatio concepta
+                <lb ed="#D" n="78"/>idest implicita, scilicet non expresse cognita a
+                <lb ed="#D" n="79"/>nobis.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1981">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Haec tamen sententia Caieta. non placet
+                Ferra<lb ed="#D" n="81" break="no"/>riensi quarto contra gentes cap. 25. Potissimum
+                <lb ed="#D" n="82"/>argumentum Ferrariensis contra Caietanum
+                ex<lb ed="#D" n="83" break="no"/>plicabitur a nobis.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e1993">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Est ergo quarta sententia Ferrariensis qui
+                se<lb ed="#D" n="85" break="no"/>quens Capreolum in 1. d. 26. q. vnica artic. 1. &amp;
+                <lb ed="#D" n="86"/>Marsil. in 1. quaestio. 29. att. 1. circa quandam
+                pri<lb ed="#D" n="87" break="no"/>mam conclusionem dicit quod paternitas
+                distin<lb ed="#D" n="88" break="no"/>guit Patrem a Filio, prout concipitur conceptu
+                <lb ed="#D" n="89"/>relatiuo, id est, prout concipitur per habitudinem
+                <lb ed="#D" n="90"/>ad filiationem tanquam actu referens Patrem ad
+                <lb ed="#D" n="91"/>Filium. Sed cademmet paternitas prout concipitur
+                <lb ed="#D" n="92"/>conceptu absoluto id est ad modum cuiusdam
+                for<lb ed="#D" n="93" break="no"/>mae &amp; proprietatis absolutae constituit personam
+                <lb ed="#D" n="94"/>Patris. Itaque Caietanus &amp; Ferrari. conueniunt in
+                <lb ed="#D" n="95"/>hoc, quod vterque docet, paternitatem secundum
+                <lb ed="#D" n="96"/>quod est essentialiter, &amp; formaliter relatio,
+                consti<lb ed="#D" n="97" break="no"/>tuere personam Patris. Differunt tamen in hoc,
+                <lb ed="#D" n="98"/>quod Caietanus secundum aliquos putat
+                paterni<lb ed="#D" n="99" break="no"/>tatem, prout constituit personam Patris concipi
+                <lb ed="#D" n="100"/>conceptu relatiuo, id est, per modum formae
+                rela<lb ed="#D" n="101" break="no"/>tiuae, quae apta nata. est referre Patrem ad Filium.
+                <lb ed="#D" n="102"/>Ego tamen non existimo ita intelligendum esse
+                <lb ed="#D" n="103"/>Caieta. sed vt supra dixi. Caeterum Ferrar. docet,
+                <lb ed="#D" n="104"/>quod prout constituit personam Patris, concipitur
+                <lb ed="#D" n="105"/>conceptu absoluto, id est, per modum formae
+                ab<lb ed="#D" n="106" break="no"/>solutae per se subsistentis, sicut docet supra Diuus
+                <lb ed="#D" n="107"/>Thom, quaest. 29. artic. 4. quod persona licet ex
+                <lb ed="#D" n="108"/>parte rei significatae significet relationem, in
+                diui<lb ed="#D" n="109" break="no"/>nis, significat tamen ad modum rei absolutae
+                tan<lb ed="#D" n="110" break="no"/>quam quid in se subsistens.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2055">
+                <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Pro decisione notandum est, quod haec quaestio
+                <lb ed="#D" n="112"/>potest disputari, &amp; secundum rem ipsam non
+                at<lb ed="#D" n="113" break="no"/>tendendo ad nostrum modum intelligendi, &amp;
+                po<lb ed="#D" n="114" break="no"/>test disputari de re ipsa, prout a nobis concipitur
+                <lb ed="#D" n="115"/>imperfecta, &amp; abstractiua cognitione. Erunt
+                igi<lb ed="#D" n="116" break="no"/>tur duo examinanda. Primo fiet sermo de re ipsa,
+                <lb ed="#D" n="117"/>Secundo autem prout a nobis concipitur.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2074">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> De primo ergo statuitur
+                <lb ed="#D" n="119"/>PRIMA CONCLVSIO.
+                <lb ed="#D" n="120"/>Relatio diuina vt sic, constituit diuinam personam.
+                <lb ed="#D" n="121"/>Itaque vt paternitas secundum propriam rationem
+                <lb ed="#D" n="122"/>paternitatis, quae certe relatiua est, constituit
+                per<lb ed="#D" n="123" break="no"/>sonam Patris. Pro explicatione conclusionis
+                no<lb ed="#D" n="124" break="no"/>tandum est, quod relatio inquantum relatio dicit
+                <lb ed="#D" n="125"/>duo, scilicet, In &amp;, Ad. Et quidem in diuinis
+                re<lb ed="#D" n="126" break="no"/>latio, prout dicit, In, est forma subsistens.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2098">
+                <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Secundo nota, quod persona in ratione
+                perso<lb ed="#D" n="128" break="no"/>nae importat duo. Alterum est, quod sit
+                subsi<lb ed="#D" n="129" break="no"/>stens. Alterum est, quod sit incommunicabilis. Et
+                <lb ed="#D" n="130"/>quidem ratio subsistentiae praecipua est in ratione
+                <lb ed="#D" n="131"/>personae, incommunicabilitas vero est modus
+                qui<lb ed="#D" n="132" break="no"/>dam intrinsecus per se pertinens ad personam, quo
+                <lb ed="#D" n="133"/>secluso non saluatur ratio personae.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2117">
+                <lb ed="#D" n="134"/><milestone ed="#D" unit="p" rend="indent"/> His suppositis ita explico conclusionem, quod
+                <lb ed="#D" n="135"/>relatio diuia, v. g. paternitas secundum quod
+                <lb ed="#D" n="136"/>dicit, In, constituit personam Patris, qua
+                ratio<lb ed="#D" n="137" break="no"/>ne persona est in se subsistens; eadem autem
+                re<lb ed="#D" n="138" break="no"/>latio prout dicit, Ad, constituit eandem personam,
+                <pb ed="#D" n="396"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>prout persona est incommunicabilis. Et quidem
+                <lb ed="#D" n="2"/>sicut ratio incommunicabilitatis non est praecipua
+                <lb ed="#D" n="3"/>in persona, sed est vt dixi modus intrinsecus
+                per<lb ed="#D" n="4" break="no"/>sonae, ita relatio prout dicit, Ad, concurrit ad
+                con<lb ed="#D" n="5" break="no"/>stitutionem personae minus principaliter, &amp;
+                tan<lb ed="#D" n="6" break="no"/>quam modus intrinsecus proprietatis vt
+                constituti<lb ed="#D" n="7" break="no"/>uae personae; prout vero dicit, In, concurrit
+                princi<lb ed="#D" n="8" break="no"/>paliter tanquam proprietas constitutiua personae in
+                <lb ed="#D" n="9"/>ratione subsistentis.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2155">
+                Probatur conclusio sic
+                exposi<lb ed="#D" n="10" break="no"/>ta, &amp; primo, quod relatio yt dicit, In, constituat
+                per<lb ed="#D" n="11" break="no"/>sonam, prout est in se subsistens, sententia est
+                com<lb ed="#D" n="12" break="no"/>munis apud omnes Theologos, &amp; patet: Quia vt
+                <lb ed="#D" n="13"/>dicit, In, est proprietas in se subsistens, ergo vt sic
+                <lb ed="#D" n="14"/>constituit peisonam subsistentem.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2168">
+                Et confirmatur.
+                <lb ed="#D" n="15"/>Relatio vt dicit, Ad, nihil ponit in persona
+                consti<lb ed="#D" n="16" break="no"/>tuta ergo vesic, non constituit illam subsistentem.
+                <lb ed="#D" n="17"/>Quod vero relatio prout dicit, Ad, constituat
+                per<lb ed="#D" n="18" break="no"/>sonam vt incommunicabilem non tam aperte
+                asse<lb ed="#D" n="19" break="no"/>ritur a Theologis, sed est veritas certisfima. Et
+                pro<lb ed="#D" n="20" break="no"/>batur primo, Diuina persona non est
+                incommuni<lb ed="#D" n="21" break="no"/>cabilis, prout est subsistens, sed quatenus habet
+                op<lb ed="#D" n="22" break="no"/>positionem cum alijs diuinis personis, ergo relatio
+                <lb ed="#D" n="23"/>prout dicit, In, non constituit personam vt
+                incom<lb ed="#D" n="24" break="no"/>municabilem, sed prout dicit, Ad. Consequentia
+                <lb ed="#D" n="25"/>est euidens ex modo dictis. Maior probatur. Quia
+                <lb ed="#D" n="26"/>vt dicemus in hoc art. dubio 2. ratio subsistentiae in
+                <lb ed="#D" n="27"/>diuinis personis, si secludamus oppositionem
+                rela<lb ed="#D" n="28" break="no"/>tiuam, communis est omnibus tribus personis,
+                er<lb ed="#D" n="29" break="no"/>go ex parte subsistentiae praecise diuina persona non
+                <lb ed="#D" n="30"/>redditur incommunicabilis.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2205">
+                Confirmatur. Persona
+                <lb ed="#D" n="31"/>diuina. v. g. pater non alia ratione est
+                incommuni<lb ed="#D" n="32" break="no"/>cabilis, nisi quatenus habet oppositionem ad alias
+                <lb ed="#D" n="33"/>personas quia seclusa oppositione relatiua in
+                diui<lb ed="#D" n="34" break="no"/>nis omnia sunt vnum, &amp; omnia sunt communia, sed
+                <lb ed="#D" n="35"/>relatio v quod. Paternitas prout dicit, In, nullam habet
+                <lb ed="#D" n="36"/>oppositionem ad alias relationes habet autem
+                op<lb ed="#D" n="37" break="no"/>positionem prout dicit, Ad, ergo vt sic constituit
+                <lb ed="#D" n="38"/>personam Patris incommunicabilem.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2225">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Ex hac conclusione colligitur, quod sentent ia
+                <lb ed="#D" n="40"/>Durandi supra citata distin. 27. verissima est si
+                intel<lb ed="#D" n="41" break="no"/>ligatur de re ipsa seclusa consideratione nostri
+                in<lb ed="#D" n="42" break="no"/>tellectus, imo etiam est vera per ordinem ad
+                cogni<lb ed="#D" n="43" break="no"/>tionem perfectam, &amp; quidditatiuam Dei, qua
+                co<lb ed="#D" n="44" break="no"/>gnoscitur Deus sicuti est, qualem cognitionem
+                ha<lb ed="#D" n="45" break="no"/>bent beati in patria. Etenim huiusmodi cognitio
+                <lb ed="#D" n="46"/>est proportionata rei cognitae.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2247">
+                <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="48"/>Relatio diuina inquantum dicit. In, non
+                distin<lb ed="#D" n="49" break="no"/>guit vnam personam diuinam ab alia, distinguit
+                au<lb ed="#D" n="50" break="no"/>tem inquantum dicit, Ad. Haec conclusio
+                commu<lb ed="#D" n="51" break="no"/>nis est omnibus Theologis, &amp; probatur. Vna
+                per<lb ed="#D" n="52" break="no"/>sona diuina non distinguitur ab alia, nisi quatenus
+                <lb ed="#D" n="53"/>illi opponitur (omnia enim sunt vnum in diuinis
+                <lb ed="#D" n="54"/>nisi vbi fuerit oppositio) sed relatio, vt dicit, In,
+                <lb ed="#D" n="55"/>nullam dicit oppositionem, importat autem illam
+                <lb ed="#D" n="56"/>prout dicit, Ad, ergo.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2272">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Atque hactenus de prima difficultate huius
+                du<lb ed="#D" n="58" break="no"/>bij. In secunda sit
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2280">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2286">
+                <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Diuina persona constituitur formaliter per
+                re<lb ed="#D" n="61" break="no"/>lationem. Volo dicere, quod nos cognoscimus
+                <lb ed="#D" n="62"/>personam Patris constitui per paternitatem, prout
+                <lb ed="#D" n="63"/>paternitas est essentialiter forma relatiua. Et
+                lo<lb ed="#D" n="64" break="no"/>quor in hac conclusione non de modo
+                cognoscen<lb ed="#D" n="65" break="no"/>di. Non enim definio, an paternitas prout
+                consti<lb ed="#D" n="66" break="no"/>tuit personam Patris cognoscatur, per modum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="67"/>formae absolutae, an potius relatiuae. Hoc enim
+                ex<lb ed="#D" n="68" break="no"/>plicabitur in sequenti conclusione. Sed loquor de
+                <lb ed="#D" n="69"/>re cognita, id est, quod ex parte rei cognitae omnes
+                <lb ed="#D" n="70"/>fateri tenemur, quod paternitas prout constituit
+                <lb ed="#D" n="71"/>personam Patris est forma relatiua. Probatur
+                con<lb ed="#D" n="72" break="no"/>clusio. Quia vere secundum fidem est asserendum,
+                <lb ed="#D" n="73"/>quod diuinae personae non sunt absolute sed
+                rela<lb ed="#D" n="74" break="no"/>tiuae, ergo tenemur fateri, proprietates
+                constituen<lb ed="#D" n="75" break="no"/>tes esse relatiuas.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2326">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="77"/>Proprietates constitutiuae personarumn, vt sic, non
+                <lb ed="#D" n="78"/>concipiuntur a nobis conceptu relatiuo, sed
+                abso<lb ed="#D" n="79" break="no"/>luto. Haec conclusio potest intelligi in
+                duplicisen<lb ed="#D" n="80" break="no"/>su. Alter est, quod Paternitas v. g. vt constituit
+                per<lb ed="#D" n="81" break="no"/>sonam Patris non concipitur a nobis, prout actu
+                <lb ed="#D" n="82"/>exercito refert Patrem ad Filium, &amp; in hoc sensu
+                <lb ed="#D" n="83"/>communis est haec sententia omnibus fere
+                Theo<lb ed="#D" n="84" break="no"/>logis, &amp; in illa conueniunt Caiet. &amp; Ferrar. Alter
+                <lb ed="#D" n="85"/>vero sensus est quod concipitur a nobis paternitas,
+                <lb ed="#D" n="86"/>quatenus constituit personam Patris, non in
+                ratio<lb ed="#D" n="87" break="no"/>ne formae relatiuae, quae apta nata est referre
+                Pa<lb ed="#D" n="88" break="no"/>trem ad Filium, sed per modum formae absolute
+                <lb ed="#D" n="89"/>per se subsistentis. Et hunc secundum sensum
+                sequi<lb ed="#D" n="90" break="no"/>tur Ferrar. Refragatur autem Caietanus, vt a
+                qui<lb ed="#D" n="91" break="no"/>busdam intelligitur cuius sententiam reputant
+                pro<lb ed="#D" n="92" break="no"/>babiliorem in tali sensu. Et probant primo. Quia
+                <lb ed="#D" n="93"/>concilia &amp; sancti patres, vt retulimus articulo
+                se<lb ed="#D" n="94" break="no"/>cundo, diuinas personas appellant relatiuas, &amp;
+                pro<lb ed="#D" n="95" break="no"/>prietates constitutiuas personarum dicunt esse
+                re<lb ed="#D" n="96" break="no"/>lationes, ergo magis consentanea est doctrinae
+                con<lb ed="#D" n="97" break="no"/>ciliorum, &amp; patrum sententiae, quae docet
+                proprie<lb ed="#D" n="98" break="no"/>tates personales concipi a nobis conceptu relatiuo,
+                <lb ed="#D" n="99"/>quam illa quae docet, concipi absoluto conceptu.
+                <lb ed="#D" n="100"/>Verum est tamen, quod neutra est contraria
+                do<lb ed="#D" n="101" break="no"/>ctrinae conciliorum. Quoniam concilia loquuntur
+                <lb ed="#D" n="102"/>de re ipsa secundum se, &amp; non de nostro modo
+                <lb ed="#D" n="103"/>concipiendi.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2390">
+                <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probant. Diuinae personae, esto vt
+                si<lb ed="#D" n="105" break="no"/>gnificantur per hanc vocem persona, concipiantur
+                <lb ed="#D" n="106"/>a nobis conceptu absoluto, &amp; tanquam hypostases
+                <lb ed="#D" n="107"/>absolutae, tamen vt significantur per nomina
+                pro<lb ed="#D" n="108" break="no"/>pria, &amp; particularia, scilicet, Pater, Filius, &amp; Spiritus
+                <lb ed="#D" n="109"/>sanctus certe concipiuntur conceptu relatiuo,
+                quo<lb ed="#D" n="110" break="no"/>niam ista nomina ex modo significandi important
+                <lb ed="#D" n="111"/>relationem, nos autem loquimur de diuinis
+                perso<lb ed="#D" n="112" break="no"/>nis, vt significantur istis nominibus proprijs, ergo.
+                <lb ed="#D" n="113"/>Et confirmatur. Paternitas, vt dicitur de creaturis,
+                <lb ed="#D" n="114"/>concipitur a nobis conceptu relatiuo, &amp; nullo
+                mo<lb ed="#D" n="115" break="no"/>do absoluto, ergo ctiam vt dicitur de Deo. Patet
+                <lb ed="#D" n="116"/>consequentia. Quia diuina cognoscimus ad modum
+                <lb ed="#D" n="117"/>creaturarum. Alia argumenta, quae fieri solent pro
+                <lb ed="#D" n="118"/>sententia Domini Caietani non militant contra
+                Fer<lb ed="#D" n="119" break="no"/>rariensem. Quia tantum probant, quod a parte rei
+                <lb ed="#D" n="120"/>diuinae personae constituuntur relationibus. Quod
+                <lb ed="#D" n="121"/>non negat Ferrariensis. Ego vero non credo
+                Caie<lb ed="#D" n="122" break="no"/>tanum appellare relationem vt conceptam, quia
+                <lb ed="#D" n="123"/>expresse cognoscatur a nobis, quando prius
+                cognos<lb ed="#D" n="124" break="no"/>cimus Patrem, vt hypostasim, quam vt generantem,
+                <lb ed="#D" n="125"/>tunc enim nondum Patrem distincte cognoscimus,
+                <lb ed="#D" n="126"/>sed aliquid cui non repugnat esse relatiuum,
+                sci<lb ed="#D" n="127" break="no"/>licet hanc personam, imo est relatiuum, sed
+                non<lb ed="#D" n="128" break="no"/>dum expresse cognitum, quando autem est
+                expres<lb ed="#D" n="129" break="no"/>se cognitum, dicitur relatio exercita. Et sic non
+                dif<lb ed="#D" n="130" break="no"/>fert a sententia Ferrarien.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2453">
+                <lb ed="#D" n="131"/><milestone ed="#D" unit="p" rend="indent"/> Sed potius argumenta Ferrar. vbi supra probant
+                <lb ed="#D" n="132"/>hanc sententiam, verbi gratia. Relatio essentialiter
+                <lb ed="#D" n="133"/>est forma actu referens subiectum, in quo est,
+                igi<lb ed="#D" n="134" break="no"/>tur si paternitas diuina, prout constituit personam,
+                <pb ed="#D" n="397"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>concipitur per modum relationis, ex necessitate
+                de<lb ed="#D" n="2" break="no"/>bet concipi secundum quod est forma actu
+                refe<lb ed="#D" n="3" break="no"/>rens Patrem &amp; Filium, &amp; non concipitur vt
+                for<lb ed="#D" n="4" break="no"/>ma relatiua. Consequentia videtur euidens. Quia
+                <lb ed="#D" n="5"/>vnaquaeque res concipitur secundum id, quod ei
+                <lb ed="#D" n="6"/>essentialiter conuenit. Antecedens vero probatur
+                <lb ed="#D" n="7"/>ex definitione relationis, quae non datur per hoc
+                <lb ed="#D" n="8"/>quod est referre in potentia, sed in actu, vt patet in
+                <lb ed="#D" n="9"/>capite ad aliquid. Et confirmatur. Impossibile est
+                <lb ed="#D" n="10"/>intelligere, aliquam formam esse in subiecto, &amp;
+                <lb ed="#D" n="11"/>quod non intelligatur primarius eius effectus
+                for<lb ed="#D" n="12" break="no"/>malis, verbi gratia nequit intelligi, quod albedo
+                in<lb ed="#D" n="13" break="no"/>sit corpori, &amp; quod corpus non sit album, ergo
+                <lb ed="#D" n="14"/>non potest intelligi paternitas per modum formae
+                <lb ed="#D" n="15"/>relatiuae in Patre, quin intelligatur effectus
+                forma<lb ed="#D" n="16" break="no"/>lis paternitatis secundum quod est forma relatiua,
+                <lb ed="#D" n="17"/>sed effectus formalis formae relatiuae est actu
+                refer<lb ed="#D" n="18" break="no"/>re, ergo.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2509">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Certe hoc argumentum cum sua
+                confirmatio<lb ed="#D" n="20" break="no"/>ne probat, quod paternitas vt est relatio exercita,
+                <lb ed="#D" n="21"/>non intelligitur a nobis constitutiua ante
+                genera<lb ed="#D" n="22" break="no"/>tionem. Vnde hoc argumentum cum sua
+                confirma<lb ed="#D" n="23" break="no"/>tione probat, quod a parte rei diuinae personae
+                con<lb ed="#D" n="24" break="no"/>stituuntur per relationes secundum quod actu
+                re<lb ed="#D" n="25" break="no"/>ferunt iuxta modum expositum in parte primam
+                hu<lb ed="#D" n="26" break="no"/>ius dubij. Probat etiam, quod intellectus qui
+                co<lb ed="#D" n="27" break="no"/>gnoscit diuinas personas quidditatiue, &amp; perfecte
+                <lb ed="#D" n="28"/>qualis est intellectus beatus, cognoscit illas
+                consti<lb ed="#D" n="29" break="no"/>tui relationibus etiam prout actu exercito
+                refe<lb ed="#D" n="30" break="no"/>runt.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2539">
+                Caeterum non probat, quod intellectus, qui
+                <lb ed="#D" n="31"/>imperfecte, &amp; cognitione abstractiua intelligit
+                <lb ed="#D" n="32"/>constitutionem diuinarum personarum, cognoscat
+                <lb ed="#D" n="33"/>eas constitui per relationes, quatenus actu
+                refe<lb ed="#D" n="34" break="no"/>runt. Quia nihil inconuenit, quod intellectus
+                co<lb ed="#D" n="35" break="no"/>gnoscat imperfecte aliquam rationem, &amp; quod non
+                <lb ed="#D" n="36"/>cognoscat ea, quae essentialiter ad illam pertinent,
+                <lb ed="#D" n="37"/>verbi gratia, bene stat, quod quis cognoscat
+                homi<lb ed="#D" n="38" break="no"/>nem conceptu imperfecto, &amp; confuso, &amp; quod
+                <lb ed="#D" n="39"/>non cognoscat eius differentiam essentialem,
+                scili<lb ed="#D" n="40" break="no"/>cet, rationale. Ita in praesentia dico, quod quamuis
+                <lb ed="#D" n="41"/>sit de essentia paternitatis, vt forma relatiua est,
+                <lb ed="#D" n="42"/>quod actu referat patrem, &amp; filium, tamen bene stat
+                <lb ed="#D" n="43"/>quod noster intellectus, qui imperfecte cognoscit
+                <lb ed="#D" n="44"/>diuina, intelligat paternitatem per modum formae
+                <lb ed="#D" n="45"/>relatiuae constituere personam patris, &amp; quod non
+                <lb ed="#D" n="46"/>intelligat, illam actu referre patrem ad filium, sed
+                <lb ed="#D" n="47"/>concipiat illam per modum formae indifferenter se
+                <lb ed="#D" n="48"/>habentis ad hoc, vt actualiter referatur. Et sic
+                prae<lb ed="#D" n="49" break="no"/>intelligitur, quod constituat personam patris in
+                se<lb ed="#D" n="50" break="no"/>metipsa subsistentem, &amp; secundum se referibilem
+                <lb ed="#D" n="51"/>ad filium. Et hoc prouenit ex eo, quod noster
+                intel<lb ed="#D" n="52" break="no"/>lectus proprietatem constitutiuam personae in
+                di<lb ed="#D" n="53" break="no"/>uinis concipit ad modum, quo se habet
+                proprie<lb ed="#D" n="54" break="no"/>tas constitutiua personae in humanis, vbi non
+                re<lb ed="#D" n="55" break="no"/>peritur, quod aliqua proprietas constitutiua,
+                qua<lb ed="#D" n="56" break="no"/>tenus constituit, referat personam constitutiuam
+                <lb ed="#D" n="57"/>ad aliud. Ex dictis sequitur
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2600">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+                <lb ed="#D" n="59"/>Relatio diuina prout est relatio concepta, non
+                <lb ed="#D" n="60"/>intelligitur, vt distinguit formaliter vnam
+                perso<lb ed="#D" n="61" break="no"/>nam ab alia. Probatur primo. Quia D. Thomas in
+                <lb ed="#D" n="62"/>hoc articulo dicit, quod paternitas, prout est
+                pro<lb ed="#D" n="63" break="no"/>prietas constitutiua non distinguit personam patris
+                <lb ed="#D" n="64"/>a filio, distinguit autem prout est relatio. Sed
+                a<lb ed="#D" n="65" break="no"/>pud Diuum Thomam paternitas, vt est proprietas
+                <lb ed="#D" n="66"/>constitutiua, idem pollet, quod paternitas, prout
+                <lb ed="#D" n="67"/>est relatio concepta. Quia vt sic constituit
+                perso<lb ed="#D" n="68" break="no"/>nam Patris, sicuti diximus, Paternitas autem vt
+                re<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>latio, idem est apud Diuum Thomam, quod
+                pater<lb ed="#D" n="70" break="no"/>nitas prout est relatio exercita. Et ex hac
+                explica<lb ed="#D" n="71" break="no"/>tione restat etiam solutum primum argumentum
+                <lb ed="#D" n="72"/>a principio factum.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2637">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probatur. Tota distinctio diuinarum
+                <lb ed="#D" n="74"/>personarum consistit in oppositione relatiua, sed
+                <lb ed="#D" n="75"/>relatio vt concepta, non reddit vnam personam
+                al<lb ed="#D" n="76" break="no"/>teri oppositam formaliter loquendo, quatenus
+                ve<lb ed="#D" n="77" break="no"/>ro est relatio exercita facit actualem oppositionem
+                <lb ed="#D" n="78"/>inter diuinas personas, ergo. Minor patet. Quia
+                <lb ed="#D" n="79"/>tota oppositio relatiua consistit in hoc quod vna
+                <lb ed="#D" n="80"/>persona referatur ad aliam, sed relatio vt concepta,
+                <lb ed="#D" n="81"/>quamuis restituat personam referibilem, non
+                ta<lb ed="#D" n="82" break="no"/>men actu refert ad aliam, relatio vero exercita actu
+                <lb ed="#D" n="83"/>refert vnam personam ad aliam, ergo. Consulto
+                di<lb ed="#D" n="84" break="no"/>xi in conclusione formaliter, quia vt inquit hic
+                <lb ed="#D" n="85"/>Caietanus, relatio vt concepta quasi radicaliter
+                <lb ed="#D" n="86"/>constituit distinctionem inter diuinas personas, eo
+                <lb ed="#D" n="87"/>quod constituit illas vt referibiles inter se,
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2673">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Sed arguit quis. Idem principium est
+                constitu<lb ed="#D" n="89" break="no"/>tiuum, &amp; distinctiuum personae, ergo si relatio
+                <lb ed="#D" n="90"/>concepta constituit personam, etiam distinguit. Ad
+                <lb ed="#D" n="91"/>hoc respondetur, quod relatio concepta &amp; relatio
+                <lb ed="#D" n="92"/>exercita secundum rem est eadem omnino, &amp; sola
+                <lb ed="#D" n="93"/>nostra consideratione distinguuntur, &amp; ita idem est
+                <lb ed="#D" n="94"/>principium constituens &amp; distinguens diuinas
+                per<lb ed="#D" n="95" break="no"/>sonas, quamuis a nobis non simul intelligatur.
+                Pre<lb ed="#D" n="96" break="no"/>terea dico, quod cum relatio respiciat duo,
+                subie<lb ed="#D" n="97" break="no"/>ctum scilicet &amp; terminum, nihil inconuenit, quod
+                <lb ed="#D" n="98"/>constituat, prout respicit subiectum, &amp; distinguat,
+                <lb ed="#D" n="99"/>quatenus respicit terminum quia est eadem
+                omni<lb ed="#D" n="100" break="no"/>no forma, quamuis habeat geminum respectum.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2706">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta respondetur, &amp; primum iam
+                <lb ed="#D" n="102"/>est absolutum ex dictis circa tertiam
+                conclusio<lb ed="#D" n="103" break="no"/>nem. Sed est aduertendum Diuum Thomam in
+                <lb ed="#D" n="104"/>hoc articulo, imo &amp; in hac tota quaestione loqui
+                <lb ed="#D" n="105"/>de constitutione diuinarum personarum, non
+                se<lb ed="#D" n="106" break="no"/>cundum rem ipsam praecise, sed per ordinem ad
+                con<lb ed="#D" n="107" break="no"/>siderationem nostram.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2725">
+                <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="109"/>si fiat sermo de relatione diuina, prout a nobis
+                <lb ed="#D" n="110"/>concipitur, tunc dicendum est, quod relatio
+                con<lb ed="#D" n="111" break="no"/>cepta non fundatur in actu notionali quin potius
+                <lb ed="#D" n="112"/>praeintelligitur actui notionali. Relatio vero
+                exer<lb ed="#D" n="113" break="no"/>cita fundatur quidem in actu notionali, sed vt sic,
+                <lb ed="#D" n="114"/>non est constitutiua personae. Caeterum si
+                loqua<lb ed="#D" n="115" break="no"/>mur de relatione diuina secundum esse, quod
+                ha<lb ed="#D" n="116" break="no"/>bet a parte rei, tunc dico diuinam relationem non
+                <lb ed="#D" n="117"/>fundari in actu notionali. Itaque generatio non est
+                <lb ed="#D" n="118"/>fundamentum paternitatis. Quoniam diuinae
+                re<lb ed="#D" n="119" break="no"/>lationes cum sint subsistentes non egent aliquo
+                <lb ed="#D" n="120"/>fundamento. Et hoc est quod dicunt Theologi
+                <lb ed="#D" n="121"/>quam saepe, quod diuinae relationes afferunt secum
+                <lb ed="#D" n="122"/>sua opposita, &amp; sua fundamenta, id est, quod sunt
+                <lb ed="#D" n="123"/>in semetipsis subsistentes.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2763">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Sed aduertendum est omnino, quod si fiat
+                ser<lb ed="#D" n="125" break="no"/>mo de proprietate reali aut formali citra dubium
+                <lb ed="#D" n="126"/>actus notionalis non est prior relatione, quia in
+                <lb ed="#D" n="127"/>Trinitate nihil est prius aut posterius.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2775">
+                <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="indent"/> Caeterum dubitatio est. Vtrum actus
+                notiona<lb ed="#D" n="129" break="no"/>lis sit ratio relationis, verbi gratia, quaerimus, vtrum
+                <lb ed="#D" n="130"/>sicut dicunt Theologi quod immutabilitas est
+                ra<lb ed="#D" n="131" break="no"/>tio aeternitatis, ita dicendum sit quod generatio
+                <lb ed="#D" n="132"/>est ratio paternitatis, quia vnica perfectio diuina,
+                <lb ed="#D" n="133"/>quamuis non sit prior altera, bene tamen esse
+                po<lb ed="#D" n="134" break="no"/>test ratio alterius.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2794">
+                <lb ed="#D" n="135"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondetur nihil periculi esse
+                affirma<lb ed="#D" n="136" break="no"/>re vel negare. Quibusdam videtur, quod nullo
+                mo<lb ed="#D" n="137" break="no"/>do generatio debet censeri ratio paternitatis, &amp;
+                <lb ed="#D" n="138"/>eidem esse iudicant de caeteris actibus notionalibus
+                <pb ed="#D" n="398"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>respectu aliarum relationum. Ratio eorum est.
+                <lb ed="#D" n="2"/>Quoniam paternitas &amp; generatio important vnam
+                <lb ed="#D" n="3"/>&amp; eandem relationem, quae tamen differunt ex
+                di<lb ed="#D" n="4" break="no"/>uerso modo significandi. Nam generatio significat
+                <lb ed="#D" n="5"/>illam per modum actionis, paternitas vero per
+                mo<lb ed="#D" n="6" break="no"/>dum formae relatiuae, ad hoc autem, quod
+                genera<lb ed="#D" n="7" break="no"/>tio esset ratio paternitatis, necessum erat, quod in
+                <lb ed="#D" n="8"/>re ipsa responderent distinctae perfectiones,
+                distin<lb ed="#D" n="9" break="no"/>ctae inquam fundamentaliter, sicut contingit in
+                ae<lb ed="#D" n="10" break="no"/>ternitate &amp; immutabilitate.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2832">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Sed haec ratio non conuincit, quia etiam
+                distin<lb ed="#D" n="12" break="no"/>guuntur ratione genitor, &amp; Pater, &amp; dicimus. Quod
+                <lb ed="#D" n="13"/>quia generat Filium, est Pater.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2843">
+                <lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod relatio vt dicit,
+                <lb ed="#D" n="15"/>Ad, constituit quidem personam, prout est
+                incom<lb ed="#D" n="16" break="no"/>municabilis, non autem prout est subsistens, vt
+                ex<lb ed="#D" n="17" break="no"/>positum est.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2855">
+                <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Sed arguit quis. Relatio, prout dicit, Ad, nihil
+                <lb ed="#D" n="19"/>reale ponit in persona constituta, ergo non
+                consti<lb ed="#D" n="20" break="no"/>tuit illam etiam prout incommunicabilem.
+                Res<lb ed="#D" n="21" break="no"/>pondetur, quod quamuis relatio vt sic non
+                intelli<lb ed="#D" n="22" break="no"/>gatur aliquid reale ponere in persona, tamen vt
+                con<lb ed="#D" n="23" break="no"/>stituat illam incommunicabilem satisfuerit, quod
+                <lb ed="#D" n="24"/>prout dicit, Ad, intelligatur importare modum
+                rea<lb ed="#D" n="25" break="no"/>lem, qui non distinguitur secundum rem, neque a
+                <lb ed="#D" n="26"/>persona constituta, neque ab eadem relatione, prout
+                <lb ed="#D" n="27"/>dicit, In. Quocirca negatur consequentia, ad
+                argu<lb ed="#D" n="28" break="no"/>mentum.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2882">
+                Ad confirmationem respondetur, quod
+                <lb ed="#D" n="29"/>persona est perfectio diuina, non quidem prout
+                in<lb ed="#D" n="30" break="no"/>telligitur incommunicabilis, sed prout subsistens.
+                <lb ed="#D" n="31"/>Et ita similiter relatio est perfectio prout dicit, In,
+                <lb ed="#D" n="32"/>non autem prout dicit, Ad, vt supra diximus
+                quae<lb ed="#D" n="33" break="no"/>stione 28. articulo secundo, dubio primo,
+                conclu<lb ed="#D" n="34" break="no"/>sione secunda.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2898">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod si loquamur
+                <lb ed="#D" n="36"/>per ordinem ad nostram cognitionem, relatio vt
+                <lb ed="#D" n="37"/>concepta praeintelligitur alteri relationi formaliter
+                <lb ed="#D" n="38"/>sibi oppositae, verbi gratia, paternitas vt
+                consti<lb ed="#D" n="39" break="no"/>tuens praeintelligitur filiationi. Secus autem est de
+                <lb ed="#D" n="40"/>relatione vt exercita. Et quoniam relatio vt
+                conce<lb ed="#D" n="41" break="no"/>pta constituit personam, consequenter fateri
+                opor<lb ed="#D" n="42" break="no"/>tet, quod vna persona nostro modo intelligendi
+                <lb ed="#D" n="43"/>praeintelligitur alteri, vt Pater praeintelligitur Filio,
+                <lb ed="#D" n="44"/>non secundum oppositionem formalem
+                relatio<lb ed="#D" n="45" break="no"/>num. Caeterum si loquamur de re quamuis vna
+                <lb ed="#D" n="46"/>persona sit principium, &amp; origo alterius, non
+                ta<lb ed="#D" n="47" break="no"/>men est prior altera neque natura, neque
+                intelle<lb ed="#D" n="48" break="no"/>ctu, quia non est prior causalitate. An vero sit
+                di<lb ed="#D" n="49" break="no"/>cenda prior origine, disputabitur infra quaestione
+                <lb ed="#D" n="50"/>42. artic. 3.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a31teq-Dd1e2937">
+              <head xml:id="dbzsth-a31teq-Hd1e2939">Dubium 2</head>
+              <head xml:id="dbzsth-a31teq-Hd1e2941" type="question-title">Utrum divina persona, quatenus est subsistens, constituatur per relationem, an potius per essentiam divinam</head>
+              <p xml:id="dbzsth-a31teq-d1e2944">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Secundum dubium est. Vtrum diuina persona
+                <lb ed="#D" n="52"/>quatenus est subsistens, constituatur per
+                rela<lb ed="#D" n="53" break="no"/>tionem, an potius per essentiam diuinam
+                secun<lb ed="#D" n="54" break="no"/>dum quod est quid absolutum? Alijs verbis potest
+                <lb ed="#D" n="55"/>disputari ista quaestio, vtrum persona prout est
+                sub<lb ed="#D" n="56" break="no"/>sistens constituatur per relationem, prout relatio
+                <lb ed="#D" n="57"/>ratione distinguitur ab essentia, vel potius prout
+                <lb ed="#D" n="58"/>identificatur cum ipsa essentia.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2965">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Antequam proponantur argumenta,
+                notan<lb ed="#D" n="60" break="no"/>dum est ex dictis supra quaest. 28. artic. 2. quod
+                re<lb ed="#D" n="61" break="no"/>latio vt relatio est, differt ratione ab essentia
+                diui<lb ed="#D" n="62" break="no"/>na, &amp; idcirco idem est, personam constitui per
+                <lb ed="#D" n="63"/>relationem, vt relatio est, &amp; constitui per
+                relatio<lb ed="#D" n="64" break="no"/>nem, vt distinguitur ratione ab essentia.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e2982">
+                <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur ergo primo, quod diuina persona
+                qua<lb ed="#D" n="66" break="no"/>tenus subsistens est, constituatur per relationem,
+                <lb ed="#D" n="67"/>quatenus est relatio. Quia Diuus Thomas articulo
+                <lb ed="#D" n="68"/>tertio huius quaestionis ad secundum dicit, quod
+                <lb ed="#D" n="69"/>Pater paternitate est non solum Pater, sed &amp;
+                per<lb ed="#D" n="70" break="no"/>sona &amp; hypostasis, ergo paternitate, vt paternitas
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>est, constituitur in ratione subsistentis. Item D.
+                <lb ed="#D" n="72"/>Thomas in art. 2. huius quaestionis aperte docet,
+                <lb ed="#D" n="73"/>quod relationes vt relationes sunt, constituunt
+                di<lb ed="#D" n="74" break="no"/>uinas personas, sed potissima ratio personae est,
+                <lb ed="#D" n="75"/>quod sit subsistens, ergo persona diuina habet, quod
+                <lb ed="#D" n="76"/>sit subsistens a relatione vt relatio est.
+                Confirma<lb ed="#D" n="77" break="no"/>tur. Nam in articulo tertio huius quaestionis dicit
+                <lb ed="#D" n="78"/>D. Thomas, quod abstracta per intellectum
+                rela<lb ed="#D" n="79" break="no"/>tione, verbi gratia, paternitatis relatione abstracta
+                <lb ed="#D" n="80"/>non remanet hypostasis Patris, ergo hypostasis
+                Pa<lb ed="#D" n="81" break="no"/>tris non constituitur per paternitatem, prout
+                pater<lb ed="#D" n="82" break="no"/>nitas est idem cum essentia, sed prout ratione
+                dif<lb ed="#D" n="83" break="no"/>fert ab essentia. Probatur consequentia. Quoniam
+                <lb ed="#D" n="84"/>alias etiam abstracta personalitate per intellectum
+                <lb ed="#D" n="85"/>remaneret hypostasis Patris, quia manet essentis,
+                <lb ed="#D" n="86"/>quae est constitutiuum ipsius.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3036">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Relatio inquantum dicit, In,
+                <lb ed="#D" n="88"/>constituit diuinam personam, sed relatio vt relatio
+                <lb ed="#D" n="89"/>est, dicit, In, ergo inquantum relatio, constituit
+                <lb ed="#D" n="90"/>personam subsistentem. Maior constat ex dictis
+                du<lb ed="#D" n="91" break="no"/>bio praecedenti. Minor probatur. Relatio in
+                ra<lb ed="#D" n="92" break="no"/>tione formali relationis includit, in, &amp; Ad, ergo
+                <lb ed="#D" n="93"/>in quantum relatio, dicit, In. Et confirmatur.
+                <lb ed="#D" n="94"/>Relatio creata etiam vt distinguitur a suo
+                funda<lb ed="#D" n="95" break="no"/>mento &amp; a subiecto, includit, In, sibi proprium,
+                <lb ed="#D" n="96"/>ergo relatio diuina, prout ratione distinguitur ab
+                <lb ed="#D" n="97"/>essentia includit, In, sibi proprium, &amp; ex
+                conse<lb ed="#D" n="98" break="no"/>quenti inquantum dicit, In, sibi proprium,
+                distin<lb ed="#D" n="99" break="no"/>ctum ratione ab essentia, constituit personam
+                sub<lb ed="#D" n="100" break="no"/>sistentem.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3070">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. In diuinis personis praeter
+                sub<lb ed="#D" n="102" break="no"/>sistentiam essentialem, quae communis est tribus
+                <lb ed="#D" n="103"/>personis reperiuntur tres subsistentiae personales.
+                <lb ed="#D" n="104"/>Nam Pater aliam subsistentiam personalem habet,
+                <lb ed="#D" n="105"/>quam non habet Filius, sed hanc subsistentiam
+                per<lb ed="#D" n="106" break="no"/>sonalem confert relatio vt relatio est, &amp; non
+                qua<lb ed="#D" n="107" break="no"/>tenus identificatur cum essentia ergo. Maior
+                vide<lb ed="#D" n="108" break="no"/>tur nota, &amp; probatur minor. Quia si relatio confet
+                <lb ed="#D" n="109"/>ret hanc subsistentiam, quatenus identificatur cum
+                <lb ed="#D" n="110"/>essentia, subsistentia haec esset essentialis, &amp;
+                com<lb ed="#D" n="111" break="no"/>munis tribus personis, sicut &amp; ipsa essentia, ergo.
+                <lb ed="#D" n="112"/>Et confirmatur primo. Quemadmodum
+                concedi<lb ed="#D" n="113" break="no"/>mus, in diuinis esse tres personas, ita etiam
+                con<lb ed="#D" n="114" break="no"/>cedimus secundum fidem esse tres subsistentias,
+                er<lb ed="#D" n="115" break="no"/>go in personis diuinis praeter subsistentiam
+                essen<lb ed="#D" n="116" break="no"/>tialem reperiuntur subsistentiae personales.
+                Ante<lb ed="#D" n="117" break="no"/>cedens partim constat ex dictis supra quaestione
+                <lb ed="#D" n="118"/>29. Et partim probabitur infra in hoc dubio.
+                <lb ed="#D" n="119"/>Consequentia probatur. Quia subsistentia
+                essen<lb ed="#D" n="120" break="no"/>tialis vnica est, &amp; simplicissima in diuinis
+                perso<lb ed="#D" n="121" break="no"/>nis, &amp; nullam admittit numerationem, sicuti neque
+                <lb ed="#D" n="122"/>essentia. Et confirmatur secundo ex Diuo Thoma
+                <lb ed="#D" n="123"/>de potentia, quaestio. 9. articulo quarto, dicente,
+                <lb ed="#D" n="124"/>quod diuina persona significat distinctum
+                sub<lb ed="#D" n="125" break="no"/>sistens in diuina natura. Ex quo arguitur. In
+                <lb ed="#D" n="126"/>subsistentia essentiali nulla est distinctio in
+                di<lb ed="#D" n="127" break="no"/>uinis, ergo persona intrinsece claudit
+                subsisten<lb ed="#D" n="128" break="no"/>tiam personalem ratione distinctam ab
+                essentia<lb ed="#D" n="129" break="no"/>li, nam alias non diceretur distinctum subsistens.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3136">
+                <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio Dominus Caietanus dicit duo in
+                <lb ed="#D" n="131"/>hoc articulo. Primum est, Relatio, quatenus ratione
+                <lb ed="#D" n="132"/>ab essentia distinguitur, constituit personam diuinam,
+                <lb ed="#D" n="133"/>vt subsistentem. Hoc dictum probatur argumentis
+                <lb ed="#D" n="134"/>modo factis, quae certe illud reddunt probabile.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3150">
+                <lb ed="#D" n="135"/><milestone ed="#D" unit="p" rend="indent"/> Secundo dicit. Relatio habet ab essentia diuina
+                <lb ed="#D" n="136"/>tanquam a radice, quod constituat personam
+                subsi<lb ed="#D" n="137" break="no"/>stentem. Iuxta istud dictum explicat Diuum
+                Tho<lb ed="#D" n="138" break="no"/>mam, quam saepius dicentem, quod relatio ab
+                es<lb ed="#D" n="139" break="no"/>sentia diuina habet, quod constituat personam.
+                In<lb ed="#D" n="140" break="no"/>telligitur enim Diuus Thomas, quod habet ab
+                es<pb ed="#D" n="399"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>sentia tanquam a radice. Probat Caietanus hoc
+                di<lb ed="#D" n="2" break="no"/>ctum secundum. Quoniam relatio non habet,
+                <lb ed="#D" n="3"/>quod constituat personam subsistentem, nisi
+                qua<lb ed="#D" n="4" break="no"/>tenus ipsa relatio est subsistens, sed quod relatio sit
+                <lb ed="#D" n="5"/>subsistens habet ab essentia diuina, quatenus
+                vide<lb ed="#D" n="6" break="no"/>licet est relatio diuina radicata in ipsa diuina
+                essen<lb ed="#D" n="7" break="no"/>tia. Etenim ex propria ratione relationis, vt relatio
+                <lb ed="#D" n="8"/>est, non potest habere, quod sit subsistens, ergo.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3186">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Ex istis colligit Caietanus in tertia parte,
+                quae<lb ed="#D" n="10" break="no"/>stione tertia, articulo secundo, quod in diuinis
+                per<lb ed="#D" n="11" break="no"/>sonis praeter subsistentiam essentialem, quae vnica
+                <lb ed="#D" n="12"/>est &amp; communis tribus personis, reperiuntur tres
+                <lb ed="#D" n="13"/>subsistentiae personales &amp; relatiuae realiter
+                distin<lb ed="#D" n="14" break="no"/>ctae, sicuti &amp; ipsae relationes, per quas
+                constituun<lb ed="#D" n="15" break="no"/>tur, quarum tamen nulla distinguitur nisi ratione a
+                <lb ed="#D" n="16"/>subsistentia essentiali. Hoc corollarium manifestum
+                <lb ed="#D" n="17"/>est ex primo dicto Caietani. Dominum Caietanum
+                <lb ed="#D" n="18"/>videtur sequi in hac opinione Bartholomaeus
+                Me<lb ed="#D" n="19" break="no"/>dina in tertia parte loco citato. Sed aduertendum
+                <lb ed="#D" n="20"/>est, quod Magister Medina ibi non solum
+                conce<lb ed="#D" n="21" break="no"/>dit, in diuinis personis reperiri tres subsistentias
+                <lb ed="#D" n="22"/>personales &amp; relatiuas, sed etiam tres existentias.
+                <lb ed="#D" n="23"/>Confundit enim subsistentiam cum existentia, &amp;
+                pu<lb ed="#D" n="24" break="no"/>tat hanc esse mentem Caietani. In qua re ego illi
+                <lb ed="#D" n="25"/>fui semper contrarius. quoniam contra totam
+                Me<lb ed="#D" n="26" break="no"/>taphysicam &amp; Theologiam est confundere
+                existen<lb ed="#D" n="27" break="no"/>tiam cum subsistentia. Et contra mentem Caietani
+                <lb ed="#D" n="28"/>supra quaest. 3. articulo quarto, vbi docet, quod
+                <lb ed="#D" n="29"/>subsistentia est ratio &amp; modus terminans, &amp;
+                com<lb ed="#D" n="30" break="no"/>plens naturam, &amp; constituens illam proximum
+                <lb ed="#D" n="31"/>susceptiuum existentiae. Nam secundum
+                doctri<lb ed="#D" n="32" break="no"/>nam Diui Thomae in tertia parte, quaestione 17.
+                <lb ed="#D" n="33"/>articulo secundo, existentia non suscipitur
+                imme<lb ed="#D" n="34" break="no"/>diate in natura &amp; essentia, sed in persona seu
+                super<lb ed="#D" n="35" break="no"/>posito, id est, in natura terminata &amp; completa
+                per<lb ed="#D" n="36" break="no"/>sonalitate, &amp; ratione subsistendi, terminatur
+                au<lb ed="#D" n="37" break="no"/>tem natura per subsistentiam, quatenus
+                constitui<lb ed="#D" n="38" break="no"/>tur id, quod operatur &amp; patitur, &amp; est; natura
+                e<lb ed="#D" n="39" break="no"/>nim secundum se non est id, quod, sed quo. Ex
+                di<lb ed="#D" n="40" break="no"/>ctis colligitur, quod ex eo, quod dominus
+                Caieta<lb ed="#D" n="41" break="no"/>nus docet, in diuinis reperiri tres subsistentias
+                per<lb ed="#D" n="42" break="no"/>sonales, non bene infertur, reperiri tres existentias,
+                <lb ed="#D" n="43"/>quantumuis dicatur, quod sunt tres existentiae
+                rela<lb ed="#D" n="44" break="no"/>tiuae, quia nomen existentiae omnino essentiale est.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3268">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Ferrar. 4. contra gentes cap. 26. docet
+                opposi<lb ed="#D" n="46" break="no"/>tam sententiam. Dicit Ferrar. relationem prout
+                <lb ed="#D" n="47"/>ratione differt ab essentia, non constituere
+                perso<lb ed="#D" n="48" break="no"/>nam vt subsistentem, sed quatenus identificatur
+                <lb ed="#D" n="49"/>cum essentia. Itaque paternitas constituit personam
+                <lb ed="#D" n="50"/>patris subsistentem, non prout est relatio
+                paterni<lb ed="#D" n="51" break="no"/>tatis, sed prout est idem cum diuina essentia. Haec
+                <lb ed="#D" n="52"/>sententia videtur etiam Capreoli in 3. distinct. I.
+                <lb ed="#D" n="53"/>quaest. 1. conclusione tertia &amp; quarta vbi
+                Capreo<lb ed="#D" n="54" break="no"/>lus aperte docet, quod in diuinis personis non
+                re<lb ed="#D" n="55" break="no"/>periuntur tres subsistentiae personales relatiuae sed
+                <lb ed="#D" n="56"/>vnica tantum essentialis subsistentia communis
+                <lb ed="#D" n="57"/>tribus personis.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3301">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Pro solutione huius dubij recolendum est id,
+                <lb ed="#D" n="59"/>quod supra diximus, in persona duo reperiri per se
+                <lb ed="#D" n="60"/>&amp; intrinsece. Alterum quod sit subsistens &amp;
+                alte<lb ed="#D" n="61" break="no"/>rum quod sit incommunicabilis. Et quidem si
+                di<lb ed="#D" n="62" break="no"/>uinam personam consideremus, quatenus est
+                in<lb ed="#D" n="63" break="no"/>communicabilis, absque vlla controuersia fatentur
+                <lb ed="#D" n="64"/>Theologi peritissimi, quod relatio prout relatio &amp;
+                <lb ed="#D" n="65"/>prout ratione differt ab essentia, constituit diuinam
+                <lb ed="#D" n="66"/>personam, &amp; reddit illam incommunicabilem,
+                ge<lb ed="#D" n="67" break="no"/>rirque relatio in diuina persona vicem
+                indiuiduan<lb ed="#D" n="68" break="no"/>tis principij distinguentis vnam personam ab alia.
+                <lb ed="#D" n="69"/>Tota ergo controuersia est de constitutione
+                perso<lb ed="#D" n="70" break="no"/>nae prout est subsistens.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3333">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo quod subsistentia potest accipi
+                <lb ed="#D" n="72"/>&amp; in concreto, quatenus significat personam
+                sub<lb ed="#D" n="73" break="no"/>sistentem. Potest etiam accipi in abstracto,
+                quate<lb ed="#D" n="74" break="no"/>nus designat ipsam rationem subsistendi, quod est
+                <lb ed="#D" n="75"/>ipsum complementum personale. His suppositis
+                <lb ed="#D" n="76"/>sit
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3352">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3358">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Secundum fidem oportet fateri, in diuinis esse
+                <lb ed="#D" n="79"/>tres subsistentias, si sumatur subsistentia in
+                con<lb ed="#D" n="80" break="no"/>creto. Probatur ex testimonijs supra citatis, quaest.
+                <lb ed="#D" n="81"/>29. artic. 3. vbi adducta sunt nonnulla loca
+                conci<lb ed="#D" n="82" break="no"/>liorum, in quibus definitur, in diuinis reperiri tres
+                <lb ed="#D" n="83"/>subsistentias Quae testimonia vt minimum
+                intelli<lb ed="#D" n="84" break="no"/>genda sunt de subsistentijs in concreto, vt idem
+                <lb ed="#D" n="85"/>polleat, tres subsistentiae, quod tres hypostases.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3379">
+                <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Sed notandum est ex D. Thom, in 1. distin. 26.
+                <lb ed="#D" n="87"/>quaestio. 1. artic. 1. ad quartum quod apud sanctos
+                <lb ed="#D" n="88"/>patres vsu receptum fuit, vt hoc nomen
+                subsisten<lb ed="#D" n="89" break="no"/>tia acciperetur pro hypostasi &amp; in hoc sensu inquit
+                <lb ed="#D" n="90"/>Diuus Thomas, patres dicunt, in diuinis esse tres
+                <lb ed="#D" n="91"/>subsistentias.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3396">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Ex hac doctrina Diui Thomae colligitur, quod
+                <lb ed="#D" n="93"/>illa testimonia conciliorum citata non cogunt nos
+                <lb ed="#D" n="94"/>ad asserendum in diuinis reperiri tres subsistentias
+                <lb ed="#D" n="95"/>in abstracto id est tres rationes subsistendi. Nam a
+                <lb ed="#D" n="96"/>quibusdam satis explicantur de subsistentia in
+                con<lb ed="#D" n="97" break="no"/>creto.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3414">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="99"/>In diuinis reperiuntur tres subsistentiae in
+                ab<lb ed="#D" n="100" break="no"/>stracto, id est, tres rationes subsistendi. Ista
+                conclu<lb ed="#D" n="101" break="no"/>sio asseritur contra Capteolum, qui in loco citato
+                <lb ed="#D" n="102"/>in quarta conclusione solutione ad primum
+                argu<lb ed="#D" n="103" break="no"/>mentum contra secundam conclusionem dicit,
+                <lb ed="#D" n="104"/>quod in diuinis personis est vnica tantum
+                subsisten<lb ed="#D" n="105" break="no"/>tia &amp; vnum subsistere. Sed nostra conclusio est
+                <lb ed="#D" n="106"/>Domini Caietani vbi supra, &amp; nonnulli Theologi
+                <lb ed="#D" n="107"/>ex modernis putant, illam esse necessario
+                asseren<lb ed="#D" n="108" break="no"/>dam. Et probant primo. Quia probabiliter satis
+                <lb ed="#D" n="109"/>colligitur ex testimonijs pro precedenti
+                conclusio<lb ed="#D" n="110" break="no"/>ne citatis.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3446">
+                Praeterea probant efficaci argumento suo
+                <lb ed="#D" n="111"/>iudicio Nam in quinta synodo Constantinopoli.
+                <lb ed="#D" n="112"/>actione 11. de finitur, diuinam trinitatem
+                numera<lb ed="#D" n="113" break="no"/>bilem esse tribus subsistentijs personalibus. Quo
+                <lb ed="#D" n="114"/>loco illud nomen (subsistentijs) ex necessitate
+                de<lb ed="#D" n="115" break="no"/>bet accipi in abstracto pro rationibus subsistendi.
+                <lb ed="#D" n="116"/>Nam si sumeretur in concreto fieret nugatoria
+                lo<lb ed="#D" n="117" break="no"/>cutio. Esset enim sensus quod trinitas numerabilis
+                <lb ed="#D" n="118"/>est tribus personalibus hypostasibus. Certe hoc
+                te<lb ed="#D" n="119" break="no"/>stimonium plurimum vrget pro nostra
+                conclusio<lb ed="#D" n="120" break="no"/>ne. Sed quidam in hoc sensu explicant, quod illa
+                <lb ed="#D" n="121"/>dictio (subsistentijs) in illo loco sumitur pro
+                pro<lb ed="#D" n="122" break="no"/>prietatibus, ita vt sensus sit quod trinitas
+                numera<lb ed="#D" n="123" break="no"/>bilis est tribus subsistentijs, id est tribus
+                proprieta<lb ed="#D" n="124" break="no"/>tibus personalibus, quoniam cum subsistentia in
+                <lb ed="#D" n="125"/>concreto sumatur pro hypostasi nihil mirum, quod
+                <lb ed="#D" n="126"/>subsistentia in abstracto quandoque sumatur pro
+                <lb ed="#D" n="127"/>constitutiua proprietate personali. Ex quo sequitur,
+                <lb ed="#D" n="128"/>quod quamuis nostra conclusio habenda sit vt
+                pro<lb ed="#D" n="129" break="no"/>babilior quam opposita, &amp; magis consentanea
+                de<lb ed="#D" n="130" break="no"/>finitioni illius concilij, non tamen est adeo certa, vt
+                <lb ed="#D" n="131"/>oppositum accedat ad errorem.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3494">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> Sed probatur praeterea nostra conclusio. In
+                diui<lb ed="#D" n="133" break="no"/>nis reperiuntur tres subsistentiae sumendo
+                subsi<lb ed="#D" n="134" break="no"/>stentiam in concreto, vt asserit prima conclusio,
+                er<lb ed="#D" n="135" break="no"/>go etiam reperiuntur tres subsistentiae sumendo
+                sub<lb ed="#D" n="136" break="no"/>sistentiam in abstracto. Probatur consequentia.
+                <pb ed="#D" n="400"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Quoniam quaelibet subsistentia sumpta in concreto
+                <lb ed="#D" n="2"/>includit propriam rationem subsistendi. Et
+                confir<lb ed="#D" n="3" break="no"/>matur ex illa regula superius habita, quod nomen
+                <lb ed="#D" n="4"/>substantiuum numeratur ratione formae, &amp;
+                pro<lb ed="#D" n="5" break="no"/>pterea negamus, tres esse Deos, quia num erarentur
+                <lb ed="#D" n="6"/>tres Deitates, sed subsistentia sumpta in concreto
+                <lb ed="#D" n="7"/>dicitur substantiue, sicut hypostasis, ergo quando
+                <lb ed="#D" n="8"/>numerantur tres subsistentiae, numerantur etiam
+                <lb ed="#D" n="9"/>tres rationes subsistendi. Huic argumento
+                respon<lb ed="#D" n="10" break="no"/>dent quidam pro contraria sententia, quod
+                subsi<lb ed="#D" n="11" break="no"/>stentia sumpta in concreto nihil aliud designat
+                se<lb ed="#D" n="12" break="no"/>cundum communem vsum patrum quam hypostasim.
+                <lb ed="#D" n="13"/>Et ita vt numerentur tres subsistentiae, satisfuerit,
+                <lb ed="#D" n="14"/>quod numerentur tres proprietates personales. Et
+                <lb ed="#D" n="15"/>non est necesse, quod rigorose numerentur tres
+                ra<lb ed="#D" n="16" break="no"/>tiones subsistendi. Sed mihi haec solutio non satisfacit.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3547">
+                <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra hanc nostram conclusionem videtur
+                <lb ed="#D" n="18"/>esse D. Thomas in artic. 2. huius. q1. ad secundum
+                <lb ed="#D" n="19"/>vbi dicit, quod tres diuinae personae non
+                distinguun<lb ed="#D" n="20" break="no"/>tur in esse in quo subsistunt, ergo eadem est ratio
+                <lb ed="#D" n="21"/>subsistendi in tribus personis. Respondetur. D. Th.
+                <lb ed="#D" n="22"/>loqui de esse existentiae, &amp; subsistere in hoc loco
+                <lb ed="#D" n="23"/>potest sumi essentialiter.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3566">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+                <lb ed="#D" n="25"/>In diuinis praeter existentiam essentialem &amp;
+                com<lb ed="#D" n="26" break="no"/>munem tribus personis, non reperitur aliqua
+                exi<lb ed="#D" n="27" break="no"/>stentia personalis, sed omnes diuinae personae
+                exi<lb ed="#D" n="28" break="no"/>stunt vnica tantum existentia. Vnde nullo modo
+                <lb ed="#D" n="29"/>concedendum est reperiri in diuinis tres
+                existen<lb ed="#D" n="30" break="no"/>tias personales.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3585">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Ista conclusio est expressa domini Caietani supra
+                <lb ed="#D" n="32"/>q. 28. ar. 2. &amp; putat dominus Caietanus, illam esse D.
+                <lb ed="#D" n="33"/>Th. vt reuera est. Nam in illo artic. 2. q 28. dicit non
+                <lb ed="#D" n="34"/>est aliud esse relationis in Deo &amp; diumae essentiae,
+                <lb ed="#D" n="35"/>sed vnum &amp; idem. Expressius hanc sententiam
+                do<lb ed="#D" n="36" break="no"/>cet in 1. d. 33. q. i. arti. I. ad primum, quem locum vt
+                <lb ed="#D" n="37"/>expressissimum refert dominus Caietanus.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3605">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Item in hac quaestione art. 2. ad secundum dicit,
+                <lb ed="#D" n="39"/>quod omnes diuinae personae codem esse subsistunt,
+                <lb ed="#D" n="40"/>idest existunt. Idem dicit de potentia arti. 4. ad 5. q.
+                <lb ed="#D" n="41"/>to. Hanc sententiam docet etiam Capreolus putans
+                <lb ed="#D" n="42"/>esse D. Th. vbi supra Et probatur primum ex
+                testi<lb ed="#D" n="43" break="no"/>monio Augustini, quo vtitur Caietanus loco citato
+                <lb ed="#D" n="44"/>Inquit quod idem est esse, quo pater est Deus, &amp;
+                <lb ed="#D" n="45"/>quo est, idest, eodem esse existentiae, quo Deus
+                exi<lb ed="#D" n="46" break="no"/>stit, existit pater.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3628">
+                Secundo probatur ratione
+                desum<lb ed="#D" n="47" break="no"/>pta ex D. Thom. supra in 1. d, 33. Esse existentiae in
+                <lb ed="#D" n="48"/>diuinis non est relatiuum, sed omnino absolutum,
+                <lb ed="#D" n="49"/>ergo non multiplicatur in diuinis personis, quia
+                <lb ed="#D" n="50"/>omnia sunt vnum in illis, vbi non obuiat
+                opposi<lb ed="#D" n="51" break="no"/>tio relatiua. Probatur antecedens. Diuinae personae
+                <lb ed="#D" n="52"/>prout existunt, non habent esse ad aliud, sed in
+                se<lb ed="#D" n="53" break="no"/>ipsis, ergo existere non dicitur relatiue.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3646">
+                Confirma<lb ed="#D" n="54" break="no"/>tur. Diuino personae non opponuntur in hoc, quod
+                <lb ed="#D" n="55"/>est existere, ergo eadem existunt existentia.
+                Proba<lb ed="#D" n="56" break="no"/>tur antecedens. Quia tantum opponuntur,
+                quate<lb ed="#D" n="57" break="no"/>nus mutuo se respiciunt in ratione paternitatis,
+                fi<lb ed="#D" n="58" break="no"/>liationis, &amp; spirationis, ergo.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3659">
+                Tertio probatur.
+                Exi<lb ed="#D" n="59" break="no"/>stere essentiale diuinum, est infinitae perfectionis
+                <lb ed="#D" n="60"/>continens omnem rationem existentiae, ergo
+                diui<lb ed="#D" n="61" break="no"/>nae personae etiam prout inter sese distinguuntur,
+                <lb ed="#D" n="62"/>existunt hoc vnico esse. Antecedens est
+                manife<lb ed="#D" n="63" break="no"/>stum. Consequentia probatur. Nam infinita
+                exi<lb ed="#D" n="64" break="no"/>stentia diuina sufficiens est non solum vt per illam
+                <lb ed="#D" n="65"/>existat Deus, sed etiam diuinae personae. Et
+                confir<lb ed="#D" n="66" break="no"/>matur. Si praeter existentiam essentialem ponitur
+                <lb ed="#D" n="67"/>in diuinis existentia personalis, per quam existat
+                <lb ed="#D" n="68"/>persona vt persona est, sequitur quod existentia
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>essendalis non sit simpliciter &amp; omnibus modis
+                <lb ed="#D" n="70"/>existentia infinita, quod est absurdum, ergo.
+                Pro<lb ed="#D" n="71" break="no"/>batur sequela. Non continet omnem rationem
+                exi<lb ed="#D" n="72" break="no"/>stentiae, quia praeter illam ponitur existentia
+                perso<lb ed="#D" n="73" break="no"/>nalis in diuinis, ergo.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3696">
+                Quarto probatur. Si in tribus
+                <lb ed="#D" n="74"/>personis diuins reperiuntur tres existentiae
+                perso<lb ed="#D" n="75" break="no"/>nales, sequitur, quod aliqua perfectio simpliciter
+                <lb ed="#D" n="76"/>ceperiatur in vna persona, quae non reperitur in
+                a<lb ed="#D" n="77" break="no"/>lia, consequens est falsum, vt supra visum est ergo
+                <lb ed="#D" n="78"/>Probatur sequela. Existentia personalis inquantum
+                <lb ed="#D" n="79"/>existentia personalis est, est perfectio simpliciter
+                <lb ed="#D" n="80"/>&amp; infinita, sed vt sic reperitur in vna persona &amp;
+                <lb ed="#D" n="81"/>non in alia, quia existentia personalis patris iuxta
+                <lb ed="#D" n="82"/>sententiam oppositam non reperitur in filio,
+                quo<lb ed="#D" n="83" break="no"/>niam est alia, ab existentia personali filij, ergo.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3720">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Ex his sequitur, quod existentia essentialis, quae
+                <lb ed="#D" n="85"/>primum competit Deo, vt Deus est, quasi
+                secunda<lb ed="#D" n="86" break="no"/>rio nostro modo intelligendi competit tribus
+                per<lb ed="#D" n="87" break="no"/>sonis diuinis. Et quidem in hac parte manifestarium
+                <lb ed="#D" n="88"/>discrimen reperitur inter existentiam creaturarum,
+                <lb ed="#D" n="89"/>&amp; existentiam diuinam. Nam existere in creaturis
+                <lb ed="#D" n="90"/>immediate competit supposito &amp; hypostasi &amp;
+                me<lb ed="#D" n="91" break="no"/>diate essentiae &amp; naturae, vt supra retulimus ex D.
+                <lb ed="#D" n="92"/>Thoma in tertia par. q. 17. In diuinis autem est
+                <lb ed="#D" n="93"/>contra, existere per se primo conuenit essentiae &amp;
+                <lb ed="#D" n="94"/>naturae diuinae, sed quasi secundario &amp; mediate
+                <lb ed="#D" n="95"/>competit personis &amp; hypostasibus. Et ratio
+                <lb ed="#D" n="96"/>huius est. Quoniam existere est de essentia Dei, imo
+                <lb ed="#D" n="97"/>est ipsa essentia Dei, &amp; ita primum debet referri ad
+                <lb ed="#D" n="98"/>ssentiam, &amp; existere personarum debet computari
+                <lb ed="#D" n="99"/>inter essentialia, &amp; non inter personalia multo
+                ma<lb ed="#D" n="100" break="no"/>lis, quam alia attributa misericordiae sapientiae
+                <lb ed="#D" n="101"/>&amp;c. Quia esse est primum attributum essentiale
+                <lb ed="#D" n="102"/>Deo, inter alia attributa. Caeterum in creaturis
+                <lb ed="#D" n="103"/>existere non est essentiale, sed est quasi
+                accidenta<lb ed="#D" n="104" break="no"/>le complementum: &amp; ita non immediate actuat
+                <lb ed="#D" n="105"/>essentiam &amp; naturam, sed suppositum &amp;
+                hyposta<lb ed="#D" n="106" break="no"/>sim.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3774">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> QVARTA CONCLVSIO.
+                <lb ed="#D" n="108"/>Probabilis sententia est quod relatio diuina non
+                <lb ed="#D" n="109"/>constituit personam quatenus subsistens est in
+                ra<lb ed="#D" n="110" break="no"/>tione relationis, &amp; prout ratione distinguitur ab
+                <lb ed="#D" n="111"/>essentia, sed quatenus identificatur cum diuina
+                es<lb ed="#D" n="112" break="no"/>sentia. Haec conclusio est contra sententiam
+                Caie<lb ed="#D" n="113" break="no"/>tani, sed est sententia Ferrariensis vbi supra. Et
+                vi<lb ed="#D" n="114" break="no"/>detur etiam sententia Marsilij in 3. q. 2. art. 1. &amp;
+                sa<lb ed="#D" n="115" break="no"/>pientissimi Magistri Victoria, &amp; Soto adhaeserunt
+                <lb ed="#D" n="116"/>huic sententiae &amp; videtur esse D. Tho. de potentia
+                <lb ed="#D" n="117"/>q. 8. artic. 3. ad septimum &amp; nonum vbi dicit
+                ex<lb ed="#D" n="118" break="no"/>presse, quod relatio vt relatio non constituit
+                per<lb ed="#D" n="119" break="no"/>sonam subsistentem, sed prout est essentia diuina.
+                <lb ed="#D" n="120"/>Idem docet in quo. de potentia art. 3. in corpore &amp;
+                <lb ed="#D" n="121"/>q. 2. art. 1. &amp; in 1. sent. d. 25. q. 1. art. 2. &amp; alijs
+                innu<lb ed="#D" n="122" break="no"/>meris locis in eodem primo sententiarum. Et
+                pro<lb ed="#D" n="123" break="no"/>batur. Relatio diuina constituit personam vt
+                sub<lb ed="#D" n="124" break="no"/>sistentem prout dicit, In, sed relatio prout dicit, In,
+                <lb ed="#D" n="125"/>non distinguitur ratione ab essentia, sed
+                identifica<lb ed="#D" n="126" break="no"/>tur cum illa, ergo. Maior constat ex supradictis.
+                <lb ed="#D" n="127"/>Minor asseritur aD. Tho. supra q. 28. artic. 2. vbi
+                <lb ed="#D" n="128"/>dicit, quod id, quod in relationibus creatis est esse
+                <lb ed="#D" n="129"/>accidentale in subiecto, in relationibus diuinis est
+                <lb ed="#D" n="130"/>esse diuinae essentiae &amp; idem realiter cum illa. Et
+                <lb ed="#D" n="131"/>paulo inferius dicit, quod relatio diuina eo tantum
+                <lb ed="#D" n="132"/>differt ratione ab essentia, prout in relatione
+                im<lb ed="#D" n="133" break="no"/>portatur respectus ad suum oppositum. Secundo
+                <lb ed="#D" n="134"/>probatur conclusio. Subsistentia essentialis est
+                infi<lb ed="#D" n="135" break="no"/>nita in ratione subsistentiae, ergo continet omnem
+                <lb ed="#D" n="136"/>rationem cuiuscunque subsistentiae siue essentialis,
+                <pb ed="#D" n="401"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>siue personalis, ergo praeter subsistentiam
+                essen<lb ed="#D" n="2" break="no"/>tialem non sunt ponendae subsistentiae
+                perso<lb ed="#D" n="3" break="no"/>nales, quae ratione differant a subsistentia
+                essen<lb ed="#D" n="4" break="no"/>tiali.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3856">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Tertio probatur. Si in diuinis ponimus
+                subsi<lb ed="#D" n="6" break="no"/>stentiam personalem, quae in ratione subsistentiae
+                <lb ed="#D" n="7"/>distinguatur a subsistentia essentiali, sequitur quod
+                <lb ed="#D" n="8"/>in Deo reperitur vera compositio metaphysica,
+                <lb ed="#D" n="9"/>consequens non est admittendum, ergo. Probatur
+                <lb ed="#D" n="10"/>sequela: Subsistentia personalis differt ratione a
+                <lb ed="#D" n="11"/>subsistentia essentiali, ergo cum vtraque dicat
+                rea<lb ed="#D" n="12" break="no"/>lem perfectionem, quae constituunt vnum, faciunt
+                <lb ed="#D" n="13"/>compositionem inter sese. Et confirmatur.
+                Quo<lb ed="#D" n="14" break="no"/>niam supra retulimus ex D. Tho. quod relatio
+                id<lb ed="#D" n="15" break="no"/>circo non facit compositionem cum diuina
+                essen<lb ed="#D" n="16" break="no"/>tia, quia prout ratione differt ab essentia non dicit,
+                <lb ed="#D" n="17"/>In, sed, Ad, &amp; inquantum dicit, Ad, nihil ponit
+                <lb ed="#D" n="18"/>reale in essentia, ergo iuxta mentem D. Tho. si
+                re<lb ed="#D" n="19" break="no"/>latio prout dicit, In, distinguitur ratione ab
+                essen<lb ed="#D" n="20" break="no"/>tia, facit compositionem cum illa. Vltimo
+                proba<lb ed="#D" n="21" break="no"/>tur conclusio. Si relatio constituit subsistentiam
+                <lb ed="#D" n="22"/>personalem distinctam ratione a subsistentia
+                essen<lb ed="#D" n="23" break="no"/>tiali, sequitur quod aliqua perfectio sit in vna
+                per<lb ed="#D" n="24" break="no"/>sona, quae non sit in alia. Consequens est falsum,
+                <lb ed="#D" n="25"/>ergo. Probatur sequela. Subsistentia personalis
+                <lb ed="#D" n="26"/>prout distinguitur ab essentiali, est perfectio
+                diui<lb ed="#D" n="27" break="no"/>na, sed subsistentia personalis vnius personae non
+                <lb ed="#D" n="28"/>est in alia ergo.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3912">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Sed iudicio meo haec sententia quartae
+                conclu<lb ed="#D" n="30" break="no"/>sionis contradicit secundae. Et probatur. Nam
+                quar<lb ed="#D" n="31" break="no"/>ta conclusio docet, quod relatio constituit
+                perso<lb ed="#D" n="32" break="no"/>nam vt subsistentem non prout distinguitur
+                ratio<lb ed="#D" n="33" break="no"/>ne ab essentia, sed prout identificatur cum illa,
+                <lb ed="#D" n="34"/>ergo subsistentia trium personarum est vna &amp;
+                ea<lb ed="#D" n="35" break="no"/>dem essentialis, &amp; non sunt plures subsistentiae
+                <lb ed="#D" n="36"/>personales, vt docet secunda conclusio.
+                Proba<lb ed="#D" n="37" break="no"/>tur consequentia. Quoniam cum essentia sit vna &amp;
+                <lb ed="#D" n="38"/>eadem in tribus personis etiam subsistentia, quam
+                <lb ed="#D" n="39"/>constituit essentia debet esse vna in tribus
+                per<lb ed="#D" n="40" break="no"/>sonis.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3942">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondent quidam quod subsistentia
+                <lb ed="#D" n="42"/>essentialis, quamuis secundum se vnica sit &amp;
+                sim<lb ed="#D" n="43" break="no"/>plex, tamen prout est in tribus personis quasi
+                mo<lb ed="#D" n="44" break="no"/>dificata &amp; determinata per tres proprietates
+                relati<lb ed="#D" n="45" break="no"/>uas habet rationem trium subsistentiarum.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e3956">
+                Itaque
+                <lb ed="#D" n="46"/>eademmet subsistentia essentialis prout est in
+                <lb ed="#D" n="47"/>Patre determinata per relationem paternitatis,
+                <lb ed="#D" n="48"/>induit rationem vnius subsistentiae personalis &amp;
+                <lb ed="#D" n="49"/>quatenus est in Filio determinata per
+                relatio<lb ed="#D" n="50" break="no"/>nem filiationis induit rationem alterius
+                subsi<lb ed="#D" n="51" break="no"/>stentiae personalis. Ita vt vna simplicissima
+                subsi<lb ed="#D" n="52" break="no"/>stentia essentialis propter tres proprietates
+                relati<lb ed="#D" n="53" break="no"/>uas, quibus associatur, efficitur (vt more nostro
+                lo<lb ed="#D" n="54" break="no"/>quamur) trina subsistentia personalis nulla addita
+                <lb ed="#D" n="55"/>perfectione ad subsistentiam essentialem, sed
+                tan<lb ed="#D" n="56" break="no"/>tum addendo modos relatiuos diuersos.
+                Quemad<lb ed="#D" n="57" break="no"/>modum solet dici quod vna &amp; cadem diuina
+                <lb ed="#D" n="58"/>essentia propter diuersos respectus ideales,
+                in<lb ed="#D" n="59" break="no"/>duit rationem plurium idearum, ita quod alia est
+                <lb ed="#D" n="60"/>idea hominis &amp; alia idea equi: &amp; si per
+                impossibi<lb ed="#D" n="61" break="no"/>le illi respectus essent. reales ideae realiter
+                distin<lb ed="#D" n="62" break="no"/>guerentur. Sed non placet solutio, nam arguitur
+                <lb ed="#D" n="63"/>contra hoc. Sequitur, quod eadem ratione
+                dicen<lb ed="#D" n="64" break="no"/>dum sit, quod diuina essentia multiplicatur
+                perso<lb ed="#D" n="65" break="no"/>naliter, ita quod diuina essentia prout est in Patre
+                <lb ed="#D" n="66"/>sit alia personaliter a semetipsa prout est in Filio,
+                <lb ed="#D" n="67"/>&amp; ita sint tres essentiae personales &amp; vnica
+                essen<lb ed="#D" n="68" break="no"/>tialis, sicut diximus de subsistentia, consequens
+                <lb ed="#D" n="69"/>autem non admitteretur a Sanctis Patris, ergo.
+                <lb ed="#D" n="70"/>Respondent iterum negando sequelam. Quoniam
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>essentia non pertinet ad proprietatem persona.
+                <lb ed="#D" n="72"/>nalem, sed ad naturam communem specificam vel
+                <lb ed="#D" n="73"/>quasi specificam, neque est de ratione essentiae,
+                <lb ed="#D" n="74"/>quod ipsa multiplicetur in indiuiduis. Nam si
+                <lb ed="#D" n="75"/>quandoque multiplicatur illud prouenit ex co
+                <lb ed="#D" n="76"/>quod non totaliter participatur ab indiuiduis,
+                <lb ed="#D" n="77"/>sed quasi partialiter. Diuina autem essentia
+                tota<lb ed="#D" n="78" break="no"/>liter communicatur tribus personis diuinis,
+                subsi<lb ed="#D" n="79" break="no"/>stentia autem vt subsistentia pertinet per se ad
+                ra<lb ed="#D" n="80" break="no"/>tionem personae &amp; hypostasis, quia persona in
+                ra<lb ed="#D" n="81" break="no"/>tione personae includit subsistentiam
+                incommu<lb ed="#D" n="82" break="no"/>nicabilem. Et ex hoc aiunt, sequitur aliud
+                discri<lb ed="#D" n="83" break="no"/>men ad propositum, quod proprietates
+                persona<lb ed="#D" n="84" break="no"/>les, non est necesse, quod modificent, &amp;
+                determi<lb ed="#D" n="85" break="no"/>nent essentiam, &amp; plurificent illam in diuersis
+                per<lb ed="#D" n="86" break="no"/>sonis, sed possunt illam relinquere totaliter vnam
+                <lb ed="#D" n="87"/>&amp; indiuisam.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e4052">
+                Caeterum subsistentia in ratione
+                <lb ed="#D" n="88"/>subsistentiae modificatur, &amp; quasi completur per
+                <lb ed="#D" n="89"/>proprietates personales &amp; constituitur in ratione
+                <lb ed="#D" n="90"/>subsistentiae personalis, &amp; ita formaliter loquendo
+                <lb ed="#D" n="91"/>plurificatur, &amp; efficitur plures subsistentiae
+                perso<lb ed="#D" n="92" break="no"/>nales, perseuerans tamen vna &amp; simplicissima in
+                <lb ed="#D" n="93"/>ratione subsistentiae essentialis.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e4069">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Hinc ego infero in fauorem sententiae
+                Caieta<lb ed="#D" n="95" break="no"/>ni, quod subsistentia personalis differt ratione ab
+                <lb ed="#D" n="96"/>essentia: &amp; relatio constituit personam vt differt
+                ra<lb ed="#D" n="97" break="no"/>tione ab essentia: &amp; hoc magis placet, &amp; consonat
+                <lb ed="#D" n="98"/>cum dictis in dubio praecedenti.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e4083">
+                <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum respondetur.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e4089">
+                <lb ed="#D" n="100"/>Ad primum respondetur D. Thom. loqui in
+                <lb ed="#D" n="101"/>illo loco de hypostasi patris, non solum prout
+                essen<lb ed="#D" n="102" break="no"/>tialiter subsistens est, sed prout est subsistens, &amp;
+                in<lb ed="#D" n="103" break="no"/>communicabilis. In quo consistit completa ratio
+                <lb ed="#D" n="104"/>hypostasis, imo &amp; subsistentiae. Et haec ratio
+                con<lb ed="#D" n="105" break="no"/>stituitur per paternitatem, prout paternitas, &amp;
+                in<lb ed="#D" n="106" break="no"/>cludit diuinam essentiam, &amp; etiam ordinem ad
+                fi<lb ed="#D" n="107" break="no"/>lium idest, prout realiter dicit, In, &amp;, Ad, simul.
+                <lb ed="#D" n="108"/>Et hoc modo paternitas distinguitur ratione ab
+                es<lb ed="#D" n="109" break="no"/>sentia, eo quod importat essentiam, &amp; praeterea
+                <lb ed="#D" n="110"/>realiter habet ordinem ad filium quem non dicit
+                <lb ed="#D" n="111"/>essentia. Quemadmodum homo ratione differt
+                <lb ed="#D" n="112"/>ab animali, quia includit animal, &amp; aliquid aliud
+                <lb ed="#D" n="113"/>scilicet rationale, &amp; Petrus ratione differt ab
+                ho<lb ed="#D" n="114" break="no"/>mine, quia praeter naturam humanam includit
+                <lb ed="#D" n="115"/>singulares conditiones. Et in hoc sensu
+                intelligen<lb ed="#D" n="116" break="no"/>di sunt D. Thom. &amp; caeteri Theologi graues, cum
+                <lb ed="#D" n="117"/>dicunt relationem prout differt ratione ab essentia
+                <lb ed="#D" n="118"/>constituere personam diuinam. Accipiunt enim,
+                <lb ed="#D" n="119"/>personam secundum integram rationem personae,
+                <lb ed="#D" n="120"/>&amp; relationem in sensu exposito, &amp; ex hoc restat
+                ex<lb ed="#D" n="121" break="no"/>plicatum secundum testimonium D. Tho. in
+                argu<lb ed="#D" n="122" break="no"/>mento allatum.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e4141">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem respondetur, quod
+                abstra<lb ed="#D" n="124" break="no"/>cta relatione a persona patris primum non remanet
+                <lb ed="#D" n="125"/>hypostasis patris, quantum ad completam rationem
+                <lb ed="#D" n="126"/>hypostasis. Quia non remanet incommunicabilis.
+                <lb ed="#D" n="127"/>Et hoc esset satis ad explicandam doctrinam D.
+                <lb ed="#D" n="128"/>Thom. Secundo neque remanet hypostasis patris
+                <lb ed="#D" n="129"/>quantum ad subsistentiam personalem. Nam vt
+                <lb ed="#D" n="130"/>constat ex dictis subsistentia essentialis, quae
+                com<lb ed="#D" n="131" break="no"/>munis est tribus personis efficitur personalis
+                no<lb ed="#D" n="132" break="no"/>stro more loquendi quatenus determinatur, &amp;
+                <lb ed="#D" n="133"/>quasi modificatur per rationem personalem. Quo
+                <lb ed="#D" n="134"/>circa relatione sublata, subsistentia potest quidem
+                <lb ed="#D" n="135"/>permanere in ratione subsistentiae essentialis non
+                <lb ed="#D" n="136"/>vero personalis.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e4175">
+                <lb ed="#D" n="137"/>Ad secundum argumentum &amp; eius
+                confirmatio<lb ed="#D" n="138" break="no"/>nem respondetur, quod relatio diuina inquantum
+                <lb ed="#D" n="139"/>relatio est, citra dubium includit duo Ad, &amp;, In.
+                <lb ed="#D" n="140"/>Sed tamen illud in, quod includit relatio, non est
+                <pb ed="#D" n="402"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>aliud quam ipsum esse substantiale diuinae
+                essen<lb ed="#D" n="2" break="no"/>tiae, eo quod esse substantiale diuinae essentiae est
+                es<lb ed="#D" n="3" break="no"/>se infinitum omnibus modis formaliter includens
+                <lb ed="#D" n="4"/>omnem rationem essendi, &amp; subsistendi. Et ita non
+                <lb ed="#D" n="5"/>relinquitur etiam secundum nostrum modum
+                in<lb ed="#D" n="6" break="no"/>telligendi aliquod esse vel subsistere distinctum ab
+                <lb ed="#D" n="7"/>esse diuinae essentiae, quod includatur in ratione
+                <lb ed="#D" n="8"/>relationis. Quocirca illud, In, quod relatio
+                inclu<lb ed="#D" n="9" break="no"/>dit non potest esse aliud etiam secundum rationem
+                <lb ed="#D" n="10"/>ab esse essentiali diuinae essentiae. Haec autem
+                ra<lb ed="#D" n="11" break="no"/>tio non habet locum in relationibus creatis. Nam
+                <lb ed="#D" n="12"/>esse subiecti, &amp; fundamenti non continet totam
+                <lb ed="#D" n="13"/>rationem essendi, aut inessendi. Atque adeo
+                rela<lb ed="#D" n="14" break="no"/>tio creata includit, In, sibi proprium distinctum ab
+                <lb ed="#D" n="15"/>esse subiecti, &amp; fundamenti, tamen nullo modo
+                <lb ed="#D" n="16"/>debet concedi, quod relatio, prout ratione
+                distin<lb ed="#D" n="17" break="no"/>guitur ab essentia, constituat personam vt
+                subsi<lb ed="#D" n="18" break="no"/>stentem incommunicabiliter.
+              </p>
+              <p xml:id="dbzsth-a31teq-d1e4230">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Tertium argumentum cum suis
+                confirmatio<lb ed="#D" n="20" break="no"/>nibus abunde manet solutum ex dictis, vbi
+                exposui<lb ed="#D" n="21" break="no"/>mus in quo sensu sit concedendum, in diuinis
+                repe<lb ed="#D" n="22" break="no"/>riri tres subsistentias relatiuas &amp; personales. Et certe
+                <lb ed="#D" n="23"/>argumentum tertium probat sententiam Caietani.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

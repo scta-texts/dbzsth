@@ -1,0 +1,1991 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 10</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 10</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="141"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a26zwp"><!-- p1q10 -->
+        <head xml:id="dbzsth-a26zwp-Hd1e101">Quaestio 10</head>
+        <head xml:id="dbzsth-a26zwp-Hd1e103" type="question-title">De aeternitate Dei</head>
+        <p xml:id="dbzsth-a26zwp-d1e106">
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="61"/>QVAESTIO X.
+          <lb ed="#D" n="62"/>De aeternitate Dei.
+        </p>
+        <div xml:id="dbzsth-a26zwp-Dd1e115">
+          <head xml:id="dbzsth-a26zwp-Hd1e117">Articulus 1</head>
+          <head xml:id="dbzsth-a26zwp-Hd1e119" type="question-title">Utrum definitio aeternitatis bona sit</head>
+          <p xml:id="dbzsth-a26zwp-d1e122">
+            <lb ed="#D" n="63"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="64"/>Vtrum definitio aeternitatis bona sit?
+          </p>
+          <div xml:id="dbzsth-a26zwp-Dd1e129">
+            <head xml:id="dbzsth-a26zwp-Hd1e131">Summa textus</head>
+            <p xml:id="dbzsth-a26zwp-d1e133">
+              <lb ed="#D" n="65"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e138">
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="initial"/> Respondetur affirmatiue. Diffinitio autem est,
+              <lb ed="#D" n="67"/>aeternitas est interminabilis vitae, tota simul &amp;
+              <lb ed="#D" n="68"/>perfecta possessio.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a26zwp-Dd1e149">
+            <head xml:id="dbzsth-a26zwp-Hd1e151">Commentarium</head>
+            <p xml:id="dbzsth-a26zwp-d1e153">
+              <lb ed="#D" n="69"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e158">
+              <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="initial"/> De hac re disputant doctores in 1. dist. 9. &amp; 19.
+              <lb ed="#D" n="71"/>&amp; in 2. d. 2. D. Thom. 1. contra gent. cap. 15. D.
+              <lb ed="#D" n="72"/>Aug to. 1. li. 11. confe cap. 11. &amp; tom. 8. super Psal.
+              <lb ed="#D" n="73"/>ror. concione 2. &amp; super Genes. quaestio. 31 &amp;
+              quae<lb ed="#D" n="74" break="no"/>stio. 45 super Exod. D. Greg. 16. moral. 21. ca.
+            </p>
+            <div xml:id="dbzsth-a26zwp-Dd1e172">
+              <head xml:id="dbzsth-a26zwp-Hd1e174">Dubium 1</head>
+              <head xml:id="dbzsth-a26zwp-Hd1e176" type="question-title">Utrum aeternitas habeat successionem</head>
+              <p xml:id="dbzsth-a26zwp-d1e179">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Circa istum articulum est dubium primum.
+                V<lb ed="#D" n="76" break="no"/>trum aeternitas habeat successionem? &amp; videtur
+                <lb ed="#D" n="77"/>quod sic. Primo, maior est aeternitas nunc quam
+                <lb ed="#D" n="78"/>fuit ab hinc mille annis: hoc autem esse non potest
+                <lb ed="#D" n="79"/>sine successione, ergo Consequentia bona est, &amp;
+                <lb ed="#D" n="80"/>minor est manifesta: maior vero probatur.
+                AEter<lb ed="#D" n="81" break="no"/>nitati, quae erat tunc, additi sunt mille anni, ergo
+                <lb ed="#D" n="82"/>nunc maior est.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e200">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. AEternitas comparata
+                tem<lb ed="#D" n="84" break="no"/>pori est maior: hoc autem esse non potest sine
+                suc<lb ed="#D" n="85" break="no"/>cessione, ergo habet successionem. Consequentia
+                <lb ed="#D" n="86"/>bona est, maior probatur. Nam omnis duratio
+                <lb ed="#D" n="87"/>comparata alteri durationi est maior, vel minor,
+                <lb ed="#D" n="88"/>sed aeternitas est duratio, ergo comparata tempori
+                <lb ed="#D" n="89"/>est maior. Minor probatur Tempus habet
+                succes<lb ed="#D" n="90" break="no"/>sionem: sed aeternitas est aliquid maius, ergo habet
+                <lb ed="#D" n="91"/>successionem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e223">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur Pars aeternitatis, quae erat
+                tem<lb ed="#D" n="93" break="no"/>pore Adae iam non est, &amp; pars aeternitatis, quae erit
+                <lb ed="#D" n="94"/>in die iudicij modo non est, ergo successionem
+                <lb ed="#D" n="95"/>habet.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e236">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Vltimo. Si aeternitas est aliquod indiuisibile
+                <lb ed="#D" n="97"/>non habens successionem, sequitur, quod in
+                co<lb ed="#D" n="98" break="no"/>dem instanti dentur duae contradictoriae verae,
+                scili<lb ed="#D" n="99" break="no"/>cet Petrus currit, Petrus non currit, consequens
+                <lb ed="#D" n="100"/>est falsum, ergo. Sequela probatur, aeternitas est
+                <lb ed="#D" n="101"/>aliquid omnmo indiuisibile, &amp; in illa verificatur,
+                <lb ed="#D" n="102"/>quod Petrus currat, &amp; quod non currat, ergo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e255">
+                <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Confirmatur. Idem omnino instans indiuisibile
+                <lb ed="#D" n="104"/>est ex parte aeternitatis, quod correspondet diuersis
+                <lb ed="#D" n="105"/>temporibus: sed in diuersis temporibus verificatur
+                <lb ed="#D" n="106"/>quod Petrus currat, &amp; quod non currat, ergo in
+                <lb ed="#D" n="107"/>eodem instanti indiuisibili aeternitatis.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e269">
+                <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="indent"/> In oppositum est definitio Boetij, quae habetur
+                <lb ed="#D" n="109"/>lib. 5. de consolat. prosa. 6. in princ. &amp; admittitur
+                <lb ed="#D" n="110"/>ab omnibus Theologis, &amp; aD. Th. &amp; aD. Aug.
+                <lb ed="#D" n="111"/>super Psal. 101. &amp; D. Greg. loco citato. Verum est,
+                <lb ed="#D" n="112"/>quod Aureolus in 1. d. 9 q 1. &amp; Gabriel dist. 2. in 2.
+                <lb ed="#D" n="113"/>videntur omnino sentire oppositum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e286">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Pro huius quae explicatione nota primo, quod
+                <lb ed="#D" n="115"/>mensura, vt ait Aristoteles 10. Met. c. 2. nihil aliud est,
+                <lb ed="#D" n="116"/>quam id, quo cognoscimus rei quantitatem, &amp; est
+                <lb ed="#D" n="117"/>veluti quaedam regula ad id agnoscendum,
+                quanti<lb ed="#D" n="118" break="no"/>tas vero multiplex est, extensionis, multitudinis,
+                <lb ed="#D" n="119"/>perfectionis, &amp; durationis vnde multiplex est
+                men<pb ed="#D" n="142"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>sura nam mensura debet proportionari rei
+                men<lb ed="#D" n="2" break="no"/>suratae.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e309">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Nota secunde, quod duratio non est eiusdem
+                <lb ed="#D" n="4"/>rationis in omntbus rebus. Nam sicut esse non est
+                <lb ed="#D" n="5"/>eiusdem rationis in omnibus rebus: ita quantitas
+                <lb ed="#D" n="6"/>durationis non est eadem in omnibus rebus. Nam
+                <lb ed="#D" n="7"/>res sunt in triplici differentia: quaedam variabiles
+                <lb ed="#D" n="8"/>secundum substantiam, &amp; secundum affectiones &amp;
+                <lb ed="#D" n="9"/>cogitationes, vt homo. Aliae sunt inuariabiles
+                se<lb ed="#D" n="10" break="no"/>cundum substantiam, variantur tamen secundum
+                <lb ed="#D" n="11"/>accidentia, vt angelus. Deus vero est omnino
+                im<lb ed="#D" n="12" break="no"/>mutabilis omni ex parte, &amp; ita eius mensura est
+                <lb ed="#D" n="13"/>omnino inuariabilis &amp; immutabilis tota simul &amp;
+                <lb ed="#D" n="14"/>perfecta, vt semper sit proportio inter mensuram
+                <lb ed="#D" n="15"/>&amp; mensuratum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e341">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Nota tertio quod sicut Aristoteles 4. Physi.
+                com<lb ed="#D" n="17" break="no"/>mentatur vnum nunc fluens &amp; variabile ex cuius
+                <lb ed="#D" n="18"/>successione, &amp; variatione causatur tempus, &amp; ex eo
+                <lb ed="#D" n="19"/>quod trahitur punctus per planiciem causatur
+                li<lb ed="#D" n="20" break="no"/>nea: ita Boet. explicat naturam aeternitatis per ve
+                <lb ed="#D" n="21"/>num, nunc, vniforme &amp; inuariabile. Caeterum sicut
+                <lb ed="#D" n="22"/>illud, nunc, formaliter non est tempus, neque
+                pro<lb ed="#D" n="23" break="no"/>prie illa successio est causa temporis: ita illud nunc
+                <lb ed="#D" n="24"/>inuariabile non est aeternitas, neque causa
+                aeternita<lb ed="#D" n="25" break="no"/>tis, sed debemus cognoscere tempus &amp;
+                aeternita<lb ed="#D" n="26" break="no"/>tem ad istum modum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e369">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Nota vltimo, quod aeternitas est mensura
+                quae<lb ed="#D" n="28" break="no"/>dam eminentissima &amp; excellens, itaque sicut Deus
+                <lb ed="#D" n="29"/>qui mensuratur aeternitate, est eminentissimus &amp;
+                <lb ed="#D" n="30"/>excellens, &amp; continet omnium rerum perfectiones
+                <lb ed="#D" n="31"/>in ratione entis, ita aeternitas, quae est mensura Dei,
+                <lb ed="#D" n="32"/>continet perfectiones omnium mensurarum
+                emi<lb ed="#D" n="33" break="no"/>nentissimo quodam modo. Et hinc prouenit, quod
+                <lb ed="#D" n="34"/>haec mensura per suam eminentiam non solum
+                <lb ed="#D" n="35"/>comparatur ad Deum, tanquam ad mensuratum,
+                <lb ed="#D" n="36"/>sed etiam comparari potest ad alias mensuras.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e394">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Sit ergo conclusio certa, quod aeternitas nullam
+                <lb ed="#D" n="38"/>habet successionem. Haec est de fide, &amp; ita dicunt
+                <lb ed="#D" n="39"/>omnes Theologi in locis supra citatis. Et probatur
+                <lb ed="#D" n="40"/>ratione. AEternitas est idem cum essentia diuina, &amp;
+                <lb ed="#D" n="41"/>non differt ab illa, nisi ratione: sed de fide est, quod
+                <lb ed="#D" n="42"/>Deus nullam habet successionem, neque
+                varieta<lb ed="#D" n="43" break="no"/>tem, vt probatum fuit artic. vlt. quaestionis
+                praece<lb ed="#D" n="44" break="no"/>dentis, ergo de fide est, quod aeternitas non habet
+                <lb ed="#D" n="45"/>successionem. Maior probatur. AEternitas non est
+                <lb ed="#D" n="46"/>aliquid creatum, ergo est ipsemet Deus, sed in Deo
+                <lb ed="#D" n="47"/>nulla est distinctio realis nisi inter personas, ergo.
+                <lb ed="#D" n="48"/>Et confirmatur. Mensura &amp; mensuratum debent
+                <lb ed="#D" n="49"/>habere proportionem inter se: sed Deus nullam
+                <lb ed="#D" n="50"/>habet successionem, ergo neque eius mensura.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e428">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Vt autem soluamus argumenta aduerte, quod
+                <lb ed="#D" n="52"/>ita natura comparatum est, vt ea, quae in
+                inferiori<lb ed="#D" n="53" break="no"/>bus sunt sparsa, in superioribus sint vnita, &amp; ita
+                v<lb ed="#D" n="54" break="no"/>num indiuiduum superioris ordinis aequiualet
+                in<lb ed="#D" n="55" break="no"/>finitis, ordinis inferioris, quoniam continet
+                perfe<lb ed="#D" n="56" break="no"/>ctionem omnium illorum eminentiori modo.
+                Si<lb ed="#D" n="57" break="no"/>cut angelus per vnicum conceptum cognoscit
+                va<lb ed="#D" n="58" break="no"/>ria &amp; diuersa, quae a nobis cognoscuntur per
+                diuer<lb ed="#D" n="59" break="no"/>sos conceptus, ira aeternitas, quae est mensura
+                al<lb ed="#D" n="60" break="no"/>tioris ordinis continet maxime vnite ea, quae con.
+                <lb ed="#D" n="61"/>tinentur in tempore per successionem, &amp; cum
+                di<lb ed="#D" n="62" break="no"/>uersitate.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e458">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Hoc posito fundamento, ad primum
+                argumen<lb ed="#D" n="64" break="no"/>tum respondetur, quod aeternitas non est maior
+                <lb ed="#D" n="65"/>nunc secundum se considerata, quam fuit ab hinc
+                <lb ed="#D" n="66"/>mille annis, nam eadem est semper omnino
+                indiui<lb ed="#D" n="67" break="no"/>sibilis &amp; immutabilis, quamuis tempus maius sit
+                <lb ed="#D" n="68"/>nunc quam erat tunc.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e475">
+                <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Secundo respondetur, quod etiam si
+                aeterni<lb ed="#D" n="70" break="no"/>tati essent additi mille anni non facerent aliquod
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>maius, quoniam non additur aliquid eiusdem
+                ra<lb ed="#D" n="72" break="no"/>tionis, vt docet Soncin. 12. Metap. q. 31. ad
+                pri<lb ed="#D" n="73" break="no"/>mum. Nam quando additur aliquid eiusdem
+                ra<lb ed="#D" n="74" break="no"/>tionis, tunc fit aliquid maius, vt si lineae addatur
+                <lb ed="#D" n="75"/>alia linea. Caeterum si apponitur aliquid alterius
+                ra<lb ed="#D" n="76" break="no"/>tionis non fit maius, vt si lineae addantur multa
+                <lb ed="#D" n="77"/>puncta, non fit maior, &amp; Deus, &amp; mundus, ex vna
+                <lb ed="#D" n="78"/>parte non est aliquid maius &amp; perfectius, quam
+                <lb ed="#D" n="79"/>solus Deus quoniam non additur aliquid eiusdem
+                <lb ed="#D" n="80"/>rationis: ita in proposito.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e507">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod aeternitas
+                di<lb ed="#D" n="82" break="no"/>citur maior tempore nostro, sicut anima dicitur
+                <lb ed="#D" n="83"/>maior, quam caput, vel manus, quoniam potest
+                <lb ed="#D" n="84"/>informare non solum caput &amp; manum, sed omnia
+                <lb ed="#D" n="85"/>membra, ita aeternitas dicitur maior, quam
+                tem<lb ed="#D" n="86" break="no"/>pus nostrum quoniam coexistit tempori nostro,
+                <lb ed="#D" n="87"/>&amp; si tempus nostrum antea esset, illi coexisteret.
+                <lb ed="#D" n="88"/>Vnde Caie. art. 2. huius quae explicans hanc
+                solutio<lb ed="#D" n="89" break="no"/>nem, dicit, quod aeternitas non est maior
+                formali<lb ed="#D" n="90" break="no"/>ter loquendo, quam tempus nostrum, est tamen
+                <lb ed="#D" n="91"/>maior virtualiter &amp; eminenter.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e535">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Secundo respondetur cum Caiet. hic, quod
+                <lb ed="#D" n="93"/>proprie loquendo aeternitas non est maior quam
+                <lb ed="#D" n="94"/>tempus nostrum. Nam comparatio debet esse inter
+                <lb ed="#D" n="95"/>ea, quae sunt eiusdem rationis &amp; ordinis, tempus
+                <lb ed="#D" n="96"/>vero non est eiusdem rationis cum aeternitate.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e549">
+                <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod aeternitas
+                ea<lb ed="#D" n="98" break="no"/>dem est omnino indiuisibilis &amp; inuariabilis, &amp;
+                dif<lb ed="#D" n="99" break="no"/>ferentiae praeteriti &amp; futuri, quae reperiuntur in
+                <lb ed="#D" n="100"/>tempore cum diuersitate &amp; successione
+                repe<lb ed="#D" n="101" break="no"/>riuntur in aeternitate, sine aliqua diuersitate &amp;
+                suc<lb ed="#D" n="102" break="no"/>cessione, quoniam est aliquid eminentius, vt
+                dixi<lb ed="#D" n="103" break="no"/>mus in not. pro solutione argumentorum: vnde in
+                <lb ed="#D" n="104"/>scriptura, quoniam aeternitas continet eminenter
+                <lb ed="#D" n="105"/>tempus, aliquando tribuitur ei praeteritum, vel
+                fu<lb ed="#D" n="106" break="no"/>turum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e574">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum respondetur, quod non est
+                in<lb ed="#D" n="108" break="no"/>conueniens, quod in aliquo indiuisibili altioris &amp;
+                <lb ed="#D" n="109"/>perfectioris ordinis, verificentur duae
+                contradicto<lb ed="#D" n="110" break="no"/>riae, quoniam illud indiuisibile per suam
+                perfectio<lb ed="#D" n="111" break="no"/>nem continet virtualiter &amp; eminenter
+                successio<lb ed="#D" n="112" break="no"/>nem &amp; diuisionem. Est tamen maximum
+                incon<lb ed="#D" n="113" break="no"/>ueniens, quod duae contradictoriae verificentur pro
+                <lb ed="#D" n="114"/>eodem instanti omnino indiuisibili. Nam tunc
+                ha<lb ed="#D" n="115" break="no"/>bent veram rationem contradictionis, &amp; per hoc
+                <lb ed="#D" n="116"/>patet ad confirmationem.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a26zwp-Dd1e600">
+              <head xml:id="dbzsth-a26zwp-Hd1e602">Dubium 2</head>
+              <head xml:id="dbzsth-a26zwp-Hd1e604" type="question-title">Utrum aeternitas vere et realiter sit mensura divini esse</head>
+              <p xml:id="dbzsth-a26zwp-d1e607">
+                <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="initial"/> Dubium secundum est. Vtrum aeternitas vere
+                <lb ed="#D" n="118"/>&amp; realiter sit mensura diuini esse? Et videtur
+                <lb ed="#D" n="119"/>quod non.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e617">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Primo, nam D. Tho. in. ar. dicit, quod aeternitas
+                <lb ed="#D" n="121"/>consistit in apprehensione vniformitatis diuini
+                es<lb ed="#D" n="122" break="no"/>se, &amp; ar. 2. ad;. quod Deus non est aliquo modo
+                <lb ed="#D" n="123"/>mensuratus, sed ratio mensurae in Deo accipitur
+                se<lb ed="#D" n="124" break="no"/>cundum nostram apprehensionem, ergo seclusa
+                <lb ed="#D" n="125"/>nostra apprehensione non est ratio aeternitatis in
+                <lb ed="#D" n="126"/>Deo, ac subinde est ens rationis.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e636">
+                <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Mensura realiter differt a
+                <lb ed="#D" n="128"/>re mensurata, saltem ex natura rei, nam nihil
+                rea<lb ed="#D" n="129" break="no"/>liter mensurat seipsum: sed aeternitas non differt
+                <lb ed="#D" n="130"/>realiter ab ipso Deo, nam in Deo non est distinctio
+                <lb ed="#D" n="131"/>realis, nisi inter personas, ergo aeternitas realiter
+                <lb ed="#D" n="132"/>non mensurat Deum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e654">
+                <lb ed="#D" n="133"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. AEternitas significat aliquid
+                di<lb ed="#D" n="134" break="no"/>stinctum ab ipso Deo, &amp; non distinguitur ab ipso
+                <lb ed="#D" n="135"/>Deo nisi per respectum rationis, ergo de formali,
+                <lb ed="#D" n="136"/>aeternitas importat respectum rationis, ac subinde
+                <lb ed="#D" n="137"/>aeternitas in ratione mensurae est aliquid rationis.
+                <lb ed="#D" n="138"/>Confirmatur &amp; explicatur. AEternitas supra ipsum
+                <lb ed="#D" n="139"/>Deum addit aliquid formaliter, &amp; illud non est
+                <lb ed="#D" n="140"/>reale, ergo est aliquid rationis, ergo. Minor
+                pro<pb ed="#D" n="143"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>batur: nam quicquid est in Deo est ipse Deus, &amp;
+                <lb ed="#D" n="2"/>nihil est in Deo, quod addat aliquid reale supra
+                <lb ed="#D" n="3"/>Deum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e684">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Seclusis relationibus
+                perso<lb ed="#D" n="5" break="no"/>nalibus Deus realiter non est aequalis, neque
+                simi<lb ed="#D" n="6" break="no"/>lis, sed solum per relationem rationis, ergo ratio
+                <lb ed="#D" n="7"/>mensurae &amp; aeternitatis in Deo non est aliquid
+                <lb ed="#D" n="8"/>reale, sed aliquid rationis. Patet consequentia:
+                <lb ed="#D" n="9"/>nam non magis distinguitur aeternitas ab ipso
+                <lb ed="#D" n="10"/>Deo, quam similitudo, &amp; aequalitas a diuina es
+                <lb ed="#D" n="11"/>fentia.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e705">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur vltimo. Ad rationem mensurae tres
+                <lb ed="#D" n="13"/>conditiones sunt necessariae, prima est proportio,
+                <lb ed="#D" n="14"/>&amp; adaequatio inter mensuram &amp; mensuratum,
+                se<lb ed="#D" n="15" break="no"/>cunda distinctio inter mensuram &amp; mensuratum:
+                <lb ed="#D" n="16"/>tertia, quod mensuratum aliquo modo sit
+                limita<lb ed="#D" n="17" break="no"/>tum: sed duae vltimae conditiones, &amp; praecipue
+                vl<lb ed="#D" n="18" break="no"/>tima, non possunt competere aeternitati, ergo.
+                Mi<lb ed="#D" n="19" break="no"/>nor probatur: nam Deus est immensus &amp;
+                illimi<lb ed="#D" n="20" break="no"/>tatus.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e728">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Propter haec argumenta aliqui auctores
+                existi<lb ed="#D" n="22" break="no"/>mant quod aeternitas non est mensura durationis
+                <lb ed="#D" n="23"/>diuini esse: ita tenet Gabriel loco supra citato circa
+                <lb ed="#D" n="24"/>finem, &amp; Duran. in 1. distin. 19. q. 2. ad primum idem
+                <lb ed="#D" n="25"/>tenet. Et ex discipulis D. Thom. quidam
+                existi<lb ed="#D" n="26" break="no"/>mant, quod aeternitas est realis mensura diuini esse:
+                <lb ed="#D" n="27"/>ita existimat Caiet. hic, &amp; explicat D. Tho. cum
+                <lb ed="#D" n="28"/>dicit, quod aeternitas consistit in apprehensione
+                <lb ed="#D" n="29"/>&amp;c. Explicat inquam de apprehensione obiectiua,
+                <lb ed="#D" n="30"/>quae est in diuina vniformitate, non de
+                apprehen<lb ed="#D" n="31" break="no"/>sione formali, quae est in nostro intellectu, &amp; haec
+                <lb ed="#D" n="32"/>apprehensio nihil aliud est quam esse diuinum
+                vni<lb ed="#D" n="33" break="no"/>forme &amp; inuariabile. Fer. I. contra gentes cap. 15.
+                <lb ed="#D" n="34"/>existimat, quod aeternitas habet suum
+                complemen<lb ed="#D" n="35" break="no"/>tum essentiale per operationem intellectus, &amp; ita
+                <lb ed="#D" n="36"/>explicat D. Thom. in isto loco. Et apponit
+                exem<lb ed="#D" n="37" break="no"/>plum. Nam sicut tempus, quamuis sit ens reale,
+                <lb ed="#D" n="38"/>habet tamen suum complementum essentiale ab
+                <lb ed="#D" n="39"/>opere intellectus, ita existimat, quod aeternitas
+                <lb ed="#D" n="40"/>quantum ad suum complementum essentiale
+                pen<lb ed="#D" n="41" break="no"/>det ab opere intellectus. Sed quicquid sit de aeter.
+                <lb ed="#D" n="42"/>nitate, exemplum, quod adducit nullam habet
+                ve<lb ed="#D" n="43" break="no"/>ritatem. Nam tempus non pendet ab opere
+                intel<lb ed="#D" n="44" break="no"/>lectus, quantum ad complementum essentiale, sed
+                <lb ed="#D" n="45"/>quantum ad accidentale, scilicet quantum ad
+                a<lb ed="#D" n="46" break="no"/>ctualem numerationem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e788">
+                <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro decisione veritatis sit prima conclusio.
+                <lb ed="#D" n="48"/>AEternitas in sua ratione formali importat
+                ratio<lb ed="#D" n="49" break="no"/>nem mensurae diuini esse, sicut tempus importat
+                <lb ed="#D" n="50"/>rationem mensurae rerum corruptibilium. Haec est
+                <lb ed="#D" n="51"/>contra Durandum &amp; Gabr. locis citatis: est tamen
+                ex<lb ed="#D" n="52" break="no"/>pressa sententia D. Tho. hic, &amp; colligitur ex
+                defi<lb ed="#D" n="53" break="no"/>nitione Boetij. Et probatur ratione. Primo, sacra
+                <lb ed="#D" n="54"/>scriptura, &amp; sancti contraponunt aeternitatem
+                tem<lb ed="#D" n="55" break="no"/>pori: nam dicunt, quod Deus est in aeternitate, sicut
+                <lb ed="#D" n="56"/>res corruptibiles sunt in tempore: sed tempus in
+                <lb ed="#D" n="57"/>sua ratione formali importat rationem mensurae
+                <lb ed="#D" n="58"/>rerum corruptibilium, ergo aeternitas importat
+                ra<lb ed="#D" n="59" break="no"/>tionem mensurae diuini esse. Minor patet:
+                conse<lb ed="#D" n="60" break="no"/>quentia vero probatur. Nam si aeternitas non
+                im<lb ed="#D" n="61" break="no"/>portaret rationem mensurae non magis
+                contrapo<lb ed="#D" n="62" break="no"/>neretur tempori, quam quodlibet aliud attributum
+                <lb ed="#D" n="63"/>diuinum. Confirmatur. Nam Deus in scriptura
+                di<lb ed="#D" n="64" break="no"/>citur habitare aeternitatem propter suam
+                maxi<lb ed="#D" n="65" break="no"/>mam perfectionem, vt patet Ifa. 57. Deus excelsus
+                <lb ed="#D" n="66"/>&amp; sublimis, habitans aeternitatem, ergo
+                aeterni<lb ed="#D" n="67" break="no"/>tas habet rationem mensurae respectu diuini esse.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e837">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Sancti ita loquuntur de aeternitate
+                <lb ed="#D" n="69"/>respectu durationis diuini esse, sicut loquuntur de
+                <lb ed="#D" n="70"/>tempore respectu durationis rerum
+                corruptibi<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>i lium: sed tempus in sua ratione formali importat
+                <lb ed="#D" n="72"/>rationem mensurae, ergo aeternitas.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e854">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Ratio mensurae, quae
+                im<lb ed="#D" n="74" break="no"/>portatur in ratione formali aeternitatis est
+                respe<lb ed="#D" n="75" break="no"/>ctus rationis. Haec probatur. Nam in Deo nulla est
+                <lb ed="#D" n="76"/>relatio realis praeter relationes personales: sed
+                men<lb ed="#D" n="77" break="no"/>sura importat respectum, ergo talis respectus erit
+                <lb ed="#D" n="78"/>rationis. Maior &amp; consequentia pat ent. Minor
+                ve<lb ed="#D" n="79" break="no"/>ro probatur. Nam ratio mensurae importat
+                ordi<lb ed="#D" n="80" break="no"/>nem ad rem mensuratam.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e875">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra hanc conclusionem est
+                argumen<lb ed="#D" n="82" break="no"/>tum. Mensura non importat relationem
+                formali<lb ed="#D" n="83" break="no"/>ter, sed fundamentaliter, ergo ratio mensurae in
+                ae<lb ed="#D" n="84" break="no"/>ternitate non est relatio rationis. Confirmatur, ita
+                <lb ed="#D" n="85"/>se habet aeternitas respectu durationis diuini esse,
+                <lb ed="#D" n="86"/>sicut tempus respectu durationis corruptibilium
+                <lb ed="#D" n="87"/>rerum: sed tempus in ratione mensurae non dicit
+                <lb ed="#D" n="88"/>relationem rationis, sed aliquid reale, ergo
+                aeterni<lb ed="#D" n="89" break="no"/>tas in ratione mensurae non dicit respectum
+                ra<lb ed="#D" n="90" break="no"/>tionis.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e900">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc argumentum dicitur, quod ratio
+                men<lb ed="#D" n="92" break="no"/>surae in tempore est aliquid absolutum, &amp; reale,
+                <lb ed="#D" n="93"/>includit tamen respectum transcendentalem, qui
+                <lb ed="#D" n="94"/>realis est, &amp; non est vera relatio praedicamentalis.
+                <lb ed="#D" n="95"/>AEternitas vero in ratione mensurae dicit aliquid
+                <lb ed="#D" n="96"/>rationis, quod quidem esse non potest, nisi relatio.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e917">
+                <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. AEternitas non importat
+                ra<lb ed="#D" n="98" break="no"/>tionem mensurae tanquam rationem formalem
+                <lb ed="#D" n="99"/>sui: sed importat tanquam rationem formalem
+                vni<lb ed="#D" n="100" break="no"/>formitatem naturae immutabilis sub ratione
+                men<lb ed="#D" n="101" break="no"/>surae durationis diuini esse.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e931">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Pro explicatione huius conclusionis nota
+                pri<lb ed="#D" n="103" break="no"/>mo, quod sicuti tempus importat numerum sub
+                <lb ed="#D" n="104"/>ratione mensurae motus habentis successionem
+                <lb ed="#D" n="105"/>prioris, &amp; posterioris, ita aeternitas importat
+                vni<lb ed="#D" n="106" break="no"/>formitatem sub ratione mensurae durationis diuini
+                <lb ed="#D" n="107"/>esse. Nam sicut tempus importat mensuram
+                deter<lb ed="#D" n="108" break="no"/>minatam a numero motus, ita aeternitas importat
+                <lb ed="#D" n="109"/>mensuram, quae consistit in vnitate.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e952">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod sicut tempus dicit
+                nume<lb ed="#D" n="111" break="no"/>rum non numerantem, sed numeratum &amp;
+                concre<lb ed="#D" n="112" break="no"/>tum in tali materia, scilicet in motu primi mobilis,
+                <lb ed="#D" n="113"/>quia regularissimus est &amp; perfectissimus, ita
+                aeter<lb ed="#D" n="114" break="no"/>nitas dicit vnitateln concretam &amp; determinatam
+                <lb ed="#D" n="115"/>ad diuinam naturam immutabilem &amp;
+                inuariabi<lb ed="#D" n="116" break="no"/>lem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e972">
+                <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Ex quo sequitur primo, quod verius dicitur,
+                <lb ed="#D" n="118"/>quod aeternitas est vniformitas, vt vult Caiet. hic,
+                <lb ed="#D" n="119"/>quam dicere, quod aeternitas est vnitas in natura
+                <lb ed="#D" n="120"/>diuina. Ratio est, nam vniformitas diuinae naturae
+                <lb ed="#D" n="121"/>significat istam vnitatem concretam &amp;
+                determi<lb ed="#D" n="122" break="no"/>natam ad esse diuinum. Vide aliam rationem in
+                <lb ed="#D" n="123"/>Caiet. hic.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e991">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Secundo sequitur, quod aeternitas formaliter
+                <lb ed="#D" n="125"/>importat istam vniformitatem diuini esse, modus
+                <lb ed="#D" n="126"/>tamen intrinsecus &amp; necessarius est ratio mensurae
+                <lb ed="#D" n="127"/>durationis diuini esse.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1003">
+                <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="indent"/> Tertio sequitur, quod aeternitas est ens reale &amp;
+                <lb ed="#D" n="129"/>verum attributum diuinum reale: itaque sicut
+                bo<lb ed="#D" n="130" break="no"/>nitas est aliquid reale, &amp; vera passio realis, includit
+                <lb ed="#D" n="131"/>tamen veluti in obliquo modum quendam
+                ratio<lb ed="#D" n="132" break="no"/>nis, ita aeternitas est aliquid reale &amp; verum
+                attribu<lb ed="#D" n="133" break="no"/>tum reale, includit tamen intrinsece modum
+                quen<lb ed="#D" n="134" break="no"/>dam rationis. Vnde sicut ens est bonum &amp; habet
+                <lb ed="#D" n="135"/>bonitatem secluso opere intellectus, quoniam in
+                <lb ed="#D" n="136"/>reest fundamentum talis respectus: ita
+                aeternita<lb ed="#D" n="137" break="no"/>tem dicitur habere Deus, &amp; est aeternus secluso
+                <lb ed="#D" n="138"/>opere intellectus, quoniam in ipso propter suam
+                <lb ed="#D" n="139"/>perfectionem &amp; eminentiam est fundamentum
+                <lb ed="#D" n="140"/>talis respectus. Item, quoniam aeternitas de
+                for<pb ed="#D" n="144"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>mali, &amp; tanquam rationein formalem non
+                impor<lb ed="#D" n="2" break="no"/>tat respectum rationis, sed vniformitatem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1041">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio. AEternitas est mensura
+                dura<lb ed="#D" n="4" break="no"/>tionis diuini esse fundamentaliter realis,
+                completi<lb ed="#D" n="5" break="no"/>ue vero ab opere intellectus. Volo dicere, quod
+                ae<lb ed="#D" n="6" break="no"/>ternitas cum dicat vniformitatem naturae
+                immuta<lb ed="#D" n="7" break="no"/>bilis dicit aliquid reale, quod quidem fundat
+                respe<lb ed="#D" n="8" break="no"/>ctum rationis, per quem completur ratio
+                aeternita<lb ed="#D" n="9" break="no"/>tis: istae vero respectus fundamentum habet in re
+                <lb ed="#D" n="10"/>ipsa. Haec probatur. AEternitas, vt diximus, dicit
+                <lb ed="#D" n="11"/>vniformitatem naturae immutabilis sub ratione
+                <lb ed="#D" n="12"/>mensurae: sed vniformitas est aliquid reale,
+                mo<lb ed="#D" n="13" break="no"/>dus vero ille completiuus est aliquid rationis,
+                <lb ed="#D" n="14"/>ergo
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1071">
+                <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Nota tamen, quod iste respectus rationis habet
+                <lb ed="#D" n="16"/>fundamentum in natura diuina. Nam peus propter
+                <lb ed="#D" n="17"/>suam eminentiam &amp; perfectionem, &amp; quoniam
+                <lb ed="#D" n="18"/>continet perfectiones omnium rerum
+                eminentis<lb ed="#D" n="19" break="no"/>simo modo, habet fundamentum in ordine ad
+                no<lb ed="#D" n="20" break="no"/>strum intellectum, vt possimus formare varios &amp;
+                <lb ed="#D" n="21"/>diuersos conceptus. Nam intellectus noster format
+                <lb ed="#D" n="22"/>varios conceptus de rebus diuersis, seclusa vero
+                di<lb ed="#D" n="23" break="no"/>uersitate &amp; imperfectione, istae res reperiuntur in
+                <lb ed="#D" n="24"/>Deo, &amp; ideo in Deo est fundamentum virtuale, &amp;
+                <lb ed="#D" n="25"/>eminens, vt intellectus noster possit formare
+                va<lb ed="#D" n="26" break="no"/>rios conceptus. Vnde attributa diuina scilicet aeternitas
+                <lb ed="#D" n="27"/>&amp; sapientia distinguuntur non solum ratione
+                ra<lb ed="#D" n="28" break="no"/>tiocinante, quae nullum habet m re fundamentum,
+                <lb ed="#D" n="29"/>sed ratione ratiocinata, quae habet fundamentum
+                <lb ed="#D" n="30"/>in re.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1109">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum respondetur.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1116">
+                <lb ed="#D" n="32"/>Ad primum dicitur, quod D. Thom tantum
+                si<lb ed="#D" n="33" break="no"/>gnificat, quod modus necessarius &amp; completiuus
+                ae<lb ed="#D" n="34" break="no"/>re rnitatis habet esse per apprehensionem rationis.
+                <lb ed="#D" n="35"/>Nam quod vniformitas diuini esse accipiatur, vt
+                re<lb ed="#D" n="36" break="no"/>gula &amp; mensura respectu diuinae durationis, &amp; vt
+                <lb ed="#D" n="37"/>quid distinctum ab ipsa, hoc non habet in re, sed
+                <lb ed="#D" n="38"/>per apprehensionem intellectus.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1134">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod aeternitas est
+                <lb ed="#D" n="40"/>mensura realis fundamentaliter, completiue tamen
+                <lb ed="#D" n="41"/>habet esse ab opere intellectus. Nota tamen, quod
+                <lb ed="#D" n="42"/>aliud est dicere aeternitas, aliud vero mensura
+                di<lb ed="#D" n="43" break="no"/>uinae durationis. Sicut aliud est dicere sapientia,
+                <lb ed="#D" n="44"/>aliud vero attributum sapientiae: nam quod dicit
+                <lb ed="#D" n="45"/>sapientia in obliquo, hoc dicit attributum
+                sapien<lb ed="#D" n="46" break="no"/>tiae formaliter, &amp; veluti in recto, ita aliud est
+                dice<lb ed="#D" n="47" break="no"/>re aeternitatem, aliud vero mensuram durationis
+                di<lb ed="#D" n="48" break="no"/>uinae. Nam aeternitas importat rationem mensurae
+                <lb ed="#D" n="49"/>in obliquo &amp; est veluti modus completiuus
+                aeter<lb ed="#D" n="50" break="no"/>nitatis, mensura vero importat istum modum
+                for<lb ed="#D" n="51" break="no"/>maliter &amp; in recto. Vnde aeternitas formaliter &amp;
+                <lb ed="#D" n="52"/>absolute est aliquid reale, mensura vero
+                duratio<lb ed="#D" n="53" break="no"/>nis diuini esse, formaliter dicit aliquid rationis
+                si<lb ed="#D" n="54" break="no"/>cut sapientia formaliter est aliquid reale,
+                attribu<lb ed="#D" n="55" break="no"/>tum vero sapientiae formaliter dicit aliquid
+                ra<lb ed="#D" n="56" break="no"/>tionis.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1177">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod aeternitas
+                signi<lb ed="#D" n="58" break="no"/>ficat aliquid distinctum ab ipso Deo, distinguitur
+                <lb ed="#D" n="59"/>vero per modum necessarium &amp; completiuum
+                ae<lb ed="#D" n="60" break="no"/>ternitatis, ratione cuius, aeternitas &amp; diuina natura
+                <lb ed="#D" n="61"/>varia, &amp; diuersa significant, &amp; ita aeternitas supra
+                <lb ed="#D" n="62"/>diuinam naturam nihil addit, nisi modum
+                comple<lb ed="#D" n="63" break="no"/>tiuum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1196">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Pro cuius intelligentia nota, quod sicut ens
+                in<lb ed="#D" n="65" break="no"/>cluditur intime in omnibus rebus &amp; nihil potest
+                <lb ed="#D" n="66"/>subterfugere rationem entis, &amp; ideo ens
+                determi<lb ed="#D" n="67" break="no"/>natur per modos intrinsecos non per differentias,
+                <lb ed="#D" n="68"/>quoniam nulla res potest addere aliquid supra ens,
+                <lb ed="#D" n="69"/>&amp; ira passiones entis non addunt supra ens, nisi
+                <lb ed="#D" n="70"/>modos intrinsecos determinantes naturam entis:
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>[nam bonum nihil aliud est, quam ens
+                determina<lb ed="#D" n="72" break="no"/>tum cum certo modo: ita Deus se habet respectu
+                <lb ed="#D" n="73"/>omnium, quae sunt in ipso. Nam Deus est de
+                con<lb ed="#D" n="74" break="no"/>ceptu omnium illorum, &amp; ita natura diuina
+                deter<lb ed="#D" n="75" break="no"/>minatur per modos quosdam intrinsecos, bonitas
+                <lb ed="#D" n="76"/>diuina, nihil aliud est, quam deitas cum ordine ad
+                <lb ed="#D" n="77"/>voluntatem, &amp; sic de singulis: ita aeternitas nihil
+                <lb ed="#D" n="78"/>aliud est, quam deitas cum certo modo scilicet cum
+                ra<lb ed="#D" n="79" break="no"/>tione mensurae, &amp;c. Et per hoc patet ad
+                confirma<lb ed="#D" n="80" break="no"/>tionem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1239">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod relatio
+                men<lb ed="#D" n="82" break="no"/>surae, quae reperitur in Deo est respectus rationis,
+                <lb ed="#D" n="83"/>habet tamen fundamentum in re vt diximus.
+                Simi<lb ed="#D" n="84" break="no"/>litudo tamen diuina &amp; aequalitas est relatio
+                ratio<lb ed="#D" n="85" break="no"/>nis, non tamen habet fundamentum in re, sed in
+                <lb ed="#D" n="86"/>intellectu, &amp; in ratione ratiocinante. Ratio
+                differen<lb ed="#D" n="87" break="no"/>tiae est, nam aequalitas &amp; similitudo sunt relationes,
+                <lb ed="#D" n="88"/>quae exigunt extrema, idest, fundamentum &amp;
+                ter<lb ed="#D" n="89" break="no"/>minos realiter distincta, natura vero diuina eadem
+                <lb ed="#D" n="90"/>est omnino in omnibus tribus personis, &amp; nullam
+                <lb ed="#D" n="91"/>habet distinctionem, neque rationis, &amp; i deo quod
+                <lb ed="#D" n="92"/>intellectus consideret extrema distincta in diuina
+                <lb ed="#D" n="93"/>aequalitate, &amp; similitudine, est quid confictum ab
+                <lb ed="#D" n="94"/>intellectu nullum habens fundamentum in re, sicut
+                <lb ed="#D" n="95"/>aequalitas mei ad meipsum ratio vero mensurae non
+                <lb ed="#D" n="96"/>exigit duo extrema, sed duas rationes formaliter
+                <lb ed="#D" n="97"/>distinctas, vt patet in motu primi mobilis. Nam
+                <lb ed="#D" n="98"/>duratio illius motus, vt duratio quaedam est, est
+                <lb ed="#D" n="99"/>quid mensuratum, &amp; secundum quandam aliam
+                <lb ed="#D" n="100"/>rationem habet rationem mensurae. Et ita cum in
+                <lb ed="#D" n="101"/>natura immutabili &amp; inuariabili reperiantur duae
+                <lb ed="#D" n="102"/>rationes, relatio mensurae in Deo est relatio
+                ra<lb ed="#D" n="103" break="no"/>tionis ratiocinatae habentis fundamentum in
+                <lb ed="#D" n="104"/>ire.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1295">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum respondetur, quod mensura, vt
+                <lb ed="#D" n="106"/>dicit regulam, per quam cognoscimus
+                quantita<lb ed="#D" n="107" break="no"/>tem &amp; perfectionetn rei, non expostulat, quod
+                <lb ed="#D" n="108"/>mensuratum sit finitum. Vnde tertia conditio,
+                <lb ed="#D" n="109"/>non est necessaria. Verum est, quod in communi
+                <lb ed="#D" n="110"/>modo loquendi, id quod est mensuratum, dicitur
+                <lb ed="#D" n="111"/>finitum, &amp; ideo absolute loquendo cum Deus sit
+                <lb ed="#D" n="112"/>immensus non debet dici mensuratus, potest
+                ta<lb ed="#D" n="113" break="no"/>men dici mensuratus aeternitate: nam tunc sicut
+                <lb ed="#D" n="114"/>mensuratum est quid illimitatum, &amp; infinitum,
+                <lb ed="#D" n="115"/>ita etiam mensura. Secundo respondetur, quod
+                <lb ed="#D" n="116"/>illa tertia conditio est necessaria quando ratio
+                <lb ed="#D" n="117"/>mensurae completur extra intellectum. Ratio vero
+                <lb ed="#D" n="118"/>mensurae in aeternitate completur per
+                apprehen<lb ed="#D" n="119" break="no"/>sionem intellectus. Haec solutio est D. Thom. art.
+                <lb ed="#D" n="120"/>seq. ad3.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a26zwp-Dd1e1336">
+          <head xml:id="dbzsth-a26zwp-Hd1e1338">Articulus 2</head>
+          <head xml:id="dbzsth-a26zwp-Hd1e1340" type="question-title">Utrum Deus sit aeternus</head>
+          <p xml:id="dbzsth-a26zwp-d1e1343">
+            <lb ed="#D" n="121"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="122"/>Vtrum Deus sit aeternus?
+          </p>
+          <div xml:id="dbzsth-a26zwp-Dd1e1350">
+            <head xml:id="dbzsth-a26zwp-Hd1e1352">Summa textus</head>
+            <p xml:id="dbzsth-a26zwp-d1e1354">
+              <lb ed="#D" n="123"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e1359">
+              <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Deus est maxime aeternus.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e1365">
+              <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="centred"/> Secunda. Deus est sua aeternitas.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e1371">
+              <lb ed="#D" n="126"/>Tertia. Nulla creatura est sua duratis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a26zwp-Dd1e1377">
+            <head xml:id="dbzsth-a26zwp-Hd1e1379">Commentarium</head>
+            <p xml:id="dbzsth-a26zwp-d1e1381">
+              <lb ed="#D" n="127"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e1386">
+              <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="initial"/> Nota circa articulum, quod prima conclusio
+              <lb ed="#D" n="129"/>est de fide. Nam Eccle. 18. dicitur, Qui viuit in
+              <lb ed="#D" n="130"/>aeternum, &amp;c. &amp; Isa. 40. Deus aeternus dominus.
+              <lb ed="#D" n="131"/>Psal. 10. Anni eius non deficient. &amp; Dan. 7. Potestas
+              <lb ed="#D" n="132"/>eius, potestas aeterna. Et haec veritas est definita in
+              <lb ed="#D" n="133"/>c. firmiter. de sum. trin. &amp; in symbolo Athanasij. Et
+              <pb ed="#D" n="145"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>ratio D. Th est demonstratio. Nam ez
+              immutabili<lb ed="#D" n="2" break="no"/>tate oritur aeternitas veluti propria passio. Quod si
+              <lb ed="#D" n="3"/>quis dicat, immutabilitas, &amp; aeternitas in Deo sunt
+              <lb ed="#D" n="4"/>omnino idem, ergo vnum non est causa alterius, ac
+              <lb ed="#D" n="5"/>subinde non erit demonstratio, nam demonstratio
+              <lb ed="#D" n="6"/>debet procedere per causam. Respondetur, quod ad
+              <lb ed="#D" n="7"/>rationem demonstrationis sat est, vt procedat per
+              <lb ed="#D" n="8"/>rationem formalem, nam in logica sunt verae
+              de<lb ed="#D" n="9" break="no"/>monstrationes, &amp; tamen vnum non est causa
+              alte<lb ed="#D" n="10" break="no"/>rius, sed solum ratio formalis, &amp; si posset habere
+              <lb ed="#D" n="11"/>causam, vnum ens rationis causaret aliud: nam
+              pre<lb ed="#D" n="12" break="no"/>dicabilitas si posset habere causam, illa esset
+              vniuer<lb ed="#D" n="13" break="no"/>salitas: ita aeternitas, si posset habere causam,
+              il<lb ed="#D" n="14" break="no"/>la esset immutabilitas. Respondetur secundo,
+              <lb ed="#D" n="15"/>quod quamuis immutabilitas &amp; aeternitas sint
+              <lb ed="#D" n="16"/>idem in Deo, nihilominus immutabilitas est causa
+              <lb ed="#D" n="17"/>aeternitatis eminentissimo &amp; perfectissimo modo:
+              <lb ed="#D" n="18"/>ad hoc autem, quod sit causa isto modo non
+              re<lb ed="#D" n="19" break="no"/>quiritur distinctio realis, sed sat est, distinctio
+              emi<lb ed="#D" n="20" break="no"/>nens.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e1450">
+              <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Nota circa secundam conclusionem, quod illa
+              <lb ed="#D" n="22"/>est etiam de fide. Nam vt dictum est, q. 3. art. 3. Deus
+              <lb ed="#D" n="23"/>est deitas, &amp; omnia attributa in abstracto. Nam
+              <lb ed="#D" n="24"/>suppositum in diuinis supra naturam diuinam
+              ni<lb ed="#D" n="25" break="no"/>hil reale addit, in creaturis vero addit aliquid reale
+              <lb ed="#D" n="26"/>a natura distinctum.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e1467">
+              <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Nota tertio, quod tertia conclusio etiam est
+              <lb ed="#D" n="28"/>certissima, quoniam esse non est de essentia alicuius
+              <lb ed="#D" n="29"/>creaturae, vt dictum est loco immediate citato, sed
+              <lb ed="#D" n="30"/>est modus quidam veluti accidentarius, ergo si esse
+              <lb ed="#D" n="31"/>non est de essentia creaturae, neque duratio in esse.
+              <lb ed="#D" n="32"/>Nota vltimo, quod aeternitas formaliter
+              loquen<lb ed="#D" n="33" break="no"/>do non est duratio. Volo dicere, quod ratio
+              aeter<lb ed="#D" n="34" break="no"/>nitatis non est ratio durationis quicquid dicat Cai.
+              <lb ed="#D" n="35"/>hic. Ratio est, nam aeternitas est mensura
+              duratio<lb ed="#D" n="36" break="no"/>nis, duratio vero diuina est mensuratum, ergo ratio
+              <lb ed="#D" n="37"/>aeternitatis non est ratio durationis. Verum est,
+              <lb ed="#D" n="38"/>quod haec propositio est vera, aeternitas est duratio,
+              <lb ed="#D" n="39"/>sicut sapientia est iustitia, quoniam in Deo omnia
+              <lb ed="#D" n="40"/>attributa sunt vnum. Vide solutionem ad primum,
+              <lb ed="#D" n="41"/>&amp; nota illam.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a26zwp-Dd1e1506">
+          <head xml:id="dbzsth-a26zwp-Hd1e1508">Articulus 3</head>
+          <head xml:id="dbzsth-a26zwp-Hd1e1510" type="question-title">Utrum proprium sit Dei esse aeternum</head>
+          <p xml:id="dbzsth-a26zwp-d1e1513">
+            <lb ed="#D" n="42"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="43"/>Vtrum proprium sit Dei esse aeternum.
+          </p>
+          <div xml:id="dbzsth-a26zwp-Dd1e1520">
+            <head xml:id="dbzsth-a26zwp-Hd1e1522">Summa textus</head>
+            <p xml:id="dbzsth-a26zwp-d1e1524">
+              <lb ed="#D" n="44"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e1529">
+              <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Si loquamur de arernirare prapne
+              <lb ed="#D" n="46"/>&amp; stricte, proprium est Dei esse aternum. Ratio est,
+              <lb ed="#D" n="47"/>quia solus Deus est immutabilis.
+              <lb ed="#D" n="48"/>Secunda conclusio. Si loquamur de aeternitate secundum
+              <lb ed="#D" n="49"/>participationem, etiam conuenit creaturis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a26zwp-Dd1e1544">
+            <head xml:id="dbzsth-a26zwp-Hd1e1546">Commentarium</head>
+            <p xml:id="dbzsth-a26zwp-d1e1548">
+              <lb ed="#D" n="50"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e1553">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="initial"/> Circa istum articulum nota solutionem ad
+              se<lb ed="#D" n="52" break="no"/>cundum: nam si loquamur de tempore in rigo.
+              <lb ed="#D" n="53"/>re, vt est numerus motus, &amp;c. de fide est, quod post
+              <lb ed="#D" n="54"/>diem iudicij non erit tempus, vt patet Apoc. 10.
+              an<lb ed="#D" n="55" break="no"/>gelus iurauit per viuentem in secula seculorum, quod
+              <lb ed="#D" n="56"/>tempus non erit amplius. Si autem loquamur de
+              <lb ed="#D" n="57"/>tempore largo vocabulo, vt opponitur aeternitati,
+              <lb ed="#D" n="58"/>post diem iudicij erit tempus alterius rationis, vt
+              <lb ed="#D" n="59"/>explicat D. Thomas.
+            </p>
+            <div xml:id="dbzsth-a26zwp-Dd1e1576">
+              <head xml:id="dbzsth-a26zwp-Hd1e1578">Dubium 1</head>
+              <head xml:id="dbzsth-a26zwp-Hd1e1580" type="question-title">Utrum enuntiabilia complexa, hominem esse animal, esse risibilem, sint aliquid reale ab aeterno extra intellectum divinum</head>
+              <p xml:id="dbzsth-a26zwp-d1e1583">
+                <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad tertium, dubium est.
+                V<lb ed="#D" n="61" break="no"/>trum ista enunciabilia complexa, hominem esse
+                <lb ed="#D" n="62"/>animal, esse risibilem, sint aliquid reale ab aeterno
+                <lb ed="#D" n="63"/>extra intellectum diuinum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1595">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo quod sic. Hominem esse
+                ani<lb ed="#D" n="65" break="no"/>mal est ab aeterno, &amp; est aliquid reale creatum
+                pre<lb ed="#D" n="66" break="no"/>dicamentale, ergo aliquod creatum est ab aeterno.
+                <lb ed="#D" n="67"/>Consequentia, &amp; maior patent, minor probatur.
+                <lb ed="#D" n="68"/>Hominem esse animal non habet esse in anima,
+                <lb ed="#D" n="69"/>alias esset ens rationis, ergo habet esse extra
+                ani<lb ed="#D" n="70" break="no"/>mam, ac subinde est ens reale, &amp; non est Deus vt
+                <lb ed="#D" n="71"/>constat, ergo est aliquid creatum ab aeterno.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1618">
+                <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Hominem esse animal
+                ali<lb ed="#D" n="73" break="no"/>quando est aliquid reale existens in rerum natura,
+                <lb ed="#D" n="74"/>ergo ab aeterno fuit. Antecedens patet.
+                Consequen<lb ed="#D" n="75" break="no"/>tia probatur. Hominem esse animal non habet
+                cau<lb ed="#D" n="76" break="no"/>sam effectiuam sui, ergo si aliquando est semper
+                <lb ed="#D" n="77"/>fuit. Antecedens patet, habet causam efficientem,
+                <lb ed="#D" n="78"/>ergo habet finalem, nam agens agit propter
+                ali<lb ed="#D" n="79" break="no"/>quem finem: tunc vltra, si agit propter aliquem
+                fi<lb ed="#D" n="80" break="no"/>nem, ergo potest demonstrari per causam finalem:
+                <lb ed="#D" n="81"/>Consequens est falsum; nam hominem esse animal
+                <lb ed="#D" n="82"/>est primum principium indemonstrabile.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1646">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Scientiae sunt de rebus
+                reali<lb ed="#D" n="84" break="no"/>bus, perpetuis &amp; aeternis, vt patet: sed scientiae sunt
+                <lb ed="#D" n="85"/>de essentijs &amp; quid ditatibus, ergo quidditates sunt
+                <lb ed="#D" n="86"/>aeternae.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1658">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Confirmat. Scientia refertur realiter ad suum
+                <lb ed="#D" n="88"/>obiectum, etiam si non existat, ergo res antequam
+                <lb ed="#D" n="89"/>sint habent aliquod esse reale quidditatiuum &amp;
+                es<lb ed="#D" n="90" break="no"/>sentiale. Consequentia probatur. Nam entis ad
+                <lb ed="#D" n="91"/>non ens, non est relatio realis. Antecedens
+                proba<lb ed="#D" n="92" break="no"/>tur, nam hoc complexum, hominem esse
+                risibi<lb ed="#D" n="93" break="no"/>lem, eodem modo mensurat scientiam, siue homo
+                <lb ed="#D" n="94"/>existat, siue non existat.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1679">
+                <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Inter productiuum &amp;
+                pro<lb ed="#D" n="96" break="no"/>ducibile est vera relatio realis: nam fundatur in
+                po<lb ed="#D" n="97" break="no"/>tentia reali, ergo essentia producibilis, antequam
+                <lb ed="#D" n="98"/>existat, habet aliquod esse reale in rerum
+                na<lb ed="#D" n="99" break="no"/>tura.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1693">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Confirmat. Essentia antequam existat est
+                pro<lb ed="#D" n="101" break="no"/>ducibilis ergo habet aliquam potentiam, ac
+                subin<lb ed="#D" n="102" break="no"/>de aliquod esse reale.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1703">
+                <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur vltimo. Eadem numero essentia Petri
+                <lb ed="#D" n="104"/>est antequam existat &amp; post quam existit, ergo
+                an<lb ed="#D" n="105" break="no"/>tequam existat non est non ens. Consequentia
+                pa<lb ed="#D" n="106" break="no"/>tet, &amp; antecedens.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1715">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Propter haec argumenta aliqui inter quos est
+                <lb ed="#D" n="108"/>Scotus, dicunt, quod essentiae rerum, quae
+                signifi<lb ed="#D" n="109" break="no"/>cantur per huiusmodi complexa, hominem esse
+                a<lb ed="#D" n="110" break="no"/>nimal, habent esse ab aeterno, non quidem esse
+                exi<lb ed="#D" n="111" break="no"/>stentiae, sed esse essentiale &amp; quidditatiuum. Ita
+                <lb ed="#D" n="112"/>Sonc. 9. Met. q. 4 refert. Itaque dicunt isti auctores,
+                <lb ed="#D" n="113"/>quod in homine cum sit duplex esse, aliud
+                essentia<lb ed="#D" n="114" break="no"/>le, &amp; quidditatiuum, aliud existentiae, homo est ab
+                <lb ed="#D" n="115"/>aeterno quantum ad esse essentiale &amp; quidditatiuum.
+                <lb ed="#D" n="116"/>Ita vt quod aliqui dicunt, Deum de potentia
+                ab<lb ed="#D" n="117" break="no"/>soluta posse conseruare essentiam sine existentia,
+                <lb ed="#D" n="118"/>isti dicunt, quod de facto essentia est ab aeterno sine
+                <lb ed="#D" n="119"/>existentia.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1748">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Pro explicatione quaest, nota cum D. Tho. supra
+                <lb ed="#D" n="121"/>q. 3. art. 4. ad 2. quod triplex est esse, aliud essentiale
+                <lb ed="#D" n="122"/>&amp; quidditatiuum, aliud esse existentiae, aliud vero,
+                <lb ed="#D" n="123"/>quod significat connexionem &amp; veritatem
+                propo<lb ed="#D" n="124" break="no"/>sitionis, quae connexio fundamentaliter est in re,
+                <lb ed="#D" n="125"/>formaliter in intellectu.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1765">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod esse existentiae duo facit
+                re<lb ed="#D" n="127" break="no"/>spectu esse essentiae. Primum est constituere esse
+                es<lb ed="#D" n="128" break="no"/>sentiae in actu, quod antea erat in potentia, vnde
+                <lb ed="#D" n="129"/>homo antequam existat, est ens potentiale &amp; non
+                <lb ed="#D" n="130"/>actuale. Secundum quod facit est, quod sit ens
+                crea<lb ed="#D" n="131" break="no"/>tum, nam antequam existat est ens creabile, non
+                <lb ed="#D" n="132"/>tamen est ens creatum. Nam creatio terminatur
+                <lb ed="#D" n="133"/>ad quidditatem sub existentia, vt docet D. Tho.
+                <pb ed="#D" n="146"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>de potent. q. 3. ar. 5. ad 2. vnde ens reale in prima,
+                <lb ed="#D" n="2"/>diuisione diuiditur in ens increatum quod habet
+                <lb ed="#D" n="3"/>esse per suam essentiam, &amp; in ens creatum quod
+                <lb ed="#D" n="4"/>habet esse non per suam essentiam, sed per
+                existen<lb ed="#D" n="5" break="no"/>tiam, quae est accidentalis essentiae.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1801">
+                <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Nota vltimo cum Caie. de ente &amp; essent. c 4. q
+                <lb ed="#D" n="7"/>6. quod ens reale dupliciter dicitur, vno modo vu
+                <lb ed="#D" n="8"/>distinguitur contra ens fabricatum ab intellectu,
+                <lb ed="#D" n="9"/>alio modo dicitur, vt distinguitur contra non
+                exi<lb ed="#D" n="10" break="no"/>stens.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1815">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Essentiae rerum, quae
+                signifi<lb ed="#D" n="12" break="no"/>cantur per illa complexa enunciabilia non sunt ab
+                <lb ed="#D" n="13"/>aeterno quantum ad esse existentiae, neque quantum
+                <lb ed="#D" n="14"/>ad esse quidditatiuum &amp; essentiale. Prima pars est
+                <lb ed="#D" n="15"/>manifesta, nam solus Deus existit ab aeterno
+                Se<lb ed="#D" n="16" break="no"/>cunda vero probatur. Primo ex D. Thom. vbi
+                su<lb ed="#D" n="17" break="no"/>pra &amp; q. 3. de potentia, arti. 5. ad 2. vbi expresse
+                di<lb ed="#D" n="18" break="no"/>cit, quod essentia sine existentia nihil est. Secundo
+                <lb ed="#D" n="19"/>probatur, illud esse quidditatiuum, quod isti dicunt
+                <lb ed="#D" n="20"/>esse ab aeterno, vel est productum a Deo, vel non.
+                <lb ed="#D" n="21"/>Si primum ergo habet existentiam, nam productio
+                <lb ed="#D" n="22"/>Dei terminatur ad essentiam sub existentia. Si
+                se<lb ed="#D" n="23" break="no"/>cundum, ergo aliquod ens quod non est Deus
+                nul<lb ed="#D" n="24" break="no"/>lum respectum habet ad Deum. Vltimo si haec
+                sen<lb ed="#D" n="25" break="no"/>tentia est vera, sequitur, quod non sit possibilis
+                <lb ed="#D" n="26"/>creatio nam creatio est productio totius entis, res
+                <lb ed="#D" n="27"/>vero sunt ab aeterno quantum ad esse
+                quidditati<lb ed="#D" n="28" break="no"/>uum, ergo non possunt produci secundum omnem
+                <lb ed="#D" n="29"/>rationem entis. Vide alias rationes in Sonci. loco
+                <lb ed="#D" n="30"/>supra allegato.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1862">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Quod homo fit animal, est
+                <lb ed="#D" n="32"/>ab aeterno, si est, dicat esse essentiale &amp;
+                connexio<lb ed="#D" n="33" break="no"/>nem animalis cum homine. Haec conclusio
+                proba<lb ed="#D" n="34" break="no"/>tur, nam animal ab aeterno est de essentia hominis.
+                <lb ed="#D" n="35"/>Nota tamen, quod hoc esse non est esse simpliciter
+                <lb ed="#D" n="36"/>respectu creaturae, sed secundum quid, nam est esse
+                <lb ed="#D" n="37"/>in potentia.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1881">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Si est, dicat veritatem
+                propo<lb ed="#D" n="39" break="no"/>sitionis, hominem esse animal, non est ab aeterno,
+                <lb ed="#D" n="40"/>nisi in intellectu diuino. Haec probatur. Nam
+                ve<lb ed="#D" n="41" break="no"/>rum est in intellectu, sed ab aeterno non est alius
+                <lb ed="#D" n="42"/>intellectus, nisi diuinus, ergo. Ex his
+                conclusioni<lb ed="#D" n="43" break="no"/>bus sequitur, quod essentiae rerum antequam
+                exi<lb ed="#D" n="44" break="no"/>stant sunt entia realia, vt ens reale distinguitur
+                con<lb ed="#D" n="45" break="no"/>tra ens fictitium, non tamen in secundo sensu.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1903">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="47"/>ad hoc, quod essentiae constituantur in
+                praedica<lb ed="#D" n="48" break="no"/>mento, non oportet, quod existant, sed satis est,
+                <lb ed="#D" n="49"/>quod sint essentiae finitae creabiles, nam
+                praedica<lb ed="#D" n="50" break="no"/>mentum dicit ordinem rationis, ordo vero
+                ratio<lb ed="#D" n="51" break="no"/>nis potest esse antequam res existant.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1920">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="53"/>sicut essentia non habet causam, nisi sub existentia,
+                <lb ed="#D" n="54"/>nam actio producentis terminatur ad essentiam sub
+                <lb ed="#D" n="55"/>existentia ita non habet finem: nisi sub existentia,
+                <lb ed="#D" n="56"/>&amp; propterea non potest demonstrari, quod animal
+                <lb ed="#D" n="57"/>conueniat homini, nisi forte quatenus est sub
+                exi<lb ed="#D" n="58" break="no"/>stentia.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1939">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur, quod
+                <lb ed="#D" n="60"/>scientiae sunt de perpetuis, &amp; aeternis, quoniam res,
+                <lb ed="#D" n="61"/>vt considerantur a scientia, non habent causam
+                <lb ed="#D" n="62"/>corruptionis, nam abstrahunt a materia, quae est
+                <lb ed="#D" n="63"/>principium corruptionis.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1953">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem respondet Sonc.
+                elegantis<lb ed="#D" n="65" break="no"/>sime, 5. Met. q. 30. in fine quaest. quod scientiae, quae
+                <lb ed="#D" n="66"/>considerant veritates in abstracto referuntur ad
+                <lb ed="#D" n="67"/>obiecta relatione mensurae per operationem
+                intel<lb ed="#D" n="68" break="no"/>lectus tantum, siue res existat, siue non.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1967">
+                <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod inter
+                produ<lb ed="#D" n="70" break="no"/>cibile &amp; productiuum est relatio rationis tantum,
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>vt docet Son. loco iam citato. Nam relatio
+                produ<lb ed="#D" n="72" break="no"/>cti ad producentem, quae est relatio realis exigit
+                a<lb ed="#D" n="73" break="no"/>ctionem, quae sit ratio fundandi.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1984">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem respondetur, quod res
+                <lb ed="#D" n="75"/>antequam sint, dicuntur producibiles non per
+                po<lb ed="#D" n="76" break="no"/>tentiam realem, quae sit in ipsis: sed per potentiam
+                <lb ed="#D" n="77"/>extrinsecam agentis.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e1997">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum respondetur, quod essentia
+                ante<lb ed="#D" n="79" break="no"/>quam existat, &amp; quando existit est eadem negatiue
+                <lb ed="#D" n="80"/>non positiue. Nam ad hoc quod aliqua sint vnum
+                <lb ed="#D" n="81"/>positiue, oportet quod vtrumque extremum existat,
+                <lb ed="#D" n="82"/>essentia vero quando non existit, non habet esse, &amp;
+                <lb ed="#D" n="83"/>ita non sunt vnum positiue. Vide Sonc. 9. Met. q. 3.
+                <lb ed="#D" n="84"/>&amp; 4. praecipue in solutione argumentorum.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a26zwp-Dd1e2019">
+          <head xml:id="dbzsth-a26zwp-Hd1e2021">Articulus 4</head>
+          <head xml:id="dbzsth-a26zwp-Hd1e2023" type="question-title">Utrum aeternitas differat ab aevo et tempore</head>
+          <p xml:id="dbzsth-a26zwp-d1e2026">
+            <lb ed="#D" n="85"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="86"/>Vtrum atemitas differat ab auo &amp; tempore.
+          </p>
+          <div xml:id="dbzsth-a26zwp-Dd1e2033">
+            <head xml:id="dbzsth-a26zwp-Hd1e2035">Summa textus</head>
+            <p xml:id="dbzsth-a26zwp-d1e2037">
+              <lb ed="#D" n="87"/>SVMMA TEXTVS
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e2042">
+              <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Et ratio potissima est,
+              <lb ed="#D" n="89"/>quia aeternitas est tota simul, non autem
+              tem<lb ed="#D" n="90" break="no"/>pus.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a26zwp-Dd1e2053">
+            <head xml:id="dbzsth-a26zwp-Hd1e2055">Commentarium</head>
+            <p xml:id="dbzsth-a26zwp-d1e2057">
+              <lb ed="#D" n="91"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e2062">
+              <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="initial"/> Notandum tamen, quod fortassis illa particula
+              <lb ed="#D" n="93"/>ab, xuo, redundat. Nam D. Th. in toto arti.
+              <lb ed="#D" n="94"/>non facit mentionem de aeuo, sed solum comparat
+              <lb ed="#D" n="95"/>aeternitatem tempori.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a26zwp-Dd1e2076">
+          <head xml:id="dbzsth-a26zwp-Hd1e2078">Articulus 5</head>
+          <head xml:id="dbzsth-a26zwp-Hd1e2080" type="question-title">Utrum aevum differat a tempore</head>
+          <p xml:id="dbzsth-a26zwp-d1e2083">
+            <lb ed="#D" n="96"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="97"/>Vtrum aeuum differat a tempore?
+          </p>
+          <div xml:id="dbzsth-a26zwp-Dd1e2090">
+            <head xml:id="dbzsth-a26zwp-Hd1e2092">Summa textus</head>
+            <p xml:id="dbzsth-a26zwp-d1e2094">
+              <lb ed="#D" n="98"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e2099">
+              <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. uum differt ab aeternitate &amp;
+              <lb ed="#D" n="100"/>tempore, itaque est medium quoddam inter
+              aeternita<lb ed="#D" n="101" break="no"/>tem &amp; tempus.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e2109">
+              <lb ed="#D" n="102"/>Secunda conclusio. Auum non habet prius &amp;
+              poste<lb ed="#D" n="103" break="no"/>rius, sed est totum simul, potest tamen et adiungi prius &amp;
+              <lb ed="#D" n="104"/>posterius.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e2118">
+              <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio, in solutione ad primum. Esse naturale
+              <lb ed="#D" n="106"/>angeli menfaratur aeuo.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e2127">
+              <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio in cadem solutione, operationes angeli,
+              <lb ed="#D" n="108"/>quae habent successionem, mensurantur tempore.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e2135">
+              <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Vltima conclusio in cadem solutione. Visio beatifica
+              <lb ed="#D" n="110"/>mensuratur aeternitate participata. Rationes praedictarum
+              <lb ed="#D" n="111"/>conclusionum, vide in articulo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a26zwp-Dd1e2146">
+            <head xml:id="dbzsth-a26zwp-Hd1e2148">Commentarium</head>
+            <p xml:id="dbzsth-a26zwp-d1e2150">
+              <lb ed="#D" n="112"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a26zwp-Dd1e2155">
+              <head xml:id="dbzsth-a26zwp-Hd1e2157">Dubium 1</head>
+              <head xml:id="dbzsth-a26zwp-Hd1e2159" type="question-title">Utrum sit necessarium ponere mensuram quae dicitur aevum</head>
+              <p xml:id="dbzsth-a26zwp-d1e2162">
+                <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="initial"/> Circa hos articulos dubitatur primo. Vtrum sit
+                <lb ed="#D" n="114"/>necessarium ponere istam mensuram, quae
+                di<lb ed="#D" n="115" break="no"/>citur aeuum? Et videtur, quod non.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2172">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Primo. Mensura debet esse nota, nam est id, per
+                <lb ed="#D" n="117"/>quod cognoscimus dura tionem rei: sed aeuum non
+                <lb ed="#D" n="118"/>est aliquid nobis notum vt patet, &amp; nos
+                cognosci<lb ed="#D" n="119" break="no"/>mus durationem angeli per tempus, ergo non est
+                <lb ed="#D" n="120"/>necessarium ponere istam mensuram.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2186">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Si Deus annihilaret
+                ange<lb ed="#D" n="122" break="no"/>lum, non mensuraretur aeuo, ergo neque modo
+                <lb ed="#D" n="123"/>mensuratur. Conseque prob. Nam quod angelus
+                an<lb ed="#D" n="124" break="no"/>nihiletur impertinens est ad rationem mensurae.
+                <lb ed="#D" n="125"/>Antecedens probatur. res quae mutantur de esse ad
+                <lb ed="#D" n="126"/>Inon esse, non mensurantur aeuo, sed tempore: sed
+                <pb ed="#D" n="147"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>angelus annihilatus mutatur de esse ad non esse,
+                er<lb ed="#D" n="2" break="no"/>go non mensuratur aeuo, sed tempore, ac subinde
+                <lb ed="#D" n="3"/>non erit necessarium ponere talem mensuram.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2214">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Ratio quare D. Tho. ponit
+                <lb ed="#D" n="5"/>hanc mensuram, est, quia angeli habent totum esse
+                <lb ed="#D" n="6"/>simul: sed etiam corruptibilia habent totum esse
+                <lb ed="#D" n="7"/>simul vt patet, &amp; nihilominus mensurantur
+                tem<lb ed="#D" n="8" break="no"/>pore, ergo non est necesse ponere aeuum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2228">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. In duratione angeli est
+                lon<lb ed="#D" n="10" break="no"/>gum &amp; breue, sed istae sunt proprietates temporis,
+                <lb ed="#D" n="11"/>ergo angelus mensuratur tempore, non aeuo. Con.
+                <lb ed="#D" n="12"/>sequentia bona est, &amp; minor vera: &amp; probatur maior
+                <lb ed="#D" n="13"/>Nam si Deus crearet vnum angelum prius quam
+                <lb ed="#D" n="14"/>alios, maior esset duratio illius quam aliorum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2245">
+                <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Quintum argumentum. AEuum non est ipsum
+                <lb ed="#D" n="16"/>esse angelicum, neque aliquis respectus
+                accidenta<lb ed="#D" n="17" break="no"/>rius, ergo non est ponendum. Consequentia est
+                bo<lb ed="#D" n="18" break="no"/>na. Probatur antecedens: nam mensura debet
+                distin<lb ed="#D" n="19" break="no"/>gui a re mensurata. Item respectus ille est omnino
+                <lb ed="#D" n="20"/>ignotus, ergo non potest habere rationem mensurae.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2262">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Propter haec argumenta Gabriel in 2. d. 2. q. 1.
+                <lb ed="#D" n="22"/>existimat, quod non est necessarium ponere talem
+                <lb ed="#D" n="23"/>mensuram distinctam a tempore.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2272">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Pro explicatione huius quaestionis nota, quod
+                <lb ed="#D" n="25"/>aeuum, multipliciter accipitur: sed quod attinet ad
+                <lb ed="#D" n="26"/>propositum, aeuum nihil aliud est, quam mensura
+                <lb ed="#D" n="27"/>quaedam, qua cognoscimus durationem rei in esse
+                <lb ed="#D" n="28"/>inuariabili secundum substantiam, variabili tamen
+                <lb ed="#D" n="29"/>secundum operationem. Nam tempus mensurat
+                <lb ed="#D" n="30"/>durationem rei omnino variabilis, nam mensurat
+                <lb ed="#D" n="31"/>res corruptibiles, quae sunt in perpetuo fluxu, &amp;
+                <lb ed="#D" n="32"/>corruptione, aeternitas vero mensurat durationem
+                <lb ed="#D" n="33"/>rei omnino inuariabilis, &amp; secundum substantiam,
+                <lb ed="#D" n="34"/>&amp; secundum operationem. Auum vero medio modo
+                <lb ed="#D" n="35"/>se habet. Nam mensurat esse inuariabile admittens
+                <lb ed="#D" n="36"/>tamen variationem secundum operationem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2304">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Vnde sit prima conclusio. Necessarium est
+                po<lb ed="#D" n="38" break="no"/>nere istam mensuram. Haec conclusio est D.
+                Au<lb ed="#D" n="39" break="no"/>gust. libr. 83. quaestionum. q. 72. &amp; probatur
+                ra<lb ed="#D" n="40" break="no"/>tione. Esse angeli est inferioris ordinis ad esse
+                diui<lb ed="#D" n="41" break="no"/>num, &amp; est ordinis superioris ad esse omnium
+                <lb ed="#D" n="42"/>corruptibilium: ergo necessario ponenda est
+                men<lb ed="#D" n="43" break="no"/>sura quaedam, quae mensuret esse angelicum. Pater
+                <lb ed="#D" n="44"/>consequentia. Nam inter mensuram &amp;
+                mensura<lb ed="#D" n="45" break="no"/>tum debet esse proportio, vt inquit Aristoteles 10. Met
+                <lb ed="#D" n="46"/>tex. 4. Probatur secundo. Angelus non cognoscit
+                <lb ed="#D" n="47"/>suam durationem per tempus, nam ad hoc quod
+                <lb ed="#D" n="48"/>cognoscat suam durationem non oportet, quod
+                re<lb ed="#D" n="49" break="no"/>currat ad tempus, ergo debet vti alia regula, quae non
+                <lb ed="#D" n="50"/>est alia, nisi aeuum, ergo Confirmatur. Etiamsi non
+                <lb ed="#D" n="51"/>esset tempus angelus posset cognoscere suam
+                dura<lb ed="#D" n="52" break="no"/>tionem, ergo habet aliquam aliam mensuram
+                di<lb ed="#D" n="53" break="no"/>stinctam a tempore, per quam possit cognoscere
+                <lb ed="#D" n="54"/>suam durationem, illa vero non potest esse
+                aeterni<lb ed="#D" n="55" break="no"/>tas, cum sit altioris ordinis, ergo necessarium est,
+                <lb ed="#D" n="56"/>constituere auum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2352">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio, quae colligitur ex
+                praece<lb ed="#D" n="58" break="no"/>dente. AEuum est mensura distincta ab aeternitate &amp;
+                <lb ed="#D" n="59"/>tempore. Haec colligitur sic. Nam per aeternitatem
+                <lb ed="#D" n="60"/>mensuramus esse omnino inuariabile, per tempus
+                <lb ed="#D" n="61"/>mensuratur esse variabile omnino, ergo necesse est
+                <lb ed="#D" n="62"/>ponere distinctam mensuram, quae mensuret esse
+                <lb ed="#D" n="63"/>inuariabile secundum substantiam, variabile tamen
+                <lb ed="#D" n="64"/>secundum operationem, &amp; ita D. Tho. ar. 5. ad. 2.
+                <lb ed="#D" n="65"/>inquit, quod aeuum est totum simul, sicut esse
+                an<lb ed="#D" n="66" break="no"/>gelicum, admittit tamen variationem &amp;
+                successio<lb ed="#D" n="67" break="no"/>nem secundum operationem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2379">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="69"/>non est necessarium, quod haec mensura sit nota
+                <lb ed="#D" n="70"/>nobis, sed sat est, quod sit nota angelis qui vtuntur
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>¡ea. Aduertendum est etiam, quod ex hoc quod nos
+                <lb ed="#D" n="72"/>cognoscamus alias mensuras per ordinem ad
+                tem<lb ed="#D" n="73" break="no"/>pus nostrum, &amp; similiter durationes rerum
+                supe<lb ed="#D" n="74" break="no"/>riorum non inde colligitur quod tempus nostrum
+                <lb ed="#D" n="75"/>mensuret res superiores, nam intellectus noster
+                <lb ed="#D" n="76"/>cognoscit res superiores imperfecte &amp; per
+                ordina<lb ed="#D" n="77" break="no"/>tionem ad res inferiores.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2406">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod angelus
+                men<lb ed="#D" n="79" break="no"/>suratur aeuo quoniam ex natura sua est inuariabilis,
+                <lb ed="#D" n="80"/>&amp; incorruptibilis secundum substantiam, quod
+                <lb ed="#D" n="81"/>vero annihiletur est supra naturam &amp; per
+                miracu<lb ed="#D" n="82" break="no"/>lum, &amp; ita ex natura rei angelus non mutatur de
+                <lb ed="#D" n="83"/>esse ad non esse, vnde non mensuratur tempore,
+                <lb ed="#D" n="84"/>sed mensuratur aeuo, quod habet proportionem
+                <lb ed="#D" n="85"/>cum hoc esse.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2427">
+                <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod esse angelicum
+                <lb ed="#D" n="87"/>est totum simul nullam habens successionem,
+                quo<lb ed="#D" n="88" break="no"/>niam est inuariabile &amp; immutabile secundum
+                sub<lb ed="#D" n="89" break="no"/>stantiam, esse vero rerum corruptibilium non est
+                <lb ed="#D" n="90"/>totum simul, sed habet successionem, quoniam est
+                <lb ed="#D" n="91"/>in perpetuo fluxu, &amp; corruptione, &amp; semper
+                ten<lb ed="#D" n="92" break="no"/>dit ad non esse.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2446">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod si aliquis
+                ange<lb ed="#D" n="94" break="no"/>lus esset creatus prius quam alius, talis angelus non
+                <lb ed="#D" n="95"/>haberet durationem longiorem secundum se,
+                quo<lb ed="#D" n="96" break="no"/>niam duratio angeli est tota simul nullam habens
+                <lb ed="#D" n="97"/>successionem, &amp; ita sicut aeternitas non est longior
+                <lb ed="#D" n="98"/>modo quam tempore Adae, quoniam est tota
+                si<lb ed="#D" n="99" break="no"/>mul: ita aeuum. Verum est, quod in ordine ad
+                tem<lb ed="#D" n="100" break="no"/>pus nostrum ille angelus diceretur durare per
+                lon<lb ed="#D" n="101" break="no"/>giorem durationem, non secundum se, sed
+                quo<lb ed="#D" n="102" break="no"/>niam aeuum coexistit tempori nostro. Item
+                quo<lb ed="#D" n="103" break="no"/>niam aeuum continet eminenter tempus, sicut
+                di<lb ed="#D" n="104" break="no"/>ctum est de aeternitate, &amp; ita continet
+                successio<lb ed="#D" n="105" break="no"/>nem virtualiter, &amp; eminenter.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2478">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Secundo respondetur, quod creatio &amp;
+                annihi<lb ed="#D" n="107" break="no"/>latio angeli sunt quaedam mutationes, quae
+                mensu<lb ed="#D" n="108" break="no"/>rantur nunc temporis discreti, &amp; non
+                mensuran<lb ed="#D" n="109" break="no"/>tur aeuo, &amp; quoniam conseruatio angeli dependet
+                <lb ed="#D" n="110"/>a creatione illius, inde est, quod ratione creationis
+                <lb ed="#D" n="111"/>&amp; annihilationis potest dici duratio angeli longior
+                <lb ed="#D" n="112"/>vel breuior, quoniam istae mutationes non
+                mensu<lb ed="#D" n="113" break="no"/>rantur aeuo, formaliter tamen loquendo vnus
+                an<lb ed="#D" n="114" break="no"/>gelus non habet durationem longiorem, quam
+                <lb ed="#D" n="115"/>alius.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2504">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum respondetur, quod aeuum non
+                <lb ed="#D" n="117"/>distinguitur realiter a duratione ipsius angeli,
+                di<lb ed="#D" n="118" break="no"/>stinguitur tamen ratione ratiocinata, itaque sicut
+                ae<lb ed="#D" n="119" break="no"/>ternitas est idem realiter &amp; formaliter cum
+                dura<lb ed="#D" n="120" break="no"/>tione esse diuini, ita aeuum est idem realiter &amp;
+                for<lb ed="#D" n="121" break="no"/>maliter cum duratione esse angelici. Est tamen
+                no<lb ed="#D" n="122" break="no"/>tandum, quod in Deo aeternitas est idem realiter
+                <lb ed="#D" n="123"/>&amp; formaliter cum essentia diuina, quoniam in Deo
+                <lb ed="#D" n="124"/>non distinguuntur esse &amp; essentia, &amp; ira duratio in
+                <lb ed="#D" n="125"/>esse est idem cum essentia diuina, at vero in
+                ange<lb ed="#D" n="126" break="no"/>lis, quamuis aeuum identificetur, &amp; sit idem
+                for<lb ed="#D" n="127" break="no"/>maliter cum duratione in esse angelico, non tamen
+                <lb ed="#D" n="128"/>est idem saltim formaliter cum essentia angeli,
+                <lb ed="#D" n="129"/>quoniam in angelis esse, &amp; essentia ad minus
+                <lb ed="#D" n="130"/>distinguuntur formaliter, &amp; ex natura rei.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2540">
+                <lb ed="#D" n="131"/><milestone ed="#D" unit="p" rend="indent"/> Secundo respondetur esse probabile, quod
+                ae<lb ed="#D" n="132" break="no"/>uum distinguitur formaliter ex natura rei a
+                dura<lb ed="#D" n="133" break="no"/>tione angelici esse, sicut tempus formaliter distin.
+                <lb ed="#D" n="134"/>guitur a motu primi mobilis. Nam aeuum dicit
+                <lb ed="#D" n="135"/>vniformitatem esse angelici inuariabilis &amp;
+                immu<lb ed="#D" n="136" break="no"/>tabilis, res vero mensurata est duratio angeli in esse
+                <lb ed="#D" n="137"/>substantiali.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a26zwp-Dd1e2560">
+              <head xml:id="dbzsth-a26zwp-Hd1e2562">Dubium 2</head>
+              <head xml:id="dbzsth-a26zwp-Hd1e2564" type="question-title">Utrum aevum habeat successionem, an vero sit totum simul</head>
+              <p xml:id="dbzsth-a26zwp-d1e2567">
+                <lb ed="#D" n="138"/><milestone ed="#D" unit="p" rend="initial"/> Dubium secundum. Vtrum aeuum habeat
+                suc<lb ed="#D" n="139" break="no"/>cessionem, an vero sit torum simul? Et
+                vide<lb ed="#D" n="140" break="no"/>tur quod habeat successionem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2577">
+                <pb ed="#D" n="148"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo. Nam ita videtur dicere
+                <lb ed="#D" n="2"/>Hiero. in epist. ad Marcellam vbi ait, quod sola
+                <lb ed="#D" n="3"/>aeternitas est tota simul, nullam habens
+                successio<lb ed="#D" n="4" break="no"/>nem, ergo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2594">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Angelus conseruatur in
+                es<lb ed="#D" n="6" break="no"/>se, in hoc instanti, &amp; conseruatur in alio instanti
+                <lb ed="#D" n="7"/>distincto, ergo habet successionem, &amp; non habet
+                <lb ed="#D" n="8"/>totum suum esse simul.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2607">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Si aeuum est totum simul
+                nul<lb ed="#D" n="10" break="no"/>lam habens successionem sequitur, quod contineat
+                <lb ed="#D" n="11"/>eminenter tempus, sicut aeternitas: consequens
+                <lb ed="#D" n="12"/>est falsum. Sequela probatur, quia est aliquid
+                in<lb ed="#D" n="13" break="no"/>diuisibile totum simul coexistens omni tempori
+                <lb ed="#D" n="14"/>nostro. Minor probatur. Nam alias angelus
+                co<lb ed="#D" n="15" break="no"/>gnosceret futura contingentia, nam tempus
+                futu<lb ed="#D" n="16" break="no"/>rum coexistit aeuo, ergo est modo in aeuo, ac
+                sub<lb ed="#D" n="17" break="no"/>inde poterit cognosci ab angelo. Confirmatur &amp;
+                <lb ed="#D" n="18"/>explicatur. Propterea Deus cognoscit futura
+                con<lb ed="#D" n="19" break="no"/>tingentia, quoniam in ordine ad aeternitatem sunt,
+                <lb ed="#D" n="20"/>nam aeternitas est mensura indiuisibilis &amp; habens
+                <lb ed="#D" n="21"/>totum esse simul ita perfectum, vt ambiat &amp;
+                com<lb ed="#D" n="22" break="no"/>plectatur aeuum, &amp; omne tempus, sed aeuum non
+                <lb ed="#D" n="23"/>est mensura successiua, quin potius tota simul
+                co<lb ed="#D" n="24" break="no"/>existit omni tempori, ergo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2645">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Si mensura angelica est
+                ali<lb ed="#D" n="26" break="no"/>quid indiuisibile nullam habens successionem,
+                se<lb ed="#D" n="27" break="no"/>quitur, quod Deus non possit annihilare angelum,
+                <lb ed="#D" n="28"/>consequens est falsum, ergo. Sequela probatur.
+                <lb ed="#D" n="29"/>Habet esse totum simul in aliquo indiuisibili, ergo
+                <lb ed="#D" n="30"/>non potest desinere esse in illo indiuisibili. Patet
+                <lb ed="#D" n="31"/>consequentia. Nam si res est in aliquo indiuisibili,
+                <lb ed="#D" n="32"/>non potest desinere esse in illo indiuisibili. Vnde
+                <lb ed="#D" n="33"/>ortum habuit illud prouerbium, res quando est,
+                <lb ed="#D" n="34"/>necesse est esse, &amp; in eodem instanti in quo Deus
+                <lb ed="#D" n="35"/>producit aliquam rem, non potest illam annihilare.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2672">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Confirmatur &amp; explicatur. Angelus
+                annihila<lb ed="#D" n="37" break="no"/>tus, vel habuit durationem, quam expostulat sua
+                <lb ed="#D" n="38"/>natura, vel non: si primum, ergo erat variabilis &amp;
+                <lb ed="#D" n="39"/>corruptibilis ex natura sua, &amp; non fuit annihilatus.
+                <lb ed="#D" n="40"/>Si secundum, ergo aliud restat suae durationis, ac
+                <lb ed="#D" n="41"/>subinde eius duratio habet successionem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2689">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Confirmatur secundo. Supposito, quod Deus
+                <lb ed="#D" n="43"/>producat aliquod indiuisibile non potest non
+                du<lb ed="#D" n="44" break="no"/>rare per durationem sibi debitam &amp; possibilem, sed
+                <lb ed="#D" n="45"/>duratio angeli est indiuisibilis, &amp; tota simul, ergo
+                <lb ed="#D" n="46"/>supposito, quod Deus producat angelum non
+                po<lb ed="#D" n="47" break="no"/>test illum annihilare.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2706">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Propter haec argumenta Gabriel in 2. d. 2. q. 1.
+                <lb ed="#D" n="49"/>tenet quod aeuum est aliquid successiuum, &amp; idem
+                <lb ed="#D" n="50"/>tenet D. Bonauentura, &amp; explicat hanc successionem
+                <lb ed="#D" n="51"/>per ordinem ad diuinam conseruationem: nam
+                que<lb ed="#D" n="52" break="no"/>dam conseruantur a Deo successiue, sine
+                innoua<lb ed="#D" n="53" break="no"/>tione &amp; mutatione, alia vero conseruantur cum
+                <lb ed="#D" n="54"/>innouatione &amp; mutatione, &amp; apponit exemplum,
+                <lb ed="#D" n="55"/>lux quae est in aere conseruatur successiue, &amp;
+                ta<lb ed="#D" n="56" break="no"/>men sine aliqua innouatione &amp; mutatione, at vero
+                <lb ed="#D" n="57"/>riuulus conseruatur a fonte cum innouatione &amp;
+                <lb ed="#D" n="58"/>mutatione. Ita dicit quod res incorruptibiles
+                suc<lb ed="#D" n="59" break="no"/>cessiue conseruantur a Deo, &amp; tamen sine
+                immu<lb ed="#D" n="60" break="no"/>tatione &amp; innouatione, corruptibilia vero
+                conser<lb ed="#D" n="61" break="no"/>uantur successiue a Deo, &amp; tamen cum
+                innouatio<lb ed="#D" n="62" break="no"/>ne &amp; successione. Hanc sententiam refert D. Tho.
+                <lb ed="#D" n="63"/>in articulo, &amp; eam improbat.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2744">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Secunda sententia est communis inter
+                Theolo<lb ed="#D" n="65" break="no"/>gos, quod aeuum est totum simul, nullam habens
+                <lb ed="#D" n="66"/>successionem. Hanc tenet D. Tho. hic. Durandus
+                <lb ed="#D" n="67"/>in secundo d. 3. q. 3. Scotus quaestione prima. Et
+                <lb ed="#D" n="68"/>probatur haec sententia, &amp; improbatur simul
+                fun<lb ed="#D" n="69" break="no"/>damentum contrariae. Conseruatio angeli, vel
+                ac<lb ed="#D" n="70" break="no"/>accipitur pro conseruatione actiua, vel passiua Si
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>primum, est tota simul nullam habens successione:
+                <lb ed="#D" n="72"/>nam est actio diuina. Si secundum, est ipsum esse
+                <lb ed="#D" n="73"/>angelicum inuariabile &amp; immutabile, ergo nullam
+                <lb ed="#D" n="74"/>habet successionem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2775">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Confirmatur. Conseruatio non potest habere
+                <lb ed="#D" n="76"/>mutationem &amp; innouationem: nisi res conseruata
+                <lb ed="#D" n="77"/>habeat innouationem &amp; mutationem, sed res
+                con<lb ed="#D" n="78" break="no"/>seruata, scilicet angelus nullam habet
+                innouatio<lb ed="#D" n="79" break="no"/>nem &amp; mutationem, ergo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2789">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Ideo tempus habet successionem, &amp;
+                <lb ed="#D" n="81"/>non est totum simul, quoniam motus qui
+                mensu<lb ed="#D" n="82" break="no"/>ratur tempore habet prius &amp; posterius, &amp; non est
+                <lb ed="#D" n="83"/>totum simul: sed esse angelicum, quod mensuratur
+                <lb ed="#D" n="84"/>aeuo, non habet successionem, sed est totum simul,
+                <lb ed="#D" n="85"/>ergo aeuum non habet successionem, sed est totum
+                <lb ed="#D" n="86"/>simul. Patet consequentia. Nam mensura debet
+                <lb ed="#D" n="87"/>proportionari rei mensuratae.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2810">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="89"/>Hieronymus, &amp; sancti dicunt, quod hoc est
+                pro<lb ed="#D" n="90" break="no"/>prium eternitatis, quod nullam habeat successionem,
+                <lb ed="#D" n="91"/>quoniam aeternitas neque habet successionem in se,
+                <lb ed="#D" n="92"/>neque compatitur successionem. Tempus vero in
+                <lb ed="#D" n="93"/>se habet successionem: aeuum medium quoddam
+                <lb ed="#D" n="94"/>est participans de vtroque extremo, &amp; ita quamuis
+                <lb ed="#D" n="95"/>in se non habet successionem, potest tamen ei
+                ad<lb ed="#D" n="96" break="no"/>iungi, quoniam habet variationem &amp; successio.
+                <lb ed="#D" n="97"/>nem, secundum operationem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2835">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="99"/>sicut esse angelicum est omnino inuariabile &amp;
+                to<lb ed="#D" n="100" break="no"/>tum simul, ita conseruatio, &amp; non sunt distinctae
+                <lb ed="#D" n="101"/>conseruationes, sed vna &amp; eadem simplicissima.
+                Di<lb ed="#D" n="102" break="no"/>cimus tamen, quod conseruantur, in hoc instanti,
+                <lb ed="#D" n="103"/>&amp; in alio instanti per ordinem ad tempus nostrum.
+                <lb ed="#D" n="104"/>Nam quamuis aeuum sit totum simul, coexistit tamen
+                <lb ed="#D" n="105"/>omnibus instantibus temporis, &amp; habet
+                successio<lb ed="#D" n="106" break="no"/>nem virtualiter &amp; aequiualenter. Sicut esse
+                diui<lb ed="#D" n="107" break="no"/>num est in hoc instanti, &amp; in alio, sine successione
+                <lb ed="#D" n="108"/>tamen.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2862">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur, quod
+                <lb ed="#D" n="110"/>aeuum non continet eminenter tempus, sicut
+                aeter<lb ed="#D" n="111" break="no"/>nitas continet eminenter omnem mensuram. Ratio
+                <lb ed="#D" n="112"/>est, quia esse angelicum non continet eminenter
+                <lb ed="#D" n="113"/>esse horum inferiorum, quod mensuratur
+                tempo<lb ed="#D" n="114" break="no"/>re, quoniam esse Angelicum est limitatum ad certam
+                <lb ed="#D" n="115"/>speciem, &amp; ita mensura esse Angelici non continet
+                <lb ed="#D" n="116"/>eminenter mensuram horum inferiorum. aeternitas
+                <lb ed="#D" n="117"/>vero continet eminenter omnem mensuram,
+                quo<lb ed="#D" n="118" break="no"/>niam esse diuinum infinitum, quod mensuratur
+                ae<lb ed="#D" n="119" break="no"/>ternitate continet eminenter omne aliud esse, quod
+                <lb ed="#D" n="120"/>mensuratur alijs mensuris, vt semper sit proportio
+                <lb ed="#D" n="121"/>inter mensuram, &amp; mensuratum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2894">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. AEuum non continet eminenter
+                tem<lb ed="#D" n="123" break="no"/>pus, quoniam tempus mensurat primo &amp; per se
+                o<lb ed="#D" n="124" break="no"/>perationem, &amp; si mensurat substantiam mensurat
+                <lb ed="#D" n="125"/>ratione operationis: aeuum vero mensurat primo
+                <lb ed="#D" n="126"/>esse angeli, deinde operationem naturalem:
+                aeter<lb ed="#D" n="127" break="no"/>nitas vero continet eminenter omnem hanc
+                men<lb ed="#D" n="128" break="no"/>suram, quoniam aeternitas non solum mensurat esse
+                <lb ed="#D" n="129"/>diuinum, verum etiam operationem diuinam, quae
+                <lb ed="#D" n="130"/>est inuariabilis &amp; immutabilis, sicut esse diuinum.
+                <lb ed="#D" n="131"/>Hinc sequitur manifesta solutio: nam Deus
+                cog<lb ed="#D" n="132" break="no"/>noscit futura contingentia non propter rationes
+                <lb ed="#D" n="133"/>adductas in argumento, sed quia futura
+                contin<lb ed="#D" n="134" break="no"/>gentia coexistunt mensurae cognitionis diuinae. Nam
+                <lb ed="#D" n="135"/>aeternitas mensurat diuinam cognitionem. Item,
+                <lb ed="#D" n="136"/>quoniam aeternitas, quae est mensura esse diuini &amp;
+                <lb ed="#D" n="137"/>diuinae operationis continet eminenter omnem
+                <lb ed="#D" n="138"/>mensuram. AEuum vero non est mensura
+                operatio<lb ed="#D" n="139" break="no"/>nis angelicae, qua cognoscit alia a seipso. Vnde
+                <lb ed="#D" n="140"/>quamuis futura contingentia coexisterent aeuo, non
+                <pb ed="#D" n="149"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>tamen coexistunt mensurae cognitionis angelicae,
+                <lb ed="#D" n="2"/>&amp; ideo non cognoscit illa. Per hoc patet ad
+                confir<lb ed="#D" n="3" break="no"/>mationem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2951">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod indiuisibile
+                <lb ed="#D" n="5"/>quod est totum simul, est in duplici differentia,
+                al<lb ed="#D" n="6" break="no"/>terum est, quod nullam habet successionem, nec
+                <lb ed="#D" n="7"/>formaliter, nec virtualiter, sicut nunc temporis: si
+                <lb ed="#D" n="8"/>Deus producat aliquid in illo indiuisibili, implicat,
+                <lb ed="#D" n="9"/>quod desinat esse in illo indiuisibili, alias simul esset
+                <lb ed="#D" n="10"/>&amp; non esset. Alterum est indiuisibile altioris, &amp;
+                <lb ed="#D" n="11"/>perfectioris ordinis, quod quidem formaliter non
+                <lb ed="#D" n="12"/>habet successionem, habet tamen virtualiter, &amp; equi
+                <lb ed="#D" n="13"/>ualenter, &amp; ita habet praeteritum &amp; futurum
+                virtuali<lb ed="#D" n="14" break="no"/>ter, &amp; in hoc indiuisibili potest aliquid esse &amp;
+                anni<lb ed="#D" n="15" break="no"/>hilari, &amp; huiusmodi indiuisibile est aeuum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2981">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Ad primam confirmationem respondetur, quod
+                <lb ed="#D" n="17"/>annihilatus habuit aeui durationem totam simul,
+                <lb ed="#D" n="18"/>desinit tamen esse, quoniam illa duratio, quamuis
+                <lb ed="#D" n="19"/>formaliter non habeat successionem, habet tamen
+                <lb ed="#D" n="20"/>virtualiter &amp; aequiualenter.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e2995">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundam confirmationem respondetur
+                <lb ed="#D" n="22"/>concludere de indiuisibili primi generis, falsum
+                au<lb ed="#D" n="23" break="no"/>tem de indiuisibili secundi generis, cum habeat
+                suc<lb ed="#D" n="24" break="no"/>cessionem virtualiter.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a26zwp-Dd1e3008">
+              <head xml:id="dbzsth-a26zwp-Hd1e3010">Dubium 3</head>
+              <head xml:id="dbzsth-a26zwp-Hd1e3012" type="question-title">An operationes angeli aevo mensurentur</head>
+              <p xml:id="dbzsth-a26zwp-d1e3015">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="initial"/> Dubium tertium. An operationes angeli aeuo
+                <lb ed="#D" n="26"/>mensurentur.
+                <lb ed="#D" n="27"/>Arguitur pro parte affirmatiua. Primo, quia
+                <lb ed="#D" n="28"/>operatio angeli est eiusdem ordinis cum substantia
+                <lb ed="#D" n="29"/>angeli, ergo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3029">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Operatio angeli non
+                men<lb ed="#D" n="31" break="no"/>suratur aeternitate: quia est ordinis inferioris, neque
+                <lb ed="#D" n="32"/>tempore, quoniam est ordinis superioris, ergo
+                <lb ed="#D" n="33"/>mensuratur aeuo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3041">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. D. Aug. lib. de fide ad Petrum
+                <lb ed="#D" n="35"/>c. 18. dicit, quod visio beata aeuo mensuratur,
+                quo<lb ed="#D" n="36" break="no"/>niam est indiuisibilis, &amp; tota simul: sed operatio
+                <lb ed="#D" n="37"/>angeli est indiuisibilis, &amp; tota simul, ergo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3054">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Propter haec argumenta Scotus in 2. d. 2. q. 4.
+                <lb ed="#D" n="39"/>tenet operationes istas aeuo mensurari.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3062">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Pro explicatione nota, quod hic loquimur de
+                <lb ed="#D" n="41"/>operatione naturali, quae est eiusdem ordinis cum
+                <lb ed="#D" n="42"/>substantia angelica, nam operationes
+                supernatura<lb ed="#D" n="43" break="no"/>les sunt diuinioris ordinis.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3074">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Secundo nota, quod operatio angeli est duplex,
+                <lb ed="#D" n="45"/>alia immanens, quae immanet in ipso angelo, vt
+                in<lb ed="#D" n="46" break="no"/>tellectio &amp; volitio: alia est transiens, vt motus
+                cae<lb ed="#D" n="47" break="no"/>lis &amp; quamuis haec operatio in rigore fortassis non
+                <lb ed="#D" n="48"/>sit transiens, est tamen transiens quantum ad
+                effe<lb ed="#D" n="49" break="no"/>ctum, &amp; virtualiter.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3091">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Vltimo nota, quod operatio immanens est
+                du<lb ed="#D" n="51" break="no"/>plex: alia sibi connaturalis, vt cognitio sui, &amp;
+                co<lb ed="#D" n="52" break="no"/>gnitio Dei, vt est auctor naturae, &amp; amor sui &amp; Dei:
+                <lb ed="#D" n="53"/>alia est operatio libera, &amp; quae potest corrumpi, vt
+                <lb ed="#D" n="54"/>cognitio &amp; dilectio alicuius rei particularis.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3105">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Operatio transiens angeli
+                <lb ed="#D" n="56"/>mensuratur tempore nostro. Haec est D. Thom.
+                <lb ed="#D" n="57"/>opusc. g6. c. pen &amp; probatur ratione Operatio
+                tran<lb ed="#D" n="58" break="no"/>siens est eiusdem ordinis cum operationibus
+                no<lb ed="#D" n="59" break="no"/>stris, &amp; est corruptibilis, ergo mensuratur tempore
+                <lb ed="#D" n="60"/>nostro. Confirmatur. Talis actio est verus motus
+                <lb ed="#D" n="61"/>ordinis inferioris, ergo mensuratur mensura
+                mo<lb ed="#D" n="62" break="no"/>tuum horum inferiorum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3126">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Operationes angeli illi
+                con<lb ed="#D" n="64" break="no"/>naturales mensurantur aeuo. Haec est D. Thom.
+                <lb ed="#D" n="65"/>quod lib. 5. ar. 7. &amp; probatur ratione. Istae
+                operatio<lb ed="#D" n="66" break="no"/>nes sunt eiusdem ordinis &amp; rationis cum
+                substan<lb ed="#D" n="67" break="no"/>tia angeli, &amp; sunt inuariabiles &amp; immutabiles, sicut
+                <lb ed="#D" n="68"/>ipse angelus, ergo mensurantur aeuo, sicut angelus,
+                <lb ed="#D" n="69"/>Confirmatur. Operatio Dei mensuratur aeternitate,
+                <lb ed="#D" n="70"/>quoniam est inuariabilis, sicut Deus, sed operatio
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>angeli habet eandem immutabilitatem, atque
+                an<lb ed="#D" n="72" break="no"/>gelus vt dicunt Theologi infra quaest. 57. ergo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3154">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Operationes liberae
+                corru<lb ed="#D" n="74" break="no"/>ptibiles mensurantur tempore discreto angelico.
+                <lb ed="#D" n="75"/>Probatur, istae operationes non mensurantur
+                tem<lb ed="#D" n="76" break="no"/>pore nostro, quoniam sunt altioris ordmnis: non
+                <lb ed="#D" n="77"/>mensurantur aeternitate, neque aeuo, quoniam sunt
+                <lb ed="#D" n="78"/>corruptibiles, ergo mensurantur tempore discreto
+                <lb ed="#D" n="79"/>angelorum, hoc vero tempus respicit numerum
+                <lb ed="#D" n="80"/>cogitationum &amp; operationum angelicarum. De
+                <lb ed="#D" n="81"/>quo infra plura dicemus q. 53.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3177">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta. Ad primum dicitur, quod est
+                <lb ed="#D" n="83"/>eiusdem rationis cum angelo quantum ad aliquid,
+                <lb ed="#D" n="84"/>quoniam se habent vt subiectum &amp; operatio, non
+                <lb ed="#D" n="85"/>tamen sunt eiusdem rationis, quantum ad
+                immu<lb ed="#D" n="86" break="no"/>tabilitatem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3191">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="initial"/> Ad secundum patet ex conclusionibus positis.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3197">
+                <lb ed="#D" n="88"/>Ad tertium respondetur primo, quod illa
+                sen<lb ed="#D" n="89" break="no"/>tentia non reperitur in D. Aug. Secundo
+                respon<lb ed="#D" n="90" break="no"/>detur, quod si reperiatur, nomine, aeui, intelligitur
+                <lb ed="#D" n="91"/>aeternitas participata.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a26zwp-Dd1e3210">
+              <head xml:id="dbzsth-a26zwp-Hd1e3212">Dubium 4</head>
+              <head xml:id="dbzsth-a26zwp-Hd1e3214" type="question-title">Utrum visio beata mensuretur aeternitate participata</head>
+              <p xml:id="dbzsth-a26zwp-d1e3217">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="initial"/> Dubium quartum. Vtrum visio beata
+                mensu<lb ed="#D" n="93" break="no"/>retur aeternitate participata. Scotus in 4. d.
+                <lb ed="#D" n="94"/>49. q e. tenet quod visio beata mensuratur aeuo. Et
+                <lb ed="#D" n="95"/>probatur haec sententia. Primo, visio beata non
+                <lb ed="#D" n="96"/>est perfectior quam essentia angeli, nam est eius
+                <lb ed="#D" n="97"/>accidens, sed essentia angeli mensuratur aeuo,
+                <lb ed="#D" n="98"/>&amp; non aeternitate participata, ergo etiam visio
+                <lb ed="#D" n="99"/>beata.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3238">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Visio beata non est
+                immu<lb ed="#D" n="101" break="no"/>tabilior quam essentia angeli, quae mensuratur
+                æ<lb ed="#D" n="102" break="no"/>uo, ergo. Probatur antecedens, essentia angeli est
+                <lb ed="#D" n="103"/>omnino immutabilis, nam angelus est
+                incorrupti<lb ed="#D" n="104" break="no"/>bilis secundum substantiam, ergo visio beata non
+                <lb ed="#D" n="105"/>est immutabilior.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3255">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Ea quae mensurantur
+                aeterni<lb ed="#D" n="107" break="no"/>tate sunt omnino immutabilia &amp; inuariabilia: sed
+                <lb ed="#D" n="108"/>visio beata non est omnino inuariabilis &amp;
+                immu<lb ed="#D" n="109" break="no"/>tabilis, nam est creatura quae potest redigi in
+                nihi<lb ed="#D" n="110" break="no"/>lum, ergo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3270">
+                <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. Visio D. Pauli, qua vidit
+                di<lb ed="#D" n="112" break="no"/>uinam essentiam est eiusdem speciei &amp; ordinis cum
+                <lb ed="#D" n="113"/>visione beatorum: nam terminatur ad idem
+                obie<lb ed="#D" n="114" break="no"/>ctum, &amp; fit mediante eadem specie, scilicet,
+                essen<lb ed="#D" n="115" break="no"/>tia diuina, sed visio Pauli non mensuratur
+                aeternita<lb ed="#D" n="116" break="no"/>te, ergo nec visio aliorum beatorum. Probatur
+                mi<lb ed="#D" n="117" break="no"/>nor. Visio Pauli erat variabilis &amp; mutabilis &amp;
+                desi<lb ed="#D" n="118" break="no"/>uit esse, ergo non mensuratur aeternitate.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3291">
+                <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Quinto arguitur. Charitas patriae non
+                mensu<lb ed="#D" n="120" break="no"/>ratur aeternitate, ergo nec visio beata.
+                Consequen<lb ed="#D" n="121" break="no"/>tia pater. Nam charitas &amp; visio beata sunt eiusdem
+                <lb ed="#D" n="122"/>ordinis &amp; rationis. Antecedens probatur.
+                Chari<lb ed="#D" n="123" break="no"/>tas viae &amp; patriae est eadem numero, sed charitas
+                <lb ed="#D" n="124"/>viae non mensuratur aeternitate; Nam
+                corrumpi<lb ed="#D" n="125" break="no"/>tur &amp; desinit esse, ergo charitas patriae non
+                mensu<lb ed="#D" n="126" break="no"/>ratur aeternitate, alias eadem res numero
+                mensura<lb ed="#D" n="127" break="no"/>retur diuersis mensuris. Confirmatur. Nam omnia
+                <lb ed="#D" n="128"/>bona supernaturalia sunt eiusdem ordinis &amp;
+                ratio<lb ed="#D" n="129" break="no"/>nis cum visione beata: sed huiusmodi bona non
+                <lb ed="#D" n="130"/>mensurantur aeternitate, vt patet manifeste de
+                gra<lb ed="#D" n="131" break="no"/>tia fide, spe, &amp; charitate, quae habentur in hac vita,
+                <lb ed="#D" n="132"/>ergo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3325">
+                <lb ed="#D" n="133"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur vltimo. Visio beata habet aliquid
+                na<lb ed="#D" n="134" break="no"/>turale, ergo non potest mensurati aeternitate.
+                Con<lb ed="#D" n="135" break="no"/>sequentia probatur. Nam aeternitas solum
+                mensu<lb ed="#D" n="136" break="no"/>rat ea quae excedunt totam naturam. Antecedens
+                <lb ed="#D" n="137"/>probatur. Visio beata est actus vitalis, procedens a
+                <lb ed="#D" n="138"/>potentia vitali naturali, ergo aliquid habet naturale.
+                <lb ed="#D" n="139"/>Patet consequentia, alias potentia vitalis naturalis
+                <lb ed="#D" n="140"/>nihil faceret. Antecedens verd patet.
+                <pb ed="#D" n="150"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>In oppositum est sententia D. Tho. ad primum.]
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3352">
+                <lb ed="#D" n="2"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Visio beata mensuratur
+                eter<lb ed="#D" n="3" break="no"/>nitate participata. Haec conclusio probatur primo.
+                <lb ed="#D" n="4"/>Visio beata est immutabilior, quam substantia
+                an<lb ed="#D" n="5" break="no"/>geli, ergo mensuratur perfectiori mensura, ac
+                <lb ed="#D" n="6"/>subinde non mensuratur aeuo, sed aeternitate
+                parti<lb ed="#D" n="7" break="no"/>cipata. Consequentia patet: antecedens probatur,
+                <lb ed="#D" n="8"/>primo. Quoniam visio beata procedit ab intellectu
+                <lb ed="#D" n="9"/>informato diuina essentia tanquam specie
+                intelli<lb ed="#D" n="10" break="no"/>gibili, ergo ex principio suo habet omnimodam
+                <lb ed="#D" n="11"/>immutabilitatem. Secundo probatur antecedens.
+                <lb ed="#D" n="12"/>Essentia angeli variatur secundum accidens, nam
+                <lb ed="#D" n="13"/>recipit accidentia variabilia, quamuis non varietur
+                <lb ed="#D" n="14"/>secundum substantiam: sed visio beata nullo modo
+                <lb ed="#D" n="15"/>variatur, ergo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3386">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probatur conclusio. Visio beata est
+                <lb ed="#D" n="17"/>diuini ordinis, &amp; est quaedam participatio diuinae
+                <lb ed="#D" n="18"/>visionis, secundum illud 1. Ioan. 3. Cum
+                apparue<lb ed="#D" n="19" break="no"/>rit, similes ei erimus, quia videbimus eum sicuti
+                <lb ed="#D" n="20"/>est: sed Deus est immutabilis secundum
+                substan<lb ed="#D" n="21" break="no"/>tiam &amp; operationem: ergo visio beata est omnino
+                <lb ed="#D" n="22"/>immutabilis.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3405">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Visio beata non mensuratur tempore,
+                <lb ed="#D" n="24"/>quoniam nullam habet successionem, nec
+                variatio<lb ed="#D" n="25" break="no"/>nem: nec aeuo, nam aeuum mensurat ea quae
+                per<lb ed="#D" n="26" break="no"/>tinent ad ordinem supernaturalem, ergo
+                mensura<lb ed="#D" n="27" break="no"/>tur aeternitate participata.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3420">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Difficultas tamen est, an aeternitas participata
+                <lb ed="#D" n="29"/>sit mensura distincta ab aeternitate per essentiam.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3428">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Pro cuius intelligentia sit secunda conclusio.
+                <lb ed="#D" n="31"/>Probabilius est, quod aeternitas participata non sit
+                <lb ed="#D" n="32"/>distincta mensura ab ea qua mensuratur esse
+                diui<lb ed="#D" n="33" break="no"/>num, quamuis probabile sit oppositum. Probatur.
+                <lb ed="#D" n="34"/>Haec conclusio habet duas partes, &amp; ad primae
+                ex<lb ed="#D" n="35" break="no"/>positionem nota, quod sicut tempus primo &amp; per
+                <lb ed="#D" n="36"/>se, &amp; adaequate mensurat motum regularissimum
+                <lb ed="#D" n="37"/>primi mobilis, secundario vero &amp; veluti inadaequate
+                <lb ed="#D" n="38"/>mensurat omnes alios motus inferiores: ita
+                aeterni<lb ed="#D" n="39" break="no"/>tas primo &amp;per se &amp;adequate mensurat durationem
+                <lb ed="#D" n="40"/>diuini esse, &amp; eius operationem quae regularissima
+                <lb ed="#D" n="41"/>est, secundario vero inadaequate mensurat
+                participa<lb ed="#D" n="42" break="no"/>tionem diuini esse, &amp; diuinae operationis. Ex quo
+                <lb ed="#D" n="43"/>sequitur, quod secundum istum modum dicendi,
+                <lb ed="#D" n="44"/>cum dicimus aeternitas participata, ille terminus,
+                <lb ed="#D" n="45"/>participata, non se tenet ex parte mensurae, ita vt
+                <lb ed="#D" n="46"/>sit aliqua mensura participata, sed tenet se ex parte
+                <lb ed="#D" n="47"/>rei mensuratae.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3471">
+                Itaque volumus dicere quod visio
+                <lb ed="#D" n="48"/>beata secundario &amp; participatiue mensuratur
+                aeter<lb ed="#D" n="49" break="no"/>nitate Dei. Haec pars sic explicata probatur, nam
+                <lb ed="#D" n="50"/>D. Thom. &amp; omnes Theologi non ponunt nisi
+                <lb ed="#D" n="51"/>tres mensuras, scilicet, tempus, aeuum,
+                aeternita<lb ed="#D" n="52" break="no"/>tem, ergo non est ponenda aliqua alia mensura.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3484">
+                <lb ed="#D" n="53"/>Confirmatur: nam non sunt ponendae mensurae
+                <lb ed="#D" n="54"/>sine necessitudine, sed eadem omnino mensura
+                <lb ed="#D" n="55"/>potest mensurare operationem diuinam &amp;
+                visio<lb ed="#D" n="56" break="no"/>nem beatificam, vt diximus de tempore, ergo.
+                Se<lb ed="#D" n="57" break="no"/>cundo. Visio beatifica est eiusdem ordinis &amp;
+                ratio<lb ed="#D" n="58" break="no"/>nis cum operatione diuina, ergo mensuratur
+                ea<lb ed="#D" n="59" break="no"/>dem mensura. Consequentia bona est. Antecedens
+                <lb ed="#D" n="60"/>probatur. Nam est diuini ordinis &amp; inuariabilis,
+                si<lb ed="#D" n="61" break="no"/>cut operatio diuina. Hanc partem tenet D. Thom.
+                <lb ed="#D" n="62"/>in 4. d. 49. q. 1. art. 2. quaestiuncula. 3 ad tertium.
+                <lb ed="#D" n="63"/>Et Ferra. 3. cont. gent. c. 61. Secunda pars
+                explica<lb ed="#D" n="64" break="no"/>tur: nam sicut visio beata est participatio quaedam
+                <lb ed="#D" n="65"/>diuinae visionis, ita vt in me sit alia visio distincta a
+                <lb ed="#D" n="66"/>visione, qua Deus videt seipsum: ita dicendum est
+                <lb ed="#D" n="67"/>secundum probabilem sententiam, quod alia est
+                <lb ed="#D" n="68"/>mensura, qua mensuratur diuina operatio, alia
+                ve<lb ed="#D" n="69" break="no"/>ro qua mensuratur visio beatifica, quamuis fit
+                il<lb ed="#D" n="70" break="no"/>lius participatio. Haec sententia probatur. Visio
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>beatifica, quamuis sit diuini ordinis inuariabilis, &amp;
+                <lb ed="#D" n="72"/>immutabilis, differunt tamen ex modo habendi
+                il<lb ed="#D" n="73" break="no"/>lam. Nam Deus habet illam per essentiam,
+                crea<lb ed="#D" n="74" break="no"/>tura vero per participationem, ergo alia est mesura
+                <lb ed="#D" n="75"/>qua mensuratur visio beatifica distincta ab illa qua
+                <lb ed="#D" n="76"/>mensuratur Deus.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3541">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="78"/>substantia angeli, &amp; eius visio non habent
+                compa<lb ed="#D" n="79" break="no"/>rationem inter se, nam sunt diuersissimae rationis,
+                <lb ed="#D" n="80"/>ea vero quae sunt diuersae rationis comparari non
+                <lb ed="#D" n="81"/>possunt. Respondetur secundo, quod si habent
+                a<lb ed="#D" n="82" break="no"/>liquam comparationem in ratione immutabilitatis
+                <lb ed="#D" n="83"/>&amp; inuariabilitatis perfectior est visio beatifica quam
+                <lb ed="#D" n="84"/>angelus, non quidem secundum se, nam substantia
+                <lb ed="#D" n="85"/>secundum se perfectior est quolibet accidente, sed
+                <lb ed="#D" n="86"/>est perfectior in ratione immutabilitatis: quoniam
+                <lb ed="#D" n="87"/>visio beata est actus proportionatus naturae
+                diui<lb ed="#D" n="88" break="no"/>nae, immutabilitatis vero actus desumitur per
+                or<lb ed="#D" n="89" break="no"/>dinem ad naturam, cui ille actus est
+                proportiona<lb ed="#D" n="90" break="no"/>tus, natura vero diuina in ratione immutabilitatis
+                <lb ed="#D" n="91"/>excedit omnem creaturam in infinitum, sicut in
+                <lb ed="#D" n="92"/>ratione entis, &amp; ita visio beata cum sit actus
+                pro<lb ed="#D" n="93" break="no"/>portionatus nature diuinae, excedit in
+                immutabili<lb ed="#D" n="94" break="no"/>tate substantiam angeli. Per hoc patet ad secundum
+                <lb ed="#D" n="95"/>argumentum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3586">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium dicitur quod ea, quae mensurantur
+                <lb ed="#D" n="97"/>aeternitate primo &amp;per se debent esse omnino
+                im<lb ed="#D" n="98" break="no"/>mutabilia, quae vero mensurantur secundario &amp;
+                <lb ed="#D" n="99"/>participatiue non oportet quod sint omnino
+                inua<lb ed="#D" n="100" break="no"/>riabilia, sed quod participent immutabilitatem di.
+                <lb ed="#D" n="101"/>uinam, &amp; huiusmodi est visio beata.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3604">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur primo, quod visio
+                <lb ed="#D" n="103"/>Pauli &amp; visio aliorum beatorum, fortassis differunt
+                <lb ed="#D" n="104"/>specie, quantum ad modum: nam visio Pauli fuit
+                <lb ed="#D" n="105"/>per modum transitus &amp; dispositionis: visio vero
+                <lb ed="#D" n="106"/>beatorum est per modum permanentis &amp; habitus.
+                <lb ed="#D" n="107"/>Et ita differunt ex hac parte, quantum ad
+                immuta<lb ed="#D" n="108" break="no"/>bilitatem, &amp; habent diuersas mensuras: nam visio
+                <lb ed="#D" n="109"/>Pauli mensuratur tempore. Est exemplum. Lux
+                so<lb ed="#D" n="110" break="no"/>lis &amp; lux horum inferiorum differunt specie,
+                quan<lb ed="#D" n="111" break="no"/>tum ad modum: quoniam lux est in sole, veluti
+                <lb ed="#D" n="112"/>propria passio, in inferioribus vero est accidens, &amp;
+                <lb ed="#D" n="113"/>non propria passio, &amp; ita lux solis est ex natura sua
+                <lb ed="#D" n="114"/>incorruptibilis &amp; mensuratur aeuo velut ipse sol.
+                <lb ed="#D" n="115"/>Lux vero horum inferiorum est corruptibilis &amp;
+                <lb ed="#D" n="116"/>mensuratur tempore Secundo respondetur, quod
+                <lb ed="#D" n="117"/>visio Pauli, &amp; aliorum beatorum sunt eiusdem
+                spe<lb ed="#D" n="118" break="no"/>cici, inde tamen non sequitur, quod mensurentur
+                <lb ed="#D" n="119"/>cadem mensura, nam corpora caelestia, &amp; inferiora
+                <lb ed="#D" n="120"/>sunt eiusdem speciei, &amp; non differunt nisi
+                acciden<lb ed="#D" n="121" break="no"/>taliter, &amp; tamen caelestia aeuo mensurantur:
+                infe<lb ed="#D" n="122" break="no"/>riora vero tempore: &amp; ita visio Pauli quamuis non
+                <lb ed="#D" n="123"/>differat nisi accidentaliter a visione aliorum
+                bea<lb ed="#D" n="124" break="no"/>torum, mensuratur tempore.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3657">
+                <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum respondetur quod quamuis sint
+                <lb ed="#D" n="126"/>eiusdem speciei charitas viae &amp; patriae, charitas vie
+                <lb ed="#D" n="127"/>mensuratur tempore, charitas vero patriae
+                aeterni<lb ed="#D" n="128" break="no"/>tate. Nam actus &amp; formae supernaturales, in hac
+                <lb ed="#D" n="129"/>vita sunt imperfectae in suo genere quia non habent
+                <lb ed="#D" n="130"/>statum sibi proportionatum, &amp; ideo participant
+                <lb ed="#D" n="131"/>naturam subiecti in quo sunt &amp; sunt
+                transmutabi<lb ed="#D" n="132" break="no"/>les &amp; corruptibiles ex parte subiecti, non ex parte
+                <lb ed="#D" n="133"/>ipsius formae quae incorruptibilis est ex sua natura.
+                <lb ed="#D" n="134"/>In patria vero, quoniam istae formae, habent statum
+                <lb ed="#D" n="135"/>perfectissimum &amp; proportionatum sue nature, ipse
+                <lb ed="#D" n="136"/>perficiunt subiectum &amp; ipsum eleuant ad
+                immuta<lb ed="#D" n="137" break="no"/>bilitatem, &amp; ita non sunt corruptibiles ex parte
+                <lb ed="#D" n="138"/>subiecti. Et hoc est quod dixit D. Tho. 2. 2 q. 24.
+                <lb ed="#D" n="139"/>art. 11. quod charitas in hac vita est corruptibilis
+                <lb ed="#D" n="140"/>lex parte subiecti &amp; habetur amissibiliter quoniam
+                <pb ed="#D" n="151"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>in hac vita cum non habeat statum perfectum, non,
+                <lb ed="#D" n="2"/>replet totam capacitatem subiecti: in patria vero
+                <lb ed="#D" n="3"/>habet statum perfectum, &amp; ideo replet totam
+                ca<lb ed="#D" n="4" break="no"/>pacitatem subiecti &amp; habetur inamissibiliter, &amp; ita
+                <lb ed="#D" n="5"/>in via mensuratur tempore, in patria vero
+                aeterni<lb ed="#D" n="6" break="no"/>tate. Per hoc patet ad confirmationem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3713">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum respondetur, quod sine dubio
+                vi<lb ed="#D" n="8" break="no"/>sio beatifica quantum ad substantiam procedit a
+                <lb ed="#D" n="9"/>principio intrinseco naturaliter, &amp; habet aliquid
+                <lb ed="#D" n="10"/>admixtum naturale. Hac enim ratione dicunt
+                Theo<lb ed="#D" n="11" break="no"/>logi quod actus supernaturales effectiue non
+                au<lb ed="#D" n="12" break="no"/>gent habitus, quoniam habitus est pure
+                superna<lb ed="#D" n="13" break="no"/>turalis, actus vero supernaturalis habet aliquid
+                na<lb ed="#D" n="14" break="no"/>turale admixtum, scilicet substantiam actus: causa
+                <lb ed="#D" n="15"/>vero effectiua debet habere proportionem cum
+                <lb ed="#D" n="16"/>effectu. Nihilominus tamen visio beata
+                mensura<lb ed="#D" n="17" break="no"/>tur aeternitate, quoniam illud naturale admixtum
+                <lb ed="#D" n="18"/>eleuatur vt participet immutabilitatem diuinam.
+                <lb ed="#D" n="19"/>Sicut diximus de Angelo qui videt Deum, qui
+                e<lb ed="#D" n="20" break="no"/>leuatur, vt participet diuinam immutabilitatem.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a26zwp-Dd1e3750">
+          <head xml:id="dbzsth-a26zwp-Hd1e3752">Articulus 6</head>
+          <head xml:id="dbzsth-a26zwp-Hd1e3754" type="question-title">Utrum sit unum aevum tantum</head>
+          <p xml:id="dbzsth-a26zwp-d1e3757">
+            <lb ed="#D" n="21"/>ARTICVLVS. SEXTVS.
+            <lb ed="#D" n="22"/>Vtrum sit vnum aeuum tantum?
+          </p>
+          <div xml:id="dbzsth-a26zwp-Dd1e3764">
+            <head xml:id="dbzsth-a26zwp-Hd1e3766">Summa textus</head>
+            <p xml:id="dbzsth-a26zwp-d1e3768">
+              <lb ed="#D" n="23"/>SVMMA. TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a26zwp-d1e3773">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a26zwp-Dd1e3780">
+            <head xml:id="dbzsth-a26zwp-Hd1e3782">Commentarium</head>
+            <p xml:id="dbzsth-a26zwp-d1e3784">
+              <lb ed="#D" n="25"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a26zwp-Dd1e3789">
+              <head xml:id="dbzsth-a26zwp-Hd1e3791">Dubium 1</head>
+              <head xml:id="dbzsth-a26zwp-Hd1e3793" type="question-title">An conclusio sit vera</head>
+              <p xml:id="dbzsth-a26zwp-d1e3796">
+                <lb ed="#D" n="26"/>Circa quam dubitatur primo &amp; videtur quod
+                <lb ed="#D" n="27"/>sit falsa. Primo, mensura debet esse nota ei
+                <lb ed="#D" n="28"/>qui mensuratur &amp; vtitur illa: sed magis nota est
+                in<lb ed="#D" n="29" break="no"/>feriori Angelo eius duratio quam duratio supremi
+                <lb ed="#D" n="30"/>Angeli, ergo eius duratio est mensura &amp; non
+                du<lb ed="#D" n="31" break="no"/>ratio supremi Angeli, ac subinde non est vnicum
+                <lb ed="#D" n="32"/>aeuum, sed multa.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3814">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Secundum probabilem sententiam
+                <lb ed="#D" n="34"/>D. Grego. Lucifer fuit supremus angelus: sed
+                ab<lb ed="#D" n="35" break="no"/>surdum est dicere quod Lucifer sit mensura
+                ani<lb ed="#D" n="36" break="no"/>mae Christi &amp; beatorum Angelorum, ergo.
+                Con<lb ed="#D" n="37" break="no"/>firmatur. Angeli qui ceciderunt manserunt
+                inte<lb ed="#D" n="38" break="no"/>gri in suis naturalibus: sed Lucifer erat supremus
+                <lb ed="#D" n="39"/>Angelus in naturalibus secundum istam
+                senten<lb ed="#D" n="40" break="no"/>tiam, ergo est mensura, quod videtur absurdum.
+                <lb ed="#D" n="41"/>Tertio. Angelus inferior est infinitus in
+                duratio<lb ed="#D" n="42" break="no"/>ne, ergo non est mensurabilis aliqua mensura saltim
+                <lb ed="#D" n="43"/>extrinseca. Consequentia patet, nam infinitum non
+                <lb ed="#D" n="44"/>est mensurabile praecipue mensura extrinseca.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3844">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Si aeuum ponitur in supremo Angelo
+                <lb ed="#D" n="46"/>sequitur quod aeuum sit ens rationis, consequens
+                <lb ed="#D" n="47"/>falsum est, ergo. Probatur sequela. Id quod potest
+                <lb ed="#D" n="48"/>aduenire, subiecto sine subiecti mutatione est ens
+                <lb ed="#D" n="49"/>rationis, nam ens reale si aduenit, mutat subiectum:
+                <lb ed="#D" n="50"/>Sed si aeuum ponatur in supremo Angelo, potest
+                <lb ed="#D" n="51"/>aduenire sine subiecti mutatione, nam si Deus
+                mo<lb ed="#D" n="52" break="no"/>do anihilet angelum supremum, aeuum erit in alio
+                <lb ed="#D" n="53"/>Angelo, &amp; tamen per solam annihilationem
+                alte<lb ed="#D" n="54" break="no"/>rius, sine ipsius mutatione, ergo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3870">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Item, si Deus crearet alium superiorem
+                Ange<lb ed="#D" n="56" break="no"/>lum, aeuum desineret esse in inferiori per solam
+                <lb ed="#D" n="57"/>creationem alterius, sine mutatione inferioris, ergo
+                <lb ed="#D" n="58"/>est ens rationis.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3882">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Item arguitur vltimo, in eisdem casibus sequitur
+                <lb ed="#D" n="60"/>quod non sit vnum aeuum tantum, sed multa, hoc
+                <lb ed="#D" n="61"/>est falsum, ergo. Sequela probatur. AEuum, quod
+                <lb ed="#D" n="62"/>erat in Angelo inferiori identificatur cum
+                duratio<lb ed="#D" n="63" break="no"/>ne illius in esse, ergo non potest esse idem aeuum,
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="64"/>cum eo quod modo est in Angelo de nouo creato,
+                <lb ed="#D" n="65"/>nam aeuum, quod modo est in tali Angelo,
+                identifi<lb ed="#D" n="66" break="no"/>catur cum duratione illius in suo esse, duratio vero
+                <lb ed="#D" n="67"/>vnius Angeli in esse, &amp; duratio alterius
+                distinguun<lb ed="#D" n="68" break="no"/>tur tanquam res a re. Confirmatur &amp; explicatur.
+                <lb ed="#D" n="69"/>Esse angeli creati de nouo, &amp; esse angeli qui antea
+                <lb ed="#D" n="70"/>erat supremus distinguuntur tanquam res a re,
+                er<lb ed="#D" n="71" break="no"/>go durationes in esse distinguuntur tanquam res a
+                <lb ed="#D" n="72"/>re, ergo non possunt identificari cum vno aeuo
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3918">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Propter haec argumenta Durand. in 2. distin. 2
+                <lb ed="#D" n="74"/>q. 5. tenet quod non est vnum aeuum tantum, sed
+                <lb ed="#D" n="75"/>tot sunt aeua quot Angeli. Eandem sententiam
+                te<lb ed="#D" n="76" break="no"/>net AEgidius Rom. vt refert Capreolus in eadem
+                <lb ed="#D" n="77"/>distinctione &amp; q.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3932">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Nihilominus tamen conclusio D. Thom, est
+                <lb ed="#D" n="79"/>certissima &amp; est omnium Theologorum. Et
+                proba<lb ed="#D" n="80" break="no"/>tur ratione. Primum in vnoquoque genere est
+                cau<lb ed="#D" n="81" break="no"/>sa &amp; mensura reliquorum, vt docet Aristoteles 10.
+                Me<lb ed="#D" n="82" break="no"/>tap. tex. 2. sed supremus Angelus est primus in illo
+                <lb ed="#D" n="83"/>genere, ergo est mensura omnium aliorum.
+                Con<lb ed="#D" n="84" break="no"/>firmatur, supremus Angelus est simplicissimus
+                ma<lb ed="#D" n="85" break="no"/>xime vniformis in duratione &amp; operatione, ergo
+                <lb ed="#D" n="86"/>est mensura aliorum. Patet consequentia. Nam
+                <lb ed="#D" n="87"/>mensura reducitur ad vnitatem. Secundo, motus
+                <lb ed="#D" n="88"/>primi mobilis est mensura reliquorum: quoniam
+                <lb ed="#D" n="89"/>regularissimus est &amp; maxime vniformis, sed
+                Ange<lb ed="#D" n="90" break="no"/>lus supremus est regularissimus &amp; habet maximam
+                <lb ed="#D" n="91"/>vniformitatem, ergo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3966">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumentum primum respondetur, quod
+                <lb ed="#D" n="93"/>ad rationem mensurae sat est quod sit notior
+                secun<lb ed="#D" n="94" break="no"/>dum suam naturam, non autem oportet quod sit
+                <lb ed="#D" n="95"/>notior ei qui vtitur illa. Nam quoad nos notiores
+                <lb ed="#D" n="96"/>sunt motus horum inferiorum quam motus primi
+                <lb ed="#D" n="97"/>mobilis, &amp; tamen motus primi mobilis est
+                mensu<lb ed="#D" n="98" break="no"/>ra nostra. Satis igitur est ad rationem mensurae,
+                <lb ed="#D" n="99"/>quod sit nota ei, qui vtitur illa &amp; sit regula
+                perfe<lb ed="#D" n="100" break="no"/>ctissima in illo genere, in ordine ad quam
+                desumi<lb ed="#D" n="101" break="no"/>tur perfectio aliorum.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e3991">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum dicitur, quod Lucifer quamuis
+                <lb ed="#D" n="103"/>manserit integer in naturalibus, tamen aliquo
+                mo<lb ed="#D" n="104" break="no"/>do mutatus est in ipsis per peccatum, quia est
+                affe<lb ed="#D" n="105" break="no"/>ctus peccato, &amp; ita dicunt sancti, quod non mansit
+                <lb ed="#D" n="106"/>ita regularis &amp; vniformis &amp; inuariabilis sicuti
+                an<lb ed="#D" n="107" break="no"/>tea. Secundo dicitur quod si antea aeuum erat in
+                <lb ed="#D" n="108"/>Angelo peccante, existimo quod post peccatum
+                <lb ed="#D" n="109"/>mansit in illo, nam vniformitas in duratione non
+                <lb ed="#D" n="110"/>est mutata per peccatum: sed mansit ita vniformis
+                <lb ed="#D" n="111"/>in esse sicut antea: item erat suprema species
+                An<lb ed="#D" n="112" break="no"/>gelorum, &amp; per peccatum non est ablata species,
+                <lb ed="#D" n="113"/>ergo mansit mensura aliorum in esse.
+                Confirma<lb ed="#D" n="114" break="no"/>tur. Homo quamuis habeat peccatum semper est
+                <lb ed="#D" n="115"/>mensura aliorum animalium, quoniam est
+                perfe<lb ed="#D" n="116" break="no"/>ctissima species, ergo idem erit de Angelo
+                supre<lb ed="#D" n="117" break="no"/>mo. Nec est inconueniens dicere, quod Lucifer sit
+                <lb ed="#D" n="118"/>mensura animae Christi &amp; aliorum Angelorum
+                <lb ed="#D" n="119"/>beatorum, quantum ad durationem in esse
+                natu<lb ed="#D" n="120" break="no"/>rali. Et per hoc patet ad confirmationem.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e4037">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur quod etiam si
+                Ange<lb ed="#D" n="122" break="no"/>lus sit infinitus in duratione, potest mensurari
+                men<lb ed="#D" n="123" break="no"/>sura, quae habeat infinitatem, quod vero illa
+                men<lb ed="#D" n="124" break="no"/>sura sit intrinseca, vel extrinseca, impertinens est.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e4049">
+                <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum dicitur, quod aliqua sunt entia
+                <lb ed="#D" n="126"/>tam minime entitatis praecipue respectiua, quae
+                <lb ed="#D" n="127"/>possunt aduenire subiecto &amp; desinere esse in
+                sub<lb ed="#D" n="128" break="no"/>iecto sine subiecti mutatione, per ordinem ad
+                <lb ed="#D" n="129"/>aliquod extrinsecum, sicut idem actus externus
+                di<lb ed="#D" n="130" break="no"/>citur bonus &amp; malus per ordinem ad legem
+                extrin<lb ed="#D" n="131" break="no"/>secam sine ipsius actus mutatione: ita dicendum est
+                <lb ed="#D" n="132"/>de aeuo.
+              </p>
+              <p xml:id="dbzsth-a26zwp-d1e4070">
+                <lb ed="#D" n="133"/>Ad vltimum dico primo, quod illud non est contra
+                <pb ed="#D" n="152"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>conclusionem D. T h. nam D. Th. solum dicit, quod
+                <lb ed="#D" n="2"/>solum est vnicum aeuum, &amp; semper habet verum
+                <lb ed="#D" n="3"/>quod est vnicum aeuum, nam etiam si creetur
+                an<lb ed="#D" n="4" break="no"/>gelus perfectior solum erit vnicum aeuum in illo.
+                <lb ed="#D" n="5"/>Secundo respondetur, esse probabile, quod si Deus
+                <lb ed="#D" n="6"/>crearet alium angelum superiorem, vel annihilaret
+                <lb ed="#D" n="7"/>supremum, semper maneret idem aeuum. Nam illa
+                <lb ed="#D" n="8"/>variatio esset materialis, non formalis, quia
+                subie<lb ed="#D" n="9" break="no"/>ctum formale aeui est esse regularissimum &amp;
+                maxi<lb ed="#D" n="10" break="no"/>me vniforme: hoc autem semper manet subiectum
+                <lb ed="#D" n="11"/>aeui, variatur tamen materialiter quoniam hoc esse
+                <lb ed="#D" n="12"/>maxime vniforme, modo est in vno angelo, postea
+                <lb ed="#D" n="13"/>in alio. Sicut idem locus numero est, si habeat
+                su<lb ed="#D" n="14" break="no"/>perficiem aquae siue aeris: quoniam illa variatio
+                su<lb ed="#D" n="15" break="no"/>perficierum est materialis, non formalis, &amp; manet
+                <lb ed="#D" n="16"/>semper idem subiectum formale, scilicet
+                superfi<lb ed="#D" n="17" break="no"/>cies sub tali distantia, &amp; sicut non est inconueniens,
+                <lb ed="#D" n="18"/>quod idem numero locus identificetur modo cum
+                <lb ed="#D" n="19"/>superficie aquae, &amp; postea cum superficie aeris,
+                <lb ed="#D" n="20"/>ita non est inconueniens, quod idem numero
+                ae<lb ed="#D" n="21" break="no"/>uum identificetur modo cum esse vnius angeli, &amp;
+                <lb ed="#D" n="22"/>postea cum esse alterius. Et per hoc patet ad
+                con<lb ed="#D" n="23" break="no"/>firmationem.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,828 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 25</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 25</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="405"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c1z6bh"><!-- p2p2q25 -->
+        <head xml:id="dbzsth-c1z6bh-Hd1e101">Quaestio 25</head>
+        <head xml:id="dbzsth-c1z6bh-Hd1e103" type="question-title">De obiecto caritatis</head>
+        <p xml:id="dbzsth-c1z6bh-d1e106">
+          <lb ed="#D" n="87"/>QUAESTIO XXU.
+          <lb ed="#D" n="88"/>De obiecto charitatis.
+        </p>
+        <p xml:id="dbzsth-c1z6bh-d1e113">
+          <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Tota haec quaestio accommodata est Concionatoribus.
+          <lb ed="#D" n="90"/>Deinde considerandum est de obiecto
+          chari<lb ed="#D" n="91" break="no"/>tatis.
+          <lb ed="#D" n="92"/>Circa quod duo consideranda occurrunt.
+          Pri<lb ed="#D" n="93" break="no"/>mo quidem de his, quae sunt ex charitate diligenda.
+          <lb ed="#D" n="94"/>Secundo, de ordine diligendorum.
+        </p>
+        <div xml:id="dbzsth-c1z6bh-Dd1e130">
+          <head xml:id="dbzsth-c1z6bh-Hd1e132">Articulus 1</head>
+          <head xml:id="dbzsth-c1z6bh-Hd1e134" type="question-title">Utrum dilectio caritatis sistat in Deo, an se extendat etiam ad proximum</head>
+          <p xml:id="dbzsth-c1z6bh-d1e137">
+            <lb ed="#D" n="95"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="96"/>Vtrum dilectio charitatis sistat in Deo, an se
+            <lb ed="#D" n="97"/>extendat etiam ad proximum?
+          </p>
+          <div xml:id="dbzsth-c1z6bh-Dd1e146">
+            <head xml:id="dbzsth-c1z6bh-Hd1e148">Summa textus</head>
+            <p xml:id="dbzsth-c1z6bh-d1e150">
+              <lb ed="#D" n="98"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e155">
+              <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="initial"/> Onclusio est. Habitus charitatis se extendit ad
+              dile<lb ed="#D" n="100" break="no"/>ctionem Dei, &amp; proximi. Ratio est. Quia idem est
+              <lb ed="#D" n="101"/>specie actus, quo diligitur Deus &amp; proximus, quia
+              <lb ed="#D" n="102"/>eadem ratio formalis est diligendi.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1z6bh-Dd1e170">
+          <head xml:id="dbzsth-c1z6bh-Hd1e172">Articulus 2</head>
+          <head xml:id="dbzsth-c1z6bh-Hd1e174" type="question-title">Utrum caritas sit ex caritate diligenda</head>
+          <p xml:id="dbzsth-c1z6bh-d1e177">
+            <lb ed="#D" n="103"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="104"/>Vtrum charitas sit ex charitate diligenda?
+          </p>
+          <div xml:id="dbzsth-c1z6bh-Dd1e184">
+            <head xml:id="dbzsth-c1z6bh-Hd1e186">Summa textus</head>
+            <p xml:id="dbzsth-c1z6bh-d1e188">
+              <lb ed="#D" n="105"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e193">
+              <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="initial"/> onclusio est, quod charitas ex charitate
+              diligi<lb ed="#D" n="107" break="no"/>tur, non vt amicus, cui volumus bonum, sed vt
+              <lb ed="#D" n="108"/>bonum maximum, quod volumus amico Deo.
+              om<lb ed="#D" n="109" break="no"/>ni a patent in litera.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1z6bh-Dd1e207">
+          <head xml:id="dbzsth-c1z6bh-Hd1e209">Articulus 3</head>
+          <head xml:id="dbzsth-c1z6bh-Hd1e211" type="question-title">Utrum etiam creaturae irrationales sint ex caritate diligenda</head>
+          <p xml:id="dbzsth-c1z6bh-d1e214">
+            <pb ed="#D" n="406"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="2"/>Vtrum etiam creaturae irrationales sint
+            <lb ed="#D" n="3"/>ex charitate diligenda?
+          </p>
+          <div xml:id="dbzsth-c1z6bh-Dd1e227">
+            <head xml:id="dbzsth-c1z6bh-Hd1e229">Summa textus</head>
+            <p xml:id="dbzsth-c1z6bh-d1e231">
+              <lb ed="#D" n="4"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e236">
+              <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="initial"/> Onclusio est, quod ex charitate possumus eas diligere
+              <lb ed="#D" n="6"/>non vt amicum, cui volumus bonum, sed vt
+              bo<lb ed="#D" n="7" break="no"/>na, quae volumus amico ad honorem Dei, &amp;
+              vti<lb ed="#D" n="8" break="no"/>itatem proximi.
+              <lb ed="#D" n="9"/>Vide si vis Caietanum circa hos tres articulos. Sed ex ijs,
+              <lb ed="#D" n="10"/>quae supra. q. 23-arti. 5. diximus, soluentur difficultates
+              ho<lb ed="#D" n="11" break="no"/>um articulorum.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1z6bh-Dd1e257">
+          <head xml:id="dbzsth-c1z6bh-Hd1e259">Articulus 4</head>
+          <head xml:id="dbzsth-c1z6bh-Hd1e261" type="question-title">Utrum homo debeat seipsum ex caritate diligere</head>
+          <p xml:id="dbzsth-c1z6bh-d1e264">
+            <lb ed="#D" n="12"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="13"/>Vtrum homo debeat seipsum ex
+            <lb ed="#D" n="14"/>charitate diligere.
+          </p>
+          <div xml:id="dbzsth-c1z6bh-Dd1e273">
+            <head xml:id="dbzsth-c1z6bh-Hd1e275">Summa textus</head>
+            <p xml:id="dbzsth-c1z6bh-d1e277">
+              <lb ed="#D" n="15"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e282">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="initial"/> Rima conclusio. Si charitas consideretur, ut habet
+              ra<lb ed="#D" n="17" break="no"/>tionem amicitiae, non est ad seipsum. Ratio est. Quia
+              <lb ed="#D" n="18"/>amicitia est ad alium: sed ad seipsum est aliquid
+              ma<lb ed="#D" n="19" break="no"/>ius, quam amicitia.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e294">
+              <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Si consideretur secundam propriam
+              <lb ed="#D" n="21"/>rationem, prout est amicitia hominis ad Deum principaliter,
+              <lb ed="#D" n="22"/>&amp; ex consequenti ad ea, quae sunt Dei, sic homo seipsum ex
+              <lb ed="#D" n="23"/>charitate diligit.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e306">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Nota ex Caietano, qu'od homo seipsum diligit tanquam
+              <lb ed="#D" n="25"/>amicum Dei, pioximum vero, vt amicum Dei &amp; suum.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1z6bh-Dd1e316">
+          <head xml:id="dbzsth-c1z6bh-Hd1e318">Articulus 5</head>
+          <head xml:id="dbzsth-c1z6bh-Hd1e320" type="question-title">Utrum homo debeat corpus suum ex caritate diligere</head>
+          <p xml:id="dbzsth-c1z6bh-d1e323">
+            <lb ed="#D" n="26"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="27"/>Ftrum homo debeat corpus suum ex
+            cha<lb ed="#D" n="28" break="no"/>ritate diligere?
+          </p>
+          <div xml:id="dbzsth-c1z6bh-Dd1e332">
+            <head xml:id="dbzsth-c1z6bh-Hd1e334">Summa textus</head>
+            <p xml:id="dbzsth-c1z6bh-d1e336">
+              <lb ed="#D" n="29"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e341">
+              <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua. Et vide literam.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1z6bh-Dd1e348">
+            <head xml:id="dbzsth-c1z6bh-Hd1e350">Commentarium</head>
+            <p xml:id="dbzsth-c1z6bh-d1e352">
+              <lb ed="#D" n="31"/>COMMENTARIV M.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e357">
+              <lb ed="#D" n="32"/>Ota, quod poena, quam S. Thomas ait, non
+              de<lb ed="#D" n="33" break="no"/>bere nos diligere, est illa, quae ad peccatum
+              <lb ed="#D" n="34"/>allicit, vt motus concupiscentiae aduersus rationem
+              <lb ed="#D" n="35"/>At vero sunt aliae poenae, vt mors, quae
+              amplecten<lb ed="#D" n="36" break="no"/>da est propter Christum, &amp; similiter ieiunia, &amp;
+              fla<lb ed="#D" n="37" break="no"/>gella, quae nos eligimus.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1z6bh-Dd1e375">
+          <head xml:id="dbzsth-c1z6bh-Hd1e377">Articulus 6</head>
+          <head xml:id="dbzsth-c1z6bh-Hd1e379" type="question-title">Utrum peccatores sint ex caritate diligendi</head>
+          <p xml:id="dbzsth-c1z6bh-d1e382">
+            <lb ed="#D" n="38"/>ARTICVLVS SEXTVS.
+            <lb ed="#D" n="39"/>Vtrum peccatores sint ex charitate diligendi.
+          </p>
+          <div xml:id="dbzsth-c1z6bh-Dd1e389">
+            <head xml:id="dbzsth-c1z6bh-Hd1e391">Summa textus</head>
+            <p xml:id="dbzsth-c1z6bh-d1e393">
+              <lb ed="#D" n="40"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e398">
+              <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="initial"/> Onclusio est. Debemus in peccatoribus odisse, quod
+              <lb ed="#D" n="42"/>peccatores sunt; &amp; diligere, quod homines sunt
+              bea<lb ed="#D" n="43" break="no"/>titudinis capaces.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1z6bh-Dd1e409">
+            <head xml:id="dbzsth-c1z6bh-Hd1e411">Commentarium</head>
+            <p xml:id="dbzsth-c1z6bh-d1e413">
+              <lb ed="#D" n="44"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e418">
+              <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="initial"/> Ic articulus maxime notandus est vt sciamus,
+              <lb ed="#D" n="46"/>quomodo nos gerere debeamus erga pecca.
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="47"/>tores siue amicos, siue extraneos. Vide attente ho
+              <lb ed="#D" n="48"/>in folutionibus argumentorum.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1z6bh-Dd1e434">
+          <head xml:id="dbzsth-c1z6bh-Hd1e436">Articulus 7</head>
+          <head xml:id="dbzsth-c1z6bh-Hd1e438" type="question-title">Utrum peccatores diligant seipsos</head>
+          <p xml:id="dbzsth-c1z6bh-d1e441">
+            <lb ed="#D" n="49"/>ARTICVLVS SEPTIMVS.
+            <lb ed="#D" n="50"/>Vtrum peccatores diligant seipsos?
+          </p>
+          <div xml:id="dbzsth-c1z6bh-Dd1e448">
+            <head xml:id="dbzsth-c1z6bh-Hd1e450">Summa textus</head>
+            <p xml:id="dbzsth-c1z6bh-d1e452">
+              <lb ed="#D" n="51"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e457">
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. omnibus hominibus commune est. ut
+              <lb ed="#D" n="53"/>ament se secundum id, quod aestimant se esse.
+              <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Boni vere se cognoscentes vere
+              <lb ed="#D" n="55"/>se amant.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e470">
+              <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Mali non recte cognoscentes seipsis non
+              <lb ed="#D" n="57"/>vene se amant.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1z6bh-Dd1e479">
+            <head xml:id="dbzsth-c1z6bh-Hd1e481">Commentarium</head>
+            <p xml:id="dbzsth-c1z6bh-d1e483">
+              <lb ed="#D" n="58"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e488">
+              <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="initial"/> Fide de hoc articulo Arist. 9. Ethic. capit. 4. Vbi
+              <lb ed="#D" n="60"/>post multa, quae in rem praesentem faciunt, ait:
+              <lb ed="#D" n="61"/>Enitendum est esse bonos: sic enim quisque &amp; ad
+              <lb ed="#D" n="62"/>seipsum habebit amice, &amp; alijs amicus esse poterit.
+              <lb ed="#D" n="63"/>Quod confirmat Spiritus sancti dictum Eccles. 14.
+              <lb ed="#D" n="64"/>Qui sibi nequam est, cui alij bonus erit, Vide Diu.
+              <lb ed="#D" n="65"/>Augustin. lib. 1. doctrina Christiana, cap. 2 3. &amp;
+              ad<lb ed="#D" n="66" break="no"/>uerte valde cum Caietano quinque signa ex
+              articu<lb ed="#D" n="67" break="no"/>lo ad examinandam conscientiam quotidie.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e511">
+              <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Nota in hoc articulo, quod secunda &amp; tertia
+              <lb ed="#D" n="69"/>conclusio non sunt intelligendae de cognitione
+              spe<lb ed="#D" n="70" break="no"/>culatiua. Nam sic etiam mali sciunt rationem esse
+              <lb ed="#D" n="71"/>praestantiorem portionem, quam appetitum
+              sensi<lb ed="#D" n="72" break="no"/>tiuum. Sed loquitur D. Thomas de cognitione, quae
+              <lb ed="#D" n="73"/>est practica aestimatio.
+            </p>
+            <div xml:id="dbzsth-c1z6bh-Dd1e528">
+              <head xml:id="dbzsth-c1z6bh-Hd1e530">Dubium 1</head>
+              <head xml:id="dbzsth-c1z6bh-Hd1e532" type="question-title">Uter magis diligat corpus suum, iustus an peccator</head>
+              <p xml:id="dbzsth-c1z6bh-d1e535">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Sed est hic vnum dubium breue, vtile, &amp;
+                cutio<lb ed="#D" n="75" break="no"/>sum, vter magis diligat corpus suum iustus an
+                pec<lb ed="#D" n="76" break="no"/>cator. Videtur quod peccator suum corpus magis
+                <lb ed="#D" n="77"/>diligat.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e547">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Primo. Quia amat animam suam in hoc
+                mun<lb ed="#D" n="79" break="no"/>do: iustus autem odit animam suam in hoc mundo.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e555">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Peccator habet illa quinque, &amp;
+                exer<lb ed="#D" n="81" break="no"/>cet erga corpus suum: iustus autem non ita, ergoiste
+                <lb ed="#D" n="82"/>minus diligit corpus suum, quam ille.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e566">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc si distinguamus de amore, facilis est
+                so<lb ed="#D" n="84" break="no"/>lutio. Nam amore recto secundum rationem
+                mani<lb ed="#D" n="85" break="no"/>festum est, quod peccatores non amant corpora
+                <lb ed="#D" n="86"/>sua: quin faciunt eis malum tam praesens, quam
+                fu<lb ed="#D" n="87" break="no"/>turum: praesens quidem, quia bonum inferioris est
+                <lb ed="#D" n="88"/>subijci superiori: in futurum autem, quia praeparant
+                <lb ed="#D" n="89"/>ad ignem inferni. Iusti vero e contrario subijciunt
+                <lb ed="#D" n="90"/>rationi corpus, &amp; ad vitam immortalem illud
+                di<lb ed="#D" n="91" break="no"/>sponunt. Si autem loquamur de amore, qui est
+                pas<lb ed="#D" n="92" break="no"/>sio appetitus inclinans ad bona sensualia praesentia
+                <lb ed="#D" n="93"/>absque termino a ratione constituto, patet etiam,
+                <lb ed="#D" n="94"/>quod peccatores magis intense amant corpora sua
+                <lb ed="#D" n="95"/>veluti pecora. Sed quia prior modus amandi est
+                <lb ed="#D" n="96"/>pretiosior, &amp; vtilior corpori: ideo simpliciter
+                lo<lb ed="#D" n="97" break="no"/>quendo iustus magis diligit corpus suum, quam
+                <lb ed="#D" n="98"/>peccator, qui intensius diligit in bonis transitorijs.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e604">
+                <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur; quod
+                <lb ed="#D" n="100"/>Christus dominus non simpliciter dixit, amat: cum
+                <lb ed="#D" n="101"/>addito, scilicet, in hoc mundo, vt Ioannes
+                Euange<lb ed="#D" n="102" break="no"/>lista dixit capit. 12. Iustus autem custodit in vitam
+                <lb ed="#D" n="103"/>aeternam.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e618">
+                <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod peccator
+                ha<lb ed="#D" n="105" break="no"/>bet illa quinque transitorie erga corpus. Iustus
+                er<lb ed="#D" n="106" break="no"/>tem vult corpori maiora bona, &amp; illa exercet hic
+                <lb ed="#D" n="107"/>curando infirmitatem corporis, vt congruat cum
+                <lb ed="#D" n="108"/>mente, &amp; hic, &amp; in aeternum.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1z6bh-Dd1e636">
+          <head xml:id="dbzsth-c1z6bh-Hd1e638">Articulus 8</head>
+          <head xml:id="dbzsth-c1z6bh-Hd1e640" type="question-title">Utrum sit de necessitate caritatis, ut inimici diligantur</head>
+          <p xml:id="dbzsth-c1z6bh-d1e643">
+            <pb ed="#D" n="407"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS OCTAVVS.
+            <lb ed="#D" n="2"/>Vtrum sit de necessitate charitatis, vt
+            <lb ed="#D" n="3"/>inimici diligantur?
+          </p>
+          <div xml:id="dbzsth-c1z6bh-Dd1e656">
+            <head xml:id="dbzsth-c1z6bh-Hd1e658">Summa textus</head>
+            <p xml:id="dbzsth-c1z6bh-d1e660">
+              <lb ed="#D" n="4"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e665">
+              <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Contra charitatem est diligere
+              inimi<lb ed="#D" n="6" break="no"/>cum inquantum est inimicus.
+              <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Ex necessitate charitatis
+              dili<lb ed="#D" n="8" break="no"/>gendus est inimicus inquantum proximus.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e678">
+              <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Non tenetur homo in particulari
+              dili<lb ed="#D" n="10" break="no"/>gere inimicum, nisi in casa, quando alios proximos non
+              <lb ed="#D" n="11"/>inimicos.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e688">
+              <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio. De necessitate charitatis est secundum
+              <lb ed="#D" n="13"/>praeparationem animi habere propositum habituale
+              diligen<lb ed="#D" n="14" break="no"/>di inimicum in singulari, si necessitas occurrerit
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e699">
+              <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Quinta conclusio. Extra casum necessitatis diligere
+              ini<lb ed="#D" n="16" break="no"/>micum est de perfectione charitatis.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e707">
+              <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="indent"/> Optima doctrina huius articuli notetur a
+              concionato<lb ed="#D" n="18" break="no"/>ribus,
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1z6bh-Dd1e717">
+          <head xml:id="dbzsth-c1z6bh-Hd1e719">Articulus 9</head>
+          <head xml:id="dbzsth-c1z6bh-Hd1e721" type="question-title">Utrum sit de necessitate salutis, quod aliquis signa et effectus dilectionis inimico exhibeat</head>
+          <p xml:id="dbzsth-c1z6bh-d1e724">
+            <lb ed="#D" n="19"/>ARTICVLVS NONVS.
+            <lb ed="#D" n="20"/>Vtrum sit de necessitate salutis, quod aliquis signa
+            <lb ed="#D" n="21"/>&amp; effectus dilectionis inimico exhibeat?
+          </p>
+          <div xml:id="dbzsth-c1z6bh-Dd1e733">
+            <head xml:id="dbzsth-c1z6bh-Hd1e735">Summa textus</head>
+            <p xml:id="dbzsth-c1z6bh-d1e737">
+              <lb ed="#D" n="22"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e742">
+              <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Signa vel beneficia dilectionis, qua
+              <lb ed="#D" n="24"/>exhbentur proximis in commani, est de necessitate
+              <lb ed="#D" n="25"/>charitatis, quod etiam inimicis fiant.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e752">
+              <lb ed="#D" n="26"/>Secunda conclusio. Signa &amp; beneficia specialia inimicis
+              <lb ed="#D" n="27"/>exhibere non est de necessitate charitatis, nisi in casu
+              neces<lb ed="#D" n="28" break="no"/>sitatis: est autem de perfectione charitatis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1z6bh-Dd1e762">
+            <head xml:id="dbzsth-c1z6bh-Hd1e764">Commentarium</head>
+            <p xml:id="dbzsth-c1z6bh-d1e766">
+              <lb ed="#D" n="29"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e771">
+              <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="initial"/> Circa hos duos articulos notandum est, quod
+              <lb ed="#D" n="31"/>inimicus potest tripliciter dici. Primo cum
+              re<lb ed="#D" n="32" break="no"/>ciprocatione, vt amicus est amico amicus, sic
+              inimi<lb ed="#D" n="33" break="no"/>cus inimico inimicus. Secundo corriuales solent
+              di<lb ed="#D" n="34" break="no"/>ci inimici, quia pugnant, &amp; contendunt contra se
+              <lb ed="#D" n="35"/>inuicem, etiamsi absque peccato id faciant, vt
+              con<lb ed="#D" n="36" break="no"/>tingit in bello iusto vtraque parte ob ignorantiam,
+              <lb ed="#D" n="37"/>&amp; inter litigantes, Tertio modo dicitur inimicus,
+              <lb ed="#D" n="38"/>qui cum peccato facit aliquod malum proximo. Et
+              <lb ed="#D" n="39"/>isto tertio modo est intelligenda prima conclusio
+              <lb ed="#D" n="40"/>articuli octaui. Alias autem si inimicus non peccat
+              <lb ed="#D" n="41"/>contra Deum, non est contra rationem charitatis
+              ali<lb ed="#D" n="42" break="no"/>quando diligere eius inimicitiam, seu
+              contrarieta<lb ed="#D" n="43" break="no"/>tem, quae bona est, Caeterae vero conclusiones
+              pos<lb ed="#D" n="44" break="no"/>sunt extendi ad inimicum, quouis modo
+              accipia<lb ed="#D" n="45" break="no"/>tur, sicut ad omnem hominem extraneum. Omnes
+              <lb ed="#D" n="46"/>enim assertiones Sancti Thomae eo tendunt, vt
+              <lb ed="#D" n="47"/>ostendant, non esse faciendam differentiam de
+              <lb ed="#D" n="48"/>inimicis magis quam de quouis proximo, vt
+              pro<lb ed="#D" n="49" break="no"/>ximus est.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e818">
+              <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="initial"/> Circa secundam conclusionem articuli octaui
+              <lb ed="#D" n="51"/>quaeritur, an dilectio inimicorum sit in
+              prae<lb ed="#D" n="52" break="no"/>cepto. Videtur, quod non primo. Quia S. Thomas
+              <lb ed="#D" n="53"/>super Matth. cap. 5. ait; Hic incipit Christus ponere
+              <lb ed="#D" n="54"/>concilia moralia: &amp; tamen ibi ait; Diligite i imicos
+              <lb ed="#D" n="55"/>vestros &amp;c. ergo. Confirmatur ex contextu
+              Euan<lb ed="#D" n="56" break="no"/>gelij: Ait enim; Estote ergo perfecti, sicut &amp; Pater
+              <lb ed="#D" n="57"/>vester coelestis, sed perfectio Euangelica non est
+              <lb ed="#D" n="58"/>sub praecepto, ergo.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e841">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Christus dicit: Audistis, quia
+              <lb ed="#D" n="60"/>dictum est antiquis, diliges proximum tuum, &amp;
+              o<lb ed="#D" n="61" break="no"/>dio habebis inimicum tuum, ergo non est
+              praecep<lb ed="#D" n="62" break="no"/>tum saltem naturale aut morale diligendi
+              inimi<lb ed="#D" n="63" break="no"/>cum. Probo consequentiam Quia non sunt in nouo
+              <lb ed="#D" n="64"/>testamento alia praecepta moralia data, quam in
+              <lb ed="#D" n="65"/>veteri.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e863">
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Dilectio inimicorum est res
+              dif<lb ed="#D" n="67" break="no"/>ficillima, vt patet experientia, &amp; ex dicto Aug.
+              <lb ed="#D" n="68"/>Psal 118. concione. 7. in fine illius concionis. Nihil
+              <lb ed="#D" n="69"/>est mirabilius in mandatis Dei, quam diligite
+              ini<lb ed="#D" n="70" break="no"/>micos vestros, hoc est retribuite bona pro malis. Et
+              <lb ed="#D" n="71"/>concione. 9. paulo ante finem asserit, in
+              iustificationi<lb ed="#D" n="72" break="no"/>bus Domini nullam rem esse difficiliorem &amp;
+              mirabi<lb ed="#D" n="73" break="no"/>liorem, quam vt suos quisque diligat inimicos: sed
+              <lb ed="#D" n="74"/>actus heroici non videntur esse in praecepto, ergo.
+              <lb ed="#D" n="75"/>Ad hoc respondetur, &amp; sit
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e888">
+              <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e894">
+              <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Dilectio inimicorum est in praecepto. Probatur
+              <lb ed="#D" n="78"/>ex illo Matthaei. 1. Diligite inimicos vestros, &amp;
+              be<lb ed="#D" n="79" break="no"/>nefacite his, qui oderunt vos, vt sitis filij Patris
+              ve<lb ed="#D" n="80" break="no"/>stri, ergo non est in gratia Dei, qui non diligit
+              ini<lb ed="#D" n="81" break="no"/>micum &amp; 1 Petri. 3. &amp; Roman. 12. Non reddentes
+              <lb ed="#D" n="82"/>malum pro malo, sed e contrario benedicentes. Et
+              <lb ed="#D" n="83"/>infra; Si esurierit inimicus tuus, ciba illum, &amp; si sitit
+              <lb ed="#D" n="84"/>potum da illi Item ex communi sensu Sanctorum
+              <lb ed="#D" n="85"/>&amp; Ecclesiae. Vide Augustin. de sermone Domini in
+              <lb ed="#D" n="86"/>monte super illa verba; diligite inimicos vestros
+              <lb ed="#D" n="87"/>&amp; super prima Canonica Ioan. tract. 8. in Psal. 7. &amp;
+              <lb ed="#D" n="88"/>lib. 1. de doctrina Christiana cap. 22. Et probatur
+              ra<lb ed="#D" n="89" break="no"/>tione, Praeceptum est de dilectione proximi, sed
+              ini<lb ed="#D" n="90" break="no"/>micus est proximus, vt patet Lucae c. 10. ex
+              parabo<lb ed="#D" n="91" break="no"/>la; Homo quidem descendebat, ergo. Confirmatur.
+              <lb ed="#D" n="92"/>Nam proximus est homo capax beatitudinis; sed
+              <lb ed="#D" n="93"/>inimici, dum sunt in hac, vita possunt salutem
+              con<lb ed="#D" n="94" break="no"/>sequi, ergo.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e937">
+              <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+              <lb ed="#D" n="96"/>Hoc praeceptum pertinet ad legem naturalem.
+              <lb ed="#D" n="97"/>Sic Plato naturali lumine doctus docuit li. 28.
+              Dia<lb ed="#D" n="98" break="no"/>logorum. Nulli faciendum est malom etiamsi ab
+              il<lb ed="#D" n="99" break="no"/>lo passus sis iniuriam. Et quamuis Cicero libro. 1.
+              <lb ed="#D" n="100"/>Officiorum capite de iustitia dicat; Primum munus
+              <lb ed="#D" n="101"/>iustitiae est, ne cui quis noceat, nisi lacessitus miuria,
+              <lb ed="#D" n="102"/>intelligendus est, vt ex sequentibus patet, quod
+              se<lb ed="#D" n="103" break="no"/>cundum ordinem iuris potest lacessitus vindictam
+              <lb ed="#D" n="104"/>sumere. Ait enim; In vlciscendo &amp; puniendo est
+              <lb ed="#D" n="105"/>certus modus seruandus. Praeterea; Si hoc
+              prae<lb ed="#D" n="106" break="no"/>ceptum non esset naturale, non esset praeceptum:
+              <lb ed="#D" n="107"/>nam in lege Euangelica nullum est praeceptum
+              o<lb ed="#D" n="108" break="no"/>bligans ad mortale supra praecepta naturalia, nisi
+              <lb ed="#D" n="109"/>praecepta fidei, &amp; sacramentorum, vt prima
+              secun<lb ed="#D" n="110" break="no"/>dae quaestione. 108. articulo. 2. asserunt Magistri.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e975">
+              <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Sed dicet quis, quod est praeceptum nouum
+              <lb ed="#D" n="112"/>charitatis in noua lege, vt diligamus inimicos: Sed
+              <lb ed="#D" n="113"/>tunc arguitur sic. Ipsi infideles inter se tenentur
+              di<lb ed="#D" n="114" break="no"/>ligere inimicos, &amp; exercere hanc dilectionem in
+              ca<lb ed="#D" n="115" break="no"/>su necessitatis dando cibum, aut potum: ergo est
+              <lb ed="#D" n="116"/>praeceptum naturale. Verum est tamen, quod
+              dili<lb ed="#D" n="117" break="no"/>gere ad vitam supernaturalem est supernaturale
+              <lb ed="#D" n="118"/>praeceptum, quod semper obligauit fideles: sed
+              ex<lb ed="#D" n="119" break="no"/>pressum est in Euangelio Ioannis decimotertio:
+              <lb ed="#D" n="120"/>Mandatum nouum do vobis, vt diligatis inuicem,
+              <lb ed="#D" n="121"/>sicut dilexi vos. Vide illic Caietanum. Probatur
+              <lb ed="#D" n="122"/>praeterea conclusio. Praeceptum naturale est: Quod
+              <lb ed="#D" n="123"/>tibi non vis, alteri ne feceris: &amp; quaecunque vultis,
+              <lb ed="#D" n="124"/>vt faciant vobis homines, eadem vos facite illis: sed
+              <pb ed="#D" n="408"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>omnis homo rarionabulitet vult, ne sibi fiat iniuria,
+              <lb ed="#D" n="2"/>vult non fibi reddi malum pro malo a particulari
+              <lb ed="#D" n="3"/>homine, &amp; vt subueniatur sibi in necessitate
+              existen<lb ed="#D" n="4" break="no"/>ti a quouis homine: ergo haec omnia ius naturae
+              <lb ed="#D" n="5"/>postulat.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e1024">
+              <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur, quod
+              <lb ed="#D" n="7"/>Sanctus Thomas ibidem ait, quod est praeceptum
+              <lb ed="#D" n="8"/>in communi diligendi inimicum, vt proximum.
+              <lb ed="#D" n="9"/>Caeterum quod ait, ponere consilia Christum, verum
+              <lb ed="#D" n="10"/>est: sed simul cum praeceptis.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e1039">
+              Ad confirmationem
+              <lb ed="#D" n="11"/>respondetur, quod perfectio charitatis quantum
+              <lb ed="#D" n="12"/>ad sufficientiam annexa est charitati. 1. Ioan. 2. Qui
+              <lb ed="#D" n="13"/>facit verbum eius, in hoc charitas Dei perfecta est:
+              <lb ed="#D" n="14"/>perfectio autem consiliorum non cadit sub
+              prae<lb ed="#D" n="15" break="no"/>cepto.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e1052">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur primo, quod in
+              le<lb ed="#D" n="17" break="no"/>ge non erat tale dictum: Odio habebis inimicum:
+              <lb ed="#D" n="18"/>sed Iudaei intulerant ex eo, quod Leuit. 19.
+              diceba<lb ed="#D" n="19" break="no"/>tur: Diliges amicum, ergo inimicum odio habebis.
+              <lb ed="#D" n="20"/>Quin ex ipsa lege colligitur, quod inimicus esset
+              in<lb ed="#D" n="21" break="no"/>telligendus. Nam Exod. 23. habetur; Si occurreris
+              <lb ed="#D" n="22"/>boni inimici tui, aut asino erranti, reduc eum. Si
+              <lb ed="#D" n="23"/>videris asinum inimici tui iacere sub onere, non
+              <lb ed="#D" n="24"/>pertransibis, sed subleuabis cum eo. Item
+              Prouer<lb ed="#D" n="25" break="no"/>bior. 25. habetur, quod Paulus adducit ad
+              Roma<lb ed="#D" n="26" break="no"/>nos 12. Si esurierit inimicus tuus, ciba illum. Item
+              <lb ed="#D" n="27"/>poterat explicari: Odio habebis inimicum tuum
+              iux<lb ed="#D" n="28" break="no"/>ta primam conclusionem, scilicet, inimicitiam
+              pec<lb ed="#D" n="29" break="no"/>cati, sed ipsum proximum dilige. Item de odio
+              se<lb ed="#D" n="30" break="no"/>cundum ordinem iuris &amp; iustitiae puniendo. Et sic
+              <lb ed="#D" n="31"/>intellige illud Exod 23. Quod si feceris omnia, quae
+              <lb ed="#D" n="32"/>loquor, inimicus ero inimicis, hoc est, vindicabo te
+              <lb ed="#D" n="33"/>de illis.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e1095">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod diligere
+              inimi<lb ed="#D" n="35" break="no"/>cum in communi, &amp; in praeparatione animi, si
+              fue<lb ed="#D" n="36" break="no"/>rit miser in graui necessitate, non est multum
+              diffi<lb ed="#D" n="37" break="no"/>cile comparatione ad difficultatem aliorum
+              man<lb ed="#D" n="38" break="no"/>datorum: eo vel maxime, quod virtus est circa
+              diffi<lb ed="#D" n="39" break="no"/>cile. Sed in casu extra necessitatem pertinet ad
+              per<lb ed="#D" n="40" break="no"/>fectionem consilij Euangelici.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e1114">
+              <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Notandum tamen est hic magnopere, quod in
+              <lb ed="#D" n="42"/>hac materia de dilectione inimicorum aliqua
+              defi<lb ed="#D" n="43" break="no"/>niuntur a Diuo Thoma &amp; Doctoribus licita esse
+              <lb ed="#D" n="44"/>secundum rigorem legis absolute, &amp; secundum se,
+              <lb ed="#D" n="45"/>quae tamen frequenter ex circunstantia, &amp;
+              scanda<lb ed="#D" n="46" break="no"/>lo proprio, vel alieno non sunt licita. v. g. si quis
+              <lb ed="#D" n="47"/>se videt propensum valde ad odium &amp; vindictam,
+              <lb ed="#D" n="48"/>&amp; videt, remedium esse, ne consentiat considerare
+              <lb ed="#D" n="49"/>aliqua bona, quae sunt in inimico, &amp; inclinare cor
+              <lb ed="#D" n="50"/>ad illum, vel orare pro illo, tenetur vti istis
+              reme<lb ed="#D" n="51" break="no"/>dijs non alio praecepto, quam quo tenetur non odisse,
+              <lb ed="#D" n="52"/>vel vindicari. Et per hanc doctrinam soluemus
+              ali<lb ed="#D" n="53" break="no"/>qua dubia circa articulum nonum.
+            </p>
+            <div xml:id="dbzsth-c1z6bh-Dd1e1146">
+              <head xml:id="dbzsth-c1z6bh-Hd1e1148">Dubium 1</head>
+              <head xml:id="dbzsth-c1z6bh-Hd1e1150" type="question-title">An si inimicus occurrat obviam, tenear ego salutare illum verbo aut signo</head>
+              <p xml:id="dbzsth-c1z6bh-d1e1153">
+                <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur enim primo in illo articulo, an si
+                <lb ed="#D" n="55"/>inimicus occurrat obuiam, tencar ego
+                salu<lb ed="#D" n="56" break="no"/>tare illum verbo, aut signo. Et respondent
+                Theo<lb ed="#D" n="57" break="no"/>logi, quod non teneor. Quia illa sunt signa
+                spe<lb ed="#D" n="58" break="no"/>cialia dilectionis: &amp; quia alium proximum non
+                ini<lb ed="#D" n="59" break="no"/>micum non teneor salutare: ergo neque illum. Sed
+                <lb ed="#D" n="60"/>tamen ex circunstantijs aliud postulat charitas.
+                <lb ed="#D" n="61"/>Nam si mea falutatione possum illum
+                reconcilia<lb ed="#D" n="62" break="no"/>re Deo &amp; mihi, nescio quomodo charitas non
+                o<lb ed="#D" n="63" break="no"/>bliget ad hoc: &amp; cum medium sit facile, &amp; sine
+                <lb ed="#D" n="64"/>dispendio mei honoris notabili, quomodo
+                con<lb ed="#D" n="65" break="no"/>ueniet cum charitate illum non salutare: Item ego
+                <lb ed="#D" n="66"/>non puto, signa specialia esse, quae secundum
+                con<lb ed="#D" n="67" break="no"/>suetudinem patriae fiunt tali- personae, verbi gratia,
+                <lb ed="#D" n="68"/>st inimicus meus sit notus mihi, cui ego alias
+                exhi<lb ed="#D" n="69" break="no"/>bebam antea talia signa honorifica, maxime si esset
+                <lb ed="#D" n="70"/>Episcopus seu praelatus meus, vix ego possem
+                dissi<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>mulare absque peccato mortali. Est enim vindicta
+                <lb ed="#D" n="72"/>quaedam haec.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c1z6bh-Dd1e1200">
+              <head xml:id="dbzsth-c1z6bh-Hd1e1202">Dubium 2</head>
+              <head xml:id="dbzsth-c1z6bh-Hd1e1204" type="question-title">An si me salutat inimicus, tenear ego illum resalutare</head>
+              <p xml:id="dbzsth-c1z6bh-d1e1207">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur etiam secundo, an si me salutat
+                ini<lb ed="#D" n="74" break="no"/>micus, tenear ego illum resalutare. Ad hoc
+                <lb ed="#D" n="75"/>respondetur, quod secundam se non magis
+                te<lb ed="#D" n="76" break="no"/>ncor illum resalutare, quam si esset alias amicus,
+                <lb ed="#D" n="77"/>vel pacificus mihi. Vnde si secundum patriae
+                con<lb ed="#D" n="78" break="no"/>suetudinem, vel secundum qualitatem personarum
+                <lb ed="#D" n="79"/>non resalutare habeatur pro notabili contemptu
+                <lb ed="#D" n="80"/>salutantis, esset mortale peccatum. Et dico, quod
+                <lb ed="#D" n="81"/>regulariter loquendo esset mortale non resalutare
+                <lb ed="#D" n="82"/>propter scandalum proximi, quod sequitur. Sed
+                <lb ed="#D" n="83"/>si salutans inimicus est inferioris conditionis
+                no<lb ed="#D" n="84" break="no"/>tabiliter, vt seruus respectu nobilis viri, vel
+                fi<lb ed="#D" n="85" break="no"/>lius respectu patris, vel subditus respectu
+                praela<lb ed="#D" n="86" break="no"/>ti, forte non esset peccatum. In quibus
+                iudican<lb ed="#D" n="87" break="no"/>dis prudentia opus est, &amp; diligenti
+                examinatio<lb ed="#D" n="88" break="no"/>re intentionis: saepe enim sibi mentitur humanus
+                <lb ed="#D" n="89"/>animus.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e1247">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Syluester verbo charitas quaestione. 6. ait, quod
+                <lb ed="#D" n="91"/>si sant alij homines cum inimico, est mortale
+                salu<lb ed="#D" n="92" break="no"/>tare illos relicto inimico propter scandalum. Et
+                <lb ed="#D" n="93"/>bene dicit: quia regulariter loquendo semper est tale
+                <lb ed="#D" n="94"/>scandalum. Similiter dicendum est, dum quaeritur,
+                <lb ed="#D" n="95"/>an tenear cum inimico meo colloqui, &amp;
+                conuersa<lb ed="#D" n="96" break="no"/>ri. Respondetur, quod secundum se, &amp;
+                absolu<lb ed="#D" n="97" break="no"/>te non teneor, etiamsi antea solerem conuersari
+                <lb ed="#D" n="98"/>cum illo. Sed prudentia opus est in huiusmodi
+                ca<lb ed="#D" n="99" break="no"/>sibus. Fit enim saepe, vt alij malum exemplum
+                ac<lb ed="#D" n="100" break="no"/>cipiant, videntes me nolle colloqui cum illo: &amp;
+                <lb ed="#D" n="101"/>ipse magis peccet putans, se a me odio haberi.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e1277">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Sed quid si ex eius conuersatione ego
+                scandali<lb ed="#D" n="103" break="no"/>zor, &amp; pono me in periculo peccandi?
+                Responde<lb ed="#D" n="104" break="no"/>sur, quod potest tunc prudentia constituere
+                me<lb ed="#D" n="105" break="no"/>dium, vt scilicet in publico salutem illum breuiter,
+                <lb ed="#D" n="106"/>&amp; caueam a frequente conuersatione illius.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c1z6bh-Dd1e1293">
+              <head xml:id="dbzsth-c1z6bh-Hd1e1295">Dubium 3</head>
+              <head xml:id="dbzsth-c1z6bh-Hd1e1297" type="question-title">An sit peccatum mortale excipere inimicum a beneficiis communibus</head>
+              <p xml:id="dbzsth-c1z6bh-d1e1300">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur tertio, an sit peccatum mortale
+                ex<lb ed="#D" n="108" break="no"/>cipere inimicum a beneficijs communibus, &amp;
+                <lb ed="#D" n="109"/>videtur, quod non. Quia ea, quae facimus ex
+                libe<lb ed="#D" n="110" break="no"/>rali donatione, possumus conferre, quibus
+                libue<lb ed="#D" n="111" break="no"/>rit: sed ego libere facio gratiam aliquam ciuitati,
+                <lb ed="#D" n="112"/>vel domui: ergo possum excipere inimicum.
+                Simi<lb ed="#D" n="113" break="no"/>liter modo non teneor orare pro aliquo proximo,
+                <lb ed="#D" n="114"/>vel communitate: ergo si oro, possum excipere
+                ini<lb ed="#D" n="115" break="no"/>micum.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e1323">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Pro solutione nota, quod multa non
+                tene<lb ed="#D" n="117" break="no"/>mur facere, quae tamen, si facimus, debemus
+                <lb ed="#D" n="118"/>facere secundum ordinem virtutis, verbi gratia,
+                <lb ed="#D" n="119"/>ego non teneor recitare: at si recito, debeo cum
+                <lb ed="#D" n="120"/>attentione recitare: non teneor inuitare
+                proxi<lb ed="#D" n="121" break="no"/>mum ed prandium: ac si inuito, debeo
+                colloca<lb ed="#D" n="122" break="no"/>re illum in loco secundum suam dignitatem:
+                alio<lb ed="#D" n="123" break="no"/>quin facio illi iniuriam. Sit ergo in nostro
+                pro<lb ed="#D" n="124" break="no"/>posito.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e1346">
+                <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e1353">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Si facio beneficium toti communitati, non
+                <lb ed="#D" n="127"/>possum excipere inimicum: &amp; si excipio, peccoi
+                <lb ed="#D" n="128"/>tum contra charitatem, quia scandalizabitur de
+                <lb ed="#D" n="129"/>nouo; tum etiam est contra iustitiam distributiuam:
+                <lb ed="#D" n="130"/>quia aufero ab illo, quod est sibi debitum,
+                quate<lb ed="#D" n="131" break="no"/>nus est pars communitatis: habet enim ius
+                gauden<lb ed="#D" n="132" break="no"/>di beneficijs communibus. Secus autem est, si qui
+                <lb ed="#D" n="133"/>facit beneficium, sit iudex, vel praelatus, qui potest
+                <lb ed="#D" n="134"/>punire peccatorem excipiendo illum: &amp; sic
+                Ecele<lb ed="#D" n="135" break="no"/>siarum praelati excommunicant rebelles. Tunc
+                e<lb ed="#D" n="136" break="no"/>nim non facit illi iniuriam, si delictum sit tale, vt
+                <lb ed="#D" n="137"/>mereatur priuari tali gratia.
+                <pb ed="#D" n="409"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>SECVNDA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e1389">
+                <lb ed="#D" n="2"/><milestone ed="#D" unit="p" rend="indent"/> Si beneficium fiat multis de communitate, &amp;
+                <lb ed="#D" n="3"/>relinquantur aliqui non inimici, poterunt etiam
+                re<lb ed="#D" n="4" break="no"/>linqui inimici secluso scandalo.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c1z6bh-Dd1e1400">
+              <head xml:id="dbzsth-c1z6bh-Hd1e1402">Dubium 4</head>
+              <head xml:id="dbzsth-c1z6bh-Hd1e1404" type="question-title">An petenti veniam inimico teneatur offensus ostendere signa dilectionis</head>
+              <p xml:id="dbzsth-c1z6bh-d1e1407">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="initial"/> Dubium quartum est, an petenti veniam
+                ini<lb ed="#D" n="6" break="no"/>mico teneatur ostensus ostendere signa
+                dile<lb ed="#D" n="7" break="no"/>ctionis. Respondetur affirmatiue. Quia talis
+                peti<lb ed="#D" n="8" break="no"/>tio ex natura sua facit tempus necessitatis
+                reconci<lb ed="#D" n="9" break="no"/>liationis. Quod si tunc non ostendat, se placari,
+                scan<lb ed="#D" n="10" break="no"/>dalizat de nouo inimicum. Vide infra quaest. 83.
+                ar<lb ed="#D" n="11" break="no"/>ticulo 8. Sed hic arbitrandum est de huiusmodi
+                si<lb ed="#D" n="12" break="no"/>gnis secundum conditionem personarum: &amp; sic
+                <lb ed="#D" n="13"/>maiora, vel minora signa sufficiunt. Nam Dauid
+                <lb ed="#D" n="14"/>quando pepercit Absalon hac lege, vt non videret
+                <lb ed="#D" n="15"/>faciem eius prudenter fecit, vt pater &amp; iudex.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c1z6bh-Dd1e1435">
+              <head xml:id="dbzsth-c1z6bh-Hd1e1437">Dubium 5</head>
+              <head xml:id="dbzsth-c1z6bh-Hd1e1439" type="question-title">An teneatur offensus remittere iniuriam inimico petenti veniam et similiter poenam taxatam per legem</head>
+              <p xml:id="dbzsth-c1z6bh-d1e1442">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="initial"/> Dubium quintum &amp; vltimum est, an teneatur
+                <lb ed="#D" n="17"/>offensus remittere iniuriam inimico petenti
+                <lb ed="#D" n="18"/>veniam, &amp; similiter poenam taxatam per legem. Ad
+                <lb ed="#D" n="19"/>hoc respondetur, quod aliud est considerare ista
+                se<lb ed="#D" n="20" break="no"/>cundum iustitiam, aliud ex charitate.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e1456">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Dico ergo primo, quod cum lex sit iusta, non
+                <lb ed="#D" n="22"/>est malum velle seruari iustitiam absolute loquendo.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e1464">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Dico secundo, quod odium cordis &amp;
+                appeti<lb ed="#D" n="24" break="no"/>tum vindictae ex tali odio tenetur homo deponere.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e1473">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Dico tertio, quod petere potest poenam
+                pecu<lb ed="#D" n="26" break="no"/>niariam sibi debitam secundum legem: sicut ab
+                a<lb ed="#D" n="27" break="no"/>mico vult solui sibi debita.
+              </p>
+              <p xml:id="dbzsth-c1z6bh-d1e1483">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Dico quarto. Difficile est valde, &amp; vix
+                morali<lb ed="#D" n="29" break="no"/>ter loquedo vsu veniet, quod quis nolit condonare
+                <lb ed="#D" n="30"/>poenam corporalem abscissionis manus, aut capitis,
+                <lb ed="#D" n="31"/>&amp; quod careat odio &amp; appetitu vindictae. At vero
+                <lb ed="#D" n="32"/>casus esse posset, vbi id liceret, verbi gratia, si familia
+                <lb ed="#D" n="33"/>offensi manet infamis, nisi puniatur inimicus
+                secun<lb ed="#D" n="34" break="no"/>dum leges. Sed quando aut nullum, aut leue dannum
+                <lb ed="#D" n="35"/>sequitur ex tali condonatione, ego non credam, talem
+                <lb ed="#D" n="36"/>hominem esse in bono statu, nisi condonet quantum
+                <lb ed="#D" n="37"/>in se est, talem poenam. Vide Syluestrum verbo charitas.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1z6bh-Dd1e1511">
+          <head xml:id="dbzsth-c1z6bh-Hd1e1513">Articulus 10</head>
+          <head xml:id="dbzsth-c1z6bh-Hd1e1515" type="question-title">Utrum debeamus angelos caritate diligere</head>
+          <p xml:id="dbzsth-c1z6bh-d1e1518">
+            <lb ed="#D" n="38"/>ARTICVLVS DECIMVS.
+            <lb ed="#D" n="39"/>Vtrum debeamus Angelos charitate diligere?
+          </p>
+          <div xml:id="dbzsth-c1z6bh-Dd1e1525">
+            <head xml:id="dbzsth-c1z6bh-Hd1e1527">Summa textus</head>
+            <p xml:id="dbzsth-c1z6bh-d1e1529">
+              <lb ed="#D" n="40"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e1534">
+              <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Et ratio. Quoniam amicitia
+              <lb ed="#D" n="42"/>charitatis fundatur in communicatione
+              beatitudi<lb ed="#D" n="43" break="no"/>nis aeternae: sed homines communicant cum angelis
+              <lb ed="#D" n="44"/>in participatione beatitudinis aeterna, ergo debent illos ex
+              <lb ed="#D" n="45"/>charitate diligere.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1z6bh-Dd1e1550">
+          <head xml:id="dbzsth-c1z6bh-Hd1e1552">Articulus 11</head>
+          <head xml:id="dbzsth-c1z6bh-Hd1e1554" type="question-title">Utrum debeamus daemones ex caritate diligere</head>
+          <p xml:id="dbzsth-c1z6bh-d1e1557">
+            <lb ed="#D" n="46"/>ARTICVLVS VNDECIMVS.
+            <lb ed="#D" n="47"/>Verum debeamus daemones ex charitate diligere?
+          </p>
+          <div xml:id="dbzsth-c1z6bh-Dd1e1564">
+            <head xml:id="dbzsth-c1z6bh-Hd1e1566">Summa textus</head>
+            <p xml:id="dbzsth-c1z6bh-d1e1568">
+              <lb ed="#D" n="48"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e1573">
+              <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est negatiua. Ratio est. Quia in
+              pecca<lb ed="#D" n="50" break="no"/>toribus debemus ex charitate diligere naturam: sed
+              <lb ed="#D" n="51"/>in daemonibus natura est per peccatum deformata,
+              er<lb ed="#D" n="52" break="no"/>go non debemus illos ex charitate diligere.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e1585">
+              <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Quamuis non possumus daemones
+              dili<lb ed="#D" n="54" break="no"/>gere sicut ad quem habetur amicitia: possumus tamen illos
+              <lb ed="#D" n="55"/>ex charitate diligere volentes, illos spiritus in suis
+              narara<lb ed="#D" n="56" break="no"/>libus permanere ad gloriam Deissicut ex charitate diligimus
+              <lb ed="#D" n="57"/>creaturas irrationales, inquantum volumus eas permanere
+              <lb ed="#D" n="58"/>ad gloriam Dei, &amp; vtilitatem hominum.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1z6bh-Dd1e1604">
+          <head xml:id="dbzsth-c1z6bh-Hd1e1606">Articulus 12</head>
+          <head xml:id="dbzsth-c1z6bh-Hd1e1608" type="question-title">Utrum convenienter enumerentur quatuor ex caritate diligenda, scilicet Deus, proximus, corpus nostrum et nosipsi</head>
+          <p xml:id="dbzsth-c1z6bh-d1e1611">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="59"/>ARTICVLVS DVODECIMVS.
+            <lb ed="#D" n="60"/>Vtrum conuenienter enumerentur quatuor ex charitate
+            <lb ed="#D" n="61"/>diligenda, scilicet Deus, proximus, corpus
+            no<lb ed="#D" n="62" break="no"/>strum, &amp; nosipsi?
+          </p>
+          <div xml:id="dbzsth-c1z6bh-Dd1e1624">
+            <head xml:id="dbzsth-c1z6bh-Hd1e1626">Summa textus</head>
+            <p xml:id="dbzsth-c1z6bh-d1e1628">
+              <lb ed="#D" n="63"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1z6bh-d1e1633">
+              <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua, cuius sufficientia patet
+              ma<lb ed="#D" n="65" break="no"/>nifeste in articulo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

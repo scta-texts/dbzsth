@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 31</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 31</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="437"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c24luf"><!-- p2p2q31 -->
+        <head xml:id="dbzsth-c24luf-Hd1e101">Quaestio 31</head>
+        <head xml:id="dbzsth-c24luf-Hd1e103" type="question-title">De beneficentia</head>
+        <p xml:id="dbzsth-c24luf-d1e106">
+          <lb ed="#D" n="81"/>QUAESTIO XXXI.
+          <lb ed="#D" n="82"/>De Beneficentia.
+        </p>
+        <p xml:id="dbzsth-c24luf-d1e113">
+          <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est de exterioribus
+          a<lb ed="#D" n="84" break="no"/>ctibus vel effectibus charitatis. Et primo de
+          <lb ed="#D" n="85"/>beneficentia: secundo, de cleemosyna, quae est
+          quae<lb ed="#D" n="86" break="no"/>dam pars beneficentiae: tertio, de correctione
+          fra<lb ed="#D" n="87" break="no"/>terna, quae est quaedam eleemosyna.
+        </p>
+        <div xml:id="dbzsth-c24luf-Dd1e127">
+          <head xml:id="dbzsth-c24luf-Hd1e129">Articulus 1</head>
+          <head xml:id="dbzsth-c24luf-Hd1e131" type="question-title">Utrum beneficentia sit actus caritatis</head>
+          <p xml:id="dbzsth-c24luf-d1e134">
+            <lb ed="#D" n="88"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="89"/>Vtrum beneficentia sit actus charitatis?
+          </p>
+          <div xml:id="dbzsth-c24luf-Dd1e141">
+            <head xml:id="dbzsth-c24luf-Hd1e143">Summa textus</head>
+            <p xml:id="dbzsth-c24luf-d1e145">
+              <lb ed="#D" n="90"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c24luf-d1e150">
+              <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Beneficentia secundum communem
+              ra<lb ed="#D" n="92" break="no"/>tionem est actus amicitia vel charitatis. Ratio est.
+              <lb ed="#D" n="93"/>Quia in actu dilectionis includitur beneuolentia,
+              <lb ed="#D" n="94"/>voluntas vero est factiua eorum, quae vult, si facultas
+              ad<lb ed="#D" n="95" break="no"/>sit, ergo, &amp;c.
+            </p>
+            <p xml:id="dbzsth-c24luf-d1e164">
+              <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio si benefaciam alicui secundum
+              ali<lb ed="#D" n="97" break="no"/>quam rationem specialem, potest pertinere ad aliam
+              virtu<lb ed="#D" n="98" break="no"/>tem. 7 quod. dare pecuniam proximo non pertinet ad aliquam
+              <lb ed="#D" n="99"/>virtutem, at si des, quia debes, est actus iustitiae; &amp; si des
+              <lb ed="#D" n="100"/>quia proximus patitur miseriam, est actus misericordiae, si
+              <lb ed="#D" n="101"/>autem quia est amicus, est actus amicitiae vel charitatis, &amp;
+              <lb ed="#D" n="102"/>ita est proprie beneficentia.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c24luf-Dd1e184">
+            <head xml:id="dbzsth-c24luf-Hd1e186">Commentarium</head>
+            <p xml:id="dbzsth-c24luf-d1e188">
+              <lb ed="#D" n="103"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c24luf-d1e193">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="initial"/> Nota in hoc articulo, quod secundum
+              qualita<lb ed="#D" n="105" break="no"/>tem amicitiae erit &amp; beneuolentia. Quia si dem
+              <lb ed="#D" n="106"/>amico vel proximo secundum amicitiam
+              huma<lb ed="#D" n="107" break="no"/>nam &amp; secundum quod est homo, non est actus
+              <lb ed="#D" n="108"/>charitatis Christianae, sed humanae amicitiae. At si
+              <lb ed="#D" n="109"/>dem inquantum est amicus diuinus, est actus
+              chari<lb ed="#D" n="110" break="no"/>tatis Christiane. Et D. Thomas loquitur hoc modo,
+              <lb ed="#D" n="111"/>vt vtrumque includat.
+            </p>
+            <p xml:id="dbzsth-c24luf-d1e214">
+              <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad primum nota cum
+              Caie<lb ed="#D" n="113" break="no"/>tano, quod licet benefacere sit actus charitatis in
+              <lb ed="#D" n="114"/>quolibet; non tamen in quolibet est actus respectu
+              <lb ed="#D" n="115"/>cuiuslibet. Potest namque charitas Dei benefacere,
+              <lb ed="#D" n="116"/>potest etiam charitas hominis &amp; angeli benefacere;
+              <lb ed="#D" n="117"/>sed charitas creaturae non potest benefacere Deo,
+              <lb ed="#D" n="118"/>sicut nec etiam Deus potest benefacere sibiipsi, quia
+              <lb ed="#D" n="119"/>nihil potest Deo boni accrescere.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c24luf-Dd1e238">
+          <head xml:id="dbzsth-c24luf-Hd1e240">Articulus 2</head>
+          <head xml:id="dbzsth-c24luf-Hd1e242" type="question-title">Utrum sit omnibus benefaciendum</head>
+          <p xml:id="dbzsth-c24luf-d1e245">
+            <lb ed="#D" n="120"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="121"/>Vtrum sit omnibus benefaciendum.
+          </p>
+          <div xml:id="dbzsth-c24luf-Dd1e252">
+            <head xml:id="dbzsth-c24luf-Hd1e254">Summa textus</head>
+            <p xml:id="dbzsth-c24luf-d1e256">
+              <lb ed="#D" n="122"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c24luf-d1e261">
+              <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua pro loco &amp; tempore. Ratio est.
+              <lb ed="#D" n="124"/>Quia charitas se extendit ad omnes.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c24luf-Dd1e270">
+            <head xml:id="dbzsth-c24luf-Hd1e272">Commentarium</head>
+            <p xml:id="dbzsth-c24luf-d1e274">
+              <pb ed="#D" n="438"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c24luf-Dd1e283">
+              <head xml:id="dbzsth-c24luf-Hd1e285">Dubium 1</head>
+              <head xml:id="dbzsth-c24luf-Hd1e287" type="question-title">An hostibus reipublicae existentibus in extrema necessitate sit benefaciendum</head>
+              <p xml:id="dbzsth-c24luf-d1e290">
+                <lb ed="#D" n="2"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur primo circa solutionem ad tertium,
+                <lb ed="#D" n="3"/>an hostibus reipublicae existentibus in
+                extre<lb ed="#D" n="4" break="no"/>ma necessitate sit benefaciendum.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e300">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Et videtur pars negatiua vera. Quia ego possum
+                <lb ed="#D" n="6"/>occidere hostes, ergo non tencor illis benefacere.
+                <lb ed="#D" n="7"/>Antecedens est notum iure belli. Consequentia
+                <lb ed="#D" n="8"/>probatur etiam. Quia non teneor benefacere, nisi
+                <lb ed="#D" n="9"/>Vt conseruentur in vita.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e314">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dubium dico primo, quod
+                quandocun<lb ed="#D" n="11" break="no"/>que licite possum occidere hostem, licite possum
+                <lb ed="#D" n="12"/>non benefacere ei; &amp; iste est vsus belli, quod
+                aufe<lb ed="#D" n="13" break="no"/>rantur cibaria.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e327">
+                <lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="indent"/> Secundo dico, quod quando aliquis priuatus
+                <lb ed="#D" n="15"/>miles inuenit hostem priuatum in extrema
+                necessi<lb ed="#D" n="16" break="no"/>tate, bene potest contingere, quod iure belli possit
+                <lb ed="#D" n="17"/>occidere illum at si sint induciae, tenetur subuenire
+                il<lb ed="#D" n="18" break="no"/>li: &amp; si non essent, si potest illum comprehendere, &amp;
+                <lb ed="#D" n="19"/>non occidere, melius faceret. Et ita intelligitur D.
+                <lb ed="#D" n="20"/>Thom. cum dicit, quod teneor subuenire hostibus,
+                <lb ed="#D" n="21"/>quando possum alias non occidere, secundum illud
+                <lb ed="#D" n="22"/>Fuangelij; Diligite inimicos vestros &amp;c. Vnde ait
+                <lb ed="#D" n="23"/>D. Thomas, nisi secundum ordinem iustitiae
+                pate<lb ed="#D" n="24" break="no"/>rentur.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c24luf-Dd1e355">
+              <head xml:id="dbzsth-c24luf-Hd1e357">Dubium 2</head>
+              <head xml:id="dbzsth-c24luf-Hd1e359" type="question-title">An tenear benefacere inimico privato</head>
+              <p xml:id="dbzsth-c24luf-d1e362">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo de inimico priuato, an
+                te<lb ed="#D" n="26" break="no"/>near illi benefacere.
+                <lb ed="#D" n="27"/>Ad hoc dico primum, quod si non timeam, quod
+                <lb ed="#D" n="28"/>ille me occidet postea, teneor benefacere illi.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e374">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Dico secundo, quod si merito timeo mortem mihi
+                <lb ed="#D" n="30"/>ab illo intentari vel scio, quod quaerit me, vt me
+                in<lb ed="#D" n="31" break="no"/>terficiat; tunc aliqui dicunt, quod adhuc teneor illi
+                <lb ed="#D" n="32"/>subuenire, quia tunc positiue non possum illum
+                <lb ed="#D" n="33"/>occidere, quia non possum praeuenire inimicum,
+                er<lb ed="#D" n="34" break="no"/>go teneor illi benefacere &amp; subuenire. Patet
+                conse<lb ed="#D" n="35" break="no"/>quentia ex illo Diui Ambrosij; Pasce fame
+                morien<lb ed="#D" n="36" break="no"/>tem, si non pauisti, occidisti. Nihilominus tamen
+                <lb ed="#D" n="37"/>dico, quod si probabiliter timeo, quod me occidet
+                <lb ed="#D" n="38"/>secundum meam imaginationem, non tencor
+                sub<lb ed="#D" n="39" break="no"/>uenire. Ratio est. Quia ego non teneor subuenire
+                <lb ed="#D" n="40"/>proximo cum periculo propriae vitae, ergo non
+                te<lb ed="#D" n="41" break="no"/>neor modo defendere vitam illius, quia est cum
+                pe<lb ed="#D" n="42" break="no"/>riculo propriae vitae. Et praeterea quia si ille
+                inimi<lb ed="#D" n="43" break="no"/>cus meus inuaderetut ab aliquo homine, ego non
+                <lb ed="#D" n="44"/>teneor defendere illum, ergo nec in praesenti teneor
+                <lb ed="#D" n="45"/>dare illi panem. Et ad illud argumentum, ego non
+                <lb ed="#D" n="46"/>possum praeuenire inimicum &amp;c. concesso
+                antece<lb ed="#D" n="47" break="no"/>deau (licet sit dubium de eo) nego consequentiam.
+                <lb ed="#D" n="48"/>Quia aliud est positiue concurrere ad mortem,
+                a<lb ed="#D" n="49" break="no"/>liud est non subuenire, etiamsi sequatur mors.
+                Pri<lb ed="#D" n="50" break="no"/>mum nunquam licet priuata autoritate, secundum
+                <lb ed="#D" n="51"/>vero in multis casibus licet: quia tunc quando ego
+                <lb ed="#D" n="52"/>non tencor subuenire, etiamsi possim, non
+                imputa<lb ed="#D" n="53" break="no"/>tur mihi mors alterius; quando vero possum &amp;
+                te<lb ed="#D" n="54" break="no"/>neor subuenire, tunc verificatur sententia
+                Ambro<lb ed="#D" n="55" break="no"/>sij. Quod habet verum per regulam de voluntario.
+                <lb ed="#D" n="56"/>1. 2. quaest. 6. artic. 3. vbi dicitur, quod duplex est
+                vo<lb ed="#D" n="57" break="no"/>luntatium directe &amp; indirecte. Indirecte est quando
+                <lb ed="#D" n="58"/>possum &amp; teneor, &amp; non vitaui, vt submersio nauis,
+                <lb ed="#D" n="59"/>alias non dicitur mihi voluntarium. Ita dicendum
+                <lb ed="#D" n="60"/>in praesenti. Praeterea dico, quod illa sententia: Si
+                <lb ed="#D" n="61"/>non pauisti, &amp;c. licet imputetur illi mors quoad
+                <lb ed="#D" n="62"/>peccatum, non autem quoad poenam iuris. Si vero
+                <lb ed="#D" n="63"/>occidisset positiue, maneret irregularis.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c24luf-Dd1e454">
+              <head xml:id="dbzsth-c24luf-Hd1e456">Dubium 3</head>
+              <head xml:id="dbzsth-c24luf-Hd1e458" type="question-title">An si aliquis sit damnatus ad mortem ut fame moriatur, alius teneatur illi subvenire si potest</head>
+              <p xml:id="dbzsth-c24luf-d1e461">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur tertio, an si aliquis sit damnatus ad
+                <lb ed="#D" n="65"/>mortem, vt fame moriatur, an alius teneatur
+                <lb ed="#D" n="66"/>illi subuenire, si potest, ne moriatur.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e471">
+                <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dico primo, quod ministris iustitiae non
+                <lb ed="#D" n="68"/>est licitum subuenire illi, qui sunt custodes ipsius
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>iustitiae: &amp; sicut non possunt illis aperire
+                carce<lb ed="#D" n="70" break="no"/>¡rem, vt fugiant, itarneque subuenire praebendo eis
+                <lb ed="#D" n="71"/>cibum.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e488">
+                <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Secundo dico, quod priuatus homo licite
+                po<lb ed="#D" n="73" break="no"/>test dare illi panem, sed non tenetur. Et primum
+                <lb ed="#D" n="74"/>omnes concedunt. Nam ad illum non spectat
+                cu<lb ed="#D" n="75" break="no"/>stodia iustitiae, &amp; damnatus licite potest comedere,
+                <lb ed="#D" n="76"/>ergo possum dare. Quod autem non teneatur, patet
+                <lb ed="#D" n="77"/>ex Diuo Thoma dicente, nisi secundum ordinem
+                <lb ed="#D" n="78"/>iustitiae paterentur. Praeterea probatur: quia licitum
+                <lb ed="#D" n="79"/>est mihi velle, vt ministri iustitiae exequantut suum
+                <lb ed="#D" n="80"/>officium vsque ab finem, &amp; quod iusta sententia
+                <lb ed="#D" n="81"/>exequutioni mandetur, ergo non teneor. Praeterea
+                <lb ed="#D" n="82"/>quia vt aliqui probabiliter aestimant, inter quos est
+                <lb ed="#D" n="83"/>Soto libro. 5. de iusti. &amp; iure. q. 6. artic. a. ipse
+                dam<lb ed="#D" n="84" break="no"/>natus non tenetur comedere, ergo neque ego
+                te<lb ed="#D" n="85" break="no"/>neor illi dare cibum, etiamsi possim. Ego tame
+                pro<lb ed="#D" n="86" break="no"/>babilius esse censeo, quod ipse damnatus tenetur
+                <lb ed="#D" n="87"/>comedere. Ita tenet Caietanus infra quaestion. 69.
+                <lb ed="#D" n="88"/>articul. 4.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c24luf-Dd1e531">
+          <head xml:id="dbzsth-c24luf-Hd1e533">Articulus 3</head>
+          <head xml:id="dbzsth-c24luf-Hd1e535" type="question-title">Utrum sit magis benefaciendum his, qui sunt nobis magis coniuncti</head>
+          <p xml:id="dbzsth-c24luf-d1e538">
+            <lb ed="#D" n="89"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="90"/>Vtrum sit magis benefaciendum his, qui sunt
+            <lb ed="#D" n="91"/>nobis magis coniuncti.
+          </p>
+          <div xml:id="dbzsth-c24luf-Dd1e547">
+            <head xml:id="dbzsth-c24luf-Hd1e549">Summa textus</head>
+            <p xml:id="dbzsth-c24luf-d1e551">
+              <lb ed="#D" n="92"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c24luf-d1e556">
+              <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est affirmatiua Ratio est.
+              Quixexhibi<lb ed="#D" n="94" break="no"/>tio beneficiorum est actio charitatis.
+            </p>
+            <p xml:id="dbzsth-c24luf-d1e564">
+              <lb ed="#D" n="95"/>Secunda conclusio. Vnicuique magis benefatiendum
+              <lb ed="#D" n="96"/>in illa re pertinente ad coniunctionem, secundumm quam est
+              <lb ed="#D" n="97"/>magis coniunctus.
+            </p>
+            <p xml:id="dbzsth-c24luf-d1e573">
+              <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Tertia condusio. Iste ordo potest variari ex multis
+              cui<lb ed="#D" n="99" break="no"/>canflamij.
+            </p>
+            <p xml:id="dbzsth-c24luf-d1e582">
+              <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio. Caeteris paribus conianctioribus est
+              ma<lb ed="#D" n="101" break="no"/>gis benefatiendum: non autem potest dari tens regala in
+              <lb ed="#D" n="102"/>omni casu, sed relinquitur arbitrio prudentis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c24luf-Dd1e593">
+            <head xml:id="dbzsth-c24luf-Hd1e595">Commentarium</head>
+            <p xml:id="dbzsth-c24luf-d1e597">
+              <lb ed="#D" n="103"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c24luf-d1e602">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="initial"/> Circa solutionem ad secundum nota, quod ea,
+              <lb ed="#D" n="105"/>quae ibi D. Thom, dicit, intelliguntur non
+              so<lb ed="#D" n="106" break="no"/>lum si sit consanguineus, sed etiam si sit pater meus,
+              <lb ed="#D" n="107"/>debeo magis iuuare commilitonem, quia bonum
+              <lb ed="#D" n="108"/>publicum praeponderat particulari. Vnde si pater
+              <lb ed="#D" n="109"/>meus priuate inuadit personam iniuste, personem
+              <lb ed="#D" n="110"/>inquam publicam &amp; vtilem reipublicae, possum
+              <lb ed="#D" n="111"/>&amp; teneor defendere personam publicam potius
+              <lb ed="#D" n="112"/>quam patrem meum, ctiamsi sequatur mors pattis
+              <lb ed="#D" n="113"/>mei.
+            </p>
+            <div xml:id="dbzsth-c24luf-Dd1e627">
+              <head xml:id="dbzsth-c24luf-Hd1e629">Dubium 1</head>
+              <head xml:id="dbzsth-c24luf-Hd1e631" type="question-title">An si pater meus velit occidere iniuste innocentem, tenear defendere innocentem cum periculo mortis patris</head>
+              <p xml:id="dbzsth-c24luf-d1e634">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Sed dubitatur in hoc articulo, an si pater meus
+                <lb ed="#D" n="115"/>velit occidere iniuste innocentem, tenear
+                de<lb ed="#D" n="116" break="no"/>fendere innocentem cum periculo mortis patris.
+                <lb ed="#D" n="117"/>Et probatur pars affirmatiua. Primo, nam Prouerb.
+                <lb ed="#D" n="118"/>24. dicitur; Erue cos, qui ducuntur ad mortem:
+                <lb ed="#D" n="119"/>sed iste innocens ducitur ad mortem iniuste,
+                ergo<lb ed="#D" n="120" break="no"/>Secundo probatur. Nam secundum ordinem
+                chari<lb ed="#D" n="121" break="no"/>tatis ego tencor defendere innocentem, secundum
+                <lb ed="#D" n="122"/>illud Eccl. 17. Vnicuique, mandauit Deus &amp; de
+                pro<lb ed="#D" n="123" break="no"/>ximo suo, ergo.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e659">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Sed in oppositum est, quia videtur durum, quod
+                <lb ed="#D" n="125"/>ego tenear occidere patrem in tali casu.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e667">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dico, probabilius esse, quod filius non
+                <lb ed="#D" n="127"/>tenetur cum tanto periculo vitae paternae defendere
+                <lb ed="#D" n="128"/>innocentem. Ratio est. Quia nullus tenetur vitam
+                <lb ed="#D" n="129"/>corporalem proximi defendere cum grauissimo
+                <lb ed="#D" n="130"/>damno proprio: sed occidere patrem reputatur
+                es<lb ed="#D" n="131" break="no"/>se magnum damnum filij, ergo &amp;c. Hanc
+                senten<pb ed="#D" n="439"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>tiam sequutus fuit sapientissimus Magister
+                Vi<lb ed="#D" n="2" break="no"/>ctoria.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e691">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Dico secundo. Licitum est innocentem de
+                fen<lb ed="#D" n="4" break="no"/>derc, etiamsi inde sequatur mors patris muasoris.
+                <lb ed="#D" n="5"/>Probatur. Quia pater propter suam miquitatem
+                <lb ed="#D" n="6"/>amittit ius paternum in illo casu, ergo sicut
+                quili<lb ed="#D" n="7" break="no"/>bet alius licite potest defendere innocentem ita &amp;
+                <lb ed="#D" n="8"/>filius. Si autem patet non esset inuafor,
+                nequa<lb ed="#D" n="9" break="no"/>quam esset licitum defendere in nocentem, si inde
+                <lb ed="#D" n="10"/>sequutura est mors patris, qui forte fortuna
+                con<lb ed="#D" n="11" break="no"/>iunctus est cum inuasoribus: tunc enim ipse pater
+                <lb ed="#D" n="12"/>est innocens, &amp; magis illi teneor quam alteri
+                inno<lb ed="#D" n="13" break="no"/>centi, qui patitur iniuriam.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e718">
+                <lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="indent"/> Ad autoritatem inductam in oppositum
+                res<lb ed="#D" n="15" break="no"/>pondetur, quod dictum illud, Erue, eos qui
+                ducun<lb ed="#D" n="16" break="no"/>tur ad mortem &amp;c. est praeceptum affirmatiuum, &amp;
+                <lb ed="#D" n="17"/>obligat, quando sine magno proprioque periculo
+                <lb ed="#D" n="18"/>possumus proximum eripere. Et similiter
+                intelligi<lb ed="#D" n="19" break="no"/>tur illud, vnicuique mandauit Deus de proximo
+                <lb ed="#D" n="20"/>suo. Denique quod diximus de patre, intelligatur
+                <lb ed="#D" n="21"/>proportionabiliter de vxore &amp; de filijs, &amp; etiam de
+                <lb ed="#D" n="22"/>alis, a quibus homo maxime dependet in honore
+                <lb ed="#D" n="23"/>aut bonis temporalibus. Quapropter probabile est,
+                <lb ed="#D" n="24"/>quod tenetur homo defendere innocentem cum
+                <lb ed="#D" n="25"/>periculo vitae fratrum &amp; aliorum
+                consanguineo<lb ed="#D" n="26" break="no"/>rum, quando ipsi sunt inuasores.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c24luf-Dd1e751">
+              <head xml:id="dbzsth-c24luf-Hd1e753">Dubium 2</head>
+              <head xml:id="dbzsth-c24luf-Hd1e755" type="question-title">An debitor existens in extrema necessitate teneatur restituere creditori in simili calamitate periclitanti</head>
+              <p xml:id="dbzsth-c24luf-d1e758">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur circa solutionem ad tertium, an
+                de<lb ed="#D" n="28" break="no"/>bitor existens in extrema necessitate teneatur
+                <lb ed="#D" n="29"/>restituere creditori in simili calamitate
+                periclitan<lb ed="#D" n="30" break="no"/>ti. Et simul quaeritur, an parente vel consanguineo
+                <lb ed="#D" n="31"/>existente, in extrema necessitate teneatur debitor
+                <lb ed="#D" n="32"/>potius creditori succurrere.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e775">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Primo arguitur pro parte affirmatiua.
+                Praece<lb ed="#D" n="34" break="no"/>ptum de restituendo est affirmatiuum obligans pro
+                <lb ed="#D" n="35"/>tempore necessitatis: sed tunc est extrema
+                necessi<lb ed="#D" n="36" break="no"/>tas in creditore, ergo pro tunc tenetur restituere
+                <lb ed="#D" n="37"/>creditori.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e789">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur Creditor in tali euentu
+                ha<lb ed="#D" n="39" break="no"/>bet duplex ius ad rem illam debitam, scilicet
+                alte<lb ed="#D" n="40" break="no"/>rum dominij, &amp; alterum propter articulum
+                necessi<lb ed="#D" n="41" break="no"/>tatis extremae: at debitor vnum tantum ius habet,
+                <lb ed="#D" n="42"/>scilicet extremae necessitatis, ergo.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e804">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur, &amp; probatur, quod saltem qui
+                <lb ed="#D" n="44"/>per iniuriam acceperat rem alienam, teneatur in
+                il<lb ed="#D" n="45" break="no"/>lo casu restituere. Est argumentum. Ille debitor
+                <lb ed="#D" n="46"/>per iniuriam possidet rem alienam sed iniusta
+                pos<lb ed="#D" n="47" break="no"/>sessio non facit possessorem melioris conditionis,
+                <lb ed="#D" n="48"/>nec tribuit illi ius aliquod, ergo tenetur in tali casu
+                <lb ed="#D" n="49"/>creditori restituere.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e823">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. Nam alias sequeretur, quod
+                <lb ed="#D" n="51"/>si ex duobus existentibus in extrema necessitate
+                al<lb ed="#D" n="52" break="no"/>ter ab altero per vim arriperet panem, non
+                tenere<lb ed="#D" n="53" break="no"/>tur statim restituere. Probatur sequela. Quia sicut
+                <lb ed="#D" n="54"/>nihil noceret iniusta acceptio in casu priore, ita
+                ne<lb ed="#D" n="55" break="no"/>que in posteriore
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e840">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Circa hanc quaestionem est triplex
+                Theologo<lb ed="#D" n="57" break="no"/>rum opinio Prima est Scoti, in a. sentent. dist. 15.
+                <lb ed="#D" n="58"/>quaest. 2. quem sequitur Gabriel ibidem ad tertium
+                <lb ed="#D" n="59"/>casum post secundam conclusionem, quod in tali
+                <lb ed="#D" n="60"/>casu tenetur debitor restituere.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e854">
+                <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> Secunda opinio est quorundam distinguentium
+                <lb ed="#D" n="62"/>Dicunt enim, quod si debitor accepit rem alienam
+                <lb ed="#D" n="63"/>per iniuriam, tunc tenetur, sin autem iuste accepit,
+                <lb ed="#D" n="64"/>tunc non tenetur restituere. Cui sententiae fauet
+                <lb ed="#D" n="65"/>tertium argumentum.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e868">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Tertia sententia est Caietani in hoc articulo, &amp;
+                <lb ed="#D" n="67"/>Soto lib. 4. de iusti. &amp; iure, quaest. 7. artic. 1. ad
+                <lb ed="#D" n="68"/>quartum, quod in neutro casu debitor tenetur
+                <lb ed="#D" n="69"/>restituere. Pro solutione huius diffi ultatis sit
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e880">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e889">
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Sententia Caistani verissima est. Cuius ratio
+                <lb ed="#D" n="72"/>est. Nam ius gentium, per quod rerum diuisio &amp;
+                <lb ed="#D" n="73"/>appropriatio facta est, non debet derogare iuri
+                na<lb ed="#D" n="74" break="no"/>turali: est autem iure naturae insitum cordibus
+                ho<lb ed="#D" n="75" break="no"/>minum!, vt in extrema necessitate omnia sint
+                com<lb ed="#D" n="76" break="no"/>munia ad vsum, ita vt efficiantur propria primo
+                oc<lb ed="#D" n="77" break="no"/>cupantis, ergo cum alias debitor sit in extrema
+                ne<lb ed="#D" n="78" break="no"/>cessitate, &amp; res necessaria sit in manu eius,
+                efficie<lb ed="#D" n="79" break="no"/>tur Dominus illius quantum ad vsum.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e912">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="81"/>In eodem casu potest debitor praeferre patrem,
+                <lb ed="#D" n="82"/>matrem, filium, vxorem existentes in extrema
+                ne<lb ed="#D" n="83" break="no"/>cessitate, &amp; non restituere creditori similiter
+                peri<lb ed="#D" n="84" break="no"/>clitanti. Soto vbi supra ait, hanc conclusionem
+                <lb ed="#D" n="85"/>problema esse, sed nobis certa videtur, Probatur
+                <lb ed="#D" n="86"/>ex Diuo Thoma in hoc artic. ad tertium; vbi ait,
+                <lb ed="#D" n="87"/>quod existentibus in extrema necessitate creditore
+                <lb ed="#D" n="88"/>&amp; consanguineis debitoris non potest dari
+                vniuer<lb ed="#D" n="89" break="no"/>salis regula, cui potius subueniendum sit, sed
+                pru<lb ed="#D" n="90" break="no"/>dentis iudicio relinquitur, vt consideratis
+                conditio<lb ed="#D" n="91" break="no"/>nibus consideret, &amp; iudicet, cui potius
+                subuenien<lb ed="#D" n="92" break="no"/>dum sit. Ex quo sic arguitur. Si consanguinei
+                pos<lb ed="#D" n="93" break="no"/>sunt aliquando praeferri in extrema necessitate,
+                er<lb ed="#D" n="94" break="no"/>go maxime coniuncti in summo gradu
+                consangui<lb ed="#D" n="95" break="no"/>nitatis praeferendi sunt. Item probatur ratione.
+                De<lb ed="#D" n="96" break="no"/>bitum quod ex virtute pietatis debetur, maius est
+                <lb ed="#D" n="97"/>&amp; antiquius, quam illud quod ex porticulari
+                iusti<lb ed="#D" n="98" break="no"/>tia debetur: sed parentibus &amp; filijs debetur ex
+                pre<lb ed="#D" n="99" break="no"/>tate, ergo &amp;c. Confirmatur Pietas praestantior
+                vir<lb ed="#D" n="100" break="no"/>tus est quam iustitia commutatiua vt colligitur ex
+                <lb ed="#D" n="101"/>Diuo Thoma in hac 2. 2. quaest 101 artic. 3. ex
+                ra<lb ed="#D" n="102" break="no"/>tione debiti in obiecto speciali, &amp; de dono pietatis
+                <lb ed="#D" n="103"/>D. Thomas ait in. 3. sent dist. 34. quaest. 1. artic. 2 ad
+                <lb ed="#D" n="104"/>octauum quod est supra iustitiam &amp; omnes partes
+                <lb ed="#D" n="105"/>eius, ergo in casu extremae necessitatis illa potius
+                <lb ed="#D" n="106"/>exercenda est, quam ista.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e974">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e980">
+                <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="indent"/> Problema esse potest, vtrum in casu praedicto sit
+                <lb ed="#D" n="109"/>pra ferendus frater vel amicus magnus, qui vitam
+                <lb ed="#D" n="110"/>meam cum periculo propriae vitae seruauit. Pro
+                par<lb ed="#D" n="111" break="no"/>te negatiua faciunt argumenta facta in principio
+                <lb ed="#D" n="112"/>huius dubij, &amp; autoritas Magistri Soto vbi supra
+                <lb ed="#D" n="113"/>Sed pro affirmatiua est argumentum. Nam frater
+                <lb ed="#D" n="114"/>coniunctus est proximo in consanguinitatis gradu,
+                <lb ed="#D" n="115"/>ergo ex debito pietatis licitum erit praeferre fratrem
+                <lb ed="#D" n="116"/>creditori. De amico etiam insigni probatur. Nam
+                <lb ed="#D" n="117"/>ille pluris aestimatur, quam frater apud viros
+                pru<lb ed="#D" n="118" break="no"/>dentes, ergo &amp;c. Huius sententiae fuit
+                sapientissi<lb ed="#D" n="119" break="no"/>mus Victoria.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e1010">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum respondetur. Ad
+                <lb ed="#D" n="121"/>primum nego consequentiam. Quia tunc extrema
+                <lb ed="#D" n="122"/>necessitas creditoris non est necessitas exequendi
+                <lb ed="#D" n="123"/>praeceptum restituendi: quia simul concurrit alia
+                <lb ed="#D" n="124"/>vrgentior causa adimplendi praeceptum pietatis,
+                <lb ed="#D" n="125"/>vel ius conseruandi propriam vitam.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e1027">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, nego maiorem: imo
+                <lb ed="#D" n="127"/>extrema necessitas debitoris facit ipsum dominum
+                <lb ed="#D" n="128"/>rei antea debitae, quam apud se habet. Quare
+                cre<lb ed="#D" n="129" break="no"/>ditor non habet tunc dominium illius rei saltem
+                <lb ed="#D" n="130"/>respectu vsus.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e1042">
+                <lb ed="#D" n="131"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur, quod
+                et<lb ed="#D" n="132" break="no"/>iam si debitor inique acceperit rem debitam:
+                ta<lb ed="#D" n="133" break="no"/>men extrema necessitas tribuit illi ius ad vsum
+                ne<lb ed="#D" n="134" break="no"/>cessarium.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e1054">
+                <pb ed="#D" n="440"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum negatur sequela. Quoniam in
+                ar<lb ed="#D" n="2" break="no"/>ticulo extremae necessitatis efficitur res primo
+                oc<lb ed="#D" n="3" break="no"/>cupantis. Vnde qui per vim rapit vel furatur ab
+                <lb ed="#D" n="4"/>eo, qui est in extrema necessitate, tenetur
+                restitue<lb ed="#D" n="5" break="no"/>re cum periculo vitae, quia violauit ius primarium
+                <lb ed="#D" n="6"/>naturae, quo res illa erat occupantis in extrema
+                ne<lb ed="#D" n="7" break="no"/>cessisate secluso iure gentium.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e1077">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> Sed quaeris, quid si persona valde vtilis
+                reipu<lb ed="#D" n="9" break="no"/>blicae pericliterur, an possit rapere panem ab alio
+                <lb ed="#D" n="10"/>inferiore existente in simili periculo? Respondetur
+                <lb ed="#D" n="11"/>negando esse licitum: sicut non est licitum
+                occide<lb ed="#D" n="12" break="no"/>re innocentem pro salute reipublicae.
+              </p>
+              <p xml:id="dbzsth-c24luf-d1e1091">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra. Ille tenetur dare panem personae
+                <lb ed="#D" n="14"/>publicae, cuius vita est valde necessaria, ergo alter
+                <lb ed="#D" n="15"/>poterit ab illo rapere. Respondetur, nego
+                conse<lb ed="#D" n="16" break="no"/>quentiam. Quia ille non tenetur ex iustitia, sed ex
+                <lb ed="#D" n="17"/>charitate &amp; pietate, vnde non potest compelli.
+                Ve<lb ed="#D" n="18" break="no"/>rum est tamen, quod si Rex vel respublica
+                praeci<lb ed="#D" n="19" break="no"/>peret vt in tali casu persona priuata succurreret
+                per<lb ed="#D" n="20" break="no"/>sonae publicae, &amp; ille non obediret, posset tunc
+                res<lb ed="#D" n="21" break="no"/>publica punire inobedientem, &amp; auferre illi
+                pa<lb ed="#D" n="22" break="no"/>nem, vel tradere hostibus. Multa alia poterant hic
+                <lb ed="#D" n="23"/>disputari, quae pertinent ad ordinem charitatis, de
+                <lb ed="#D" n="24"/>quo supra satis dictum est.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c24luf-Dd1e1124">
+          <head xml:id="dbzsth-c24luf-Hd1e1126">Articulus 4</head>
+          <head xml:id="dbzsth-c24luf-Hd1e1128" type="question-title">Utrum beneficentia sit virtus specialis</head>
+          <p xml:id="dbzsth-c24luf-d1e1131">
+            <lb ed="#D" n="25"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="26"/>Frrum beneficentia sit virtus specialis?
+          </p>
+          <div xml:id="dbzsth-c24luf-Dd1e1138">
+            <head xml:id="dbzsth-c24luf-Hd1e1140">Summa textus</head>
+            <p xml:id="dbzsth-c24luf-d1e1142">
+              <lb ed="#D" n="27"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c24luf-d1e1147">
+              <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="initial"/> Beneficentia non est virtus a charitate distincta, sed est
+              <lb ed="#D" n="29"/>illius quidam specialis actus, vel effectus.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

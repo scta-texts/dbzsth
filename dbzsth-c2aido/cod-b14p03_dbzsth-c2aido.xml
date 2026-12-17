@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 37</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 37</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="517"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c2aido"><!-- p2p2q37 -->
+        <head xml:id="dbzsth-c2aido-Hd1e101">Quaestio 37</head>
+        <head xml:id="dbzsth-c2aido-Hd1e103" type="question-title">De discordia, quae paci opponitur</head>
+        <p xml:id="dbzsth-c2aido-d1e106">
+          <lb ed="#D" n="15"/>QUAESTIO XXXUII.
+          <lb ed="#D" n="16"/>De discordia, quae paci
+          op<lb ed="#D" n="17" break="no"/>ponitur.
+        </p>
+        <p xml:id="dbzsth-c2aido-d1e115">
+          <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est de peccatis, quae
+          <lb ed="#D" n="19"/>opponuntur paci. Et primo, de discordia,
+          quae<lb ed="#D" n="20" break="no"/>st in corde Secundo, de contentione, quae est in
+          <lb ed="#D" n="21"/>pre. Tertio, de his quae pertinent ad opus, scilicet
+          <lb ed="#D" n="22"/>le schismate, rixa, &amp; bello.
+        </p>
+        <div xml:id="dbzsth-c2aido-Dd1e129">
+          <head xml:id="dbzsth-c2aido-Hd1e131">Articulus 1</head>
+          <head xml:id="dbzsth-c2aido-Hd1e133" type="question-title">Utrum discordia sit peccatum</head>
+          <p xml:id="dbzsth-c2aido-d1e136">
+            <lb ed="#D" n="23"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="24"/>Verum discordia sit peccatum?
+          </p>
+          <div xml:id="dbzsth-c2aido-Dd1e143">
+            <head xml:id="dbzsth-c2aido-Hd1e145">Summa textus</head>
+            <p xml:id="dbzsth-c2aido-d1e147">
+              <lb ed="#D" n="25"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2aido-d1e152">
+              <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Discordia ea ratione est
+              pec<lb ed="#D" n="27" break="no"/>catum, inquantum contrariatur concordia,
+              <lb ed="#D" n="28"/>cuius causa est charitas.
+            </p>
+            <p xml:id="dbzsth-c2aido-d1e162">
+              <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="initial"/> Secunda conclusio. Xadem ratione
+              discor<lb ed="#D" n="30" break="no"/>dia est peccatum mortale ex proprio genere;
+              <lb ed="#D" n="31"/>licent possit esse veniale propter imperfectionem actus
+            </p>
+            <p xml:id="dbzsth-c2aido-d1e172">
+              <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Discordia, quae est praeter intentionem,
+              <lb ed="#D" n="33"/>non est pecccatum: quia non repugnat charitati, nisi discordia
+              <lb ed="#D" n="34"/>fit cum errore circa ea, quae sunt de necessitate salutis vel
+              <lb ed="#D" n="35"/>cum pertinacia.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c2aido-Dd1e185">
+            <head xml:id="dbzsth-c2aido-Hd1e187">Commentarium</head>
+            <p xml:id="dbzsth-c2aido-d1e189">
+              <lb ed="#D" n="36"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c2aido-d1e194">
+              <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="initial"/> Circa vltimam conclusionem aduertit
+              Caieta<lb ed="#D" n="38" break="no"/>nus, quod error circa ea, quae sunt de
+              necessi<lb ed="#D" n="39" break="no"/>tate salutis contingit alicui dupliciter. Vno modo
+              <lb ed="#D" n="40"/>cum culpa, qualis est error Iudaeorum, &amp; aliorum,
+              <lb ed="#D" n="41"/>qui negligunt quaerere notitiam veritatis ad se
+              per<lb ed="#D" n="42" break="no"/>tinentis. Altero modo sine culpa, qualis est error
+              <lb ed="#D" n="43"/>simplicium facientium quod in se est, vt sciant quae
+              <lb ed="#D" n="44"/>sunt de necessitate salutis. Ait ergo Caietanus,
+              <lb ed="#D" n="45"/>quod eo pacto quo error fuerit culpabilis vel
+              ex<lb ed="#D" n="46" break="no"/>cusabilis a culpa; ita discordia per accidens
+              conse<lb ed="#D" n="47" break="no"/>quens ex errore erit peccatum, vel a peccato
+              excu<lb ed="#D" n="48" break="no"/>sabitur.
+            </p>
+            <p xml:id="dbzsth-c2aido-d1e224">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad secundum argumentum
+              <lb ed="#D" n="50"/>obijcit Caietanus, quod Paulus excitauit Pharisaeos
+              <lb ed="#D" n="51"/>&amp; Sadducaeos ad suas proprias opiniones &amp;
+              volun<lb ed="#D" n="52" break="no"/>tates: sed non sunt facienda mala, vt inde veniant
+              <lb ed="#D" n="53"/>bona, ergo. Et respondet, quod aliud fuit in illo
+              a<lb ed="#D" n="54" break="no"/>ctu Pauli intentum, &amp; aliud fuit praecognitum &amp;
+              <lb ed="#D" n="55"/>permissum. Intentum enim Pauli fuit excitare
+              Pha<lb ed="#D" n="56" break="no"/>risaeos in defensionem ipsius Pauli. Caeterum
+              prae<lb ed="#D" n="57" break="no"/>cognitum &amp; permissum a Paulo fuit ipsa pertinacia
+              <lb ed="#D" n="58"/>Sadducaeorum exercenda ab illis, in quem actum
+              <lb ed="#D" n="59"/>proruperunt ex propria voluntate. Quoniam parati
+              <lb ed="#D" n="60"/>erant proposita quaestione de resurrectione illam
+              <lb ed="#D" n="61"/>impugnare: constat autem, licitum esse permittere
+              <lb ed="#D" n="62"/>malum &amp; vti malo alterius, vt inde veniant bona.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c2aido-Dd1e263">
+          <head xml:id="dbzsth-c2aido-Hd1e265">Articulus 2</head>
+          <head xml:id="dbzsth-c2aido-Hd1e267" type="question-title">Utrum discordia sit filia inanis gloriae</head>
+          <p xml:id="dbzsth-c2aido-d1e270">
+            <lb ed="#D" n="63"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="64"/>Vtrum discordia sit filia inanis gloria?
+          </p>
+          <div xml:id="dbzsth-c2aido-Dd1e277">
+            <head xml:id="dbzsth-c2aido-Hd1e279">Summa textus</head>
+            <p xml:id="dbzsth-c2aido-d1e281">
+              <lb ed="#D" n="65"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2aido-d1e286">
+              <lb ed="#D" n="66"/>Conclusio est affirmatiua, &amp; omnia sunt aperta in litera.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c2aido-Dd1e292">
+            <head xml:id="dbzsth-c2aido-Hd1e294">Commentarium</head>
+            <p xml:id="dbzsth-c2aido-d1e296">
+              <lb ed="#D" n="67"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c2aido-Dd1e301">
+              <head xml:id="dbzsth-c2aido-Hd1e303">Dubium 1</head>
+              <head xml:id="dbzsth-c2aido-Hd1e305" type="question-title">An discordia oriatur ex inani gloria vel invidia tamquam a causa effectiva vel finali</head>
+              <p xml:id="dbzsth-c2aido-d1e308">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="initial"/> Dubitat Caiet. in hoc art. an discordia oriatur
+                <lb ed="#D" n="69"/>ex inani gloria vel inuidia tanquam a causa
+                <lb ed="#D" n="70"/>effectiua vel finali. Et respondet, quod huiusmodi
+                <lb ed="#D" n="71"/>ortus discordiae seu filiatio ex inani gloria est
+                tan<lb ed="#D" n="72" break="no"/>quam ex causa finali. Et ratio est. Quia ortus vitij
+                <lb ed="#D" n="73"/>ex vitio est ortus appetitus ex appetitu: appetitus
+                <lb ed="#D" n="74"/>autem vnus oritur ex alio, inquantum ex appetitu
+                <lb ed="#D" n="75"/>alicuius appetibilis oritur appetitus alterius
+                appe<lb ed="#D" n="76" break="no"/>tibilis tam in bonis quam in malis, ergo cum ratio
+                <lb ed="#D" n="77"/>appetibilis sit ratio finis, constat, quod ortus
+                dis<lb ed="#D" n="78" break="no"/>cordiae ex inani gloria est tanquam ex causa finali.
+                <lb ed="#D" n="79"/>Aduertit autem, quod quamuis vt in pluribus ita res
+                <lb ed="#D" n="80"/>habeat, quod discordia oriatur ex inani gloria, nihil
+                <lb ed="#D" n="81"/>obstat, quominus aliquando aliunde possit oriri.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1291 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 19</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 19</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="316"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c1rkoe"><!-- p2p2q19 -->
+        <head xml:id="dbzsth-c1rkoe-Hd1e101">Quaestio 19</head>
+        <head xml:id="dbzsth-c1rkoe-Hd1e103" type="question-title">De dono timoris</head>
+        <p xml:id="dbzsth-c1rkoe-d1e106">
+          <lb ed="#D" n="69"/>QUAESTIO XIX.
+          <lb ed="#D" n="70"/>De dono timoris.
+        </p>
+        <p xml:id="dbzsth-c1rkoe-d1e113">
+          <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est de dono
+          ti<lb ed="#D" n="72" break="no"/>moris.
+        </p>
+        <p xml:id="dbzsth-c1rkoe-d1e121">
+          <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="initial"/> Pro huius quaestionis intelligentia nota
+          <lb ed="#D" n="74"/>quod timor tripliciter potest accipi.
+          Pri<lb ed="#D" n="75" break="no"/>mo vt passio appetitus, qua refugit
+          natu<lb ed="#D" n="76" break="no"/>raliter malum. De quo timore I. 2.
+          quae<lb ed="#D" n="77" break="no"/>stio. 41. Secundo vt est vitium oppositum
+          fortitu<lb ed="#D" n="78" break="no"/>dini, secundum quem fugit homo malum, quod
+          se<lb ed="#D" n="79" break="no"/>cundum rectam rationem non esset fugiendum. De
+          <lb ed="#D" n="80"/>hoc vitio agitur 2. 2. quaestione 125. Tertio pro
+          <lb ed="#D" n="81"/>quodam dono Spiritus sancti, quo fraenatur mens
+          <lb ed="#D" n="82"/>hominis, ne per spem in praesumptionem eleuetur.
+          <lb ed="#D" n="83"/>Et de hoc timore potissime agitur in quaestione
+          <lb ed="#D" n="84"/>praesenti, quamuis aliqua mentio de alijs timoribus
+          <lb ed="#D" n="85"/>fiat: conueniunt enim in hoc, quod omnis timor est
+          <lb ed="#D" n="86"/>fuga alicuius mali,
+        </p>
+        <div xml:id="dbzsth-c1rkoe-Dd1e156">
+          <head xml:id="dbzsth-c1rkoe-Hd1e158">Articulus 1</head>
+          <head xml:id="dbzsth-c1rkoe-Hd1e160" type="question-title">Utrum Deus possit timeri</head>
+          <p xml:id="dbzsth-c1rkoe-d1e163">
+            <lb ed="#D" n="87"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="88"/>Vtrum Deus possit timeri?
+          </p>
+          <div xml:id="dbzsth-c1rkoe-Dd1e170">
+            <head xml:id="dbzsth-c1rkoe-Hd1e172">Summa textus</head>
+            <p xml:id="dbzsth-c1rkoe-d1e174">
+              <lb ed="#D" n="89"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e179">
+              <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Deus vt ebi ctum malum
+              <lb ed="#D" n="91"/>per se non potest timeri. Ratio est. Quia
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e187">
+              <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="centred"/> Deus est ipsa bonitas.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e193">
+              <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Si consideretur
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e200">
+              <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="initial"/> Deus vt a quo nobis metum potest
+              immi<lb ed="#D" n="95" break="no"/>nere, vel per comparationem ad ipsum,
+              <lb ed="#D" n="96"/>potest timeri. Ratio est. Quia ab ipso potest nobis malum
+              <lb ed="#D" n="97"/>poenae imminere, &amp; per comparationem ad ipsum immine
+              <lb ed="#D" n="98"/>malum culpa.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rkoe-Dd1e215">
+            <head xml:id="dbzsth-c1rkoe-Hd1e217">Commentarium</head>
+            <p xml:id="dbzsth-c1rkoe-d1e219">
+              <lb ed="#D" n="99"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e224">
+              <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="initial"/> Contra primam conclusionem arguitur. Deus
+              <lb ed="#D" n="101"/>amatur amore concupiscentiae immediate &amp;
+              <lb ed="#D" n="102"/>secundum se, ergo secundum se timeri potest.
+              Pro<lb ed="#D" n="103" break="no"/>bo consequentiam. Quia sicut amore
+              concupiscen<lb ed="#D" n="104" break="no"/>tiae amatur quatenus ab ilo nobis aliquod bonum
+              <lb ed="#D" n="105"/>prouenire potest, ita timetur quatenus ab illo malum
+              <lb ed="#D" n="106"/>poenae nobis potest imminere. Respondetur, nego
+              co<lb ed="#D" n="107" break="no"/>sequentiam. Ad probationem respondetur,
+              diffe<lb ed="#D" n="108" break="no"/>rentiam esse, quod Deus nullo modo dicitur malus
+              <lb ed="#D" n="109"/>formaliter, sed solum extrinsece ab effectu, qui
+              ma<lb ed="#D" n="110" break="no"/>le nos afficit, iuxta illud Psal. 17. Cum peruerso
+              <lb ed="#D" n="111"/>peruerteris &amp;c. Et sicut oculis aegris dicitur odiosa
+              <lb ed="#D" n="112"/>lux. At vero bonus nobis est non solum efficiens,
+              <lb ed="#D" n="113"/>sed habens in se formaliter bonitatem.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e258">
+              <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Nota, quod in secunda conclusione non
+              im<lb ed="#D" n="115" break="no"/>prudenter dictum est per ordinem ad Deum.
+              Vo<lb ed="#D" n="116" break="no"/>luit enim intelligere malum culpae, quod non est a
+              <lb ed="#D" n="117"/>Deo, sed per comparationem ad Deum vt ad
+              of<lb ed="#D" n="118" break="no"/>fensum, &amp; ad permittentem, subtrahentemque
+              au<lb ed="#D" n="119" break="no"/>xilium efficax, quo posito homo perseuerat in
+              gra<lb ed="#D" n="120" break="no"/>tia; &amp; ideo timetur umore finars.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rkoe-Dd1e279">
+          <head xml:id="dbzsth-c1rkoe-Hd1e281">Articulus 2</head>
+          <head xml:id="dbzsth-c1rkoe-Hd1e283" type="question-title">Utrum timor convenienter dividatur in filialem, initialem, servilem et mundanum</head>
+          <p xml:id="dbzsth-c1rkoe-d1e286">
+            <pb ed="#D" n="317"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="2"/>Vgrum timor conuenienter diuidatur in filialem, ini.
+            <lb ed="#D" n="3"/>tialem, seruilem &amp; mundanum?
+          </p>
+          <div xml:id="dbzsth-c1rkoe-Dd1e299">
+            <head xml:id="dbzsth-c1rkoe-Hd1e301">Summa textus</head>
+            <p xml:id="dbzsth-c1rkoe-d1e303">
+              <lb ed="#D" n="4"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e308">
+              <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Caius diuisionis rationem
+              <lb ed="#D" n="6"/>vide in litera.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rkoe-Dd1e317">
+            <head xml:id="dbzsth-c1rkoe-Hd1e319">Commentarium</head>
+            <p xml:id="dbzsth-c1rkoe-d1e321">
+              <lb ed="#D" n="7"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e326">
+              <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="initial"/> De hac diuisione timoris agit Magist. in 3. dist.
+              <lb ed="#D" n="9"/>34. ibique Doctores. Durandus quaestione. 4.
+              <lb ed="#D" n="10"/>Nota, diuisionem hanc esse analogam, quia
+              <lb ed="#D" n="11"/>obiectum timoris, quod est malut, analogice
+              dici<lb ed="#D" n="12" break="no"/>tur de malo culpae, &amp; de malo poenae. Hoc enim
+              <lb ed="#D" n="13"/>non est malum simpliciter, sed bonum simpliciter,
+              <lb ed="#D" n="14"/>&amp; malum secundum quid, hoc est, vel ab effectu
+              <lb ed="#D" n="15"/>malo, vel quia priuat formaliter aliqua perfectione
+              <lb ed="#D" n="16"/>v. g. ignis est malus damnatis: &amp; cruciatus ipse
+              <lb ed="#D" n="17"/>est malus, quia est priuatio consolationis
+              damna<lb ed="#D" n="18" break="no"/>torum.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e353">
+              <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra hoc arguitur. Videtur, quod malum
+              <lb ed="#D" n="20"/>poenae v. g. abscissio manus sit malum simpliciter;
+              <lb ed="#D" n="21"/>quia bonum simpliciter consurgit ex integra causa,
+              <lb ed="#D" n="22"/>malum autem ex particularibus defectibus.
+              Res<lb ed="#D" n="23" break="no"/>pondetur, quod bonum consurgit ex integra
+              cau<lb ed="#D" n="24" break="no"/>sa, quae vera causa sit, &amp; mensura boni secundum
+              <lb ed="#D" n="25"/>suam speciem: vnde simpliciter malum vinum est,
+              <lb ed="#D" n="26"/>si sit acidum, quia deficit ei perfectio debita
+              secun<lb ed="#D" n="27" break="no"/>dum suam speciem; sed non ideo est malum
+              simpli<lb ed="#D" n="28" break="no"/>citer; quia malum simpliciter est malum ens priuans
+              <lb ed="#D" n="29"/>ordine ad primum bonum, quod est Deus.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e380">
+              <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Nota praeterea, hos timores colligi ex sacris li.
+              <lb ed="#D" n="31"/>teris, &amp; Sanctorum intelligentia. Rom. 8. Non
+              ac<lb ed="#D" n="32" break="no"/>cepistis spiritum seruitutis iterum in timore, sed
+              ac<lb ed="#D" n="33" break="no"/>cepistis spiritum adoptionis filiorum, Psal. 18.
+              Ti<lb ed="#D" n="34" break="no"/>mor Domini sanctus permanet in seculum seculi.
+              <lb ed="#D" n="35"/>Vbi August, legit; Timor Domini castus, de filiali
+              <lb ed="#D" n="36"/>timore explicans. Item de seruili 1. Ioan. 4. Timor
+              <lb ed="#D" n="37"/>non est in charitate, sed perfecta charitas foras
+              mit<lb ed="#D" n="38" break="no"/>tit timorem. De mundano Matth. 10. Nolite
+              time<lb ed="#D" n="39" break="no"/>re eos, qui occidunt corpus, animam autem non
+              <lb ed="#D" n="40"/>possunt occidere. De seruili; Timete eum, qui
+              po<lb ed="#D" n="41" break="no"/>test animam &amp; corpus mittere in gehennam. De
+              <lb ed="#D" n="42"/>initiali vero timore, qui non est distinctus
+              secun<lb ed="#D" n="43" break="no"/>dum suam, substantiam a filiali, non est adeo,
+              expres<lb ed="#D" n="44" break="no"/>sum testimonium, sed Sancti ita distinguunt;
+              maxi<lb ed="#D" n="45" break="no"/>me Aug. lib. de verb. Apost. serm. 18. tom. 10.
+              <lb ed="#D" n="46"/>ait esse quendam timorem, qui crescit cum
+              crescen<lb ed="#D" n="47" break="no"/>te charitate. qui cum imperfecta charitate initialis
+              <lb ed="#D" n="48"/>dicitur. De hoc timore videtur explicari posse illud
+              <lb ed="#D" n="49"/>Eccl 2. Fili accedens ad seruitutem Dei sta in
+              iusti<lb ed="#D" n="50" break="no"/>tia, &amp; iutimore, &amp; praepara animam tuam ad
+              ten<lb ed="#D" n="51" break="no"/>tationem, serua timorem Domini, &amp; in illo
+              vete<lb ed="#D" n="52" break="no"/>rasce. Vide Aug trac. 43 in Ioan. to. 9. &amp; tract. 9.
+              su<lb ed="#D" n="53" break="no"/>per primam can. Ioan. &amp; epist 120 quae est ad
+              Ho<lb ed="#D" n="54" break="no"/>noratum ca. 21. tom. 2. D. Greg. lib. 34, moral.
+              <lb ed="#D" n="55"/>cap, 14.
+            </p>
+            <div xml:id="dbzsth-c1rkoe-Dd1e441">
+              <head xml:id="dbzsth-c1rkoe-Hd1e443">Dubium 1</head>
+              <head xml:id="dbzsth-c1rkoe-Hd1e445" type="question-title">An timor filialis habeat pro obiecto immediato malum culpae, an potius malum poenae damni</head>
+              <p xml:id="dbzsth-c1rkoe-d1e448">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="initial"/> Quaeritur in hoc articulo, an timor filialis
+                ha<lb ed="#D" n="57" break="no"/>beat pro obiecto immediato malum culpae,
+                <lb ed="#D" n="58"/>an potius malum poenae damni, quod est carere
+                vi<lb ed="#D" n="59" break="no"/>sione
+                Dei<lb ed="#D" n="60" break="no"/>Arguitur primo, quod non sit obiectum eius
+                <lb ed="#D" n="61"/>malum culpae. Christus Dominus habuit
+                perfectis<lb ed="#D" n="62" break="no"/>simum timorem filialem, vt patet Isai. 11.
+                Reple<lb ed="#D" n="63" break="no"/>uit eum spiritus timoris Domini; tamen non
+                time<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>lbat malum culpae, quia non erat ei possibile
+                pecca<lb ed="#D" n="65" break="no"/>re, timorvero est de possibili malo, ergo.
+                Confir<lb ed="#D" n="66" break="no"/>matur. Beati in patria timent; &amp; tamen non
+                cul<lb ed="#D" n="67" break="no"/>pam, quia sunt tutissimi, ergo.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e479">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Obiectum timoris est
+                ma<lb ed="#D" n="69" break="no"/>lum possibile difficile ad vitandum, vt ait S. Thomas
+                <lb ed="#D" n="70"/>1. 2. q. 42. artic. 3. sed culpa est voluntaria, nec est
+                <lb ed="#D" n="71"/>difficilis ad vitandum, ergo non potest timeti.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e491">
+                <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Timor diuiditur hic, quatenus
+                <lb ed="#D" n="73"/>per illum conuertimur, vel auertimur a Deo, vt ait
+                <lb ed="#D" n="74"/>S. Thom. in isto articulo; sed conuertimur per
+                cha<lb ed="#D" n="75" break="no"/>ritatem, &amp; poenitentiam, auertimur per quoduis
+                <lb ed="#D" n="76"/>peccatum mortale, ergo obiectum immediatum
+                <lb ed="#D" n="77"/>timoris filialis non potest esse culpa. Probo
+                conse<lb ed="#D" n="78" break="no"/>quentiam. Quia si obiectum eius culpa est, ergo
+                <lb ed="#D" n="79"/>per timorem formaliter aduerteremur a peccato,
+                <lb ed="#D" n="80"/>&amp; non per poenitentiam.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e515">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. Sicut spes est respectu boni
+                <lb ed="#D" n="82"/>proprij, ira timor respectu mali proprij; sed offensa
+                <lb ed="#D" n="83"/>Dei, seu culpa non habet rationem mali proprij,
+                <lb ed="#D" n="84"/>nisi quatenus habet annexam poenam damni, vel
+                <lb ed="#D" n="85"/>sensus, ergo ea sola ratione timeri potest, quatenus
+                <lb ed="#D" n="86"/>est malum proprium. Confirmatur. Quia fugere
+                <lb ed="#D" n="87"/>culpam, quatenus diuina bonitas offenditur, ad
+                <lb ed="#D" n="88"/>charitatem, pertinet, quae operatur propter Deum
+                <lb ed="#D" n="89"/>secundum quod in se bonus est, ergo ad timorem
+                <lb ed="#D" n="90"/>alia ratione debet pertinere.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e540">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Durandus vbi supra ait timorem filialem
+                respi<lb ed="#D" n="92" break="no"/>cere immediate poenam damni; seruilem vero
+                poe<lb ed="#D" n="93" break="no"/>nam sensus comminatam a Deo: mundanum
+                au<lb ed="#D" n="94" break="no"/>tem timorem respicere poenam sensus ab hominibus
+                <lb ed="#D" n="95"/>iniquis imminentem. Pro solutione huius dubij sit
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e554">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="97"/>Culpa seu peccatum sine respectu ad poenam
+                <lb ed="#D" n="98"/>potest esse obiectum timoris. Probatur. Culpa est
+                <lb ed="#D" n="99"/>summum malum eius in quo est, ergo antequam
+                <lb ed="#D" n="100"/>sit, timeri potest. Antecedens patet. Quia
+                homi<lb ed="#D" n="101" break="no"/>nem auertit a Dei gratia, quae est summum bonum
+                <lb ed="#D" n="102"/>hominis.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e573">
+                <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="104"/>Culpa secundum suam rationem totam
+                intrin<lb ed="#D" n="105" break="no"/>secam non est immediatum, obiectum timoris.
+                Pro<lb ed="#D" n="106" break="no"/>batur. Quia culpa secundum suam rationem est
+                <lb ed="#D" n="107"/>voluntaria, ergo. Hanc tenet Sanctus Thomas 1. 2. quaest.
+                <lb ed="#D" n="108"/>42. art. 3. expresse.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e590">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e596">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Quando homo timet culpam, timet malum
+                in<lb ed="#D" n="111" break="no"/>voluntarium, quatenus est ab exteriori causa &amp;
+                <lb ed="#D" n="112"/>motiuo, nimirum, prout potest prouenire ex
+                passio<lb ed="#D" n="113" break="no"/>ne inuoluntaria, ex seductione daemonis, vel
+                ini<lb ed="#D" n="114" break="no"/>quorum, vel ignorantia, vel permissione diuina: &amp;
+                <lb ed="#D" n="115"/>ideo petimus: Et ne nos inducas in tentationem.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e614">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta respondendum est. Notandum
+                <lb ed="#D" n="117"/>tamen prius, quod timor filialis duo dicit, scilicet,
+                <lb ed="#D" n="118"/>quod sit timor, &amp; quod sit filialis: quatenus timor
+                <lb ed="#D" n="119"/>est, oritur ex cognitione magnitudinis Dei, &amp;
+                po<lb ed="#D" n="120" break="no"/>tentiae ipsius: quatenus vero, filialis oritur ex
+                cha<lb ed="#D" n="121" break="no"/>ritate. Nota secundo, quod timor filialis habet
+                tri<lb ed="#D" n="122" break="no"/>plicem actum seu motum, alium alio perfectiorem.
+                <lb ed="#D" n="123"/>Primus &amp; infimus est timere culpam propter
+                sepa<lb ed="#D" n="124" break="no"/>rationem a Deo, &amp; a visione ipsius, qui motus
+                filio<lb ed="#D" n="125" break="no"/>rum quidem est, nolle separari a praesentia patris, &amp;
+                <lb ed="#D" n="126"/>gaudere de illa, sed est infimus, quia respicit Deum
+                <lb ed="#D" n="127"/>vt bonum proprium nostrum est. Secundus motus
+                <pb ed="#D" n="318"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>est fugere peccatum vt possibile contra honorem
+                <lb ed="#D" n="2"/>debitum Deo. Probatur, hunc motum esse
+                perfe<lb ed="#D" n="3" break="no"/>ctiorem priore quia oritur ex perfectiore
+                cogni<lb ed="#D" n="4" break="no"/>tione &amp; amore Dei, qui consideratur in tali motu,
+                <lb ed="#D" n="5"/>vt dignus secundum se honore &amp; amore. Tertius
+                <lb ed="#D" n="6"/>gradus est, quando ex consideratione immensae
+                <lb ed="#D" n="7"/>maiestatis Dei, &amp; peccati possibilis naturae
+                rationa<lb ed="#D" n="8" break="no"/>li creatae, etiamsi non sit iam possibile ex virtute
+                <lb ed="#D" n="9"/>gratiae Dei, consurgit motus quidam, quo refugit
+                <lb ed="#D" n="10"/>voluntas ipsum Deum non secundum se, sed
+                qua<lb ed="#D" n="11" break="no"/>tenus ad eum accedere praesumptuose malum est:
+                <lb ed="#D" n="12"/>&amp; hic motus est reuerentia summa debita maiestati
+                <lb ed="#D" n="13"/>diuinae. Hic est perfectissimus gradus timoris
+                filia<lb ed="#D" n="14" break="no"/>lis, quia oritur ex magna cognitione &amp; perfecta
+                <lb ed="#D" n="15"/>charitate. Hic manet in beatis, hic fuit &amp; est in
+                <lb ed="#D" n="16"/>Christo Domino perfectissimus. Hunc timoris
+                gra<lb ed="#D" n="17" break="no"/>dum intelligit D. Dionys. de coelest, hierarch. ca.
+                <lb ed="#D" n="18"/>13 significatum in ea visione Isaiae 6. Vbi Seraphin
+                <lb ed="#D" n="19"/>vidit Isaias senas alas habentia, quarum duabus
+                <lb ed="#D" n="20"/>velabant faciem, duabus pedes, duabus volabant.
+                <lb ed="#D" n="21"/>Ait itaque Dionys. significari per alas vim illorum
+                <lb ed="#D" n="22"/>spirituum multa penetrantem, &amp; perspicientem,
+                <lb ed="#D" n="23"/>simulque venerationem plenam horroris,
+                exhor<lb ed="#D" n="24" break="no"/>rentemque diuinorum mysteriorutn indaginem
+                <lb ed="#D" n="25"/>temerariam. Hoc ipsum significatur in illo Iob 26.
+                <lb ed="#D" n="26"/>Columnae coeli contremiscunt, &amp; pauent ad nutum
+                <lb ed="#D" n="27"/>eius. Vide Greg, lib. 17. moral. c. 15. Vide Sanctum Thomam.
+                <lb ed="#D" n="28"/>supra q. 7. ar. 1. &amp; in hac q. art. 11. ex quibus locis
+                <lb ed="#D" n="29"/>accepimus, quae dicta sunt.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e711">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum ergo argumentum respondetur,
+                <lb ed="#D" n="31"/>quod Christus habuit tertium gradum timoris
+                fi<lb ed="#D" n="32" break="no"/>lialis. Et quamquam culpa non erat possibilis
+                na<lb ed="#D" n="33" break="no"/>turae humanae inillo supposito: tamen ipsi naturae
+                <lb ed="#D" n="34"/>possibilis erat secundum se consideratae; &amp; hoc
+                suf<lb ed="#D" n="35" break="no"/>ficit ad istum gradum timoris. Itaque crescente
+                co<lb ed="#D" n="36" break="no"/>gnitione magnitudinis mali etiamsi minuatur
+                pos<lb ed="#D" n="37" break="no"/>sibilitas, dum maneat aliquo modo, saluatur ratio
+                <lb ed="#D" n="38"/>timoris: vnde patet ad confirmationem.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e734">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, satis esse, vt
+                ma<lb ed="#D" n="40" break="no"/>lum culpae intelligatur vt difficile ad vitandum,
+                <lb ed="#D" n="41"/>quod habeat causas extrinsecas, quae inducunt ad
+                <lb ed="#D" n="42"/>peccatum, vr ad Rom. 7. Video aliam legem in
+                <lb ed="#D" n="43"/>membris meis repugnantem legi mentis meae;
+                in<lb ed="#D" n="44" break="no"/>felix ego homo, quis me liberabit de corpore
+                mor<lb ed="#D" n="45" break="no"/>tis huius? Hanc difficultatem explicat Christus
+                <lb ed="#D" n="46"/>Dominus dicens Luc. 13. Contendite intrare per
+                <lb ed="#D" n="47"/>angustam portam.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e757">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod charitas odio
+                <lb ed="#D" n="49"/>habet omne peccatum siue praeteritum, siue
+                impos<lb ed="#D" n="50" break="no"/>sibile, siue possibile, stue proprium, siue alienum:
+                <lb ed="#D" n="51"/>timor autem fuga quaedam est a peccato vt sibi
+                pos<lb ed="#D" n="52" break="no"/>sibili futuro; poenitentia vero respicit peccatum
+                <lb ed="#D" n="53"/>praeteritum, &amp; in hoc differt a timore.
+                Responde<lb ed="#D" n="54" break="no"/>tur secundo, quod non est inconueniens, vt ad
+                eun<lb ed="#D" n="55" break="no"/>dem actum specificum simul concurrat virtus &amp;
+                <lb ed="#D" n="56"/>donum Spiritus sancti. Pro cuius explicatione
+                no<lb ed="#D" n="57" break="no"/>tandum ex Sancto Thoma 1. 2. q. 68. arti. 1. quod dona
+                <lb ed="#D" n="58"/>differunt a virtutibus in hoc, quod virtutes dantur
+                <lb ed="#D" n="59"/>nobis ad operandum secundum iudicium rationis
+                <lb ed="#D" n="60"/>hoc est, iuxta modum a ratione praescriptum,
+                e<lb ed="#D" n="61" break="no"/>tiamsi ratio sequatur lumen supernaturale in suo
+                <lb ed="#D" n="62"/>dictamine. Sed quia Deus est motor excellens,
+                for<lb ed="#D" n="63" break="no"/>tius mouet, quam iudicium nostrum dictet, &amp;
+                diri<lb ed="#D" n="64" break="no"/>gats &amp; ideo ponuntur alij habitus in anima, qui
+                di<lb ed="#D" n="65" break="no"/>cuntur dona, quibus homo suauiter disponitur ad
+                <lb ed="#D" n="66"/>sequendum impulsum diuinum, &amp; ad operandum
+                <lb ed="#D" n="67"/>per virtutes vehementius, quam ratio dictat suo
+                <lb ed="#D" n="68"/>iudicio limitato. Sic ergo dicimus, quod donum
+                <lb ed="#D" n="69"/>timoris potest concurrere cum alijs virtutibus ad
+                <lb ed="#D" n="70"/>fugiendum peccatum.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e810">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod culpa est
+                maxi<lb ed="#D" n="72" break="no"/>mum malum ipsius peccantis seclusa poena; sicut
+                <lb ed="#D" n="73"/>charitas est maximum bonum hominis etiam
+                seclu<lb ed="#D" n="74" break="no"/>so praemio; quia vnit eum Deo, iuxta illud Psal. 62.
+                <lb ed="#D" n="75"/>Mihi autem adhaerere Deo bonum est: vnde timeri
+                <lb ed="#D" n="76"/>potest separatio, vt malum proprium. Item illud;
+                <lb ed="#D" n="77"/>Qui adhaeret, id est, qui diligit Deum, vnus
+                spiri<lb ed="#D" n="78" break="no"/>tus est, &amp;c. 1. ad Corint. c. 6. Vnde charitas
+                pro<lb ed="#D" n="79" break="no"/>prium reputat, quod ad honorem Dei pertinet.
+                <lb ed="#D" n="80"/>Exemplum est. Sicut si membra essent subiectum
+                <lb ed="#D" n="81"/>timoris, plus timerent capiti quam sibi. Ad confir.
+                <lb ed="#D" n="82"/>mationem patet ex solutione ad tertium.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rkoe-Dd1e845">
+          <head xml:id="dbzsth-c1rkoe-Hd1e847">Articulus 3</head>
+          <head xml:id="dbzsth-c1rkoe-Hd1e849" type="question-title">Utrum timor mundanus sit semper malus</head>
+          <p xml:id="dbzsth-c1rkoe-d1e852">
+            <lb ed="#D" n="83"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="84"/>Vtrum timor mundanus sit semper malus?
+          </p>
+          <div xml:id="dbzsth-c1rkoe-Dd1e859">
+            <head xml:id="dbzsth-c1rkoe-Hd1e861">Summa textus</head>
+            <p xml:id="dbzsth-c1rkoe-d1e863">
+              <lb ed="#D" n="85"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e868">
+              <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est. Amor munclanus
+              <lb ed="#D" n="87"/>semper est malus, ergo timor: quia ex ipso nascitur.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rkoe-Dd1e877">
+            <head xml:id="dbzsth-c1rkoe-Hd1e879">Commentarium</head>
+            <p xml:id="dbzsth-c1rkoe-d1e881">
+              <lb ed="#D" n="88"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c1rkoe-Dd1e886">
+              <head xml:id="dbzsth-c1rkoe-Hd1e888">Dubium 1</head>
+              <head xml:id="dbzsth-c1rkoe-Hd1e890" type="question-title">An timor mundanus semper sit peccatum mortale</head>
+              <p xml:id="dbzsth-c1rkoe-d1e893">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur, an timor mundanus semper sit
+                pec<lb ed="#D" n="90" break="no"/>catum mortale.
+                <lb ed="#D" n="91"/>Arguitur pro parte negatiua. Amor mundanus
+                <lb ed="#D" n="92"/>non est semper mortale, ergo nec timor. Probo
+                an<lb ed="#D" n="93" break="no"/>tecedens. Multi Christiani curantes res temporales
+                <lb ed="#D" n="94"/>nimia solicitudine habent amorem mundanum,
+                <lb ed="#D" n="95"/>non tamen semper in hoc mortaliter peccant, ergo.
+                <lb ed="#D" n="96"/>Sed in oppositum est illud Iacobi a. Adulteri
+                ne<lb ed="#D" n="97" break="no"/>scitis, quia amicitia huius mundi inimica est Deis
+                <lb ed="#D" n="98"/>Quicunque ergo voluerit amicus esse huius seculi,
+                <lb ed="#D" n="99"/>inimicus Dei constituitur. Sit
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e920">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="101"/>Amor rerum temporalium sobrius &amp;
+                tempera<lb ed="#D" n="102" break="no"/>tus non est, nec dicitur mundanus. Probatur. Amor
+                <lb ed="#D" n="103"/>vitae est naturalis, ergo amor mediorum ad vita
+                <lb ed="#D" n="104"/>conseruationem non est malus.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e934">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="106"/>Amor rerum temporalium superfluus tam ex
+                <lb ed="#D" n="107"/>parte intensionis, quam ex parte plurium rerum
+                <lb ed="#D" n="108"/>desideratarum non semper est peccatum mortale.
+                <lb ed="#D" n="109"/>Probatur. Quia sic amans non semper ponit finem
+                <lb ed="#D" n="110"/>vltimum in rebus temporalibus, sed vult illa vt
+                me<lb ed="#D" n="111" break="no"/>dium ad finem, licet in hoc sit superfluus. Item
+                pro<lb ed="#D" n="112" break="no"/>batur ex Augustino lib. 21. de Ciui. ca. 26. vbi per
+                to<lb ed="#D" n="113" break="no"/>tum caput exponit illud 2. ad Cor. 3. Si quis
+                au<lb ed="#D" n="114" break="no"/>tem aedificat super fundamentum hoc aurum aut
+                <lb ed="#D" n="115"/>argentum, lapides pretiosos, ligna, foenum,
+                stipu<lb ed="#D" n="116" break="no"/>lam. Et ait, eos aedificare ligna, foenum, stipulam,
+                <lb ed="#D" n="117"/>qui supra Christi fundamentum quem praeponunt
+                <lb ed="#D" n="118"/>rebus omnibus, plus nimio afficiuntur rebus huius
+                <lb ed="#D" n="119"/>vitae, non autem peccant mortaliter: &amp; ideo ait,
+                <lb ed="#D" n="120"/>Saluus erit, sic tamen quasi per ignem.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e973">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="initial"/> TERTIA CONCLVSIO.
+                <lb ed="#D" n="122"/>Amor rerum temporalium constituens in illis
+                <lb ed="#D" n="123"/>vltimum finem est peccatum mortale: &amp; hic
+                dici<lb ed="#D" n="124" break="no"/>tur mundanus. Haec patet ex ratione S. Thomae, &amp;
+                <lb ed="#D" n="125"/>testimonio Iacobi. Vnde &amp; timor mundanus ex
+                <lb ed="#D" n="126"/>eadem radice mortale est; sed non distinctum
+                mor<lb ed="#D" n="127" break="no"/>tale ab amore mundano. Quomodo autem pecca
+                <pb ed="#D" n="319"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>tor dicatur constituere vltimum finem in creatura,,
+                <lb ed="#D" n="2"/>vel in seipso disputatur in 1. 2. q. 1. art. 7. &amp; q. 77.
+                <lb ed="#D" n="3"/>artic. 4.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c1rkoe-Dd1e1004">
+              <head xml:id="dbzsth-c1rkoe-Hd1e1006">Dubium 2</head>
+              <head xml:id="dbzsth-c1rkoe-Hd1e1008" type="question-title">Quomodo cognoscamus temporalium rerum amorem eo usque progredi ut finem ultimum constituat in creatura</head>
+              <p xml:id="dbzsth-c1rkoe-d1e1011">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Sed est hic vtile dubium, quomodo
+                cognosca<lb ed="#D" n="5" break="no"/>mus temporalium rerum amorem eo vsque
+                <lb ed="#D" n="6"/>progredi, vt finem vltimum constituat in creatura.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e1021">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur, &amp; dico primo, signum certum
+                <lb ed="#D" n="8"/>esse, quod quis constituit finem vltimum in aliqua
+                <lb ed="#D" n="9"/>re temporali, quam amat, si adhibet media, quae
+                <lb ed="#D" n="10"/>sunt peccata mortalia vel actu vel proposito
+                ex<lb ed="#D" n="11" break="no"/>presso.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e1035">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Dico secundo, quod antequam quis actu, vel
+                <lb ed="#D" n="13"/>proposito adhibeat talia media, occultum esse
+                po<lb ed="#D" n="14" break="no"/>test, an talis amor etiam intensissimus sit peccatum
+                <lb ed="#D" n="15"/>mortale. Probatur quia signa, vnde hoc colligi
+                po<lb ed="#D" n="16" break="no"/>test, non sunt certa. v. g. multa cura, multa
+                cogita<lb ed="#D" n="17" break="no"/>tio, &amp; labor assiduus: sed omnia ista de se possunt
+                <lb ed="#D" n="18"/>in bonum finem dirigi, &amp; possunt esse in homine,
+                <lb ed="#D" n="19"/>qui statuit, nullum transgredi praeceptum.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e1057">
+                <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Dico tertio quod peccatum mortale non
+                po<lb ed="#D" n="21" break="no"/>test colligi ex magna intentione amoris. Probatur.
+                <lb ed="#D" n="22"/>Quia ratio bonitatis aut malitiae sumitur ex
+                obie<lb ed="#D" n="23" break="no"/>cto, &amp; fine, &amp; circunstantijs, ergo supposita
+                boni<lb ed="#D" n="24" break="no"/>tate actus non efficietur malus ex sola intensione
+                <lb ed="#D" n="25"/>secundum se. Probatur secundo ex Aristotele 10. Ethic.
+                <lb ed="#D" n="26"/>capitulo quarto vbi ait; Cuius operatio bona,
+                dele<lb ed="#D" n="27" break="no"/>ctatio bona, cuius operatio mala, delectatio mala,
+                <lb ed="#D" n="28"/>ergo de intensione possumus dicere, cuius actus
+                <lb ed="#D" n="29"/>bonus intensio bona, cuius actus malus intensio
+                <lb ed="#D" n="30"/>mala. Probe consequentiam. Quia vt ait Aristoteles
+                ip<lb ed="#D" n="31" break="no"/>se, qui cum dilectatione operatur, fortiter &amp;
+                ve<lb ed="#D" n="32" break="no"/>hementer operatur, hoc est, intense. Ex quo
+                sequi<lb ed="#D" n="33" break="no"/>tur, falsum esse quod Adrianus ait quodl. 7. quaest.
+                <lb ed="#D" n="34"/>2. esse peccatum mortale amare multum intense res
+                <lb ed="#D" n="35"/>temporales, quia inquit, quod per hanc
+                intensio<lb ed="#D" n="36" break="no"/>hem excluditur alius amor: Sed hoc esset magnum
+                <lb ed="#D" n="37"/>scrupulutn inijcere in conscientias hominum
+                timo<lb ed="#D" n="38" break="no"/>ratas, qui multum amant vxores, &amp; filios, &amp;
+                for<lb ed="#D" n="39" break="no"/>tunas.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e1104">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Quare dico quarto, quod per accidens aliquis
+                <lb ed="#D" n="41"/>actus poterit esse peccatum ex circunstantia
+                inten<lb ed="#D" n="42" break="no"/>sionis. Primo ex periculo negligendi alicuius
+                prae<lb ed="#D" n="43" break="no"/>cepti impletionem suo tempore. Sed hoc non est
+                <lb ed="#D" n="44"/>iudicandum mortale, nisi experientia doceat
+                ho<lb ed="#D" n="45" break="no"/>minem transgressum fuisse praeceptum ob talem
+                <lb ed="#D" n="46"/>intensionem amoris temporalium. Verum est
+                ta<lb ed="#D" n="47" break="no"/>men, quod aliquando falli potest homo in hoc,
+                <lb ed="#D" n="48"/>putans esse tantum intensionem amoris creaturae,
+                <lb ed="#D" n="49"/>&amp; est maior appretiatio in tali a more, quam in
+                amo<lb ed="#D" n="50" break="no"/>re Dei, quem putat se habere appretiatiue
+                maio<lb ed="#D" n="51" break="no"/>rem. Exemplum est diuitis Luc. 12. Anima mea
+                ha<lb ed="#D" n="52" break="no"/>bes multa bona &amp; c. signum aute est, quod latebat
+                <lb ed="#D" n="53"/>in corde amor creaturae maior appretiatiue quam
+                <lb ed="#D" n="54"/>Dei, si oblata occasione absque aliqua cunctatione
+                <lb ed="#D" n="55"/>frangitur praeceptum Dei, ne amittatur creatura.
+                <lb ed="#D" n="56"/>Secundo potest intensio esse peccatum, quando
+                <lb ed="#D" n="57"/>propter illius magnitudinem obliuiscitur homo
+                al<lb ed="#D" n="58" break="no"/>terius operationis, ad quam tenetur. v. g. si
+                cleri<lb ed="#D" n="59" break="no"/>cus ex intensione nimia in ludo obliuiscatur officij
+                <lb ed="#D" n="60"/>diuini, quod poterit esse peccatum mortale vel
+                ve<lb ed="#D" n="61" break="no"/>niale secundum maiorem, vel minorem
+                negligen<lb ed="#D" n="62" break="no"/>tiam, &amp; secundum experientiam, quam habet, quod
+                <lb ed="#D" n="63"/>solet ob talia obliuisci.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e1160">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Denique dico, semper esse periculosam
+                inten<lb ed="#D" n="65" break="no"/>sionem amoris temporalium. Nam qui volunt
+                di<lb ed="#D" n="66" break="no"/>uites fieri, incidunt in tentationem &amp; in laqueum
+                <lb ed="#D" n="67"/>diaboli, &amp; desideria multa nociua &amp; inutilia, quae
+                <lb ed="#D" n="68"/>mergunt homines in perditionem. Et alibi; Nemo
+                <lb ed="#D" n="69"/>militans Deo implicat se negotijs secularibus. Per
+                <lb ed="#D" n="70"/>ea quae dicta sunt, explicantur aliqua sanctorum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>asserta, quibus videntur dicere, amorem
+                tempora<lb ed="#D" n="72" break="no"/>lium contrariari charitati, v. g. Greg. hom.
+                Pen<lb ed="#D" n="73" break="no"/>tecost. Quanto quis inferius delectatur; tanto a
+                su<lb ed="#D" n="74" break="no"/>perno amore disiungitur, hoc est, a feruore diuini
+                <lb ed="#D" n="75"/>amoris, etiamsi non semper amittat charitatem.
+                <lb ed="#D" n="76"/>Item illud Hieronym. contra Iouinia. lib. 1. &amp;
+                ha<lb ed="#D" n="77" break="no"/>betur 3 q. A. cap. Origo quidem amoris honesta
+                <lb ed="#D" n="78"/>erat, sed magnitudo deformis. Et citat illud dictum
+                <lb ed="#D" n="79"/>ex Sixto Pytagorico; Ardentior amator vxoris
+                a<lb ed="#D" n="80" break="no"/>dulter est. Quod intelligendum est de homine, qui
+                <lb ed="#D" n="81"/>paratus est accedere ad alienam sicut ad suam.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c1rkoe-Dd1e1206">
+              <head xml:id="dbzsth-c1rkoe-Hd1e1208">Dubium 3</head>
+              <head xml:id="dbzsth-c1rkoe-Hd1e1210" type="question-title">An qui propter timorem mundanum committit peccatum peccet duplex peccatum</head>
+              <p xml:id="dbzsth-c1rkoe-d1e1213">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="initial"/> Dubium aliud est hoc loco, an qui propter
+                ti<lb ed="#D" n="83" break="no"/>morem mundanum committit peccatum, v.
+                <lb ed="#D" n="84"/>quod. qui periurat timens amittere gratiam principis,
+                <lb ed="#D" n="85"/>peccet duplex peccatum, alterum timoris
+                munda<lb ed="#D" n="86" break="no"/>ni, alterum contra religionem. Respondetur, quod
+                <lb ed="#D" n="87"/>locus disputandi de distinctione peccatorum est. 1.
+                <lb ed="#D" n="88"/>2. quaest. 72.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e1232">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Sed nunc breuiter notandum est, quod cum
+                <lb ed="#D" n="90"/>timor ex amore mundano habeat bopitatem, aut
+                <lb ed="#D" n="91"/>malitiam, tunc timor erit peccatum distinctum,
+                <lb ed="#D" n="92"/>quando amor ipse fuerit distinctum peccatum ab
+                <lb ed="#D" n="93"/>illo, quod propter timorem committitur.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e1246">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod amor dupliciter potest
+                <lb ed="#D" n="95"/>habere creaturam pro vltimo fine. Vno modo
+                <lb ed="#D" n="96"/>quando homo expresse proponit sic amare aliquid
+                <lb ed="#D" n="97"/>temporale, vt in omni euentu potius transgrediatur
+                <lb ed="#D" n="98"/>legem Dei, quam cesset ab acquisitione vel
+                posses<lb ed="#D" n="99" break="no"/>sione rei temporalis. Altero modo quando quis
+                <lb ed="#D" n="100"/>amat aliquid, quod secundum se bonum est, vel
+                <lb ed="#D" n="101"/>certe non est malum, v. g. amat vitae
+                conseruatio<lb ed="#D" n="102" break="no"/>nem, cibum, ire in campum non proponendo
+                ex<lb ed="#D" n="103" break="no"/>presse quod propter hoc transgredietur
+                manda<lb ed="#D" n="104" break="no"/>tum; sed tamen oblata occasione durante illo
+                amo<lb ed="#D" n="105" break="no"/>re transgreditur aliquod praeceptum.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e1277">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Dico ergo primo. Timor, qui oritur ex amore
+                <lb ed="#D" n="107"/>priore modo, semper est aliud peccatum mortale
+                <lb ed="#D" n="108"/>ab eo, quod timoris causa committitur. Probatur.
+                <lb ed="#D" n="109"/>Antequam veniret periurij occasio, erat peccatum
+                <lb ed="#D" n="110"/>ille timor, ergo antecedende periurio sunt duo
+                pec<lb ed="#D" n="111" break="no"/>cata. Item, quia ex eodem timore posset ille homo
+                <lb ed="#D" n="112"/>fornicari, ergo aliud peccatum esset a timore, alias
+                <lb ed="#D" n="113"/>esset idem peccatum fornicatio &amp; periurium.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e1298">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Timor, qui oritur ex
+                amo<lb ed="#D" n="115" break="no"/>re secundi generis, non est distinctum peccatum ab
+                <lb ed="#D" n="116"/>eo, quod committitur ex timore. v. g. si quis timore
+                <lb ed="#D" n="117"/>vitam amittendi negat fidem, vnum committit
+                <lb ed="#D" n="118"/>peccatum infidelitatis. Et similiter
+                philosophan<lb ed="#D" n="119" break="no"/>dum est de amore ipso secundi generis, vt si v. g.
+                <lb ed="#D" n="120"/>quis amore studij non audit missam, non
+                commit<lb ed="#D" n="121" break="no"/>tit duo peccata saltem mortalia, vt postea
+                explica<lb ed="#D" n="122" break="no"/>bimus, vnum scilicet, quia studet, alterum quia non
+                <lb ed="#D" n="123"/>audit missam. Probatur. Quia amor vitae vel
+                scien<lb ed="#D" n="124" break="no"/>tiae non habet in eiusmodi casibus aliam rationem
+                <lb ed="#D" n="125"/>malitiae, nisi quia propter illum amorem vel illud
+                <lb ed="#D" n="126"/>studium negatur fides, omittitur missa.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e1330">
+                Item quia
+                <lb ed="#D" n="127"/>alias semper peccaret homo duplex peccatum, cum
+                <lb ed="#D" n="128"/>peccat contra aliquod praeceptum, quia semper
+                <lb ed="#D" n="129"/>transgreditur propter amorem alicuius, sui vel
+                al<lb ed="#D" n="130" break="no"/>terius. Magister Cano praeceptor meus solebat
+                di<lb ed="#D" n="131" break="no"/>stinguere de hoc amore secundi generis. Nam
+                qui<lb ed="#D" n="132" break="no"/>dam est, cuius moderatio non pertinet ad
+                specia<lb ed="#D" n="133" break="no"/>lem virtutem. quod. v. amor sui, qui in omni peccato
+                <lb ed="#D" n="134"/>inuenitur; quidam, cuius moderatio pertinet ad
+                <lb ed="#D" n="135"/>specialem virtutem. v. g. amor cibi ad
+                temperan<lb ed="#D" n="136" break="no"/>tiam pertinet; amor studij ad virtutem studiositatis.
+                <lb ed="#D" n="137"/>Aiebat ergo, quod amor primi generis non est
+                di<lb ed="#D" n="138" break="no"/>stinctum peccatum, si quis propter illum neget fidem.
+                <lb ed="#D" n="139"/>v. g. qui amore vitae negat: at secundi generis amor
+                <lb ed="#D" n="140"/>aliud peccatum est; quia contra aliam virtutem. v. g.
+                <pb ed="#D" n="320"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>si quis amore cibi omittit audire missam, peccat
+                <lb ed="#D" n="2"/>contra temperantiam, &amp; contra religionem. Et
+                vi<lb ed="#D" n="3" break="no"/>detur probabilis sententia. Sed tamen probabilior
+                <lb ed="#D" n="4"/>est mihi, quod adhuc in ijs casibus non est nist vna
+                <lb ed="#D" n="5"/>malitia saltem mortalis, quamuis ab illa
+                denomine<lb ed="#D" n="6" break="no"/>tur peccatum ipsemet amor.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e1380">
+                Itaque non sit opus
+                <lb ed="#D" n="7"/>confiteri; omisi audire missam, propter studium,
+                pro<lb ed="#D" n="8" break="no"/>pter amicum. Item, quia quamuis ad specialem
+                vir<lb ed="#D" n="9" break="no"/>tutem pertineat moderari illum amorem: tamen
+                <lb ed="#D" n="10"/>non est praeceptum speciale tunc de actu illius
+                virtu<lb ed="#D" n="11" break="no"/>tis, sed solum est vnum praeceptum, quod pro tunc
+                <lb ed="#D" n="12"/>obligat relinquere studium; vel cibum ad
+                audien<lb ed="#D" n="13" break="no"/>dam missam. Et praeterea videtur falsum, quod qui
+                <lb ed="#D" n="14"/>amore seruande vitae negat fidem, peccet vnum
+                pec<lb ed="#D" n="15" break="no"/>catum, &amp; si negat propter seruandam vitam vxoris,
+                <lb ed="#D" n="16"/>peccet duo peccata. Notandum tamen, quod siue
+                <lb ed="#D" n="17"/>sit vnum peccatum siue duo, negare Christum
+                pro<lb ed="#D" n="18" break="no"/>pter timorem mortis, minus peccatum est, quam
+                <lb ed="#D" n="19"/>negare mere voluntarie absque periculo oblaro.
+                <lb ed="#D" n="20"/>Quia passio timoris antecedens excusat ex parte
+                <lb ed="#D" n="21"/>peccatum, &amp; qui furatur, vt subueniat pauperi,
+                mi<lb ed="#D" n="22" break="no"/>nus peccat, quam qui furatur solum, vt nonceat
+                pro<lb ed="#D" n="23" break="no"/>ximo, quamuis ille peccet contra duplicem
+                virtu<lb ed="#D" n="24" break="no"/>tem; non ergo valet consequentia; Peccat duo
+                pec<lb ed="#D" n="25" break="no"/>cata, ergo grauius, quam si vnum ex illis
+                admitte<lb ed="#D" n="26" break="no"/>ret solum. Ratio est, quia vnum peccatum cum
+                pas<lb ed="#D" n="27" break="no"/>sione potest excusare alter um coniunctum. Sic
+                do<lb ed="#D" n="28" break="no"/>cet S. Tho. 1. 2. q. 66. art. 4. ad primum.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rkoe-Dd1e1433">
+          <head xml:id="dbzsth-c1rkoe-Hd1e1435">Articulus 4</head>
+          <head xml:id="dbzsth-c1rkoe-Hd1e1437" type="question-title">Utrum timor servilis sit bonus</head>
+          <p xml:id="dbzsth-c1rkoe-d1e1440">
+            <lb ed="#D" n="29"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="30"/>Vtrum timor seruilis sit bonust
+          </p>
+          <div xml:id="dbzsth-c1rkoe-Dd1e1447">
+            <head xml:id="dbzsth-c1rkoe-Hd1e1449">Summa textus</head>
+            <p xml:id="dbzsth-c1rkoe-d1e1451">
+              <lb ed="#D" n="31"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1456">
+              <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Timor seruilis ex parte
+              feruilitatis<lb ed="#D" n="33" break="no"/>babet, quod sit malus. Ratio est. Quia in quantum
+              <lb ed="#D" n="34"/>soeailis contrariatur charitati
+              <lb ed="#D" n="35"/>Secunda conclusio. Timor seruilis secundum suam
+              sub<lb ed="#D" n="36" break="no"/>stantiam est bonus. Ratio est. Quia obiectum eius est poena,
+              <lb ed="#D" n="37"/>cui accidit seruilitas, sicut informitas accidit fidei.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rkoe-Dd1e1474">
+            <head xml:id="dbzsth-c1rkoe-Hd1e1476">Commentarium</head>
+            <p xml:id="dbzsth-c1rkoe-d1e1478">
+              <lb ed="#D" n="38"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1483">
+              <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="initial"/> Qvaeritur in hoc articulo, an simpliciter
+              loquen<lb ed="#D" n="40" break="no"/>do timor seruilis sit malus, vel an sit bonus
+              sim<lb ed="#D" n="41" break="no"/>pliciter, vel distinguere oporteat.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1493">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo, quod sit malus simpliciter.
+              Pec<lb ed="#D" n="43" break="no"/>cator est malus simpliciter, etiamsi secundum
+              sub<lb ed="#D" n="44" break="no"/>stantiam suam sit bonus, ergo &amp; timor seruilis.
+              <lb ed="#D" n="45"/>Confirmatur. Timor seruilis formaliter importat
+              <lb ed="#D" n="46"/>seruilitatem; sed illa est mala simpliciter, ergo.
+              Pro<lb ed="#D" n="47" break="no"/>bo consequentiam. Quia vnumquodque
+              simplici<lb ed="#D" n="48" break="no"/>ter est tale, quod formaliter est tale.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1512">
+              <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secando. Timor seruilis non solum
+              <lb ed="#D" n="50"/>dicit timorem poenae, sed insuper quod bonum, cui
+              <lb ed="#D" n="51"/>poena opponitur, ametur vt vltimus finis, alias
+              ser<lb ed="#D" n="52" break="no"/>uilitas non esset mala: &amp; ita docet S. Thomas in
+              ar<lb ed="#D" n="53" break="no"/>ticulo, &amp; art. 6. ergo sic timere est peccatum &amp;
+              <lb ed="#D" n="54"/>malum simpliciter. Confirmatur. Dare
+              eleemosy<lb ed="#D" n="55" break="no"/>nam indigenti propter vanam gloriam simpliciter
+              <lb ed="#D" n="56"/>est malum moraliter, etiamsi actus sit bonus
+              secun<lb ed="#D" n="57" break="no"/>dam substantiam, ergo sic timere poenam erit
+              ma<lb ed="#D" n="58" break="no"/>lum simpliciter.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1538">
+              <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio contra rationem, vbi ait, quod
+              <lb ed="#D" n="60"/>in non habente charitatem contingit, quod bonum
+              <lb ed="#D" n="61"/>cui contrariatur poena, ametur tanquam vltimus
+              fi<lb ed="#D" n="62" break="no"/>nis. Sequitur, quod peccator peccet mortaliter
+              ti<lb ed="#D" n="63" break="no"/>mendo mfernum.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1552">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Nota pro solutione, quod seruilitas duplicite
+              <lb ed="#D" n="65"/>potest intelligi denominare timorem seruilem. Vn
+              <lb ed="#D" n="66"/>modo ex parte subiecti, ita vt tantum valeat dicer
+              <lb ed="#D" n="67"/>timorem seruilem, atque timorem qui est in seruo
+              <lb ed="#D" n="68"/>Altero modo potest denominare ex parte forma
+              <lb ed="#D" n="69"/>intrinsecae, quae ex obiecto sumitur: ita quod timo
+              <lb ed="#D" n="70"/>seruilis dicatur sicut scientia rationalis, quae est de
+              <lb ed="#D" n="71"/>ente rationis vt obiecto Sit
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1575">
+              <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1581">
+              <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Timor seruilis priore modo simpliciter est
+              <lb ed="#D" n="74"/>bonus moraliter. Probatur. Quia obiectum eius est
+              <lb ed="#D" n="75"/>bonum simpliciter morale, scilicet, poena vt
+              fugien<lb ed="#D" n="76" break="no"/>da: sicut eleemosyna facta a peccatore, qui non
+              <lb ed="#D" n="77"/>apponit malum finem; bona est simpliciter, licet
+              <lb ed="#D" n="78"/>subiectum sit malum. Et haec est mens S.
+              Thomae<lb ed="#D" n="79" break="no"/>Ait enim, quod obiectum timoris seruilis est
+              poe<lb ed="#D" n="80" break="no"/>na. Item ex ipso exemplo fidei informis, quam
+              con<lb ed="#D" n="81" break="no"/>stat denominari informem ex parte subiecti. Item
+              <lb ed="#D" n="82"/>ex eo quod ait, quod contingit in non habente
+              cha<lb ed="#D" n="83" break="no"/>ritatem, hoc est, non est per se ipsa seruilitas annexa
+              <lb ed="#D" n="84"/>timori, nec in obiecto per se inclusa, sed contingit
+              <lb ed="#D" n="85"/>adesse in non habente charitatem. Sic etiam
+              expli<lb ed="#D" n="86" break="no"/>candum est, quod ait articulo sexto, timorem
+              ser<lb ed="#D" n="87" break="no"/>uilem manere secundum substantiam cum
+              charita<lb ed="#D" n="88" break="no"/>te. Id quod secundum essentiam specifre am
+              intelli<lb ed="#D" n="89" break="no"/>gendum est, Nam si materialiter loqueretur de
+              sub<lb ed="#D" n="90" break="no"/>stantia timoris, pari modo diceretur, quod manet
+              <lb ed="#D" n="91"/>auaritia cum charitate, quia manet materialiter
+              ip<lb ed="#D" n="92" break="no"/>sa passio, seu habitus.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1628">
+              <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+              <lb ed="#D" n="94"/>Si timor seruilis secundo modo accipiatur, est
+              <lb ed="#D" n="95"/>malus simpliciter loquendo sicut timor
+              munda<lb ed="#D" n="96" break="no"/>nus. Ratio est. Quia obiectum est malum
+              formali<lb ed="#D" n="97" break="no"/>ter, nam opponitur charitati: est enim totum hoc
+              <lb ed="#D" n="98"/>obiectum poena, cuius oppositum bonum amatur
+              <lb ed="#D" n="99"/>vt vltimus finis. Item quia talis timor non differt
+              <lb ed="#D" n="100"/>a tristitia inferni, nisi in hoc quod ille est mali
+              fu<lb ed="#D" n="101" break="no"/>turi, ista vero mali praesentis; sed ista est malum
+              <lb ed="#D" n="102"/>obiectum, ergo. Sequitur ex hoc, quod talis timor
+              <lb ed="#D" n="103"/>non est a Spiritu sancto, licet credere ipsas poenas
+              <lb ed="#D" n="104"/>inferni sit a Spiritu sancto: sicut non potest esse a
+              <lb ed="#D" n="105"/>Spiritu sancto dare eleemosynam propter
+              forni<lb ed="#D" n="106" break="no"/>cationem.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1662">
+              <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="initial"/> TERTIA CONCLVSIO.
+              <lb ed="#D" n="108"/>Quia tempora sunt periculosa, &amp; Lutherani
+              ti<lb ed="#D" n="109" break="no"/>morem inferni aiunt esse peccatum, tutius est, cum
+              <lb ed="#D" n="110"/>quaeritur, an timor seruilis sit simpliciter malus,
+              di<lb ed="#D" n="111" break="no"/>stinguere, vt Sanctus Thomas distinxit &amp; nos distinximus.
+              <lb ed="#D" n="112"/>Ratio est, ne forte videamur conformari in
+              sermo<lb ed="#D" n="113" break="no"/>ne cum errore Lutheranorum, si dixerimus esse
+              <lb ed="#D" n="114"/>malum simpliciter.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1684">
+              Item quia in vsu
+              Theologo<lb ed="#D" n="115" break="no"/>rum timor seruilis non accipitur illo secundo
+              mo<lb ed="#D" n="116" break="no"/>do, vt dicat seruilitatem obiectiue, sed
+              subiecti<lb ed="#D" n="117" break="no"/>ue. Notandum tamen est, quod Concilium
+              Tri<lb ed="#D" n="118" break="no"/>dentinum Sessione sexta, canone octauo, fic
+              defi<lb ed="#D" n="119" break="no"/>nit: Si quis dixerit gehennae metum, per quem
+              <lb ed="#D" n="120"/>ad misericordiam Dei de peccatis dolendo
+              confu<lb ed="#D" n="121" break="no"/>gimus, vel a peccato abstinemus, peccatum esse,
+              <lb ed="#D" n="122"/>vel peccatores peiores facere, anathema sit, Vbi
+              <lb ed="#D" n="123"/>aduerte, quod non dixit timorem seruilem, sed
+              <lb ed="#D" n="124"/>timorem gehennae, qui non importat
+              sormalitet<lb ed="#D" n="125" break="no"/>seruilitatem. Vide Roffensem articulo sexto contra
+              <lb ed="#D" n="126"/>Lutherum. Sunt praeterea testimonia Scripturae &amp;
+              <lb ed="#D" n="127"/>Sanctorum, quibus probatur secunda conclusio
+              <pb ed="#D" n="321"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>S. Thomae, scilicet quod timere paenas inferni sit
+              <lb ed="#D" n="2"/>bonum. Ecclesia. 1. Timor Domini expellit
+              pecca<lb ed="#D" n="3" break="no"/>tum, nam qui sine timore est, non potest iustificari.
+              <lb ed="#D" n="4"/>Isaiae 8. Ipse pauor videtur, &amp; terror vester, &amp; erit
+              <lb ed="#D" n="5"/>vobis ia sanctificationem &amp; Matth. 3. Baptista ad
+              <lb ed="#D" n="6"/>poenitentiam excitabat comminatione poenarum,
+              <lb ed="#D" n="7"/>dum aiebat: Iam enim ad radicem arboris securis
+              <lb ed="#D" n="8"/>posita est. Omnis arbor, quae non facit fructum
+              <lb ed="#D" n="9"/>bonum, excidetur, &amp; in ignem mittetur. Et
+              Chri<lb ed="#D" n="10" break="no"/>stus Matth. 10. Timete cum qui potest animam &amp;
+              <lb ed="#D" n="11"/>corpus mittere in gehennam. Sic intellexerunt
+              san<lb ed="#D" n="12" break="no"/>cti doctrinam Christi, &amp; sic praedicarunt. August.
+              <lb ed="#D" n="13"/>Tractatu 3. in primam Canonicam Ioannis: Deum
+              <lb ed="#D" n="14"/>nondum amas, vel hoc time, scilicet poenas inferni.
+              <lb ed="#D" n="15"/>Et tract. 9. affert exemplum de seta sutoris, quae
+              <lb ed="#D" n="16"/>quamuis non vniat, tamen secum introducit filum,
+              <lb ed="#D" n="17"/>quo consuitur calceus. Vide Hieronymum super
+              <lb ed="#D" n="18"/>I saiam cap. vigesimosexto. Chrysost. libro primo
+              <lb ed="#D" n="19"/>de compunctione cordis ante medium.
+              Tertullia<lb ed="#D" n="20" break="no"/>nus etiam libro secundo contra Marcionem
+              com<lb ed="#D" n="21" break="no"/>mendat timorem poenarum. Vide Cassianum
+              col<lb ed="#D" n="22" break="no"/>latione tertia, cap, quarto, &amp; collatione vndecima,
+              <lb ed="#D" n="23"/>capite sexto commendantem hunc timorem. Si
+              <lb ed="#D" n="24"/>quando vero in Sanctorum scriptis aliqua
+              legeri<lb ed="#D" n="25" break="no"/>mus, quibus videantur reprobare timorem
+              serui<lb ed="#D" n="26" break="no"/>lem, explicandi sunt ex parte seruilitatis, quae mala
+              <lb ed="#D" n="27"/>est. De hoc vide Soto in 4. Sentent. distin. 14. qu.
+              <lb ed="#D" n="28"/>2. art. 5. Ad argumenta ex dictis patet responsio.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rkoe-Dd1e1782">
+          <head xml:id="dbzsth-c1rkoe-Hd1e1784">Articulus 5</head>
+          <head xml:id="dbzsth-c1rkoe-Hd1e1786" type="question-title">Utrum timor servilis sit idem in substantia cum timore filiali</head>
+          <p xml:id="dbzsth-c1rkoe-d1e1789">
+            <lb ed="#D" n="29"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="30"/>Vtrum timor seruilis sit idem in substantia cum
+            <lb ed="#D" n="31"/>timore filiali?
+          </p>
+          <div xml:id="dbzsth-c1rkoe-Dd1e1798">
+            <head xml:id="dbzsth-c1rkoe-Hd1e1800">Summa textus</head>
+            <p xml:id="dbzsth-c1rkoe-d1e1802">
+              <lb ed="#D" n="32"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1807">
+              <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est negatiua. Ratio est, quia obiecta differunt,
+              <lb ed="#D" n="34"/>Scilicet, malum pa nae, &amp; malum culpae.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rkoe-Dd1e1817">
+          <head xml:id="dbzsth-c1rkoe-Hd1e1819">Articulus 6</head>
+          <head xml:id="dbzsth-c1rkoe-Hd1e1821" type="question-title">Utrum timor servilis remaneat cum caritate</head>
+          <p xml:id="dbzsth-c1rkoe-d1e1824">
+            <lb ed="#D" n="35"/>ARTICVLVS SEXTVS.
+            <lb ed="#D" n="36"/>Vtrum timot seruilis remaneat cum charitate?
+          </p>
+          <div xml:id="dbzsth-c1rkoe-Dd1e1831">
+            <head xml:id="dbzsth-c1rkoe-Hd1e1833">Summa textus</head>
+            <p xml:id="dbzsth-c1rkoe-d1e1835">
+              <lb ed="#D" n="37"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1840">
+              <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Timor panae separationis a Deo
+              inclu<lb ed="#D" n="39" break="no"/>ditur in charitate.
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Timor inquantum seruilis non
+              <lb ed="#D" n="41"/>manet cum charitate.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1853">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio Timor seruilis secundum substantiam
+              <lb ed="#D" n="43"/>manet cum charitate. Ratio harum trium conclusionum
+              <lb ed="#D" n="44"/>est; quia eo modo timor poenae potest stare cum charitate
+              si<lb ed="#D" n="45" break="no"/>cut amor sui: amor autem sui tripliciter potest se habere ad
+              <lb ed="#D" n="46"/>charitatem, vt patet in litera.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rkoe-Dd1e1868">
+            <head xml:id="dbzsth-c1rkoe-Hd1e1870">Commentarium</head>
+            <p xml:id="dbzsth-c1rkoe-d1e1872">
+              <lb ed="#D" n="47"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e1877">
+              <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="initial"/> Nota, quod prima conclusio intelligenda est
+              <lb ed="#D" n="49"/>non de inclusione essentiali, sed vt passio
+              in<lb ed="#D" n="50" break="no"/>cluditur in essentia, vt risibile in homine: est enim
+              <lb ed="#D" n="51"/>alius habitus timor filialis, &amp; charitas. Nota
+              secun<lb ed="#D" n="52" break="no"/>do, quod cam ait Sanctus Thomas malum poenae tanquam
+              <lb ed="#D" n="53"/>principale formidari, dupliciter potest intelligi.
+              <lb ed="#D" n="54"/>Vno modo vt actu timor seruilis oriatur ex amore,
+              <lb ed="#D" n="55"/>quo quis se amat vt finem vltimum: &amp; sic timor ipse
+              <lb ed="#D" n="56"/>peccatum est. Altero modo vt principale explicetur
+              <lb ed="#D" n="57"/>negatiue, quatenus timens quis poenas inferni non
+              <lb ed="#D" n="58"/>timet aliud malum maius, scilicet, culpam: &amp; hic
+              <lb ed="#D" n="59"/>timor dicitur etiam seruilis, quia adhuc homo est
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="60"/>l in peccato. Priore modo timor seruilis non manet
+              <lb ed="#D" n="61"/>cum charitate, nec quoad substantiam quidem
+              spe<lb ed="#D" n="62" break="no"/>cificam: quia non manet idem obiectum. Secundo
+              <lb ed="#D" n="63"/>modo manet, &amp; hic est, quo peccatores vtiliter
+              <lb ed="#D" n="64"/>concutiuntur, &amp; funt attriti dolentes de peccato
+              <lb ed="#D" n="65"/>propter poenas inferni.
+            </p>
+            <div xml:id="dbzsth-c1rkoe-Dd1e1922">
+              <head xml:id="dbzsth-c1rkoe-Hd1e1924">Dubium 1</head>
+              <head xml:id="dbzsth-c1rkoe-Hd1e1926" type="question-title">An timor servilis sit habitus, an vero solum sit actus</head>
+              <p xml:id="dbzsth-c1rkoe-d1e1929">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur vero an timor seruilis sit habitus, an
+                <lb ed="#D" n="67"/>vero solum fit actus.
+                <lb ed="#D" n="68"/>Dico primo. Timor seruilis, de quo diximus
+                <lb ed="#D" n="69"/>esse peccatum, potest esse habitus malus vitij ex
+                <lb ed="#D" n="70"/>multis actibus. Dico secundo. Probabile videtur,
+                <lb ed="#D" n="71"/>quod etiam timor seruilis bonus sit habitus
+                qui<lb ed="#D" n="72" break="no"/>dam. Ita tenet Sanctus Thomas in 2. Sent. dist. 34. quaest.
+                <lb ed="#D" n="73"/>2. artic. 2. vbi etiam ait, posse quempiam male vri
+                <lb ed="#D" n="74"/>illo habitu, sicut gratia gratis data. Ex quo liquet
+                <lb ed="#D" n="75"/>non esse virtutem.
+              </p>
+              <p xml:id="dbzsth-c1rkoe-d1e1954">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Sed quia S. Thomas sequitur communes
+                opi<lb ed="#D" n="77" break="no"/>niones in sententijs dico tertio. Probabile etiam
+                <lb ed="#D" n="78"/>est, non esse habitum: Nam si est habitus, vel est
+                in<lb ed="#D" n="79" break="no"/>fusus, vel acquisitus: non infusus, quia est in
+                pecca<lb ed="#D" n="80" break="no"/>tore, in quo fidei &amp; spei habitus solum manent, nec
+                <lb ed="#D" n="81"/>acquisitus, cum praesupponat fidem
+                supernatura<lb ed="#D" n="82" break="no"/>lem. Sed forte dicet quis, quod potest esse habitus
+                <lb ed="#D" n="83"/>acquisitus supposita fide: ita vt ex frequenti
+                consi<lb ed="#D" n="84" break="no"/>deratione inferni, &amp; timoris multis actibus
+                genere<lb ed="#D" n="85" break="no"/>tur habitus. Dico quarto, nullo modo esse virtutem
+                <lb ed="#D" n="86"/>simpliciter: quia virtutes augentur aucta charitate,
+                <lb ed="#D" n="87"/>timor autem hic minuitur. Et vt ait Augustinus
+                li<lb ed="#D" n="88" break="no"/>bro 83. quaestionum, quaest. 36. tomo quarto,
+                si<lb ed="#D" n="89" break="no"/>gnum profectus charitatis est imminutio timoris,
+                <lb ed="#D" n="90"/>signum perfectionis nullus timor. Est tamen
+                ali<lb ed="#D" n="91" break="no"/>quid minus virtute sicut de continentia ait Diu.
+                <lb ed="#D" n="92"/>Thom. 1. 2. quaestione 58. artic. 3. ad secundum.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rkoe-Dd1e1998">
+          <head xml:id="dbzsth-c1rkoe-Hd1e2000">Articulus 7</head>
+          <head xml:id="dbzsth-c1rkoe-Hd1e2002" type="question-title">Utrum timor sit initium sapientiae</head>
+          <p xml:id="dbzsth-c1rkoe-d1e2005">
+            <lb ed="#D" n="93"/>ARTICVLVS SEPTIMVS.
+            <lb ed="#D" n="94"/>Vtrum timor sit initium sapientiae?
+          </p>
+          <div xml:id="dbzsth-c1rkoe-Dd1e2012">
+            <head xml:id="dbzsth-c1rkoe-Hd1e2014">Summa textus</head>
+            <p xml:id="dbzsth-c1rkoe-d1e2016">
+              <lb ed="#D" n="95"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2021">
+              <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusto. Fides est initium sapientiae quantum
+              <lb ed="#D" n="97"/>ad eius essentiam. Natio est. Quia est cognitiu
+              grinci<lb ed="#D" n="98" break="no"/>pierum sapientia.
+              <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Timor seruilis est initium sapientiae
+              <lb ed="#D" n="100"/>sicut principium extra disponens.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2037">
+              <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Timor filialis est initium sapientia
+              in<lb ed="#D" n="102" break="no"/>quantum est primus effectus sapientiae. Fide literam.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rkoe-Dd1e2046">
+            <head xml:id="dbzsth-c1rkoe-Hd1e2048">Commentarium</head>
+            <p xml:id="dbzsth-c1rkoe-d1e2050">
+              <lb ed="#D" n="103"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2055">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="initial"/> De hac vide Auge vbi supra Et nota, quod
+              <lb ed="#D" n="105"/>mortua fides non dicitur hic sapientia, quia
+              <lb ed="#D" n="106"/>sapientia christiana non est sine charitate. Est
+              au<lb ed="#D" n="107" break="no"/>tem initium essentiale sapientiae ipsa fides; quia est
+              <lb ed="#D" n="108"/>cognitio principiorum sapientiae. Et per hunc
+              mo<lb ed="#D" n="109" break="no"/>dum timor seruilis est effectus fidei solius, &amp; initium
+              <lb ed="#D" n="110"/>velut dispositio antecedens ad sapientiam; timor
+              au<lb ed="#D" n="111" break="no"/>tem filialis primus effectus sequens sapientiam.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rkoe-Dd1e2078">
+          <head xml:id="dbzsth-c1rkoe-Hd1e2080">Articulus 8</head>
+          <head xml:id="dbzsth-c1rkoe-Hd1e2082" type="question-title">Utrum timor initialis differat secundum substantiam a timore filiali</head>
+          <p xml:id="dbzsth-c1rkoe-d1e2085">
+            <lb ed="#D" n="112"/>ARTICVLVS OCTAVVS.
+            <lb ed="#D" n="113"/>Etrum timor initialis differat secundam
+            <lb ed="#D" n="114"/>substantiam a timore filiali.
+          </p>
+          <div xml:id="dbzsth-c1rkoe-Dd1e2094">
+            <head xml:id="dbzsth-c1rkoe-Hd1e2096">Summa textus</head>
+            <p xml:id="dbzsth-c1rkoe-d1e2098">
+              <lb ed="#D" n="115"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2103">
+              <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="initial"/> onclusio est. Differt sicut imperfectum a perfecto in
+              <lb ed="#D" n="117"/>cadem specie.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rkoe-Dd1e2112">
+            <head xml:id="dbzsth-c1rkoe-Hd1e2114">Commentarium</head>
+            <p xml:id="dbzsth-c1rkoe-d1e2116">
+              <pb ed="#D" n="322"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2125">
+              <lb ed="#D" n="2"/><milestone ed="#D" unit="p" rend="initial"/> Durandus in 3. distinct. 34. quaest. 5. ait, hos
+              <lb ed="#D" n="3"/>tres timores, seruilem, filialem, initialem
+              dif<lb ed="#D" n="4" break="no"/>ferre specie: quia seruilis habet obiectum poenam
+              <lb ed="#D" n="5"/>sensus: filialis poenam damni, initialis mixtum
+              obie<lb ed="#D" n="6" break="no"/>ctum ex vtraque poena: quomodolibet autem
+              va<lb ed="#D" n="7" break="no"/>rietur obiectum variantur species. Quod vero sit
+              <lb ed="#D" n="8"/>mixtum obiectum, videtur S. Thomas sensisse
+              arti<lb ed="#D" n="9" break="no"/>culo secundo, vbi dixit: Si autem propter
+              vtrum<lb ed="#D" n="10" break="no"/>que, &amp;c.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2148">
+              <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Sed respondetur, quod cum ait (propter
+              v<lb ed="#D" n="12" break="no"/>trumque) non ex aequo intelligitur vel mixtum: sed
+              <lb ed="#D" n="13"/>propter malum culpae, vt propter obiectum:
+              pro<lb ed="#D" n="14" break="no"/>pter malum poenae, vt propter concomitans.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rkoe-Dd1e2162">
+          <head xml:id="dbzsth-c1rkoe-Hd1e2164">Articulus 9</head>
+          <head xml:id="dbzsth-c1rkoe-Hd1e2166" type="question-title">Utrum timor sit donum Spiritus Sancti</head>
+          <p xml:id="dbzsth-c1rkoe-d1e2169">
+            <lb ed="#D" n="15"/>ARTICVLVS NONVS.
+            <lb ed="#D" n="16"/>Ptrum timor sit donum Spiritus sancti?
+          </p>
+          <div xml:id="dbzsth-c1rkoe-Dd1e2176">
+            <head xml:id="dbzsth-c1rkoe-Hd1e2178">Summa textus</head>
+            <p xml:id="dbzsth-c1rkoe-d1e2180">
+              <lb ed="#D" n="17"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2185">
+              <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Timor seruilis non est donum spiritus
+              <lb ed="#D" n="19"/>sancti, licet sit a spiritu sancto.
+              <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio timor filialis est donum
+              Spiri<lb ed="#D" n="21" break="no"/>tus sancti.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2198">
+              <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Tertia ad tertium. Timor filialis non est virtus. Ista
+              <lb ed="#D" n="23"/>conclusiones patent ex antea dictis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rkoe-Dd1e2207">
+            <head xml:id="dbzsth-c1rkoe-Hd1e2209">Commentarium</head>
+            <p xml:id="dbzsth-c1rkoe-d1e2211">
+              <lb ed="#D" n="24"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2216">
+              <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="initial"/> Diuus Bonau. in 3. distin. 34. q. 1. ait,
+              timo<lb ed="#D" n="26" break="no"/>rem seruile m &amp; cum seruilitate esse donum
+              <lb ed="#D" n="27"/>Spiritus sancti. Sed tamen intelligit donum, hoc
+              <lb ed="#D" n="28"/>est, datum ex misericordia Spiritus sancti, &amp;
+              con<lb ed="#D" n="29" break="no"/>siderat seruilitatem ex parte subiecti. Nam si in
+              ob<lb ed="#D" n="30" break="no"/>iecto ponatur, est peccatum, &amp; tantum abest, quod
+              <lb ed="#D" n="31"/>sit a Spiritu sancto.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rkoe-Dd1e2237">
+          <head xml:id="dbzsth-c1rkoe-Hd1e2239">Articulus 10</head>
+          <head xml:id="dbzsth-c1rkoe-Hd1e2241" type="question-title">Utrum crescente caritate diminuatur timor</head>
+          <p xml:id="dbzsth-c1rkoe-d1e2244">
+            <lb ed="#D" n="32"/>ARTICVLVS DECIMVS.
+            <lb ed="#D" n="33"/>Ftrum crescente charitate diminuatur timor?
+          </p>
+          <div xml:id="dbzsth-c1rkoe-Dd1e2251">
+            <head xml:id="dbzsth-c1rkoe-Hd1e2253">Summa textus</head>
+            <p xml:id="dbzsth-c1rkoe-d1e2255">
+              <lb ed="#D" n="34"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2260">
+              <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Timor filialis crescit crescente
+              cha<lb ed="#D" n="36" break="no"/>ntate.
+              <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Seruilis quantum ad
+              seruili<lb ed="#D" n="38" break="no"/>tatem tollitur.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2273">
+              <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Seruilis manens quantum ad
+              substan<lb ed="#D" n="40" break="no"/>tiam minuitur maxime quantum ad actum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rkoe-Dd1e2282">
+            <head xml:id="dbzsth-c1rkoe-Hd1e2284">Commentarium</head>
+            <p xml:id="dbzsth-c1rkoe-d1e2286">
+              <lb ed="#D" n="41"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2291">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="initial"/> Nota in hoc articulo, quomodo sanctus
+              Tho<lb ed="#D" n="43" break="no"/>mas in tertia conclusione dixit, quantum ad
+              <lb ed="#D" n="44"/>actus. Vbi insinuat esse etiam habitum. Et certe si
+              <lb ed="#D" n="45"/>est habitus bonus, non minuitur per actus
+              charita<lb ed="#D" n="46" break="no"/>tis: sicut nec habitus continentiae, vel habitus
+              eutra<lb ed="#D" n="47" break="no"/>peliae, quae est virtus imperfectorum, &amp; in statu
+              <lb ed="#D" n="48"/>perfecto non frequenter exit in actum.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2310">
+              <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod ex hac doctrina S.
+              Tho<lb ed="#D" n="50" break="no"/>mae explicabimus illud 1. Ioan. a. perfecta charitas
+              <lb ed="#D" n="51"/>foras mittit timorem. Primo de seruilitate timoris;
+              <lb ed="#D" n="52"/>secundo &amp; melius timor poenae non est in charitate,
+              <lb ed="#D" n="53"/>lhoc est, non proficiscitur ab illa. Amor enim Der
+              <lb ed="#D" n="54"/>timet offensam erus, non immediate poenam
+              infer<cb ed="#D" n="b"/><lb ed="#D" n="55" break="no"/>ni; hoc enim ex amore proprio est. Et quod
+              Apo<lb ed="#D" n="56" break="no"/>stolus loquatur de timore seruili quoad
+              substan<lb ed="#D" n="57" break="no"/>tiam, patet ex sequentibus; sed perfecta charitas
+              <lb ed="#D" n="58"/>foras mittit timorem. Nam profecto seruilitatem
+              <lb ed="#D" n="59"/>minima charitas excludit. Item reddit rationem;
+              <lb ed="#D" n="60"/>Quoniam timor poenam habet, scilicet, pro obie.
+              <lb ed="#D" n="61"/>cto; vel poena afficit hominem; charitas vero gau.
+              <lb ed="#D" n="62"/>dio &amp; pace. Aduertendum tamen, quod quia pro
+              <lb ed="#D" n="63"/>isto statu charitas est imperfecta, &amp; iusti adhuc
+              <lb ed="#D" n="64"/>venialiter peccant, non omnino excluditur timor
+              <lb ed="#D" n="65"/>seruilis quantum ad substantiam, &amp; exercitiumsed
+              <lb ed="#D" n="66"/>interdum imperatur a charitate ad mitigandas
+              ma<lb ed="#D" n="67" break="no"/>gnas passiones, si emergant, v. g. si oblata
+              occasio<lb ed="#D" n="68" break="no"/>ne mortis propter seruandam legem Dei
+              expaues<lb ed="#D" n="69" break="no"/>cat sensualitas, bona est inferni consideratio contra
+              <lb ed="#D" n="70"/>timorem insurgentem, vel contra ardorem
+              concu<lb ed="#D" n="71" break="no"/>piscentiae, vel ad humilitatis exercitium.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2365">
+              <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra primam conclusionem S. Thomae
+              <lb ed="#D" n="73"/>arguit Durandus vbi supra. Crescente charitate
+              mi<lb ed="#D" n="74" break="no"/>nuitur ratio obiecti timoris filialis, ergo non
+              auge<lb ed="#D" n="75" break="no"/>tur timor ipse. Probo antecedens. Minuitur ratio
+              <lb ed="#D" n="76"/>possibilis, ergo. Confirmatur. Existens in charitate
+              <lb ed="#D" n="77"/>imperfecta est in maiori periculo, ergo magis
+              de<lb ed="#D" n="78" break="no"/>bet timere culpam, quam qui est in perfectiori
+              cha<lb ed="#D" n="79" break="no"/>ritate. Respondetur, quod ratio timendi est
+              cogni<lb ed="#D" n="80" break="no"/>ta magnitudo mali, &amp; possibilitas peccati, quae
+              con<lb ed="#D" n="81" break="no"/>uenit naturae, &amp; magnitudo amoris boni contrarij
+              <lb ed="#D" n="82"/>Et quia crescit talis cognitio, &amp; crescit amor; ideo
+              <lb ed="#D" n="83"/>crescit timor filialis, quamuis sit minus periculi
+              <lb ed="#D" n="84"/>tunc ex gratia Dei.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2398">
+              <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Contra tertiam conclusionem arguitur. Actus
+              <lb ed="#D" n="86"/>timoris inferni sunt boni, ergo non minuu ntut per
+              <lb ed="#D" n="87"/>charitatis augmentum. Nego consequentiam.
+              <lb ed="#D" n="88"/>Quia actus imperfecti non sunt in frequenti
+              exer<lb ed="#D" n="89" break="no"/>citio in viris perfectis, v. g. actus eutrapeliae.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rkoe-Dd1e2414">
+          <head xml:id="dbzsth-c1rkoe-Hd1e2416">Articulus 11</head>
+          <head xml:id="dbzsth-c1rkoe-Hd1e2418" type="question-title">Utrum timor remaneat in patria</head>
+          <p xml:id="dbzsth-c1rkoe-d1e2421">
+            <lb ed="#D" n="90"/>ARTICVLVS VNDECIMVS.
+            <lb ed="#D" n="91"/>Vtrum timor remaneat in patria?
+          </p>
+          <div xml:id="dbzsth-c1rkoe-Dd1e2428">
+            <head xml:id="dbzsth-c1rkoe-Hd1e2430">Summa textus</head>
+            <p xml:id="dbzsth-c1rkoe-d1e2432">
+              <lb ed="#D" n="92"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2437">
+              <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Timor poenae nullo medo manet,
+              <lb ed="#D" n="94"/>Secunda conclusio. Timor filialis perficitur in patris
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rkoe-Dd1e2446">
+            <head xml:id="dbzsth-c1rkoe-Hd1e2448">Commentarium</head>
+            <p xml:id="dbzsth-c1rkoe-d1e2450">
+              <lb ed="#D" n="95"/>COMMENTARIVM
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2455">
+              <lb ed="#D" n="96"/>Nota circa primam conclusionem, quo
+              letiam<lb ed="#D" n="97" break="no"/>si timor poenae sit habitus, non erit in patria.
+              <lb ed="#D" n="98"/>Ratio est. Quia actus illius repugnat cum actu
+              frui<lb ed="#D" n="99" break="no"/>tionis: sicut de habitu fidei dictum est.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2466">
+              <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Nota circa secundam conclusionem, quod
+              Au<lb ed="#D" n="101" break="no"/>gust. libro 14. de Ciuit. cap. 9. sub dubior elinquit
+              <lb ed="#D" n="102"/>secundam conclusionem. Et exponit illud Psal. 18.
+              <lb ed="#D" n="103"/>Timor Domini sanctus permanet, hoc est,
+              perma<lb ed="#D" n="104" break="no"/>nere facit, sicut etiam illud Psal. 9. patientia
+              pau<lb ed="#D" n="105" break="no"/>perum non peribit in aeternum, id est, aeternum erit,
+              <lb ed="#D" n="106"/>quo per patientiam peruenitur.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2485">
+              <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Sed est argumentum contra primam
+              conclusio<lb ed="#D" n="108" break="no"/>nem. Satis est, vt mancat timor filialis, quod
+              ma<lb ed="#D" n="109" break="no"/>lum culpae sit possibile naturae, quamuis repugnet
+              <lb ed="#D" n="110"/>beatitudini: sed etiam poena est possibilis naturem,
+              <lb ed="#D" n="111"/>ergo potest timeri, non ergo tollitur omnino timor
+              <lb ed="#D" n="112"/>seruilis. Respondetur, nego consequentiam. Quia
+              <lb ed="#D" n="113"/>timor poenae, vel timor seruilis non est, nisi cum
+              <lb ed="#D" n="114"/>affligit timentem: timor autem culpae non includit
+              <lb ed="#D" n="115"/>per se hanc afflictionem: &amp; ideo ille repugnat
+              bea<lb ed="#D" n="116" break="no"/>tis, iste vero non. Secundo respondetur, quod
+              poe<lb ed="#D" n="117" break="no"/>na dupliciter potest timeri. Vno modo, vt est in
+              po<pb ed="#D" n="323"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>testate Dei omnipotentis, altero modo vt malum
+              <lb ed="#D" n="2"/>nostrum sine respectu per se a quo sit. Primo modo
+              <lb ed="#D" n="3"/>non timetur poena timore seruili, sed filiali &amp;
+              reue<lb ed="#D" n="4" break="no"/>rentiali, quo beati venerantur omnipotentiam
+              <lb ed="#D" n="5"/>Dei, &amp; iustitiam eius potentis punire culpam.
+              Se<lb ed="#D" n="6" break="no"/>cundo modo repugnat illi statui timere: quia amor
+              <lb ed="#D" n="7"/>sui subiectus est per omnia diuino amori. Haec
+              do<lb ed="#D" n="8" break="no"/>ctrina ex S. Thoma colligitur, qui ait quaest. 19. art.
+              <lb ed="#D" n="9"/>1. ad secundum, quod timor respicit iustitiam Dei.
+              <lb ed="#D" n="10"/>Vbi omnem timorem Dei intelligit, ergo filialis
+              re<lb ed="#D" n="11" break="no"/>spicit iustitiam Dei.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1rkoe-Dd1e2540">
+          <head xml:id="dbzsth-c1rkoe-Hd1e2542">Articulus 12</head>
+          <head xml:id="dbzsth-c1rkoe-Hd1e2544" type="question-title">Utrum paupertas spiritus sit beatitudo respondens dono timoris</head>
+          <p xml:id="dbzsth-c1rkoe-d1e2547">
+            <lb ed="#D" n="12"/>ARTICVLVS DVODECIMVS.
+            <lb ed="#D" n="13"/>Vtrum paupertas spiritus sit beatitudo respondens
+            <lb ed="#D" n="14"/>dono timoris?
+          </p>
+          <div xml:id="dbzsth-c1rkoe-Dd1e2556">
+            <head xml:id="dbzsth-c1rkoe-Hd1e2558">Summa textus</head>
+            <p xml:id="dbzsth-c1rkoe-d1e2560">
+              <lb ed="#D" n="15"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2565">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua, &amp; cuius ratio manifesta in
+              <lb ed="#D" n="17"/>litera.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1rkoe-Dd1e2574">
+            <head xml:id="dbzsth-c1rkoe-Hd1e2576">Commentarium</head>
+            <p xml:id="dbzsth-c1rkoe-d1e2578">
+              <lb ed="#D" n="18"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1rkoe-d1e2583">
+              <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="initial"/> De distinctione donorum, &amp; correspondentia
+              <lb ed="#D" n="20"/>beatitudinum ad ipsa dona vide Sanctum
+              <lb ed="#D" n="21"/>Thomam 1. 2. quaest. 69. Ex cuius articulo primo
+              <lb ed="#D" n="22"/>nota, quod beatitudines octo, quae sunt apud
+              Mat<lb ed="#D" n="23" break="no"/>thaeum cap. 5. non sunt habitus distincti a
+              virtuti<lb ed="#D" n="24" break="no"/>bus &amp; donis, sed sunt actus eliciti vel imperati ab
+              <lb ed="#D" n="25"/>illis. Est ergo mens Sancti Thomae, hic quod
+              pri<lb ed="#D" n="26" break="no"/>mus actus imperatus a dono timoris filialis est
+              pau<lb ed="#D" n="27" break="no"/>pertas spiritus, quae consistit in abiectione propriae
+              <lb ed="#D" n="28"/>excellentiae, &amp; magnificationis per superbiam, vel
+              <lb ed="#D" n="29"/>per possessionem rerum temporalium. Itaque a
+              vir<lb ed="#D" n="30" break="no"/>tute humilitatis elicitur actus paupertatis spiritus,
+              <lb ed="#D" n="31"/>per cuanus motiuum est timor.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

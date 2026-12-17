@@ -1,0 +1,616 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 13</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 13</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="298"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c1lnok"><!-- p2p2q13 -->
+        <head xml:id="dbzsth-c1lnok-Hd1e101">Quaestio 13</head>
+        <head xml:id="dbzsth-c1lnok-Hd1e103" type="question-title">De peccato blasphemiae in generali</head>
+        <p xml:id="dbzsth-c1lnok-d1e106">
+          <lb ed="#D" n="80"/>QUAESTIO XIII.
+          <lb ed="#D" n="81"/>De peccato blasphemiae in generali.
+        </p>
+        <p xml:id="dbzsth-c1lnok-d1e113">
+          <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est de peccato
+          blas<lb ed="#D" n="83" break="no"/>phemiae, quod opponitur confessioni fidei.
+          <lb ed="#D" n="84"/>Et primo, de blasphemia in generali, secundo
+          <lb ed="#D" n="85"/>de blasphemia quae dicitur peccatum in Spiritum
+          <lb ed="#D" n="86"/>sanctum.
+        </p>
+        <div xml:id="dbzsth-c1lnok-Dd1e127">
+          <head xml:id="dbzsth-c1lnok-Hd1e129">Articulus 1</head>
+          <head xml:id="dbzsth-c1lnok-Hd1e131" type="question-title">Utrum blasphemia opponatur confessioni fidei</head>
+          <p xml:id="dbzsth-c1lnok-d1e134">
+            <lb ed="#D" n="87"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="88"/>Vtrum blasphemia opponatur confessioni fidei?
+          </p>
+          <div xml:id="dbzsth-c1lnok-Dd1e141">
+            <head xml:id="dbzsth-c1lnok-Hd1e143">Summa textus</head>
+            <p xml:id="dbzsth-c1lnok-d1e145">
+              <lb ed="#D" n="89"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e150">
+              <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Quicumque negat aliquid de Doe
+              <lb ed="#D" n="91"/>quod illi conuenit, vel tribuit illi aliquid quod non
+              <lb ed="#D" n="92"/>conuenit, derogat diuina bonitati, ac per consequens
+              <lb ed="#D" n="93"/>blasphemat.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e162">
+              <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio Derogatio diuinae bonitatis si tantum
+              <lb ed="#D" n="95"/>sit in corde, dicitur cordis blasphemia; si vero proferatur
+              <lb ed="#D" n="96"/>exterius, dicitur oris blasphemia, &amp; sic opponitur
+              canfessie<lb ed="#D" n="97" break="no"/>nifidei.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e174">
+              <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio ad primum. Perfesta blasphemia est,
+              <lb ed="#D" n="99"/>cum quis intellectu simul &amp; affecta derogat diuina
+              bo<lb ed="#D" n="100" break="no"/>nitati.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e185">
+              <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio ad tertium. Blasphemia est species
+              <lb ed="#D" n="102"/>atoma.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1lnok-Dd1e194">
+            <head xml:id="dbzsth-c1lnok-Hd1e196">Commentarium</head>
+            <p xml:id="dbzsth-c1lnok-d1e198">
+              <lb ed="#D" n="103"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e203">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="initial"/> Notandum est primo, quod blasphemia
+              secun<lb ed="#D" n="105" break="no"/>dum significationem propriam importat
+              ma<lb ed="#D" n="106" break="no"/>ledictionem siue execrationem boni alicuius
+              prae<lb ed="#D" n="107" break="no"/>sertim excellentis. Ita dixit D. Hierony. ad Ephes.
+              <lb ed="#D" n="108"/>4. circa illud; Blasphemia tollatur a vobis &amp;
+              su<lb ed="#D" n="109" break="no"/>per illud ad Titum 3. Admone illos neminem
+              <lb ed="#D" n="110"/>blasphemare. Quo in loco blasphemia extenditur
+              <lb ed="#D" n="111"/>etiam erga homines constitutos in aliqua
+              excel<lb ed="#D" n="112" break="no"/>lentia. Verumtamen iam vsu communi fidelium
+              <lb ed="#D" n="113"/>accipitur hoc nomen duntaxat pro
+              maledictio<lb ed="#D" n="114" break="no"/>ne, qua quis derogat &amp; conuitiatur diuinae
+              excel<lb ed="#D" n="115" break="no"/>lentiae. Cuius rationem reddit Augustinus libro
+              <lb ed="#D" n="116"/>2. de moribus Manichaeorum cap. 11. Quamuis (ait)
+              <lb ed="#D" n="117"/>blasphemia inter homines dici possit, quorum
+              di<lb ed="#D" n="118" break="no"/>gnitati derogatur: tamen quia de aliorum
+              bonita<lb ed="#D" n="119" break="no"/>te dubitari potest, diuina vero bonitas
+              indubitabi<lb ed="#D" n="120" break="no"/>lis est, blasphemia tantum erga Deum communiter
+              <lb ed="#D" n="121"/>vsurpatur.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e246">
+              <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est, quod blasphemia est
+              <lb ed="#D" n="123"/>loquutio falsa contra Deum per modum conuitij.
+              <lb ed="#D" n="124"/>Dicitur quidem loquutio, vt distinguatur ab
+              assen<lb ed="#D" n="125" break="no"/>su: non enim omnis loquutio assensus est, nec
+              <lb ed="#D" n="126"/>cum assensu. Quia contingit aliquando, vt tam
+              in<lb ed="#D" n="127" break="no"/>tus in corde quam etiam in voce dicamus ca,
+              qui<lb ed="#D" n="128" break="no"/>bus non assentimur. Et in hoc distinguitur
+              blasphe<pb ed="#D" n="299"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>mia ab infidelitate; quae requirit assensum mentis!
+              <lb ed="#D" n="2"/>Altera particula est, loquutio facta, &amp; colligitur ex
+              <lb ed="#D" n="3"/>D. Thoma in articulo &amp; maxime ex solutione ad
+              <lb ed="#D" n="4"/>primum, &amp; ex D. Augustino libro contra
+              menda<lb ed="#D" n="5" break="no"/>cium ca. 19. Sed intelligenda est haec particula ex
+              <lb ed="#D" n="6"/>intentione blasphemantis. Nam contingit quod
+              a<lb ed="#D" n="7" break="no"/>liqua loquutio quae secundum se vera est,
+              blasphe<lb ed="#D" n="8" break="no"/>mia sit. Quia ex intentione loquentis &amp;
+              intenden<lb ed="#D" n="9" break="no"/>tis tribuere Deo aliquam imperfectionem efficitur
+              <lb ed="#D" n="10"/>falsa. Et ita est blasphemia nominare aliqua
+              mem<lb ed="#D" n="11" break="no"/>bra pudenda Christi aut beatae Mariae, intendendo
+              <lb ed="#D" n="12"/>per hoc derogare illorum sanctitati, in quo sensu
+              <lb ed="#D" n="13"/>efficitur falsa loquutio. Sicut etiam exemplum est
+              <lb ed="#D" n="14"/>in mendacio, de cuius ratione non est falsitas
+              spe<lb ed="#D" n="15" break="no"/>culatiua sed ex intentione dicentis. Et ita accidit,
+              <lb ed="#D" n="16"/>aliquem esse mendacem dicendo verum: qui dicit
+              <lb ed="#D" n="17"/>illud materialiter &amp; non ex intentione sua. Ad
+              hu<lb ed="#D" n="18" break="no"/>iusmodi blasphemiam reducuntur verba illorum,
+              <lb ed="#D" n="19"/>qui dicunt (pese a tal) quoniam illa propositio
+              <lb ed="#D" n="20"/>non est indicatiua, vt possit formaliter falsum
+              si<lb ed="#D" n="21" break="no"/>gnificare; sed ex intentione proferentis est tribuere
+              <lb ed="#D" n="22"/>Deo, quod ei non conuenit: Vltima particula
+              de<lb ed="#D" n="23" break="no"/>finitionis additur ad distinguendam infidelitatem,
+              <lb ed="#D" n="24"/>de cuius ratione non est derogare honori diuino:
+              <lb ed="#D" n="25"/>quin potius haereticus putat se obsequium Deo
+              <lb ed="#D" n="26"/>praestare:
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e323">
+              <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Tertio notandum est confessionem fidei posse
+              <lb ed="#D" n="28"/>accipi dupliciter. Vno modo vt est simplex assertio
+              <lb ed="#D" n="29"/>fidei, altero modo vt est quaedam laus diuina &amp;
+              <lb ed="#D" n="30"/>honor. Priore modo infidelitas contrariatur
+              con<lb ed="#D" n="31" break="no"/>fessioni fidei: at secundo modo blasphemia
+              oppo<lb ed="#D" n="32" break="no"/>nitur confessioni fidei. Et ita intelligi debet D.
+              <lb ed="#D" n="33"/>Thomas in hoc articulo ad secundum, &amp; in
+              articu<lb ed="#D" n="34" break="no"/>lo 3. ad primum. Ex quo sequitur, quod
+              formali<lb ed="#D" n="35" break="no"/>ter &amp; per se primo blasphemia magis contrariatur
+              <lb ed="#D" n="36"/>religioni, quam confessioni fidei &amp; probatur. Nam
+              <lb ed="#D" n="37"/>blasphemia prohibita est illo secundo praecepto;
+              <lb ed="#D" n="38"/>Non assumes nomen Dei tui in vanum, vt docet D.
+              <lb ed="#D" n="39"/>Thom. in art. 3.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e356">
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Quarto notandum est, quod blasphemia
+              reti<lb ed="#D" n="41" break="no"/>nens speciem blasphemiae quaedam est imperfecta
+              <lb ed="#D" n="42"/>&amp; informis, altera vero perfecta &amp; formata.
+              In<lb ed="#D" n="43" break="no"/>formis dicitur illa quae iactatur in Deum non ex
+              <lb ed="#D" n="44"/>aliquo odio &amp; detestatione Dei, sed ex aliqua
+              ira<lb ed="#D" n="45" break="no"/>cundia. Perfecta vero blasphemia est illa, quae est
+              <lb ed="#D" n="46"/>ex odio &amp; detestatione Det: sicut fides dicitur
+              per<lb ed="#D" n="47" break="no"/>fecta &amp; formata, quae procedit ex charitate.
+              Prio<lb ed="#D" n="48" break="no"/>re modo blasphemia dicitur blasphemia secundum
+              <lb ed="#D" n="49"/>intellectum, non quia voluntas non addit, alioquin
+              <lb ed="#D" n="50"/>non esset peccatum; sed quia non est ex affectu
+              di<lb ed="#D" n="51" break="no"/>recte contra Deum.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e386">
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Denique aduertendum est cum Caietano circa
+              <lb ed="#D" n="53"/>solutionem ad tertium, quod quandis non
+              diffe<lb ed="#D" n="54" break="no"/>rant specie blasphemiae: tamen notabiliter differunt
+              <lb ed="#D" n="55"/>inter se quantum ad grauitatem peccati, ita vt
+              ne<lb ed="#D" n="56" break="no"/>cessario sit explicanda in confessione talis
+              circun<lb ed="#D" n="57" break="no"/>stantia blasphemiae. Sicut in furto debet explicari
+              <lb ed="#D" n="58"/>quantitas materiae, non solum propter
+              restitutio<lb ed="#D" n="59" break="no"/>nem faciendam, sed ad explicandam grauitatem
+              <lb ed="#D" n="60"/>peccati, etiamsi de facto non fuerit furatus, sed
+              vo<lb ed="#D" n="61" break="no"/>luerit furari.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e411">
+              <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> De poenis vero contra blasphemos statutis
+              ha<lb ed="#D" n="63" break="no"/>betur cap. Statuimus de maledicis, &amp; in
+              Directo<lb ed="#D" n="64" break="no"/>rio parte 2. quaest. 41. &amp; in Alfonso de Castro lib.
+              <lb ed="#D" n="65"/>I. de iusta haereticorum punitione, cap. 12. in
+              His<lb ed="#D" n="66" break="no"/>pania vero ad Inquisitores pertinet iudicare de
+              <lb ed="#D" n="67"/>blasphemijs, &amp; maxime de haereticalibus, quae sunt
+              <lb ed="#D" n="68"/>illae, quae significant aliquem errorem contra
+              fi<lb ed="#D" n="69" break="no"/>dem, vt si quis dicat, iniustus est Deus, qui
+              permit<lb ed="#D" n="70" break="no"/>tit me pauperem esse. Sunt autem aliae blasphemiae
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>non haereticales, quae quidem quamuis sint falsae ex
+              <lb ed="#D" n="72"/>intentione proferentis, non tamen secundum se
+              <lb ed="#D" n="73"/>continent falsitatem, vt cum dicitur (Pese a tal.)
+              <lb ed="#D" n="74"/>Quae quidem loquutio, cum non sit indicatiui
+              mo<lb ed="#D" n="75" break="no"/>di, non habet falsitatem, sed explicat quoddam
+              de<lb ed="#D" n="76" break="no"/>siderium blasphemi, qui optat in Deo esse dolorem.
+              <lb ed="#D" n="77"/>Similiter cum aliquis nominat membra Christi, aut
+              <lb ed="#D" n="78"/>Sanctorum, vt pudenda, cum tamen in illis non
+              <lb ed="#D" n="79"/>sint pudenda.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1lnok-Dd1e459">
+          <head xml:id="dbzsth-c1lnok-Hd1e461">Articulus 2</head>
+          <head xml:id="dbzsth-c1lnok-Hd1e463" type="question-title">Utrum blasphemia semper sit peccatum mortale</head>
+          <p xml:id="dbzsth-c1lnok-d1e466">
+            <lb ed="#D" n="80"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="81"/>Vtrum blasphemia semper sit peccatum
+            <lb ed="#D" n="82"/>mortale.
+          </p>
+          <div xml:id="dbzsth-c1lnok-Dd1e475">
+            <head xml:id="dbzsth-c1lnok-Hd1e477">Summa textus</head>
+            <p xml:id="dbzsth-c1lnok-d1e479">
+              <lb ed="#D" n="83"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e484">
+              <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Blasphemia est peccatum mortale ex
+              <lb ed="#D" n="85"/>genere suo.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e492">
+              <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio in solutione ad secundum.
+              <lb ed="#D" n="87"/>Blasphemia prohibetur, vel eodem praecepto quo infidelitas,
+              <lb ed="#D" n="88"/>vel eodem praecepto quo prohibetur periurium.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1lnok-Dd1e503">
+            <head xml:id="dbzsth-c1lnok-Hd1e505">Commentarium</head>
+            <p xml:id="dbzsth-c1lnok-d1e507">
+              <lb ed="#D" n="89"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c1lnok-Dd1e512">
+              <head xml:id="dbzsth-c1lnok-Hd1e514">Dubium 1</head>
+              <head xml:id="dbzsth-c1lnok-Hd1e516" type="question-title">An blasphemia possit esse peccatum veniale propter imperfectionem materiae</head>
+              <p xml:id="dbzsth-c1lnok-d1e519">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="initial"/> Circa hunc articulum dubitatur, an blasphemia
+                <lb ed="#D" n="91"/>possit esse peccatum veniale propter
+                imper<lb ed="#D" n="92" break="no"/>fectionem materiae sicut furtum Nam quod possit
+                <lb ed="#D" n="93"/>esse veniale propter imperfectionem actus
+                deli<lb ed="#D" n="94" break="no"/>berati, non est dubium. Quia hoc est commune
+                <lb ed="#D" n="95"/>omnibus peccatis etiam grauissimis, quod possint
+                <lb ed="#D" n="96"/>esse venialia propter imperfectionem actus
+                de<lb ed="#D" n="97" break="no"/>liberati.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e540">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dubium respondetur, quod blasphemia
+                <lb ed="#D" n="99"/>in Deum aut in sanctos quatenus sunt participes
+                <lb ed="#D" n="100"/>diuinae sanctitatis, nunquam est veniale peccatum
+                <lb ed="#D" n="101"/>ratione materiae. Sed blasphemia materialiter
+                lo<lb ed="#D" n="102" break="no"/>quendo quatenus iactatur in sanctos vt homines
+                <lb ed="#D" n="103"/>quidam sunt, potest esse peccatum veniale.
+                Proba<lb ed="#D" n="104" break="no"/>tur prima pars. Quia id quod dicitur de Deo, vel
+                <lb ed="#D" n="105"/>de sanctis quatenus sunt participes blasphemando,
+                <lb ed="#D" n="106"/>vel est contra diuinum intellectum, vel contra
+                di<lb ed="#D" n="107" break="no"/>uinam voluntatem, vel contra diuinam essentiam:
+                <lb ed="#D" n="108"/>si est contra diuinum intellectum, est ponere
+                erro<lb ed="#D" n="109" break="no"/>rem &amp; falsitatem in Deo: si autem est contra
+                diui<lb ed="#D" n="110" break="no"/>nam voluntatem, est ponere malitiam in Deo: si
+                <lb ed="#D" n="111"/>Henique sit contra diuinam essentiam, est tribuere
+                <lb ed="#D" n="112"/>Deo malum naturale: sed haec omnia grauissima
+                <lb ed="#D" n="113"/>materia sunt, ergo est semper mortale peccatum.
+                <lb ed="#D" n="114"/>Et confirmatur. Nam nullum periurium
+                asserto<lb ed="#D" n="115" break="no"/>rium est peccatum veniale ex paruitate materiae,
+                <lb ed="#D" n="116"/>ergo nec blasphemia. Probatur consequentia. Quia
+                <lb ed="#D" n="117"/>blasphemia magis repugnat secundo praecepto,
+                <lb ed="#D" n="118"/>quam periurium. Item probatur. Quia nullum
+                ho<lb ed="#D" n="119" break="no"/>micidium potest esse veniale ex paruitate materiae,
+                <lb ed="#D" n="120"/>etiamsi occidatur foetus in ventre, aut impediatur
+                <lb ed="#D" n="121"/>conceptio: quia vita hominis quae in potentia erat
+                <lb ed="#D" n="122"/>in foetu, est res grauissima.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e598">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> Secunda vero pars probatur. Quia conuitium
+                <lb ed="#D" n="124"/>quod dicitur in hominem non sanctum, potest esse
+                <lb ed="#D" n="125"/>veniale ex paruitate materiae, ergo si dicatur
+                idip<lb ed="#D" n="126" break="no"/>sum in hominem sanctum non erit mortale. Patet
+                <lb ed="#D" n="127"/>consequentia. Quia sanctitas habet se tunc per
+                ac<lb ed="#D" n="128" break="no"/>cidens, vt si quis diceret de Crispino &amp;
+                Chrispinia<lb ed="#D" n="129" break="no"/>no per locum, quod fuerunt sutores, aut de Ioanne
+                <lb ed="#D" n="130"/>&amp; Paulo Germanis, quod fuerunt Eunuchi.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e620">
+                <lb ed="#D" n="131"/><milestone ed="#D" unit="p" rend="indent"/> Quod si quis obijciat, eiusmodi loquutiones
+                <lb ed="#D" n="132"/>potius esse iniurias quasdam, &amp; contumelias quam
+                <lb ed="#D" n="133"/>blasphemias. Respondetur propter coniunctam
+                san<pb ed="#D" n="300"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>ctitatem debere amicos Dei magis honorari etiam
+                <lb ed="#D" n="2"/>in naturalibus, quam si non essent sancti. Et ita ibi
+                <lb ed="#D" n="3"/>quaedam blasphemia materialis est &amp; venialis propter
+                <lb ed="#D" n="4"/>paruitatem materiae.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1lnok-Dd1e644">
+          <head xml:id="dbzsth-c1lnok-Hd1e646">Articulus 3</head>
+          <head xml:id="dbzsth-c1lnok-Hd1e648" type="question-title">Utrum peccatum blasphemiae sit maximum peccatum</head>
+          <p xml:id="dbzsth-c1lnok-d1e651">
+            <lb ed="#D" n="5"/>ARTICVLVR TERTIVS.
+            <lb ed="#D" n="6"/>Vrtum peccatum blasphemiae sit maximum peccatum.
+          </p>
+          <div xml:id="dbzsth-c1lnok-Dd1e658">
+            <head xml:id="dbzsth-c1lnok-Hd1e660">Summa textus</head>
+            <p xml:id="dbzsth-c1lnok-d1e662">
+              <lb ed="#D" n="7"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e667">
+              <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Blasphemia est maximum peccatum
+              <lb ed="#D" n="9"/>pertinens ad infidelitatis genus, &amp; aggrauans
+              <lb ed="#D" n="10"/>illud.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1lnok-Dd1e678">
+            <head xml:id="dbzsth-c1lnok-Hd1e680">Commentarium</head>
+            <p xml:id="dbzsth-c1lnok-d1e682">
+              <lb ed="#D" n="11"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c1lnok-Dd1e687">
+              <head xml:id="dbzsth-c1lnok-Hd1e689">Dubium 1</head>
+              <head xml:id="dbzsth-c1lnok-Hd1e691" type="question-title">An blasphemia includat in se gravitatem infidelitatis</head>
+              <p xml:id="dbzsth-c1lnok-d1e694">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="initial"/> Circa hunc articulum dubitatur de
+                conclufion<lb ed="#D" n="13" break="no"/>ne D. Thomae. Videtur enim, quod
+                blasphe<lb ed="#D" n="14" break="no"/>mia non includat in se grauitatem infidelitatis.
+                Pri<lb ed="#D" n="15" break="no"/>mo, quia blasphemia potest esse simul cum fide
+                ca<lb ed="#D" n="16" break="no"/>tholica, ergo non habet grauitatem infidelitatis.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e708">
+                <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="indent"/> Secundo, quia apostatae &amp; haeretici grauius
+                <lb ed="#D" n="18"/>peccant in sua haeresi quam Christiani
+                blaspheman<lb ed="#D" n="19" break="no"/>tes, ergo blasphemia non addit grauitatem supra
+                <lb ed="#D" n="20"/>infidelitatem.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e720">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Tertio, D. Thom. dicit, quod blasphemia
+                ag<lb ed="#D" n="22" break="no"/>grauat peccatum infidelitatis, si superueniat
+                dete<lb ed="#D" n="23" break="no"/>statio voluntatis, &amp; adhuc magis si prorum pat in
+                <lb ed="#D" n="24"/>verba. Contra hoc obijcitur. Detestatio illa
+                volun<lb ed="#D" n="25" break="no"/>tatis pertinet ad odium Dei per fe, ergo per
+                acci<lb ed="#D" n="26" break="no"/>dens aggrauat peccatum blasphemiae vt
+                circunstan<lb ed="#D" n="27" break="no"/>tia quaedam alterius speciei. Item actus exterior
+                <lb ed="#D" n="28"/>non addit malitiam supra malitiam actus
+                interio<lb ed="#D" n="29" break="no"/>ris, vt docet Diuus Thomas 1. 2. q. 20. art. A. ergo
+                <lb ed="#D" n="30"/>etiamsi prorumpat in verba blasphemus, illius
+                pec<lb ed="#D" n="31" break="no"/>catum non erit grauius. Pro solutione huius
+                du<lb ed="#D" n="32" break="no"/>bij sit
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e751">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="34"/>Infidelitas simpliciter loquendo grauius
+                pecca<lb ed="#D" n="35" break="no"/>tum est quam blasphemia. Probatur haec conclusio.
+                <lb ed="#D" n="36"/>Quia vniuersaliter peccata quae opponuntur per fe
+                <lb ed="#D" n="37"/>virtutibus Theologicis, sunt maxima peccata, sicut
+                <lb ed="#D" n="38"/>&amp; ipsae virtutes sunt maximae virtutes; sed
+                infideli<lb ed="#D" n="39" break="no"/>tas directe &amp; per se opponitur fidei, blasphemia
+                <lb ed="#D" n="40"/>vero reductiue, ergo maius peccatum est infidelitas
+                <lb ed="#D" n="41"/>quam blasphemia. Probatur minor. Quia
+                blasphe<lb ed="#D" n="42" break="no"/>mia opponitur confessioni fidei, quatenus ex
+                con<lb ed="#D" n="43" break="no"/>fessione redundat quaedam laus in Deum.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e778">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="45"/>Blasphemia quae procedit ex odio Dei, est
+                pec<lb ed="#D" n="46" break="no"/>catum magis graue quam infidelitas propter
+                cir<lb ed="#D" n="47" break="no"/>cunstantiam, non autem ex proprio obiecto. Ratio
+                <lb ed="#D" n="48"/>huius dicti aperta est quoad vtramque partem.
+                <lb ed="#D" n="49"/>Quia odium Dei grauius peccatum est quam
+                infi<lb ed="#D" n="50" break="no"/>delitas, quia opponitur charitati, quae est maxima
+                <lb ed="#D" n="51"/>virtus. Item etiam quia per se blasphemia
+                opponi<lb ed="#D" n="52" break="no"/>tur diuinis laudibus: Nam sicut ad laudes diuinas
+                <lb ed="#D" n="53"/>pertinet proferre &amp; decantare cius excellentias:
+                <lb ed="#D" n="54"/>ita ex opposito ad blasphemiam pertinet proferre
+                <lb ed="#D" n="55"/>verba detrahentia diuinae excellentiae.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e808">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="initial"/> TERTIA CONCLVSIO.
+                <lb ed="#D" n="57"/>Blasphemia quae est cum cognitione eius quod
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="58"/>blasphematur, est grauius peccatum caeteris
+                pari<lb ed="#D" n="59" break="no"/>bus, quam illa quae est cum ignorantia culpabili
+                <lb ed="#D" n="60"/>non tamen affectata. Hanc conclusionem docet
+                <lb ed="#D" n="61"/>Caietanus in hoc articulo. Et ratio est. Quia
+                blas<lb ed="#D" n="62" break="no"/>phemia quae est cum tali cognitione, plus habet de
+                <lb ed="#D" n="63"/>malitia in intentione sua, quam illa quae est cum
+                <lb ed="#D" n="64"/>ignorantia, quia plus habet de voluntario circa
+                il<lb ed="#D" n="65" break="no"/>lud obiectum. Et haec blasphemia dicitur a
+                Caieta<lb ed="#D" n="66" break="no"/>no blasphemia non solum ex parte rei blasphematae
+                <lb ed="#D" n="67"/>sed etiam ex parte blasphemantis. Et denique
+                pro<lb ed="#D" n="68" break="no"/>batur hoc, quia commune est in omni peccato, vt
+                <lb ed="#D" n="69"/>sit grauius cum scientia quam cum ignorantia,
+                iux<lb ed="#D" n="70" break="no"/>ta illud Luca 12. ille autem seruus qui cognouit
+                <lb ed="#D" n="71"/>voluntatem domini sui, &amp; non praeparauit, &amp; non
+                <lb ed="#D" n="72"/>fecit secundum voluntatem eius, vapulabit multis:
+                <lb ed="#D" n="73"/>Sed diximus caeteris paribus, quia potest
+                continge<lb ed="#D" n="74" break="no"/>re, quod aliquis habens scientiam peccet ex magna
+                <lb ed="#D" n="75"/>passione vt iracundia, alius vero qui habet
+                igno<lb ed="#D" n="76" break="no"/>rantiam culpabilem, proferat maiorem
+                blasphe<lb ed="#D" n="77" break="no"/>miam. Diximus etiam cum ignorantia culpabili
+                <lb ed="#D" n="78"/>non tamen affectata, quia si ignorantia fuerit
+                affe<lb ed="#D" n="79" break="no"/>ctata, tantum abest, quod excuset, quod potius
+                ag<lb ed="#D" n="80" break="no"/>grauat peccatum quam scientia; quia signum
+                eui<lb ed="#D" n="81" break="no"/>dens est maioris &amp; vehementioris voluntatis in
+                <lb ed="#D" n="82"/>malum. Et talis fuit blasphemia Pharisaeorum &amp;
+                <lb ed="#D" n="83"/>Iudaeorum blasphemantium in Christum
+                penden<lb ed="#D" n="84" break="no"/>tem in cruce. Quia quanquam erat cum ignorantia
+                <lb ed="#D" n="85"/>&amp; infidelitate, erat tamen affectata. Sed
+                blasphe<lb ed="#D" n="86" break="no"/>mia Pauli Apostoli erat multo minor quam
+                blas<lb ed="#D" n="87" break="no"/>phemia Christiani, qui modo blasphemaret
+                Chri<lb ed="#D" n="88" break="no"/>stum. Quia illa erat ignorantia culpabilis quidem,
+                <lb ed="#D" n="89"/>sed excusans &amp; minus habens de voluntario.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e887">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Sed dicet quis. Quid si haereticus Lutheranus
+                <lb ed="#D" n="91"/>conculcet imagines Christi &amp; sanctorum cum
+                igno<lb ed="#D" n="92" break="no"/>rantia quam habet infidelitatis; iudicans non esse
+                <lb ed="#D" n="93"/>colendas imagines, an illud peccatum sit grauius,
+                <lb ed="#D" n="94"/>quam Christiani, qui easdem imagines
+                conculca<lb ed="#D" n="95" break="no"/>ret; Respondetur, quod si in eiusmodi peccato
+                tan<lb ed="#D" n="96" break="no"/>tum consideretur quod est proprium blasphemiae,
+                <lb ed="#D" n="97"/>maius peccatum est Christiani quam Lutherani.
+                <lb ed="#D" n="98"/>Quia magis directe ex parte suae intentionis
+                con<lb ed="#D" n="99" break="no"/>uiciatur Christo &amp; Sanctis eius, quam haereticus
+                <lb ed="#D" n="100"/>qui habet ignorantiam cum infidelitate, non tamen
+                <lb ed="#D" n="101"/>affectatam ignorantiam. Caeterum quia haereticus
+                <lb ed="#D" n="102"/>in illa conculcatione imaginis habet etiam
+                haere<lb ed="#D" n="103" break="no"/>sim, &amp; committit peccatum haeresis, iudicans
+                ima<lb ed="#D" n="104" break="no"/>gines non esse colendas &amp; adorandas, simpliciter
+                <lb ed="#D" n="105"/>loquendo magis peccat, quam Christianus, qui
+                tan<lb ed="#D" n="106" break="no"/>tum committit peccatum blasphemiae, Itaque
+                blas<lb ed="#D" n="107" break="no"/>phemia haeretici in illo casu maior est ex
+                circunstan<lb ed="#D" n="108" break="no"/>tia haeresis, vnde procedit conculcatio, quam
+                blas<lb ed="#D" n="109" break="no"/>phemia Christiani.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e934">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Superest ad argumenta in oppositum
+                res<lb ed="#D" n="111" break="no"/>pondere.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e942">
+                <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum negatur
+                consequen<lb ed="#D" n="113" break="no"/>tia. Nam sicut in Christo Domino fuit meritum
+                fi<lb ed="#D" n="114" break="no"/>dei, etiamsi non fuerit in eo fides: sic in blasphemo
+                <lb ed="#D" n="115"/>potest esse demeritum infidelitatis, etiamsi non sit
+                <lb ed="#D" n="116"/>infidelitas. Et ratio huius est. Quia demeritum &amp;
+                <lb ed="#D" n="117"/>grauitas illius attenditur secundum intentionem
+                <lb ed="#D" n="118"/>voluntatis. Caeterum formalis ratio infidelitatis aut
+                <lb ed="#D" n="119"/>fidei non perficitur per solam voluntatis
+                intentio<lb ed="#D" n="120" break="no"/>nem, quoniam requirit actionem talem intellectus.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e966">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="122"/>blasphemia non dicitur aggrauare peccatum
+                infi<lb ed="#D" n="123" break="no"/>delitatis, quia contineat in se totam malitiam illius
+                <lb ed="#D" n="124"/>generis peccati infidelitatis &amp; insuper aliquid
+                am<lb ed="#D" n="125" break="no"/>plius: sed quia cum blasphemia reducatur ad genus
+                <lb ed="#D" n="126"/>infidelitatis, idipsum quod habet infidelitatis,
+                ag<lb ed="#D" n="127" break="no"/>grauatur per detestationem voluntatis, &amp;
+                loquu<pb ed="#D" n="301"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>tionem blasphemam. Cum hoc tamen bene stat,
+                <lb ed="#D" n="2"/>quod species perfecte &amp; formales infidelitatis sint
+                <lb ed="#D" n="3"/>peccata grauiora quam blasphemia.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e993">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondettir, quod
+                <lb ed="#D" n="5"/>sicut fides &amp; diuina laus perficitur ex charitate: ita
+                <lb ed="#D" n="6"/>etiam blasphemia perficitur ex odio Dei. Sed ad.
+                <lb ed="#D" n="7"/>uertend um est, quod sicut intrinsece in propria
+                <lb ed="#D" n="8"/>specie perficitur fides ex pia affectione voluntatis,
+                <lb ed="#D" n="9"/>quae quidem volentas pia est magis perfecta cum
+                <lb ed="#D" n="10"/>charitate quam sine charitate: ita etiam blasphemia
+                <lb ed="#D" n="11"/>perfecta requirit detestationem voluntatis, quae
+                <lb ed="#D" n="12"/>detestatio maior est, quoniam est cum odio
+                diui<lb ed="#D" n="13" break="no"/>nae bonitatis secundum se. Caeterum sicut potest
+                <lb ed="#D" n="14"/>esse pia affectio voluntatis quae est de ratione fidei
+                <lb ed="#D" n="15"/>sine charitate: ita potest esse detestatio Dei sine
+                <lb ed="#D" n="16"/>odio expresso diuinae bonitatis. Cum ergo Diuus
+                <lb ed="#D" n="17"/>Thomas dicit, quod detestatio est de ratione
+                bla<lb ed="#D" n="18" break="no"/>phemiae non accipit detestationem pro formali
+                o<lb ed="#D" n="19" break="no"/>dio diuinae bonitatis, quod opponitur directe
+                cha<lb ed="#D" n="20" break="no"/>ritati: sed sufficit, quod talis detestatio sit alicuius
+                <lb ed="#D" n="21"/>excellentiae diuinae, vt honoris, diuinae iustitiae,
+                <lb ed="#D" n="22"/>quamuis sit perfectior, quando est cum odio Dei
+                <lb ed="#D" n="23"/>secundum se.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e1040">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem respondetur, quod actus
+                <lb ed="#D" n="25"/>exterior prout est in executione nihil addit
+                bonita<lb ed="#D" n="26" break="no"/>tis aut malitiae supra actum voluntatis absolute
+                de<lb ed="#D" n="27" break="no"/>terminatum ad exequendum talem actum.
+                Cae<lb ed="#D" n="28" break="no"/>terum actus exterior quatenus est obiectum
+                ta<lb ed="#D" n="29" break="no"/>lis voluntatis, aggrauat peccatum interius magis
+                <lb ed="#D" n="30"/>quam si non esset obiectum, vt si quis vult
+                abso<lb ed="#D" n="31" break="no"/>lute proferre verba blasphema, &amp; forte lingua eius
+                <lb ed="#D" n="32"/>praepedita est paralypsi, tantum peccauit, ac si
+                <lb ed="#D" n="33"/>verba protulisset. Peccat autem minus qui in
+                <lb ed="#D" n="34"/>corde suo Deum blasphemat nolens in verba
+                pro<lb ed="#D" n="35" break="no"/>rumpere.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1lnok-Dd1e1073">
+          <head xml:id="dbzsth-c1lnok-Hd1e1075">Articulus 4</head>
+          <head xml:id="dbzsth-c1lnok-Hd1e1077" type="question-title">Utrum damnati blasphement</head>
+          <p xml:id="dbzsth-c1lnok-d1e1080">
+            <lb ed="#D" n="36"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="37"/>Vtrum damnati blasphement?
+          </p>
+          <div xml:id="dbzsth-c1lnok-Dd1e1087">
+            <head xml:id="dbzsth-c1lnok-Hd1e1089">Summa textus</head>
+            <p xml:id="dbzsth-c1lnok-d1e1091">
+              <lb ed="#D" n="38"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e1096">
+              <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Detestatio diuinae iustitiae est in eis
+              <lb ed="#D" n="40"/>cordis blasphemia: &amp; credibile est, quod post
+              resur<lb ed="#D" n="41" break="no"/>rectionem erit in illis vocalis blasphemia: sicut in
+              san<lb ed="#D" n="42" break="no"/>ctis erit diuina laus.
+            </p>
+            <p xml:id="dbzsth-c1lnok-d1e1108">
+              <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio in solutione ad tertium. Omnis qui in
+              <lb ed="#D" n="44"/>peccato mortali decedit, fert secum voluntatem derestandi
+              <lb ed="#D" n="45"/>diuinam iustitiam quantum ad aliquide secundum hoc
+              <lb ed="#D" n="46"/>poterit ei inesse blasphemia.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1lnok-Dd1e1121">
+            <head xml:id="dbzsth-c1lnok-Hd1e1123">Commentarium</head>
+            <p xml:id="dbzsth-c1lnok-d1e1125">
+              <lb ed="#D" n="47"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c1lnok-Dd1e1130">
+              <head xml:id="dbzsth-c1lnok-Hd1e1132">Dubium 1</head>
+              <head xml:id="dbzsth-c1lnok-Hd1e1134" type="question-title">An ad rationem blasphemiae pertineat detestatio divinae bonitatis</head>
+              <p xml:id="dbzsth-c1lnok-d1e1137">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="initial"/> Circa primam conclusionem dubitatur, &amp;
+                cir<lb ed="#D" n="49" break="no"/>ca illud quod dicit, D. Thomas, quod ad
+                ra<lb ed="#D" n="50" break="no"/>tionem blasphemiae pertinet detestatio diuinae
+                bo<lb ed="#D" n="51" break="no"/>nitatis est primum argumentum.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e1149">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Detestatio diuinae bonitatis est actus
+                volunta<lb ed="#D" n="53" break="no"/>tis: blasphemia interior est actus intellectus, vtpote
+                <lb ed="#D" n="54"/>loquutio quaedam spiritualis, ergo non est de
+                ratio<lb ed="#D" n="55" break="no"/>ne illius. Et confirmatur. Quia pia affectio
+                volun<lb ed="#D" n="56" break="no"/>tatis in homine fideli non est fides, nec videtur esse
+                <lb ed="#D" n="57"/>essentia eius, ergo nec detestatio est blasphemia nec
+                <lb ed="#D" n="58"/>de ratione illius.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e1168">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur contra rationem Diui
+                Tho<lb ed="#D" n="60" break="no"/>mae, scilicet, quod damnati, quia retinent
+                peruer<lb ed="#D" n="61" break="no"/>sam voluntatem auersam a diuina iustitia, ideo
+                <lb ed="#D" n="62"/>blasphemant ei. Contra, Haec omnia tantum
+                infe<lb ed="#D" n="63" break="no"/>runt, quod illi habent animum obstinatum in
+                ma<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>lum, non autem quod odio habeant Deum aut
+                <lb ed="#D" n="65"/>blasphement, ergo.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e1189">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="67"/>illa propositio Diui Thomae est vera in sensu
+                causa<lb ed="#D" n="68" break="no"/>li non in sensu formali, ira prorsus quod detestatio
+                <lb ed="#D" n="69"/>diuinae iustitiae causa est blasphemandi, non autem
+                <lb ed="#D" n="70"/>est ipsa formalis blasphemia.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e1203">
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Quod si quis obijciat, non semper odium Dei &amp;
+                <lb ed="#D" n="72"/>detestationem causam esse blasphemandi;
+                Respon<lb ed="#D" n="73" break="no"/>detur, quod hoc verum est in hac vita, vbi voluntas
+                <lb ed="#D" n="74"/>non est obstinata in malum. At in inferno
+                necessa<lb ed="#D" n="75" break="no"/>rio necessitate consequentiae sequitur ex voluntate
+                <lb ed="#D" n="76"/>obstinata in malum detestatio diuinae iustitiae &amp;
+                <lb ed="#D" n="77"/>blasphematio.
+              </p>
+              <p xml:id="dbzsth-c1lnok-d1e1222">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="79"/>amor peccati &amp; odium poenae illatae propter
+                pecca<lb ed="#D" n="80" break="no"/>tum, potest dupliciter considerari. Vno modo
+                ab<lb ed="#D" n="81" break="no"/>solute &amp; secundum se, &amp; sic dicimus, quod non
+                <lb ed="#D" n="82"/>esset blasphemia. Altero modo potest considerari
+                <lb ed="#D" n="83"/>in ordine ad illum, qui infert poenam propter
+                cul<lb ed="#D" n="84" break="no"/>pas, &amp; prohibet culpas. Et secundum hanc
+                consi<lb ed="#D" n="85" break="no"/>derationem necessario illa efficiunt odium Dei &amp;
+                <lb ed="#D" n="86"/>detestationem diuinae iustitiae. Et omnis qui habet
+                <lb ed="#D" n="87"/>odio poenam, quia Deus est autor illius, odio
+                ha<lb ed="#D" n="88" break="no"/>bet Deum: &amp; qui amat culpam propterea quod
+                <lb ed="#D" n="89"/>Deus prohibuit illam fieri, necessario odio habet
+                <lb ed="#D" n="90"/>prohibentem Deum.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 35</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 35</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="376"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2vira"><!-- p1q35 -->
+        <head xml:id="dbzsth-a2vira-Hd1e101">Quaestio 35</head>
+        <head xml:id="dbzsth-a2vira-Hd1e103" type="question-title">De imagine</head>
+        <p xml:id="dbzsth-a2vira-d1e106">
+          <lb ed="#D" n="51"/>QVAESTIO XXXV.
+          <lb ed="#D" n="52"/>De imagine
+        </p>
+        <div xml:id="dbzsth-a2vira-Dd1e113">
+          <head xml:id="dbzsth-a2vira-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a2vira-Hd1e117" type="question-title">Utrum imago in divinis dicatur personaliter</head>
+          <p xml:id="dbzsth-a2vira-d1e120">
+            <lb ed="#D" n="53"/>ARTICVLVS L
+            <lb ed="#D" n="54"/>Vtrum imago in diuinis dicatur
+            <lb ed="#D" n="55"/>personaliter?
+          </p>
+          <div xml:id="dbzsth-a2vira-Dd1e129">
+            <head xml:id="dbzsth-a2vira-Hd1e131">Summa textus</head>
+            <p xml:id="dbzsth-a2vira-d1e133">
+              <lb ed="#D" n="56"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2vira-d1e138">
+              <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est. Quia
+              <lb ed="#D" n="58"/>imago importat originem ab alio, ea vero,
+              <lb ed="#D" n="59"/>quae dicuntur secundum originem, dicuntur
+              <lb ed="#D" n="60"/>personaliter, ergo imago in diuinis dicitur
+              <lb ed="#D" n="61"/>personaliter
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2vira-Dd1e154">
+          <head xml:id="dbzsth-a2vira-Hd1e156">Articulus 2</head>
+          <head xml:id="dbzsth-a2vira-Hd1e158" type="question-title">Utrum nomen imago sit proprium Filio</head>
+          <p xml:id="dbzsth-a2vira-d1e161">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="62"/>ARTICVLVS II.
+            <lb ed="#D" n="63"/>Vtrum nomen imago sit proprium Filio?
+          </p>
+          <div xml:id="dbzsth-a2vira-Dd1e170">
+            <head xml:id="dbzsth-a2vira-Hd1e172">Summa textus</head>
+            <p xml:id="dbzsth-a2vira-d1e174">
+              <lb ed="#D" n="64"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2vira-d1e179">
+              <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="initial"/> onclusio est affirmatiua. Ratio est. Quia Filius
+              pro<lb ed="#D" n="66" break="no"/>cedit vt verbum, de cuius ratione est similitudo
+              spe<lb ed="#D" n="67" break="no"/>iei ad id a quo procedit.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2vira-Dd1e190">
+            <head xml:id="dbzsth-a2vira-Hd1e192">Commentarium</head>
+            <p xml:id="dbzsth-a2vira-d1e194">
+              <lb ed="#D" n="68"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2vira-d1e199">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="initial"/> Irca istam quaestionem vide literam Diui
+              <lb ed="#D" n="70"/>Thomae, &amp; Dominum
+              Caietanum
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

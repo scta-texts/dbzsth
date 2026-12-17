@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 59</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 59</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="563"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a3qohc"><!-- p1q59 -->
+        <head xml:id="dbzsth-a3qohc-Hd1e101">Quaestio 59</head>
+        <head xml:id="dbzsth-a3qohc-Hd1e103" type="question-title">De voluntate angelorum</head>
+        <p xml:id="dbzsth-a3qohc-d1e106">
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="53"/>QVAESTIO LIX.
+          <lb ed="#D" n="54"/>De voluntate Angelorum.
+        </p>
+        <div xml:id="dbzsth-a3qohc-Dd1e115">
+          <head xml:id="dbzsth-a3qohc-Hd1e117">Articulus 1</head>
+          <head xml:id="dbzsth-a3qohc-Hd1e119" type="question-title">Utrum in angelis sit voluntas</head>
+          <p xml:id="dbzsth-a3qohc-d1e122">
+            <lb ed="#D" n="55"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="56"/>Vtrum in Angelis sit voluntas?
+          </p>
+          <div xml:id="dbzsth-a3qohc-Dd1e129">
+            <head xml:id="dbzsth-a3qohc-Hd1e131">Summa textus</head>
+            <p xml:id="dbzsth-a3qohc-d1e133">
+              <lb ed="#D" n="57"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3qohc-d1e138">
+              <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="initial"/> onclusio est. Necesse est ponere voluntatem
+              <lb ed="#D" n="59"/>in angelis. Ratio est. Angeli per
+              intelle<lb ed="#D" n="60" break="no"/>ctum cognoscunt ipsam rationem boni ergo
+              <lb ed="#D" n="61"/>in eis est appetitus boni vniuersaliter
+              ap<lb ed="#D" n="62" break="no"/>prehensi ergo voluntas.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3qohc-Dd1e154">
+          <head xml:id="dbzsth-a3qohc-Hd1e156">Articulus 2</head>
+          <head xml:id="dbzsth-a3qohc-Hd1e158" type="question-title">Utrum in angelis voluntas differat ab intellectu</head>
+          <p xml:id="dbzsth-a3qohc-d1e161">
+            <lb ed="#D" n="63"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="64"/>Ftrum in Angelis voluntas differat ab
+            <lb ed="#D" n="65"/>intellectu?
+          </p>
+          <div xml:id="dbzsth-a3qohc-Dd1e170">
+            <head xml:id="dbzsth-a3qohc-Hd1e172">Summa textus</head>
+            <p xml:id="dbzsth-a3qohc-d1e174">
+              <lb ed="#D" n="66"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3qohc-d1e179">
+              <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio prima est. Voluntas angeli est quaedam
+              <lb ed="#D" n="68"/>potentia distincta ab eius natara. Probatur.
+              Natu<lb ed="#D" n="69" break="no"/>ra vel essentia rei, intra ipsam rem comprehenditur
+              <lb ed="#D" n="70"/>sed voluntas angeli est quaedam inclinatio, quae se extendit
+              <lb ed="#D" n="71"/>ad id quod est extrinsecum angelo, ergo non est eius natura.
+            </p>
+            <p xml:id="dbzsth-a3qohc-d1e193">
+              <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. ¡Voluntas Angeli aut hominis non
+              <lb ed="#D" n="73"/>est eius intellectus. Probatur. Voluntas &amp; intellectus
+              ten<lb ed="#D" n="74" break="no"/>dunt in aliquid extrinsecum diuersimode ex natura sua,
+              <lb ed="#D" n="75"/>ergo sunt diuersae potentiae. Antecedens probatur, &amp;
+              de<lb ed="#D" n="76" break="no"/>claratur. Nam intellectus tendit in rem trahendo rem ad
+              <lb ed="#D" n="77"/>se: intellectio enim fit per hoc, quod cognitum est in
+              cognos<lb ed="#D" n="78" break="no"/>cente, Voluntas vero fertur in rem tracta ab ipsa re, &amp;
+              <lb ed="#D" n="79"/>mota in illam per quandam inclinationem.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3qohc-Dd1e217">
+          <head xml:id="dbzsth-a3qohc-Hd1e219">Articulus 3</head>
+          <head xml:id="dbzsth-a3qohc-Hd1e221" type="question-title">Utrum in angelis sit liberum arbitrium</head>
+          <p xml:id="dbzsth-a3qohc-d1e224">
+            <lb ed="#D" n="80"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="81"/>Vtrum in angelis sit liberum arbitrium.
+          </p>
+          <div xml:id="dbzsth-a3qohc-Dd1e231">
+            <head xml:id="dbzsth-a3qohc-Hd1e233">Summa textus</head>
+            <p xml:id="dbzsth-a3qohc-d1e235">
+              <lb ed="#D" n="82"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3qohc-d1e240">
+              <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est, Angelus est
+              in<lb ed="#D" n="84" break="no"/>tellectiuus cognoscens vntuersalem rationem boni,
+              <lb ed="#D" n="85"/>ergo potest indifferenter iudicare hoc vel illud esse
+              <lb ed="#D" n="86"/>bonum, ergo est liberi arbitrij. Probatur consequentia. Quia
+              <lb ed="#D" n="87"/>vbicunque est intellectus cum hac indifferentia iudicij, est
+              <lb ed="#D" n="88"/>liberum arbitrium. Notandae sunt solutiones
+              argumento<lb ed="#D" n="89" break="no"/>rum specialiter solutio ad secundum, in qua declarat D.
+              <lb ed="#D" n="90"/>Thom, quare Angelus vnico actu &amp; naturaliter cognoscat
+              <lb ed="#D" n="91"/>principia &amp; conclusiones, non tamen vnico actu naturaliter
+              <lb ed="#D" n="92"/>velit finem &amp; media, quia scilicet, si Angelus cognoscen.
+              <lb ed="#D" n="93"/>do principia non cognosceret conclusiones esset imperfectus
+              <lb ed="#D" n="94"/>eius intellectus deficiente sibi aliqua perfectione naturae suae
+              <lb ed="#D" n="95"/>debita. At vero ex parte voluntatis non erit imperfectus
+              <lb ed="#D" n="96"/>si non velit omnia media, quia perfectio alicuius non
+              depen<lb ed="#D" n="97" break="no"/>det ex omni re, ad quam inclinatur, sed solum ex superiori.
+              <lb ed="#D" n="98"/>Et ideo non erit Angelus imperfectus etiam si non habeat
+              <lb ed="#D" n="99"/>voluntatem determinatam ad ea, quae infra ipsum sunt:
+              es<lb ed="#D" n="100" break="no"/>set tamen imperfectus, si voluntas eius esset indeterminata
+              <lb ed="#D" n="101"/>ad id, quod supra ipsum est, &amp; haec doctrina est norandam
+              <lb ed="#D" n="102"/>pro intelligentia art. 2. quaestionis sequentis.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3qohc-Dd1e289">
+          <head xml:id="dbzsth-a3qohc-Hd1e291">Articulus 4</head>
+          <head xml:id="dbzsth-a3qohc-Hd1e293" type="question-title">Utrum in angelis sit irascibilis et concupiscibilis</head>
+          <p xml:id="dbzsth-a3qohc-d1e296">
+            <pb ed="#D" n="564"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="2"/>Vtrum in angelis fit irascibilis &amp; concupiscibilis?
+          </p>
+          <div xml:id="dbzsth-a3qohc-Dd1e307">
+            <head xml:id="dbzsth-a3qohc-Hd1e309">Summa textus</head>
+            <p xml:id="dbzsth-a3qohc-d1e311">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3qohc-d1e316">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est negatiua. Probatur, In Angelo solum
+              <lb ed="#D" n="5"/>est appetitus intellectiuus, cuius obiectum est bonum
+              <lb ed="#D" n="6"/>secundum communem rationem boni, ergo in eo non
+              <lb ed="#D" n="7"/>est vis irascibilis, &amp; concupiscibilis qui sunt amppetitus
+              bo<lb ed="#D" n="8" break="no"/>norum particularium.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3qohc-Dd1e331">
+            <head xml:id="dbzsth-a3qohc-Hd1e333">Commentarium</head>
+            <p xml:id="dbzsth-a3qohc-d1e335">
+              <lb ed="#D" n="9"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3qohc-d1e340">
+              <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="initial"/> Circa istos duos articulos nota. Primum esse
+              <lb ed="#D" n="11"/>certum secundum fidem, quod in angelis est
+              <lb ed="#D" n="12"/>voluntas &amp; liberum arbitrium: Probatur. Quia
+              se<lb ed="#D" n="13" break="no"/>cundum fidem certum est, in angelis malis fuisse
+              <lb ed="#D" n="14"/>peccatum &amp; demeritum, ergo cum hoc inueniri
+              <lb ed="#D" n="15"/>non posset sine voluntate &amp; libero arbitrio, certum
+              <lb ed="#D" n="16"/>est, cos habere voluntatem &amp; liberum arbitrium.
+              <lb ed="#D" n="17"/>Item etiam quia frequenter in diuina scriptura
+              an<lb ed="#D" n="18" break="no"/>geli, tam boni quam mali introducuntur vt
+              volen<lb ed="#D" n="19" break="no"/>tes, ergo, &amp;c. Nota secundo, quod sicut in angelis
+              <lb ed="#D" n="20"/>non est alia potentia cognoscitiua nisi intellectus,
+              <lb ed="#D" n="21"/>ita, etiam nullam habent potentiam appetitiuam
+              <lb ed="#D" n="22"/>nisi voluntatem. Ex quo fit, quod cum sacra
+              scri<lb ed="#D" n="23" break="no"/>ptura tribuit angelis bonis aliquas passiones aut
+              <lb ed="#D" n="24"/>virtutes, quae sedem habent in appetitu sensitiuo,
+              <lb ed="#D" n="25"/>accipiendum est metaphorice, ita vt loco illarum
+              <lb ed="#D" n="26"/>intelligamus aliquid pertinens ad voluntatem: &amp;
+              <lb ed="#D" n="27"/>similiter quando daemonibus tribuuntur
+              consimi<lb ed="#D" n="28" break="no"/>lia vitia.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

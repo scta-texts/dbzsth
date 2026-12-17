@@ -1,0 +1,1573 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 44</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 44</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="414"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a35aeb"><!-- p1q44 -->
+        <head xml:id="dbzsth-a35aeb-Hd1e101">Quaestio 44</head>
+        <head xml:id="dbzsth-a35aeb-Hd1e103" type="question-title">De processione creaturarum a Deo et de omnium entium prima causa</head>
+        <p xml:id="dbzsth-a35aeb-d1e106">
+          <lb ed="#D" n="87"/>QVAESTIO XLIV.
+          <lb ed="#D" n="88"/>De processione creaturarum a Deo, &amp;
+          <lb ed="#D" n="89"/>de omnium entium prima causa.
+        </p>
+        <p xml:id="dbzsth-a35aeb-d1e115">
+          <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="initial"/> De hac materia agunt Scholastici
+          <lb ed="#D" n="91"/>cum Magistro Sent. in 2. Sent. per
+          <lb ed="#D" n="92"/>multas distinctiones a principio.
+        </p>
+        <p xml:id="dbzsth-a35aeb-d1e125">
+          <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Ante omnia circa totam istam
+          <lb ed="#D" n="94"/>quaestionem aduertendum est
+          opti<lb ed="#D" n="95" break="no"/>mo ordine D. Thomam post
+          ha<lb ed="#D" n="96" break="no"/>bitam considerationem Dei secundum se,
+          gra<lb ed="#D" n="97" break="no"/>dum facere in hac quaestione ad contemplationem
+          <lb ed="#D" n="98"/>eius, quatenus est principium omnium rerum. Et
+          <lb ed="#D" n="99"/>ratio huius ordinis ex ipsa Theologia desumi
+          po<lb ed="#D" n="100" break="no"/>test. Hoc enim inter Theologiam diuinam, &amp;
+          me<lb ed="#D" n="101" break="no"/>taphysicam discrimen versatur, quod illa prius
+          dis<lb ed="#D" n="102" break="no"/>serit de his quae ad Deum secundum se spectant, vt
+          <lb ed="#D" n="103"/>hactenus fecit D. Thom. &amp; deinde descendit ad
+          <lb ed="#D" n="104"/>cognitionem Dei quatenus est causa creaturarum
+          <lb ed="#D" n="105"/>quam considerationem hic aggreditur D. Thomas.
+          <lb ed="#D" n="106"/>Haec vero primo considerat creaturas, &amp; per
+          ea<lb ed="#D" n="107" break="no"/>rum cognitionem ad contemplationem Dei, &amp;
+          <lb ed="#D" n="108"/>primae causae ascendit. Ratio autem huius
+          differen<lb ed="#D" n="109" break="no"/>tiae desumitur ex proprijs, &amp; formalibus harum
+          <lb ed="#D" n="110"/>scientiarum obiectis. Obiectum etenim Theologiae
+          <lb ed="#D" n="111"/>est Deus secundumse, vt dictum est supra q. 1. art.
+          <lb ed="#D" n="112"/>7. non tamen vtcumque sed quatenus
+          considera<lb ed="#D" n="113" break="no"/>tur sub diuino &amp; supernaturali lumine. Est enim
+          <lb ed="#D" n="114"/>diuina reuelatio ratio formalis obiecti Theologiae.
+          <lb ed="#D" n="115"/>Hoc autem lumen supernaturale repraesentat Deum
+          <lb ed="#D" n="116"/>per se primo, secundum esse quod habet in
+          semet<lb ed="#D" n="117" break="no"/>ipso, citra omnem respectum ad creaturas.
+          Obie<lb ed="#D" n="118" break="no"/>ctum autem Metaphysicae est Deus sub lumine
+          na<pb ed="#D" n="415"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>turali cuius virtute a rebus sensibilibus &amp;
+          materia<lb ed="#D" n="2" break="no"/>libus species abstrahimus, &amp; sic ad immaterialia, &amp;
+          <lb ed="#D" n="3"/>inuisibilia ex his visibilibus ascendimus. Lumen
+          <lb ed="#D" n="4"/>enim naturale non potest repraesentare Deum, nisi
+          <lb ed="#D" n="5"/>prout in creaturis splendet.
+        </p>
+        <p xml:id="dbzsth-a35aeb-d1e199">
+          <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est, quod cum sit
+          quadru<lb ed="#D" n="7" break="no"/>plex genus causarum, autore Arist. 2. Physic. tex.
+          <lb ed="#D" n="8"/>27. &amp; 28. Diuus Thom. in hac quaestione de
+          om<lb ed="#D" n="9" break="no"/>nibus quatuor causis sermonem instituit, in
+          arti<lb ed="#D" n="10" break="no"/>culo primo de causa efficienti, in tertio de causa
+          <lb ed="#D" n="11"/>exemplari, quae ad causam formalem reducitur,
+          <lb ed="#D" n="12"/>vt docet Aristoteles vbi supra, in quarto de causa finali.
+          <lb ed="#D" n="13"/>Itaque explicat D. Thom. in hac quaestione Deum
+          <lb ed="#D" n="14"/>esse effectricem, exemplarem ac denique finalem
+          <lb ed="#D" n="15"/>causam creaturarum omnium. De causa autem
+          <lb ed="#D" n="16"/>materiali, quia intrinsece imperfectionem
+          impor<lb ed="#D" n="17" break="no"/>portat, non quaerit D. Thom. an Deus habeat
+          ra<lb ed="#D" n="18" break="no"/>tionem huius causae, sed loco huius quaestionis
+          <lb ed="#D" n="19"/>quaerit in art. 2. An Deus sit causa materiae.
+        </p>
+        <div xml:id="dbzsth-a35aeb-Dd1e233">
+          <head xml:id="dbzsth-a35aeb-Hd1e235">Articulus 1</head>
+          <head xml:id="dbzsth-a35aeb-Hd1e237" type="question-title">Utrum sit necessarium omne ens esse creatum a Deo</head>
+          <p xml:id="dbzsth-a35aeb-d1e240">
+            <lb ed="#D" n="20"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="21"/>Vtrum fit necessarium omne ens esse creatum a Deo?
+          </p>
+          <div xml:id="dbzsth-a35aeb-Dd1e247">
+            <head xml:id="dbzsth-a35aeb-Hd1e249">Summa textus</head>
+            <p xml:id="dbzsth-a35aeb-d1e251">
+              <lb ed="#D" n="22"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e256">
+              <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Necesse est omne ens, quod
+              quocun<lb ed="#D" n="24" break="no"/>que modo est, a Deo esse. Ratio est. Omne, quod
+              in<lb ed="#D" n="25" break="no"/>uenitur in aliquo per participationem, causatur ab eo,
+              <lb ed="#D" n="26"/>cui inest per essentiam, sed esse inuenitur in omnibus alijs a
+              <lb ed="#D" n="27"/>Deo perparticipationem, &amp; in Deo per essentiam, ergo.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e270">
+              <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio ad secundum. Quaedam necessaria
+              <lb ed="#D" n="29"/>sunt quae habent causam suae necessitatis. Ratio est, quia
+              <lb ed="#D" n="30"/>principia necessaria sunt causae conclusionum necessariarum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a35aeb-Dd1e281">
+            <head xml:id="dbzsth-a35aeb-Hd1e283">Commentarium</head>
+            <p xml:id="dbzsth-a35aeb-d1e285">
+              <lb ed="#D" n="31"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e290">
+              <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio D. Thom. est certa secundum
+              <lb ed="#D" n="33"/>fidem, vt patet ex illo Gen- 1. in principio
+              <lb ed="#D" n="34"/>creauit Deus caelum &amp; terram. Quo loco omnes
+              <lb ed="#D" n="35"/>Sancti interpretes nomine caeli &amp; terrae intelligunt
+              <lb ed="#D" n="36"/>omnem creaturam incorruptibilem &amp;
+              corrupti<lb ed="#D" n="37" break="no"/>bilem &amp; ex illo Ioan. 1. Omnia per ipsum facta
+              <lb ed="#D" n="38"/>sunt &amp; sine ipso factum est nihil &amp; subdit: quod
+              <lb ed="#D" n="39"/>factum est, in ipso vita erat, quasi diceret, ex eo
+              <lb ed="#D" n="40"/>facta sunt omnia per ipsum, quia in ipso erant. Et
+              <lb ed="#D" n="41"/>Actor. 17. Deus qui creauit mundum &amp; omnia,
+              <lb ed="#D" n="42"/>quae in ipso sunt &amp;c. Et psal. 145. qui fecit caelum
+              <lb ed="#D" n="43"/>&amp; terram, mare omnia quae in eis sunt. Et Rom.
+              <lb ed="#D" n="44"/>11. Ex quo omnia, per quem omnia, in quo omnia.
+              <lb ed="#D" n="45"/>Patet etiam ex vtroque Symbolo &amp; Apostolorum
+              <lb ed="#D" n="46"/>&amp; Niceno. Hanc veritatem definit etiam
+              Con<lb ed="#D" n="47" break="no"/>cil. Latera. 1. &amp; habetur in ca. firmiter de summa
+              <lb ed="#D" n="48"/>Trinitate, his verbis. Deus ab initio temporis
+              v<lb ed="#D" n="49" break="no"/>tramque de nihilo condidit creaturam &amp;
+              spiritua<lb ed="#D" n="50" break="no"/>lem &amp; corporalem. Hanc eandem conclusionem
+              <lb ed="#D" n="51"/>nobis insinuat illud ineffabile nomen Dei, Iehoua,
+              <lb ed="#D" n="52"/>quod autore Sixto Senense in sua Biblioth. sancta
+              <lb ed="#D" n="53"/>lib-2. dictione inscriptio equitis circa finem, idem
+              <lb ed="#D" n="54"/>pollet quod qui est, &amp; facit esse, in quo
+              significa<lb ed="#D" n="55" break="no"/>tur quod ex eo quod est ipsum esse, facit quod alia
+              <lb ed="#D" n="56"/>sint.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e348">
+              <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Fuerunt nihilominus olim multi haeretici qui
+              <lb ed="#D" n="58"/>hanc conclusionem negare ausi sunt. Epiphanius
+              <lb ed="#D" n="59"/>enim lib. de haeresibus contra haeresim, 25. &amp; 26.
+              <lb ed="#D" n="60"/>refert quosdam haereticos Gnosticos
+              appellatos<lb ed="#D" n="61" break="no"/>trahentes errorem a Nicolao vno ex septem
+              Dia<lb ed="#D" n="62" break="no"/>conibus antiquissimo haeresiarcha, quos Apostoli
+              <lb ed="#D" n="63"/>elegerunt ad ministrandum in actibus Apostolicis,
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="64"/>cuius mentionem facit D. Ioan. Apoc. 2. Odisti
+              <lb ed="#D" n="65"/>facta Nicolaitarum; hos secutus est Apelles
+              qui<lb ed="#D" n="66" break="no"/>dam vt refert August. lib. de haeresibus haeresi 23.
+              <lb ed="#D" n="67"/>postea surrexit Manichaeus vt refert idem Aug.
+              co<lb ed="#D" n="68" break="no"/>dem lib. haeresi. 46. &amp; Epiphanius vbi supra ab he
+              <lb ed="#D" n="69"/>resi 22. vsque ad haeresim. 26. &amp; haeresi. 66. &amp;
+              <lb ed="#D" n="70"/>quia Manichaeus multos suo errore peruertit, ideo
+              <lb ed="#D" n="71"/>hic error ei communiter attribuitur. Aiebat ergo
+              <lb ed="#D" n="72"/>hic haereticus duos esse deos, quorum neuter ab
+              <lb ed="#D" n="73"/>altero dependebat, alterum malum, alterum
+              bo<lb ed="#D" n="74" break="no"/>num. Deus bonus, erat autor noui testamenti, lucis
+              <lb ed="#D" n="75"/>&amp; rerum spiritualium &amp; incorruptibilium. Deus
+              <lb ed="#D" n="76"/>malus erat autor veteris testamenti, tenebrarum &amp;
+              <lb ed="#D" n="77"/>rerum omnium visibilium corruptibilium. Contra
+              <lb ed="#D" n="78"/>hunc Manichaeum &amp; eius sequaces D. Aug. tom 6.
+              <lb ed="#D" n="79"/>multos habet tractatus. Et in praesenti D. Thom,
+              <lb ed="#D" n="80"/>statuit conclusionem propositam quae non solum
+              <lb ed="#D" n="81"/>est certissimum fidei dogma, vt ex inductis
+              autori<lb ed="#D" n="82" break="no"/>tatibus liquet, verum, etiam lumine naturali est
+              <lb ed="#D" n="83"/>constantissima. De qua re vide D. Thom. 2. cont.
+              <lb ed="#D" n="84"/>gent. c. 15. &amp; 16. Caeterum ad hoc probandum,
+              <lb ed="#D" n="85"/>potissima ratio est, quam adducit D. Thom. in hoc
+              <lb ed="#D" n="86"/>artic. quae, quia est fundamentum totius huius
+              <lb ed="#D" n="87"/>materiae, a nobis diligenter examinanda est.
+            </p>
+            <div xml:id="dbzsth-a35aeb-Dd1e421">
+              <head xml:id="dbzsth-a35aeb-Hd1e423">Dubium 1</head>
+              <head xml:id="dbzsth-a35aeb-Hd1e425" type="question-title">Utrum conclusio D. Thomae sit vera et ratio qua eam probat sit bona</head>
+              <p xml:id="dbzsth-a35aeb-d1e428">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="initial"/> Qvapropter dubitatur primo. Vtrum
+                conclu<lb ed="#D" n="89" break="no"/>sio D. Thom. sit vera, &amp; ratio, qua cam
+                pro<lb ed="#D" n="90" break="no"/>bat sit bona?
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e438">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo pro parte negatiua, &amp;
+                proba<lb ed="#D" n="92" break="no"/>tur, quod S. Thom, non respondeat sufficienter.
+                <lb ed="#D" n="93"/>Quia quaerit vtrum sit necessarium, quod omne
+                <lb ed="#D" n="94"/>ens sit creatum a Deo, &amp; respondet quod omne ens
+                <lb ed="#D" n="95"/>est a. Deo. Est argum. Esse creatum plus dicit quam
+                <lb ed="#D" n="96"/>esse a Deo, addit enim ex nihilo, huius autem
+                <lb ed="#D" n="97"/>modi nihil meminit S. Tho. ergo Confirm. Arist
+                <lb ed="#D" n="98"/>quem S. Tho. adducit pro se asserit omne ens esse
+                <lb ed="#D" n="99"/>a Deo primo ente, tamen non cognouit rationem
+                <lb ed="#D" n="100"/>creationis, existimauit enim mundum ab aeterno
+                <lb ed="#D" n="101"/>fuisse, ergo.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e465">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur. Si Deus produceret
+                effecti<lb ed="#D" n="103" break="no"/>ue res omnes, illas produceret per aliquam
+                actio<lb ed="#D" n="104" break="no"/>nem transeuntem: sed haec non est in Deo, ergo non
+                <lb ed="#D" n="105"/>producit illas.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e478">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Tertio Deus non causat esse essentiale rerum,
+                <lb ed="#D" n="107"/>ergo non est causa omnium quocunque modo
+                ha<lb ed="#D" n="108" break="no"/>bentium esse. Probatur antecedens. Tum ex
+                com<lb ed="#D" n="109" break="no"/>muni proloquio metaphysicorum asserente,
+                essen<lb ed="#D" n="110" break="no"/>tias rerum esse aeternas: nam ante constitutionem
+                <lb ed="#D" n="111"/>mundi haec propositio, homo est animal, erat
+                veris<lb ed="#D" n="112" break="no"/>sima, ergo essentiae rerum non sunt causatae a Deo,
+                <lb ed="#D" n="113"/>tum etiam quia illud solum causatur a Deo in
+                qua<lb ed="#D" n="114" break="no"/>libet re, quod conuenit illi per participationem,
+                <lb ed="#D" n="115"/>sed essentia conuenit rei essentialiter secundum
+                <lb ed="#D" n="116"/>omnem amplitudinem suae rationis, ergo non per
+                <lb ed="#D" n="117"/>participationem, ergo non causatur a Deo in re
+                ef<lb ed="#D" n="118" break="no"/>fectiue. Maior patet. Nam est minor subsum pta a
+                <lb ed="#D" n="119"/>S. Thoma. Minor probatur. Nam homo est
+                ani<lb ed="#D" n="120" break="no"/>mal rationale per suam essentiam, imo haec est sua
+                <lb ed="#D" n="121"/>essentia, ergo. Confirmatur. Si esse existentiae
+                con<lb ed="#D" n="122" break="no"/>ueniret alicui creaturae per suam essentiam, talis
+                <lb ed="#D" n="123"/>creatura non esset effectiue a Deo, ergo si homini
+                <lb ed="#D" n="124"/>conuenit per suam essentiam esse animal rationale,
+                <lb ed="#D" n="125"/>hoc quod est hominem esse animal rationale non
+                <lb ed="#D" n="126"/>causatur a Deo.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e527">
+                <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur, &amp; probatur, quod ratio non
+                <lb ed="#D" n="128"/>sit bona. Illa ratio non probat de materia prima,
+                <lb ed="#D" n="129"/>neque de actu essendi, quod sit effectiue a Deo,
+                <lb ed="#D" n="130"/>ergo est insufficiens. Antecedens probatur quoad
+                <lb ed="#D" n="131"/>primam partem. Primo, quia haec disputatio
+                reser<lb ed="#D" n="132" break="no"/>uatur ad articulum sequentem, vt hic aduertit
+                Caie<pb ed="#D" n="416"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>tanus, tum quia illa ratio solum procedit de illis,
+                <lb ed="#D" n="2"/>quae habent esse non qualecunque sed existentiae,
+                <lb ed="#D" n="3"/>sed tale esse proprium non habet materia prima,
+                <lb ed="#D" n="4"/>ergo. Quoad secundam partem probatur. Quia
+                ra<lb ed="#D" n="5" break="no"/>tio procedit de his quae non sunt suum esse: nam
+                <lb ed="#D" n="6"/>haec duo in praesenti aequipollent, habere esse
+                par<lb ed="#D" n="7" break="no"/>ticipatum &amp; non esse suum esse: sed existentia non
+                <lb ed="#D" n="8"/>habet in se compositionem ex alio esse &amp; essentia,
+                <lb ed="#D" n="9"/>ergo est suum esse, ac per consequens non habet
+                <lb ed="#D" n="10"/>esse participatum.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e567">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Quinto arguitur. Ratio D. Tho. tantum
+                pro<lb ed="#D" n="12" break="no"/>bat Deum esse causam omnium rerum, non autem
+                <lb ed="#D" n="13"/>probat esse causam effectricem, quod erat
+                inten<lb ed="#D" n="14" break="no"/>tum in hoc articulo ergo. Probatur antecedens.
+                Fun<lb ed="#D" n="15" break="no"/>damentum rationis huius est, id quod est tale per
+                <lb ed="#D" n="16"/>participationem necesse est causetur ab eo quod est
+                <lb ed="#D" n="17"/>tale per essentiam, sed haec propositio non est
+                ne<lb ed="#D" n="18" break="no"/>cessario intelligenda de causalitate effectiua, sed
+                sa<lb ed="#D" n="19" break="no"/>tis apte explicatur a Commenta. &amp; alijs de causa
+                fi<lb ed="#D" n="20" break="no"/>nali, ergo. Confirmatur. Quia haec propositio
+                fun<lb ed="#D" n="21" break="no"/>damentalis est eadem cum ea quam habet Arist. in
+                <lb ed="#D" n="22"/>2. Meta. tex. 4. Primum &amp; maximum in
+                vnoquo<lb ed="#D" n="23" break="no"/>que genere est causa omnium aliorum illius
+                gene<lb ed="#D" n="24" break="no"/>ris, haec autem propositio optime explicatur de
+                <lb ed="#D" n="25"/>causa exemplari, &amp; finali, &amp; non necessario
+                intel<lb ed="#D" n="26" break="no"/>ligitur de causa effectiua, atque ita communiter
+                so<lb ed="#D" n="27" break="no"/>let dici, quod albedo quae est maximus &amp;
+                supre<lb ed="#D" n="28" break="no"/>mus color, est causa aliorum colorum non quidem
+                <lb ed="#D" n="29"/>effectiua sed exemplaris. Item homo supremus
+                ani<lb ed="#D" n="30" break="no"/>malium est causa finalis &amp; exemplaris, non
+                effecti<lb ed="#D" n="31" break="no"/>ua omnium animalium: non ergo ex hac
+                proposi<lb ed="#D" n="32" break="no"/>tione colligitur euidenti consequentia Deum esse
+                <lb ed="#D" n="33"/>causam effectricem omnium rerum.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e620">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Sexto arguitur contra propositionem
+                funda<lb ed="#D" n="35" break="no"/>mentalem. Homo est animal per suam essentiam,
+                <lb ed="#D" n="36"/>&amp; tamen hon est causa caeterorum animalium,
+                er<lb ed="#D" n="37" break="no"/>go. Similiter Petrus est homo per essentiam, &amp;
+                ta<lb ed="#D" n="38" break="no"/>men non est causa omnium hominum, ergo. Item
+                <lb ed="#D" n="39"/>ignis est calidus per suam essentiam, tamen non est
+                <lb ed="#D" n="40"/>causa omnium calidorum, nam radijs solaribus
+                <lb ed="#D" n="41"/>redditur subiectum calidum &amp; ignitum, similiter
+                <lb ed="#D" n="42"/>per motum &amp; alterationem subiectum fit calidum,
+                <lb ed="#D" n="43"/>ergo. Denique Aristoteles optime calluit hanc
+                ra<lb ed="#D" n="44" break="no"/>tionem articuli, imo ex ipso desumpta est 2. Met.
+                <lb ed="#D" n="45"/>text. 4. &amp; nihilominus asseruit aliqua entia esse in
+                <lb ed="#D" n="46"/>rerum natura, scilicet, incorruptibilia, quae non
+                <lb ed="#D" n="47"/>sunt a Deo causata efficienter ergo haec ratio non
+                <lb ed="#D" n="48"/>est sufficiens ad probandam processionem
+                effecti<lb ed="#D" n="49" break="no"/>uam omnium entium a Deo. In oppositum est D.
+                <lb ed="#D" n="50"/>Tho. praesenti art. &amp; locis supra citatis.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e660">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Pro explicatione rationis D. Tho. notandum
+                <lb ed="#D" n="52"/>est. Primo, quod cum esse tale per essentiam, &amp; esse
+                <lb ed="#D" n="53"/>tale per participationem ex diametro opponantur,
+                <lb ed="#D" n="54"/>quot modis dicitur vnum, necessarium est dicatur
+                <lb ed="#D" n="55"/>&amp; aliud, seruata tamen oppositione. Vt autem
+                col<lb ed="#D" n="56" break="no"/>ligitur ex D. Thom. quodlibet, 2. art. 3. &amp; lib. 2.
+                <lb ed="#D" n="57"/>Met. lectio. 10. in duplici sensu potest dici aliquid
+                <lb ed="#D" n="58"/>per essentiam. Primo, quia illud, quod de tali
+                sub<lb ed="#D" n="59" break="no"/>iecto praedicatur, est de eius essentia, in quo sensu
+                <lb ed="#D" n="60"/>homo est animal per suam essentiam, &amp; econtrario
+                <lb ed="#D" n="61"/>iuxta hunc sensum dicitur aliquid tale per
+                partici<lb ed="#D" n="62" break="no"/>pationem, quia illud quod de ipso praedicatur non
+                <lb ed="#D" n="63"/>est de eius essentia, vt ferrum dicitur ignitum.
+                Se<lb ed="#D" n="64" break="no"/>cundo modo dicitur aliquid tale per essentiam,
+                <lb ed="#D" n="65"/>quia est ipsa essentia, quae de illo praedicatur
+                tota<lb ed="#D" n="66" break="no"/>liter absque aliqua limitatione. In quo sensu
+                ho<lb ed="#D" n="67" break="no"/>mo est animal rationale per essentiam, quia natura
+                <lb ed="#D" n="68"/>&amp; quidditas animalis rationalis absque aliquo
+                li<lb ed="#D" n="69" break="no"/>mite conuenit homini. Econtrario vero iuxta istum
+                <lb ed="#D" n="70"/>sensum dicitur aliquid tale per participationem,
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>quia non est totaliter, &amp; absque limitatione
+                essen<lb ed="#D" n="72" break="no"/>tia illa, quae de ipso praedicatur, sed limitate &amp;
+                <lb ed="#D" n="73"/>quasi partialiter. In quo sensu homo est animal
+                <lb ed="#D" n="74"/>per participationem, quia ratio animalis non
+                con<lb ed="#D" n="75" break="no"/>uenit homini secundum omnem suam
+                amplitu<lb ed="#D" n="76" break="no"/>dinem, sed limitata, &amp; coarctata rationale. Cum
+                <lb ed="#D" n="77"/>ergo D. Thom. in praesentia dicit Deum esse ens
+                <lb ed="#D" n="78"/>per essentiam, creaturam vero per participationem,
+                <lb ed="#D" n="79"/>in vtroque sensu intelligit. Et ratio est, quoniam
+                <lb ed="#D" n="80"/>esse non solum conuenit Deo essentialiter, verum
+                <lb ed="#D" n="81"/>etiam secundum totam suam amplitudinem, &amp;
+                <lb ed="#D" n="82"/>extensionem sine aliquo termino, &amp; limite. At
+                <lb ed="#D" n="83"/>creaturae non solum non conuenit secundum
+                <lb ed="#D" n="84"/>suam totam latitudinem, verum, neque
+                essentiali<lb ed="#D" n="85" break="no"/>ter. Ex quo sequitur Scotum in 1. d. 2. q. 3. ad 3.
+                <lb ed="#D" n="86"/>principale, &amp; d. S. q. 1. minus sufficienter rem
+                <lb ed="#D" n="87"/>hanc explicuisse, dum asseruit Deum in hoc sensu
+                <lb ed="#D" n="88"/>dici ens per essentiam, quia est perfectissimum, &amp;
+                <lb ed="#D" n="89"/>infinitum ens, creaturam vero dici ens per
+                partici<lb ed="#D" n="90" break="no"/>pationem, quia non est totum ens, sed quaedam
+                <lb ed="#D" n="91"/>pars entis. Haec expositio, idcirco insufficiens
+                vi<lb ed="#D" n="92" break="no"/>detur, quia licet ex illa constet creaturam esse ens
+                <lb ed="#D" n="93"/>per participationem in secundo sensu non tamen
+                <lb ed="#D" n="94"/>constat an in primo sensu sit ens per
+                participatio<lb ed="#D" n="95" break="no"/>nem, quia non explicat Scotus, an esse sit de
+                essen<lb ed="#D" n="96" break="no"/>tia creaturae alicuius. Sed tamen non acriter repre.
+                <lb ed="#D" n="97"/>hendo Scotum in hac parte, quoniam eius
+                explica<lb ed="#D" n="98" break="no"/>tio concordat cum modo loquendi antiquorum
+                <lb ed="#D" n="99"/>philosophorum, qui referente Aug. Eugubino lib
+                <lb ed="#D" n="100"/>; de perenni Philosophia. c. 8. Deum appellabant
+                <lb ed="#D" n="101"/>vniuersum, quasi complectentem vniuersitatem
+                <lb ed="#D" n="102"/>totius entis, mundum vero creatum dicebant esse
+                <lb ed="#D" n="103"/>quandam particulam illius vniuersitatis
+                participa<lb ed="#D" n="104" break="no"/>tam ab ipso Deo: primum modum loquendi Scoti
+                <lb ed="#D" n="105"/>inferius nos reducemus ad sensum D. Thom. &amp;
+                <lb ed="#D" n="106"/>Arist.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e787">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est, quod duplici modo
+                <lb ed="#D" n="108"/>potest aliquid dici tale per essentiam, etiam in
+                v<lb ed="#D" n="109" break="no"/>troque sensu exposito a nobis. Primo formaliter,
+                <lb ed="#D" n="110"/>i. quod id, quod dicitur tale per essentiam sit tale
+                <lb ed="#D" n="111"/>essentialiter, sicut homo est animal rationale per
+                <lb ed="#D" n="112"/>essentiam. Secundo modo causaliter. i. quod id quod
+                <lb ed="#D" n="113"/>praedicatur de aliquo sit proprietas, &amp; passio
+                <lb ed="#D" n="114"/>consequens essentiam. Si quidem sit proprietas &amp;
+                <lb ed="#D" n="115"/>passio inadaequata, illud dicitur tale per essentiam
+                <lb ed="#D" n="116"/>in primo sensu. v. g. Homo dicitur sensibilis per
+                <lb ed="#D" n="117"/>essentiam causaliter. Si vero fuerit passio adaequata
+                <lb ed="#D" n="118"/>subiecti, tunc dicetur tale per essentiam causaliter
+                <lb ed="#D" n="119"/>in secundo sensu, v. g. Homo dicitur admiratiuus
+                <lb ed="#D" n="120"/>per essentiam causaliter, &amp; in hoc sensu
+                Philoso<lb ed="#D" n="121" break="no"/>phi saepe dicunt ignem esse calidum per essentiam
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e824">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Sed obseruandum est, quod vt proprietas aliqua
+                <lb ed="#D" n="123"/>accidentaria dicatur conuenire alicui per essentiam
+                <lb ed="#D" n="124"/>in secundo sensu non est necesse, quod taliter sit
+                <lb ed="#D" n="125"/>adaequata subiecto, vt nullo modo extra ipsum
+                re<lb ed="#D" n="126" break="no"/>periatur, alias enim ignis non esset calidus per
+                essen<lb ed="#D" n="127" break="no"/>tiam in hoc sensu, quia calor extra ignem etiam
+                <lb ed="#D" n="128"/>reperitur, sed illud duntaxat necessarium est, quod
+                <lb ed="#D" n="129"/>talis forma accidentariae sit proprietas tantum illius
+                <lb ed="#D" n="130"/>subiecti, &amp; per se loquendo tantum ex eius
+                essen<lb ed="#D" n="131" break="no"/>tia dimanet, ita vt vbicunque reperiatur, sit virtus
+                <lb ed="#D" n="132"/>participata a tali subiecto, &amp; ita contingit in
+                ex<lb ed="#D" n="133" break="no"/>emplo proposito, quod calor est proprietas solius
+                <lb ed="#D" n="134"/>ignis, &amp; vbicunque reperitur est virtus participata
+                <lb ed="#D" n="135"/>ab igne.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e858">
+                <lb ed="#D" n="136"/><milestone ed="#D" unit="p" rend="indent"/> Tertio notandum est, quod vt aliquid sit tale
+                <lb ed="#D" n="137"/>per essentiam in secundo sensu, qui perfectissimus
+                <lb ed="#D" n="138"/>&amp; proprijssimus est, qui &amp; ad intelligentiam huius
+                <lb ed="#D" n="139"/>rationis potissimum deseruit, tres conditiones
+                ne<lb ed="#D" n="140" break="no"/>cessariae sunt, iuxta mentem Caietani in hoc art.
+                <pb ed="#D" n="417"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Prima, quod sit essentia &amp; quidditas ipsa, quae de,
+                <lb ed="#D" n="2"/>illa praedicatur. v. g. Deus dicitur bonus per suam
+                <lb ed="#D" n="3"/>essentiam, quia est ipsa quidditas &amp; effentia
+                boni<lb ed="#D" n="4" break="no"/>tatis, &amp; si per impossibile daretur albedo separata,
+                <lb ed="#D" n="5"/>esset albedo per essentiam, quia esset ipsa quidditas
+                <lb ed="#D" n="6"/>&amp; natura albedinis. Secunda conditio est, quod
+                <lb ed="#D" n="7"/>illa essentia &amp; quidditas nullo modo sit coarctata
+                <lb ed="#D" n="8"/>&amp; limitata in illo subiecto. Defectu huius
+                condi<lb ed="#D" n="9" break="no"/>tionis anima separata a corpore non est naturae
+                ra<lb ed="#D" n="10" break="no"/>tionalis per essentiam, quia natura animae
+                rationa<lb ed="#D" n="11" break="no"/>lis est in illa contracta &amp; limitata per habitudinem
+                <lb ed="#D" n="12"/>ad corpus, quod sua natura respicit. Tertia
+                condi<lb ed="#D" n="13" break="no"/>tio est, quod sit naturaliter subsistens, &amp; non
+                sa<lb ed="#D" n="14" break="no"/>tisfuerit quod ex modo significandi subsistat, sicut
+                <lb ed="#D" n="15"/>albedo cum significatur per hanc vocem, habet
+                <lb ed="#D" n="16"/>modum rei subsistentis, sed requiritur quod
+                subsi<lb ed="#D" n="17" break="no"/>stat a parte rei. Neque sufficit quod subsistat per
+                <lb ed="#D" n="18"/>miraculum, sicut quantitas in sacramento altaris
+                <lb ed="#D" n="19"/>quodammodo subsistit. Istae conditiones desumptae
+                <lb ed="#D" n="20"/>sunt ex D. Tho. &amp; quidem primam ponit expresse.
+                <lb ed="#D" n="21"/>2. cont. gent. cap. 52. ratione vltima, quod adhuc
+                <lb ed="#D" n="22"/>expressius asserit. 1. Met. lect. 10. &amp; quodl. 1. ar. 3.
+                <lb ed="#D" n="23"/>in corpore, vbi etiam asserit alias duas, quae omnes
+                <lb ed="#D" n="24"/>intelligendae sunt de eo quod est per essentiam tale
+                <lb ed="#D" n="25"/>formaliter, qui &amp; proprijssimus modus est
+                conue<lb ed="#D" n="26" break="no"/>niendi per essentiam, licet etiam secunda conditio
+                <lb ed="#D" n="27"/>verificetur de eo, quod est tale per essentiam
+                cau<lb ed="#D" n="28" break="no"/>saliter.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e937">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro earum intelligentia arguitur primo
+                <lb ed="#D" n="30"/>contra eas: Homo est animal rationale per
+                essen<lb ed="#D" n="31" break="no"/>tiam, &amp; tamen non praedicatur quidditas hominis
+                <lb ed="#D" n="32"/>de illo in abstracto, ergo prima conditio quae hoc
+                <lb ed="#D" n="33"/>exigebat, falsa est. Similiter humanitas est natura
+                <lb ed="#D" n="34"/>animalis rationalis per essentiam, at illa non est
+                ali<lb ed="#D" n="35" break="no"/>quid subsistens, vt exposcebat tertia conditio, ergo
+                <lb ed="#D" n="36"/>falsa est ista etiam conditio.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e958">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo contra secundam
+                conditio<lb ed="#D" n="38" break="no"/>nem, quae potissimum necessaria ponitur. Natura
+                <lb ed="#D" n="39"/>specifica est in quolibet indiuiduo secundum totam
+                <lb ed="#D" n="40"/>suae rationis amplitudinem, &amp; nihilominus nullum
+                <lb ed="#D" n="41"/>indiuiduorum est tale per essentiam vt expresse
+                <lb ed="#D" n="42"/>affirmat S. Thom. loco dudum ex met. citato, ergo
+                <lb ed="#D" n="43"/>illa conditio non est sufficiens neque vera. Maior
+                <lb ed="#D" n="44"/>probatur. Tota ratio speciei nihil minus conuenit
+                <lb ed="#D" n="45"/>naturae. v. g. humanae contractae per indiuiduantia
+                <lb ed="#D" n="46"/>principia Petri, quam si separata ab omni
+                indiui<lb ed="#D" n="47" break="no"/>duo subsisteret, quod patet inductiue per
+                praedi<lb ed="#D" n="48" break="no"/>cata ad quidditatem illam spectantia discurrendo.
+                <lb ed="#D" n="49"/>Confirmatur. In Angelo. v. g. Gabriele est natura
+                <lb ed="#D" n="50"/>suae speciei secundum amplitudinem totam, cum
+                <lb ed="#D" n="51"/>essentialem vt constat, tum gradualem, quam in
+                <lb ed="#D" n="52"/>indiuiduis habere posset: at non est talis per
+                essen<lb ed="#D" n="53" break="no"/>tiam, ergo. Probatur maior quoad secundam
+                par<lb ed="#D" n="54" break="no"/>tem. Secundum naturae cursum, imo vt quidam
+                <lb ed="#D" n="55"/>aiunt probabiliter atque per Dei potentiam, potest
+                <lb ed="#D" n="56"/>esse aliud indiuiduum in illa specie, ergo hoc
+                indi<lb ed="#D" n="57" break="no"/>uiduum nunc existens habet omnem
+                amplitudi<lb ed="#D" n="58" break="no"/>nem omnesque gradus indiuiduales debitos illi
+                <lb ed="#D" n="59"/>naturae.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1011">
+                <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Pro solutione horum argumen. notandum est
+                <lb ed="#D" n="61"/>diligenter cum Caieta. quod subsistere non est
+                suf<lb ed="#D" n="62" break="no"/>ficiens, vt res subsistens sit per essentiam, nam
+                ho<lb ed="#D" n="63" break="no"/>mo est ens subsistens &amp; angelus, tamen non est ens
+                <lb ed="#D" n="64"/>per essentiam, sed subsistere alicuius actus, qui
+                se<lb ed="#D" n="65" break="no"/>cundum suum ordinem &amp; rationem formalem
+                <lb ed="#D" n="66"/>consideratus receptibilis est in aliquo subiecto, &amp;
+                <lb ed="#D" n="67"/>non recipitur neque contrahitur, hoc est quod
+                fa<lb ed="#D" n="68" break="no"/>cit esse tale per essentiam. v quod. bonitas est actus qui
+                <lb ed="#D" n="69"/>secundum suum ordinem receptibilis est vt
+                signi<lb ed="#D" n="70" break="no"/>ficatur per istum conceptum, bonitas, vt pater, in
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>creaturis enim recipitur. At quia aliqua est bonitas
+                <lb ed="#D" n="72"/>subsistens &amp; non contracta. s. Deus est bonitas per
+                <lb ed="#D" n="73"/>essentiam. Similiter si esset albedo subsistens &amp; non
+                <lb ed="#D" n="74"/>contracta in ratione albedinis esset albedo per
+                es<lb ed="#D" n="75" break="no"/>sentiam. Ex hoc sequitur secundam conditionem
+                <lb ed="#D" n="76"/>inferre tertiam &amp; e conuerso ex3. infertur
+                secun<lb ed="#D" n="77" break="no"/>da quasi a posteriori, nam ex hoc quod aliquis
+                a<lb ed="#D" n="78" break="no"/>ctus receptibilis ex natura sua reperitur in aliquo
+                <lb ed="#D" n="79"/>secundum omnem suam latitudinem &amp;
+                perfectio<lb ed="#D" n="80" break="no"/>nem, necessario sequitur, quod sit subsistens
+                natu<lb ed="#D" n="81" break="no"/>raliter, quia non habet aliquod recipiens a quo
+                li<lb ed="#D" n="82" break="no"/>mitetur &amp; contrahatur, atque vice versa ex hoc
+                <lb ed="#D" n="83"/>quod aliquis actus secundum suum ordinem sit
+                re<lb ed="#D" n="84" break="no"/>ceptibilis, naturaliter infertur quod habeat omnem
+                <lb ed="#D" n="85"/>suam perfectionem, propter eandem, rationem
+                <lb ed="#D" n="86"/>quia cum subsistat in se ipso, non habet a quo possit
+                <lb ed="#D" n="87"/>limitari. Ex qua doctrina respondetur ad
+                argu<lb ed="#D" n="88" break="no"/>menta.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1080">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum respondetur primo quod illa prima
+                <lb ed="#D" n="90"/>conditio non est intelligenda secundum modum
+                <lb ed="#D" n="91"/>praedicationis, sed secundum rem, &amp; hoc forte
+                pro<lb ed="#D" n="92" break="no"/>bat argumentum.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1093">
+                Respondetur secundo quod illud
+                <lb ed="#D" n="93"/>argumentum videtur supponere quod aliquod
+                <lb ed="#D" n="94"/>praedicatum in creaturis conueniat illis per
+                essen<lb ed="#D" n="95" break="no"/>tiam proprie &amp; in rigore in secundo sensu, quod
+                <lb ed="#D" n="96"/>est impossibile; nam si quod esset maxime
+                quid<lb ed="#D" n="97" break="no"/>ditas &amp; substantia specifica, sed haec in indiuiduis
+                <lb ed="#D" n="98"/>materialibus contracta &amp; limitata per
+                indiui<lb ed="#D" n="99" break="no"/>dualia principia inuenitur, &amp; praeterea
+                commu<lb ed="#D" n="100" break="no"/>niter tam scilicet in spiritualibus quam in
+                mate<lb ed="#D" n="101" break="no"/>rialibus aliquid reperitur propter naturam
+                specifi<lb ed="#D" n="102" break="no"/>cam scilicet suppositum subsistens in illa; in omnibus
+                <lb ed="#D" n="103"/>enim creaturis differt quod est, a quod quid est, vt
+                <lb ed="#D" n="104"/>dicit Sanctus Thomas super. q. 3. ar. 3. &amp; 4. In omnibus ergo
+                <lb ed="#D" n="105"/>substantijs realiter existentibus natura specifica
+                so<lb ed="#D" n="106" break="no"/>lum est per participationem, quandoquidem
+                prae<lb ed="#D" n="107" break="no"/>ter naturam specificam est aliquid aliud adiunctum.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1128">
+                <lb ed="#D" n="108"/>Caeterum si aliquod praedicatum daretur, quod
+                <lb ed="#D" n="109"/>conueniret alicui creaturae per essentiam proprie
+                <lb ed="#D" n="110"/>in secundo sensu tunc absque dubio prima
+                condi<lb ed="#D" n="111" break="no"/>tio verificaretur etiam secundum modum
+                praedi<lb ed="#D" n="112" break="no"/>candi de tali praedicato, si quidem in abstracto
+                <lb ed="#D" n="113"/>praedicaretur de subiecto suo, ita vt esset verum
+                di<lb ed="#D" n="114" break="no"/>cere quod talis creatura esset sua quidditas &amp;
+                essen<lb ed="#D" n="115" break="no"/>tia. Cuius ratio est, quia tunc subiectum nihil
+                in<lb ed="#D" n="116" break="no"/>cluderet neque diceret praeter naturam praedicati
+                <lb ed="#D" n="117"/>imo tunc esset omnino ipsa natura predicati vt
+                ex<lb ed="#D" n="118" break="no"/>presse asserit D. Thom. 1. met. vbi super. Ex quo patet
+                <lb ed="#D" n="119"/>solutio ad secundum, cum sua confirmatione: nam
+                <lb ed="#D" n="120"/>tam in-materialibus quam in immaterialibus rebus
+                <lb ed="#D" n="121"/>semper natura specifica reperitur contracta &amp;
+                li<lb ed="#D" n="122" break="no"/>mitata, quia semper subiectum addit aliquid supra
+                <lb ed="#D" n="123"/>naturam quod sufficit ad hoc vt illa natura dicatur
+                <lb ed="#D" n="124"/>contracta &amp; limitata.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1167">
+                <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundam partem primi argumenti
+                nega<lb ed="#D" n="126" break="no"/>tur antecedens, quia licet ex modo significandi
+                <lb ed="#D" n="127"/>significetur, vt aliquid subsistens, &amp; illimitatum,
+                <lb ed="#D" n="128"/>tamen a parte rei neque subsistit, &amp; est limitata,
+                <lb ed="#D" n="129"/>atque contracta.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1181">
+                <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> His suppositis respondetur ad dubium
+                propo<lb ed="#D" n="131" break="no"/>situm, conclusionem D. Thom. esse veram, vt
+                pa<lb ed="#D" n="132" break="no"/>tuit super. in princ. art. &amp; eius rationem esse
+                opti<lb ed="#D" n="133" break="no"/>mam, quae quamuis explicite non concludat Deum
+                <lb ed="#D" n="134"/>esse effectiuam causam omnium entium, vt docte
+                <lb ed="#D" n="135"/>aduertit Caietanus, concludit tamen implicite &amp;
+                <lb ed="#D" n="136"/>efficaciter. Cuius vis ad hoc reducitur, Deus taliter
+                <lb ed="#D" n="137"/>est ens per essentiam quod complectitur integram
+                <lb ed="#D" n="138"/>rationem entis secundum eius totam latitudinem
+                <lb ed="#D" n="139"/>&amp; extensionem, ergo omne ens extra Deum
+                con<lb ed="#D" n="140" break="no"/>tinetur virtualiter &amp; eminenter in ipso Deo. Haec
+                <pb ed="#D" n="418"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>consequentia est euidens, quoniam alias Deus non
+                <lb ed="#D" n="2"/>comprehenderet in se omnem entis plenitudinem.
+                <lb ed="#D" n="3"/>Rursus, ergo omne ens extra Deum causatur a
+                <lb ed="#D" n="4"/>Deo effectiue. Probatur haec consequentia. Quia
+                <lb ed="#D" n="5"/>si esset aliquod ens non causatum a Deo effectiue,
+                <lb ed="#D" n="6"/>illud ens non contineretur in Deo virtualiter &amp;
+                e<lb ed="#D" n="7" break="no"/>minenter. Ad hunc sensum potest reduci
+                inter<lb ed="#D" n="8" break="no"/>pretatio Scoti supra relata. Nam si Deus est totum
+                <lb ed="#D" n="9"/>&amp; infinitum ens, ergo continet eminenter omnem
+                <lb ed="#D" n="10"/>particularitatem entis, quae reperitur extra Deum.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1234">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum. Ad primum
+                res<lb ed="#D" n="12" break="no"/>pondetur cum sua confirmatione, quod Sanct.
+                <lb ed="#D" n="13"/>Thom. non vtitur modo nomine creationis in
+                <lb ed="#D" n="14"/>propria, &amp;speciali significatione. Sed pro hoc quod
+                <lb ed="#D" n="15"/>est causatum, dixit creatum. Et patet hoc in
+                diui<lb ed="#D" n="16" break="no"/>sione arti. huius q. vbi ait, vtrum Deus sit causa
+                ef<lb ed="#D" n="17" break="no"/>ficiens omnium entium.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1253">
+                <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod licet in Deo
+                <lb ed="#D" n="19"/>non sit actio transiens formaliter, est tamen
+                emi<lb ed="#D" n="20" break="no"/>nenter. Quicquid enim creaturae causant per
+                actio<lb ed="#D" n="21" break="no"/>nem transeuntem, causat Deus per immanentem
+                <lb ed="#D" n="22"/>altiori quodam &amp; eleuatiori modo.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1268">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium negatur antecedens, &amp; ad
+                proba<lb ed="#D" n="24" break="no"/>tionem dico, quod illa maxima, essentiae rerum
+                <lb ed="#D" n="25"/>sunt aeternae, est vera quoad connexionem, non
+                <lb ed="#D" n="26"/>quia illae essentiae existat ab aeterno, etenim vt
+                col<lb ed="#D" n="27" break="no"/>ligitur ex D. Thoma supra quaest. 3. artic. 4. esse est
+                <lb ed="#D" n="28"/>actualitas prima omnium rerum, ita quod omnia
+                <lb ed="#D" n="29"/>comparantur ad esse sicut potentia ad actum.
+                Qua<lb ed="#D" n="30" break="no"/>re essentia rei quandiu non est sub actu essendi non
+                <lb ed="#D" n="31"/>est simpliciter, quia tantum est in pura potentia &amp;
+                <lb ed="#D" n="32"/>non in actu atque ita quando essentia producitur
+                <lb ed="#D" n="33"/>sub actu essendi, non solum existentia causatur a
+                <lb ed="#D" n="34"/>Deo, sed etiam ipsamet essentia rei, quia educitur
+                <lb ed="#D" n="35"/>de pura potentia ad primum actum, quod docet
+                <lb ed="#D" n="36"/>expresse D. Thom. de potentia q. 3. arr. 5. ad
+                se<lb ed="#D" n="37" break="no"/>cundum. Ex quo patet quod essentia cuiuscunque
+                <lb ed="#D" n="38"/>rei, est ens per participationem causatum a Deo.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1306">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundam probationem respondetur, quod
+                <lb ed="#D" n="40"/>quidam concedunt absolute istam propositionem,
+                <lb ed="#D" n="41"/>quidditas rei conuenit rei per essentiam. Et ratio
+                <lb ed="#D" n="42"/>eorum est, quia conuenientia essentialis, quae
+                re<lb ed="#D" n="43" break="no"/>peritur inter quidditatem rei &amp; tem ipsam, non
+                <lb ed="#D" n="44"/>importat aliquam actualitatem, imo neque
+                re<lb ed="#D" n="45" break="no"/>quiritur aliqua potentia realis, in qua sit. Nam
+                chi<lb ed="#D" n="46" break="no"/>merae essentialiter conuenit esse monstrum, Haec.
+                <lb ed="#D" n="47"/>n. praedicatio, chymera est monstrum, est
+                essentia<lb ed="#D" n="48" break="no"/>lis, &amp; tamen haec conuenientia essentialis in nullam
+                <lb ed="#D" n="49"/>reali potentia fundatur, sed solum in hoc, quod
+                <lb ed="#D" n="50"/>res importata per praedicatum non est alia a re
+                im<lb ed="#D" n="51" break="no"/>portata per subiectum, vt colligitur ex Aristotele 7. met.
+                <lb ed="#D" n="52"/>tex. 57. Ex hoc sequitur quod Deus non causat
+                <lb ed="#D" n="53"/>connexionem praedicati essentialis cum subiecto
+                <lb ed="#D" n="54"/>neque formaliter, neque fundamentaliter. Non
+                <lb ed="#D" n="55"/>formaliter, quia vt sic est ens rationis, non
+                funda<lb ed="#D" n="56" break="no"/>mentaliter, quia fundamentum essentialis
+                conne<lb ed="#D" n="57" break="no"/>xionis non est aliud, nisi identitas rei importatae
+                <lb ed="#D" n="58"/>per vtrumque extremum connexionis. Vide de
+                <lb ed="#D" n="59"/>hoc Ferr. 2. cont. gent. c. 52. Soncin. li. 9. met. q. 5.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1355">
+                <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Nihilominus si attente considerentur quae in
+                <lb ed="#D" n="61"/>explicatione conditionum diximus, praedicta
+                pro<lb ed="#D" n="62" break="no"/>positio scilicet quidditas rei conuenit rei per essentiam,
+                <lb ed="#D" n="63"/>in rigore est falsa, nulla enim illarum conditionum
+                <lb ed="#D" n="64"/>verificatur de ea, neque n. datur aliquod subiectum
+                <lb ed="#D" n="65"/>subsistens, cui illa quidditas conueniat secundum
+                <lb ed="#D" n="66"/>suam totam latitudinem, sed semper est coarctata
+                <lb ed="#D" n="67"/>per subiectum, cui aliud aliquid praeter illam
+                essen<lb ed="#D" n="68" break="no"/>tiam conuenit, ex quo etiam sequitur quod illa
+                <lb ed="#D" n="69"/>quidditas de tali subiecto non predicetur in
+                abstra<lb ed="#D" n="70" break="no"/>cto, quae est, secunda conditio, neque naturaliter
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>subsistat, quae est tertia: ex quo patet ad rationem
+                <lb ed="#D" n="72"/>praedictam.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1389">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem principalis argumenti ex
+                <lb ed="#D" n="74"/>dictis patet, quod sua quidditas nulli creaturae
+                con<lb ed="#D" n="75" break="no"/>uenit per essentiam. Respondetur secundo,
+                tran<lb ed="#D" n="76" break="no"/>seat antecedens, &amp; nego consequentiam. Ratio
+                <lb ed="#D" n="77"/>discriminis est, quia si esse existentiae essentialiter
+                <lb ed="#D" n="78"/>competeret alicui creaturae, talis creatura haberet
+                <lb ed="#D" n="79"/>a semetipsa secundum suam actualitatem, quod
+                <lb ed="#D" n="80"/>poneretur extra suas causas. Caeterum licet
+                homi<lb ed="#D" n="81" break="no"/>ni conueniret esse animal rationale per essentiam,
+                <lb ed="#D" n="82"/>non quantum ad primam actualitatem, sed prout
+                <lb ed="#D" n="83"/>est in-potentia actiua Dei, adhuc in prima sui
+                an<lb ed="#D" n="84" break="no"/>ctualitate dependeret a Deo, a quo educitur de
+                <lb ed="#D" n="85"/>pura potentia ad primum actum. Ex his patet, quod
+                <lb ed="#D" n="86"/>nomine entis D. Thom in tit. huius artic.
+                intelli<lb ed="#D" n="87" break="no"/>git ens nominaliter, &amp; participaliter sumptum,
+                <lb ed="#D" n="88"/>quoniam non solum esse existentiae, verum etiam
+                <lb ed="#D" n="89"/>ipsa quidditas, est ens per participationem, &amp;
+                cau<lb ed="#D" n="90" break="no"/>satum a Deo.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1432">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum negatur antecedens: Ad
+                proba<lb ed="#D" n="92" break="no"/>tionem respondetur, quod ista ratio D. Thom.
+                <lb ed="#D" n="93"/>quicquid velit Caietanus in hoc art. extenditur ad
+                <lb ed="#D" n="94"/>probandum, materiam primam esse causatam, seu
+                <lb ed="#D" n="95"/>concausatam a Deo effectiue. Sed quoniam vt
+                vi<lb ed="#D" n="96" break="no"/>debimus articulo sequenti veteres Philosophi
+                er<lb ed="#D" n="97" break="no"/>rauerunt circa productionem materiae primae,
+                i<lb ed="#D" n="98" break="no"/>deo D. Thom. constituit specialem articulum in
+                <lb ed="#D" n="99"/>quo disputauit de productione materiae primae a
+                <lb ed="#D" n="100"/>Deo.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1457">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundam probationem respondetur quod
+                <lb ed="#D" n="102"/>actus essendi quo essentia creata consistit, est ens
+                <lb ed="#D" n="103"/>per participationem &amp; non per essentiam, &amp; non
+                <lb ed="#D" n="104"/>est suum esse, quicquid dominus Caieta. dicat,
+                quo<lb ed="#D" n="105" break="no"/>niam ipse non subsistit proprie loquendo, sed est
+                <lb ed="#D" n="106"/>quo essentia creata subsistit, atque adeo est actus
+                <lb ed="#D" n="107"/>participatus a Deo, &amp; causatus in ipsa essentia
+                crea<lb ed="#D" n="108" break="no"/>ta, in qua recipitur tanquam actus in potentia.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1479">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum respondetur, quod ratio D. Tho.
+                <lb ed="#D" n="110"/>vt est a nobis explicata, conuincit Deum esse
+                cau<lb ed="#D" n="111" break="no"/>sam effectiuam, &amp; non solum finalem. Et
+                simili<lb ed="#D" n="112" break="no"/>ter propositio fundamentalis de vtraque
+                causalita<lb ed="#D" n="113" break="no"/>te, &amp; proprius de effectiua est intelligenda, vt ex
+                <lb ed="#D" n="114"/>modo loquendi Philosophi elici potest. Etenim
+                di<lb ed="#D" n="115" break="no"/>cit, Omnia alia causari ab eo, quod est tale per
+                es<lb ed="#D" n="116" break="no"/>sentiam, vbi illa dictio, Ab, explicat habitudinem
+                <lb ed="#D" n="117"/>causae effectiuae. Nam causalitas causae finalis potius
+                <lb ed="#D" n="118"/>est, quod effectus sit ad causam quam quod
+                cause<lb ed="#D" n="119" break="no"/>tur ab ca.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1506">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmatione negatur quod illa propositio
+                <lb ed="#D" n="121"/>assumpta in ratione articuli sit eadem cum alia
+                Ari<lb ed="#D" n="122" break="no"/>stot. habent tamen magnam affinitatem inter se
+                <lb ed="#D" n="123"/>illae duae propositiones, &amp; ita facilis est transitus ab
+                <lb ed="#D" n="124"/>vna ad aliam, quem transitum fortassis fecit Arist.
+                <lb ed="#D" n="125"/>in illo loco.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1523">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum respondetur, quod illa propositis
+                <lb ed="#D" n="127"/>argumenti, non verificatur, nisi quando est aliquid
+                <lb ed="#D" n="128"/>tale per essentiam in secundo sensu a nobis
+                expo<lb ed="#D" n="129" break="no"/>sito. At homo non est animal per essentiam in hoc
+                <lb ed="#D" n="130"/>sensu, neque Petrus est etiam rationalis per
+                essen<lb ed="#D" n="131" break="no"/>tiam in eodem sensu.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1540">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> Ad illud de igne respondet, quod calor a
+                quo<lb ed="#D" n="133" break="no"/>cunque producatur est virtus participata ab igne,
+                <lb ed="#D" n="134"/>&amp; ita disponit ad formam ignis. Etenim sol causat
+                <lb ed="#D" n="135"/>calorem quatenus in sua forma eminenter
+                conti<lb ed="#D" n="136" break="no"/>net formam &amp; virtutem ignis, motus autem non
+                <lb ed="#D" n="137"/>causat calorem nisi in corporibus mixtis, in quibus
+                <lb ed="#D" n="138"/>virtualiter continetur elementum ignis, quod
+                pro<lb ed="#D" n="139" break="no"/>pter suam maximam actiuitatem, facile excitatur
+                <lb ed="#D" n="140"/>Iad causandum calorem, &amp; ita corpora coelestia licet
+                <pb ed="#D" n="419"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>citissimo ferantur motu, non calefiunt, quia nor
+                <lb ed="#D" n="2"/>sunt corpora mixta.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1572">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="initial"/> Pro solutione septimi argumenti &amp;
+                intelli<lb ed="#D" n="4" break="no"/>gentia conclusionis secundae D. Tho. est
+                secun<lb ed="#D" n="5" break="no"/>dum dubium, Vtrum, necessaria dependeant a
+                <lb ed="#D" n="6"/>Deo tanquam a causa efficienti, &amp; quid senserit
+                <lb ed="#D" n="7"/>Aristoteles circa efficientiam primae causae respectu
+                <lb ed="#D" n="8"/>aliarum rerum?
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1589">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Pro parte negatiua huius quaestionis est primum
+                <lb ed="#D" n="10"/>argumentum. Nullum formaliter necessarium
+                ha<lb ed="#D" n="11" break="no"/>bet causam effectiuam, sed Arist. lib. 9. Met. tex. 21.
+                <lb ed="#D" n="12"/>&amp; 22. Met. tex. a1. 42. &amp; 43. ait esse quaedam entia in
+                <lb ed="#D" n="13"/>se formaliter incorruptibilia &amp; necessaria, j. ex
+                pro<lb ed="#D" n="14" break="no"/>pria forma. v. g. intelligentiae &amp; caeli sed implicat
+                <lb ed="#D" n="15"/>aliquid intrinsece &amp; formaliter necessarium esse, &amp;
+                <lb ed="#D" n="16"/>effectiue esse ab alio, ergo necessaria non habent
+                <lb ed="#D" n="17"/>causam, &amp; ita sensit Arist. Minor probatur. Nam
+                <lb ed="#D" n="18"/>necessarium formaliter est quod superest, neque
+                <lb ed="#D" n="19"/>potest non esse, quod autem habet causam
+                effecti<lb ed="#D" n="20" break="no"/>uam &amp; ab alio efficitur potest non esse per
+                subtra<lb ed="#D" n="21" break="no"/>ctionem causae efficientis, &amp; quia non habet intra
+                <lb ed="#D" n="22"/>semetipsum principium necessarium sui esse.
+                Con<lb ed="#D" n="23" break="no"/>firmatur. Nam Aristoteles ait. 9. Meta. tex. 18. quod in
+                <lb ed="#D" n="24"/>perpetuis idem est esse &amp; posse, &amp; quod in eis non
+                <lb ed="#D" n="25"/>est potentia ad esse distincta ab ipso esse: at si
+                per<lb ed="#D" n="26" break="no"/>petua sunt effectiue a Deo habent potentiam ad
+                <lb ed="#D" n="27"/>esse &amp; non esse, ergo.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1635">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur ex Aristotele 12. Meta. tex. 30.
+                <lb ed="#D" n="29"/>vbi docet aliquas esse intelligentias motrices
+                coe<lb ed="#D" n="30" break="no"/>lorum ab aeterno, j. infinito tempore, ergo
+                secun<lb ed="#D" n="31" break="no"/>dum eius opinionem necesse est vt habeant
+                infini<lb ed="#D" n="32" break="no"/>tam virtutem vt moueant infinito tempore: id
+                au<lb ed="#D" n="33" break="no"/>tem quod est effectiue ab alio, non habet infinitam
+                <lb ed="#D" n="34"/>perfectionem.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1654">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Tertio secundum Aristotelem I. de coelo, tex. 20.
+                coe<lb ed="#D" n="36" break="no"/>lum est ingenerabile &amp; incorruptibile, ergo non
+                <lb ed="#D" n="37"/>est effectiue a Deo. Probo consequentiam. Quia
+                <lb ed="#D" n="38"/>apud Aristotelem idem est coelum esse ingenitum &amp; non
+                <lb ed="#D" n="39"/>esse factum, quoniam Arist. non agnouit
+                creatio<lb ed="#D" n="40" break="no"/>nem quae fit ex nihilo, vnde apud ipsum quicquid
+                <lb ed="#D" n="41"/>factum est generatione factum est, quod si coelum
+                <lb ed="#D" n="42"/>est per generationem iam non est ingenerabile &amp;
+                <lb ed="#D" n="43"/>incorruptibile, quod est contra Aristotelem.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1677">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Quarto commentator, qui mentem Aristotelis
+                intel<lb ed="#D" n="45" break="no"/>lexit ait in c. Meta. tex. 6. quod si quae sunt entia
+                <lb ed="#D" n="46"/>simplicia &amp; aeterna non sunt ab aliquo. Et lib. 4.
+                <lb ed="#D" n="47"/>de coelo &amp; mundo idipsum ait. Quintum
+                argu<lb ed="#D" n="48" break="no"/>mentum esse poterat de materia prima, caeterum
+                <lb ed="#D" n="49"/>de illa erit specialis difficultas sequenti articulo.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1694">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> In hac dubitatione non est immorandum in
+                ex<lb ed="#D" n="51" break="no"/>plicanda sententia aliorum Philosophorum
+                praeter<lb ed="#D" n="52" break="no"/>quam Arist, res enim certissima est multos
+                antiquissi<lb ed="#D" n="53" break="no"/>mos Philosophos fuisse, qui putauerunt multa
+                en<lb ed="#D" n="54" break="no"/>tia naturalia habere esse a semetipsis, ac proinde
+                <lb ed="#D" n="55"/>non fuisse a Deo efficienter causata, vt refert Diuus
+                <lb ed="#D" n="56"/>Tho. 8. Phys. lect. 2. &amp; in hoc ar. ad secundum &amp;
+                <lb ed="#D" n="57"/>Diuus Aug. lib. 20. cont. Faust. C. 14. quod &amp;
+                insi<lb ed="#D" n="58" break="no"/>nuat in libello Iustinus martyr, qui scribitur,
+                quae<lb ed="#D" n="59" break="no"/>stiones gentium, oppositae Christianis, &amp; c. Certum
+                <lb ed="#D" n="60"/>est etiam fuisse alios Philosophos, qui docuerunt
+                <lb ed="#D" n="61"/>Deum esse causam vniuersalem effectricem
+                om<lb ed="#D" n="62" break="no"/>nium rerum siue mediate siue immediate. Auicen.
+                <lb ed="#D" n="63"/>lib. 9. Meta. c. 6. dicit Deum produxisse immediate
+                <lb ed="#D" n="64"/>primam intelligentiam, &amp; illa mediante alias, ac
+                <lb ed="#D" n="65"/>denique totum vniuersum. Ad Aristotelem ergo
+                reuerta<lb ed="#D" n="66" break="no"/>mur, &amp; non inquirimus in praesentia, an secundum
+                <lb ed="#D" n="67"/>ipsum mundus fuerit ab aeterno, neque etiam an
+                <lb ed="#D" n="68"/>Deus necessitate naturali mundum produxerit; de
+                <lb ed="#D" n="69"/>his enim aliqua supra q. 19. ar. 3. &amp; 10. dedimus, &amp;
+                <lb ed="#D" n="70"/>infra latior sermo fiet. q. 46. sequenti. Sed id tantum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>quaerimus. Vtrum iuxta mentem Aristotelis sint aliqua
+                <lb ed="#D" n="72"/>entia in rerum natura, quae non sint a Deo
+                effecti<lb ed="#D" n="73" break="no"/>ue causata.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1752">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Henricus Gand. quodlibus 8. q. 9. dicit duo.
+                Pri<lb ed="#D" n="75" break="no"/>mum est, quod secundum Arist, opinionem, non
+                <lb ed="#D" n="76"/>omne ens est a Deo effectiue, etenim neque
+                sub<lb ed="#D" n="77" break="no"/>stantias separatas, neque coelos, posuit a Deo
+                pro<lb ed="#D" n="78" break="no"/>ducta effectiue. Probat hoc dictum argumentis
+                <lb ed="#D" n="79"/>propositis in princip. quaest.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1769">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Dicit secundo Henricus, quod omnia entia
+                ni<lb ed="#D" n="81" break="no"/>hilominus dependent a Deo, sicut imperfectum a
+                <lb ed="#D" n="82"/>perfecto sine causalitate effectiua, quae
+                dependen<lb ed="#D" n="83" break="no"/>tia nihil aliud est quam respectus &amp; habitudo ad
+                <lb ed="#D" n="84"/>id, quod est perfectius. Hanc sententiam sequitur
+                <lb ed="#D" n="85"/>Greg. de Arimino. in 2. d. 1. q. 1. ar. 1.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1787">
+                <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Oppositam sententiam ponit Diuus Th. hic &amp;
+                <lb ed="#D" n="87"/>8. Physi. vbi super. &amp; Caiet. Marsi. in 2. sent. q 1. ar. 2.
+                <lb ed="#D" n="88"/>Scotus quodli. 7. circa finem, &amp; Sonz. 12. Meta. q.
+                <lb ed="#D" n="89"/>16. &amp; Iauellus eod. lib. q. 28.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1799">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Pro expositione sententiae D. Tho.
+                aduerten<lb ed="#D" n="91" break="no"/>dum est, quod substantiae separatae, &amp; corpora
+                coe<lb ed="#D" n="92" break="no"/>lestia in duplici sensu dicuntur esse entia
+                necessa<lb ed="#D" n="93" break="no"/>ria: primo negatiue, j. quod non habeant
+                poten<lb ed="#D" n="94" break="no"/>tiam intrinsecam desitionis: &amp; hic sensus
+                verissi<lb ed="#D" n="95" break="no"/>mus est. Secundo affirmatiue, 1. quod habeant
+                po<lb ed="#D" n="96" break="no"/>tentiam intrinsecam, a qua necessario prouenit
+                es<lb ed="#D" n="97" break="no"/>se: &amp; hic sensus falsus est, quoniam res istae non
+                ha<lb ed="#D" n="98" break="no"/>bent esse a seipsis, sed a solo Deo, cuius proprius
+                <lb ed="#D" n="99"/>effectus est esse omnium rerum, vt explicabitur q.
+                <lb ed="#D" n="100"/>seq. Verum est, quod D. Tho. in 2. con. gen. c. 30.
+                <lb ed="#D" n="101"/>habet quandam propositionem huic similem. Dicit
+                <lb ed="#D" n="102"/>n. quod in substantijs separatis a forma, prouenit
+                <lb ed="#D" n="103"/>necessitas ad esse. Sed haec verba &amp; similia quae ibi
+                <lb ed="#D" n="104"/>habentur ita sunt intelligenda, quod supposita
+                pro<lb ed="#D" n="105" break="no"/>ductione harum rerum a Deo, necessariam habet
+                <lb ed="#D" n="106"/>connexionem cum esse earum forma, non quidem
+                <lb ed="#D" n="107"/>quod sit causa formalis illius esse, aut esse sit
+                pro<lb ed="#D" n="108" break="no"/>pria illius formae passio, neque Physica neque
+                Me<lb ed="#D" n="109" break="no"/>taphysica: sed quia est proprium illius susceptiuum
+                <lb ed="#D" n="110"/>&amp; materiale, sicut diaphanum est proprium
+                susce<lb ed="#D" n="111" break="no"/>ptiuum lucis, vt amplius explicabitur vbi super.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1850">
+                <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Hoc supposito est prima conclusio, contra
+                pri<lb ed="#D" n="113" break="no"/>mum dictum Henrici. Secundum Aristotelem
+                senten<lb ed="#D" n="114" break="no"/>tiam, omnia entia etiam incorruptibilia vt
+                substan<lb ed="#D" n="115" break="no"/>tiae separatae, &amp; corpora coelestia sunt a causa
+                effe<lb ed="#D" n="116" break="no"/>ctiua.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1864">
+                Probatur primo. Arist. 2. Metaphys. tex. 4.
+                <lb ed="#D" n="117"/>ait, quod maxime ens, &amp; maxime verum, est causa
+                <lb ed="#D" n="118"/>omnis entis &amp; omnis veri. &amp; 12. Meta. tex. 37.
+                osten<lb ed="#D" n="119" break="no"/>dit Deum esse maxime ens &amp; verum, ergo est
+                cau<lb ed="#D" n="120" break="no"/>sa effectiua omnium.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1875">
+                <lb ed="#D" n="121"/>Secundo sic. Arist 5. Met. tex. 6 &amp; 8. Phys. tex. 16.
+                <lb ed="#D" n="122"/>ait quod entia necessaria habent causam sue
+                neces<lb ed="#D" n="123" break="no"/>sitatis, id quod ex professo affirmat contra
+                Demo<lb ed="#D" n="124" break="no"/>critum.
+                <lb ed="#D" n="125"/>Sed dupliciter nituntur soluere aduersarij ista
+                <lb ed="#D" n="126"/>argumenta. Prima solutio est, quod loquitur Arist.
+                <lb ed="#D" n="127"/>de necessarijs complexis, non vero de incomplexis.
+                <lb ed="#D" n="128"/>Secunda solutio, quod tantum vult Philosophus
+                <lb ed="#D" n="129"/>omnia entia esse ad vnum primum ens, tanquam
+                <lb ed="#D" n="130"/>in finem ordinata, &amp; similiter omnia vera ad vnum
+                <lb ed="#D" n="131"/>primum verum. Vnde licet omnia habeant causam
+                <lb ed="#D" n="132"/>finalem, non tamen habent causam effectiuam.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1904">
+                <lb ed="#D" n="133"/>Caeterum istae glossae destruunt tex. de quo vide
+                la<lb ed="#D" n="134" break="no"/>tius Sonz. &amp; Iauell. supra, breuiter pro nunc
+                osten<lb ed="#D" n="135" break="no"/>duntur falsae. Et quidem contra primam est, nam
+                <lb ed="#D" n="136"/>Arist. 8. Phys. vbi super. loquitur de principio motus
+                <lb ed="#D" n="137"/>aeterni volens asserere contra Democritum, quod
+                <lb ed="#D" n="138"/>rei aeternae sit causa quaerenda. &amp; 5. Meta. tex. 6.
+                <lb ed="#D" n="139"/>ait, quod necessarium quoddam est ex se,
+                quod<lb ed="#D" n="140" break="no"/>l dam ab alio, &amp; necessarium ex se ait esse Deum.
+                <pb ed="#D" n="420"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Contra secundam vero est euidens argumentum.
+                <lb ed="#D" n="2"/>Nam omne quod habet proprie causam finalem
+                <lb ed="#D" n="3"/>habet causam efficientem, ergo si corpora coelestia,
+                <lb ed="#D" n="4"/>&amp; substantiae separatae habent causam finalem,
+                ha<lb ed="#D" n="5" break="no"/>bent etiam efficientem. Antecedens probatur.
+                <lb ed="#D" n="6"/>Nam causa finalis est cuius gratia aliquid fit.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1942">
+                Pro<lb ed="#D" n="7" break="no"/>batur tertio conclusio secundum Aristotelem Deus est
+                <lb ed="#D" n="8"/>causa ordinis vniuersi siquidem in 12. Meta. tex. 52.
+                <lb ed="#D" n="9"/>appellat Deum ducem vniuersi, ergo est causa
+                ip<lb ed="#D" n="10" break="no"/>sarum rerum, ex quibus constat vniuersum.
+                Pro<lb ed="#D" n="11" break="no"/>batur consequentia. Quia ordo vniuersi sequitur
+                <lb ed="#D" n="12"/>naturaliter ex ipsis rebus, vnde si Deus non est
+                <lb ed="#D" n="13"/>causa rerum, non erit causa ordinis earundem
+                re<lb ed="#D" n="14" break="no"/>rum. v. g. si non est causa hominis, non erit
+                cau<lb ed="#D" n="15" break="no"/>sa risibilis, quae passio naturaliter sequitur
+                homi<lb ed="#D" n="16" break="no"/>nem. Denique Arist. 1. Meta. c. 2. ait Deus est
+                <lb ed="#D" n="17"/>omnibus tum causa tum etiam principium. &amp;
+                <lb ed="#D" n="18"/>Commentaton in lib. de substantia orbis ait:
+                scien<lb ed="#D" n="19" break="no"/>dum est, quod coelum indiget non tantum
+                vir<lb ed="#D" n="20" break="no"/>tute in loco mouente, sed etiam virtute largiente
+                <lb ed="#D" n="21"/>in se &amp; in sua substantia permanentiam aeternam.
+                <lb ed="#D" n="22"/>Et in libro, qui dicitur, destructio destructionum,
+                <lb ed="#D" n="23"/>q. 3. modo. 2. asserit mundum effectiue esse a
+                <lb ed="#D" n="24"/>Deo. Eandem sententiam affirmat. 2. Meta. tex. 4.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e1984">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Entia omnia tam
+                corrupti<lb ed="#D" n="26" break="no"/>bilia quam incorruptibilia non solum pendent a
+                <lb ed="#D" n="27"/>Deo sicut imperfectum a perfecto, sed etiam
+                tan<lb ed="#D" n="28" break="no"/>quam a causa effectiua. Secunda pars huius
+                con<lb ed="#D" n="29" break="no"/>clusionis probata manet ex dictis in praecedenti. Et
+                <lb ed="#D" n="30"/>praeterea probatur. Nam hoc modo possemus
+                asse<lb ed="#D" n="31" break="no"/>rere quod equus pendet a leone, &amp; leo ab homine.
+                <lb ed="#D" n="32"/>Nam leo est perfectior equo, &amp; homo leone, ergo.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2005">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum. Ad primum ex
+                <lb ed="#D" n="34"/>S. Th. super. q. 9. art. 2, vbi omnino videndus est
+                Caie<lb ed="#D" n="35" break="no"/>tanus, vbi docet dupliciter dici aliquid
+                incorrupti<lb ed="#D" n="36" break="no"/>bile &amp; necessarium, vno modo per potentiam
+                om<lb ed="#D" n="37" break="no"/>nem tam intrinsecam quam extrinsecam, &amp; sic
+                so<lb ed="#D" n="38" break="no"/>lus Deus est incorruptibilis &amp; solus est necessarius,
+                <lb ed="#D" n="39"/>vt docet Augustinus lib. 4. super Genes. Alio modo
+                dici<lb ed="#D" n="40" break="no"/>tur incorruptibile quod intrinsece non habet
+                ali<lb ed="#D" n="41" break="no"/>quid vnde possit amittere esse, sicut coelum, quia
+                <lb ed="#D" n="42"/>materia non est susceptiua contrariorum, sed
+                ni<lb ed="#D" n="43" break="no"/>hilominus possunt non esse, &amp; in nihilum verti,
+                <lb ed="#D" n="44"/>per potentiam, quae est in Deo. Et hoc sufficit vt
+                <lb ed="#D" n="45"/>simpliciter dicantur incorruptibilia licet possint
+                <lb ed="#D" n="46"/>non esse per potentiam diuinam, quoniam vna
+                <lb ed="#D" n="47"/>quaelibet res simpliciter est denominanda ab eo,
+                <lb ed="#D" n="48"/>quod sibi competit ex principijs intrinsecis, &amp; non
+                <lb ed="#D" n="49"/>ab eo quod conuenit per respectum ad potentiam
+                <lb ed="#D" n="50"/>extrinsecam, quicquid dicant Auicenna &amp; Scot. de
+                <lb ed="#D" n="51"/>quorum impugnatione, vide Caietanum hic &amp; Fer.
+                <lb ed="#D" n="52"/>2. contra Gent. C. 30. Iauellum in 12. Meta, q. vltima.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2052">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur argumentum,
+                Pro<lb ed="#D" n="54" break="no"/>bare Angelos motores habere virtutem
+                infatigabi<lb ed="#D" n="55" break="no"/>lem, sed non infinitam simpliciter, quia multa sunt,
+                <lb ed="#D" n="56"/>quae non possunt facere, vt mouere coelum
+                ve<lb ed="#D" n="57" break="no"/>locius.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2066">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium &amp; quartum respondetur, quod Ari.
+                <lb ed="#D" n="59"/>errauit in hoc quod aestimabat Deum ex necessitate
+                <lb ed="#D" n="60"/>suae naturae producere omnia, &amp; non libere, &amp; ideo
+                <lb ed="#D" n="61"/>putauit impossibile, vt ex nihilo fieret aliquid de
+                <lb ed="#D" n="62"/>nouo, sed non negauit quin aeterna emanatio
+                in<lb ed="#D" n="63" break="no"/>corruptibilium esset ex nihilo, neque de
+                substan<lb ed="#D" n="64" break="no"/>tia Dei, neque de aliqua materia. Ad
+                commen<lb ed="#D" n="65" break="no"/>tatorem respondetur, quod fuit varius in hac parte.
+                <lb ed="#D" n="66"/>Aliqui vero distinguunt sic, quod efficere seu esse
+                <lb ed="#D" n="67"/>causam efficientem dupliciter accipitur, vno
+                <lb ed="#D" n="68"/>modo pro hoc quod est de nouo producere: alio
+                <lb ed="#D" n="69"/>modo pro quadam simplici emanatione sicut sol
+                <lb ed="#D" n="70"/>producit lucem, &amp; si ab aeterno fuisset, ab
+                aeter<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>no esset causa efficiens lucis. Primo modo
+                ne<lb ed="#D" n="72" break="no"/>gauit Arist. &amp; Comment. quod Deus esset causa
+                <lb ed="#D" n="73"/>efficiens necessariorum &amp; incorruptibilium, non
+                <lb ed="#D" n="74"/>autem secundo modo.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a35aeb-Dd1e2111">
+          <head xml:id="dbzsth-a35aeb-Hd1e2113">Articulus 2</head>
+          <head xml:id="dbzsth-a35aeb-Hd1e2115" type="question-title">Utrum materia prima sit creata a Deo</head>
+          <p xml:id="dbzsth-a35aeb-d1e2118">
+            <lb ed="#D" n="75"/>ARTICVLVS SECVNDVS
+            <lb ed="#D" n="76"/>Vtrum materia prima sit creata a Deo?
+          </p>
+          <div xml:id="dbzsth-a35aeb-Dd1e2125">
+            <head xml:id="dbzsth-a35aeb-Hd1e2127">Summa textus</head>
+            <p xml:id="dbzsth-a35aeb-d1e2129">
+              <lb ed="#D" n="77"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e2134">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="initial"/> Prima Conclusio est affirmatiua. Ratio est. Deus est
+              <lb ed="#D" n="79"/>causa entis inquantum ens, ergo est causa omnium
+              eo<lb ed="#D" n="80" break="no"/>rum quae quodammodo pertinent ad esse entis, sed
+              ma<lb ed="#D" n="81" break="no"/>teria prima pertinet ad esse entis corporei, ergo
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e2146">
+              <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Secunda Conclusio ad primum. Materia prima non
+              <lb ed="#D" n="83"/>est facta a Deo, secundum modum particularem quo
+              ali<lb ed="#D" n="84" break="no"/>quid fit transiens a forma in formam.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e2156">
+              <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Tertia Conclusio ad tertium. Materia non est facta sine
+              <lb ed="#D" n="86"/>forma.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a35aeb-Dd1e2165">
+            <head xml:id="dbzsth-a35aeb-Hd1e2167">Commentarium</head>
+            <p xml:id="dbzsth-a35aeb-d1e2169">
+              <lb ed="#D" n="87"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e2174">
+              <lb ed="#D" n="88"/>Notandum est in hoc artic. circa illam
+              propo<lb ed="#D" n="89" break="no"/>sitionem, quam assumit D. Tho. ad
+              proba<lb ed="#D" n="90" break="no"/>tionem conclusionis primae, scilicet quod est
+              cau<lb ed="#D" n="91" break="no"/>sa rerum secundum quod sunt entia, necesse est vt
+              <lb ed="#D" n="92"/>sit causa omnium quae pertinent ad esse illorum.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e2187">
+              <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur I. sic. Quod est causa hominis
+              in<lb ed="#D" n="94" break="no"/>quantum homo non est causa omnium quae
+              perti<lb ed="#D" n="95" break="no"/>nent ad rationem hominis non enim est causa
+              ma<lb ed="#D" n="96" break="no"/>teriae, neque animae, ergo nec quod est causa entis
+              <lb ed="#D" n="97"/>inquantum ens.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e2201">
+              <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Secundum Aristotelem 12. Metat tex. 28. ait, quae
+              ge<lb ed="#D" n="99" break="no"/>nerant substantiam, sunt causa entis inquantum
+              <lb ed="#D" n="100"/>ens, &amp; tamen secundum Aristotelem generans non est
+              <lb ed="#D" n="101"/>causa materiae generati, ergo: &amp; 5. Metaph. tex. 9.
+              <lb ed="#D" n="102"/>ait, quod ens simpliciter fit ex non ente simpliciter,
+              <lb ed="#D" n="103"/>s ex materia, quae est pura potentia, ergo non
+              re<lb ed="#D" n="104" break="no"/>quiritur quod si fiat ens inquantum ens fiat ex nihilo
+              <lb ed="#D" n="105"/>vt D. Tho. dicit.
+              <lb ed="#D" n="106"/>Tertium. Ens simpliciter &amp; ens in actu sunt idem,
+              <lb ed="#D" n="107"/>sed potest fieri ens inquantum ens in actu
+              supposi<lb ed="#D" n="108" break="no"/>ta materia, ergo inquantum ens simpliciter non
+              ne<lb ed="#D" n="109" break="no"/>cessario fit ex nihilo. Probatur minor. Materia
+              se<lb ed="#D" n="110" break="no"/>cundum se est non ens in actu, ergo illa supposita
+              <lb ed="#D" n="111"/>adhuc fieri potest ens in
+              actu<lb ed="#D" n="112" break="no"/>Pro explicatione notandum est, quod fieri
+              dupli<lb ed="#D" n="113" break="no"/>citer accipitur a Philosophis, vno modo per se, alio
+              <lb ed="#D" n="114"/>modo per accidens. Patet ex 1. Physic. tex. 76. vbi
+              <lb ed="#D" n="115"/>dicitur, fieri aliquid poe se, quando fit tale ex non
+              <lb ed="#D" n="116"/>tali. v. g. cum ex nigro fit album, tunc fit album
+              sim<lb ed="#D" n="117" break="no"/>pliciter, at per accidens dicitur fieri id, quod
+              inclu<lb ed="#D" n="118" break="no"/>ditur &amp; in termino a quo &amp; ad quem, vt cum fit
+              al<lb ed="#D" n="119" break="no"/>bum, fit coloratum per accidens, quia coloratum
+              <lb ed="#D" n="120"/>iam antea erat id, quod fit album. Ratio huius est,
+              <lb ed="#D" n="121"/>quia sicut agens non intendit per se ad malum &amp;
+              cor<lb ed="#D" n="122" break="no"/>ruptionem, ita neque per se intendit agere in
+              effe<lb ed="#D" n="123" break="no"/>ctu quod iam est in illo, hoc enim esset actum agere,
+              <lb ed="#D" n="124"/>&amp; frustra operari, sed sicut intendit per accidens
+              cor<lb ed="#D" n="125" break="no"/>ruptionem, ita &amp; facere coloratum, dum per se in
+              <lb ed="#D" n="126"/>tendit album, quod includit coloratum Hinc
+              sequi<lb ed="#D" n="127" break="no"/>tur, quod nunquam agens naturale producit per se
+              <lb ed="#D" n="128"/>substantiam, quia non producit ex non substantia,
+              <lb ed="#D" n="129"/>quia materia, nunquam est sine forma substantiali,
+              <lb ed="#D" n="130"/>sed per se producit substantiam talem ex non tali
+              <lb ed="#D" n="131"/>substantia scilicet hominem ex non homine.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e2279">
+              Item
+              se<lb ed="#D" n="132" break="no"/>quitur, quod nullum agens possit per se producere
+              <lb ed="#D" n="133"/>chs, nisi producat ex nihilo, sed produceret per se
+              <pb ed="#D" n="421"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>ens tale ex non ente tali. Vnde denique colligitur
+              <lb ed="#D" n="2"/>quod causa entis, vr ens est, debet esse causa mat
+              es<lb ed="#D" n="3" break="no"/>riae primae simul, quia est pars entis corporalis. Et si
+              <lb ed="#D" n="4"/>materia praecederet, aliquid iam praeesset, quod
+              <lb ed="#D" n="5"/>est aliquo modo ens, atque adeo non fieret totum
+              <lb ed="#D" n="6"/>ens de nouo
+              <lb ed="#D" n="7"/>Ad primum argumentum respondetur, quod
+              ter<lb ed="#D" n="8" break="no"/>minus a quogenerationis hominis est non homo,
+              <lb ed="#D" n="9"/>in quo non negatur esse id, quod pertinet ad
+              ratio<lb ed="#D" n="10" break="no"/>nem entis, imo neque id quod pertinet ad rationem
+              <lb ed="#D" n="11"/>generum superiorum ad hominem, sed solum
+              ne<lb ed="#D" n="12" break="no"/>gatur quod pertinet ad propriam speciem hominis.
+              <lb ed="#D" n="13"/>Et ad illud quod generans hominem non est causa
+              <lb ed="#D" n="14"/>animae rationalis, respondetur, quod est causa animae
+              <lb ed="#D" n="15"/>quatenus forma informans, j est causa vt vniatur &amp;
+              <lb ed="#D" n="16"/>informet materiam. Et secundum hoc pertinet ad
+              <lb ed="#D" n="17"/>hominem, qui efficitur in actu per generationem.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e2327">
+              <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, &amp; ad
+              pri<lb ed="#D" n="19" break="no"/>mam auctoritatem Arist. dicimus, quod non facit
+              <lb ed="#D" n="20"/>contra nos, quia nihil est per se causa existentiae, nisi
+              <lb ed="#D" n="21"/>Deus qui simul est causa entis inquantum ens.
+              Res<lb ed="#D" n="22" break="no"/>pondetur secundo, quod ibi Arist. loquitur
+              mate<lb ed="#D" n="23" break="no"/>rialiter &amp; per accidens de existentia respectu fieri,
+              <lb ed="#D" n="24"/>sed formaliter &amp; per se inclusa in re sacta, ac si
+              di<lb ed="#D" n="25" break="no"/>ceret quod cum terminus per se ipsius fieri est de
+              <lb ed="#D" n="26"/>praedicamento substantiae, tunc talis terminus v. g.
+              <lb ed="#D" n="27"/>equus fit ex non ente simpliciter, i. ex materia
+              tan<lb ed="#D" n="28" break="no"/>quam ex subiecto, quae est non ens simpliciter,
+              quam<lb ed="#D" n="29" break="no"/>uis non sit simpliciter non ens, sed ens in potentia,
+              <lb ed="#D" n="30"/>at vero quando terminus generationis est sub
+              ge<lb ed="#D" n="31" break="no"/>nere qualitatis vel quantitatis, tunc non fit mutatio
+              <lb ed="#D" n="32"/>ex ente simpliciter tanquam ex subiecto, imo tunc
+              <lb ed="#D" n="33"/>subiectum est ens simpliciter, v. g. quando fit
+              al<lb ed="#D" n="34" break="no"/>bum per se, subiectum est homo, qui est ens
+              sim<lb ed="#D" n="35" break="no"/>pliciter. Et per hoc patet ad secundam authoritatem.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e2370">
+              <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium negatur minor. Ad probationem
+              ne<lb ed="#D" n="37" break="no"/>gatur consequentia. Quia quamuis materia sit pura
+              <lb ed="#D" n="38"/>potentia secundum suam essentiam, tamen non
+              <lb ed="#D" n="39"/>potest esse sine forma; quare in termino a quo si
+              <lb ed="#D" n="40"/>praesupponatur materia, praesupponitur ens in actu.
+              <lb ed="#D" n="41"/>Respondetur secundo, quod etiam si daretur
+              mate<lb ed="#D" n="42" break="no"/>ria sine forma, &amp; ex illa fieret homo, non tamen
+              <lb ed="#D" n="43"/>fieret per se tunc ens in quantum ens, quia non fit
+              <lb ed="#D" n="44"/>ex simpliciter non ente. Et si dicas fit ex non ente
+              <lb ed="#D" n="45"/>simpliciter, ergo fit ex non ente, negatur
+              conse<lb ed="#D" n="46" break="no"/>quentia. Si ly, non infinitet totum hoc ens
+              simpli<lb ed="#D" n="47" break="no"/>citer; tunc enim arguitur a superiori ad inferius
+              si<lb ed="#D" n="48" break="no"/>ne distributione &amp; sine constantia, certum est enim
+              <lb ed="#D" n="49"/>quod cum termini finiti, se habent vt superior &amp;
+              <lb ed="#D" n="50"/>inferior, tunc infiniti se habent e contrario. V. quod.
+              <lb ed="#D" n="51"/>homo animal, non homo non animal. Sed ens est
+              <lb ed="#D" n="52"/>superius ad ens simpliciter, ergo non ens
+              simplici<lb ed="#D" n="53" break="no"/>ter est superius ad non ens.
+              <lb ed="#D" n="54"/>Superest tamen vnum argumentum circa illud quod
+              <lb ed="#D" n="55"/>D. Thom. supponit, s, quod est causa rerum,
+              secun<lb ed="#D" n="56" break="no"/>dum quod sunt entia, si datur causa alicuius rei
+              se<lb ed="#D" n="57" break="no"/>cundum quod est ens, ergo illa causa erit
+              cuiussli<lb ed="#D" n="58" break="no"/>bet entis atque adeo erit causa sui. Confirmatur.
+              <lb ed="#D" n="59"/>Nullus homo potest esse causa hominis inquantum
+              <lb ed="#D" n="60"/>homo, sed tantum huius hominis. Sortes enim non
+              <lb ed="#D" n="61"/>generat hominem, sed Calliam, quia alias seipsum
+              <lb ed="#D" n="62"/>generaret, ergo nullum ens potest esse causa entis
+              <lb ed="#D" n="63"/>inquantum ens, sed inquantum tale, vel tale.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e2434">
+              <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondetur, quod D. Thom. ait quod
+              <lb ed="#D" n="65"/>datur causa entis inquantum ens, ly inquantum
+              su<lb ed="#D" n="66" break="no"/>mitur specificatiue non causaliter &amp; reduplicatiue.
+              <lb ed="#D" n="67"/>v. g. Petrus est crispus secundum capillos, vel
+              in<lb ed="#D" n="68" break="no"/>quantum habet capillos, specificatiue vera est,
+              <lb ed="#D" n="69"/>non tamen statim sequitur, ergo omnis habens
+              ca<lb ed="#D" n="70" break="no"/>pillos est crispus, item Christus inquantum homo
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>merebatur, ergo omnis homo meretur nihil valet.
+              <lb ed="#D" n="72"/>Argumentum ergo bene probat, quod ratio
+              qua<lb ed="#D" n="73" break="no"/>re efficitur aliquid, non est, quia ens; sed non
+              pro<lb ed="#D" n="74" break="no"/>bat quod in isto vel in illo non producatur
+              quid<lb ed="#D" n="75" break="no"/>quid habet rationem entis. Sed pro maroti
+              intelli<lb ed="#D" n="76" break="no"/>gentia argumenti facti vide D. Tho. q. 15. artic. 5.
+              <lb ed="#D" n="77"/>ad primum, vbi docet, quod agens vniuocum non
+              <lb ed="#D" n="78"/>est causa vniuersalis totius speciei, quia esset
+              suiip<lb ed="#D" n="79" break="no"/>sius, &amp; in eo sensu dicit Aristoteles quod generatur
+              Cal<lb ed="#D" n="80" break="no"/>lias &amp; non homo. At vero producitur de nouo in
+              <lb ed="#D" n="81"/>Callia ipta species hominis &amp; in hoc sensu solemus
+              <lb ed="#D" n="82"/>dicere, quod homo generat hominem, &amp; quod
+              <lb ed="#D" n="83"/>generatur substantia semper intelligentes in
+              indi<lb ed="#D" n="84" break="no"/>uiduo non vniuersaliter.
+            </p>
+            <div xml:id="dbzsth-a35aeb-Dd1e2485">
+              <head xml:id="dbzsth-a35aeb-Hd1e2487">Dubium 1</head>
+              <head xml:id="dbzsth-a35aeb-Hd1e2489" type="question-title">Utrum conclusio principalis sit certa secundum fidem</head>
+              <p xml:id="dbzsth-a35aeb-d1e2492">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est. Vtrum conclusio principalis sit
+                <lb ed="#D" n="86"/>certa secundum fidem D. Aug. li. de haeresib.
+                <lb ed="#D" n="87"/>c. 59. refert haeresim fuisse Seleuci &amp; Hermiae a
+                <lb ed="#D" n="88"/>quibus. Seleutiani &amp; Hermiaui haeretici nominati
+                <lb ed="#D" n="89"/>sunt, qui aiebant materiam primam non fuisse
+                crea<lb ed="#D" n="90" break="no"/>tam a Deo sed coaeternam ipsi, ex qua pro duxit haec
+                <lb ed="#D" n="91"/>visibilia. Eundem errorem tribuit Chrysos.
+                Valen<lb ed="#D" n="92" break="no"/>tino &amp; Marcioni &amp; Manichaeo, homilia secunda
+                <lb ed="#D" n="93"/>super Genesim, contra quos omnes est veritas
+                ca<lb ed="#D" n="94" break="no"/>tholica, &amp; sancti doctores ex scriptura, &amp; fide
+                con<lb ed="#D" n="95" break="no"/>fitentur materiam primam, quam Graeci hilem
+                vo<lb ed="#D" n="96" break="no"/>cant productam a Deo in initio temporis. Sic ait
+                <lb ed="#D" n="97"/>August, lib. 1. super Genesim. C. 14. catholica fides
+                <lb ed="#D" n="98"/>praescribit. &amp; certissima ratio docet nullarum
+                na<lb ed="#D" n="99" break="no"/>turarum materiam esse potuisse, nisi ab ommum
+                <lb ed="#D" n="100"/>rerum Deo, atque inchoatore creatore, idipsum
+                <lb ed="#D" n="101"/>docet li. 20. cont. Faustum cap. 14. &amp; lib. de Gen.
+                <lb ed="#D" n="102"/>contra Manichaeos ca. 3. 6. 7. &amp; hib. cont. Fortun.
+                <lb ed="#D" n="103"/>disputatione prima facit hanc rationem, quia alias
+                <lb ed="#D" n="104"/>Deus non esset omnipotens, &amp; li. 12. conf. a c. 3. &amp;
+                <lb ed="#D" n="105"/>Ioan. 1. omnia per ipsum. Et psal. 1a5. qui fecit
+                cae<lb ed="#D" n="106" break="no"/>lum &amp; terram, mare &amp; omnia, quae in eis sunt. Et
+                <lb ed="#D" n="107"/>est definitio concil. Later. habetur c. firmiter de
+                <lb ed="#D" n="108"/>summa trin. vtramque de nihilo condidit
+                creaturam<lb ed="#D" n="109" break="no"/>Sed probatur, quod materia prima non fit a Deo
+                <lb ed="#D" n="110"/>producta. Nam Aristoteles 1. phys. tex. 34. sequens
+                com<lb ed="#D" n="111" break="no"/>munem philosophorum sententiam dicentium
+                <lb ed="#D" n="112"/>impossibilem esse productionem alicuius rei ex
+                ni<lb ed="#D" n="113" break="no"/>hilo, ex quo infert statuendum esse quoddam
+                pri<lb ed="#D" n="114" break="no"/>mum subiectum, quod ipse appellat materiam pi
+                i<lb ed="#D" n="115" break="no"/>mam, ex quo omnia fiant, ergo materia prima
+                sal<lb ed="#D" n="116" break="no"/>tim iuxta mentem Aristotelis non est facta a Deo.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2565">
+                Res<lb ed="#D" n="117" break="no"/>pondetur, quod illud axioma philosophorum, ex
+                <lb ed="#D" n="118"/>nihilo nihil fit, in duplici sensu est acceptatum, ab
+                <lb ed="#D" n="119"/>Arist. Primo, quod nihil fit ex nihilo ab agente
+                par<lb ed="#D" n="120" break="no"/>ticulari, quod operetur per transmutationem &amp;
+                <lb ed="#D" n="121"/>alterationem subiecti, at respectu agentis
+                vniuer<lb ed="#D" n="122" break="no"/>salissimi qui habet pro obiecto ens in quantum ens,
+                <lb ed="#D" n="123"/>Arist. nusquam admisit veritatem illius axiomatis
+                <lb ed="#D" n="124"/>philosophorum. Nota solutionem ad tertium
+                <lb ed="#D" n="125"/>huius artic.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a35aeb-Dd1e2590">
+          <head xml:id="dbzsth-a35aeb-Hd1e2592">Articulus 3</head>
+          <head xml:id="dbzsth-a35aeb-Hd1e2594" type="question-title">Utrum causa exemplaris sit aliquid praeter Deum</head>
+          <p xml:id="dbzsth-a35aeb-d1e2597">
+            <lb ed="#D" n="126"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="127"/>Vtrum causa exemplaris sit aliquid praeter Deum?
+          </p>
+          <div xml:id="dbzsth-a35aeb-Dd1e2604">
+            <head xml:id="dbzsth-a35aeb-Hd1e2606">Summa textus</head>
+            <p xml:id="dbzsth-a35aeb-d1e2608">
+              <lb ed="#D" n="128"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e2613">
+              <lb ed="#D" n="129"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Deus est prima causa exemplaris
+              om<lb ed="#D" n="130" break="no"/>nium rerum,
+              <lb ed="#D" n="131"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. In rebus creatis sunt etiam
+              <lb ed="#D" n="132"/>quaedam exemplaria aliorum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a35aeb-Dd1e2627">
+            <head xml:id="dbzsth-a35aeb-Hd1e2629">Commentarium</head>
+            <p xml:id="dbzsth-a35aeb-d1e2631">
+              <pb ed="#D" n="422"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e2640">
+              <lb ed="#D" n="2"/>Haec conclusio prima est directe contra
+              Plato<lb ed="#D" n="3" break="no"/>nem asserentem ideas extra Deum
+              subsisten<lb ed="#D" n="4" break="no"/>tes, ad quas intuens Deus operabatur, de qua re
+              <lb ed="#D" n="5"/>supra q. i5. dictum est. Conclusio vero D. Tho. est
+              <lb ed="#D" n="6"/>etiam Augustinus qui, quamuis ipse Platonicus fuerit, ait
+              <lb ed="#D" n="7"/>in lib. 8. quaestio. q. 46. singula sunt creata
+              pro<lb ed="#D" n="8" break="no"/>prijs rationibus, idest exemplaribus quas rationes,
+              <lb ed="#D" n="9"/>vbi arbitrandum est esse, nisi in mente creatoris?
+              <lb ed="#D" n="10"/>Ad nihil enim extra se positum intuebatur Deus,
+              <lb ed="#D" n="11"/>vt constitueret quod constituebat, &amp; oppositum
+              <lb ed="#D" n="12"/>opinari sacrilegium est. Item ratione confirmatur.
+              <lb ed="#D" n="13"/>Quia causa exemplaris est instructio quaedam
+              agen<lb ed="#D" n="14" break="no"/>tis, sed nihil est extra Deum quod ipsum instruat,
+              <lb ed="#D" n="15"/>iuxta illud Isai. 40. Quis adiutor, &amp;c. aut quis
+              <lb ed="#D" n="16"/>consiliarius eius fuit, &amp; ostendit illi? quis instruxit
+              <lb ed="#D" n="17"/>eum &amp; docuit?
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a35aeb-Dd1e2679">
+          <head xml:id="dbzsth-a35aeb-Hd1e2681">Articulus 4</head>
+          <head xml:id="dbzsth-a35aeb-Hd1e2683" type="question-title">Utrum Deus sit causa finalis omnium rerum</head>
+          <p xml:id="dbzsth-a35aeb-d1e2686">
+            <lb ed="#D" n="18"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="19"/>Vtrum Deus sit causa finalis omnium
+            <lb ed="#D" n="20"/>rerum?
+          </p>
+          <div xml:id="dbzsth-a35aeb-Dd1e2695">
+            <head xml:id="dbzsth-a35aeb-Hd1e2697">Summa textus</head>
+            <p xml:id="dbzsth-a35aeb-d1e2699">
+              <lb ed="#D" n="21"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a35aeb-d1e2704">
+              <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Diuina bonitas est finis rerum
+              om<lb ed="#D" n="23" break="no"/>nium.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a35aeb-Dd1e2713">
+            <head xml:id="dbzsth-a35aeb-Hd1e2715">Commentarium</head>
+            <p xml:id="dbzsth-a35aeb-d1e2717">
+              <lb ed="#D" n="24"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a35aeb-Dd1e2722">
+              <head xml:id="dbzsth-a35aeb-Hd1e2724">Dubium 1</head>
+              <head xml:id="dbzsth-a35aeb-Hd1e2726" type="question-title">Utrum divina bonitas non solum sit finis creaturarum, sed etiam divinae actionis</head>
+              <p xml:id="dbzsth-a35aeb-d1e2729">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo est dubium graue, Vtrum
+                diui<lb ed="#D" n="26" break="no"/>na bonitas non solum sit finis creaturarum, sed
+                <lb ed="#D" n="27"/>etiam diuinae actionis, quia finis est quod omnia
+                <lb ed="#D" n="28"/>appetunt, sed Deus non appetit suam bonitatem,
+                <lb ed="#D" n="29"/>sed illam communicat, ergo communicatio est
+                fi<lb ed="#D" n="30" break="no"/>nis diuinae actionis.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2746">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Antequam argumenta proponantur nota, quod
+                <lb ed="#D" n="32"/>quamuis nomine diuinae bonitatis possit intelligi,
+                <lb ed="#D" n="33"/>&amp; ipsa diuina bonitas in semetipsa, &amp;
+                communica<lb ed="#D" n="34" break="no"/>tio, &amp; manifestatio eius, sed tamen res est
+                certissi<lb ed="#D" n="35" break="no"/>ma, quod manifestatio &amp; communicatio diuinae
+                <lb ed="#D" n="36"/>bonitatis, non potest esse finis praecipuus diuinae
+                a<lb ed="#D" n="37" break="no"/>ctionis quia manifestatio bonitatis Dei, est aliquid
+                <lb ed="#D" n="38"/>creatum, ac proinde nequit esse finis praecipuus
+                a<lb ed="#D" n="39" break="no"/>ctionis diuinae. Vide Diuum Thomam de
+                poten<lb ed="#D" n="40" break="no"/>tia, q. 3. art. 15. ad decimum quartum.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2771">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Secundo nota quod nomine actionis diuinae
+                <lb ed="#D" n="42"/>in praesentia non intelligimus actionem Dei
+                transe<lb ed="#D" n="43" break="no"/>untem, nam si qua est actio transiens Dei, de quo
+                <lb ed="#D" n="44"/>dicemus qu. sequenti, illa cum sit recepta in
+                crea<lb ed="#D" n="45" break="no"/>tura producta, habet citra dubium pro fine
+                diui<lb ed="#D" n="46" break="no"/>nam bonitatem sicut &amp; ipsa creatura, de actione
+                <lb ed="#D" n="47"/>ergo diuina immanente nobis est sermo.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2791">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Tertio nota non pertinere ad finem quod
+                di<lb ed="#D" n="49" break="no"/>uina bonitas sit finis actionis Dei, nam licet ex
+                te<lb ed="#D" n="50" break="no"/>stimonio citato in argumento, sed contra,
+                mani<lb ed="#D" n="51" break="no"/>festum sit Deum operari omnia propter
+                semetip<lb ed="#D" n="52" break="no"/>sum, tanquam propter finem, tamen ad saluandam
+                <lb ed="#D" n="53"/>istam fidei veritatem satisfuerit dicere, quod Deus
+                <lb ed="#D" n="54"/>operatur omnia referendo illa in semetipsum
+                tan<lb ed="#D" n="55" break="no"/>quam in vltimum finem ipsarum creaturarum, vt
+                <lb ed="#D" n="56"/>sit ipse, a &amp; ω Apocalypsis. 21. &amp; 22. idest,
+                prin<lb ed="#D" n="57" break="no"/>cipium &amp; finis.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2816">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> His suppositis pro parte negatiua arguitur
+                pri<lb ed="#D" n="59" break="no"/>mo. Actio diuina realiter &amp; formaliter est ipsemet
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="60"/>Deus, sed bonitas diuina non est finis Dei, ergo
+                <lb ed="#D" n="61"/>neque actio diuina.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2830">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Secundum argumentum. Si diuina bonitas est
+                <lb ed="#D" n="63"/>finis actionis Dei, sequitur, quod est causa
+                fina<lb ed="#D" n="64" break="no"/>lis eius, at cum actio diuina sit ipsamet essentia
+                <lb ed="#D" n="65"/>Dei, absurdum est dicere eam habere causam, ergo.
+                <lb ed="#D" n="66"/>Probatur sequela, idem est esse finem, &amp; esse
+                cau<lb ed="#D" n="67" break="no"/>sam finalem, ergo. Et confirmatur. Si bonitas
+                di<lb ed="#D" n="68" break="no"/>uina est finis actionis Dei, ergo est id cuius gratia
+                <lb ed="#D" n="69"/>peus habet talem actionem; sed hoc est esse causam
+                <lb ed="#D" n="70"/>finalem diuine actionis, quia causalitas finis non est
+                <lb ed="#D" n="71"/>alia quam esse id cuius gratia aliquid fit, vt habetur
+                <lb ed="#D" n="72"/>in 2. Phys. tex. 29. ergo.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2857">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Tertium id quod habet finem, ordinatur ad
+                ip<lb ed="#D" n="74" break="no"/>sum finem, &amp; est propter illum, sed actio diuina
+                <lb ed="#D" n="75"/>non ordinatur ad bonitatem Dei, neque est
+                pro<lb ed="#D" n="76" break="no"/>pter illam, quia realiter &amp; formaliter est idem cum
+                <lb ed="#D" n="77"/>ipsa bonitate, ergo. Et confirmatur. Finis realiter
+                <lb ed="#D" n="78"/>differt ab eo, cuius est finis, sed diuina bonitas sola
+                <lb ed="#D" n="79"/>ratione differt ab actione Dei, ergo non est finis eius.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2876">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro sententia contraria affirmatiua, sunt
+                <lb ed="#D" n="81"/>ctiam valida argumenta. Primum D. Thom. in
+                <lb ed="#D" n="82"/>hoc artic. ad probandum diuinam bonitatem esse
+                <lb ed="#D" n="83"/>finem rerum omnium, assumit hanc
+                propositio<lb ed="#D" n="84" break="no"/>nem, omne agens agit propter finem, ergo
+                inten<lb ed="#D" n="85" break="no"/>tum D. Thom. est, quod Deus agit propter finem,
+                <lb ed="#D" n="86"/>rursus ergo diuina bonitas est finis pei, prout agens
+                <lb ed="#D" n="87"/>est, &amp; ex consequenti finis diuinae actionis. Et
+                con<lb ed="#D" n="88" break="no"/>firmatur. D. Thom. in artic. dicit, quod idem est
+                <lb ed="#D" n="89"/>finis agentis &amp; patientis, sed diuina bonitas est
+                fi<lb ed="#D" n="90" break="no"/>nis patientis, nempe creaturae factae, ergo etiam est
+                <lb ed="#D" n="91"/>finis Dei agentis.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2906">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Secundum idem est omnino finis agentis &amp;
+                <lb ed="#D" n="93"/>rei factae sed diuina bonitas est finis creaturae
+                fa<lb ed="#D" n="94" break="no"/>dtae a Deo, ergo. Probatur maior, Finis prius est in
+                <lb ed="#D" n="95"/>intentione agentis, quam res facta ad ipsum
+                ordi<lb ed="#D" n="96" break="no"/>netur, quia res facta ex determinatione agentis,
+                <lb ed="#D" n="97"/>refertur ad talem finem, ergo. Et confirmatur.
+                <lb ed="#D" n="98"/>Causa efficiens per se subordinatur fini, ergo finis
+                <lb ed="#D" n="99"/>est prima omnium causarum, ergo omne agens
+                in<lb ed="#D" n="100" break="no"/>quantum agens, praesupponit finem, &amp; operatur
+                <lb ed="#D" n="101"/>propter finem.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2932">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Tertium. Id est finis agentis, &amp; eius actionis
+                <lb ed="#D" n="103"/>quod primo mouet ipsum agens ad operandum,
+                <lb ed="#D" n="104"/>sed diuina bonitas est quae primo mouet
+                volunta<lb ed="#D" n="105" break="no"/>tem Dei ad productionem creaturarum, ergo.
+                Pro<lb ed="#D" n="106" break="no"/>batur minor. Deus ex summo amore suae bonitatis
+                <lb ed="#D" n="107"/>voluit seipsum communicare creaturis, &amp; hoc est
+                <lb ed="#D" n="108"/>quod dixit D. Dyonis. c. 4. de diuinis nominibus,
+                <lb ed="#D" n="109"/>quod diuinus amor non permisit Deum esse sine
+                <lb ed="#D" n="110"/>germine. Et confirmatur. Haec causalis est vera,
+                <lb ed="#D" n="111"/>quia Deus amauit suam bonitatem amore
+                infini<lb ed="#D" n="112" break="no"/>to, voluit se communicare creaturis, sed in hac
+                <lb ed="#D" n="113"/>causalitate non importatur alia causalitas praeter
+                <lb ed="#D" n="114"/>finalem ergo diuina bonitas est finis volitionis, qua
+                <lb ed="#D" n="115"/>Deus se voluit ad extra communicare.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e2966">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Pro solutione huius dubij, Dom. Caiet. in hoc
+                <lb ed="#D" n="117"/>ar. dicit, quod diuina actio potest dupliciter
+                con<lb ed="#D" n="118" break="no"/>siderari. Vno modo materialiter, &amp; secundum rem,
+                <lb ed="#D" n="119"/>&amp; in hac consideratione est ipsamet essentia
+                di<lb ed="#D" n="120" break="no"/>uina, nullum habens finem neque potest dici Deum
+                <lb ed="#D" n="121"/>agere propter finem sui, sed propter finem
+                creatura<lb ed="#D" n="122" break="no"/>rum, vt autor est D. Th. super. q. 19. ar. 1. ad primum,
+                <lb ed="#D" n="123"/>alio modo sumitur formaliter inquantum est actio,
+                <lb ed="#D" n="124"/>&amp; hoc modo est finis eius, &amp; causa finalis, propter
+                <lb ed="#D" n="125"/>quam Deus agit tanquam propter finem suum. Haec
+                <lb ed="#D" n="126"/>doctrina Caiet, est satis consentanea veritati, vt
+                pro<lb ed="#D" n="127" break="no"/>bant argumenta facta pro parte affirmatiua. Et D.
+                <lb ed="#D" n="128"/>Tho. in hoc ar. &amp; infra qu. 65. ar. 2. &amp; quaest. 103.
+                <lb ed="#D" n="129"/>ar. 2. &amp; in 2. d. 1. q. 2. ar. 1. praesertim ad vltimum
+                <pb ed="#D" n="423"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>sed pro cius explicatione nota, quod in diuina
+                a<lb ed="#D" n="2" break="no"/>ctione sumpta formaliter duo includuntur, &amp;
+                en<lb ed="#D" n="3" break="no"/>titas diuina, quae est intrinseca perfectio, &amp;
+                respe<lb ed="#D" n="4" break="no"/>ctus rationis ad creaturam producendam, qui
+                sa<lb ed="#D" n="5" break="no"/>ne respectus licet non constituat actionem
+                diui<lb ed="#D" n="6" break="no"/>nam in ratione actionis. Est tamen illi intrinsecus,
+                <lb ed="#D" n="7"/>vt quaestione sequenti, ar. 4. explicabitur. Tunc
+                er<lb ed="#D" n="8" break="no"/>go dico, quod si diuina actio quantum ad primum,
+                <lb ed="#D" n="9"/>quod includit in se consideretur, bonitas diuina
+                <lb ed="#D" n="10"/>non est causa finalis, neque finis eius, sicut non est
+                <lb ed="#D" n="11"/>causa finalis diuinae essentiae &amp; perfectionis.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e3028">
+                Caete<lb ed="#D" n="12" break="no"/>rum si consideretur, quantum ad respectum
+                ratio<lb ed="#D" n="13" break="no"/>nis inclusum, verissime dicit Caieta. quod diuina
+                <lb ed="#D" n="14"/>bonitas est finis &amp; causa finalis eius, &amp; quod
+                desti<lb ed="#D" n="15" break="no"/>natur in diuinam bonitatem, &amp; quidem cum finis
+                <lb ed="#D" n="16"/>moueat agentem non realiter, led metaphorice non
+                <lb ed="#D" n="17"/>est necesse, quod inter agentem seu eius
+                operatio<lb ed="#D" n="18" break="no"/>nem &amp; inter finem sit realis distinctio: sed sat est
+                di<lb ed="#D" n="19" break="no"/>stinctio rationis, ita vt agens in sua actione habeat
+                <lb ed="#D" n="20"/>aliquam determinationem a fine per respectum
+                <lb ed="#D" n="21"/>&amp; ordinem ad effectum producendum, &amp; ad
+                dis<lb ed="#D" n="22" break="no"/>positionem mediorum, siue illa determinatio sit
+                <lb ed="#D" n="23"/>secundum modum realem siue rationis; &amp; ita
+                con<lb ed="#D" n="24" break="no"/>tingit in praesenti, quod actio diuina a bonitate
+                <lb ed="#D" n="25"/>Dei habet determinationem rationis respectu
+                crea<lb ed="#D" n="26" break="no"/>turarum. Cui non placuerit iste modus dicendi
+                po<lb ed="#D" n="27" break="no"/>terit aliter dicere, quod diuina bonitas proprie non
+                <lb ed="#D" n="28"/>est causa finalis actionis Dei, est tamen ratio eius,
+                <lb ed="#D" n="29"/>volo dicere, quod quemadmodum docent
+                Theo<lb ed="#D" n="30" break="no"/>logi, quod immutabilitas diuini esse, est ratio
+                aeter<lb ed="#D" n="31" break="no"/>nitatis, quia Deus non esset aeternus, nisi esset
+                im<lb ed="#D" n="32" break="no"/>mutabilis, &amp; si per impossibile distinguerentur
+                reali<lb ed="#D" n="33" break="no"/>ter in Deo immutabilitas, &amp; aeternitas
+                immutabili<lb ed="#D" n="34" break="no"/>tas esset causa aeternitatis, ita similiter in
+                prae<lb ed="#D" n="35" break="no"/>sentia, &amp; diuina bonitas est ratio actionis diuinae
+                <lb ed="#D" n="36"/>productiuae creaturarum, ita quod si realiter
+                distin<lb ed="#D" n="37" break="no"/>guerentur, diuina bonitas esset causa finalis huius
+                <lb ed="#D" n="38"/>actionis. Ex hoc sequitur quod ista propositio,
+                <lb ed="#D" n="39"/>Deus agit propter suam bonitatem est vera, si
+                di<lb ed="#D" n="40" break="no"/>ctio (propter) importet rationem finalizandi, &amp;
+                <lb ed="#D" n="41"/>non causam finalem: qui sensus non est
+                impro<lb ed="#D" n="42" break="no"/>prius. Haec autem propositio, actio diuina
+                ordina<lb ed="#D" n="43" break="no"/>tur ad bonitatem Dei, est falsa, si procedamus in
+                <lb ed="#D" n="44"/>hac secunda explicatione doctrinae Caiet, quia haec
+                <lb ed="#D" n="45"/>propositio denotat habitudinem effectus ad causam
+                <lb ed="#D" n="46"/>finalem. Ex his restant soluta argumenta vtriusque
+                <lb ed="#D" n="47"/>partis.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e3109">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Circa rationem D. Tho. notandum primo,
+                <lb ed="#D" n="49"/>quod agentia imperfecta vocat S. Doctor hic,
+                om<lb ed="#D" n="50" break="no"/>nia agentia praeter primum agens, sed non
+                appel<lb ed="#D" n="51" break="no"/>lat imperfecta, quia secundum suam speciem
+                ha<lb ed="#D" n="52" break="no"/>beant defectum, nam homo generans hominem
+                <lb ed="#D" n="53"/>perfectum agens est, secundum suam speciem, sed
+                <lb ed="#D" n="54"/>vocat imperfecta, quia in ratione agentium in
+                com<lb ed="#D" n="55" break="no"/>muni, non habent esse in actu omnino, sed simul
+                <lb ed="#D" n="56"/>sunt in potentia. Et haec funt in duplici differentia,
+                <lb ed="#D" n="57"/>quaedam enim agendo repatiuntur, ab his, in quae
+                <lb ed="#D" n="58"/>agunt, eo quod est materia communis agenti, &amp;
+                <lb ed="#D" n="59"/>patienti. Et haec receptio non est perfectio agentis,
+                <lb ed="#D" n="60"/>quaedam vero sunt quae non repatiuntur ab ipsis in
+                <lb ed="#D" n="61"/>quae agunt, quia talia agentia non habent
+                mate<lb ed="#D" n="62" break="no"/>riam, vel habent alterius rationis, vt angeli &amp; coeli.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e3145">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Circa eandem rationem, nota secundo quod
+                <lb ed="#D" n="64"/>omnia haec agentia agunt propter finem
+                acquiren<lb ed="#D" n="65" break="no"/>dum, nam agentia corruptibilia agunt, vt fe
+                con<lb ed="#D" n="66" break="no"/>seruent secundum propriam speciem,
+                incorrupti<lb ed="#D" n="67" break="no"/>bilia vero agunt vt conseruent suam perfectionem
+                <lb ed="#D" n="68"/>scilicet assimilationem ad primam causam in eo
+                <lb ed="#D" n="69"/>quod operantur cum illius influxu qui omnia fecit.
+                <lb ed="#D" n="70"/>Itaque perficiuntur talia agentia quia cum agunt
+                re<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>cipiunt, non solum esse, sed ctiam operari actu,
+                <lb ed="#D" n="72"/>quod distinguitur in eis ab essentia.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e3171">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad secundum, lege Caietanum,
+                <lb ed="#D" n="74"/>sed nota breuiter, quod duplex est finis in actione,
+                <lb ed="#D" n="75"/>alter est finis operis, &amp; est ille ad quem opus sua
+                <lb ed="#D" n="76"/>natura immediate, refertur v. g. in aedificatione
+                do<lb ed="#D" n="77" break="no"/>mus habitatio commoda est finis operis. Alter
+                fi<lb ed="#D" n="78" break="no"/>nis est operantis, &amp; est ille quem principaliter
+                ope<lb ed="#D" n="79" break="no"/>rans intendit, vt vtilitas propria aedificationis
+                do<lb ed="#D" n="80" break="no"/>mus. Sed tria sunt notanda. Primum, quod finis
+                <lb ed="#D" n="81"/>operis subordinatur fini operantis, habetque proinde
+                <lb ed="#D" n="82"/>rationem medij respectu eius. Secundo not quod
+                <lb ed="#D" n="83"/>finis operis potest esse bonum separatum &amp;
+                extra<lb ed="#D" n="84" break="no"/>neum ab operante, finis vero operantis in
+                vniuer<lb ed="#D" n="85" break="no"/>sum est bonus, &amp; perfectio ipsius operantis, vt
+                con<lb ed="#D" n="86" break="no"/>stat in exemplo posito. Et in nostro proposito finis
+                <lb ed="#D" n="87"/>operis in creatione est bonum proprium creaturarum,
+                <lb ed="#D" n="88"/>finis vero operantis est ipsamet Dei bonitas. Tertio
+                <lb ed="#D" n="89"/>not. quod Deus inquantum agens, ita agit propter
+                <lb ed="#D" n="90"/>suam bonitatem, quod non intendit illam
+                acqui<lb ed="#D" n="91" break="no"/>rere, aut conseruare, vel augere, sed extendere &amp;
+                <lb ed="#D" n="92"/>communicare creaturis. Et idcirco nulla est in Deo
+                <lb ed="#D" n="93"/>imperfectio, quod operetur propter suam
+                bonita<lb ed="#D" n="94" break="no"/>tem. Omnia autem agentia naturalia operantur,
+                <lb ed="#D" n="95"/>vel ad acquirendum, vel ad conseruandum
+                perfe<lb ed="#D" n="96" break="no"/>ctionem propriam, in quo attenditur aliqua
+                imper<lb ed="#D" n="97" break="no"/>fectio in illis. Lege. D. Thom in 1. d. 1. q. 2. art. 1.
+                <lb ed="#D" n="98"/>&amp; Ferra, 3. contra gentes, c. 17.
+              </p>
+              <p xml:id="dbzsth-a35aeb-d1e3232">
+                <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Circa eandem solutionem not. vbi D. Tho.
+                di<lb ed="#D" n="100" break="no"/>cit, quod forma generati non est finis generationis,
+                <lb ed="#D" n="101"/>nisi inquantum est similitudo formae generantis:
+                <lb ed="#D" n="102"/>quod generatio dupliciter considerari potest, vno
+                <lb ed="#D" n="103"/>modo vt est via quaedam ad esse. Et sic eius finis
+                <lb ed="#D" n="104"/>est terminus, scilicet generatum, &amp; forma
+                genera<lb ed="#D" n="105" break="no"/>ti. Alio modo consideratur generatio, vt est actio
+                <lb ed="#D" n="106"/>ab agente proueniens, &amp; sic finis eius est, non
+                ab<lb ed="#D" n="107" break="no"/>solute forma geniti, sed quatenus per eam
+                assimila<lb ed="#D" n="108" break="no"/>tur genitum agenti. Primo modo forma geniti
+                <lb ed="#D" n="109"/>coincidit cum fine generationis passiuae. Secundo
+                <lb ed="#D" n="110"/>vero modo finis generationis coincidit cum
+                for<lb ed="#D" n="111" break="no"/>ma generantis. Et sic verum est, quod omne agens
+                <lb ed="#D" n="112"/>operatur propter seipsum, vel conseruandum, vel
+                <lb ed="#D" n="113"/>communicandum principalius, quam propter rem
+                <lb ed="#D" n="114"/>ipsam factam, &amp; eius formam absolute. Hactenus
+                <lb ed="#D" n="115"/>de hac q.
+                44
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

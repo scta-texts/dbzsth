@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 46</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 46</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="567"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c2l0ri"><!-- p2p2q46 -->
+        <head xml:id="dbzsth-c2l0ri-Hd1e101">Quaestio 46</head>
+        <head xml:id="dbzsth-c2l0ri-Hd1e103" type="question-title">De stultitia quae sapientiae opposita est</head>
+        <p xml:id="dbzsth-c2l0ri-d1e106">
+          <lb ed="#D" n="8"/>QUAESTIO XLVI.
+          <lb ed="#D" n="9"/>De stultitia quae sapientiae
+          <lb ed="#D" n="10"/>opposita est.
+        </p>
+        <p xml:id="dbzsth-c2l0ri-d1e115">
+          <lb ed="#D" n="11"/>Einde considerandum est de stultitia, quae
+          <lb ed="#D" n="12"/>opponitur sapientiae.
+        </p>
+        <div xml:id="dbzsth-c2l0ri-Dd1e122">
+          <head xml:id="dbzsth-c2l0ri-Hd1e124">Articulus 1</head>
+          <head xml:id="dbzsth-c2l0ri-Hd1e126" type="question-title">Utrum stultitia opponatur sapientiae</head>
+          <p xml:id="dbzsth-c2l0ri-d1e129">
+            <lb ed="#D" n="13"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="14"/>Vtrum stultitia opponatur sapientiae?
+          </p>
+          <div xml:id="dbzsth-c2l0ri-Dd1e136">
+            <head xml:id="dbzsth-c2l0ri-Hd1e138">Summa textus</head>
+            <p xml:id="dbzsth-c2l0ri-d1e140">
+              <lb ed="#D" n="15"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2l0ri-d1e145">
+              <lb ed="#D" n="16"/>Tultitia quae sensuum obtusionem &amp; cordis
+              hebetu<lb ed="#D" n="17" break="no"/>dinem importat, sapientia dono contrarie opponitur:
+              <lb ed="#D" n="18"/>fatuitas vero, quae totalem spiritualis sensus
+              priua<lb ed="#D" n="19" break="no"/>tionem significat, eidem negatiue opponitur.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c2l0ri-Dd1e159">
+          <head xml:id="dbzsth-c2l0ri-Hd1e161">Articulus 2</head>
+          <head xml:id="dbzsth-c2l0ri-Hd1e163" type="question-title">Utrum stultitia sit peccatum</head>
+          <p xml:id="dbzsth-c2l0ri-d1e166">
+            <lb ed="#D" n="20"/>ARTICVLVS SECVNDVS,
+            <lb ed="#D" n="21"/>Vtrum stultitia sit peccatum?
+          </p>
+          <div xml:id="dbzsth-c2l0ri-Dd1e173">
+            <head xml:id="dbzsth-c2l0ri-Hd1e175">Summa textus</head>
+            <p xml:id="dbzsth-c2l0ri-d1e177">
+              <lb ed="#D" n="22"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2l0ri-d1e182">
+              <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Taltitia, quae naturalis quadam amentia est, minime
+              <lb ed="#D" n="24"/>peccatum est: at stultitia carnalis, qua quispiam ita
+              <lb ed="#D" n="25"/>A sese rebus terrenis immergit, vt ad res diuinas
+              perci<lb ed="#D" n="26" break="no"/>piendas ineptus reddatur, peccato non vacat.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c2l0ri-Dd1e196">
+          <head xml:id="dbzsth-c2l0ri-Hd1e198">Articulus 3</head>
+          <head xml:id="dbzsth-c2l0ri-Hd1e200" type="question-title">Utrum stultitia sit filia luxuriae</head>
+          <p xml:id="dbzsth-c2l0ri-d1e203">
+            <lb ed="#D" n="27"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="28"/>Vtrum stultitia sit filia luxuriae?
+          </p>
+          <div xml:id="dbzsth-c2l0ri-Dd1e210">
+            <head xml:id="dbzsth-c2l0ri-Hd1e212">Summa textus</head>
+            <p xml:id="dbzsth-c2l0ri-d1e214">
+              <lb ed="#D" n="29"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2l0ri-d1e219">
+              <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> rultitia vitium ex ipsa luxuria maxime nascitur, &amp;
+              <lb ed="#D" n="31"/>illius filia recte dicitur,
+            </p>
+          </div>
+          <div xml:id="dbzsth-c2l0ri-Dd1e228">
+            <head xml:id="dbzsth-c2l0ri-Hd1e230">Commentarium</head>
+            <p xml:id="dbzsth-c2l0ri-d1e232">
+              <lb ed="#D" n="32"/>COMMENT ARIVM.
+            </p>
+            <p xml:id="dbzsth-c2l0ri-d1e237">
+              <lb ed="#D" n="33"/>CIrca istam quaestionem aduertit Caietanus
+              <lb ed="#D" n="34"/>breuiter quod ea quae per metaphoram
+              expli<cb ed="#D" n="b"/><lb ed="#D" n="35" break="no"/>cantur, oportet sane intelligi iuxta subiectam
+              ma<lb ed="#D" n="36" break="no"/>teriam, ne forte penuria vocabulorum nos fallat.
+              <lb ed="#D" n="37"/>Cam iyitur stultitia dicatur in hoc atpculo attendi
+              <lb ed="#D" n="38"/>penes hebetudinem cordis, &amp; secundum hoc
+              con<lb ed="#D" n="39" break="no"/>trarietur dono sapientiae: &amp; supra in quaestione 12.
+              <lb ed="#D" n="40"/>articul. secundo dicatur, quod obtusio sensus
+              spiri<lb ed="#D" n="41" break="no"/>jtualis, qui est intellectus, incuantum impedit
+              per<lb ed="#D" n="42" break="no"/>ceptionem diuinorum, contrariatur dono
+              intelle<lb ed="#D" n="43" break="no"/>ctus, oportet ista discernere. Nam inquantum
+              im<lb ed="#D" n="44" break="no"/>¡pedit iudicium diuitotum secondum aluissimam
+              <lb ed="#D" n="45"/>causam, contrariatur dono sapientiae. Et illo
+              prio<lb ed="#D" n="46" break="no"/>re modo constituit hebetudinem, vel caecitatem
+              <lb ed="#D" n="47"/>mentis, posteriore vero modo constituit stultitiam
+              <lb ed="#D" n="48"/>lvel fatuitatem,
+            </p>
+            <p xml:id="dbzsth-c2l0ri-d1e275">
+              <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="centred"/> Autoris per oratio.
+            </p>
+            <p xml:id="dbzsth-c2l0ri-d1e281">
+              <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="initial"/> HACTENVS Diuus Thomas ea, quae
+              <lb ed="#D" n="51"/>de tribus Theologicis earumque
+              an<lb ed="#D" n="52" break="no"/>nexis virtutibus, ac donis, &amp; vitijs
+              <lb ed="#D" n="53"/>eisdem aduersantibus disserere
+              pol<lb ed="#D" n="54" break="no"/>licitus est, profecto qua solet ingenij
+              <lb ed="#D" n="55"/>perspicuit ate, verborum ac rerum ponere, &amp;
+              do<lb ed="#D" n="56" break="no"/>ctrinae grauitate mirifiaee adimpleuit. Ego vero qui
+              <lb ed="#D" n="57"/>Theologorum scholae, &amp; totius Ecclesiae catholicae
+              <lb ed="#D" n="58"/>Itanquam meorum laborum finem &amp; scopum
+              com<lb ed="#D" n="59" break="no"/>munem vtilitatem sectari cupio, meam curam &amp;
+              <lb ed="#D" n="60"/>diligentiam ad pleniorem angelici Doctoris sacrae
+              <lb ed="#D" n="61"/>doctrinae intelligentiam non segniter in hoc opere
+              <lb ed="#D" n="62"/>adhibui. Sed quoniam ab humano ingenio nihil
+              <lb ed="#D" n="63"/>tam elaboratum, industriaque excultum, &amp;
+              vnde<lb ed="#D" n="64" break="no"/>quaque perfectum dici, excogitarive potest, quod
+              <lb ed="#D" n="65"/>non sane limatius, cultius, expolitumque magis in
+              <lb ed="#D" n="66"/>lucem valeat proferri, praesertim quando ipsa
+              ma<lb ed="#D" n="67" break="no"/>teriae grauitas &amp; celsitudo tanta est, vr magnorum
+              <lb ed="#D" n="68"/>vires ingeniorum superet, atque deuincat, non
+              mi<lb ed="#D" n="69" break="no"/>rum est, si voti compos ego inter Theologos
+              mini<lb ed="#D" n="70" break="no"/>mus non euaserim, meoque desiderio &amp; promisso
+              <lb ed="#D" n="71"/>non satisfecerim.
+            </p>
+            <p xml:id="dbzsth-c2l0ri-d1e333">
+              Caeterum si quid in hoc opere
+              re<lb ed="#D" n="72" break="no"/>pertum fuerit, quod sapientissimorum
+              Theologo<lb ed="#D" n="73" break="no"/>rum obtutibus non placeat, aut forsan quod
+              com<lb ed="#D" n="74" break="no"/>munem Sanctorum Patrum &amp; Catholicae Ecclesiae
+              <lb ed="#D" n="75"/>doctrinam non redoleat, sacrosanctae matris
+              Eecle<lb ed="#D" n="76" break="no"/>siae Romanae, quae sola Catholica est &amp; columna &amp;
+              <lb ed="#D" n="77"/>firmamentum yeritatis, imprimis correctioni
+              liben<lb ed="#D" n="78" break="no"/>tissime subijcio, deinde doctissimorum virorum
+              <lb ed="#D" n="79"/>censurae fidenter committo, sperans illorum circa
+              <lb ed="#D" n="80"/>meas lucubrationes benignam fore censuram. Si
+              <lb ed="#D" n="81"/>quid autem boni in hoc opere extiterit, atque
+              fru<lb ed="#D" n="82" break="no"/>giferum, si quid quod acutissimis doctissimorum
+              <lb ed="#D" n="83"/>virorum conspectibus gratum visum fuerit, si quid
+              <lb ed="#D" n="84"/>denique quod ad totius Christianae Reipublicae
+              ae<lb ed="#D" n="85" break="no"/>dificationem conferat, Deo optim. maxim. rerum
+              <lb ed="#D" n="86"/>omnium opifici &amp; gubernatori, ac Christo
+              Domi<lb ed="#D" n="87" break="no"/>no seruatori nostro acceptum refero, eique
+              immor<lb ed="#D" n="88" break="no"/>tales gratias ago, qui me indignum ad suæ veritatis
+              <lb ed="#D" n="89"/>aliqualem manifestationem ministrum esse
+              digna<lb ed="#D" n="90" break="no"/>tus fuerit. Cui laus, honor, &amp; gloria in secula
+              se<lb ed="#D" n="91" break="no"/>culorum. AMEN.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

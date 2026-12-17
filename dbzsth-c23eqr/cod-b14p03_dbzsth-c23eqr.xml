@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 29</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 29</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="431"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c23eqr"><!-- p2p2q29 -->
+        <head xml:id="dbzsth-c23eqr-Hd1e101">Quaestio 29</head>
+        <head xml:id="dbzsth-c23eqr-Hd1e103" type="question-title">De pace</head>
+        <p xml:id="dbzsth-c23eqr-d1e106">
+          <lb ed="#D" n="28"/>QUAESTIO XXIX.
+          <lb ed="#D" n="29"/>De pace.
+        </p>
+        <p xml:id="dbzsth-c23eqr-d1e113">
+          <lb ed="#D" n="30"/>Postea considerandum est de pace:
+        </p>
+        <div xml:id="dbzsth-c23eqr-Dd1e118">
+          <head xml:id="dbzsth-c23eqr-Hd1e120">Articulus 1</head>
+          <head xml:id="dbzsth-c23eqr-Hd1e122" type="question-title">Utrum pax sit idem quod concordia</head>
+          <p xml:id="dbzsth-c23eqr-d1e125">
+            <lb ed="#D" n="31"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="32"/>Vtrum pax sit idem quod concordia?
+          </p>
+          <div xml:id="dbzsth-c23eqr-Dd1e132">
+            <head xml:id="dbzsth-c23eqr-Hd1e134">Summa textus</head>
+            <p xml:id="dbzsth-c23eqr-d1e136">
+              <lb ed="#D" n="33"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c23eqr-d1e141">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Si nomen pacis proprie sumatur,
+              <lb ed="#D" n="35"/>addit sapra concordiam Vnionem appetituum
+              <lb ed="#D" n="36"/>vnius appetentis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c23eqr-Dd1e152">
+            <head xml:id="dbzsth-c23eqr-Hd1e154">Commentarium</head>
+            <p xml:id="dbzsth-c23eqr-d1e156">
+              <lb ed="#D" n="37"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c23eqr-d1e161">
+              <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="initial"/> Circa istum articulum &amp; sequentes videndus
+              <lb ed="#D" n="39"/>est Diuus Augustinus libro 19. de Ciuitate
+              ca<lb ed="#D" n="40" break="no"/>pit. 11. vsque 19. qui capit. 13. definit pacem in
+              <lb ed="#D" n="41"/>communi &amp; in particulari. Et inquit, quod pax
+              <lb ed="#D" n="42"/>animae rationalis est ordinata cognitionis
+              actionis<lb ed="#D" n="43" break="no"/>que consensio; pax vero corporis &amp; animae est
+              or<lb ed="#D" n="44" break="no"/>dinata vita &amp; salus animantis. Pax autem
+              homi<lb ed="#D" n="45" break="no"/>nis mortalis est Dei immortalis ordinata in fine
+              <lb ed="#D" n="46"/>sub aeterna lege obedientia. Pax denique omnium
+              <lb ed="#D" n="47"/>rerum est tranquillitas ordinis; ordo autem est
+              pa<lb ed="#D" n="48" break="no"/>rium dispariumque rerum sua cuique loca tribuens
+              <lb ed="#D" n="49"/>dispositio.
+            </p>
+            <p xml:id="dbzsth-c23eqr-d1e191">
+              <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Notat Caietanus duo in hoc articulo. Alterum
+              <lb ed="#D" n="51"/>est circa illud, quod dicit Diuus Thomas, quod
+              <lb ed="#D" n="52"/>homo non habet pacatum cor, cum adhuc restat
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="53"/>Iei aliquid volendum, quod simul habere non
+              po<lb ed="#D" n="54" break="no"/>test; Aduertit inquam, quod impotentia
+              conse<lb ed="#D" n="55" break="no"/>quendi diuersa appetibilia simul intelligi potest
+              du<lb ed="#D" n="56" break="no"/>pliciter. Primo ex parte appetibilium, quia scilicet
+              <lb ed="#D" n="57"/>implicat contradictionem ea simul haberi, v. g.
+              <lb ed="#D" n="58"/>quod sit hodie &amp; cras simul. Alio modo ex parte
+              <lb ed="#D" n="59"/>alicuius impedimenti vel defectus, quia licet non
+              <lb ed="#D" n="60"/>repugnat illa simul haberi, ego tamen non
+              pos<lb ed="#D" n="61" break="no"/>sum illa simul habere, vt si desiderem sanitatem,
+              <lb ed="#D" n="62"/>pulchritudinem, diuitias, &amp; alia huiusmodi, quae
+              <lb ed="#D" n="63"/>mihi deficiunt. Ait ergo, quod litera Diui Thomae
+              <lb ed="#D" n="64"/>non primo sed secundo modo intelligenda est:
+              con<lb ed="#D" n="65" break="no"/>sistit enim pax in vnione appetibilium simpliciter
+              <lb ed="#D" n="66"/>possibilium, a quorum consequutione deficiens
+              ap<lb ed="#D" n="67" break="no"/>petitus pacem non habet.
+            </p>
+            <p xml:id="dbzsth-c23eqr-d1e236">
+              <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Notat secundo circa solutionem ad primum,
+              <lb ed="#D" n="69"/>quod ad pacem vnius cum altero requiruntur ex
+              <lb ed="#D" n="70"/>Augustino duo, scilicet, concordia &amp; ordo
+              vtrius<lb ed="#D" n="71" break="no"/>que concordantis, quo vterque in suis
+              imperturba<lb ed="#D" n="72" break="no"/>tus maneat; &amp; propterea si vi aut metu fiat
+              con<lb ed="#D" n="73" break="no"/>cordia, non est pax; &amp; ideo vulgo dicitur, est pax
+              <lb ed="#D" n="74"/>sed mala voluntas, quoniam est tunc concordia
+              <lb ed="#D" n="75"/>non contra id, quod homo magis vellet, ac per hoc
+              <lb ed="#D" n="76"/>restat voluntas ad frangendam pacem, cui
+              consen<lb ed="#D" n="77" break="no"/>tit, vt perueniat ad id, quod magis vellet.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c23eqr-Dd1e264">
+          <head xml:id="dbzsth-c23eqr-Hd1e266">Articulus 2</head>
+          <head xml:id="dbzsth-c23eqr-Hd1e268" type="question-title">Utrum omnia appetant pacem</head>
+          <p xml:id="dbzsth-c23eqr-d1e271">
+            <lb ed="#D" n="78"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="79"/>Vtrum omnia appetant pacem?
+          </p>
+          <div xml:id="dbzsth-c23eqr-Dd1e278">
+            <head xml:id="dbzsth-c23eqr-Hd1e280">Summa textus</head>
+            <p xml:id="dbzsth-c23eqr-d1e282">
+              <lb ed="#D" n="80"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c23eqr-d1e287">
+              <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est vnica. Necesse est, quodomne appetens
+              <lb ed="#D" n="82"/>appetat pacem. Ratio est. Quia omne appetens
+              ap<lb ed="#D" n="83" break="no"/>petit, tranquille &amp; sine impedimento peruenire
+              <lb ed="#D" n="84"/>ad id quod appetit: sed in hoc consistit ratiopacis, ergo
+              om<lb ed="#D" n="85" break="no"/>ne appetens appetit pacem.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c23eqr-Dd1e303">
+          <head xml:id="dbzsth-c23eqr-Hd1e305">Articulus 3</head>
+          <head xml:id="dbzsth-c23eqr-Hd1e307" type="question-title">Utrum pax sit proprius effectus caritatis</head>
+          <p xml:id="dbzsth-c23eqr-d1e310">
+            <lb ed="#D" n="86"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="87"/>Vcrum pax sit proprius effectus charitatis?
+          </p>
+          <div xml:id="dbzsth-c23eqr-Dd1e317">
+            <head xml:id="dbzsth-c23eqr-Hd1e319">Summa textus</head>
+            <p xml:id="dbzsth-c23eqr-d1e321">
+              <lb ed="#D" n="88"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c23eqr-d1e326">
+              <lb ed="#D" n="89"/>Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c23eqr-Dd1e332">
+            <head xml:id="dbzsth-c23eqr-Hd1e334">Commentarium</head>
+            <p xml:id="dbzsth-c23eqr-d1e336">
+              <lb ed="#D" n="90"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c23eqr-d1e341">
+              <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="initial"/> Nota solutionem ad secundum argumentum,
+              <lb ed="#D" n="92"/>vbi docet, quomodo cum concordia
+              volun<lb ed="#D" n="93" break="no"/>tatum, &amp; pace stat dissensio opinionum ex parte
+              in<lb ed="#D" n="94" break="no"/>tellectus, eo quod pax facit concordiam
+              appeti<lb ed="#D" n="95" break="no"/>tuum non intellectionum. Aduerte etiam, quod
+              <lb ed="#D" n="96"/>non est de necessitate amicitiae quod amicus
+              sem<lb ed="#D" n="97" break="no"/>per concordet amico in rebus minoris momenti.
+              <lb ed="#D" n="98"/>Quemadmodum &amp; ipse Deus non desinit esse
+              ami<lb ed="#D" n="99" break="no"/>cus propter venialia peccata.
+            </p>
+            <p xml:id="dbzsth-c23eqr-d1e364">
+              <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Nota etiam solutionem ad tertium, in qua est
+              op<lb ed="#D" n="101" break="no"/>tima expositio illius Isaiae 22. opus iustitiae est pax.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c23eqr-Dd1e374">
+          <head xml:id="dbzsth-c23eqr-Hd1e376">Articulus 4</head>
+          <head xml:id="dbzsth-c23eqr-Hd1e378" type="question-title">Utrum pax sit virtus</head>
+          <p xml:id="dbzsth-c23eqr-d1e381">
+            <lb ed="#D" n="102"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="103"/>Fcrum pax sit virtus?
+          </p>
+          <div xml:id="dbzsth-c23eqr-Dd1e388">
+            <head xml:id="dbzsth-c23eqr-Hd1e390">Summa textus</head>
+            <p xml:id="dbzsth-c23eqr-d1e392">
+              <lb ed="#D" n="104"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c23eqr-d1e397">
+              <lb ed="#D" n="105"/>Conclusio est. Non est alia virtus, cuius paz sic actus
+              <lb ed="#D" n="106"/>proprius nisi charitas.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c23eqr-Dd1e405">
+            <head xml:id="dbzsth-c23eqr-Hd1e407">Commentarium</head>
+            <p xml:id="dbzsth-c23eqr-d1e409">
+              <pb ed="#D" n="432"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c23eqr-Dd1e418">
+              <head xml:id="dbzsth-c23eqr-Hd1e420">Dubium 1</head>
+              <head xml:id="dbzsth-c23eqr-Hd1e422" type="question-title">An pax sit actus</head>
+              <p xml:id="dbzsth-c23eqr-d1e425">
+                <lb ed="#D" n="2"/><milestone ed="#D" unit="p" rend="initial"/> Dubitari potest in hoc articulo, an pax sit actus.
+                <lb ed="#D" n="3"/>Nam Diuus Thomas dicit, quod est actus
+                <lb ed="#D" n="4"/>charitatis sicut gaudium. Alijs vero videtur
+                proba<lb ed="#D" n="5" break="no"/>bilius, quod pax est in nobis id quod sanitas in
+                ani<lb ed="#D" n="6" break="no"/>mali, quae non est aliqua qualitas distincta a
+                con<lb ed="#D" n="7" break="no"/>cordia quatuor humorum &amp; aliarum qualitatum,
+                <lb ed="#D" n="8"/>sed sanitas est ipsa proportio qualitatum: ita pax
+                <lb ed="#D" n="9"/>est ipsa concordia &amp; proportio appetituum &amp;
+                virtu<lb ed="#D" n="10" break="no"/>tum intra se. Et ipse Diuus Thomas in articulo
+                <lb ed="#D" n="11"/>3. ad tertium, docet pacem esse vnionem
+                appetiti<lb ed="#D" n="12" break="no"/>uarum inclinationum. Et quoniam amor est virtus
+                <lb ed="#D" n="13"/>vnitiua, &amp; ex charitate Dei dimanant virtutes in
+                <lb ed="#D" n="14"/>nobis, per quas appetitiuae inclinationes
+                concor<lb ed="#D" n="15" break="no"/>dant, &amp; proportionantur fini; ideo sanitas
+                spiritua<lb ed="#D" n="16" break="no"/>lis dicitur effectus charitatis, non quia pax sit
+                a<lb ed="#D" n="17" break="no"/>ctus elicitus a charitate, sed quia consequitur ad
+                <lb ed="#D" n="18"/>actum charitatis. Et ita intelligunt Diuum
+                Tho<lb ed="#D" n="19" break="no"/>mam, cum dicit, quod pax est actus charitatis,
+                <lb ed="#D" n="20"/>quod loquatur causaliter, quam intelligentiam
+                se<lb ed="#D" n="21" break="no"/>quitur Casetanus in hoc loco.
+              </p>
+              <p xml:id="dbzsth-c23eqr-d1e472">
+                <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Denique obseruanda est doctrina D. Thomae
+                <lb ed="#D" n="23"/>in tota ista quaestione &amp; praecedenti a viris
+                spiri<lb ed="#D" n="24" break="no"/>tualibus &amp; maxime a verbi Dei concionatoribus,
+                <lb ed="#D" n="25"/>quando de gaudio &amp; pace spiritualibus agendum
+                <lb ed="#D" n="26"/>fuerit.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

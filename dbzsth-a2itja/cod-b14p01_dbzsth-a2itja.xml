@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 22</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 22</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="260"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2itja"><!-- p1q22 -->
+        <head xml:id="dbzsth-a2itja-Hd1e101">Quaestio 22</head>
+        <head xml:id="dbzsth-a2itja-Hd1e103" type="question-title">De providentia Dei</head>
+        <p xml:id="dbzsth-a2itja-d1e106">
+          <lb ed="#D" n="46"/>QVAESTIO XXII.
+          <lb ed="#D" n="47"/>De prouidentia Dei.
+        </p>
+        <div xml:id="dbzsth-a2itja-Dd1e113">
+          <head xml:id="dbzsth-a2itja-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a2itja-Hd1e117" type="question-title">Utrum providentia Deo conveniat</head>
+          <p xml:id="dbzsth-a2itja-d1e120">
+            <lb ed="#D" n="48"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="49"/>Vtrum prouidentia Deo conueniat?
+          </p>
+          <div xml:id="dbzsth-a2itja-Dd1e127">
+            <head xml:id="dbzsth-a2itja-Hd1e129">Summa textus</head>
+            <p xml:id="dbzsth-a2itja-d1e131">
+              <lb ed="#D" n="50"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e136">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio prima est affirmatiua. Ratio est
+              de<lb ed="#D" n="52" break="no"/>sumpta ex definitione prouidentiae Est enim
+              <lb ed="#D" n="53"/>prouidentia ratio ordinandorum in finem,
+              <lb ed="#D" n="54"/>sed in Deo est ratio omnium ordinandorum
+              <lb ed="#D" n="55"/>in finem, ergo in Deo est prouidentia.
+              Pro<lb ed="#D" n="56" break="no"/>batur minor. Quia Deus est causa totius boni vniuersi, cuius
+              <lb ed="#D" n="57"/>perfectio est ordo rerum in finem vltimum, ergo in Deo
+              pra<lb ed="#D" n="58" break="no"/>existit ratio huius ordinis, cum sit agens per intellectum.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e157">
+              <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. In Deo non est prouidentia circa
+              seip<lb ed="#D" n="60" break="no"/>sum, nec circa suos actas. Ratio est. Quia Deus non est
+              ordi<lb ed="#D" n="61" break="no"/>nabilis in finemi.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e167">
+              <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio ad tertium. Prouidentia est in
+              inrelle<cb ed="#D" n="b"/><lb ed="#D" n="63" break="no"/>du, sed praesuppomnit voluntatem finis. Natio est. Quia actus
+              <lb ed="#D" n="64"/>circa media ordinanda in finem, praesupponit actum circa
+              <lb ed="#D" n="65"/>finem. Hac conclusio intelligitur secundum modum nostrae
+              <lb ed="#D" n="66"/>cognitionis. Nam in Deo idem actus est voluntatis, &amp;
+              in<lb ed="#D" n="67" break="no"/>tellectus, &amp; circa media, &amp; circa finem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2itja-Dd1e186">
+            <head xml:id="dbzsth-a2itja-Hd1e188">Commentarium</head>
+            <p xml:id="dbzsth-a2itja-d1e190">
+              <lb ed="#D" n="68"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e195">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="initial"/> De materia huius quaestionis vide Diuum
+              Tho<lb ed="#D" n="70" break="no"/>mam 5. cont. gent. a capit. 71. &amp; de veritate.
+              <lb ed="#D" n="71"/>quaestione 5. D. Ambro. libro primo officiorum,
+              <lb ed="#D" n="72"/>capit. 13. 14. &amp; 15. D. Chrysost. hom 9. &amp; 10. ad
+              <lb ed="#D" n="73"/>populum, &amp; in libris de prouidentia.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e209">
+              <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Ante omnia circa nomen prouidentiae
+              notan<lb ed="#D" n="75" break="no"/>dum est ex Durando in 1. Sentent. distinct. 39
+              quae<lb ed="#D" n="76" break="no"/>stio. 3. quod in Deo distinguuntur a nobis isti actus,
+              <lb ed="#D" n="77"/>scientia, dispositio, prouidentia, praedestinatio,
+              gu<lb ed="#D" n="78" break="no"/>bernatio, differentes secundum nostrum modum
+              <lb ed="#D" n="79"/>intelligendi. Nam nomine scientiae intelligimus
+              <lb ed="#D" n="80"/>cognitionem rerum, &amp; nihil aliud. Dispositio vero
+              <lb ed="#D" n="81"/>addit rationem ordinis futuri in rebus respectu
+              <lb ed="#D" n="82"/>ipsarum, &amp; inter seipsas, verbi gratia, quod terra
+              <lb ed="#D" n="83"/>sit in loco infimo, &amp; caelum sursum. Prouidentia
+              <lb ed="#D" n="84"/>addit supra dispositionem respectum ad finem
+              vl<lb ed="#D" n="85" break="no"/>timum. Praedestinatio vero respectum an finem
+              <lb ed="#D" n="86"/>supernaturalis beatitudinis. Gubernatio vero est
+              <lb ed="#D" n="87"/>executio dispositionis, &amp; prouidentiae, &amp;
+              praede<lb ed="#D" n="88" break="no"/>stinationis. Vnde gubernatio non est aeterna, sed
+              <lb ed="#D" n="89"/>coepit initio temporis.
+            </p>
+            <div xml:id="dbzsth-a2itja-Dd1e247">
+              <head xml:id="dbzsth-a2itja-Hd1e249">Dubium 1</head>
+              <head xml:id="dbzsth-a2itja-Hd1e251" type="question-title">An pertineat ad rationem providentiae ut sit non tantum ratio ordinis mediorum ad finem, sed assecutionis etiam ipsius finis</head>
+              <p xml:id="dbzsth-a2itja-d1e254">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Dubium est in hoc articulo, an pertineat ad
+                ra<lb ed="#D" n="91" break="no"/>tionem prouidentiae, vt sit non tantum ratio
+                ordi<lb ed="#D" n="92" break="no"/>nis mediorum ad finem, sed assequutionis etiam
+                <lb ed="#D" n="93"/>ipsius finis.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e266">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo, &amp; probatur, quod
+                prouiden<lb ed="#D" n="95" break="no"/>tia non includat rationem assequutionis finis, siue
+                <lb ed="#D" n="96"/>euentus intenti. Nam D. Thom, quaest. e. de
+                ve<lb ed="#D" n="97" break="no"/>ritate ita tenet expresse in articulo primo.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e278">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Si homo habet perfecte
+                ra<lb ed="#D" n="99" break="no"/>tionem ordinis mediorum conuenientium ad
+                <lb ed="#D" n="100"/>assecutionem finis, non dicitur improuidus si
+                ad<lb ed="#D" n="101" break="no"/>hibitis illis medijs non sequatur euentus, ergo.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e291">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Prouidentia est pars
+                pruden<lb ed="#D" n="103" break="no"/>tiae potissima, sed prudentia solum est de medijs
+                <lb ed="#D" n="104"/>ad finem, &amp; de illis solum praecipit, ergo &amp;
+                proui<lb ed="#D" n="105" break="no"/>dentia.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e303">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Deus habet prouidentiam
+                <lb ed="#D" n="107"/>respectu reproborum in ordine ad vltimum finem,
+                <lb ed="#D" n="108"/>&amp; tamen illi non assequuntur finem, ergo
+                proui<lb ed="#D" n="109" break="no"/>dentia non est ratio assequutionis finis.
+                Conse<lb ed="#D" n="110" break="no"/>quentia patet. Quia alias esset imperfecta
+                proui<lb ed="#D" n="111" break="no"/>dentia Dei circa reprobos. Minor autem probatur.
+                <lb ed="#D" n="112"/>Quia Deus tribuit illis omnia media necessaria ad
+                <lb ed="#D" n="113"/>finem.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e324">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Propter haec argumenta aliqui sequuntur hanc
+                <lb ed="#D" n="115"/>sententiam. Sed Caietanus hoc loco, quem
+                sequun<lb ed="#D" n="116" break="no"/>tur vniuersi doctores graues nostri temporis,
+                sequi<lb ed="#D" n="117" break="no"/>tur oppositam sententiam.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e336">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> Vnde sit nobis prima conclusio. Si prouidentia
+                <lb ed="#D" n="119"/>consideretur secundum rationem simpliciter
+                per<lb ed="#D" n="120" break="no"/>fectam prouidentiae, includit intrinsece non solum
+                <lb ed="#D" n="121"/>ationem mediorum conuenientium ad finem, sed
+                <lb ed="#D" n="122"/>ctiam rationem certae efficaciae mediorum ad
+                asse<lb ed="#D" n="123" break="no"/>quendum finem. Probatur primo. Quia alias
+                im<lb ed="#D" n="124" break="no"/>perfecta est prouidentia, &amp; inefficax, &amp; omnia
+                me<lb ed="#D" n="125" break="no"/>dia frustra sunt apposita.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e357">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Ex quo sequitur, quod cum diuina prouidentia
+                <lb ed="#D" n="127"/>sit perfectissima, ad illam pertinet intrinsece, vt sit
+                <lb ed="#D" n="128"/>ratio assequutionis finis. Et sic orat Ecclesia, Deus
+                <lb ed="#D" n="129"/>cuius prouidentia in sui dispositione non fallitur,
+                <lb ed="#D" n="130"/>te supplices exoramus, vt noxia cuncta submoueas.
+                <pb ed="#D" n="261"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>&amp; omnia nobis profutura concedas. Secundo
+                pro<lb ed="#D" n="2" break="no"/>batur. Nam prouidentia simpliciter loquendo est
+                <lb ed="#D" n="3"/>ratio mediorum ordinandorum in vltimum finem,
+                <lb ed="#D" n="4"/>sed ipsa assequutio finis etiam ordinatur ad finem
+                <lb ed="#D" n="5"/>vltimum, scilicet ad diuinam bonitatem, verbi gratia
+                <lb ed="#D" n="6"/>tia visio ordinatur ad Deum, ergo etiam includit
+                <lb ed="#D" n="7"/>diuina prouidentia rationem assequutionis finis
+                <lb ed="#D" n="8"/>vltimi.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e393">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Si prouidentia
+                considere<lb ed="#D" n="10" break="no"/>tur, vt est in homine cum quadam imperfectione,
+                <lb ed="#D" n="11"/>non necesse est, vt sit ratio assequutionis finis, &amp;
+                <lb ed="#D" n="12"/>euentus, qui realiter sequatur: sed sufficit, vr in
+                <lb ed="#D" n="13"/>aestimatione hominis prudentis illa sint media
+                con<lb ed="#D" n="14" break="no"/>uenientia, &amp; sufficientia ad finem. Quod autem
+                <lb ed="#D" n="15"/>impediri possint praeter intentionem operantis,
+                <lb ed="#D" n="16"/>non tollit rationem humanae prouidentiae. Et sic
+                <lb ed="#D" n="17"/>dicitur Sapien. 9. Cogitationes enim mortalium
+                <lb ed="#D" n="18"/>timidae, &amp; incertae prouidentiae nostrae.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e419">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta in oppositum respondetur.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e425">
+                <lb ed="#D" n="20"/>Ad primum, quod D Thom. mutauit hic
+                sen<lb ed="#D" n="21" break="no"/>tentiam, vr etiam patet libro 3. cont. gent. cap. 94
+                <lb ed="#D" n="22"/>vbi ait, quod prouidentia est ratio ordinis in finem
+                <lb ed="#D" n="23"/>quoad vtrumque. Respondetur secundo, quod
+                lo<lb ed="#D" n="24" break="no"/>quitur de humana prouidentaa.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e438">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum, &amp; tertium respondetur, quod
+                <lb ed="#D" n="26"/>probant secundam conclusionem.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e446">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod sicut Deus
+                <lb ed="#D" n="28"/>simpliciter loquendo non habet voluntatem, vt
+                <lb ed="#D" n="29"/>reprobi saluentur: ita neque simpliciter loquendo
+                <lb ed="#D" n="30"/>habet prouidentiam respectu illorum circa
+                vlti<lb ed="#D" n="31" break="no"/>mum finem beatitudinis, vt illum assequantur.
+                <lb ed="#D" n="32"/>Non enim minus efficax est diuina prouidentia,
+                <lb ed="#D" n="33"/>quam diuina voluntas. Caeterum habet
+                prouiden<lb ed="#D" n="34" break="no"/>tiam circa illos, qui non saluabuntur ordinans
+                per<lb ed="#D" n="35" break="no"/>missionem peccatorum illorum ad ostensionem
+                <lb ed="#D" n="36"/>iustitiae suae: &amp; hic finis infallibiliter eueniet, qui
+                <lb ed="#D" n="37"/>praeterea ordinatur ad ostensionem maioris
+                mise<lb ed="#D" n="38" break="no"/>ricordiae erga praedestinatos.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e476">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Circa secundam conclusionem D. Thomae
+                ad<lb ed="#D" n="40" break="no"/>uertendum est, quod quamuis Deus non habeat
+                <lb ed="#D" n="41"/>prouidentiam circa seipsum, aut circa suam
+                boni<lb ed="#D" n="42" break="no"/>tatem, potest tamen dici habere prouidentiam
+                cir<lb ed="#D" n="43" break="no"/>ca manifestationem suae bonitatis, &amp; gloriae,
+                <lb ed="#D" n="44"/>quatenus in illo est ratio mediorum
+                conuenien<lb ed="#D" n="45" break="no"/>tium ad assequutionem huiusmodi
+                manifesta<lb ed="#D" n="46" break="no"/>tionis.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2itja-Dd1e500">
+          <head xml:id="dbzsth-a2itja-Hd1e502">Articulus 2</head>
+          <head xml:id="dbzsth-a2itja-Hd1e504" type="question-title">Utrum omnia sint subiecta divinae providentiae</head>
+          <p xml:id="dbzsth-a2itja-d1e507">
+            <lb ed="#D" n="47"/>ARTICVLVIS SECVNDVS.
+            <lb ed="#D" n="48"/>Etrum omnia sint subiecta diuinae prouidentiae.
+          </p>
+          <div xml:id="dbzsth-a2itja-Dd1e514">
+            <head xml:id="dbzsth-a2itja-Hd1e516">Summa textus</head>
+            <p xml:id="dbzsth-a2itja-d1e518">
+              <lb ed="#D" n="49"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e523">
+              <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est omnia subijciuntur diuinae
+              prouiden<lb ed="#D" n="51" break="no"/>tiae non solum in vniuersali, sed etiam in singulari.
+              <lb ed="#D" n="52"/>prima ratio est Quia causalitas Dei se extendit
+              <lb ed="#D" n="53"/>ad omnia, ergo cum omne agens agat propter finem, necesse
+              <lb ed="#D" n="54"/>est, vt in primo agente sit ratio ordinis omnium, quae sunt
+              <lb ed="#D" n="55"/>ad finem, quae ratio est prouidentia omnium. Secunda ratio.
+              <lb ed="#D" n="56"/>Quia Deus omnia cognoscit, vt supra dictum est, sed cognitio
+              <lb ed="#D" n="57"/>eius comparatur ad res, ficur cognitio artis ad artificiata,
+              <lb ed="#D" n="58"/>ergo sicut omnia artificiata subduntur ordini artis, ita omnia
+              <lb ed="#D" n="59"/>entia subduntur ordini diuino, quod est subyci diuinae
+              pro<lb ed="#D" n="60" break="no"/>uidentiae. Notanda sunt maxime solutiones
+              argumento<lb ed="#D" n="61" break="no"/>rum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2itja-Dd1e554">
+            <head xml:id="dbzsth-a2itja-Hd1e556">Commentarium</head>
+            <p xml:id="dbzsth-a2itja-d1e558">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="62"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e565">
+              <lb ed="#D" n="63"/>Circa istum articulum animaduertendum est
+              <lb ed="#D" n="64"/>conclusionem eius esse certam secundum
+              fi<lb ed="#D" n="65" break="no"/>dem catholicam, vt patet Sapien. 14 capit. Tua
+              au<lb ed="#D" n="66" break="no"/>tem prouidentia Pater ab initio cuncta gubernat,
+              <lb ed="#D" n="67"/>&amp; Sapientiae octauo, dicitur de diuina Sapientia.
+              <lb ed="#D" n="68"/>Attingit a fine, vsque ad finem fortiter, &amp;
+              dispo<lb ed="#D" n="69" break="no"/>nit omnia suauiter. Eandem conclusionem probat
+              <lb ed="#D" n="70"/>Augustin libro quinto super Genesim ad literam,
+              <lb ed="#D" n="71"/>capitulo vigesimoprimo, &amp; probat ex illo Psal. 148.
+              <lb ed="#D" n="72"/>ignis, grando nix glacies spiritus procellarum. quae
+              <lb ed="#D" n="73"/>faciunt verbum eius. Vbi ea, quae videntur nobis
+              <lb ed="#D" n="74"/>fortuita &amp; casualia, asseruntur subiecta diuinae
+              pro<lb ed="#D" n="75" break="no"/>uidentiae. Et Psalm. 146. Qui dat iumentis escam
+              <lb ed="#D" n="76"/>iptorum, &amp; pullis coruorum in tempore suo.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e598">
+              Item
+              <lb ed="#D" n="77"/>Matthae. 6. capit. Respicite volatilia ca li, quoniam
+              <lb ed="#D" n="78"/>non serunt, neque metunt, neque congregant in
+              <lb ed="#D" n="79"/>horrea, &amp; Pater vester caelestis pascit illa. Et simile
+              <lb ed="#D" n="80"/>habetur Luc. 12. In quo loco asserit Christus haec
+              <lb ed="#D" n="81"/>minutissima diuinae prouidentiae subijci. Ex qua
+              <lb ed="#D" n="82"/>consideratione, vt refert Augustinus libro decimo
+              <lb ed="#D" n="83"/>de ciuitate capitulo decimo quarto. Plotinus
+              Pla<lb ed="#D" n="84" break="no"/>tonicus, qui libros quatuor de prouidentia scripsit,
+              <lb ed="#D" n="85"/>probat diuinam prouidentiam, vsque ad
+              minutis<lb ed="#D" n="86" break="no"/>sima quaeque se extendere, in libris quatuor de
+              <lb ed="#D" n="87"/>prouidentia Dei. Quam sententiam sequutus fuit
+              <lb ed="#D" n="88"/>Proculus Platonicus, &amp; vt multi aiunt ipse Plato
+              <lb ed="#D" n="89"/>in Epynomide, quamuis Diuus Thomas in
+              arti<lb ed="#D" n="90" break="no"/>culo tertio non arbitretur, ita Platonem sensisse,
+              <lb ed="#D" n="91"/>(ed potius opinatum fuisse prouidentia demonum,
+              <lb ed="#D" n="92"/>&amp; non Dei haec infima gubernari. Id quod Plato
+              <lb ed="#D" n="93"/>videtur insinuare libro decimo de legibus Et
+              tan<lb ed="#D" n="94" break="no"/>dem haec sententia est omnium sanctorum
+              docto<lb ed="#D" n="95" break="no"/>rum contra Philosophos circa diuinam
+              prouiden<lb ed="#D" n="96" break="no"/>tiam varijs modis errantes. Vide D. Ambrosium
+              <lb ed="#D" n="97"/>vbi supra, &amp; D. Augustin, libro quinto de
+              ciuita<lb ed="#D" n="98" break="no"/>te, a capit. 9. lib. 7. capit. 29. &amp; 3c. libro 3. de libero
+              <lb ed="#D" n="99"/>arbitrio, capitulo secundo, &amp; Origen. hom. 3. super
+              <lb ed="#D" n="100"/>Genesim, &amp; D. Hierony mum super capit. 32.
+              Iere<lb ed="#D" n="101" break="no"/>miae super illa verba, Deus vniuersae carnis.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e655">
+              <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Ex quo sequitur D. Hieronymo super Abacuch
+              <lb ed="#D" n="103"/>capitulo primo, vbi videtur negare Dei
+              prouiden<lb ed="#D" n="104" break="no"/>tiam circa haec inferiora, non ex propria sententia
+              <lb ed="#D" n="105"/>fuisse loquutum, sed iuxta aliorum opinionem,
+              <lb ed="#D" n="106"/>quorum sententias referre solet in suis
+              commenta<lb ed="#D" n="107" break="no"/>rijs non definiens verae an falsae sint. Ira respondet
+              <lb ed="#D" n="108"/>ipsemet Hieronvmus Ruffino, libro primo contra
+              <lb ed="#D" n="109"/>Ruffinum, &amp; hoc aduertatur maxime ad
+              excusan<lb ed="#D" n="110" break="no"/>dum Diuum Hieronymum. In cuius scriptis multa
+              <lb ed="#D" n="111"/>saepe dicta non satis tuta reperiuntur.
+            </p>
+            <div xml:id="dbzsth-a2itja-Dd1e681">
+              <head xml:id="dbzsth-a2itja-Hd1e683">Dubium 1</head>
+              <head xml:id="dbzsth-a2itja-Hd1e685" type="question-title">An peccata subiiciantur divinae providentiae</head>
+              <p xml:id="dbzsth-a2itja-d1e688">
+                <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur autem principaliter in hoc
+                articu<lb ed="#D" n="113" break="no"/>lo, an peccata subijciantur diuinae
+                proui<lb ed="#D" n="114" break="no"/>dentiae.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e698">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo pro parte affirmatiua. Deus
+                <lb ed="#D" n="116"/>habet praescientiam peccatorum, ergo habet
+                pro<lb ed="#D" n="117" break="no"/>uidentiam. Prob. conseque Quia alias Deus
+                cognos<lb ed="#D" n="118" break="no"/>ceret aliquid sibi casuale, &amp; fortuitum.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e710">
+                <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo Deus ab aeterno prouidit &amp;
+                <lb ed="#D" n="120"/>ordinauit exercere iustitiam vindicatiuam
+                punien<lb ed="#D" n="121" break="no"/>do peccata: sed hoc non potest exerceri, nisi sint
+                <lb ed="#D" n="122"/>peccata, ergo Deus prouidit futura peccata, vt
+                o<lb ed="#D" n="123" break="no"/>stenderet iustitiam suam. Confirmatur. Quia sicut
+                <lb ed="#D" n="124"/>Deus prouidit merita iustorum, yt coronarentur
+                <lb ed="#D" n="125"/>ita videtur prouidisse aliorum demerita, vt iuste
+                <lb ed="#D" n="126"/>punirentur. Confirmatur secundo ex illo, quod
+                <lb ed="#D" n="127"/>dicit Apostolus ad Rom. 9. Dicit enim scriptura
+                <lb ed="#D" n="128"/>Pharaoni, quia in hoc ipsum excitaui te, vt
+                osten<lb ed="#D" n="129" break="no"/>dam in te virtutem meam, &amp; vt annuncietut
+                no<pb ed="#D" n="262"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>men meum in vniuersa terra. Ergo cuius vult
+                mi<lb ed="#D" n="2" break="no"/>seretur, &amp; quem vult indurat. Igitur Deus habet
+                <lb ed="#D" n="3"/>prouidentiam indurationis, quod est maximum
+                <lb ed="#D" n="4"/>peccatum.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e749">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Sed in oppositum est, quod prouidentia est
+                <lb ed="#D" n="6"/>circa res, quae cadunt sub electione voluntatis, aut
+                <lb ed="#D" n="7"/>sunt volitae ex intentione voluntatis: sed voluntas
+                <lb ed="#D" n="8"/>diuina non est peccatorum, ergo neque
+                proui<lb ed="#D" n="9" break="no"/>dentia.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e763">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Secundo haec eadem pars negatiua colligitur
+                <lb ed="#D" n="11"/>ex ratione D. Thomae. Nam si ex causalitate diuina
+                <lb ed="#D" n="12"/>respectu omnium colligitur Dei prouidentia
+                res<lb ed="#D" n="13" break="no"/>pectu omnium rerum, sequitur, quod Deus non
+                <lb ed="#D" n="14"/>prouideat peccata, siquidem non causat peccata.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e777">
+                <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Prouidentia est ratio in mente, diuina
+                <lb ed="#D" n="16"/>existens, per quam res ordinantur in vltimum
+                fi<lb ed="#D" n="17" break="no"/>nem: sed peccata secundum se sunt recessus ab
+                or<lb ed="#D" n="18" break="no"/>dine vltimi finis, ergo secundum se non cadunt sub
+                <lb ed="#D" n="19"/>diuina prouidentia.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e791">
+                <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Pro decisione huius difficultatis sit prima
+                con<lb ed="#D" n="21" break="no"/>clusio. Si peccatum consideretur secundum se,
+                im<lb ed="#D" n="22" break="no"/>plicat contradictionem, vt cadat sub diuina
+                pro<lb ed="#D" n="23" break="no"/>uidentia, vt bene demonstrant argumenta facta
+                <lb ed="#D" n="24"/>pro parte negatiua.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e805">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Si peccatum consideretur
+                <lb ed="#D" n="26"/>in quantum est quoddam ens, &amp; actus quidam
+                <lb ed="#D" n="27"/>realis, cadit sub diuina prouidentia, sicut sub
+                di<lb ed="#D" n="28" break="no"/>uina causalitate. Est enim Deus causa actus, qui est
+                <lb ed="#D" n="29"/>peccatum, quamuis non sit causa peccati.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e819">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Si peccatum consideretur
+                <lb ed="#D" n="31"/>quatenus permissum a Deo propter maius
+                bo<lb ed="#D" n="32" break="no"/>num, cadit sub diuina prouidentia, sicut sub
+                diui<lb ed="#D" n="33" break="no"/>na voluntate quae vult permittere peccatum
+                ordi<lb ed="#D" n="34" break="no"/>nans directe permissionem ad maius bonum, vt
+                <lb ed="#D" n="35"/>optime explicat D. Thom. in solutione ad
+                secun<lb ed="#D" n="36" break="no"/>dum. Circa quam solutionem vide Caietanum in
+                <lb ed="#D" n="37"/>hoc loco optime explicantem quanta bona
+                defuis<lb ed="#D" n="38" break="no"/>sent in vniuerso, nisi Deus permisisset peccatum.
+                <lb ed="#D" n="39"/>Quorum maximum videtur esse hostia illa diuini
+                <lb ed="#D" n="40"/>suppositi in cruce peracta, per quam Deus
+                maxi<lb ed="#D" n="41" break="no"/>me honorificatus est. Sed de hac conclusione
+                am<lb ed="#D" n="42" break="no"/>plius dicemus in q. 23. ar. 3.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e852">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Notanda est valde doctrina D. Tho. in
+                solu<lb ed="#D" n="44" break="no"/>tione ad quartum. Vbi prouidentia hominis
+                po<lb ed="#D" n="45" break="no"/>nitur sub prouidentia Dei, sicut causa particularis
+                <lb ed="#D" n="46"/>ponitur sub vniuersali. Vnde non solum non
+                de<lb ed="#D" n="47" break="no"/>rogatur humanae prouidentiae, sed etiam ipsa inde
+                <lb ed="#D" n="48"/>participat rationem prouidentiae. De qua re
+                viden<lb ed="#D" n="49" break="no"/>dus est D. Aug. lib. 3. de libero arbitrio. cap. 2.
+              </p>
+              <p xml:id="dbzsth-a2itja-d1e871">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad quintum, vide eundem
+                <lb ed="#D" n="51"/>super Psal. 145. tom. 8.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2itja-Dd1e883">
+          <head xml:id="dbzsth-a2itja-Hd1e885">Articulus 3</head>
+          <head xml:id="dbzsth-a2itja-Hd1e887" type="question-title">Utrum Deus immediate provideat omnibus rebus</head>
+          <p xml:id="dbzsth-a2itja-d1e890">
+            <lb ed="#D" n="52"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="53"/>Vtrum Deus immediate prouideat omnibus
+            <lb ed="#D" n="54"/>rebus?
+          </p>
+          <div xml:id="dbzsth-a2itja-Dd1e899">
+            <head xml:id="dbzsth-a2itja-Hd1e901">Summa textus</head>
+            <p xml:id="dbzsth-a2itja-d1e903">
+              <lb ed="#D" n="55"/>SVMMA TEXTVS
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e908">
+              <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Quantum ad rationem rerum
+              proui<lb ed="#D" n="57" break="no"/>sarum in finem Deus immediate omnibus prouidet.
+              <lb ed="#D" n="58"/>Ratio est. Quia solus ipse in suo intellectu habet
+              ra<lb ed="#D" n="59" break="no"/>tionem omnium.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e920">
+              <lb ed="#D" n="60"/>Secunda conclusio. Quantum ad executionem huius
+              ordi<lb ed="#D" n="61" break="no"/>nis Deus non immediate, idest se solo prouidet omnibus rebus.
+              <lb ed="#D" n="62"/>Ratio est. Quia quadam inferiora gubernat per superiora
+              <lb ed="#D" n="63"/>non propter defectum sua virtutis, sed propter abundantiam
+              <lb ed="#D" n="64"/>suae bonitatis, vt dignitatem causalitatis etiam creaturis
+              <lb ed="#D" n="65"/>communicaret.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2itja-Dd1e937">
+            <head xml:id="dbzsth-a2itja-Hd1e939">Commentarium</head>
+            <p xml:id="dbzsth-a2itja-d1e941">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="66"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e948">
+              <lb ed="#D" n="67"/>Circa primam conclusionem notandum est
+              <lb ed="#D" n="68"/>primo, quod in Christo domino est quidem
+              <lb ed="#D" n="69"/>scientia omnium, quae Deus scit notitia intuitiua,
+              <lb ed="#D" n="70"/>non tamen est in illo ratio practica omnium
+              isto<lb ed="#D" n="71" break="no"/>rum: Quia neque caelos creauit, neque prouidet
+              <lb ed="#D" n="72"/>motus ipsorum. Sed tamen effectuum
+              pertinen<lb ed="#D" n="73" break="no"/>tium per se ad ordinem gratiae respectu hominum
+              <lb ed="#D" n="74"/>prouidentiam habet, &amp; causa moralis est omnium
+              <lb ed="#D" n="75"/>illorum, quatenus meruit, vt ita fierent, &amp;
+              ordina<lb ed="#D" n="76" break="no"/>rentur omnes isti effectus, quamuis non sit causa
+              <lb ed="#D" n="77"/>principalis efficiens omnium illorum effectuum
+              si<lb ed="#D" n="78" break="no"/>cut non est causa gratiae efficiens principalis, sed
+              <lb ed="#D" n="79"/>instrumentalis.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e979">
+              <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est secundo, quod particula illa
+              <lb ed="#D" n="81"/>immediate dupliciter potest accipi. Vno modo
+              ex<lb ed="#D" n="82" break="no"/>clusiue, ita scilicet quod excludat omnia media. Altero
+              <lb ed="#D" n="83"/>modo, quod idem sit atque intime, &amp; absque
+              de<lb ed="#D" n="84" break="no"/>pendentia a causis medijs, etiam si concurrant
+              cau<lb ed="#D" n="85" break="no"/>sae mediae. Conclusiones ergo D. Thomae
+              manife<lb ed="#D" n="86" break="no"/>stissimae sunt, si particula immediate accipiatur
+              ex<lb ed="#D" n="87" break="no"/>clusiue. Caeterum cum veritate secundae
+              conclusio<lb ed="#D" n="88" break="no"/>nis vere stat, quod Deus operetur in omnibus
+              re<lb ed="#D" n="89" break="no"/>bus immediate immediatione virtutis, &amp; suppositi,
+              <lb ed="#D" n="90"/>si immediate accipiatur secundo modo, non autem
+              <lb ed="#D" n="91"/>exclusiue, vt ostendimus supra quaest S. de
+              existen<lb ed="#D" n="92" break="no"/>tia Dei in rebus. Qui sicut immediate adest
+              omni<lb ed="#D" n="93" break="no"/>bus rebus, ita intime operatur in omnibus, scilicet
+              <lb ed="#D" n="94"/>absque dependentia mediarum causarum.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2itja-Dd1e1017">
+          <head xml:id="dbzsth-a2itja-Hd1e1019">Articulus 4</head>
+          <head xml:id="dbzsth-a2itja-Hd1e1021" type="question-title">Utrum providentia rebus provisis necessitatem imponat</head>
+          <p xml:id="dbzsth-a2itja-d1e1024">
+            <lb ed="#D" n="95"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="96"/>Ftrum prouidentia rebus prouisis necessitatem
+            <lb ed="#D" n="97"/>imponat?
+          </p>
+          <div xml:id="dbzsth-a2itja-Dd1e1033">
+            <head xml:id="dbzsth-a2itja-Hd1e1035">Summa textus</head>
+            <p xml:id="dbzsth-a2itja-d1e1037">
+              <lb ed="#D" n="98"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e1042">
+              <lb ed="#D" n="99"/>Conclusio est vnica. Prouidentia diuina quibusdam
+              <lb ed="#D" n="100"/>rebus necessitatem imponit, non autem
+              omni<lb ed="#D" n="101" break="no"/>bus.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2itja-Dd1e1052">
+            <head xml:id="dbzsth-a2itja-Hd1e1054">Commentarium</head>
+            <p xml:id="dbzsth-a2itja-d1e1056">
+              <lb ed="#D" n="102"/>COMMENTARIVEI.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e1061">
+              <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Ista conclusio &amp; eius ratio, &amp; tota doctrina
+              ar<lb ed="#D" n="104" break="no"/>ticuli nihil aliud est, quam confirmatio
+              om<lb ed="#D" n="105" break="no"/>nium quae dicta sunt quaest. 19. art. 8. Et quamuis
+              <lb ed="#D" n="106"/>Caietanus hoc in loco dubitationem arduam &amp;
+              <lb ed="#D" n="107"/>forte ab humano intellectu insolubilem videatur
+              <lb ed="#D" n="108"/>sibi proponere, nihilominus non est noua quaestio,
+              <lb ed="#D" n="109"/>neque differens ab illa, quam loco citato
+              discussi<lb ed="#D" n="110" break="no"/>mus, &amp; definiuimus.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e1082">
+              <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Sed tamen tria nobis videntur admiratione
+              di<lb ed="#D" n="112" break="no"/>gna in hoc commentario Caietani. Primum est
+              <lb ed="#D" n="113"/>eius modestia, pietas &amp; religio, dum docet
+              exem<lb ed="#D" n="114" break="no"/>plo suo, vt captiuemus intellectum in obsequium
+              <lb ed="#D" n="115"/>fidei, quando non conuincitur ratione ad
+              intelli<lb ed="#D" n="116" break="no"/>gendum, quomodo stent simul euitabilitas
+              contin<lb ed="#D" n="117" break="no"/>gentium effectuum, &amp; libertas humanorum actuum
+              <lb ed="#D" n="118"/>cum immutabilitate corundem, &amp; ineuitabilitate
+              <lb ed="#D" n="119"/>diuinae prouidentiae.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e1105">
+              <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> Secundum quod asserit est se non posse certa
+              <lb ed="#D" n="121"/>ratione intelligere, quomodo effectus sit
+              simplici<lb ed="#D" n="122" break="no"/>ter euitabilis secundum se, &amp; ineuitabilis
+              secun<lb ed="#D" n="123" break="no"/>dum quod est prouisus a Deo, quin potius videtur
+              <lb ed="#D" n="124"/>sibi, quod ratio conuincat, quod sit simpliciter
+              in<lb ed="#D" n="125" break="no"/>euitabilis effectus, euitabilis vero secundum quid.
+              <lb ed="#D" n="126"/>Quia inquit omnibus bene consideratis est
+              ineui<pb ed="#D" n="263"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>uabilis, co quod esse prouisum a Deo vincit
+              condi<lb ed="#D" n="2" break="no"/>tiones ipsius effectus secundum se.
+              Quemadmo<lb ed="#D" n="3" break="no"/>dum proiectio mercis tempore naufragij est
+              sim<lb ed="#D" n="4" break="no"/>pliciter volita, quia omnibus circunstantijs
+              consi<lb ed="#D" n="5" break="no"/>deratis est simpliciter volita, &amp; secundum quid est
+              <lb ed="#D" n="6"/>nolita, quatenus secundum seipsam proiectio
+              dis<lb ed="#D" n="7" break="no"/>plicebat.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e1142">
+              <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> Nobis tamen qui supra ostendimus, quod ex
+              <lb ed="#D" n="9"/>efficacia diuinae voluntatis &amp; prouidentiae non
+              de<lb ed="#D" n="10" break="no"/>struuntur conditiones effectuum secundum se,
+              <lb ed="#D" n="11"/>sed potius perficiuntur effectiue a diuina
+              volun<lb ed="#D" n="12" break="no"/>tate, non est inintelligibile, quomodo simpliciter
+              <lb ed="#D" n="13"/>dicantur euitabiles contingentes &amp; liberi effectus,
+              <lb ed="#D" n="14"/>quanquam supposita diuina prouidentia non
+              eui<lb ed="#D" n="15" break="no"/>tabuntur. Neque valet exemplum proiectionis
+              <lb ed="#D" n="16"/>mercium in mare. Quia proiect io dicit actum
+              de<lb ed="#D" n="17" break="no"/>terminatum cum omnibus suis circunstantijs, &amp;
+              <lb ed="#D" n="18"/>determinate volitume esse autem euitabilem
+              effe<lb ed="#D" n="19" break="no"/>ctum dicit potentiam secundum se sibi
+              conue<lb ed="#D" n="20" break="no"/>nientem. Si quid autem valet exemplum, solum
+              <lb ed="#D" n="21"/>concludit, quod simpliciter non euitabuntur
+              effe<lb ed="#D" n="22" break="no"/>ctus contingentes, neque actus liberi, quatenus
+              <lb ed="#D" n="23"/>cadunt sub diuina prouidentia.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e1180">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Tertium, quod inintelligibile prorsus, &amp; ad.
+              <lb ed="#D" n="25"/>miratione dignum videtur, est. Ait enim, quod
+              <lb ed="#D" n="26"/>ipse Deus ita rebus, euentibusque prouidet, vt ad
+              <lb ed="#D" n="27"/>esse prouisum a Deo aliquem effectum,
+              consequa<lb ed="#D" n="28" break="no"/>tur aliquid altius quam euitabilitas, vel
+              ineuitabi<lb ed="#D" n="29" break="no"/>litas, ita omnino vt ex passiua prouisione euentus
+              <lb ed="#D" n="30"/>neutrius combinationis alterum membrum
+              opor<lb ed="#D" n="31" break="no"/>teat sequi. Et ita (inquit Caietanus) quiescit
+              intel<lb ed="#D" n="32" break="no"/>lectus non euidentia veritatis inspectae, sed
+              altitu<lb ed="#D" n="33" break="no"/>dine inaccessibilis veritatis occultae.
+            </p>
+            <p xml:id="dbzsth-a2itja-d1e1205">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Sed nobis magis inintelligibile videtur,
+              quo<lb ed="#D" n="35" break="no"/>modo Caietanus inueniet medium inter euitabile
+              <lb ed="#D" n="36"/>&amp; non euitabile, quod idem est, quod ineuitabile
+              <lb ed="#D" n="37"/>supposito quod loquimur de effectibus realibus.
+              <lb ed="#D" n="38"/>Tandem haec nimia humilitas Caietani occasionem
+              <lb ed="#D" n="39"/>praebet errandi pusillis. Sicut multi philosophi
+              er<lb ed="#D" n="40" break="no"/>rauerunt negantes vel diuinam prouidentiam vel
+              <lb ed="#D" n="41"/>liberum arbitrium. Etenim via, qua vtitur
+              Caieta<lb ed="#D" n="42" break="no"/>nus ad componenda ista duo, videtur implicare
+              <lb ed="#D" n="43"/>contradictionem scilicet, quod sit aliquis effectus
+              <lb ed="#D" n="44"/>prouisus a Deo neque euitabilis, neque
+              ineuita<lb ed="#D" n="45" break="no"/>bilis. Et haec de hac quaestio. 22.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 18</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 18</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="235"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2fnjn"><!-- p1q18 -->
+        <head xml:id="dbzsth-a2fnjn-Hd1e101">Quaestio 18</head>
+        <head xml:id="dbzsth-a2fnjn-Hd1e103" type="question-title">De vita Dei</head>
+        <p xml:id="dbzsth-a2fnjn-d1e106">
+          <lb ed="#D" n="89"/>QVAESTIO XVIII.
+          <lb ed="#D" n="90"/>De Vita Dei.
+        </p>
+        <p xml:id="dbzsth-a2fnjn-d1e113">
+          <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="initial"/> Circa totam hanc q. notandum est
+          <lb ed="#D" n="92"/>primo, praecipuam intentionem
+          <lb ed="#D" n="93"/>D. Thom. in co esse, docere, quod
+          <lb ed="#D" n="94"/>Deo proprijssime conuenit vita, &amp;
+          <lb ed="#D" n="95"/>quod quicquid est in Deo vt
+          intelle<lb ed="#D" n="96" break="no"/>ctum ab illo est vita in ipso, iuxta illud Io. 1. Quod
+          <lb ed="#D" n="97"/>factum est, in ipso vita erat. Ad hoc autem
+          conclu<lb ed="#D" n="98" break="no"/>dendum inuestigat &amp; diffinit in art. 1. in quo
+          con<lb ed="#D" n="99" break="no"/>sistat quod res habeat vitam dicens, consistere in
+          <lb ed="#D" n="100"/>hoc, quod res habeant in se principium actiuum
+          <lb ed="#D" n="101"/>sui motus, vel operationis immanentis, &amp; hoc
+          <lb ed="#D" n="102"/>quod significamus cum dicimus viuentia se mouere.
+          <lb ed="#D" n="103"/>Non enim sumitur motus, vt solum nominat actum
+          <lb ed="#D" n="104"/>imperfecti, &amp; entis in potentia, sed etiam pro
+          o<lb ed="#D" n="105" break="no"/>peratione, quae est actus perfecti, vt intellectio,
+          <lb ed="#D" n="106"/>volitio.
+        </p>
+        <p xml:id="dbzsth-a2fnjn-d1e151">
+          <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod licet nomen vita
+          imposi<lb ed="#D" n="108" break="no"/>tum sit ab operatione vitali, significat tamen
+          prin<lb ed="#D" n="109" break="no"/>cipium illud vnde procedit operatio vitalis. Vnde
+          <lb ed="#D" n="110"/>in arti. 2. definit D. Thom. quod vita non est
+          acci<lb ed="#D" n="111" break="no"/>dens, neque viuum est praedicatum accidentale,
+          <lb ed="#D" n="112"/>sed substantiale. Et ita intelligitur Aristo. 2. de ani.
+          <lb ed="#D" n="113"/>tex. 37. cum dicit, viuere viuentibus est esse.
+          Inter<lb ed="#D" n="114" break="no"/>dum tamen accipi solet vita, seu viuere pro
+          opera<lb ed="#D" n="115" break="no"/>tionibus vitae a quibus nomen imponitur, sicut
+          ac<lb ed="#D" n="116" break="no"/>cepit Arist. 9. Ethi. C. 11. cum dicit, quod viuere
+          prin<lb ed="#D" n="117" break="no"/>cipaliter est sentire vel intelligere. Hinc colligit. D.
+          <lb ed="#D" n="118"/>Tho. in art. 3. quod vita maxime proprie conuenit
+          <lb ed="#D" n="119"/>Deo. Primo, quia maxime Deus ex seipso
+          opera<lb ed="#D" n="120" break="no"/>tur per intellectum &amp; voluntatem, non motus ab
+          <lb ed="#D" n="121"/>aliquo alio. Secundo ctiam, quoniam actio vitalis
+          <lb ed="#D" n="122"/>Dei est sua vita &amp; essentia, quae perfectiones in
+          nul<lb ed="#D" n="123" break="no"/>lo alio viuentium reperiuntur secundum quod in
+          <lb ed="#D" n="124"/>se sunt &amp; viuunt. Nam caetera viuentia, etiam'si se
+          <lb ed="#D" n="125"/>moueant, dependenter tamen ab alio, &amp; nulla
+          o<lb ed="#D" n="126" break="no"/>peratio vitalis eorum, est ipsorum vita essentialis.
+          <lb ed="#D" n="127"/>Deus tamen essentialiter est ipsa vita &amp; fons totius
+          <lb ed="#D" n="128"/>esse vitalis, in tantum quod omnes creaturae, etiam
+          <pb ed="#D" n="236"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>quae in seipsis non participant vitam, secundum ta-]
+          <lb ed="#D" n="2"/>men, quod habent esse intellectum in Deo, sunt
+          <lb ed="#D" n="3"/>ipsa vita in Deo, vt optime explicat D. Th. in ar. 4
+          <lb ed="#D" n="4"/>Atque hoc modo intelligendum est illud Io. 1. quod
+          <lb ed="#D" n="5"/>factum est in ipso vita erat, secundum
+          explicatio<lb ed="#D" n="6" break="no"/>nem D. August. &amp; Cyril. Quanquam D. Chry fost.
+          <lb ed="#D" n="7"/>hom. a. in Io. aliter dicit esse ordinandam illam
+          <lb ed="#D" n="8"/>periodum scilicet sine ipso factum est nihil, quod factum
+          <lb ed="#D" n="9"/>est. &amp; ibi constituit punctum. Deinde sequitur, in
+          <lb ed="#D" n="10"/>ipso vita erat, &amp;c. Et ita legit Chry. vt renitatur
+          <lb ed="#D" n="11"/>errori quorundam haereticorum asserentium
+          col<lb ed="#D" n="12" break="no"/>ligi ex illo loco si legatur sicut nos legimus,
+          spiri<lb ed="#D" n="13" break="no"/>tum sanctum esse creaturam: nam vita (dicebant).
+          <lb ed="#D" n="14"/>accipitur ibi pro spiritu sancto, &amp; est sensus, quod
+          <lb ed="#D" n="15"/>factum est in ipso scilicet in verbo, vita crat. i. spiritus
+          <lb ed="#D" n="16"/>sanctus erat. Reijcit ergo hunc errorem Chrys.
+          ali<lb ed="#D" n="17" break="no"/>ter punctuando, &amp; consentit cum illo
+          Theophyla<lb ed="#D" n="18" break="no"/>ctus, &amp; Euthymius, sed germanior est ille modus
+          <lb ed="#D" n="19"/>terminandi clausulam, quem sequitur Aug. &amp; alij
+          <lb ed="#D" n="20"/>plurimi. Et confir. Quia sic habetur in exemplari
+          <lb ed="#D" n="21"/>trilingui Complutensi, &amp; in nostris exemplaribus
+          <lb ed="#D" n="22"/>editionis vulgatae.
+        </p>
+        <p xml:id="dbzsth-a2fnjn-d1e255">
+          Item etiam hoc ostenditur ex
+          a<lb ed="#D" n="23" break="no"/>lijs clausulis praecedentibus: nam semper vna
+          inci<lb ed="#D" n="24" break="no"/>pit ab aliqua parte praecedentis clausulae secundum
+          <lb ed="#D" n="25"/>figuram rethoricae. Absurditas vero illius erroris,
+          <lb ed="#D" n="26"/>quem Chrys. confutat, satis conuincitur ex
+          contex<lb ed="#D" n="27" break="no"/>tu, nam statim sequitur, &amp; vita erat lux hominum,
+          <lb ed="#D" n="28"/>&amp; iterum, erat lux vera, quae illuminat, &amp;c. quae
+          <lb ed="#D" n="29"/>quidem ipsi verbo, attribuuntur: nam de illa luce
+          <lb ed="#D" n="30"/>dicitur, quod venit in mundum: &amp; quod de illa
+          te<lb ed="#D" n="31" break="no"/>stimonium perhibuit To. Bap. Posset hic tractari
+          <lb ed="#D" n="32"/>illa difficultas, vtrum grauia &amp; leuia se moueant, an
+          <lb ed="#D" n="33"/>vero moueantur a generante occasione doctrinae,
+          <lb ed="#D" n="34"/>quam docet D. Th. in art. 1. &amp; in solut. ad 2. sed de hoc
+          <lb ed="#D" n="35"/>Deo dante fiet specialis quaestio in libris de
+          gene<lb ed="#D" n="36" break="no"/>ratione Aristot. est enim philosophica difficultas.
+          <lb ed="#D" n="37"/>
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

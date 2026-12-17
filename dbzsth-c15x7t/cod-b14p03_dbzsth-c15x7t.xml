@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Prologus</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Prologus</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="1"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c15x7t"><!-- p2p2prol -->
+        <head xml:id="dbzsth-c15x7t-Hd1e99">Prologus</head>
+        <p xml:id="dbzsth-c15x7t-d1e101">
+          <pb ed="#D" n="1"/>
+          <lb ed="#D" n="1"/>SECVNDA SECVNDAE
+          <lb ed="#D" n="2"/>SVMMAE THEOLOGICAE
+        </p>
+        <p xml:id="dbzsth-c15x7t-d1e110">
+          <lb ed="#D" n="3"/>ANGELICI DOCTORIS SANCTI THOMAE
+          <lb ed="#D" n="4"/>AQVINATIS, CVM COMMENTARIIS F. DOMINICI
+        </p>
+        <p xml:id="dbzsth-c15x7t-d1e117">
+          <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="centred"/> Banes Mondragonensis Sacrae Theologiae Salmanticae
+        </p>
+        <p xml:id="dbzsth-c15x7t-d1e123">
+          <lb ed="#D" n="6"/>Primarij professoris.
+        </p>
+        <p xml:id="dbzsth-c15x7t-d1e129">
+          <lb ed="#D" n="7"/>TROLOGUS S. THOMAE.
+        </p>
+        <p xml:id="dbzsth-c15x7t-d1e134">
+          <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="initial"/> Post communem considerationem de virtutibus, &amp; vitijs, &amp; alijs
+          <lb ed="#D" n="9"/>ad materiam moralem pertinentibus, necesse est considerare
+          sin<lb ed="#D" n="10" break="no"/>gula in speciali. Sermones enim morales vniuersales, minus sunt
+          v<lb ed="#D" n="11" break="no"/>tiles, eo quod actiones in particularibus sunt. Potest autem aliquid
+          <lb ed="#D" n="12"/>in speciali considerari circa moralia dupliciter. Vno modo ex
+          par<lb ed="#D" n="13" break="no"/>te materiae ipsius moralis, puta, cum consideratur de hac virtute,
+          <lb ed="#D" n="14"/>vel hoc vitio. Alio modo quantum ad speciales status hominum, puta, cum
+          <lb ed="#D" n="15"/>consideratur de subditis &amp; praelatis, de actiuis &amp; contemplatiuis, vel
+          quibuscun<lb ed="#D" n="16" break="no"/>que alijs differentijs hominum. Primo ergo considerabimus specialiter de ijs,
+          <lb ed="#D" n="17"/>quae pertinent ad omnes hominum status. Secundo vero, specialiter de ijs, quae
+          <lb ed="#D" n="18"/>pertinent ad determinatos status.
+          <lb ed="#D" n="19"/>Est autem considerandum circa primum, quod si seorsum determinaremus de
+          <lb ed="#D" n="20"/>virtutibus, donis, vitijs, &amp; praeceptis, oporteret idem multoties dicere. Qui enim
+          <lb ed="#D" n="21"/>sufficienter vult tractare de hoc praecepto, Non moechaberis, necesse habet
+          in<lb ed="#D" n="22" break="no"/>quirere de adulterio, quod est quoddam peccatum, cuius et am cognitio
+          depen<lb ed="#D" n="23" break="no"/>det ex cognitione oppositae virtutis. Erit ergo compendiosior &amp; expeditior
+          con<lb ed="#D" n="24" break="no"/>siderationis via, si simul sub eodem tractatu consideratio procedat de virtute &amp;
+          <lb ed="#D" n="25"/>dono sibi correspondente, &amp; vitijs oppositis, &amp; praeceptis affirmatiuis, vel negatiuis.
+          <lb ed="#D" n="26"/>Erit autem hic considerationis modus conueniens ipsis vitijs secundum
+          pro<lb ed="#D" n="27" break="no"/>priam speciem. Ostensum est enim supra, quod vitia &amp; peccata diuersificantur
+          <lb ed="#D" n="28"/>specie secundum materiam, vel obiectum: non autem secundum alas
+          differen<lb ed="#D" n="29" break="no"/>tias peccatorum, puta cordis, oris &amp; operis: vel secundum infirmitatem,
+          igno<lb ed="#D" n="30" break="no"/>rantiam, &amp; malitiam, &amp; alias huiuscemodi differentias. Est autem eadem
+          mate<lb ed="#D" n="31" break="no"/>ria circa quam virtus recte operatur, &amp; vitia opposita a rectitudine recedunt.
+          <lb ed="#D" n="32"/>Sic ergo tota materia morali ad considerationem virtutum reducta, omnes
+          <lb ed="#D" n="33"/>virtutes sunt vlterius reducendae ad septem, quarum tres funt Theologicae (de
+          <lb ed="#D" n="34"/>quibus primo est agendum:) aliae vero quatuor sunt cardinales, de quibus
+          poste<lb ed="#D" n="35" break="no"/>rius agetur. Virtutum autem intellectualium vna quidem est prudentia, quae
+          in<lb ed="#D" n="36" break="no"/>ter cardinales virtutes continetur, &amp; numeratur. Ars vero non pertinet ad
+          scien<lb ed="#D" n="37" break="no"/>tiam moralem, quae circa agibilia versatur: cum ars sit recta ratio factibilium, vt
+          <lb ed="#D" n="38"/>supra dictum est. Aliae vero tres intellectuales virtutes: scilicet, sapientia,
+          intel<lb ed="#D" n="39" break="no"/>lectus, &amp; scientia communicant etiam in nomine cum donis quibusdam
+          Spiri<lb ed="#D" n="40" break="no"/>tus sancti. Vnde simul etiam de eis considerabitur in consideratione donorum
+          <lb ed="#D" n="41"/>virtutibus correspondentium. Aliae vero virtutes morales omnes aliqualiter
+          re<lb ed="#D" n="42" break="no"/>ducuntur ad virtutes cardinales, vt ex supra dictis patet. Vnde in consideratione
+          <lb ed="#D" n="43"/>alicuius virtutis cardinalis considerabuntur etiam omnes virtutes ad eam
+          quali<lb ed="#D" n="44" break="no"/>tercunque pertinentes, &amp; vitia opposita. Et sic nihil moralium erit
+          praetermis<lb ed="#D" n="45" break="no"/>sum.
+          <pb ed="#D" n="2"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>FRATRIS DOMINIO.
+          <lb ed="#D" n="2"/>BANES SACRAE THEOLOGIAE
+        </p>
+        <p xml:id="dbzsth-c15x7t-d1e229">
+          <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> PROFESSORIS IN DIVI THOMAE
+        </p>
+        <p xml:id="dbzsth-c15x7t-d1e235">
+          <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="centred"/> PROLOGVM MEDITATIO.
+        </p>
+        <p xml:id="dbzsth-c15x7t-d1e241">
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="initial"/> TOTIVS sacrae Theologiae
+          di<lb ed="#D" n="6" break="no"/>uisionem in commentario super
+          <lb ed="#D" n="7"/>Prologum primae patris D.
+          Tho<lb ed="#D" n="8" break="no"/>mae abunde satis explicauimus,
+          <lb ed="#D" n="9"/>vniuersas Theologiae partes ad
+          <lb ed="#D" n="10"/>prima principia huius diuina
+          <lb ed="#D" n="11"/>scientiae, quae funt fidei articuli.
+          <lb ed="#D" n="12"/>reducentes. Diximus enim, in
+          <lb ed="#D" n="13"/>I. parte omnia, quae ad quinque diuinitatis
+          articu<lb ed="#D" n="14" break="no"/>los atrinebant, disputari. At vero in secunda parte
+          <lb ed="#D" n="15"/>de sexto articulo, videlicet, de Deo saluatore
+          ser<lb ed="#D" n="16" break="no"/>monemfieri diximus. Sed quoniam secunda pars
+          <lb ed="#D" n="17"/>iusti voluminis magnitudinem excedebat, diuisa est
+          <lb ed="#D" n="18"/>rursus in duas partes, ita vt altera diceretur Prima
+          <lb ed="#D" n="19"/>Secundae, altera Secunda Secundae. In priore
+          qui<lb ed="#D" n="20" break="no"/>dem parte hominis iustificandi dispositio
+          inquiri<lb ed="#D" n="21" break="no"/>tur, &amp; quasi febricitantis pulsica virtus tentatur, ac
+          <lb ed="#D" n="22"/>veluti membrorum omnium anatomia exactissime
+          <lb ed="#D" n="23"/>ostenditur, ac proinde peccati infirmitas aperitur.
+          <lb ed="#D" n="24"/>Deinceps vt loco citato diximus, necessaria
+          medi<lb ed="#D" n="25" break="no"/>cina per legem &amp; gratiam Dei peccatori
+          praescribi<lb ed="#D" n="26" break="no"/>tur. Sed quoniam huiusmodi praescriptio in illa
+          <lb ed="#D" n="27"/>priore parte in communi facta est, infirmi autem
+          <lb ed="#D" n="28"/>curatio sermones in particulari requirit, propterea
+          <lb ed="#D" n="29"/>D. Thomas post communem considerationem de
+          <lb ed="#D" n="30"/>virtutibus, &amp; vitejs, &amp; alijs ad materiam moralem
+          <lb ed="#D" n="31"/>pertinentibus necessarium existimauit, in speciali
+          <lb ed="#D" n="32"/>singula considerare, Et hoc est, quod agitur in hac
+          <lb ed="#D" n="33"/>Secunda Secundae parte.
+        </p>
+        <p xml:id="dbzsth-c15x7t-d1e310">
+          <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Diuidit ergo D. Thomas hoc opus Secundae
+          <lb ed="#D" n="35"/>Secundae in duo membra principalia. In altero agit
+          <lb ed="#D" n="36"/>de septem virtutibus, videlicet, tribus
+          Theologali<lb ed="#D" n="37" break="no"/>bus, &amp; quatuor Cardinalibus, quae quidem
+          omni<lb ed="#D" n="38" break="no"/>homini necessariae sunt ad salutem. In altero vere
+          <lb ed="#D" n="39"/>membro ea considerat, quae ad speciales hominum
+          <lb ed="#D" n="40"/>status attinent: qui tractatus incipit a quaestione
+          <lb ed="#D" n="41"/>171. &amp; vsque in finem huius libri protenditur.
+          Re<lb ed="#D" n="42" break="no"/>Iiquae vero subdiuisiones vsque adeo apertae sunt,
+          <lb ed="#D" n="43"/>vt nostra animaduersione non indigeant.
+        </p>
+        <p xml:id="dbzsth-c15x7t-d1e336">
+          <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Mihi vero visum est, solum ea commentaria
+          <lb ed="#D" n="45"/>edere, quae magis hoc tempore desiderabantur,
+          ni<lb ed="#D" n="46" break="no"/>mirum, circa quadraginta sex priores quaestiones,
+          <lb ed="#D" n="47"/>in quibus agitur de Theologicis virtutibus,
+          earum<lb ed="#D" n="48" break="no"/>que annexis donis, ac vitiis oppositis. Reliqua vero,
+          <lb ed="#D" n="49"/>quae ex virtutibus moralibus ad eruditionem
+          po<lb ed="#D" n="50" break="no"/>puli Christiani magis necessaria erant, videlicet, quae
+          <lb ed="#D" n="51"/>ad iustitiae materiam spectant, abunde satis a
+          Sa<lb ed="#D" n="52" break="no"/>pientissimo Magistro F. Dominico de Soto in libro
+          <lb ed="#D" n="53"/>de Iustitia &amp; iure pertractat a sunt. Mihi sane in
+          ani<lb ed="#D" n="54" break="no"/>mo est (vita comite ac fauente domino) reliquos
+          <lb ed="#D" n="55"/>huius Secundae Secundae tractatus summa
+          diligen<lb ed="#D" n="56" break="no"/>tia commentari Et certe non mediocriter ad
+          huius<lb ed="#D" n="57" break="no"/>modi laborem suscipiendum excitabor, si haec
+          prio<lb ed="#D" n="58" break="no"/>ra commentaria Theologis placere, vt spero,
+          intel<lb ed="#D" n="59" break="no"/>lexero. Faxit Christus dominus, vt in gloriam suam
+          <lb ed="#D" n="60"/>&amp; Ecclesiae vtilitatem meus hic labor aliquo modo
+          <lb ed="#D" n="61"/>cedat.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

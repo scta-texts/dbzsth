@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 75</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 75</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p04">Douai, 1615, Vol. 4</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="265"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-d23zwp"><!-- p2p2q75 -->
+        <head xml:id="dbzsth-d23zwp-Hd1e101">Quaestio 75</head>
+        <head xml:id="dbzsth-d23zwp-Hd1e103" type="question-title">De derisione</head>
+        <p xml:id="dbzsth-d23zwp-d1e106">
+          <lb ed="#D" n="80"/>QUAESTIO LXXU.
+          <lb ed="#D" n="81"/>De Derisione.
+        </p>
+        <p xml:id="dbzsth-d23zwp-d1e113">
+          <lb ed="#D" n="82"/>Deinde considerandum est de derisione. Et
+          cir<lb ed="#D" n="83" break="no"/>ca hoc quaeruntur duo.
+        </p>
+        <div xml:id="dbzsth-d23zwp-Dd1e120">
+          <head xml:id="dbzsth-d23zwp-Hd1e122">Articulus 1</head>
+          <head xml:id="dbzsth-d23zwp-Hd1e124" type="question-title">Utrum derisio sit speciale peccatum, ab aliis praemissis distinctum</head>
+          <p xml:id="dbzsth-d23zwp-d1e127">
+            <lb ed="#D" n="84"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="85"/>Vtrum derisio fit speciale peccatum, ab alijs
+            <lb ed="#D" n="86"/>praemissis distinctum.
+          </p>
+          <div xml:id="dbzsth-d23zwp-Dd1e136">
+            <head xml:id="dbzsth-d23zwp-Hd1e138">Summa textus</head>
+            <p xml:id="dbzsth-d23zwp-d1e140">
+              <lb ed="#D" n="87"/>CONCLVSIO.
+            </p>
+            <p xml:id="dbzsth-d23zwp-d1e145">
+              <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="initial"/> Derisio diuersa est a caeteris linguae vitijs, quod per illam
+              <lb ed="#D" n="89"/>intendatur proximi erubescentia.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d23zwp-Dd1e156">
+          <head xml:id="dbzsth-d23zwp-Hd1e158">Articulus 2</head>
+          <head xml:id="dbzsth-d23zwp-Hd1e160" type="question-title">Utrum derisio possit esse peccatum mortale</head>
+          <p xml:id="dbzsth-d23zwp-d1e163">
+            <lb ed="#D" n="90"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="91"/>Vtrum derisio possit esse peccatum mortale?
+          </p>
+          <div xml:id="dbzsth-d23zwp-Dd1e170">
+            <head xml:id="dbzsth-d23zwp-Hd1e172">Summa textus</head>
+            <p xml:id="dbzsth-d23zwp-d1e174">
+              <lb ed="#D" n="92"/>CONCLVSIO.
+            </p>
+            <p xml:id="dbzsth-d23zwp-d1e179">
+              <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="initial"/> Derisio in paruis veniale peccatum est, at in magnis,
+              <lb ed="#D" n="94"/>pensatis tamen conditionibus personarum, peccatum
+              <lb ed="#D" n="95"/>mortale est.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d23zwp-Dd1e190">
+            <head xml:id="dbzsth-d23zwp-Hd1e192">Commentarium</head>
+            <p xml:id="dbzsth-d23zwp-d1e194">
+              <lb ed="#D" n="96"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d23zwp-d1e199">
+              <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> In expositione huius quaestionis tria
+              aduerten<lb ed="#D" n="98" break="no"/>da sunt. Primum est, quod huiusmodi peccata,
+              <lb ed="#D" n="99"/>quae consistunt in verbis, ex intentione iudicanda
+              <lb ed="#D" n="100"/>sunt: quoniam verba habent vim significandi ex
+              <lb ed="#D" n="101"/>intentione: vnde ex diuersis finibus intentis,
+              diuer<lb ed="#D" n="102" break="no"/>sa peccata constituuntur: &amp; sicut contumeliosus
+              in<lb ed="#D" n="103" break="no"/>tendit auferre honorem, &amp; detractor famam,
+              su<lb ed="#D" n="104" break="no"/>surro vero derimere amicitiam: ita qui alterum
+              ir<lb ed="#D" n="105" break="no"/>ridet, intendit, quod confundatur, &amp; erubescat. Et
+              <lb ed="#D" n="106"/>quoniam hic finis distinctam malitiam habet ab
+              <lb ed="#D" n="107"/>omnibus dictis: ideo a Diu. Thom. distincta iniuria
+              <lb ed="#D" n="108"/>constituitur.
+            </p>
+            <p xml:id="dbzsth-d23zwp-d1e229">
+              <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Secundo est notandum, quod omnes irrisiones
+              <lb ed="#D" n="110"/>sunt eiusdem speciei: habent enim eandem
+              ratio<lb ed="#D" n="111" break="no"/>nem formalem, vnde desumitur vnitas. Explicanda
+              <lb ed="#D" n="112"/>tamen est in confessione irrisio in particulari: sicuti
+              <lb ed="#D" n="113"/>diximus de alijs vitijs.
+            </p>
+            <p xml:id="dbzsth-d23zwp-d1e243">
+              <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Tertio est notandum, quod irrisio virtutis est
+              <lb ed="#D" n="115"/>pestilentissimum vitium, &amp; vt in plurimum est
+              <pb ed="#D" n="266"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>peccatum mortale, etiamsi irrrsio fiat materialiter ]
+              <lb ed="#D" n="2"/>&amp; non formaliter, &amp; etiamsi fiat sine animo
+              facien<lb ed="#D" n="3" break="no"/>di quod alius erubescat &amp; confundatur. Probatur
+              <lb ed="#D" n="4"/>hoc. Talis irristo est vilipendium virtutis adeo
+              ma<lb ed="#D" n="5" break="no"/>gnum, vt reputet virtutem, non solum indignam,
+              <lb ed="#D" n="6"/>cum qua homines confabulentur: verum etiam, cum
+              <lb ed="#D" n="7"/>qua certent, &amp; contendant, ergo vt in plurimum est
+              <lb ed="#D" n="8"/>peccatum mortale.
+            </p>
+            <p xml:id="dbzsth-d23zwp-d1e274">
+              <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Irridere virtutem, causat in anima
+              <lb ed="#D" n="10"/>iusti tristitiam spiritualem de bono virtutis, &amp;
+              eru<lb ed="#D" n="11" break="no"/>bescentiam de exercitio virtutis, &amp; facit hominem
+              <lb ed="#D" n="12"/>iustum &amp; sanctum tardum ad virtutem, &amp; facit vt
+              <lb ed="#D" n="13"/>reputet bonum malum, &amp; malum bonum, vt
+              dici<lb ed="#D" n="14" break="no"/>tur Isaiae capit. 5. ergo est peccatum mortale vt
+              plu<lb ed="#D" n="15" break="no"/>rimum. Vnde Psalm. r. vbi Septuaginta habent, Et
+              <lb ed="#D" n="16"/>in cathedra pestilentiae non sedit. In textu Hebraeo
+              <lb ed="#D" n="17"/>habetur, in sede derisorum non sedit, vbi vocat
+              co<lb ed="#D" n="18" break="no"/>thedram pestilentiae vitium irrisionis.
+            </p>
+            <div xml:id="dbzsth-d23zwp-Dd1e299">
+              <head xml:id="dbzsth-d23zwp-Hd1e301">Dubium 1</head>
+              <head xml:id="dbzsth-d23zwp-Hd1e303" type="question-title">An irrisio sit gravius peccatum quam alia peccata quae consistunt in verbis</head>
+              <p xml:id="dbzsth-d23zwp-d1e306">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Vltimo. In hac quaestione sunt duo breuissima
+                <lb ed="#D" n="20"/>dubia. Primum est, An irrisio sit grauius peccatum,
+                <lb ed="#D" n="21"/>quam alia peccata, quae consistunt in verbis. Ad
+                <lb ed="#D" n="22"/>hoc dubium respondetur vnica conclusione.
+                Irri<lb ed="#D" n="23" break="no"/>sio est grauius peccatum, quam contumelia,
+                le<lb ed="#D" n="24" break="no"/>uius autem, quam detractio, &amp; susurratio. Prima
+                <lb ed="#D" n="25"/>pars probatur. Irrisio includit omnem malitiam
+                <lb ed="#D" n="26"/>contumeliae, quoniam per se fit coram, &amp; vltra
+                <lb ed="#D" n="27"/>hoc addit, quod alius erubescat: ergo est grauius
+                <lb ed="#D" n="28"/>peccatum, quam contumelia. Et confirmatur. Nam
+                <lb ed="#D" n="29"/>irrisio fit cum maiori despectu, ergo. Secunda
+                <lb ed="#D" n="30"/>pars probatur. Per detractionem, &amp;
+                susurratio<lb ed="#D" n="31" break="no"/>nem auferuntur maiora bona, quam per
+                itrisio<lb ed="#D" n="32" break="no"/>nem, nam aufertur fama, &amp; amicitia, ergo grauiora
+                <lb ed="#D" n="33"/>peccata sunt.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d23zwp-Dd1e343">
+              <head xml:id="dbzsth-d23zwp-Hd1e345">Dubium 2</head>
+              <head xml:id="dbzsth-d23zwp-Hd1e347" type="question-title">Quare D. Thomas non posuerit peccatum murmurationis</head>
+              <p xml:id="dbzsth-d23zwp-d1e350">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatut secundo Quare Diuus Thomas non
+                <lb ed="#D" n="35"/>posuerit peccatum murmurationis, cum
+                con<lb ed="#D" n="36" break="no"/>sistat in verbis extra iudicium? Respondetur, quod
+                <lb ed="#D" n="37"/>murmuratio reducitur tanquam aliquid
+                imperfe<lb ed="#D" n="38" break="no"/>ctum ad has quatuor species iniuriarum. Si fiat
+                co<lb ed="#D" n="39" break="no"/>ram, intendendo dehonorare, ad contumeliam:
+                <lb ed="#D" n="40"/>si autem intendendo facere quod alius erubescat ad
+                <lb ed="#D" n="41"/>irrisionem, si fiat in absentia, &amp; intendat
+                denigra<lb ed="#D" n="42" break="no"/>re famam, ad detractionem. Si intendat derimere
+                <lb ed="#D" n="43"/>amicitiam, ad susurrationem. Ira Caietanus
+                opuscu<lb ed="#D" n="44" break="no"/>lo 17. responsionum, responsione 13 dubio 6. &amp; in
+                <lb ed="#D" n="45"/>Summa verbo, murmuratio. Ratio est clarissima,
+                <lb ed="#D" n="46"/>quoniam murmuratio, vt notio nominis prae se
+                <lb ed="#D" n="47"/>fert, dicit iniuriam, quae potius in sono vocis, quam
+                <lb ed="#D" n="48"/>in verbis consistit, vnde comparatur ad alias
+                iniu<lb ed="#D" n="49" break="no"/>rias, sicut aliquid imperfectum, &amp; inarticulatum, ad
+                <lb ed="#D" n="50"/>aliquid perfectum &amp; articulatum, ergo ad alias
+                in<lb ed="#D" n="51" break="no"/>iurias reducenda est.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

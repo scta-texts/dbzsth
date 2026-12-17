@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 21</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 21</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="324"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c1t9po"><!-- p2p2q21 -->
+        <head xml:id="dbzsth-c1t9po-Hd1e101">Quaestio 21</head>
+        <head xml:id="dbzsth-c1t9po-Hd1e103" type="question-title">De praesumptione</head>
+        <p xml:id="dbzsth-c1t9po-d1e106">
+          <lb ed="#D" n="42"/>QUAESTIO XXI.
+          <lb ed="#D" n="43"/>De Praesumptione.
+        </p>
+        <p xml:id="dbzsth-c1t9po-d1e113">
+          <lb ed="#D" n="44"/>Einde considerandum est de
+          praesumptio<lb ed="#D" n="45" break="no"/>ne
+        </p>
+        <div xml:id="dbzsth-c1t9po-Dd1e120">
+          <head xml:id="dbzsth-c1t9po-Hd1e122">Articulus 1</head>
+          <head xml:id="dbzsth-c1t9po-Hd1e124" type="question-title">Utrum praesumptio innitatur Deo, an propriae virtuti</head>
+          <p xml:id="dbzsth-c1t9po-d1e127">
+            <cb ed="#D" n="b"/><lb ed="#D" n="46"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="47"/>Vtrum prasumptie innititur Deo, an propriae virtati?
+          </p>
+          <div xml:id="dbzsth-c1t9po-Dd1e135">
+            <head xml:id="dbzsth-c1t9po-Hd1e137">Summa textus</head>
+            <p xml:id="dbzsth-c1t9po-d1e139">
+              <lb ed="#D" n="48"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1t9po-d1e144">
+              <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Praesumptio ut
+              opponitu<lb ed="#D" n="50" break="no"/>magnanimitati, innititur propriae virtuti
+              <lb ed="#D" n="51"/>inordinate.
+            </p>
+            <p xml:id="dbzsth-c1t9po-d1e154">
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Vt opponitur spei
+              <lb ed="#D" n="53"/>virtuti Theologicae innititur diuinae
+              vir<lb ed="#D" n="54" break="no"/>tuti mnordinate.
+              <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> tertia conclasio. Hac praesumptio est species peccati in
+              <lb ed="#D" n="56"/>Spiritum sanctum.
+            </p>
+            <p xml:id="dbzsth-c1t9po-d1e170">
+              <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio ad primum. Grauius peccatum est
+              <lb ed="#D" n="58"/>praesumptio, qua quis inordinate innititur Deo, quam
+              pra<lb ed="#D" n="59" break="no"/>sumptio, quae innititur propriae virtuti.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1t9po-Dd1e181">
+            <head xml:id="dbzsth-c1t9po-Hd1e183">Commentarium</head>
+            <p xml:id="dbzsth-c1t9po-d1e185">
+              <lb ed="#D" n="60"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1t9po-d1e190">
+              <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="initial"/> Nota, quod a Iuristis nomen praesumptio
+              ali<lb ed="#D" n="62" break="no"/>ter accipitur, quam a nobis in hac quaestione.
+              <lb ed="#D" n="63"/>Significant enim nomine praesumptionis actum
+              iu<lb ed="#D" n="64" break="no"/>tellectus, quo iudicatur aliquid secretum ex aliquo
+              <lb ed="#D" n="65"/>aperto. De quo vide Syluestr. verbo, Praesumptio.
+              <lb ed="#D" n="66"/>Nos autem hic accipimus pro actu vitioso
+              volun<lb ed="#D" n="67" break="no"/>tatis. Et sic dupliciter adhuc, vno modo pro vitio
+              <lb ed="#D" n="68"/>opposito virtuti morali, quae moderatur passionem
+              <lb ed="#D" n="69"/>spei, quae virtus dicitur magnanimitas Et de tali
+              <lb ed="#D" n="70"/>vitio infra S. Thom. quaestio. 130. &amp; ibidem
+              Ca<lb ed="#D" n="71" break="no"/>ietanus, &amp; in summa verb. Praesumptio. Hic autem
+              <lb ed="#D" n="72"/>agit S. Thomas de praesumptione, vt opponitur
+              <lb ed="#D" n="73"/>virtuti Theologicae spei; &amp; de hac est secunda &amp;
+              <lb ed="#D" n="74"/>tertia conclusio.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1t9po-Dd1e227">
+          <head xml:id="dbzsth-c1t9po-Hd1e229">Articulus 2</head>
+          <head xml:id="dbzsth-c1t9po-Hd1e231" type="question-title">Utrum praesumptio sit peccatum</head>
+          <p xml:id="dbzsth-c1t9po-d1e234">
+            <lb ed="#D" n="75"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="76"/>Ftrum praesumptio sit peccatum?
+          </p>
+          <div xml:id="dbzsth-c1t9po-Dd1e241">
+            <head xml:id="dbzsth-c1t9po-Hd1e243">Summa textus</head>
+            <p xml:id="dbzsth-c1t9po-d1e245">
+              <lb ed="#D" n="77"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1t9po-d1e250">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est affirmatiua. Ratio est. Quis
+              pre<lb ed="#D" n="79" break="no"/>sumptio est motus appetitiuus habens se conformiter
+              <lb ed="#D" n="80"/>intellectui falso.
+              <lb ed="#D" n="81"/>Secunda conclusio. Minus peccatum est, quam
+              despe<lb ed="#D" n="82" break="no"/>ratio. Nota solutionem ad tertium.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1t9po-Dd1e265">
+            <head xml:id="dbzsth-c1t9po-Hd1e267">Commentarium</head>
+            <p xml:id="dbzsth-c1t9po-d1e269">
+              <lb ed="#D" n="83"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c1t9po-Dd1e274">
+              <head xml:id="dbzsth-c1t9po-Hd1e276">Dubium 1</head>
+              <head xml:id="dbzsth-c1t9po-Hd1e278" type="question-title">An qui innititur divinae virtuti sperando veniam sine paenitentia et gloriam sine meritis sit infidelis</head>
+              <p xml:id="dbzsth-c1t9po-d1e281">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo breuissime quaedam minutiora
+                <lb ed="#D" n="85"/>dubia sunt explicanda.
+                <lb ed="#D" n="86"/>Primo quaeritur circa articulos, an qui
+                inniti<lb ed="#D" n="87" break="no"/>tur diuinae virtuti sperando veniam sine
+                poeniten<lb ed="#D" n="88" break="no"/>tia, &amp; gloriam sine meritis, esse infidelis. Videtur
+                <lb ed="#D" n="89"/>enim esse, quia habet errorem contrarium fidei,
+                <lb ed="#D" n="90"/>quae docet, poenitentiam esse necessariam ad
+                remis<lb ed="#D" n="91" break="no"/>sionem peccati, &amp; merita similiter esse necessaria
+                <lb ed="#D" n="92"/>ad gloriam. Respondetur, quod praesumptio
+                po<lb ed="#D" n="93" break="no"/>test esse cum iudicio erroneo circa fidem, vt in
+                Pe<lb ed="#D" n="94" break="no"/>lagianis, qui sperabant gloriam ex proprijs viribus
+                <lb ed="#D" n="95"/>naturae, &amp; in Lutheranis, qui sperant sine
+                poeniten<lb ed="#D" n="96" break="no"/>tia &amp; meritis gloriam. Et isti plus peccant, quam
+                <lb ed="#D" n="97"/>Pelagiani, vt colligitur ex S. Thoma art. 1. ad
+                pri<lb ed="#D" n="98" break="no"/>mum. At non est necessarium, vt praesumptio sit
+                <lb ed="#D" n="99"/>semper cum infidelitate. v. g. qui peccat cum
+                pro<lb ed="#D" n="100" break="no"/>posito perdurandi in peccato sub spe veniae, non
+                <lb ed="#D" n="101"/>quia speculatiue iudicet, quod potest saluari sine
+                <pb ed="#D" n="325"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>poenitentia sed quia in suo proposito perinde se
+                ha<lb ed="#D" n="2" break="no"/>bet, ac si esset possibile, vt dixit in artic. 2. quaest.
+                <lb ed="#D" n="3"/>praecedenti de illo, qui desperat non errando circa
+                <lb ed="#D" n="4"/>fidem. Et de hac praesumptione intelligitur illud
+                <lb ed="#D" n="5"/>Prouerb. 14. Sapiens timet, &amp; declinat a malo:
+                stul<lb ed="#D" n="6" break="no"/>tus autem transijt, &amp; confidit.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c1t9po-Dd1e342">
+              <head xml:id="dbzsth-c1t9po-Hd1e344">Dubium 2</head>
+              <head xml:id="dbzsth-c1t9po-Hd1e346" type="question-title">An semper sit peccatum mortale praesumptio</head>
+              <p xml:id="dbzsth-c1t9po-d1e349">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Quaeritur secundo, an semper sit peccatum
+                <lb ed="#D" n="8"/>mortale praesumptio. Respondetur quod ex
+                obie<lb ed="#D" n="9" break="no"/>cto &amp; materia semper est mortale, sed potest esse
+                <lb ed="#D" n="10"/>veniale ex imperfectione deliberationis ipsius actus
+                <lb ed="#D" n="11"/>sicut infidelitas.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c1t9po-Dd1e364">
+              <head xml:id="dbzsth-c1t9po-Hd1e366">Dubium 3</head>
+              <head xml:id="dbzsth-c1t9po-Hd1e368" type="question-title">An quoties quis sperat beatitudinem teneatur expresse sperare ex gratia et meritis</head>
+              <p xml:id="dbzsth-c1t9po-d1e371">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Quaeritur tertio, an quoties quis sperat
+                beati<lb ed="#D" n="13" break="no"/>tudinem teneat expresse sperare ex gratia &amp;
+                meri<lb ed="#D" n="14" break="no"/>tis. Respondetur, quod sufficit virtualiter &amp;
+                inter<lb ed="#D" n="15" break="no"/>pretatiue inniti gratiae, &amp; meritis, &amp; mediis
+                ne<lb ed="#D" n="16" break="no"/>cessarijs secundum legem Dei. Sed nota, quod cum
+                <lb ed="#D" n="17"/>angelus peccauit, interpretatiue exclusit gratiae
+                <lb ed="#D" n="18"/>Dei auxilia, quia pro tunc tenebatur expresse velle a
+                <lb ed="#D" n="19"/>Deo miserante auxilium, &amp; per hoc beatitudinem:
+                <lb ed="#D" n="20"/>&amp; quia de facto nonapposuit illam circunstantiam
+                <lb ed="#D" n="21"/>fuit superbus, &amp; praesumptuosus innitens proprijs
+                <lb ed="#D" n="22"/>viribus.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c1t9po-Dd1e400">
+              <head xml:id="dbzsth-c1t9po-Hd1e402">Dubium 4</head>
+              <head xml:id="dbzsth-c1t9po-Hd1e404" type="question-title">An amittatur spes per praesumptionem semper sicut per desperationem</head>
+              <p xml:id="dbzsth-c1t9po-d1e407">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Quaeritur quarto an amittatur spes per
+                praesum<lb ed="#D" n="24" break="no"/>ptionem semper sicut per desperationem.
+                Respon<lb ed="#D" n="25" break="no"/>detur quod non semper amittitur habitus spei
+                in<lb ed="#D" n="26" break="no"/>fusae, quoties peccatur contra spem vel contra
+                <lb ed="#D" n="27"/>praeceptum spei. Primo quidem, quia potest quis
+                <lb ed="#D" n="28"/>peccare omittendo actum sperandi, cum tenetur;
+                <lb ed="#D" n="29"/>&amp; tamen pon videtur credihile, quod tunc amittat
+                <lb ed="#D" n="30"/>spem; sicut, non amitteret fidem. Item cum quis
+                <lb ed="#D" n="31"/>praesumit de diuina misericordia, quod non
+                mo<lb ed="#D" n="32" break="no"/>rietur in peccato, &amp; vult perseuerare in illo, iste
+                <lb ed="#D" n="33"/>sperat, quod secundum legem non est sperandum,
+                <lb ed="#D" n="34"/>&amp; sic praesumit: tamen non amittit spem. At vero
+                <lb ed="#D" n="35"/>cum quis ita prae sumit, quod est praedestinatus; &amp;
+                <lb ed="#D" n="36"/>sine termino vult peccare, probabile est; quod
+                a<lb ed="#D" n="37" break="no"/>mittit spem infusam, quia destruit rationem for.
+                <lb ed="#D" n="38"/>malenn interpretatiue: non enim requiritur actus
+                <lb ed="#D" n="39"/>desperandi tam expressus, sicut error ad
+                mfideli<lb ed="#D" n="40" break="no"/>tatem.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1t9po-Dd1e453">
+          <head xml:id="dbzsth-c1t9po-Hd1e455">Articulus 3</head>
+          <head xml:id="dbzsth-c1t9po-Hd1e457" type="question-title">Utrum praesumptio magis opponatur timori quam spei</head>
+          <p xml:id="dbzsth-c1t9po-d1e460">
+            <lb ed="#D" n="41"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="42"/>Etrum presumptio magis opponatur timori
+            <lb ed="#D" n="43"/>quam spei?
+          </p>
+          <div xml:id="dbzsth-c1t9po-Dd1e469">
+            <head xml:id="dbzsth-c1t9po-Hd1e471">Summa textus</head>
+            <p xml:id="dbzsth-c1t9po-d1e473">
+              <lb ed="#D" n="44"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1t9po-d1e478">
+              <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Praesumptio manifeftiorem
+              oppositio<lb ed="#D" n="46" break="no"/>nem videtur habere ad timorem praesertim seruilem.
+            </p>
+            <p xml:id="dbzsth-c1t9po-d1e486">
+              <lb ed="#D" n="47"/>Secunda conclusio. Directius praesumptio opponitur
+              <lb ed="#D" n="48"/>spei, quam rimori. Ratio est. Quia opposita sunt circa idem
+              <lb ed="#D" n="49"/>spes autem, &amp; praesumptio sunt circa idem obiectum, ergo.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1t9po-Dd1e497">
+          <head xml:id="dbzsth-c1t9po-Hd1e499">Articulus 4</head>
+          <head xml:id="dbzsth-c1t9po-Hd1e501" type="question-title">Utrum praesumptio causetur ex inani gloria</head>
+          <p xml:id="dbzsth-c1t9po-d1e504">
+            <lb ed="#D" n="50"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="51"/>Vtrum praesumptio causetur ex inanigloria?
+          </p>
+          <div xml:id="dbzsth-c1t9po-Dd1e511">
+            <head xml:id="dbzsth-c1t9po-Hd1e513">Summa textus</head>
+            <p xml:id="dbzsth-c1t9po-d1e515">
+              <lb ed="#D" n="52"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1t9po-d1e520">
+              <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="initial"/> Anima cendafio. Prasamptio, qua innicirar propria
+              <lb ed="#D" n="54"/>virtuti attentans aliquid, quod propriam virtutem
+              <lb ed="#D" n="55"/>excedit, procedit ex inani gloria. Ratio est. Quia ex
+              <lb ed="#D" n="56"/>hoc quod aliquis multum desiderat gloriam, sequitur, quod
+              <lb ed="#D" n="57"/>aspiret ad illam supra vires suas.
+            </p>
+            <p xml:id="dbzsth-c1t9po-d1e534">
+              <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Praesumptio quae innititur
+              inordina<lb ed="#D" n="59" break="no"/>te diuinae misericordiae, Vel potentiae, oritur directe ex
+              su<lb ed="#D" n="60" break="no"/>perbia. Et ratio est. Quia talis homo tanti se aestimat, quod
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="61"/>ctiam peccantem non timeat a Deo se esse puniendum, vel
+              <lb ed="#D" n="62"/>a gloria excludendum.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

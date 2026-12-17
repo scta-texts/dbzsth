@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 47</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 47</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="445"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a3a170"><!-- p1q47 -->
+        <head xml:id="dbzsth-a3a170-Hd1e101">Quaestio 47</head>
+        <head xml:id="dbzsth-a3a170-Hd1e103" type="question-title">De distinctione rerum in communi</head>
+        <p xml:id="dbzsth-a3a170-d1e106">
+          <pb ed="#D" n="445"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>QVAESTIO XLVII.
+          <lb ed="#D" n="2"/>De distinctione rerum in communi.
+        </p>
+        <div xml:id="dbzsth-a3a170-Dd1e117">
+          <head xml:id="dbzsth-a3a170-Hd1e119">Articulus 1</head>
+          <head xml:id="dbzsth-a3a170-Hd1e121" type="question-title">Utrum rerum multitudo et distinctio sit a Deo</head>
+          <p xml:id="dbzsth-a3a170-d1e124">
+            <lb ed="#D" n="3"/>AR ICVLVS PRIMVS.
+            <lb ed="#D" n="4"/>Vtrum rerum multitudo &amp; distinctio sit a Deo?
+          </p>
+          <div xml:id="dbzsth-a3a170-Dd1e131">
+            <head xml:id="dbzsth-a3a170-Hd1e133">Summa textus</head>
+            <p xml:id="dbzsth-a3a170-d1e135">
+              <lb ed="#D" n="5"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3a170-d1e140">
+              <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est. Quia Deus
+              <lb ed="#D" n="7"/>produxit res in se propter suam bonitatem
+              com<lb ed="#D" n="8" break="no"/>municandam creaturis &amp; per eas
+              repraesentan<lb ed="#D" n="9" break="no"/>dam: sed per vnam creaturam sufficienter
+              re<lb ed="#D" n="10" break="no"/>praesentari non potest, ergo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3a170-Dd1e155">
+            <head xml:id="dbzsth-a3a170-Hd1e157">Commentarium</head>
+            <p xml:id="dbzsth-a3a170-d1e159">
+              <lb ed="#D" n="11"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3a170-d1e164">
+              <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="initial"/> Haec conclusio certa est secundum fidem, vt
+              <lb ed="#D" n="13"/>patet Genes. r. Distinxit lucem a tenebris. Iob
+              <lb ed="#D" n="14"/>38. docet dominus, quod ipse cuncta disposuit.
+              <lb ed="#D" n="15"/>Eccl 3. idipsum habetur. Irem Genes. 1. Vidit Deus
+              <lb ed="#D" n="16"/>cuncta quae fecerat, &amp; erant valde bona. Vnde sic
+              <lb ed="#D" n="17"/>arguitur: cuncta simul, ait, erant valde bona: sed
+              <lb ed="#D" n="18"/>cuncta includunt multitudinem &amp; distinctionem,
+              <lb ed="#D" n="19"/>ergo multitudo &amp; distinctio non est mala, sed
+              po<lb ed="#D" n="20" break="no"/>tius perfectio vniuersi. Probatur consequentia:
+              <lb ed="#D" n="21"/>alias enim non dixisset, erant valde bona, cum
+              <lb ed="#D" n="22"/>seorsum de vnaquaque re dixisset, quod erat bona,
+              <lb ed="#D" n="23"/>nisi quia multitudo &amp; distinctio est magna
+              perfe<lb ed="#D" n="24" break="no"/>ctio. Vide D. Thom. 2. cont. gent. C. 39.
+            </p>
+            <p xml:id="dbzsth-a3a170-d1e196">
+              <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Nota in hoc articulo, quod cum D. Thom. ait,
+              <lb ed="#D" n="26"/>quod ideo produxit Deus plures creaturas, quia
+              <lb ed="#D" n="27"/>per vnam perfecte non potest repraesentari boni.
+              <lb ed="#D" n="28"/>tas Dei, non sic est intelligendum quasi per plures
+              <lb ed="#D" n="29"/>perfecte repraesentetur (non enim mille mundi
+              <lb ed="#D" n="30"/>sufficerent ad hoc) sed quia perfectius
+              repraesen<lb ed="#D" n="31" break="no"/>tatur infinita bonitas per plures differentes
+              per<lb ed="#D" n="32" break="no"/>fectiones: Si enim vnam tantum perfectionem
+              <lb ed="#D" n="33"/>produxisset, putaretur nullam aliam in se habere
+              <lb ed="#D" n="34"/>quam illam. Nunc autem ex tanta distinctio.
+              <lb ed="#D" n="35"/>ne rerum, colligitur eminentia diuinae
+              perfe<lb ed="#D" n="36" break="no"/>ctionis.
+            </p>
+            <p xml:id="dbzsth-a3a170-d1e226">
+              <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra hoc sic arguitur: Per humanitatem
+              <lb ed="#D" n="38"/>Christi domini perfectius manifestatur bonitas
+              <lb ed="#D" n="39"/>Dei, quam per vniuersitatem creaturarum, ergo
+              <lb ed="#D" n="40"/>falsum est quod per vnam creaturam non potest
+              <lb ed="#D" n="41"/>sufficienter manifestari.
+            </p>
+            <p xml:id="dbzsth-a3a170-d1e241">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur, quod quamuis humanitati
+              Chri<lb ed="#D" n="43" break="no"/>sti sit communicata infinita perfectio personae
+              ver<lb ed="#D" n="44" break="no"/>bi, tamen hoc non est manifestum lumine
+              natura<lb ed="#D" n="45" break="no"/>li, sed fidei &amp; gloriae lumine cognoscitur. At
+              <lb ed="#D" n="46"/>modo loquimur de naturali perfectione, quae
+              <lb ed="#D" n="47"/>naturaliter cognita ducit in cognitionem
+              crea<lb ed="#D" n="48" break="no"/>toris.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3a170-Dd1e262">
+          <head xml:id="dbzsth-a3a170-Hd1e264">Articulus 2</head>
+          <head xml:id="dbzsth-a3a170-Hd1e266" type="question-title">Utrum inaequalitas rerum sit a Deo</head>
+          <p xml:id="dbzsth-a3a170-d1e269">
+            <lb ed="#D" n="49"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="50"/>Ftrum inaequalitas rerum sit a Deo?
+          </p>
+          <div xml:id="dbzsth-a3a170-Dd1e276">
+            <head xml:id="dbzsth-a3a170-Hd1e278">Summa textus</head>
+            <p xml:id="dbzsth-a3a170-d1e280">
+              <lb ed="#D" n="51"/>SVM MA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3a170-d1e285">
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est. Quia Deus est
+              <lb ed="#D" n="53"/>causa distinctionis rerum, vt patuit in articulo
+              <lb ed="#D" n="54"/>praecedenti, ergo etiam est causa inaequalitatis.
+              Con<lb ed="#D" n="55" break="no"/>sequentia patet in corpore articuli. Ista conclusio etiam est
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="56"/>certa secundum fidem, ut patet Sap. 6. &amp; 8. &amp;11. Iob 39.
+              <lb ed="#D" n="57"/>40. &amp; alias.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3a170-Dd1e305">
+            <head xml:id="dbzsth-a3a170-Hd1e307">Commentarium</head>
+            <p xml:id="dbzsth-a3a170-d1e309">
+              <lb ed="#D" n="58"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3a170-d1e314">
+              <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo notandum est, quod
+              inaequali<lb ed="#D" n="60" break="no"/>tas rerum non solum sumitur secundum illos
+              <lb ed="#D" n="61"/>quatuor gradus assignatos aD. Tho. in corpore scilicet
+              <lb ed="#D" n="62"/>quod quaedam sunt quae tantum habent esse sine
+              vi<lb ed="#D" n="63" break="no"/>ta, quaedam vitam sine sensu, quaedam sensum sine
+              <lb ed="#D" n="64"/>intellectu, quaedam intellectum, sed etiam
+              sumi<lb ed="#D" n="65" break="no"/>tur secundum quod quaedam sunt corruptibilia,
+              <lb ed="#D" n="66"/>quaedam incorruptibilia, quaedam contingentia
+              <lb ed="#D" n="67"/>quaedam necessaria, &amp; ex his quaedam differunt
+              <lb ed="#D" n="68"/>genere, quaedam specie, quaedam solo numero.
+              <lb ed="#D" n="69"/>Horum igitur omnium Deus est causa scilicet ex
+              inten<lb ed="#D" n="70" break="no"/>tione efficiens tantam inaequalitatem rerum
+              prop<lb ed="#D" n="71" break="no"/>ter vniuersi pulchritudinem, per quam
+              manifesta<lb ed="#D" n="72" break="no"/>tur sua bonitas. Nihil enim habens rationem
+              en<lb ed="#D" n="73" break="no"/>tis, est praeter intentionem Dei.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3a170-Dd1e353">
+          <head xml:id="dbzsth-a3a170-Hd1e355">Articulus 3</head>
+          <head xml:id="dbzsth-a3a170-Hd1e357" type="question-title">Utrum sit unus mundus tantum</head>
+          <p xml:id="dbzsth-a3a170-d1e360">
+            <lb ed="#D" n="74"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="75"/>Vtrum sit vnus mundus tantum?
+          </p>
+          <div xml:id="dbzsth-a3a170-Dd1e367">
+            <head xml:id="dbzsth-a3a170-Hd1e369">Summa textus</head>
+            <p xml:id="dbzsth-a3a170-d1e371">
+              <lb ed="#D" n="76"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3a170-d1e376">
+              <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est. Quaecunque sunt
+              <lb ed="#D" n="78"/>a Deo, ordinem habent ad inuicem ad ipsum Deum,
+              <lb ed="#D" n="79"/>ergo omnia ad vnum mundum necesse est pertinere.
+              <lb ed="#D" n="80"/>Probatur consequentia. Quia mundus iste vnus est vnitate
+              <lb ed="#D" n="81"/>ordnis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3a170-Dd1e391">
+            <head xml:id="dbzsth-a3a170-Hd1e393">Commentarium</head>
+            <p xml:id="dbzsth-a3a170-d1e395">
+              <lb ed="#D" n="82"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3a170-d1e400">
+              <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo notandum est, quod oppositum
+              <lb ed="#D" n="84"/>huius conclusionis est temerarium &amp; erroneum
+              <lb ed="#D" n="85"/>tam in philosophia, quam in fide, de quo viden.
+              <lb ed="#D" n="86"/>dus est Isidor. li. 8. Ethym. c. 5. &amp; habetur 24. q. 3 ca.
+              <lb ed="#D" n="87"/>Quidam autem, circa finem. D. Chrys. in princip.
+              <lb ed="#D" n="88"/>Genes. dicit haeresim esse constituere plures coelos.
+              <lb ed="#D" n="89"/>i. mundos. Methodius lib. de resurrectione
+              reprae<lb ed="#D" n="90" break="no"/>hendit. Origenem, quia dixit ante hunc mundum
+              <lb ed="#D" n="91"/>praecessisse plures alios, &amp; post illum plures etiam
+              <lb ed="#D" n="92"/>esse futuros. Cuius erroris meminit etiam D.
+              Hie<lb ed="#D" n="93" break="no"/>rony. in epist. ad Auitum. Vide Sixtum Senensem
+              <lb ed="#D" n="94"/>in bibliotheca sancta, lib. 5. annota. 213. Arist. 1. de
+              <lb ed="#D" n="95"/>coelo, expresse docet hanc conclusionem quae est
+              <lb ed="#D" n="96"/>communis consensus totius populi Christiani. Et
+              <lb ed="#D" n="97"/>profecto non possent explicari multa scripturæ
+              te<lb ed="#D" n="98" break="no"/>stimonia, si quis poneret alium mundum, in quo
+              <lb ed="#D" n="99"/>essent homines non filij Adae, nam Christus est
+              sal<lb ed="#D" n="100" break="no"/>uator omnium hominum, illorum autem non esset
+              <lb ed="#D" n="101"/>saluator, qui non peccauerunt in Adam. Et multa
+              <lb ed="#D" n="102"/>alia occurrent circa talem imaginationem, verb,
+              <lb ed="#D" n="103"/>gratia. Matth. vlt. Docete omnes gentes.
+              Acto<lb ed="#D" n="104" break="no"/>rum. 17. Fecitque ex vno omne genus hominum.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 74</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 74</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p04">Douai, 1615, Vol. 4</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="264"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-d22ga1"><!-- p2p2q74 -->
+        <head xml:id="dbzsth-d22ga1-Hd1e101">Quaestio 74</head>
+        <head xml:id="dbzsth-d22ga1-Hd1e103" type="question-title">De susurratione</head>
+        <p xml:id="dbzsth-d22ga1-d1e106">
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="67"/>QUAESTIO LXXIU.
+          <lb ed="#D" n="68"/>De Susurratione.
+        </p>
+        <p xml:id="dbzsth-d22ga1-d1e115">
+          <lb ed="#D" n="69"/>Deinde considerandum est de susurrationc. Et
+          <lb ed="#D" n="70"/>circa hoc quaeruntur duo.
+        </p>
+        <div xml:id="dbzsth-d22ga1-Dd1e122">
+          <head xml:id="dbzsth-d22ga1-Hd1e124">Articulus 1</head>
+          <head xml:id="dbzsth-d22ga1-Hd1e126" type="question-title">Utrum susurratio sit peccatum distinctum a detractione</head>
+          <p xml:id="dbzsth-d22ga1-d1e129">
+            <lb ed="#D" n="71"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="72"/>Vtrum susurratio sit peccatum distinctum
+            <lb ed="#D" n="73"/>a detractione?
+          </p>
+          <div xml:id="dbzsth-d22ga1-Dd1e138">
+            <head xml:id="dbzsth-d22ga1-Hd1e140">Summa textus</head>
+            <p xml:id="dbzsth-d22ga1-d1e142">
+              <lb ed="#D" n="74"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d22ga1-d1e147">
+              <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. In hoc articulo. Notandum
+              <lb ed="#D" n="76"/>est primo, cum Diu. Thom. quod detractor, &amp;
+              su<lb ed="#D" n="77" break="no"/>surro conueniunt quidem in materia, &amp; in forma,
+              <lb ed="#D" n="78"/>&amp; modo loquutionis: qua ratione in diuinis literis prpter
+              <lb ed="#D" n="79"/>istam similitudinem susurro appellatur detractor, &amp; e
+              con<lb ed="#D" n="80" break="no"/>tra. Ecclesiastes capit. 1. Non appellaberis susurro in
+              popu<lb ed="#D" n="81" break="no"/>lis. Hoc est detractor secundum glossam. Differunt autem
+              <lb ed="#D" n="82"/>haec vitia ex diuerso fine intento. Nam detractor intendit
+              <lb ed="#D" n="83"/>denigrare famam proximi, &amp; ex hoc nocumento sumit
+              <lb ed="#D" n="84"/>speciem: susurro vero intendit dirimere amicitiam inter
+              a<lb ed="#D" n="85" break="no"/>micos &amp; ex hoc fine sumit speciem. Vnde Prouerbior, 26
+              <lb ed="#D" n="86"/>Detracto susurrone iurgia quiescunt. Vnde Vterque ea verba
+              <lb ed="#D" n="87"/>accommodat, quae proprio fini suo sunt necessaria.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d22ga1-Dd1e180">
+            <head xml:id="dbzsth-d22ga1-Hd1e182">Commentarium</head>
+            <p xml:id="dbzsth-d22ga1-d1e184">
+              <lb ed="#D" n="88"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-d22ga1-Dd1e189">
+              <head xml:id="dbzsth-d22ga1-Hd1e191">Dubium 1</head>
+              <head xml:id="dbzsth-d22ga1-Hd1e193" type="question-title">An omnes susurrationes sint eiusdem speciei atomae</head>
+              <p xml:id="dbzsth-d22ga1-d1e196">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Inhoc articulo est dubium Caietani. An omnes
+                <lb ed="#D" n="90"/>susurrationes sint eiusdem speciei atomae? Et
+                <lb ed="#D" n="91"/>videtur, quod non susurratio est iniuria contra
+                ami<lb ed="#D" n="92" break="no"/>citiam, sicut detractio contra famam, &amp;
+                contu<lb ed="#D" n="93" break="no"/>melia contra honorem: sed amicitiae sunt diversae
+                <lb ed="#D" n="94"/>speciei inter se: alia enim est amicitia honesti, alia
+                <lb ed="#D" n="95"/>vtilis, alia delectabilis: ergo susurrationes non
+                <lb ed="#D" n="96"/>sunt eiusdem speciei. Et confirmatur. Furtum, &amp;
+                <lb ed="#D" n="97"/>detractio sunt vitia differentia specie: quoniam
+                bo<lb ed="#D" n="98" break="no"/>na, quae destruunt differunt specie: sed bona,
+                <lb ed="#D" n="99"/>quae destruuntur per susurrationem, differunt
+                spe<lb ed="#D" n="100" break="no"/>cie, amicitiae enim differunt specie vt diximus:
+                er<lb ed="#D" n="101" break="no"/>go, &amp;c.
+              </p>
+              <p xml:id="dbzsth-d22ga1-d1e228">
+                In oppositum est, quod Diu. Thom. in hoc
+                <lb ed="#D" n="102"/>tarticulo constituit susutrationem tanquam vitium
+                <lb ed="#D" n="103"/>vnius speciei atomae. In huius dubij
+                expositio<lb ed="#D" n="104" break="no"/>nem sit
+              </p>
+              <p xml:id="dbzsth-d22ga1-d1e237">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="centred"/> CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d22ga1-d1e244">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Susurratio est vnicum vitium vnius speciei
+                spe<lb ed="#D" n="107" break="no"/>ciei specialissimae. Probatur. Vnitas specifica
+                habi<lb ed="#D" n="108" break="no"/>tus siue vitij, siue virtutis, desumitur ex vnitate
+                for<lb ed="#D" n="109" break="no"/>mali specifica obiecti: sed susurratio habet
+                vni<lb ed="#D" n="110" break="no"/>cam specificam rationem formalem obiecti: ergo
+                <lb ed="#D" n="111"/>est vnicum vitium specie. Minor probatur.
+                Quo<lb ed="#D" n="112" break="no"/>niam eius obiectum formale est destruere, &amp;
+                diri<lb ed="#D" n="113" break="no"/>mere amicitiam.
+              </p>
+              <p xml:id="dbzsth-d22ga1-d1e265">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumentum in contrarium respondetur,
+                <lb ed="#D" n="115"/>quod non est inconueniens, quod obiectum vnius
+                <lb ed="#D" n="116"/>speciei in ratione obiecti contineat sub se multa
+                dif<lb ed="#D" n="117" break="no"/>ferentia specie in ratione rei. v. g. visibile quod est
+                <lb ed="#D" n="118"/>obiectum potentiae visiuae, continet sub se album, &amp;
+                <lb ed="#D" n="119"/>nigrum, &amp; medium colorem, quae differunt inter se
+                <lb ed="#D" n="120"/>specie in ratione rei. Ite obiectum metaphysicae quod
+                <lb ed="#D" n="121"/>est ens in quantum ens, habet vnicam rationem
+                <pb ed="#D" n="265"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>specificam formalem obiecti, tamen sub se
+                conti<lb ed="#D" n="2" break="no"/>net multa differentia specie, &amp; genere in ratione
+                <lb ed="#D" n="3"/>rei. Praeterea odium tendit, tanquam in rationem
+                <lb ed="#D" n="4"/>formalem specificam, in rationem mali, in nullam
+                <lb ed="#D" n="5"/>enim rem tendit nisi sub hac ratione. Nihilominus
+                <lb ed="#D" n="6"/>tamen, sub hac ratione formali continentur multa
+                <lb ed="#D" n="7"/>mala differentia genere &amp; specie in ratione rei.
+                <lb ed="#D" n="8"/>Ita susurratio tendit in hanc communem
+                ratio<lb ed="#D" n="9" break="no"/>nem inimicitie, &amp; vult destruere amicitiam: sub hac
+                <lb ed="#D" n="10"/>vero ratione continentur diuersae amicitiae specie
+                <lb ed="#D" n="11"/>in genere rei.
+              </p>
+              <p xml:id="dbzsth-d22ga1-d1e314">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem respondetur, quod
+                fur<lb ed="#D" n="13" break="no"/>tum, &amp; detractio habent diuersas rationes formales
+                <lb ed="#D" n="14"/>obiectorum, susurrationes vero semper habent
+                ean<lb ed="#D" n="15" break="no"/>dem. Notandum tamen est, quod licet omnes su
+                <lb ed="#D" n="16"/>surtationes sint eiusdem speciei, in confessione
+                ta<lb ed="#D" n="17" break="no"/>men explicanda est susorratio in particulari:
+                quo<lb ed="#D" n="18" break="no"/>niam vt diximus quaest. 72 in confessione non
+                so<lb ed="#D" n="19" break="no"/>lum sunt explicandae circunstantiae, quae variant
+                spe<lb ed="#D" n="20" break="no"/>ciem, verum etiam, quae notabiliter aggrauant intra
+                <lb ed="#D" n="21"/>eandem speciem.
+              </p>
+              <p xml:id="dbzsth-d22ga1-d1e339">
+                <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est cum Caietano in hoc
+                <lb ed="#D" n="23"/>articulo, quod licet susurratio sit vitium vnius
+                spe<lb ed="#D" n="24" break="no"/>ciei, possunt tamen ei aduenire diuersae
+                circunstan<lb ed="#D" n="25" break="no"/>tiae accidentales, &amp; potest hoc vitium ordinati ad
+                <lb ed="#D" n="26"/>diuersos fines extrinsecos. Nam aliquando vnum
+                <lb ed="#D" n="27"/>vitium vtitur alio ad suum finem, sicut qui furatur
+                <lb ed="#D" n="28"/>propter moechiam, vbi moechia trahit furtum ad
+                <lb ed="#D" n="29"/>suum finem. Ita susurratio aliquando trahitur ad
+                fi<lb ed="#D" n="30" break="no"/>nem extrinsecum: si enim quis intendat
+                susurratio<lb ed="#D" n="31" break="no"/>ne dirimere amicitiam propter bonum delectabile,
+                <lb ed="#D" n="32"/>verbi gratia, si intendat dirimere amicitiam inter
+                <lb ed="#D" n="33"/>coniuges, vt abutatur vxore: vitium susurrationis
+                <lb ed="#D" n="34"/>trahitur ad finem extrinsecum adulterij. Hoc autem
+                <lb ed="#D" n="35"/>non impedit, quod vitium sit vnius speciei: nam
+                <lb ed="#D" n="36"/>quaelibet res potest habere vnam formam
+                substan<lb ed="#D" n="37" break="no"/>tialem, &amp; alteram accidentalem.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d22ga1-Dd1e381">
+          <head xml:id="dbzsth-d22ga1-Hd1e383">Articulus 2</head>
+          <head xml:id="dbzsth-d22ga1-Hd1e385" type="question-title">Utrum detractio sit gravius peccatum, quam susurratio</head>
+          <p xml:id="dbzsth-d22ga1-d1e388">
+            <lb ed="#D" n="38"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="39"/>Verum detractio sit grauius peccatum,
+            <lb ed="#D" n="40"/>quam susurratio.
+          </p>
+          <div xml:id="dbzsth-d22ga1-Dd1e397">
+            <head xml:id="dbzsth-d22ga1-Hd1e399">Summa textus</head>
+            <p xml:id="dbzsth-d22ga1-d1e401">
+              <lb ed="#D" n="41"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d22ga1-d1e406">
+              <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est negatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d22ga1-Dd1e413">
+            <head xml:id="dbzsth-d22ga1-Hd1e415">Commentarium</head>
+            <p xml:id="dbzsth-d22ga1-d1e417">
+              <lb ed="#D" n="43"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d22ga1-d1e422">
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="initial"/> Circa istum articulum primo notandum est,
+              <lb ed="#D" n="45"/>quod susurratio non solum excedit
+              contume<lb ed="#D" n="46" break="no"/>liam, verum etiam detractionem: nam peccatum
+              <lb ed="#D" n="47"/>in proximum tanto est grauius, quanto
+              nocumen<lb ed="#D" n="48" break="no"/>tum illatum est grauius. Sed vitium susurrationis
+              <lb ed="#D" n="49"/>infert maius nocumentum, ergo. Minor probatur.
+              <lb ed="#D" n="50"/>Nam per contumeliam destruitur honor, per
+              de<lb ed="#D" n="51" break="no"/>tractionem fama, per susurrationem vero
+              dirimi<lb ed="#D" n="52" break="no"/>tur amicitia, quae maius bonum est: ergo grauius
+              <lb ed="#D" n="53"/>peccatum est. Et confirmatur. Nam totum
+              detri<lb ed="#D" n="54" break="no"/>mentum, quod infertur per detractionem, infertur
+              <lb ed="#D" n="55"/>per susurrationem, &amp; vltra hoc dirimit amicitiam:
+              <lb ed="#D" n="56"/>ergo grauius peccatum est susurratio. Secundo
+              pro<lb ed="#D" n="57" break="no"/>batur hoc. Amicitia est maxima omnium
+              virtu<lb ed="#D" n="58" break="no"/>tum, vel aliquid virtute excellentius, quod dicit D.
+              <lb ed="#D" n="59"/>Thom supra quaest. 2 3. articul. 3. ad primum, sed
+              fa<lb ed="#D" n="60" break="no"/>ma non est tantum bonum, sicuti virtus, imo
+              sequi<lb ed="#D" n="61" break="no"/>tur virtutem sicuti vmbra corpus: ergo iniuria, quae
+              <lb ed="#D" n="62"/>destruit amicitiam, qualis est susurratio, grauior
+              in<cb ed="#D" n="b"/><lb ed="#D" n="63" break="no"/>Iuria est, quam quae destruit famam. Ex his infertur,
+              <lb ed="#D" n="64"/>quod vitium susurrationis sit peccatum mortale ex
+              <lb ed="#D" n="65"/>genere suo. Nam dat graue damnum proximo.
+              Ve<lb ed="#D" n="66" break="no"/>rum est, quod susurratio est duplex: alia formalis,
+              <lb ed="#D" n="67"/>alia vero materialis: sicuti diximus de contumelia.
+            </p>
+            <p xml:id="dbzsth-d22ga1-d1e479">
+              <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Contra istud corollarium est argumentum. In
+              <lb ed="#D" n="69"/>beneficijs gratuitis nulla fit iniuria, sed amicitia
+              <lb ed="#D" n="70"/>est beneficium gratuitum, ergo. Ad hoc
+              argumen<lb ed="#D" n="71" break="no"/>tum primo respondetur, quod in beneficijs
+              gra<lb ed="#D" n="72" break="no"/>tuitis iam habitis, locum habet iniuria, amicitia
+              <lb ed="#D" n="73"/>vero est beneficium gratuitum iam habitum.
+              Se<lb ed="#D" n="74" break="no"/>cundo respondetur, quod in beneficijs gratuitis,
+              <lb ed="#D" n="75"/>etiamsi non habeantur, locum habet iniuria, si
+              <lb ed="#D" n="76"/>auferantur per fraudem, &amp; dolum: vt patet in
+              im<lb ed="#D" n="77" break="no"/>pediente eleemosynam per fraudem, &amp; dolum.
+              <lb ed="#D" n="78"/>Per susurrationem vero aufertur amicitia per
+              frau<lb ed="#D" n="79" break="no"/>dem, &amp; dolum.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

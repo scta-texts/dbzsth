@@ -1,0 +1,2352 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 115</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 115</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="547"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b33htg"><!-- p1q115 -->
+        <head xml:id="dbzsth-b33htg-Hd1e101">Quaestio 115</head>
+        <head xml:id="dbzsth-b33htg-Hd1e103" type="question-title">De actione corporalis creaturae</head>
+        <p xml:id="dbzsth-b33htg-d1e106">
+          <lb ed="#D" n="53"/>QVAESTIO CXV.
+          <lb ed="#D" n="54"/>De actione corporalis creature.
+        </p>
+        <p xml:id="dbzsth-b33htg-d1e113">
+          <lb ed="#D" n="55"/>Consequenter considerandum est de actione
+          <lb ed="#D" n="56"/>corporalis creaturae, &amp; fato, quod aliquibus
+          <lb ed="#D" n="57"/>corporibus attribuitur.
+        </p>
+        <div xml:id="dbzsth-b33htg-Dd1e122">
+          <head xml:id="dbzsth-b33htg-Hd1e124">Articulus 1</head>
+          <head xml:id="dbzsth-b33htg-Hd1e126" type="question-title">Utrum aliquod corpus sit activum</head>
+          <p xml:id="dbzsth-b33htg-d1e129">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="58"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="59"/>Vtrum aliquod corpus fi actiuum?
+          </p>
+          <div xml:id="dbzsth-b33htg-Dd1e138">
+            <head xml:id="dbzsth-b33htg-Hd1e140">Summa textus</head>
+            <p xml:id="dbzsth-b33htg-d1e142">
+              <lb ed="#D" n="60"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e147">
+              <lb ed="#D" n="61"/>Conclusio est. Corpus agit secandum quod
+              <lb ed="#D" n="62"/>est actu in aliud corpus secundum quod est in
+              <lb ed="#D" n="63"/>potentia. Rationem huius conclusionis colligit
+              <lb ed="#D" n="64"/>D. thom. ex impugnatione sufficienti
+              vania<lb ed="#D" n="65" break="no"/>rum opinionum circa actiuitatem corporum. Quae omnia
+              sa<lb ed="#D" n="66" break="no"/>tis manifesta sant in litera.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b33htg-Dd1e164">
+            <head xml:id="dbzsth-b33htg-Hd1e166">Commentarium</head>
+            <p xml:id="dbzsth-b33htg-d1e168">
+              <lb ed="#D" n="67"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e173">
+              <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Pro maiori intelligentia doctrinae articuli
+              quae<lb ed="#D" n="69" break="no"/>dam breuiter aduertenda sunt cum Caietano.
+              <lb ed="#D" n="70"/>Aduertendum ergo primo, quod nemo negat
+              cor<lb ed="#D" n="71" break="no"/>pora aliquo modo concurrere ad agendum. Hoc
+              <lb ed="#D" n="72"/>enim esset negare experientiam. Sed variae
+              opinio<lb ed="#D" n="73" break="no"/>nes sunt circa modum, an scilicet corpora
+              concur<lb ed="#D" n="74" break="no"/>rant vt media, per quae transeat vis actiua
+              spiritua<lb ed="#D" n="75" break="no"/>lis, sicut dicebat Auicebron, an vero concurrant
+              <lb ed="#D" n="76"/>vt disponentia, an potius vt emittentia de se
+              ato<lb ed="#D" n="77" break="no"/>mos, an vt educentia de aliorum potentijs. Modus
+              <lb ed="#D" n="78"/>autem certus secundum doctrinam Aristotelicam
+              <lb ed="#D" n="79"/>est quem D. Thom. statuit in hoc articu. Nota
+              se<lb ed="#D" n="80" break="no"/>cundo, quod opinio Auicebron. &amp; Platonis in rei
+              <lb ed="#D" n="81"/>veritate negat actionem veram competere
+              corpori<lb ed="#D" n="82" break="no"/>bus, sed solum secundum apparentiam illam
+              cor<lb ed="#D" n="83" break="no"/>poribus attribuit. Notat tertio Caietanus circa
+              ra<lb ed="#D" n="84" break="no"/>dicem opinionis Platonicae, quod quamuis prima
+              <lb ed="#D" n="85"/>facie haec ratio videatur continere in se duas
+              ratio<lb ed="#D" n="86" break="no"/>nes positas in 3. cont gent. c. 69. pro Auicebron, si
+              <lb ed="#D" n="87"/>quis tamen diligenter consideret non est ita, vt
+              pa<lb ed="#D" n="88" break="no"/>tet ex argumento scilicet huius arti. quod fit ex parte
+              <lb ed="#D" n="89"/>quantitatis, quae ratio non fuit explicata vbi supra.
+              <lb ed="#D" n="90"/>Consistit itaque ratio in hoc quod esse rei actiuae
+              <lb ed="#D" n="91"/>debet esse absolutum: esse autem corporeum non
+              <lb ed="#D" n="92"/>est absolutum, sed contractum, ergo non potest esse
+              <lb ed="#D" n="93"/>actiuum. Soluitur autem haec ratio dicendo, quod
+              <lb ed="#D" n="94"/>esse fundat actiuitatem, sed non modum agendi.
+              <lb ed="#D" n="95"/>Imo sicut actualitas rei est causa actionis, ita
+              mo<lb ed="#D" n="96" break="no"/>dus essendi in actu causat modum agendi. Et
+              idcir<lb ed="#D" n="97" break="no"/>co cum absolutum &amp; contractum dicant modos
+              es<lb ed="#D" n="98" break="no"/>sendi, &amp; non actum ipsum, ex affirmatione
+              absolu<lb ed="#D" n="99" break="no"/>ti sequitur modus agendi vniuersaliter, &amp; ex
+              affir<lb ed="#D" n="100" break="no"/>matione contracti, sequitur modus agendi
+              parti<lb ed="#D" n="101" break="no"/>culariter. Vnde ex negatione absoluti non sequitur
+              <lb ed="#D" n="102"/>negatio actiuitatis, sed modi agendi vniuersaliter,
+              <lb ed="#D" n="103"/>Cuius signum in litera notatur cum dicitur, quod
+              <lb ed="#D" n="104"/>actio contracti est per contactum duorum
+              corpo<lb ed="#D" n="105" break="no"/>rum. Hoc enim est signum limitati modi actionis.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e259">
+              <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Notandum denique, quod corpus esse actiuum
+              <lb ed="#D" n="107"/>secundum suam substantiam, potest dupliciter
+              in<lb ed="#D" n="108" break="no"/>telligi, vno modo vt sit elicitiuum alicuius propriae
+              <lb ed="#D" n="109"/>actionis v. g. quando ignis generat ignem eliciat
+              <lb ed="#D" n="110"/>generationem substantialem, sicut calor elicit
+              alte<lb ed="#D" n="111" break="no"/>rationem praeuiam. Et haec est opinio Scoti in 1.
+              <lb ed="#D" n="112"/>Sententiarum distinctione 37. &amp; in 2. distinctione
+              <lb ed="#D" n="113"/>9. quaestione 2. &amp; dist. 16. quaestione 1. &amp; in 4.
+              di<lb ed="#D" n="114" break="no"/>stinctione 11. &amp; alias saepe. Alio modo vt corpus
+              <lb ed="#D" n="115"/>non sit per seipsum elicitiuum actionis, sed solum sit
+              <lb ed="#D" n="116"/>radix vnde qualitas corporis actiua eliciat
+              actio<lb ed="#D" n="117" break="no"/>nem assimilatiuam sibi substantialiter. Vt si, verbi
+              <lb ed="#D" n="118"/>gratia, substantia ignis non eliciat generationem
+              <lb ed="#D" n="119"/>buius ignis geniti, sed sit praebens efficaciam calori
+              <lb ed="#D" n="120"/>suo vt eliciat generationem, qua effectus fiat simi
+              <pb ed="#D" n="548"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>lis substantialiter igni. Et haec via est Peripatctica,
+              <lb ed="#D" n="2"/>vt patet in libro de sensu &amp; sensato. Et hanc sequitur
+              <lb ed="#D" n="3"/>Diuus Thomas expresse tenens, quod creata
+              sub<lb ed="#D" n="4" break="no"/>stantia, nullius actionis est proximum, &amp;
+              eliciti<lb ed="#D" n="5" break="no"/>uum principium.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e310">
+              <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Colligamus tandem rationem conclusionis
+              ar<lb ed="#D" n="7" break="no"/>ticuli sub hac forma. Vnumquodque quantum
+              par<lb ed="#D" n="8" break="no"/>ticipat de aliquo, tantum etiam participat de illius
+              <lb ed="#D" n="9"/>proprio, ergo corpus secundum quod est actu est
+              <lb ed="#D" n="10"/>actiuum, probatur consequentia, quia proprium est
+              <lb ed="#D" n="11"/>actus agers. Vnde habetur, &amp; quod corpus agit &amp;
+              <lb ed="#D" n="12"/>modus agendi, secundum quod participat de actu.
+              <lb ed="#D" n="13"/>Aliae quaestiones Physicae poterant hic tractari ex
+              <lb ed="#D" n="14"/>occasione doctrinae hurus articuli, sed sufficiat
+              <lb ed="#D" n="15"/>Theologo Philosophicae doctrinae radicem tangere
+              <lb ed="#D" n="16"/>Theologi officium exercet. Reliqua videnda sunt
+              <lb ed="#D" n="17"/>in lib. 7. Physicorum qui a. apud Magistrum Soto &amp;
+              <lb ed="#D" n="18"/>apud alios Physicorum tractarores.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b33htg-Dd1e345">
+          <head xml:id="dbzsth-b33htg-Hd1e347">Articulus 2</head>
+          <head xml:id="dbzsth-b33htg-Hd1e349" type="question-title">Utrum in materia corporali sint aliquae rationes seminales</head>
+          <p xml:id="dbzsth-b33htg-d1e352">
+            <lb ed="#D" n="19"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="20"/>Vtrum in materia corporali sint aliquae
+            <lb ed="#D" n="21"/>rationes seminales?
+          </p>
+          <div xml:id="dbzsth-b33htg-Dd1e361">
+            <head xml:id="dbzsth-b33htg-Hd1e363">Summa textus</head>
+            <p xml:id="dbzsth-b33htg-d1e365">
+              <lb ed="#D" n="22"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e370">
+              <lb ed="#D" n="23"/>Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b33htg-Dd1e376">
+            <head xml:id="dbzsth-b33htg-Hd1e378">Commentarium</head>
+            <p xml:id="dbzsth-b33htg-d1e380">
+              <lb ed="#D" n="24"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e385">
+              <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="initial"/> Nota quod in hoc articulo non quaeritur an
+              <lb ed="#D" n="26"/>immediate ipsi materiae primae secundum se,
+              <lb ed="#D" n="27"/>insint eiusmodi seminales rationes. Sed mens D.
+              <lb ed="#D" n="28"/>Tho. est, quod seminales rationes sunt in materia
+              <lb ed="#D" n="29"/>corporali, inquantum in ea sunt virtutes actiuae
+              ra<lb ed="#D" n="30" break="no"/>tione substantialis formae Et quamuis proprie
+              lo<lb ed="#D" n="31" break="no"/>quendo semen sit solum in viuentibus, tamen sicut
+              <lb ed="#D" n="32"/>nomen naturae quod a nascendo dicitur, quod est
+              <lb ed="#D" n="33"/>proprium viuentibus, translatum est ad omnia
+              cor<lb ed="#D" n="34" break="no"/>pora, in quibus materia &amp; forma est natura, &amp; ipsa
+              <lb ed="#D" n="35"/>dicuntur entia naturalia: ita virtus seminalis dicitur
+              <lb ed="#D" n="36"/>etiam virtus actiua ad quod nerandum sibi simile,
+              e<lb ed="#D" n="37" break="no"/>tiamsi non sit viuens. Et ita calor dicitur virtus
+              se<lb ed="#D" n="38" break="no"/>minalis ipsius ignis. Caeterum quomodo materiae
+              <lb ed="#D" n="39"/>primae nihil sit coaeternum, sed omnino in
+              genera<lb ed="#D" n="40" break="no"/>tione &amp; corruptione cuiussibet substantiae fiat
+              re<lb ed="#D" n="41" break="no"/>solutio vsque ad materiam primam, disputatur ad
+              <lb ed="#D" n="42"/>longum in lib. 1. Physicor, quaest. 7. apud
+              Magi<lb ed="#D" n="43" break="no"/>strum Soto.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b33htg-Dd1e432">
+          <head xml:id="dbzsth-b33htg-Hd1e434">Articulus 3</head>
+          <head xml:id="dbzsth-b33htg-Hd1e436" type="question-title">Utrum corpora caelestia sint causa eorum, quae hic in inferioribus fiunt</head>
+          <p xml:id="dbzsth-b33htg-d1e439">
+            <lb ed="#D" n="44"/>ARTICYLVS TERTIVS.
+            <lb ed="#D" n="45"/>Vtrum corpora caelestia sint causa eorum, quae hic
+            <lb ed="#D" n="46"/>in inseriorbas fiunt?
+          </p>
+          <div xml:id="dbzsth-b33htg-Dd1e448">
+            <head xml:id="dbzsth-b33htg-Hd1e450">Summa textus</head>
+            <p xml:id="dbzsth-b33htg-d1e452">
+              <lb ed="#D" n="47"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e457">
+              <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Cuius ratio non modicam
+              <lb ed="#D" n="49"/>habet difficultatem simul cam discursu articuli.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b33htg-Dd1e466">
+            <head xml:id="dbzsth-b33htg-Hd1e468">Commentarium</head>
+            <p xml:id="dbzsth-b33htg-d1e470">
+              <lb ed="#D" n="50"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e475">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="initial"/> Caietanus ingeniose satis tangit &amp; soluit
+              diffi<lb ed="#D" n="52" break="no"/>cultates, quae in hoc articulo sese offerunt.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e483">
+              <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="initial"/> Quapropter visum est operaepretium hoc in loco
+              <lb ed="#D" n="54"/>eius commentarium de verbo ad verbum inserere.
+              <lb ed="#D" n="55"/>Nec enim omnibus Theologis supperent huiusmodi
+              <lb ed="#D" n="56"/>commentaria. Habet igitur Caiet. in hunc modum.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e495">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> In responsione ad secundum occurrunt tres
+              <lb ed="#D" n="58"/>dubitationes. Prima est circa progressum
+              responsio<lb ed="#D" n="59" break="no"/>nis. Videtur enim diuertere a proposito, nam
+              pri<lb ed="#D" n="60" break="no"/>mo proponitur conditionalis de proportione
+              qua<lb ed="#D" n="61" break="no"/>litatum actiuarum ad formas substantiales, &amp;
+              de<lb ed="#D" n="62" break="no"/>inde transitur ad gradus causandi earundem, nec
+              <lb ed="#D" n="63"/>vnquam reditur ad destructionem illius
+              conditio<lb ed="#D" n="64" break="no"/>nalis, cuius tamen destructio in hac responsione
+              <lb ed="#D" n="65"/>sustinetur. Secunda est circa rationem assignatam
+              <lb ed="#D" n="66"/>in litera: quare necesse est praeter corpora infertora
+              <lb ed="#D" n="67"/>ponere corpus caeleste esse actiuum effectuum
+              in<lb ed="#D" n="68" break="no"/>feriorum: Ratio enim est ista: Actiones sicut
+              &amp;qua<lb ed="#D" n="69" break="no"/>litates elementares se habent sicut materiales
+              dispo<lb ed="#D" n="70" break="no"/>sitrones ad formas substamiales, ergo oportet
+              po<lb ed="#D" n="71" break="no"/>nere altius actiuum. Probatur consequentia. Quia
+              <lb ed="#D" n="72"/>materia non sufficit ad agendum, &amp; deinde
+              osten<lb ed="#D" n="73" break="no"/>ditur quod rale agens oportet esse immobile, ac
+              <lb ed="#D" n="74"/>per hoc concluditur esse caelum. Haec autem ratio
+              <lb ed="#D" n="75"/>non concludit intentum, quoniam cum in
+              antece<lb ed="#D" n="76" break="no"/>dente dicitur, quod haec accidentia se Habent vt
+              <lb ed="#D" n="77"/>materiales dispositiones potest dupliciter intelligi,
+              <lb ed="#D" n="78"/>primom de istis accidentibus virtute propria
+              Secun<lb ed="#D" n="79" break="no"/>do de eis vt agunt in virtute substantiarum
+              natura<lb ed="#D" n="80" break="no"/>lium inferiorum, quarum funt: Si enim intelligitur
+              <lb ed="#D" n="81"/>secundo modo, falsum est antecedens; quoniam
+              <lb ed="#D" n="82"/>calor, vt vis ignis introducit actiue formam ignis,
+              <lb ed="#D" n="83"/>apud Sanctum Thomam, quamuis vt calor
+              dispo<lb ed="#D" n="84" break="no"/>nat tantum pro illa. Si autem intelligitur primo
+              <lb ed="#D" n="85"/>modo, verum est antecedens; quia accidens virtute
+              <lb ed="#D" n="86"/>propria non potest agere substantiam sed
+              dispone<lb ed="#D" n="87" break="no"/>re tantum. Sed tunc concesso toto processu
+              negabi<lb ed="#D" n="88" break="no"/>tur vltima consequentia scilicet ergo illud aliud agens
+              <lb ed="#D" n="89"/>mobile est corpus caeleste. Dicam. n quod illud est
+              <lb ed="#D" n="90"/>substantia illius corporis, cuius qualitas agit
+              dispo<lb ed="#D" n="91" break="no"/>nendo, v quod. substantia ignis, cum generatur ignis ab
+              <lb ed="#D" n="92"/>ianc, &amp; substantia hominis cum generatur homo
+              <lb ed="#D" n="93"/>ab homine, &amp; sic de alijs In hoc enim consistit
+              diffi<lb ed="#D" n="94" break="no"/>cultas secundi argumenti quod ex sufficientia
+              in<lb ed="#D" n="95" break="no"/>feriorum agentium tam ad accidentia quam ad
+              <lb ed="#D" n="96"/>substantias, procedit contra necessitatem recurren.
+              <lb ed="#D" n="97"/>di ad corpus caeleste.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e591">
+              <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Tertia dubitatio est circa corollarium in calce
+              <lb ed="#D" n="99"/>responsionis positum scilicet quod omne generans
+              infe<lb ed="#D" n="100" break="no"/>rius mouet ad speciem, vt instrumentum caelestis
+              <lb ed="#D" n="101"/>corporis. Aut enim hic sumitur species vt distinguitur
+              <lb ed="#D" n="102"/>contra indiuiduum, &amp; tunc restat ostendere, vnde
+              <lb ed="#D" n="103"/>hoc efficaciter inferaturs ex dictis enim nihil apparet
+              <lb ed="#D" n="104"/>ad propositum tale: aut distinguitur contra dispo.
+              <lb ed="#D" n="105"/>sitionem, &amp; tunc est falsum, quia cum ignis
+              gene<lb ed="#D" n="106" break="no"/>rat ignem non concurrit substantia ignis
+              generan<lb ed="#D" n="107" break="no"/>tis vt instrumentum, sed vt agens principale: cuius
+              <lb ed="#D" n="108"/>signum euidens est, quia assimilat sibi effectum,
+              <lb ed="#D" n="109"/>Haec enim est differentia instrumenti a principali
+              a<lb ed="#D" n="110" break="no"/>gente, quod illud vt sic facit simile alteri, hoc sibi.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e623">
+              <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Ad has dubitationes alio ordine respondendum
+              <lb ed="#D" n="112"/>est primo namque ad secundam, ex cuius
+              respon<lb ed="#D" n="113" break="no"/>sione aliae pendent: deinde ad primam, &amp; tertiam
+              <lb ed="#D" n="114"/>dicetur. Sciendum est ergo, quod duplex est
+              prin<lb ed="#D" n="115" break="no"/>cipiorum actiuorum ordo, quaedam enim sunt
+              prin<lb ed="#D" n="116" break="no"/>cipia actiua formaliter, quaedam virtualiter.
+              Acti<lb ed="#D" n="117" break="no"/>ua formaliter voco quae sunt principia elicitiua
+              a<lb ed="#D" n="118" break="no"/>ctionum, qualia sunt, calidum &amp; frigidum, &amp;c.
+              <lb ed="#D" n="119"/>Actiua autem virtualiter dico illa quae non eliciunt
+              <lb ed="#D" n="120"/>actiones, sed sunt quorum virtute actiones
+              eliciun<lb ed="#D" n="121" break="no"/>tur, qualia sunt omnia corpora secundum
+              substan<lb ed="#D" n="122" break="no"/>tias. Dictum est enim superius, quod substantia
+              <lb ed="#D" n="123"/>creata nullius actionis est elicitiuum principium, &amp;
+              <lb ed="#D" n="124"/>quod tantum est id cuius virtute qualitates &amp;
+              po<lb ed="#D" n="125" break="no"/>tentiae actiuae agunt. Hoc autem duplex genus
+              prin<lb ed="#D" n="126" break="no"/>cipij actiui in corporibus sic se habet, quod formae
+              <pb ed="#D" n="549"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>le sequitur virtuale. Et sic virtuale est prius formali
+              <lb ed="#D" n="2"/>secundum rem, sed secundum nomen est totum
+              op<lb ed="#D" n="3" break="no"/>positum: quoniam actiuum formale adeo sibi
+              no<lb ed="#D" n="4" break="no"/>men actiu itatis vendicauit vt communiter dicatur,
+              <lb ed="#D" n="5"/>vt etiam in hac litera dicitur, quod nullum
+              inueni<lb ed="#D" n="6" break="no"/>tur in istis inferioribus actiuum principium, nisi
+              <lb ed="#D" n="7"/>qualitas elementaris, &amp; c. Hoc igitur supposito ad
+              <lb ed="#D" n="8"/>secundum dubium dico duo. Primum stando infra
+              <lb ed="#D" n="9"/>ordinem actiuorum formaliter optime videtur
+              se<lb ed="#D" n="10" break="no"/>qui: Omnia actiua formaliter in istis inferioribus se
+              <lb ed="#D" n="11"/>habent vt materiam disponentia, ergo necesse est
+              <lb ed="#D" n="12"/>ponere aliquod in superioribus actiuum formale,
+              <lb ed="#D" n="13"/>quod se habeat vt perficiens: &amp; cum tale oporteat
+              <lb ed="#D" n="14"/>esse mobile, sequitur, ergo est corpus caeleste. Nec
+              <lb ed="#D" n="15"/>potest contra hoc instari, quod tale est substantia
+              <lb ed="#D" n="16"/>corporis huius, quia illa non est in ordine
+              actiuo<lb ed="#D" n="17" break="no"/>rum formaliter. Secundum est, quod vniuersaliter
+              <lb ed="#D" n="18"/>loquendo de vtroque ordine actiuorum processus
+              <lb ed="#D" n="19"/>literae etiam valet, quod tali ordine manifestatur:
+              <lb ed="#D" n="20"/>Omnit haec actiua formaliter sunt vt materiam
+              di<lb ed="#D" n="21" break="no"/>sponentia, ergo praeter haec oportet esse aliud
+              acti<lb ed="#D" n="22" break="no"/>uum formale, se habens vt informans. Tunc vltra:
+              <lb ed="#D" n="23"/>sicut superius principium actiuum formale se
+              ha<lb ed="#D" n="24" break="no"/>bet ad inferius principium actiuum formale, ita
+              su<lb ed="#D" n="25" break="no"/>perius virtuale ad inferius virtuale, Substantiae
+              nam<lb ed="#D" n="26" break="no"/>que rerum ex earum accidentibus innotescunt, vt
+              <lb ed="#D" n="27"/>in primo de anima dicitur, sed praeter inferius
+              for<lb ed="#D" n="28" break="no"/>male, oportet ponere superius formale, ergo
+              prae<lb ed="#D" n="29" break="no"/>ter inferius vittuale oportet ponere superius
+              vir<lb ed="#D" n="30" break="no"/>tuale: &amp; sequitur amplius, quod quemadmodum
+              <lb ed="#D" n="31"/>inferius formale, est vt materiale respectu
+              superio<lb ed="#D" n="32" break="no"/>ris formalis, ita inferius virruale respectu
+              superio<lb ed="#D" n="33" break="no"/>ris virtualis. Et sic patet, quod siue literam
+              (inter<lb ed="#D" n="34" break="no"/>pretemur de actiuis formaliter, quod consequentia
+              <lb ed="#D" n="35"/>est bona iuxta primum dictum: siue vniuersaliter
+              <lb ed="#D" n="36"/>&amp; indistincte interpretemur de actiuis,
+              consequen<lb ed="#D" n="37" break="no"/>tia quoque est bona ex eadem radice, quia scilicet
+              <lb ed="#D" n="38"/>formaliter actiua sunt tontum disponentia.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e748">
+              Vnde
+              <lb ed="#D" n="39"/>ad obiectionem in oppositum dicitur, quod
+              ante<lb ed="#D" n="40" break="no"/>cedens intelligitur de accidentibus istis vt funt
+              acti<lb ed="#D" n="41" break="no"/>ua virtute propria. Et cum dicitur, quod tunc fiet
+              <lb ed="#D" n="42"/>recursus ad substantiam corporis, cuius est illud
+              ac<lb ed="#D" n="43" break="no"/>cidens, iam patet responsio, quod variatur ordo
+              a<lb ed="#D" n="44" break="no"/>ctiuorum. Oportet enim habere recursum ad altius
+              <lb ed="#D" n="45"/>actiuum formale vt omnis ordo actiuorum
+              com<lb ed="#D" n="46" break="no"/>pletus fit. Et sic fit reductio ad corpus caeleste, quod
+              <lb ed="#D" n="47"/>manifeste actionem elicit, non per qualitatem
+              ma<lb ed="#D" n="48" break="no"/>terialiter se habentem ad naturas corporum
+              infe<lb ed="#D" n="49" break="no"/>riorum, sed per altiores proprietates, qualis est lux
+              <lb ed="#D" n="50"/>&amp; influxus &amp;C.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e777">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Ad primam vero dubitationem dicitur
+              dupli<lb ed="#D" n="52" break="no"/>citer. Primo, quod nullum inconueniens fuit
+              di<lb ed="#D" n="53" break="no"/>gressionem talem facere, aut relinquere
+              destructio<lb ed="#D" n="54" break="no"/>nem illius conditionalis: quoniam per se notum
+              <lb ed="#D" n="55"/>est, multam esse varietatem formarum inferiorum
+              <lb ed="#D" n="56"/>excedentem efficaciam qualitatum elementarium,
+              <lb ed="#D" n="57"/>vt patet ex operibus. Quod enim magnes trahat
+              <lb ed="#D" n="58"/>ferrum, ex nulla elementi virtute prouenit, &amp;
+              con<lb ed="#D" n="59" break="no"/>sequenter nec cius forma, quae illius operis est
+              <lb ed="#D" n="60"/>principium, &amp;c. Secundo quod illa conditionalis
+              <lb ed="#D" n="61"/>fuit destructa in litera non formaliter, breuitatis
+              <lb ed="#D" n="62"/>causa, sed implicite &amp; virtualiter. Affirmando
+              e<lb ed="#D" n="63" break="no"/>nim, actiua inferiora se habere, vt materialia
+              res<lb ed="#D" n="64" break="no"/>pectu substantiarum, satis ostendit infirmitatem
+              <lb ed="#D" n="65"/>horum actiuorum respectu varietatis omnium
+              for<lb ed="#D" n="66" break="no"/>marum substantialium horum inferiorum. Si enim
+              <lb ed="#D" n="67"/>in potentia funt ad formas ipsas, oportet quod sint
+              <lb ed="#D" n="68"/>in potentia ad diuersitatem carum, cum diuersitas
+              <lb ed="#D" n="69"/>formalis naturas formarum consequatur, &amp; ab
+              co<lb ed="#D" n="70" break="no"/>dem habeat res esse, vnitatem, &amp; diuersitatem ab
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>alio. Consonat autem series literae huic
+              expositio<lb ed="#D" n="72" break="no"/>ni, quoniam cum aduersatiua coniunctione
+              tran<lb ed="#D" n="73" break="no"/>siuit ad ostendendam impotentiam horum ex
+              ge<lb ed="#D" n="74" break="no"/>nere causandi accidentium eorumdem.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e835">
+              <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertiam dubitationem dicitur, quod
+              vtro<lb ed="#D" n="76" break="no"/>que modo verificari potest corolarium illud. Et
+              pri<lb ed="#D" n="77" break="no"/>mo quidem modo sequitur ex dictis, cointellecta
+              <lb ed="#D" n="78"/>alia propositione tritissima, &amp; ideo non explicata,
+              <lb ed="#D" n="79"/>scilicet, quod caelum fit agens vniuersale. Ex his
+              <lb ed="#D" n="80"/>namque bene sequitur, ergo quaecunque inferiora
+              <lb ed="#D" n="81"/>agunt ad speciem, agunt vt instrumenta caelorum,
+              <lb ed="#D" n="82"/>quia vt superius dictum probatumque est, illa sola
+              <lb ed="#D" n="83"/>agunt per se &amp; directe naturam, quae causant eam
+              <lb ed="#D" n="84"/>in quocunque inuenitur secundum eandem
+              ratio<lb ed="#D" n="85" break="no"/>nem: haec autem impossibile est esse vniuoca vt sunt
+              <lb ed="#D" n="86"/>ista. Et ideo haec inquantum agunt ad speciem
+              ge<lb ed="#D" n="87" break="no"/>nerando indiuiduum, agunt in virtute illorum,
+              <lb ed="#D" n="88"/>quorum per se est agere ad speciem. Secundo autem
+              <lb ed="#D" n="89"/>modo intellectum, verum est accipiendo
+              instru<lb ed="#D" n="90" break="no"/>mentum, non stricte, vt arguendo acceptum est:
+              <lb ed="#D" n="91"/>sed large, vt omne mouens motum, vt sic, dicitur
+              <lb ed="#D" n="92"/>instrumentum. Hoc etenim modo corpora
+              inferio<lb ed="#D" n="93" break="no"/>ra sunt instrumenta superiorum: quia non agunt,
+              <lb ed="#D" n="94"/>nisi mota ab illis. Et similiter accipiendo
+              instru<lb ed="#D" n="95" break="no"/>mentum, vt actiuum conditionis materialis, est in
+              <lb ed="#D" n="96"/>strumentum actiui conditionis formalis Cum enim
+              <lb ed="#D" n="97"/>omne agens agat sibi simile quantum potest, &amp;
+              quan<lb ed="#D" n="98" break="no"/>to agens sit superius, tanto sit formalius, consequens
+              <lb ed="#D" n="99"/>est, quod conditio causata in effectu a superiori
+              a<lb ed="#D" n="100" break="no"/>gente, est vt formalis, respectu conditionis causatae
+              <lb ed="#D" n="101"/>ab inferiori. Merito autem hac ratione inferius
+              vo<lb ed="#D" n="102" break="no"/>catur instrumentum superioris, quia instrumenti
+              <lb ed="#D" n="103"/>est materiam praeparare: principalis vero agentis
+              <lb ed="#D" n="104"/>informare, &amp; vtroque modo sol &amp; homo generant
+              <lb ed="#D" n="105"/>hominem. Nec sequitur, quod non assimiletur
+              ho<lb ed="#D" n="106" break="no"/>mini generanti, quia non ita stricte sumitur
+              instru<lb ed="#D" n="107" break="no"/>mentum, vnde in litera non dicitur absolute
+              instru<lb ed="#D" n="108" break="no"/>mentum, sed sicut instrumentum. Hactenus a
+              Caic<lb ed="#D" n="109" break="no"/>tano satis aeute atque erudite dictum est. Sed
+              adij<lb ed="#D" n="110" break="no"/>ciamus aliqua exempla, quibus constet, quod in
+              <lb ed="#D" n="111"/>multis generationibus rerum inferiorum vere &amp;
+              <lb ed="#D" n="112"/>proprie se habeant vt instrumenta inferiora
+              corpo<lb ed="#D" n="113" break="no"/>ra respectu superiorum quae se habent vt causa,
+              <lb ed="#D" n="114"/>quamuis non vniuoca. Dum enim generantur
+              lapi<lb ed="#D" n="115" break="no"/>des pretiosi &amp; aurum &amp; argentum, non potest
+              ha<lb ed="#D" n="116" break="no"/>rum rerum generatio referri ad aliquam causam
+              v<lb ed="#D" n="117" break="no"/>niuocam eiusdem speciei quae inueniatur in istis
+              in<lb ed="#D" n="118" break="no"/>ferioribus. Habent enim huiusmodi corpora
+              mira<lb ed="#D" n="119" break="no"/>biles proprietates excedentes omnem
+              proportio<lb ed="#D" n="120" break="no"/>nem elementorum, &amp; ipsorum qualitatum.
+              Qua<lb ed="#D" n="121" break="no"/>propter ad virtutem caelestem huiusmodi effectus
+              <lb ed="#D" n="122"/>reducendi sunt. Cui maxime attestatur
+              incorrupti<lb ed="#D" n="123" break="no"/>bilitas quaedam &amp; lux quae in auro &amp; margaritis
+              in<lb ed="#D" n="124" break="no"/>uenitur. Mitro generationem viuentium, quae
+              ge<lb ed="#D" n="125" break="no"/>nerantur non ex concursu alicuius viuentis
+              inferio<lb ed="#D" n="126" break="no"/>ris. Haec enim etiam caelorum &amp; astrorum virtutem
+              <lb ed="#D" n="127"/>excedit, nisi considerentur vt mota a viuente
+              intel<lb ed="#D" n="128" break="no"/>ligentia sibi vnita. Quamuis enim haec vnio non sit
+              <lb ed="#D" n="129"/>quasi formae actuantis materiam &amp; componentis
+              <lb ed="#D" n="130"/>vnum perse, est tamen virtuosa vnio &amp; artificiosa,
+              <lb ed="#D" n="131"/>&amp; connaturalis superioribus corporibus,
+              median<lb ed="#D" n="132" break="no"/>tibus illis quasi instrumentis possit virtute angelica
+              <lb ed="#D" n="133"/>fieri viuentium quorundam generatio absque
+              con<lb ed="#D" n="134" break="no"/>cursu alterius viuentis.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e969">
+              Imo vero respectu
+              genera<lb ed="#D" n="135" break="no"/>tionis omnium viuentium caelestia corpora si
+              secun<lb ed="#D" n="136" break="no"/>dum se precise considerentur non habent rationem
+              <lb ed="#D" n="137"/>causae principalis, sed solum instrumetalis, vr docet
+              <lb ed="#D" n="138"/>D. Th. Quapropter cum dicitur 2. P'hysirex 26. quod
+              <lb ed="#D" n="139"/>sol &amp; homo generant homine, nomine solis
+              intelli<lb ed="#D" n="140" break="no"/>gitur etiam intelligentia assistens culesti corpori.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b33htg-Dd1e987">
+          <head xml:id="dbzsth-b33htg-Hd1e989">Articulus 4</head>
+          <head xml:id="dbzsth-b33htg-Hd1e991" type="question-title">Utrum corpora caelestia sint causa humanorum actuum</head>
+          <p xml:id="dbzsth-b33htg-d1e994">
+            <pb ed="#D" n="550"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="2"/>Vtrum corpora caelestia sint causa humanorum actuum?
+          </p>
+          <div xml:id="dbzsth-b33htg-Dd1e1005">
+            <head xml:id="dbzsth-b33htg-Hd1e1007">Summa textus</head>
+            <p xml:id="dbzsth-b33htg-d1e1009">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e1014">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Directe aut per se impossibile est quod.
+              <lb ed="#D" n="5"/>corpora caelestia sint causa humanorum actuum.
+              Ra<lb ed="#D" n="6" break="no"/>tio est, quia corpora caelestia non possunt directe, &amp; per
+              <lb ed="#D" n="7"/>se agere nisi in corpus.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e1026">
+              <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Indirecte &amp; per accidens
+              impres<lb ed="#D" n="9" break="no"/>sones coelestium corporum ad infellectum &amp; voluntatem
+              <lb ed="#D" n="10"/>pertinent. Ratio est, quia intellectus &amp; voluntas alique
+              <lb ed="#D" n="11"/>modo ab inferioribus viribus accipiunt, qua organis
+              corpo<lb ed="#D" n="12" break="no"/>reis alligantur.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e1040">
+              <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Differenter se habent quantum ad hoc,
+              <lb ed="#D" n="14"/>intellectus quidem ex necessitate accipit ab inferiortbas
+              po<lb ed="#D" n="15" break="no"/>tentijs sensitiuis, &amp; ideo illis turbatis, curbatur actio
+              in<lb ed="#D" n="16" break="no"/>tellectu: at voluntas non ex necessitate sequitur passionem
+              <lb ed="#D" n="17"/>appetitus infertoris.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b33htg-Dd1e1055">
+            <head xml:id="dbzsth-b33htg-Hd1e1057">Commentarium</head>
+            <p xml:id="dbzsth-b33htg-d1e1059">
+              <lb ed="#D" n="18"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e1064">
+              <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="initial"/> Duo intendo in hoc articulo explicare.
+              Alte<lb ed="#D" n="20" break="no"/>rum est, quod attinet ad intelligentiam literae,
+              <lb ed="#D" n="21"/>alterum ad substantiam principalis conclusionis,
+              <lb ed="#D" n="22"/>quae simpliciter loquendo negatiua est. De sensu
+              <lb ed="#D" n="23"/>literae articuli habemus Caietanum hoc in loco
+              op<lb ed="#D" n="24" break="no"/>time explicantem difficultates literales. Ante
+              om<lb ed="#D" n="25" break="no"/>nia quidem, ait, quod humani actus dicuntur, qui
+              <lb ed="#D" n="26"/>funt proprij homini in eo quod homo, in quibus
+              <lb ed="#D" n="27"/>differt a brutis. &amp; ij sunt actus intellectus &amp;
+              volun<lb ed="#D" n="28" break="no"/>tatis, tam eliciti quam imperati, vt sic. Dicit autem
+              <lb ed="#D" n="29"/>vt sic, quia motus brachij ad occidendum hominem
+              <lb ed="#D" n="30"/>secundum substantiam suam effectus est corporum
+              <lb ed="#D" n="31"/>caelestium: sed vt est actus imperatus est ab imperio
+              <lb ed="#D" n="32"/>rationis, D. etiam Thomas in q. 5. de verita artic.
+              <lb ed="#D" n="33"/>10. eandem quaestionem mouens dicit, quod illi
+              <lb ed="#D" n="34"/>dicuntur proprie actus humani, quorum ipse
+              ho<lb ed="#D" n="35" break="no"/>mo est dominus. Veruntamen si quis attente
+              con<lb ed="#D" n="36" break="no"/>sideret discursum huius articuli, inueniet quod
+              <lb ed="#D" n="37"/>conclusio Diui Thomae negatiua etiam se extendat
+              <lb ed="#D" n="38"/>ad omnem actum intellectus &amp; voluntatis, siue sit
+              <lb ed="#D" n="39"/>liber, siue non sit liber. Ratio enim conclusionis
+              <lb ed="#D" n="40"/>procedit ex spiritualitate intellectus &amp; voluntatis.
+              <lb ed="#D" n="41"/>propter quam corpora caelestia non possunt
+              im<lb ed="#D" n="42" break="no"/>primere in intellectum &amp; voluntatem. Etenim
+              <lb ed="#D" n="43"/>si ratione libertatis humanorum actuum
+              collige<lb ed="#D" n="44" break="no"/>retur, quod ipsi actus humani non possint habere
+              <lb ed="#D" n="45"/>causam extra se; sequeretur, quod nec Deus possit
+              <lb ed="#D" n="46"/>esse causa humanorum actuum. Habemus igitur,
+              <lb ed="#D" n="47"/>quod quamuis conclusio formaliter
+              constitua<lb ed="#D" n="48" break="no"/>tur de actibus humanis &amp; liberis, tamen ratio
+              <lb ed="#D" n="49"/>conclusionis concludit vniuersaliter de omni
+              a<lb ed="#D" n="50" break="no"/>Ctu intellectus &amp; voluntatis. Deinceps aduertit
+              <lb ed="#D" n="51"/>Caictanus duo. Primum est, quod in hac litera
+              in<lb ed="#D" n="52" break="no"/>sinuatur talis distinctio, corpora caelestia agere
+              ali<lb ed="#D" n="53" break="no"/>quid contingit dupliciter, scilicet causaliter &amp;
+              oc<lb ed="#D" n="54" break="no"/>casionaliter. Et vterque modus subdiuiditur. Nam
+              <lb ed="#D" n="55"/>causalitatem habere super aliud, contingit
+              duplici<lb ed="#D" n="56" break="no"/>ter, scilicet, directe &amp; per se, &amp; sic habent
+              causali<lb ed="#D" n="57" break="no"/>tatem super corpora: &amp; indirecte seu per accidens,
+              <lb ed="#D" n="58"/>id est, per aliud: &amp; sic habent causalitatem super
+              <lb ed="#D" n="59"/>vires animae alligaras corporeis organis: in eas
+              e<lb ed="#D" n="60" break="no"/>nim agit per aliud, id est, per corpus, quod est
+              ca<lb ed="#D" n="61" break="no"/>rum organum. Quod probatur ex eo quia
+              impe<lb ed="#D" n="62" break="no"/>diuntur secundum impedimenta organorum, vt
+              <lb ed="#D" n="63"/>patet in visu. Occasionaliter quoque mouere
+              ali<cb ed="#D" n="b"/><lb ed="#D" n="64" break="no"/>quid, dupliciter contingit, vno modo necessitando,
+              <lb ed="#D" n="65"/>&amp; sic pertingit vsque ad intellectum: alio modo
+              in<lb ed="#D" n="66" break="no"/>clinando tantum, &amp; sic pertingit ad voluntatem: vt
+              <lb ed="#D" n="67"/>in literae secunda parte patet. Quod per
+              anticipa<lb ed="#D" n="68" break="no"/>tionem dicendum duxi, ne introducentes
+              secun<lb ed="#D" n="69" break="no"/>dam partem, aequiuocatio illorum terminorum,
+              <lb ed="#D" n="70"/>scilicet, indirecte &amp; per accidens deciperet.
+              In<lb ed="#D" n="71" break="no"/>tendit enim litera occasionalitatem, non
+              causalita<lb ed="#D" n="72" break="no"/>tem. Vnde non dicit quod indirecte &amp; per
+              acci<lb ed="#D" n="73" break="no"/>dens causant aut imprimunt, vt in prima parte
+              di<lb ed="#D" n="74" break="no"/>xerat, sed pertingunt, seu pertingere possunt,
+              intel<lb ed="#D" n="75" break="no"/>ligens ex hoc non de causalitate, quae impressio
+              <lb ed="#D" n="76"/>quaedam est, sed de occasione, quae proportionem
+              <lb ed="#D" n="77"/>sonat absque impressione, se loqui.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e1197">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Secundo aduerte, quod vires animae affixae
+              or<lb ed="#D" n="79" break="no"/>ganis, &amp; aliae formae naturales sunt depressae in
+              ma<lb ed="#D" n="80" break="no"/>teria corporali: anima vero eleuatur supra totum
+              <lb ed="#D" n="81"/>ordinem corporum, vtpote excedens naturam quae
+              <lb ed="#D" n="82"/>est principium formale cuiusque corporei actiui, vt
+              <lb ed="#D" n="83"/>sic. Cuius signum est, quod natura non nisi ad
+              v<lb ed="#D" n="84" break="no"/>num mouet: anima autem, etiam vegetatiua mouet
+              <lb ed="#D" n="85"/>ad omnes differentias, vt patet in augmento
+              plan<lb ed="#D" n="86" break="no"/>tarum. Et propter hanc differentiam corpora
+              cae<lb ed="#D" n="87" break="no"/>lestia inquantum sunt corporalia agentia (de eis
+              e<lb ed="#D" n="88" break="no"/>nim nunc hic est sermo) dicuntur agere directe, &amp;
+              <lb ed="#D" n="89"/>per se in corpora i. composita ex materia &amp; forma,
+              <lb ed="#D" n="90"/>quae non excedit naturae rationem. In vires autem
+              <lb ed="#D" n="91"/>organicas animae dicuntur agere per accidens, id est
+              <lb ed="#D" n="92"/>per corpus, quia scilicet sunt altioris ordinis quam
+              for<lb ed="#D" n="93" break="no"/>mae corporeae. Patet itaque quod duo dicuntur a
+              <lb ed="#D" n="94"/>S. Thom. Primo quod coelum pertingit ad
+              intelle<lb ed="#D" n="95" break="no"/>ctum &amp; voluntatem indirecte &amp; per accidens, id est,
+              <lb ed="#D" n="96"/>per modum occasionis, proponendo obiectum
+              v<lb ed="#D" n="97" break="no"/>trique. Secundo quod differenter hoc fit respectu
+              <lb ed="#D" n="98"/>intellectus &amp; voluntatis, quia ille necessario
+              sequi<lb ed="#D" n="99" break="no"/>tur sensus, ista
+              non
+            </p>
+            <div xml:id="dbzsth-b33htg-Dd1e1248">
+              <head xml:id="dbzsth-b33htg-Hd1e1250">Dubium 1</head>
+              <head xml:id="dbzsth-b33htg-Hd1e1252" type="question-title">Quomodo salvetur differentia inter intellectum et voluntatem</head>
+              <p xml:id="dbzsth-b33htg-d1e1255">
+                <lb ed="#D" n="100"/>Circa hanc partem occurrit dubium, quomodo
+                <lb ed="#D" n="101"/>saluatur haec differentia, inter intellectum &amp;
+                <lb ed="#D" n="102"/>voluntatem: Aut enim intelligitur quoad exercitium
+                <lb ed="#D" n="103"/>actus, aut quoad specificationem eiusdem. Si primo
+                <lb ed="#D" n="104"/>modo falsum est, quod intellectus necessitetur a
+                <lb ed="#D" n="105"/>sensu, cum liber sit vsus intellectus. Si secundo
+                mo<lb ed="#D" n="106" break="no"/>do nulla est inter intellectum &amp; voluntatem
+                diffe<lb ed="#D" n="107" break="no"/>rentia, cum vtriusque obiectum sit vnum &amp; idem
+                <lb ed="#D" n="108"/>cognitum ex sensibilibus.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1277">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc breuiter dicitur, quod assignata
+                diffe<lb ed="#D" n="110" break="no"/>rentia intelligitur quantum ad rectitudinem actus;
+                <lb ed="#D" n="111"/>rectitudo enim actus intellectus est naturalis. Non
+                <lb ed="#D" n="112"/>enim recte intelligimus, quia volumus, sed quia
+                <lb ed="#D" n="113"/>agentia ad intellectionem sunt bene disposita
+                se<lb ed="#D" n="114" break="no"/>cundum naturam, phantasmatascilicet, &amp;
+                intelle<lb ed="#D" n="115" break="no"/>ctus agens, &amp;c. rectitudo autem voluntatis est
+                libe<lb ed="#D" n="116" break="no"/>ra. Ideo enim recte volumus, quia volumus sic,
+                pu<lb ed="#D" n="117" break="no"/>ta, iuste temperare, &amp;c. Et propterea actus
+                intel<lb ed="#D" n="118" break="no"/>lectus necessario sequitur dispositionem sensuum,
+                <lb ed="#D" n="119"/>vtpote variantium obiectum suum, ad quod
+                ha<lb ed="#D" n="120" break="no"/>bet naturalem, non liberam habitudinem: actus
+                <lb ed="#D" n="121"/>vero voluntatis non necessario sequitur
+                dispositio<lb ed="#D" n="122" break="no"/>nem partis sensitiuae, vtpote liberae. Ad
+                obiectio<lb ed="#D" n="123" break="no"/>nem autem dicetur, quod intelligitur quoad
+                spe<lb ed="#D" n="124" break="no"/>cificationem actus, sed non ad omnia se
+                tenen<lb ed="#D" n="125" break="no"/>tia ex parte specificationis, sed quoad aliquid,
+                <lb ed="#D" n="126"/>scilicet, rectitudinem actus: rectitudo nanque
+                pro<lb ed="#D" n="127" break="no"/>pria actus, ad specificationem spectat actus. Quod
+                <lb ed="#D" n="128"/>autem haec sit mens litera patet ex eo quod
+                turba<lb ed="#D" n="129" break="no"/>tionem actus intellectus ex turbatione sensus
+                pro<lb ed="#D" n="130" break="no"/>probatione affert. Constat enim turbationem ad
+                <lb ed="#D" n="131"/>obliquitatem actus pertinere. Habetur itaque
+                con<lb ed="#D" n="132" break="no"/>clusio responsiua quaesito, negatiua. Corpora
+                caele<lb ed="#D" n="133" break="no"/>stia non sunt humanorum actuum causa. Probatui
+                <pb ed="#D" n="551"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>romplendo antedicta sic, si corpora caelestia essent
+                <lb ed="#D" n="2"/>humanorum actuum causa: intellectus non
+                differ<lb ed="#D" n="3" break="no"/>ret a sensu, sed constat intellectum &amp; voluntatem
+                <lb ed="#D" n="4"/>non esse actus corporum, ergo consequentia
+                infer<lb ed="#D" n="5" break="no"/>tur ex dictis. Et confirmatur ex autoritate Hesiodi
+                <lb ed="#D" n="6"/>seu Homeri tenentis oppositum, vt patet 3. de
+                A<lb ed="#D" n="7" break="no"/>nima. Hactenus ex Caictano.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b33htg-Dd1e1356">
+              <head xml:id="dbzsth-b33htg-Hd1e1358">Dubium 2</head>
+              <head xml:id="dbzsth-b33htg-Hd1e1360" type="question-title">Utrum astrologi possint ex motibus et concursibus astrorum futura praedicere</head>
+              <p xml:id="dbzsth-b33htg-d1e1363">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est in hoc articulo, quod in hunc
+                lo<lb ed="#D" n="9" break="no"/>cum reiccimus a quaestio. 8e. art. 4. Vtrum
+                <lb ed="#D" n="10"/>Astrologi possint ex motibus &amp; concursibus
+                astro<lb ed="#D" n="11" break="no"/>rum futura pra dicere, maxime illa quae subiacent
+                <lb ed="#D" n="12"/>humanis actibus &amp; libero hominis arbitrio?
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1377">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Pro cuius dubij explicatione notandum est
+                <lb ed="#D" n="14"/>primo, quod res naturales esse signa naturalia
+                alio<lb ed="#D" n="15" break="no"/>rum, potest ex triplici capite prouenire. Primo
+                <lb ed="#D" n="16"/>quidem, ex eo quod funt causae naturales aliorum.
+                <lb ed="#D" n="17"/>Quemadmodum D. Tho. docet in Commentarijs
+                <lb ed="#D" n="18"/>super Iob cap. 37. quod flatus ventorum meridie.
+                <lb ed="#D" n="19"/>nalium naturaliter significant futuram pluuiam,
+                <lb ed="#D" n="20"/>quoniam sunt causa illius. Secundo. Propterea
+                <lb ed="#D" n="21"/>quod sunt effectus naturales aliarum rerum, vt
+                na<lb ed="#D" n="22" break="no"/>turale est cuicunque effectui repraesentare suam
+                <lb ed="#D" n="23"/>causam. Quo pacto pluuia repraesentat
+                abundan<lb ed="#D" n="24" break="no"/>tes vapores &amp; exhalationes ascendisse de terra ad
+                <lb ed="#D" n="25"/>mediam regionem aeris. Tertio contingit, (sicut
+                <lb ed="#D" n="26"/>notauit D. Tho. in 2. 2. quaest. 9r. art. 5.) tanquam
+                <lb ed="#D" n="27"/>effectus communis procedens ab aliqua causa,
+                re<lb ed="#D" n="28" break="no"/>praesentat alterum effectum qui procedit ab eadem
+                <lb ed="#D" n="29"/>causa, quamuis ipsum signum neque sit effectus,
+                ne<lb ed="#D" n="30" break="no"/>que causa illius quod repraesentat. Quemadmo.
+                <lb ed="#D" n="31"/>dum garrieus auium, aut fluxus humoris in his qui
+                <lb ed="#D" n="32"/>laborant podagra, significat futuram pluuiam, non
+                <lb ed="#D" n="33"/>ideo quia sunt effectus aut causa pluniae, sed
+                quo<lb ed="#D" n="34" break="no"/>niam sunt effectus eiusdem causae a qua naturaliter
+                <lb ed="#D" n="35"/>procedit pluuia. Vnde quandocunque non
+                inter<lb ed="#D" n="36" break="no"/>cesserit aliqua habitudo istarum, non potest res vna
+                <lb ed="#D" n="37"/>naturaliter alteram significare. Sed repraesentabit
+                <lb ed="#D" n="38"/>cam, aut ad placitum, aut ex pacto daemonum,
+                sal<lb ed="#D" n="39" break="no"/>tem implicite. Ratio est, quoniam omne signum
+                <lb ed="#D" n="40"/>naturale supponit aliquam habitudinem inter
+                si<lb ed="#D" n="41" break="no"/>gnatum, &amp; in illa fundatur, ergo vbi nulla fuerit
+                <lb ed="#D" n="42"/>naturalis habitudo, nulla etiam erit naturalis
+                signi<lb ed="#D" n="43" break="no"/>ficatio. Secundo notandum, quod res futurae,
+                pri<lb ed="#D" n="44" break="no"/>ma diuisione distinguuntur in necessarias &amp;
+                volun<lb ed="#D" n="45" break="no"/>tarias. Rursus, iuxta multiplex genus necessitatis,
+                <lb ed="#D" n="46"/>multiplex quoque futurum necessarium inuenitur.
+                <lb ed="#D" n="47"/>Est enim quoddam futurum nece ffarium, quod a
+                <lb ed="#D" n="48"/>sola necessitate motus caelestis pendet, vt eclypsis
+                <lb ed="#D" n="49"/>lunae, aut solis futura. Et hoc est simpliciter
+                necessa<lb ed="#D" n="50" break="no"/>rium sicut &amp; ipsius causa. Est &amp; aliud futurum
+                ne<lb ed="#D" n="51" break="no"/>cessarium, vel naturale proueniens ex mixtione &amp;
+                <lb ed="#D" n="52"/>variatione elementorum, vt quod in hyeme futurae
+                <lb ed="#D" n="53"/>sit plauiae. Rursus futura voluntaria diuiduntur
+                <lb ed="#D" n="54"/>momnino libera &amp; voluntaria, quae scilicet a nulla
+                <lb ed="#D" n="55"/>necessitate intrinseca pendent, vt quod Petrus sit
+                <lb ed="#D" n="56"/>Mariam vxorem accepturus, cum nec verba, nec
+                <lb ed="#D" n="57"/>amor, nec parentum pactio praecesserit. Alia vero
+                <lb ed="#D" n="58"/>sunt futura voluntaria quae aliqualem inducunt
+                ne<lb ed="#D" n="59" break="no"/>cessitatem, vt quod Petrus qui propter homicidium
+                <lb ed="#D" n="60"/>carcere detinetur in ciuitate, in qua iustitiae rigor
+                <lb ed="#D" n="61"/>viget, sit vita priuandus. Prioris generis futura
+                que<lb ed="#D" n="62" break="no"/>dam sunt vniuersalia, vt quod sint futura bella. Alia
+                <lb ed="#D" n="63"/>particularia, vt quod Hispani pugnabunt aduersus
+                <lb ed="#D" n="64"/>Gallos, aut quod Petrus ducet vxorem Mariam.
+                <lb ed="#D" n="65"/>Rursus eadem futura voluntaria diuiduntur alia
+                di<lb ed="#D" n="66" break="no"/>uisione in voluntaria &amp; libera ratione propriae
+                vo<lb ed="#D" n="67" break="no"/>Iuntatis, quae scilicet a sola propria voluntate
+                pen<lb ed="#D" n="68" break="no"/>dent, vt quod cras sim lecturus, vel locuturus
+                Pe<lb ed="#D" n="69" break="no"/>tro. Alia sunt voluntaria voluntate alterius, vt quod
+                <lb ed="#D" n="70"/>a Petro sim equum accepturus.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1506">
+                Praeterea volunt
+                a<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>ria illa omnino libera, alia sunt quae a sola
+                volunta<lb ed="#D" n="72" break="no"/>te diuina pendent, vt incarnatio, resurrectio
+                Chri<lb ed="#D" n="73" break="no"/>sti antequam fierent: Alia sunt voluntaria
+                volunta<lb ed="#D" n="74" break="no"/>te humana cum solo auxilio Dei generali, vt
+                locu<lb ed="#D" n="75" break="no"/>tio futura Petri. Rursus voluntaria voluntate
+                diui<lb ed="#D" n="76" break="no"/>na, alia sunt a diuina voluntate absoluta a legibus,
+                <lb ed="#D" n="77"/>quae alias vocatur voluntas beneplaciti, vt
+                Anti<lb ed="#D" n="78" break="no"/>christus futurus, quaedam vero a voluntate
+                ordina<lb ed="#D" n="79" break="no"/>ria, id est, quae legibus quibusdam in agendo
+                con<lb ed="#D" n="80" break="no"/>stringitur, vt iustificatio impij, beatificatio iusti,
+                <lb ed="#D" n="81"/>&amp;c. Quae licet sint diuinae voluntatis actiones,
+                no<lb ed="#D" n="82" break="no"/>strae tamen voluntatis iuxta leges semel positas
+                con<lb ed="#D" n="83" break="no"/>cursum requirunt.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1539">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> De his ergo omnibus quatenus per naturam,
+                <lb ed="#D" n="85"/>aut nature vires possint apprehendi, sigillatim est
+                <lb ed="#D" n="86"/>dicendum, sit ergo
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1549">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1555">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Certissimum est futura necessaria, quae a solo
+                <lb ed="#D" n="89"/>motu caelorum pendent, similiter quae habent
+                ne<lb ed="#D" n="90" break="no"/>cessariam connexionem effectus ad causam, vel
+                e<lb ed="#D" n="91" break="no"/>tiam quae habent inter se necessariam
+                connexio<lb ed="#D" n="92" break="no"/>nem vt effectus eiusdem causae antequam oriantur,
+                <lb ed="#D" n="93"/>posse praenosci, vel communi vsu vitae, vel
+                Astro<lb ed="#D" n="94" break="no"/>nomiae, theoricae praeceptis. Haec conclusio est
+                cla<lb ed="#D" n="95" break="no"/>rissima. Nihilominus probatur primo, quia de
+                hu<lb ed="#D" n="96" break="no"/>iusmodi effectibus est scientia, naturalis, ergo
+                pos<lb ed="#D" n="97" break="no"/>sunt per certitudinem cognosci.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1580">
+                Et confirmatur
+                pri<lb ed="#D" n="98" break="no"/>mo. Inter causam illius effectus &amp; ipsum effectum,
+                <lb ed="#D" n="99"/>est habitudo naturalis indefectibilis naturaliter.
+                Si<lb ed="#D" n="100" break="no"/>militer, inter duos effectus distinctos necessarios
+                <lb ed="#D" n="101"/>tamen eiusdem causae, ergo qui cognoscit vnum, &amp;
+                <lb ed="#D" n="102"/>habitudinem quae est inter illa, necessario debet
+                co<lb ed="#D" n="103" break="no"/>gnoscere etiam alterum.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1596">
+                Confirmatur secundo. Qui
+                <lb ed="#D" n="104"/>cognoscit certitudine naturali illum esse hominem,
+                <lb ed="#D" n="105"/>cognoscit habere risibilitatem, propterea quod
+                ri<lb ed="#D" n="106" break="no"/>sibilitas naturaliter fluit ab homine tanquam
+                effe<lb ed="#D" n="107" break="no"/>ctus a causa, ergo eodem modo, qui cognoscit
+                cau<lb ed="#D" n="108" break="no"/>sam horum effectuum, cognoscet effectus.
+                Proba<lb ed="#D" n="109" break="no"/>tur consequentia ex paritate rationis Hanc
+                conclu<lb ed="#D" n="110" break="no"/>sionem docet Diuus Thomas in hoc articulo. Sed
+                <lb ed="#D" n="111"/>animaduertendum est quod idcirco diximus istos
+                <lb ed="#D" n="112"/>effectus cognosci per certitudinem naturalem,
+                quo<lb ed="#D" n="113" break="no"/>niam aliquando contingere potest vt impediantur
+                <lb ed="#D" n="114"/>ex diuina potentia, cui omnes effectus obediunt ad
+                <lb ed="#D" n="115"/>nutum, &amp; ex consequenti posset esse deceptio in
+                <lb ed="#D" n="116"/>Illo iudicio, v. gratia, quando Iosue 10. Sol stetit in
+                <lb ed="#D" n="117"/>medio caeli, aut quando tempore Ezechiae sol
+                re<lb ed="#D" n="118" break="no"/>trocessit decem lineis, vt habetur 4. Regum 20.
+                <lb ed="#D" n="119"/>Aut quando tempore passionis Christi contigit illa
+                <lb ed="#D" n="120"/>eclypsis praeter solitum ordinem naturae, imo supra
+                <lb ed="#D" n="121"/>ordinem naturae. Cuius eclypsis meminit Diuus
+                <lb ed="#D" n="122"/>Diony. epist. 7. ad Policarpum. Et in epist. 11. ad
+                <lb ed="#D" n="123"/>Apoliphanem Philosophum. Et Di. Thom.
+                expli<lb ed="#D" n="124" break="no"/>cat egregie in 3. par. q. 44. ar. 2. secundum.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1644">
+                <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="initial"/> SECANDA CONCLVSIO.
+                <lb ed="#D" n="126"/>Si loquamur de futuris necessarijs secundi
+                or<lb ed="#D" n="127" break="no"/>dinis, prouenientibus scilicet ex mixtione &amp;
+                varia<lb ed="#D" n="128" break="no"/>tione elementorum, dicimus quod intellectus
+                no<lb ed="#D" n="129" break="no"/>ster per cognitionem causarum potest cognoscere
+                <lb ed="#D" n="130"/>istos effectus absque deceptione, non solum in
+                ge<lb ed="#D" n="131" break="no"/>nerali, sed etiam in particulari.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1664">
+                Probatur primo
+                ex<lb ed="#D" n="132" break="no"/>perientia. Nam videmus ex agricultura, medicina,
+                <lb ed="#D" n="133"/>&amp; nautica multa praenosci absque deceptione. Ex
+                <lb ed="#D" n="134"/>agricultura enim optime possumus cognoscere in
+                <lb ed="#D" n="135"/>vere futura tonitrua, &amp; ex rubore matutino,
+                ves<lb ed="#D" n="136" break="no"/>pere futuram pluuiam. Docet ctiam medicina
+                <pb ed="#D" n="552"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>ecundum var as temporum qualitates hunc
+                homi<lb ed="#D" n="2" break="no"/>nem qui hoc vel illo morbo laborat,
+                euasurum<lb ed="#D" n="3" break="no"/>caut interiturum. Similiter nautica iudicat ex
+                di<lb ed="#D" n="4" break="no"/>uersis acris &amp; temporis qualitatibus futuram
+                sere<lb ed="#D" n="5" break="no"/>nitatem, ventos, aut etiam maris commotionem,
+                <lb ed="#D" n="6"/>ergo.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1695">
+                Confirmatur ex testimonio Christi Domini,
+                <lb ed="#D" n="7"/>Matthae. 16. &amp; Lucae 22. vbi referens cos qui ex
+                <lb ed="#D" n="8"/>dispositione &amp; facie caeli pronunciabant futuram
+                <lb ed="#D" n="9"/>pluuiam aut serenitatem, non dicit illos decepros
+                <lb ed="#D" n="10"/>fuisse, aut illicite agere, sed potius ita euenire. Et
+                <lb ed="#D" n="11"/>Diuus Thomas 2. 2. quaestione 95. articu. 5. docet
+                <lb ed="#D" n="12"/>expresse, quae d diuinatio illorum effectuum ex
+                hu<lb ed="#D" n="13" break="no"/>iusmodi causis, neque est illicita, neque
+                supersti<lb ed="#D" n="14" break="no"/>ciosa.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1715">
+                Secundo probatur. Illi effectus regulariter
+                <lb ed="#D" n="15"/>&amp; vt in plurimum proueniunt ex illis causis, ergo
+                <lb ed="#D" n="16"/>cognitis causis possunt regulariter cognosci &amp;
+                prae<lb ed="#D" n="17" break="no"/>nunciari. Probatur consequentia, quoniam qualis
+                <lb ed="#D" n="18"/>est habitudo inter causam &amp; effectum, talis est
+                cer<lb ed="#D" n="19" break="no"/>titudo cognitionis nostrae quoniam fundatur in illa
+                <lb ed="#D" n="20"/>habitudine quae reperitur inter causam &amp;
+                effe<lb ed="#D" n="21" break="no"/>ctum. Sed animaduertendum est, quod quando
+                <lb ed="#D" n="22"/>Astrologi iudiciarij ex dispositione astrorum &amp;
+                cor<lb ed="#D" n="23" break="no"/>porum caelestium iudicant hos effectus futuros, aut
+                <lb ed="#D" n="24"/>alios huiusmodi, aut abundantiam frugum aut
+                fu<lb ed="#D" n="25" break="no"/>turam corruptionem aeris, pluries decipiuntur in
+                <lb ed="#D" n="26"/>his iudicijs: Primo solent decipi, quoniam
+                consi<lb ed="#D" n="27" break="no"/>derant solum illa corpora caelestia, &amp; eorum
+                dispo<lb ed="#D" n="28" break="no"/>sitiones, nihil considerando de dispositione
+                ele<lb ed="#D" n="29" break="no"/>mentorum &amp; mixtorum, per quae multoties
+                impe<lb ed="#D" n="30" break="no"/>diuntur dispositiones causarum superiorum, de quo
+                <lb ed="#D" n="31"/>impedimento disputat optime Ferrar, cum D. Th.
+                <lb ed="#D" n="32"/>3. cont. gen. c. 86. Secundo decipiuntur, quoniam
+                <lb ed="#D" n="33"/>velle cognoscere omnes dispositiones &amp; status
+                cor<lb ed="#D" n="34" break="no"/>porum caelestium superat ingenium cuiuslibet
+                ho<lb ed="#D" n="35" break="no"/>minis &amp; facultatem, propter quam causam dictum
+                <lb ed="#D" n="36"/>est Iob 38. Nunquid nosti ordinem caeli, aut pones
+                <lb ed="#D" n="37"/>rationem eius in terra. Et infra, Quis cognouit
+                <lb ed="#D" n="38"/>caelorum rationem? Eadem ratione dictum est
+                <lb ed="#D" n="39"/>Sapientiae 9. Et difficile extimamus quae in terra
+                <lb ed="#D" n="40"/>sunt, &amp; quae in prospectu nostro sunt inuenimus
+                <lb ed="#D" n="41"/>cum labore. Quae autem in caelis sunt quis
+                inuesti<lb ed="#D" n="42" break="no"/>gabit? ergo curiosius iudicare omnes istos effectus
+                <lb ed="#D" n="43"/>non erit sine errore aut deceptione. Tertio solent
+                <lb ed="#D" n="44"/>decipi, quoniam Deus est qui gubernat vniuersum,
+                <lb ed="#D" n="45"/>mazime propter hominem qui est quasi finis illius:
+                <lb ed="#D" n="46"/>Aristot. enim docet in 2. Physic. text. 24. quod nos
+                <lb ed="#D" n="47"/>sumus quodammodo finis omnium. Deus, inquit,
+                <lb ed="#D" n="48"/>ministerio angelorum iromutat pluries
+                dispositio<lb ed="#D" n="49" break="no"/>nes corporum caelestium &amp; causarum naturalium.
+                <lb ed="#D" n="50"/>propterea quod ipse homo mutatur a bono in
+                ma<lb ed="#D" n="51" break="no"/>lum, aut econtra de malo in bonum; Qua ratione
+                <lb ed="#D" n="52"/>mutatur abundantia terrae in sterilitatem, aut e
+                con<lb ed="#D" n="53" break="no"/>tra sterilitas in abundantiam quod certe ex ipsa
+                <lb ed="#D" n="54"/>Scriptura constat Psal 100. Posuit flumina in
+                de<lb ed="#D" n="55" break="no"/>sertuin, &amp; ezitus aquarum in sitim, terram
+                frugife<lb ed="#D" n="56" break="no"/>ram in salsugincui, a malitia inhabitantium in ea,
+                <lb ed="#D" n="57"/>id est, propter, malitiam inhabitantium in ea Huic
+                <lb ed="#D" n="58"/>consonat quod dicit iacobus capite 5. Elias erat
+                si<lb ed="#D" n="59" break="no"/>milis nobis passibilis, &amp; orationc orauit, vt non
+                <lb ed="#D" n="60"/>plucret super terram, &amp; non pluit annos tres &amp;
+                <lb ed="#D" n="61"/>menses sex. Et rursum orauit, &amp; caelum dedit
+                plu<lb ed="#D" n="62" break="no"/>uiam, vt constat 3. Reg. 17. Horsum etiam Ecclesia
+                <lb ed="#D" n="63"/>orat pro pluuia aut serenitate, &amp; Hieremiae 3.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1824">
+                <lb ed="#D" n="64"/>Quamobrem prohibitae sunt stillae pluuiarum &amp;
+                <lb ed="#D" n="65"/>scrotinus imber non fuit. Et Amos 4. Ego quoque
+                <lb ed="#D" n="66"/>prohibui a vobis imbrem &amp; plui super vnam
+                ciuita<lb ed="#D" n="67" break="no"/>tem, &amp; super alteram ciuitatem non plui. Aliqui
+                <lb ed="#D" n="68"/>arbitrantur, quod haec dispositio Dei non est
+                mira<lb ed="#D" n="69" break="no"/>culosa, quando potius pertinet ad prouidam
+                vni<lb ed="#D" n="70" break="no"/>uersi gubernationem, vt mutato homine a bono in
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>malum, aut e contra, disponat Deus suo mandato
+                <lb ed="#D" n="72"/>proportionabiliter de his effectibus, qui pertinent
+                <lb ed="#D" n="73"/>ad vtilitatem ipsius hominis. Quapropter etiam
+                <lb ed="#D" n="74"/>Isaie scilicet dictum est, Mandabo nubibus celi ne pluant
+                <lb ed="#D" n="75"/>super eum imbrem, maxime vero docente D. Aug.
+                <lb ed="#D" n="76"/>lib. 26. contra Faustum capitu. 3. quod illud est
+                <lb ed="#D" n="77"/>cuicunque rei naturale, quod in ca fecerit a quo est
+                <lb ed="#D" n="78"/>omnis modus &amp; numerus, &amp; ordo naturae, sed hac
+                <lb ed="#D" n="79"/>ratione illuminatio caeci non esset miraculosa. Mihi
+                <lb ed="#D" n="80"/>tamen videtur, quod huiusmodi dispositio non di.
+                <lb ed="#D" n="81"/>citur miraculosa, quia non constat quando fit
+                se<lb ed="#D" n="82" break="no"/>cundum communem cursum vniuersi, &amp; quando
+                <lb ed="#D" n="83"/>praeter illum.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1872">
+                Caeterum explicare quando effectus
+                <lb ed="#D" n="84"/>qui proueniunt ex diuina dispositione sunt
+                praeter<lb ed="#D" n="85" break="no"/>naturales aut miraculosi, non est praesentis locis,
+                si<lb ed="#D" n="86" break="no"/>cut dictum est quaest. 109. artic. 7. &amp; 8. &amp; a Diu.
+                <lb ed="#D" n="87"/>Thom. &amp; Ferrar. 3. contra gent. cap. 101. &amp;
+                se<lb ed="#D" n="88" break="no"/>quentibus.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1885">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Quarto denique solent decipi, quoniam cum de
+                <lb ed="#D" n="90"/>his futuris effectibus iudicare debeant quae per
+                con<lb ed="#D" n="91" break="no"/>iecturas, &amp; cum formidine, ipsi econtra affirmant
+                <lb ed="#D" n="92"/>certissime &amp; audacissime, qua ratione non possunt
+                <lb ed="#D" n="93"/>euadere, notam temeritatis &amp; vanitatis Qua
+                ratio<lb ed="#D" n="94" break="no"/>ne Diuus Augustinus merito irridet illorum
+                iudi<lb ed="#D" n="95" break="no"/>cia lib. 7. confes. cap. 9. &amp; lib. 5. de Ciuitate, c. 7.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1905">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1911">
+                <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Inclinationes hominis possunt certo cognosci,
+                <lb ed="#D" n="98"/>aut ab homine, aut ab angelo in communi, id est,
+                <lb ed="#D" n="99"/>quatenus sunt in sua causa potente illas producere.
+                <lb ed="#D" n="100"/>". gr. quod iste inclinabitur ad iracundiam, vel ad
+                <lb ed="#D" n="101"/>tres bellicas, aut quod alter inclinabitur ad studia
+                <lb ed="#D" n="102"/>literarum. Haec conclusio asseritur aD. Thom. in
+                <lb ed="#D" n="103"/>locis supra citatis, &amp; 1. 2. quaest. 9. art. 5. ad
+                ter<lb ed="#D" n="104" break="no"/>tium.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1932">
+                Probatur primo, secundum sententiam
+                Ari<lb ed="#D" n="105" break="no"/>sto. res non alia ratione potest cognosci, quam
+                se<lb ed="#D" n="106" break="no"/>cundum esse quod habet aut in se aut ln sua causa.
+                <lb ed="#D" n="107"/>Quae igitur in se sunt cognoscentur, vt res
+                praesen<lb ed="#D" n="108" break="no"/>tes, quae vero in suis causis necessarijs existunt, ex
+                <lb ed="#D" n="109"/>cognitione illarum ipsi etiam futuri effectus
+                praeco<lb ed="#D" n="110" break="no"/>gnoscuntur, ergo similiter illa quae nec in se, nec in
+                <lb ed="#D" n="111"/>rebus praecedentibus existunt actu, sed solum in
+                po<lb ed="#D" n="112" break="no"/>tentia praecognosci poterunt, nisi secundum, quod
+                <lb ed="#D" n="113"/>in sua causa existunt, sed effectus illi, de quibus in
+                <lb ed="#D" n="114"/>nostra conclusione loquimur non continentur
+                a<lb ed="#D" n="115" break="no"/>ctu, sed virtute tantum &amp; potentia, ergo virtute
+                ar<lb ed="#D" n="116" break="no"/>tium naturalium, vt puta Medicinae, Physionomie,
+                <lb ed="#D" n="117"/>Chyromantiae, &amp;c. sic solummodo cognosci
+                pote<lb ed="#D" n="118" break="no"/>runt, ergo nullo modo potest cognosci quod Petrus
+                <lb ed="#D" n="119"/>ducet vxorem Mariam, aut quod erit homicida, aut
+                <lb ed="#D" n="120"/>adulter, sed tantum, quod potest ducere vxorem
+                <lb ed="#D" n="121"/>Mariam, aut esse homicida aut adulter.
+                Temera<lb ed="#D" n="122" break="no"/>trium ergo esset ex illis causis certo iudicare actus
+                <lb ed="#D" n="123"/>humanos, qui pendent ex libero arbitrio est.
+                Quo<lb ed="#D" n="124" break="no"/>niam isti actus in particulari possunt impediri ex
+                <lb ed="#D" n="125"/>gratia Dei; illa n. potest homo resistere omnibus
+                <lb ed="#D" n="126"/>peruersis inclinationibus, &amp; resistere tentationibus
+                <lb ed="#D" n="127"/>contrarijs, ergo quamuis licitum sit iudicare de his
+                <lb ed="#D" n="128"/>actibus in communi, secundum inclinationem &amp;
+                <lb ed="#D" n="129"/>propensionem complexionis particularis, in
+                parti<lb ed="#D" n="130" break="no"/>culari tamen impium erit, superstitiosum, &amp;
+                teme<lb ed="#D" n="131" break="no"/>rarium de illis iudicium ferre.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e1993">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="initial"/> QVARTA CONCLVSIO.
+                <lb ed="#D" n="133"/>Futura etiam voluntaria quae ex aliqua causa
+                <lb ed="#D" n="134"/>aut suppositione aliqualem necessitatem
+                partici<lb ed="#D" n="135" break="no"/>pant, possunt etiam in particulari probabiliter
+                iu<lb ed="#D" n="136" break="no"/>dicari, v. g. si quis homicida capitur in ciuitate
+                ali<pb ed="#D" n="553"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>qua vbi iustitia &amp; leges imperant, vaticinari potest
+                <lb ed="#D" n="2"/>cundem suspendendum, aut alias poenas a leg bas
+                <lb ed="#D" n="3"/>statutas subiturum. Idemque iudicium est
+                feren<lb ed="#D" n="4" break="no"/>dum de caeteris futuris mixtis, quae legum aut
+                mo<lb ed="#D" n="5" break="no"/>rum humanorum necessitate, facta aliqua
+                conse<lb ed="#D" n="6" break="no"/>quuntur, Ratio horum est, quoniam ij voluntarij
+                <lb ed="#D" n="7"/>effectus futuri iam aliqua ratione in illis
+                suppositio<lb ed="#D" n="8" break="no"/>nibus aut factis quae praecesserunt subsistunt. Vnde
+                <lb ed="#D" n="9"/>&amp; humane cognitioni subduntur, Quemadmodum
+                <lb ed="#D" n="10"/>effectus necessario consequentes ad causas
+                natura<lb ed="#D" n="11" break="no"/>les, licet non tam certo &amp; infallibiliter. Prudentia
+                <lb ed="#D" n="12"/>etiam ex hominum natura, ex temporum &amp;
+                loco<lb ed="#D" n="13" break="no"/>rum conditione ex alijsque coniecturis sine nota
+                te<lb ed="#D" n="14" break="no"/>meritatis, de huiusmodi futuris in genere
+                vaticina<lb ed="#D" n="15" break="no"/>ri conceditur, ex communi enim ciuilis vitae cursu in
+                <lb ed="#D" n="16"/>genere vaticinari possunt futura bella, fames,
+                in<lb ed="#D" n="17" break="no"/>cendia, adulteria, &amp;c.
+                <lb ed="#D" n="18"/>QVINTA ET VLT. CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2049">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Effectus voluntarij qui a sola voluntate tanquam.
+                <lb ed="#D" n="20"/>a causa totali dependent, non possunt
+                praecognos<lb ed="#D" n="21" break="no"/>ci in particulari aut ab homine, aut ab angelo, vt
+                <lb ed="#D" n="22"/>v. g. quod Petrus erit homicida, aut fur, aut quod
+                <lb ed="#D" n="23"/>ducer Mariam vxorem, vel aliquid huiusmodi. Haec
+                <lb ed="#D" n="24"/>conclusio ponitur contra astrologos iudiciarios,
+                <lb ed="#D" n="25"/>qui temerarie &amp; audacter de huiusmodi iudicant
+                <lb ed="#D" n="26"/>absque fundamento &amp; ratione aliqua. Probatur
+                <lb ed="#D" n="27"/>ergo primo nostra conclusio grauissimis
+                autorita<lb ed="#D" n="28" break="no"/>tibus. Imprimis omnes Romani Pontifices,
+                specia<lb ed="#D" n="29" break="no"/>liter Martinus Primus, Gregorius Junior,
+                Alexan<lb ed="#D" n="30" break="no"/>der III. hanc diuinandi artem a Republica
+                Chri<lb ed="#D" n="31" break="no"/>stiana anathematismis &amp; maledictis abigunt. Et
+                <lb ed="#D" n="32"/>nouissime sanctissimus Dominus noster Sixtus
+                <lb ed="#D" n="33"/>Papa Quintus, qui hodierna die Ecclesiae Dei
+                prae<lb ed="#D" n="34" break="no"/>est, nuper edidit quendam Motum proprium, in
+                <lb ed="#D" n="35"/>quo grauissime prohibet eiusmodi iudicia
+                Astro<lb ed="#D" n="36" break="no"/>logica fieri. Sed ad hoc respondet Ioannes
+                indagi<lb ed="#D" n="37" break="no"/>nis decanus FranchFordianus: nullus est qui huic
+                <lb ed="#D" n="38"/>arti obstrepat, praeter Romanos Pontifices, qui
+                <lb ed="#D" n="39"/>nihil probare solent quod quaestum eorum
+                dimi<lb ed="#D" n="40" break="no"/>nuat, &amp; doctissimos Sophistas (sic Theologos
+                vo<lb ed="#D" n="41" break="no"/>cat) qui semper ignorata damnant,
+                proclaman<lb ed="#D" n="42" break="no"/>tes statim haereticum, quod ipsi non intelligunt, &amp;
+                <lb ed="#D" n="43"/>praeter Thomam Aquinatem, hominem qui
+                nun<lb ed="#D" n="44" break="no"/>quam in dicenda sententia constiterit. Hiaec vir
+                a<lb ed="#D" n="45" break="no"/>strologus &amp; inter illos imprudentissimus, nec
+                vide<lb ed="#D" n="46" break="no"/>tur tam astrologus quam haereticus. In Concilio
+                <lb ed="#D" n="47"/>etiam Toletano r. definitur, si quis Astrologiae
+                <lb ed="#D" n="48"/>vel Mathematicae existimat esse credendum,
+                ana<lb ed="#D" n="49" break="no"/>thema sit. Sancti etiam patres vniuersi damnant
+                <lb ed="#D" n="50"/>haec iudicia prolata ab astrologis quando certo
+                <lb ed="#D" n="51"/>pronunciantur de actibus humanis in particulari.
+                <lb ed="#D" n="52"/>Potissimum vero Diuus Chrysost. super primam
+                <lb ed="#D" n="53"/>episto. ad Thessal. hom. 3. multis exemplis
+                pro<lb ed="#D" n="54" break="no"/>bat eiusmodi iudicia esse plena mendacijs, &amp; D.
+                <lb ed="#D" n="55"/>Cyrillus lib. 10. contra Iulianum in fine, dicit
+                eius<lb ed="#D" n="56" break="no"/>modi astrologos iudiciarios habere officinam
+                om<lb ed="#D" n="57" break="no"/>nium mendaciorum. Videatur ctiam D. Aug. in
+                <lb ed="#D" n="58"/>epi. ad Marcell vbi ait, quod istae artes
+                adinuen<lb ed="#D" n="59" break="no"/>tae sunt non gratia veritatis, sed potius gratia
+                cupi<lb ed="#D" n="60" break="no"/>ditatis &amp; ambitionis. Videatur etiam Origenes
+                ho<lb ed="#D" n="61" break="no"/>mil. 19. in numeros, &amp; lib. 3. super Iob circa
+                me<lb ed="#D" n="62" break="no"/>dium vbi optime confutat, atque irridet omnia ista
+                <lb ed="#D" n="63"/>genera diuinationum. Imperatores etiam hoc idem
+                <lb ed="#D" n="64"/>sub grauissimis poenis prohibent. Primo,
+                Constan<lb ed="#D" n="65" break="no"/>tius Imperator cap. de maleficis &amp; Mathematicis
+                <lb ed="#D" n="66"/>lege, Nemo sic decernit: Nemo Aruspicem
+                consu<lb ed="#D" n="67" break="no"/>lat aut Mathematicum (sic appellat astrologos.)
+                <lb ed="#D" n="68"/>Nemo Ariolum.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2161">
+                Praeterea. Sileat omnis perpetuo
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>diuinandi curiositas. Etenim supplicium capitis
+                fe<lb ed="#D" n="70" break="no"/>ret gladio vltore prostratus, quicunque nostris
+                <lb ed="#D" n="71"/>iussis obsequi denegauerit, &amp; in cod. cap. lege et si
+                <lb ed="#D" n="72"/>excepta, multo seueriores &amp; grauiores poenas
+                con<lb ed="#D" n="73" break="no"/>tra tales diuinatores pronunciat. Idem decernunt
+                <lb ed="#D" n="74"/>Dioclecianus, &amp; Maximianus cod. c. lege artem,
+                <lb ed="#D" n="75"/>&amp; Vlpinans. ff. de iniurijs &amp; famoso libello lege,
+                <lb ed="#D" n="76"/>Item. Vbi iste Imperator libros astrologicos
+                appel<lb ed="#D" n="77" break="no"/>lat damnatae lectionis. Eadem lex capitalis posita
+                <lb ed="#D" n="78"/>fuit a Saule Rege in populo Israelitico contra hos
+                <lb ed="#D" n="79"/>iudiciarios &amp; Ariolos. Vr colligitur ex illo quod
+                <lb ed="#D" n="80"/>dixit Phytonissa 1. Reg ca. 2 8. ipsi Sauli. Ecce tu
+                no<lb ed="#D" n="81" break="no"/>sti quanta fecerit Saul, &amp; quomodo eraserit magos
+                <lb ed="#D" n="82"/>&amp; Ariolos de terra, quare ergo insidiaris animae
+                <lb ed="#D" n="83"/>meae vt occidatur. Super omnes autem videndus
+                <lb ed="#D" n="84"/>erit D. August. lib. 5. de Ciuit. per octo cap.
+                con<lb ed="#D" n="85" break="no"/>tinua contra huiusmodi vanam superstitionem
+                la<lb ed="#D" n="86" break="no"/>tissime disputans. Vbi prosequitur notissimum illud
+                <lb ed="#D" n="87"/>exemplum de Esau &amp; Iacob. Qui cum essent ex
+                co<lb ed="#D" n="88" break="no"/>dem concubitu geniti, eodemque partu editi, tam
+                <lb ed="#D" n="89"/>variam vitae consuetudinem, tamque varios mores
+                <lb ed="#D" n="90"/>habuerint. Ibidemque ostendit, quam frustra
+                disso<lb ed="#D" n="91" break="no"/>luitur hoc argumentum ab Astrologis
+                responden<lb ed="#D" n="92" break="no"/>tibus quod propter celeritatem caelestium motuum
+                <lb ed="#D" n="93"/>maxima est differentia Horoscopi, dum quis prius
+                <lb ed="#D" n="94"/>altero nascitur, etiam plantam fratris tenente, sicut
+                <lb ed="#D" n="95"/>natus est Iacob post Efau. Afferuntque exemplum
+                <lb ed="#D" n="96"/>rotae figuli, qua currente si quis bis numero de
+                <lb ed="#D" n="97"/>atramento, tanquam vno eius loco summa
+                cele<lb ed="#D" n="98" break="no"/>ritate percutiat, Postea nihilominus stante rota
+                in<lb ed="#D" n="99" break="no"/>uenientur signa, non paruo interuallo distantia:
+                <lb ed="#D" n="100"/>Sic aiunt in tanta caeli rapacitate, etiamsi alter
+                <lb ed="#D" n="101"/>post alterum, tanta celeritate nascatur, quanta
+                ro<lb ed="#D" n="102" break="no"/>tam bis aliquis percusserit, in caelis spatium plurimum
+                <lb ed="#D" n="103"/>est. Contra quos replicat Augustinus. Nam si tam
+                <lb ed="#D" n="104"/>multum in caelo interest, cur audent de caeteris qui
+                <lb ed="#D" n="105"/>gemini non sunt, cum inspexerint eorum
+                constel<lb ed="#D" n="106" break="no"/>lationes talia pronuntiare, quae ad illud secretum
+                <lb ed="#D" n="107"/>pertinent, quod nemo potest comprehendere, &amp;
+                <lb ed="#D" n="108"/>momentis annotare nascentium. Multa alia dicit
+                <lb ed="#D" n="109"/>illic Diu. Augustinus quae digna funt vt a
+                Theo<lb ed="#D" n="110" break="no"/>logo legantur.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2258">
+                <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Denique ipse Cicero lib. 2. de diuinatione
+                irri<lb ed="#D" n="112" break="no"/>det omnia ista genera diuinationum &amp; iudiciorum.
+                <lb ed="#D" n="113"/>Scriptura etiam sacra aperte illa iudicia irridet Esai.
+                <lb ed="#D" n="114"/>47. vbi dicit: saluent te augures tui, qui
+                contem<lb ed="#D" n="115" break="no"/>plabantur sydera vt anunciarent euentura tibi,
+                <lb ed="#D" n="116"/>Quem locum certissimum est debere intelligi
+                iro<lb ed="#D" n="117" break="no"/>nice &amp; irrisorie, &amp; ita illum explicat D. Cyrillus
+                <lb ed="#D" n="118"/>lib. a. super Esai.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2279">
+                Secundo probatur conclusio ex
+                <lb ed="#D" n="119"/>diuersitate huius artis diuinandi futura. Aliam
+                e<lb ed="#D" n="120" break="no"/>nim probant Iudaei, Chaldaei, &amp; aliam AEgyptii,
+                <lb ed="#D" n="121"/>Perse, Arabes, Graeci, &amp; aliam Latini, omnes
+                om<lb ed="#D" n="122" break="no"/>nium saeculorum autores Ptolomaeus
+                Alexandri<lb ed="#D" n="123" break="no"/>nus ipsum Albinasar reprobat &amp; ambos Auenzra.
+                <lb ed="#D" n="124"/>Denique omnes huius artis autores non in
+                dog<lb ed="#D" n="125" break="no"/>matibus tantum, sed in ipsis principijs &amp; primis
+                pree<lb ed="#D" n="126" break="no"/>ceptis contraria probarunt, &amp; omnes suam
+                doctri<lb ed="#D" n="127" break="no"/>nam non nisi experientia comprobant, quam ergo
+                <lb ed="#D" n="128"/>harum veram astrologiam putabimus, omnes enim
+                <lb ed="#D" n="129"/>pro se experientiam adducut. T'ertio. Nullus vnquam
+                <lb ed="#D" n="130"/>astrologorum huc vsque satis deprehendit exacte
+                <lb ed="#D" n="131"/>corporum caelestium &amp; astrorum numerum &amp;
+                <lb ed="#D" n="132"/>virtutem variosque concursus, ergo corporum
+                <lb ed="#D" n="133"/>caelestium influxus quos nec sensus probat, nec
+                <lb ed="#D" n="134"/>omnes admittunt, nullatenus deprehendere
+                pos<lb ed="#D" n="135" break="no"/>sunt, ergo etiamsi daremus omnes operationes
+                <lb ed="#D" n="136"/>humanas liberas a caelestibus motibus &amp;
+                influ<lb ed="#D" n="137" break="no"/>xibus pendere omnino, nullatenus ab ipsis
+                prae<lb ed="#D" n="138" break="no"/>cognosci &amp; praenosci possent. Antecedens
+                pro<pb ed="#D" n="554"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>batur euidentissime: Omnes enim fere astrologi
+                <lb ed="#D" n="2"/>ante Alfonsum Regem Castellae, satis se naturae ac
+                <lb ed="#D" n="3"/>omnibus caelestibus motibus octo orbibus
+                proui<lb ed="#D" n="4" break="no"/>disse putabant: Babylonij e contra nouum
+                addide<lb ed="#D" n="5" break="no"/>runt, quos sequutus est ipse etiam Alfonsus Rex:
+                <lb ed="#D" n="6"/>contra quos vniuersos Albertus Magnus, &amp; omnes
+                <lb ed="#D" n="7"/>huius temporis astrologi decimum constituunt.
+                A<lb ed="#D" n="8" break="no"/>lij e contra tres tantum orbes admittunt. Martis
+                <lb ed="#D" n="9"/>motum omnino astrologis incognitum Ioannes a
+                <lb ed="#D" n="10"/>monte Regio inter astrologos praestantissimus
+                con<lb ed="#D" n="11" break="no"/>queritur. Longum esset nobis negotium, referre
+                <lb ed="#D" n="12"/>diuersitatem opinionum, quae versantur inter
+                astro<lb ed="#D" n="13" break="no"/>logos circa octaui caeli motum, &amp; planetarum
+                po<lb ed="#D" n="14" break="no"/>sitiones ac situs, &amp; circa omnia alia quae ad motus
+                <lb ed="#D" n="15"/>caelestium orbium pertinent Si ergo motus ipsos
+                <lb ed="#D" n="16"/>numerare &amp; distinguere vix possunt, qua ratione
+                <lb ed="#D" n="17"/>influentias ipsas etiam in generali cognoscere
+                po<lb ed="#D" n="18" break="no"/>terunt? Hinc est quod etiam frequenter errant in
+                <lb ed="#D" n="19"/>praedictione pluuiae vel serenitatis, quae magis
+                eo<lb ed="#D" n="20" break="no"/>rum scientiae subduntur, multo ergo magis errabunt
+                <lb ed="#D" n="21"/>in praedictione humanorum actuum &amp; eorum quae
+                <lb ed="#D" n="22"/>in libero arbitrio posita sunt.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2375">
+                Quarto arguitur &amp;
+                <lb ed="#D" n="23"/>probatur, quod etiamsi plene cognoscant
+                astro<lb ed="#D" n="24" break="no"/>rum influentias, &amp; dato etiam (id quod falsissimum
+                <lb ed="#D" n="25"/>est) has influentias esse causas determinantes
+                no<lb ed="#D" n="26" break="no"/>stram voluntatem ad suas operationes, sic vt ipsa
+                <lb ed="#D" n="27"/>voluntas concurreret velut inanime quoddam,
+                <lb ed="#D" n="28"/>quod non possint praecognoscere hos effectus, &amp;
+                <lb ed="#D" n="29"/>arguitur sic. Astrologi non cognoscunt nisi
+                mini<lb ed="#D" n="30" break="no"/>mam part em astrorum, sed eodem modo
+                concur<lb ed="#D" n="31" break="no"/>runt quae ab illis non cognoscuntur sicut &amp; illa
+                <lb ed="#D" n="32"/>quae cognoscunt; non enim est maior ratio de illis
+                <lb ed="#D" n="33"/>quam de istis, ergo non cognoscunt nisi minimam
+                <lb ed="#D" n="34"/>particulam huius causae, ergo ex astris quae
+                cognos<lb ed="#D" n="35" break="no"/>cunt &amp; eorum influentijs nullatenus possunt
+                ratio<lb ed="#D" n="36" break="no"/>nabiliter iudicare de huiusmodi effectibus. Quinto
+                <lb ed="#D" n="37"/>arguitur, ex hoc quod ab omnibus eruditis &amp;
+                sa<lb ed="#D" n="38" break="no"/>pientibus fuit semper irrisa haec ars diuinandi per
+                <lb ed="#D" n="39"/>astra, e contra vero a superstitiosulis &amp;impense
+                cre<lb ed="#D" n="40" break="no"/>dulis nulloque eruditionis titulo insignibus, culta:
+                <lb ed="#D" n="41"/>&amp; hoc solum sufficientissima causa esset vt eam non
+                <lb ed="#D" n="42"/>alio loco haberemus, quam circulatorias artes &amp;
+                <lb ed="#D" n="43"/>caetera quae aut ventris auiditas, aut superstitio
+                con<lb ed="#D" n="44" break="no"/>finxit. Probatur antecedens. Quoniam constat a
+                <lb ed="#D" n="45"/>Chaldaeis &amp; AEgyptijs, omnium mortalium, non
+                mo<lb ed="#D" n="46" break="no"/>do humanarum sed diuinarum literarum
+                testimo<lb ed="#D" n="47" break="no"/>nio superstitiosissimis hanc per astra diuinandi
+                ra<lb ed="#D" n="48" break="no"/>tionem fuisse inuentam.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2434">
+                Praeterea, Quoniam
+                nun<lb ed="#D" n="49" break="no"/>quam aliquis ex sapientissimis Philosophis
+                secreto<lb ed="#D" n="50" break="no"/>rum naturae scrutatoribus, Aristotele &amp; Platone
+                <lb ed="#D" n="51"/>caeterisque Philosophis aliquid somniauit, de ista
+                <lb ed="#D" n="52"/>iudicandi de futuris ratione Quod manifeste
+                colli<lb ed="#D" n="53" break="no"/>gitur ex Platone in Epino. &amp; Arist. 3. de caelo &amp;1.
+                <lb ed="#D" n="54"/>&amp; 2. Metheor. Quibus in locis viri sapientissimi
+                <lb ed="#D" n="55"/>Philosophi de ea astrologiae parte, quam
+                Theori<lb ed="#D" n="56" break="no"/>cam vocant, suam sententiam exprimunt &amp; in
+                vni<lb ed="#D" n="57" break="no"/>uersum, in sapientissimis quibusque tanto maiorem
+                <lb ed="#D" n="58"/>in loquendo de rebus caelestibus &amp; quae sensus
+                no<lb ed="#D" n="59" break="no"/>stros excedunt videmus modestiam quanto maiori
+                <lb ed="#D" n="60"/>eruditione pollebant.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2463">
+                Confirmatur haec ratio,
+                quo<lb ed="#D" n="61" break="no"/>niam haec ars non solum est a parentibus irrisa, sed
+                <lb ed="#D" n="62"/>omnium rerum suffragio, omni labore &amp; praesidio
+                <lb ed="#D" n="63"/>destituta. Quae tamen si vlla esset, nulla profecto
+                <lb ed="#D" n="64"/>fuisset in hac vita mortali ad gubernandas
+                homi<lb ed="#D" n="65" break="no"/>num societates &amp; respublicas vtilior. Quid enim
+                <lb ed="#D" n="66"/>pretiosius excogitari potest quam illa ars quae
+                <lb ed="#D" n="67"/>ciuitati, Regno, Prouinciae, reipublicae, &amp; etiam
+                <lb ed="#D" n="68"/>priuatis hominibus ad praecauendas calamitates,
+                <lb ed="#D" n="69"/>infortunia, excidia, bella, captiuitates, &amp;
+                om<lb ed="#D" n="70" break="no"/>nia alia quae illis ab astris impendent praedicere.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2487">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>Sexto arguitur ex eo quod nulli magis misere vitam
+                <lb ed="#D" n="72"/>finierint quam ij quos hanc diuinatricem
+                astrologiam<lb ed="#D" n="73" break="no"/>impense coluisse commemorant, Zoroastem
+                Pha<lb ed="#D" n="74" break="no"/>raonem, Nabucodonosorem, Caesarem, Crassum
+                <lb ed="#D" n="75"/>Pompeium, Deiotarum, Neronem Iulianum
+                apo<lb ed="#D" n="76" break="no"/>statam, &amp; alios huiusmodi. Promiserant astrologi
+                <lb ed="#D" n="77"/>Pompeio Crasso. &amp; Casari laetissima omnia? non
+                <lb ed="#D" n="78"/>nisi iam senes domi cum summa gloria &amp; autoritate
+                <lb ed="#D" n="79"/>morituros, tamen quisque eorum infoelicissime &amp;
+                <lb ed="#D" n="80"/>immature perijt.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2514">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Denique arguitur contra illos ex ipsorum
+                te<lb ed="#D" n="82" break="no"/>meritate &amp; falsitate non solum circa naturalia sed
+                <lb ed="#D" n="83"/>etiam circa mysteria soli Deo recondita In primis
+                <lb ed="#D" n="84"/>Arnoldus Villanouenfis, &amp; multi alij astrologi
+                mul<lb ed="#D" n="85" break="no"/>ta volumina ediderunt ostendere conantes ante
+                <lb ed="#D" n="86"/>centum annos iudicij diem imminere. Contra
+                quo<lb ed="#D" n="87" break="no"/>rum audacem insaniam compescendam Patres in
+                <lb ed="#D" n="88"/>Concilio Lateranen. sub Iulio &amp; Leone congregati
+                <lb ed="#D" n="89"/>sunt. Plurimi etiam illorum docent, quod si quis
+                <lb ed="#D" n="90"/>ascendente geminorum sydere, Saturno,
+                Mercu<lb ed="#D" n="91" break="no"/>rioque, sub Aquario iunctis in noua caeli plaga
+                na<lb ed="#D" n="92" break="no"/>scitur, erit Propheta, &amp; hac ratione Christum tot
+                <lb ed="#D" n="93"/>claruisse miraculis, quod quando natus est
+                Satur<lb ed="#D" n="94" break="no"/>num habuerit in geminis. Religionum etiam
+                fe<lb ed="#D" n="95" break="no"/>ctas, quibus Iouem praeficiunt patronum, per
+                caete<lb ed="#D" n="96" break="no"/>raram stellarum commixtiones distribuunt, Ita vt
+                <lb ed="#D" n="97"/>Iupiter cum Saturno faciat religionem
+                Iudaeo<lb ed="#D" n="98" break="no"/>rum, cum Marte Chaldaeorum, cum Sole
+                AEgy<lb ed="#D" n="99" break="no"/>ptiorum, cum Venere Saracenorum; cum
+                Mercu<lb ed="#D" n="100" break="no"/>rio, Christianorum, cum luna Antichristi. Docent
+                <lb ed="#D" n="101"/>praeterea, Moysen maxime instructum in hac
+                vati<lb ed="#D" n="102" break="no"/>cinandi arte, &amp; ideo Sabbati diem
+                astrologicis<lb ed="#D" n="103" break="no"/>obseruationibus instituisse religiosum, atque ideo
+                <lb ed="#D" n="104"/>Christianos prorsus errare quod diem sanctum
+                <lb ed="#D" n="105"/>Sabbathi nimirum Saturno consecratum, non
+                co<lb ed="#D" n="106" break="no"/>lant. Tandem cordis arcana, &amp; intentiones per
+                <lb ed="#D" n="107"/>hanc artem cognosci posse multi illorum asserunt
+                <lb ed="#D" n="108"/>atque multas regulas &amp; obseruationes in
+                deprehen<lb ed="#D" n="109" break="no"/>dendis hominum cogitationibus, &amp;
+                intentioni<lb ed="#D" n="110" break="no"/>bus adhibent. Haec omnia tam falsa sunt atque
+                <lb ed="#D" n="111"/>temeritate plena, vt ex his ad reliqua argumentari
+                <lb ed="#D" n="112"/>possimus. His &amp; similibus argumentis conuicti
+                po<lb ed="#D" n="113" break="no"/>tissimi ex astrologis antiquioribus &amp;
+                cordatissi<lb ed="#D" n="114" break="no"/>mi ex modernis ingenue fatentur impossibile esse
+                <lb ed="#D" n="115"/>certo de iudiciorum scientia posse quidquam
+                ha<lb ed="#D" n="116" break="no"/>beri, tum propter innumeras cooperantes
+                cau<lb ed="#D" n="117" break="no"/>sas cum caelo, quas simul attendere oportet, tum
+                <lb ed="#D" n="118"/>quia obstant illis (vt ait Ptolomaeus) occasiones
+                <lb ed="#D" n="119"/>quam plurimae, vt consuetudines, mores, educatio,
+                <lb ed="#D" n="120"/>pudor, imperium, custodia maiorum, locus,
+                geni<lb ed="#D" n="121" break="no"/>tura, sanguis, cibus, animi libertas, disciplina, &amp;c.
+                <lb ed="#D" n="122"/>Et ipsi etiam scioli astrologorum id fateantur
+                ne<lb ed="#D" n="123" break="no"/>cesse est, quando eorum vaticinium non euenit.
+                <lb ed="#D" n="124"/>Quod si quis obijciat nobis D. Thomam infra
+                di<lb ed="#D" n="125" break="no"/>centem, quod astrologi vt in plurimum vera
+                pos<lb ed="#D" n="126" break="no"/>sunt praedicere.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2617">
+                Respondetur quod D. Tho. hoc
+                <lb ed="#D" n="127"/>intellexit in communi, non autem in particulari.
+                <lb ed="#D" n="128"/>Propterea quod sicut ipsi astrologi dicunt ex suo
+                <lb ed="#D" n="129"/>Prolomaeo, sapiens dominabitur astris, quod etiam
+                <lb ed="#D" n="130"/>optimis verbis docuit D. Th. in 1. 2. q. 9. ar. 5. ad
+                ter<lb ed="#D" n="131" break="no"/>tium, imo ctiam multoties in communi possunt decipi.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2630">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="initial"/> Experientia etiam quotidiana compertum
+                habe<lb ed="#D" n="133" break="no"/>mus plurimos ex eodem vtero simul natos figura
+                <lb ed="#D" n="134"/>&amp; quantitate corporis simillimos, conditionibus
+                <lb ed="#D" n="135"/>tamen &amp; inclinationibus diuersissimos. Sed
+                res<lb ed="#D" n="136" break="no"/>pondent aliqui astrologi, quod cum motus
+                cae<lb ed="#D" n="137" break="no"/>lestis sit velocisfimus in illo breuissimo temporis
+                <lb ed="#D" n="138"/>interuallo aspectus astrorum variantur, &amp; sic non
+                <lb ed="#D" n="139"/>est mirum quod diuersas habeant inclinationes.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2651">
+                <lb ed="#D" n="140"/>Sed contra eos potest obiici quod ipsi nunquam
+                at<pb ed="#D" n="555"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>tendunt, sed nec attendere possunt tam exacte
+                in<lb ed="#D" n="2" break="no"/>stans ipsum natiuitatis, sed semper iudicant pro
+                a<lb ed="#D" n="3" break="no"/>lio instanti a tempore natiuitatis distante. Quare si
+                <lb ed="#D" n="4"/>eorum solutio haberet locum nulla fides
+                adhiben<lb ed="#D" n="5" break="no"/>da esset eorum iudicijs. Hanc rationem egregie
+                <lb ed="#D" n="6"/>amplificat D. August. lib. 5. de ciuit. cap. 3. 4. &amp;5.
+                <lb ed="#D" n="7"/>Quid enim de Iadob &amp; Esau astrologus
+                iudiciarius<lb ed="#D" n="8" break="no"/>praedicere potuisset, cum simul fuissent in eodem
+                <lb ed="#D" n="9"/>vtero concepti, atque simul fuerint nati, &amp; ex
+                con<lb ed="#D" n="10" break="no"/>sequenti eadem fuerit celestis influentia in illos, nisi
+                <lb ed="#D" n="11"/>quod eiusdem prorsus propensionis, &amp;
+                inclinatio<lb ed="#D" n="12" break="no"/>nis futuri essent? Quod tamen rei euentus falsum
+                <lb ed="#D" n="13"/>esse demonstrauit: Fuit n. Esau homo austerus &amp;
+                <lb ed="#D" n="14"/>superbus, Iacob vero mitis, humilis, &amp; mansuetus.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2688">
+                <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Ex his conclusionibus sequitur primo quod
+                <lb ed="#D" n="16"/>quando D. Thom, dicit in solut ad 2. quod anima
+                <lb ed="#D" n="17"/>alienata a sensibus potest cognoscere aliquos
+                futu<lb ed="#D" n="18" break="no"/>ros effectus ex impressione corporum caelestium,
+                <lb ed="#D" n="19"/>nullo modo debet intelligi de illis effectibus qui
+                <lb ed="#D" n="20"/>sunt omnino casuales, aut liberi. Hoc enim fieri non
+                <lb ed="#D" n="21"/>posset nisi aut ministerio angelorum, aut arte
+                dae<lb ed="#D" n="22" break="no"/>monum, qui saepissime mentiuntur: Sed debet
+                in<lb ed="#D" n="23" break="no"/>telligi de illis effectibus qui sunt in suis causis iam
+                <lb ed="#D" n="24"/>proxime dispositis ad producendum illos effectus.
+                <lb ed="#D" n="25"/>Similiter quando dicitur in solutione ad 3. quod
+                <lb ed="#D" n="26"/>ex motu vel cantu quorundam animalium
+                possu<lb ed="#D" n="27" break="no"/>mus cognoscere futuros effectus, intelligi debet de
+                <lb ed="#D" n="28"/>eisdem effectibus de quibus diximus intelligi
+                solu<lb ed="#D" n="29" break="no"/>tionem ad secundum. Quod etiam patet ex ipsis
+                <lb ed="#D" n="30"/>exemplis D. Tho. &amp; potest confirmari ex illo
+                testi<lb ed="#D" n="31" break="no"/>monio. Hier 8. Miluus in caelo cognouit
+                tem<lb ed="#D" n="32" break="no"/>pus suum, turtur &amp; hyrundo, &amp; ciconia
+                custodie<lb ed="#D" n="33" break="no"/>runt tempus aduentus sui. Quem locum D. Tho.
+                <lb ed="#D" n="34"/>in illa quaest, citata articu. 7. ad secundum, exponit
+                <lb ed="#D" n="35"/>de eisdem effectibus de quibus modo diximus
+                <lb ed="#D" n="36"/>intelligi has solutiones ad 2. &amp; tertium.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2739">
+                Ex his
+                <lb ed="#D" n="37"/>manet soluta prima obiectio &amp; ex propositis in
+                <lb ed="#D" n="38"/>principio. Ad secundam respondetur ex doctrina
+                <lb ed="#D" n="39"/>D. Augu. Quod occulto &amp; iusto Dei iudicio &amp;c.
+                <lb ed="#D" n="40"/>Aliquando vera dicunt astrologi instinctu diaboli,
+                <lb ed="#D" n="41"/>ait enim D. August. lib. 4. de Trinitate cap. 17.
+                <lb ed="#D" n="42"/>quod saepe aereae potestates, angelis nunciantibus
+                <lb ed="#D" n="43"/>audiunt aliqua futura reuelata a Deo, &amp; tantum
+                <lb ed="#D" n="44"/>audiunt, quantum opus esse ille iudicat cui
+                subie<lb ed="#D" n="45" break="no"/>cta sunt omnia. Dicit etiam. D. Augu. lib. 5. de
+                <lb ed="#D" n="46"/>ciu. c. 7. His omnibus consideratis cum astrologi
+                <lb ed="#D" n="47"/>mirabiliter multa vera respondent, occulto
+                instin<lb ed="#D" n="48" break="no"/>ctu fieri spirituum non bonorum, quorum cura est
+                <lb ed="#D" n="49"/>has falsas &amp; noxias opiniones de astralibus satis
+                <lb ed="#D" n="50"/>inserere humanis mentibus atque firmare, non
+                <lb ed="#D" n="51"/>Horoscopi notati, &amp; inspecti aliqua arte, quae
+                nul<lb ed="#D" n="52" break="no"/>la est. Haec ille. Crediderim ego certe quod qui
+                <lb ed="#D" n="53"/>hac via interrogandi astrologos vitam suam
+                diri<lb ed="#D" n="54" break="no"/>gere curant, vel etiam curiositate &amp; amore
+                pro<lb ed="#D" n="55" break="no"/>prio excitante, quid sibi euentutum sit, cognoscere
+                <lb ed="#D" n="56"/>appetunt eo ipso merentur vt iusto Dei iudicio falli
+                <lb ed="#D" n="57"/>permittantur &amp; aliqua eis infortunia superueniant
+                <lb ed="#D" n="58"/>quae astrologi predixerunt Non quia secundum
+                na<lb ed="#D" n="59" break="no"/>turales causas illa futura erant, sed disponente Deo,
+                <lb ed="#D" n="60"/>vel permittente verificantur, &amp; fiunt eisdem
+                me<lb ed="#D" n="61" break="no"/>dijs quibus homines illa euitare contendunt.
+                Pro<lb ed="#D" n="62" break="no"/>feram in medium, cuiusdam viri vxorati exemplum:
+                <lb ed="#D" n="63"/>Is curiositate ductus peritum astrologum de vitae
+                <lb ed="#D" n="64"/>successu, dato die, &amp; hora natiuitatis, interrogauit.
+                <lb ed="#D" n="65"/>Qui respondit ei:
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2805">
+                Quod si nondum erat
+                coniuga<lb ed="#D" n="66" break="no"/>tus, nulla ratione duceret vxorem, quoniam illa
+                <lb ed="#D" n="67"/>futura erat adultera. Qui cum audisset,
+                reuer<lb ed="#D" n="68" break="no"/>sus est tristis domum suam. Cumque per dies
+                <lb ed="#D" n="69"/>multos maxima tristitia afficeretur vxor illius, alias
+                <lb ed="#D" n="70"/>mulier pudica &amp; honesta &amp; viri sui amatrix
+                inter<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>rogauit virum, qua ratione tanta maestitia
+                pre<lb ed="#D" n="72" break="no"/>meretur. Tandem saepe ab vxore moleste
+                interro<lb ed="#D" n="73" break="no"/>gatus veritatem dixit. Tunc illa anima ira
+                permo<lb ed="#D" n="74" break="no"/>ta virum vehementer reprehendit quod ebrijs
+                a<lb ed="#D" n="75" break="no"/>strologis, &amp; daemoniacis tantam fidem adhiberet,
+                <lb ed="#D" n="76"/>multisque prudentibus persuasionibus studiosa
+                foe<lb ed="#D" n="77" break="no"/>mina viri animum pacauit. Veruntamen deinceps
+                <lb ed="#D" n="78"/>&amp; ipsa mulier coepit aliquid humanum pati &amp;
+                se<lb ed="#D" n="79" break="no"/>cum cogitare quod forte astrologus ille vera
+                prae<lb ed="#D" n="80" break="no"/>dixit, accidit etiam vt quidam elegans iuuenis &amp;
+                <lb ed="#D" n="81"/>nobilis eius amore captus illam folicitaret. Quid
+                <lb ed="#D" n="82"/>moror? mulier memor astrologicae praedictionis,
+                <lb ed="#D" n="83"/>occasione nacta sue libidini consentiens adulterium
+                <lb ed="#D" n="84"/>commisit!. Quis non credat iusto Dei iudicio eum
+                <lb ed="#D" n="85"/>qui voluit sapere plusquam oportuit sapere,
+                meri<lb ed="#D" n="86" break="no"/>to punitum esse? Multa similia exempla quae
+                ex<lb ed="#D" n="87" break="no"/>perimento &amp; periculo alieni capitis didici in
+                me<lb ed="#D" n="88" break="no"/>dium adducere possem, sed vnum praedictum pro
+                <lb ed="#D" n="89"/>multis sufficiat, &amp; vt finem dicendi faciam non
+                <lb ed="#D" n="90"/>possum non mirari cur velint homines miserae
+                ser<lb ed="#D" n="91" break="no"/>uituti, dum futura mala praescire satagunt, se
+                sub<lb ed="#D" n="92" break="no"/>ijcere. Quae enim nostrae prouidentiae non
+                subia<lb ed="#D" n="93" break="no"/>cent, quomodo euitare possumus? Optimum, ergo
+                <lb ed="#D" n="94"/>remedium est sic orare: Deus qui in tantis periculis
+                <lb ed="#D" n="95"/>constitutos pro humana scis fragilitate non posse
+                <lb ed="#D" n="96"/>subsistere, da nobis salutem mentis &amp; corporis, vt
+                <lb ed="#D" n="97"/>ea quae pro peccatis nostris patimur, te adiuuante
+                <lb ed="#D" n="98"/>vincamus.
+              </p>
+              <p xml:id="dbzsth-b33htg-d1e2880">
+                Item illud Dominus mihi adiutor,
+                <lb ed="#D" n="99"/>non timebo quid faciat mihi homo &amp; multa
+                simi<lb ed="#D" n="100" break="no"/>lia quae in sacris literis continentur vt nostram
+                so<lb ed="#D" n="101" break="no"/>licitudinem proijciamus in eum, quoniam ipsi cura
+                <lb ed="#D" n="102"/>est de nobis. Libenter denique referam verba sanctiss.
+                <lb ed="#D" n="103"/>Leonis primi in ser. 6 de Passione Domini vbi sic
+                <lb ed="#D" n="104"/>ait: Ille enim mendax est ab initio &amp; in sola viget
+                <lb ed="#D" n="105"/>arte fallendi, vt humanam ignorantiam falsae
+                scien<lb ed="#D" n="106" break="no"/>tiae ostentatione decipiat, sitque eorum malignus
+                <lb ed="#D" n="107"/>impulsor, quorum post futurus est improbus
+                accu<lb ed="#D" n="108" break="no"/>sator. Anni vitae nostrae &amp; actionum temporalium
+                <lb ed="#D" n="109"/>qualitates neque in natura elementorum, neque in
+                <lb ed="#D" n="110"/>stellarum effectibus: sed in summi &amp; Dei veri
+                po<lb ed="#D" n="111" break="no"/>testate consistunt, cuius auxilium &amp; misericordiam
+                <lb ed="#D" n="112"/>in omnibus quae obtinere cupimus, implorare
+                de<lb ed="#D" n="113" break="no"/>bemus, sicut enim illo offenso (quod absit) nihil
+                <lb ed="#D" n="114"/>est quod nobis valeat suffragari: ita eodem
+                propi<lb ed="#D" n="115" break="no"/>tio, nulla nobis nocebit aduersitas. Quoniam si pro
+                <lb ed="#D" n="116"/>nobis Deus, quis contra nos? qui filio suo proprio
+                <lb ed="#D" n="117"/>non pepercit, sed pro nobis omnibus tradidit eum,
+                <lb ed="#D" n="118"/>quomodo non etiam cum illo omnia nobis
+                dona<lb ed="#D" n="119" break="no"/>bit? qui viuit &amp; regnat in secula seculorum. Amen.
+                <lb ed="#D" n="120"/>Hactenus Leo. Atque vtinam hactenus hanc
+                ina<lb ed="#D" n="121" break="no"/>nem &amp; superstitiosam dementiam astrologiae
+                iudi<lb ed="#D" n="122" break="no"/>ciariae circa humanorum actuum dispositionem
+                fu<lb ed="#D" n="123" break="no"/>turam, a cordibus fidelium profligauerimus.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b33htg-Dd1e2940">
+          <head xml:id="dbzsth-b33htg-Hd1e2942">Articulus 5</head>
+          <head xml:id="dbzsth-b33htg-Hd1e2944" type="question-title">Utrum corpora caelestia possint imprimere in ipsos daemones</head>
+          <p xml:id="dbzsth-b33htg-d1e2947">
+            <lb ed="#D" n="124"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="125"/>Vtrim corpora caelestia possint imprimere in
+            <lb ed="#D" n="126"/>ipsos demones?
+          </p>
+          <div xml:id="dbzsth-b33htg-Dd1e2956">
+            <head xml:id="dbzsth-b33htg-Hd1e2958">Summa textus</head>
+            <p xml:id="dbzsth-b33htg-d1e2960">
+              <lb ed="#D" n="127"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e2965">
+              <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Daemones non subduntur actioni
+              caele<lb ed="#D" n="129" break="no"/>stium corporum necper se, nec per accidens, nec
+              di<lb ed="#D" n="130" break="no"/>recte neque indirecte. Ratio est quia demones junt
+              <lb ed="#D" n="131"/>creaturae spirituales.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b33htg-Dd1e2978">
+            <head xml:id="dbzsth-b33htg-Hd1e2980">Commentarium</head>
+            <p xml:id="dbzsth-b33htg-d1e2982">
+              <pb ed="#D" n="556"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e2991">
+              <lb ed="#D" n="2"/><milestone ed="#D" unit="p" rend="indent"/> Aduerte, quod cum hac conclusione
+              verifica<lb ed="#D" n="3" break="no"/>tur doctrina quae colligitur ex solutionibus
+              <lb ed="#D" n="4"/>argumentorum, videlicet, quod daemones
+              occasio<lb ed="#D" n="5" break="no"/>naliter mouentur ad aliquid agendum ex
+              conditio<lb ed="#D" n="6" break="no"/>ne influentiae caelestium corporum.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b33htg-Dd1e3007">
+          <head xml:id="dbzsth-b33htg-Hd1e3009">Articulus 6</head>
+          <head xml:id="dbzsth-b33htg-Hd1e3011" type="question-title">Utrum corpora caelestia imponant necessitatem his, quae eorum actioni subduntur</head>
+          <p xml:id="dbzsth-b33htg-d1e3014">
+            <lb ed="#D" n="7"/>ARTICVLVS SEXTVS.
+            <lb ed="#D" n="8"/>Vtrum corpora caelestia imponant necessitatem his,
+            <lb ed="#D" n="9"/>quae eorum actioni subduntur?
+          </p>
+          <div xml:id="dbzsth-b33htg-Dd1e3023">
+            <head xml:id="dbzsth-b33htg-Hd1e3025">Summa textus</head>
+            <p xml:id="dbzsth-b33htg-d1e3027">
+              <lb ed="#D" n="10"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3032">
+              <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. In rebus ad quas hominum
+              opera<lb ed="#D" n="12" break="no"/>sio se extendit, nihil prohibet effectum caelestium
+              <lb ed="#D" n="13"/>corporum impediri. Ratio est quia voluntas non ex
+              <lb ed="#D" n="14"/>necessitate sequitur inclinationes ex natura corporali
+              pro<lb ed="#D" n="15" break="no"/>uenientes.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3046">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Etiam in rebus ad quas hominum
+              <lb ed="#D" n="17"/>operatio non se extendit, corpora caelestia non imponunt
+              <lb ed="#D" n="18"/>necessitatem in omnibus quae eorum actioni subduntur:
+              <lb ed="#D" n="19"/>sed omnino in huiusmodi rebus sunt aliqui effectus
+              contin<lb ed="#D" n="20" break="no"/>gentes, qui non habent causam per se, sed per accidens. Hanc
+              <lb ed="#D" n="21"/>conclusionem subtiliter probat D. Thom, cuius tamen
+              ra<lb ed="#D" n="22" break="no"/>tio non mediocrem habet difficultatem. Fideatur ipsemet
+              <lb ed="#D" n="23"/>D. Tho. lib. 3. contra gent. ca. 86. &amp; Aristot. lib. 6.
+              Me<lb ed="#D" n="24" break="no"/>taph. text. 7. &amp;8.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b33htg-Dd1e3070">
+            <head xml:id="dbzsth-b33htg-Hd1e3072">Commentarium</head>
+            <p xml:id="dbzsth-b33htg-d1e3074">
+              <lb ed="#D" n="25"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3079">
+              <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="initial"/> Caieranus super hunc articulum acutissime &amp;
+              <lb ed="#D" n="27"/>eruditissime loquitur, mutarque sententiam,
+              <lb ed="#D" n="28"/>quam olim habuerat negans, contingentiam in
+              re<lb ed="#D" n="29" break="no"/>bus ad quas non se extendit hominis operatio
+              libe<lb ed="#D" n="30" break="no"/>ra. Quapropter in gratiam discipulorum,
+              commen<lb ed="#D" n="31" break="no"/>tarium integrum eiusdem, hoc in loco apponere
+              vi<lb ed="#D" n="32" break="no"/>sum est. Habet igitur iu hunc modum. In corpore
+              <lb ed="#D" n="33"/>quatuor: Primo ponitur quaestio ista partim soluta,
+              <lb ed="#D" n="34"/>partim soluenda. Secundo ostenditur pars soluta.
+              <lb ed="#D" n="35"/>Tertio pars soluenda. Quarto infertur conclusio
+              <lb ed="#D" n="36"/>responsiua quaesito in calce.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3106">
+              <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Quoad secundum (quia primum patet) dicitur,
+              <lb ed="#D" n="38"/>quod quaestio ista est soluta, quoad illa subdita
+              cor<lb ed="#D" n="39" break="no"/>pori caelesti, quae etiam funt subdita voluntati
+              hu<lb ed="#D" n="40" break="no"/>manae, s quod quoad ista respondendum est quae
+              si<lb ed="#D" n="41" break="no"/>to negatiue: Corpora caelestia non imponunt
+              sub<lb ed="#D" n="42" break="no"/>ditis humanae operationi necessitatem. Probatur.
+              <lb ed="#D" n="43"/>Quia potest impediri eorum actio per voluntatem,
+              <lb ed="#D" n="44"/>quae non est sibi subdita, quia non sequitur
+              necessa<lb ed="#D" n="45" break="no"/>rio inclinationes passionum.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3129">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Quoad tertium quatuor dicuntur. Primo
+              dici<lb ed="#D" n="47" break="no"/>tur, in quibus est quaestio difficilis, scilicet, quod in
+              <lb ed="#D" n="48"/>caeteris naturalibus. Probatur, quia inter ea nullum
+              <lb ed="#D" n="49"/>apparet principium non subditum caelo, seu
+              libe<lb ed="#D" n="50" break="no"/>rum. Secundo ponitur ratio ad partem
+              affirmati<lb ed="#D" n="51" break="no"/>uam ex duabus propositionibus. Prima est: Omne
+              <lb ed="#D" n="52"/>quod est, scilicet de nouo, habet causam: Secunda
+              <lb ed="#D" n="53"/>est: Posita causa ex necessitate sequitur effectus.
+              Ter<lb ed="#D" n="54" break="no"/>tio examinatur ex Aristotele secunda propositio: &amp;
+              <lb ed="#D" n="55"/>quarto prima. Examen secundae propositionis
+              pri<lb ed="#D" n="56" break="no"/>mo concludit esse falsam vniuersaliter: quia scilicet
+              <lb ed="#D" n="57"/>non tenet in causis potentibus deficere, quales sunt
+              <lb ed="#D" n="58"/>causae naturales Probatur quia attingunt vt in
+              plu<lb ed="#D" n="59" break="no"/>ribus finem intentum, &amp; non semper vt patet lib.
+              <lb ed="#D" n="60"/>2. Phys. Deinde ostendit, quod ista exceptio, etsi
+              <lb ed="#D" n="61"/>obuier illi propositioni in se &amp; absolute, non tamen
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="62"/>vt applicatur ad intentum, tali ratione: Causa
+              natu<lb ed="#D" n="63" break="no"/>ralis deficiens in paucioribus, vt sic est ex aliqua
+              <lb ed="#D" n="64"/>alia causa impediente ipsam a proprio effectu, ergo
+              <lb ed="#D" n="65"/>necessario deficit. Igitur vterque effectus, scilicet
+              <lb ed="#D" n="66"/>intentus &amp; praeter intentum necessario fit.
+              Antece<lb ed="#D" n="67" break="no"/>dens patet, &amp; consequentia probatur quia
+              impedi<lb ed="#D" n="68" break="no"/>mentum ipsum ex necessitate contingit.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3186">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Circa hoc secundae propositionis examen,
+              scili<lb ed="#D" n="70" break="no"/>cet posita causa, necessarium est sequi effectum:
+              du<lb ed="#D" n="71" break="no"/>bium occurrit, quod exceptio nulla sit propter
+              ra<lb ed="#D" n="72" break="no"/>tionem Auicen. Causa de qua est sermo, non est
+              cau<lb ed="#D" n="73" break="no"/>sa insufficiens: (quoniam de ea fatuum est dicere
+              <lb ed="#D" n="74"/>hoc) sed sufficiens est: Sufficienti autem causa
+              posi<lb ed="#D" n="75" break="no"/>ta &amp; libertate causandi adempta, vt in naturalibus,
+              <lb ed="#D" n="76"/>de quibus est sermo, inuenitur, intelligi non potest.
+              <lb ed="#D" n="77"/>quod effectus non sequatur si aliud requiritur: ergo
+              <lb ed="#D" n="78"/>posita causa non erat sufficiens: quod enim sufficit
+              <lb ed="#D" n="79"/>non exigit aliud
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3213">
+              <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dicitur quod sermo praesens est de
+              <lb ed="#D" n="81"/>causa per se, &amp; sufficienti Et cum dicitur si ipsa
+              po<lb ed="#D" n="82" break="no"/>sita, non sequitur effectus: ergo aliud requiritur:
+              <lb ed="#D" n="83"/>negatur consequentia. Committitur enim sophisma
+              <lb ed="#D" n="84"/>consequentis: potest enim prouenire non
+              consequu<lb ed="#D" n="85" break="no"/>tio effectus aliunde, puta ex concursu alterius
+              impe<lb ed="#D" n="86" break="no"/>dientis. Vnde non ex insufficientia combustiur oportet
+              <lb ed="#D" n="87"/>procedere, quod non sequatur combustio; sed ex
+              <lb ed="#D" n="88"/>concursu alterius impedientis combustionem. Et si
+              in<lb ed="#D" n="89" break="no"/>stetur contra hoc, quia talis concursus redundat
+              in<lb ed="#D" n="90" break="no"/>insufficientiam causae, quia causa impedita non est
+              <lb ed="#D" n="91"/>sufficiens: Patet responsio, quod secundum
+              verita<lb ed="#D" n="92" break="no"/>tem non redundat in insufficientiam causae
+              absolu<lb ed="#D" n="93" break="no"/>te, sed causalitatis actualis, cui impedimentum
+              prae<lb ed="#D" n="94" break="no"/>statur. Et forte in hoc deceptus est Auicen quia
+              <lb ed="#D" n="95"/>non distinxit inter sufficientiam causae, quae
+              atten<lb ed="#D" n="96" break="no"/>ditur penes actum primum, seu formam, quae est
+              <lb ed="#D" n="97"/>principium agendi, &amp; sufficientiam
+              circunstantia<lb ed="#D" n="98" break="no"/>rum actualis causalitatis respectu huius nunc, hic,
+              <lb ed="#D" n="99"/>quae actenduntur penes diuersa occurrentia.
+              Cer<lb ed="#D" n="100" break="no"/>tum est enim, quod causam sufficientem hoc
+              secun<lb ed="#D" n="101" break="no"/>do modo sequitur necessario effectus: non autem
+              <lb ed="#D" n="102"/>primo, &amp; tandem de primo est sermo, cum de
+              cau<lb ed="#D" n="103" break="no"/>sis loquimur. Et ideo exceptio Aristotelis vera est:
+              <lb ed="#D" n="104"/>ita quod quaedam sunt causae per se &amp; sufficientes,
+              <lb ed="#D" n="105"/>quae necessario inferunt suos effectus, non
+              simplici<lb ed="#D" n="106" break="no"/>ter, sed cum limitatione, scilicet vt in pluribus: ac
+              <lb ed="#D" n="107"/>per hoc non necessario inferunt absolute suos
+              effe<lb ed="#D" n="108" break="no"/>ctus &amp; haec est vna radix contingentiae vt in primo
+              <lb ed="#D" n="109"/>Perihermenias dicitur
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3282">
+              <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Circa obiectionem factam in litera circa
+              exce<lb ed="#D" n="111" break="no"/>ptionem Aristo. quod licet sit vera non tamen
+              eua<lb ed="#D" n="112" break="no"/>cuet difficultatem propositam, duplex dubitatio
+              <lb ed="#D" n="113"/>occurrit. Prima est quia falsum videtur, quod
+              cau<lb ed="#D" n="114" break="no"/>sa deficiens in minori parte, deficiat semper
+              prop<lb ed="#D" n="115" break="no"/>ter aliquam causam impedientem. imo hic videtur
+              <lb ed="#D" n="116"/>error Stoicus. Quod sic probatur. Sicut potentia
+              <lb ed="#D" n="117"/>ad potentiam, ita actus ad actum: sed potentia
+              de<lb ed="#D" n="118" break="no"/>ficiendi in minori parte non est a potentia
+              suscepti<lb ed="#D" n="119" break="no"/>ua impedimenti, sed e conuerso, non enim ideo
+              po<lb ed="#D" n="120" break="no"/>test causa naturalis deficere, quia potest impediri:
+              <lb ed="#D" n="121"/>sed e conuerso, quia potest deficere, ideo potest
+              im<lb ed="#D" n="122" break="no"/>pediri. Intrinsecum enim est ratio extrinseci, &amp; non
+              <lb ed="#D" n="123"/>e conuerso, ergo actu deficere, non est ab actuali
+              <lb ed="#D" n="124"/>impeditione, &amp; consequenter potest causa deficere
+              <lb ed="#D" n="125"/>absque causa impediente..
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3320">
+              <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Secunda dubitatio est ad hominem scilicet ad S.
+              <lb ed="#D" n="127"/>Th. si negatio secundae propositionis, ad
+              proposi<lb ed="#D" n="128" break="no"/>tum nihil confert, quia posita causa potente deficere,
+              <lb ed="#D" n="129"/>&amp; causa impediente, effectus necessario sequitur,
+              <lb ed="#D" n="130"/>vt quid toties replicantur in hoc proposito iste due
+              <lb ed="#D" n="131"/>propositiones sic examinatae? ponuntur enim hic,
+              <pb ed="#D" n="557"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>&amp; in 1. contra gent. c. 86. &amp; in 6. Metaphy. &amp; in
+              <lb ed="#D" n="2"/>primo periherme, &amp;c.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3345">
+              <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Ad primam dubitationem dicitur, quod
+              assum<lb ed="#D" n="4" break="no"/>ptum literae verum est scilicet quod causa nunquam
+              de<lb ed="#D" n="5" break="no"/>ficiat, nisi propter aliquam causam impedientem.
+              <lb ed="#D" n="6"/>Ad cuius euidentiam scito, quod quemadmodum
+              <lb ed="#D" n="7"/>entia generabilia habent ab intrinseco potentiam
+              <lb ed="#D" n="8"/>ad non esse, quae tamen nunquam exit in actum,
+              <lb ed="#D" n="9"/>nisi adsit aliquod corruptiuum: ita potentia
+              defi<lb ed="#D" n="10" break="no"/>ciendi in agere, est ab intrinseco, &amp; tamen non exit
+              <lb ed="#D" n="11"/>in actum deficiendi, nisi adsit aliquid causans illum
+              <lb ed="#D" n="12"/>defectum. Et ratio vtrobique est cadem, quia scilicet
+              po<lb ed="#D" n="13" break="no"/>tentia passiua non exit in actum, nisi ab aliqua
+              acti<lb ed="#D" n="14" break="no"/>ua moueatur. Posse autem non esse, &amp; deficere in
+              <lb ed="#D" n="15"/>actione, ad potentiam passiuam pertinet: &amp; omnino
+              <lb ed="#D" n="16"/>non fit absque aliqua causa. Nec te decipiat, quod
+              <lb ed="#D" n="17"/>potentia ad agere est actiua, quoniam agere
+              sequi<lb ed="#D" n="18" break="no"/>tur actum: &amp; ideo potentia ad agere est actiua:
+              de<lb ed="#D" n="19" break="no"/>ficere autem in actione sequitur imperfectionem: &amp;
+              <lb ed="#D" n="20"/>ideo potentia defectiua quocunque defectu, ad
+              po<lb ed="#D" n="21" break="no"/>tentiam passiuam reducitur, vt patet lib. 1. de
+              cae<lb ed="#D" n="22" break="no"/>lo. Et haec intelligenda sunt de defectu actionis ex
+              <lb ed="#D" n="23"/>parte causae, qui est ab intrinseco, de quo est
+              obie<lb ed="#D" n="24" break="no"/>ctio. De defectu autem eius ex parte
+              extrinseco<lb ed="#D" n="25" break="no"/>rum, manifestum est ex aliquo impediente
+              proue<lb ed="#D" n="26" break="no"/>nire, sed quomodo; inferius dicetur.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3401">
+              <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Ad obiectionem autem in oppositum dicitur,
+              <lb ed="#D" n="28"/>quod minor est falsa: &amp; ratio est, quia ordo
+              compo<lb ed="#D" n="29" break="no"/>sitionis est contrarius ordini resolutionis. Quae
+              e<lb ed="#D" n="30" break="no"/>nim sunt priora via generationis; sunt vltima via
+              <lb ed="#D" n="31"/>corruptionis. Vnde in proposito, cum entia
+              gene<lb ed="#D" n="32" break="no"/>rabilia habeant potentiam ad non esse, &amp; ad
+              cor<lb ed="#D" n="33" break="no"/>rumpi ab alio, ideo possunt corrumpi, quia possunt
+              <lb ed="#D" n="34"/>non esse, &amp; non e conuerso; tamen prius
+              naturali<lb ed="#D" n="35" break="no"/>ter est actus corruptionis, quam non esse cum non
+              <lb ed="#D" n="36"/>esse sit terminus corruptionis: &amp; sic praeposterus est
+              <lb ed="#D" n="37"/>ordo inter potentias, &amp; actus earum. Et similiter
+              <lb ed="#D" n="38"/>cum agentia possint deficere, &amp; ideo impediri;
+              ta<lb ed="#D" n="39" break="no"/>men prius natura impediuntur, quam deficiant: &amp;
+              <lb ed="#D" n="40"/>sic optime dictum est in litera, quoad actualem
+              de<lb ed="#D" n="41" break="no"/>fectionem, quod semper est ab aliqua causa
+              impe<lb ed="#D" n="42" break="no"/>diente. Nec hic est error Stoicus, sed quod
+              poten<lb ed="#D" n="43" break="no"/>tia defectiua esset ex potentia impedibili, vt patet
+              <lb ed="#D" n="44"/>per Boetium in primo Periher.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3445">
+              <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundam vero dubitationem, quamuis
+              fa<lb ed="#D" n="46" break="no"/>cile dici possit, &amp; bene, quod quia vtraque
+              propo<lb ed="#D" n="47" break="no"/>sitio inducitur ab aduersarijs vt integre ratio
+              refe<lb ed="#D" n="48" break="no"/>ratur, vt quales sunt propositiones allatae &amp; in se
+              <lb ed="#D" n="49"/>&amp; ad propositum, expedit vbicumque hoc
+              tracta<lb ed="#D" n="50" break="no"/>tur, vtraque discutere: profundius tamen
+              conside<lb ed="#D" n="51" break="no"/>rantibus, altius caput huius discussionis apparebit
+              <lb ed="#D" n="52"/>ex sequentibus,
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3466">
+              <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Examen autem primae proponsitionis consistit
+              <lb ed="#D" n="54"/>primo in illius destructione in communi
+              distin<lb ed="#D" n="55" break="no"/>guendo de co quod est, &amp; fit scilicet per se &amp; per accidens:
+              <lb ed="#D" n="56"/>&amp; quod ens per se habet causam, ens vero per
+              acci<lb ed="#D" n="57" break="no"/>dens, non. Et probatur quia non ens vere non
+              ha<lb ed="#D" n="58" break="no"/>bet causam: ens per accidens est huiusmodi.
+              Pro<lb ed="#D" n="59" break="no"/>batur, quia non est vere vnum, vt patet. Secundo
+              <lb ed="#D" n="60"/>in applicatione ad propositum distinguendo in
+              <lb ed="#D" n="61"/>productione effectus, qui dicitur per accidens,
+              ip<lb ed="#D" n="62" break="no"/>sas causas (quarum vna impeditur ab altera) a
+              con<lb ed="#D" n="63" break="no"/>cursu carum, &amp; dicendo, quod licet ipsae causae
+              ne<lb ed="#D" n="64" break="no"/>cessario causent: concursus tamen earum est per
+              ac<lb ed="#D" n="65" break="no"/>cidens, &amp; consequenter effectus ex illo concursu,
+              <lb ed="#D" n="66"/>caret causa ex qua necessario sequatur. Declaratur
+              <lb ed="#D" n="67"/>vtrumque exemplo in toto naturali. Sed sunt hic
+              <lb ed="#D" n="68"/>multa dubia, quae vtinam Deus illuminet.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3504">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Circa hoc examen primae propositionis, scilicet,
+              <lb ed="#D" n="70"/>Omne quod est; habet causam, dubitatio occurrit
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>dupliciter, scilicet simpliciter; &amp; ad hominem.
+              Sim<lb ed="#D" n="72" break="no"/>pliciter quidem; quia sicut effectus quasi simplex
+              <lb ed="#D" n="73"/>(puta album aut calidum) habet in corpore
+              caele<lb ed="#D" n="74" break="no"/>sti aliquam per se causam, in quam reducitur eius
+              <lb ed="#D" n="75"/>proxima causa: ita concursus causarum proximarum,
+              <lb ed="#D" n="76"/>causatur a concursu illarum causarum caelestium
+              <lb ed="#D" n="77"/>vt in exemplo literae. Combustibile esse in
+              superfi<lb ed="#D" n="78" break="no"/>cie terrae est tandemab A. causa caelesti: &amp;
+              simili<lb ed="#D" n="79" break="no"/>ter combustiuum superius genitum deorsumque
+              <lb ed="#D" n="80"/>cadens est ex B. caelesti causa ergo concursus
+              com<lb ed="#D" n="81" break="no"/>bustibilis cum combusto est ex concursu A. &amp; B,
+              <lb ed="#D" n="82"/>Tunc vltra; Sed concursus A. &amp; B. est per se &amp; per
+              <lb ed="#D" n="83"/>accidens, Probatur, quia in caelo nullus est
+              concur<lb ed="#D" n="84" break="no"/>sus per accidens: omnia n. sunt ibi per se, ergo
+              con<lb ed="#D" n="85" break="no"/>cursus istorum inferiorum habet per se causam
+              se<lb ed="#D" n="86" break="no"/>cundum esse, quamuis quoad nos sit per accidens,
+              <lb ed="#D" n="87"/>quia latet suae connexionis perseitas. Et haec ratio
+              <lb ed="#D" n="88"/>multo tempore me vinctum tenuisse videtur.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3553">
+              <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Secunda vero dubitatio ad hominem est, quia
+              <lb ed="#D" n="90"/>in e. metaph. S. Th. examinans haec videtur velle
+              <lb ed="#D" n="91"/>totum oppositum eius quod dicit hic. Hic namque
+              <lb ed="#D" n="92"/>omnia resoluit in hoc, quod concursus non habet
+              <lb ed="#D" n="93"/>causam, ibi vero saluat, quod concursus potest
+              ha<lb ed="#D" n="94" break="no"/>bere causam superioris ordinis, pura concursus
+              ho<lb ed="#D" n="95" break="no"/>rum inferiorum potest habere causam eae lestem. Et
+              <lb ed="#D" n="96"/>dat exemplum de concursu herbarum in florendo.
+              <lb ed="#D" n="97"/>Rursus hic dicit, quod impedimentum causae
+              redu<lb ed="#D" n="98" break="no"/>citur in aliquam causam: ibi vero omnia resoluit in
+              <lb ed="#D" n="99"/>hoc, quod impedimenta non habent causam
+              caele<lb ed="#D" n="100" break="no"/>stem. Et sic omnia videntur reddi ambigua. Ad
+              eui<lb ed="#D" n="101" break="no"/>dentiam harum difficultatum tria notanda cu Dei
+              <lb ed="#D" n="102"/>adiutorio sunt. Primum est proportio mouentis ad
+              <lb ed="#D" n="103"/>mobile. Secundum est reductio effectus in causas
+              <lb ed="#D" n="104"/>superiores. Tertium proportio caelestis corporis ad
+              <lb ed="#D" n="105"/>haec inferiora corpora. De primo constat, quod cum
+              <lb ed="#D" n="106"/>mouens vt sic, praesupponat &amp; non faciat mobile,
+              <lb ed="#D" n="107"/>quod actio eius, quamuis vt egreditur ab agente, sit
+              <lb ed="#D" n="108"/>sufficiens &amp; optime circunstantionata, nec
+              impe<lb ed="#D" n="109" break="no"/>dita, vt tamen recipitur in patiente, oportet, quod
+              <lb ed="#D" n="110"/>modificetur iuxta naturam &amp; modum &amp;
+              disposi<lb ed="#D" n="111" break="no"/>tiones mobilis vt patet inductiue. Et propterea
+              ac<lb ed="#D" n="112" break="no"/>cidit, quod effectus intentus a causa non prouenit
+              <lb ed="#D" n="113"/>ex impedimento quidem, non cause agentis sed
+              ma<lb ed="#D" n="114" break="no"/>terialis. De secundo constat quoque quod effectus
+              <lb ed="#D" n="115"/>duarum subordinatarum causarum in eodem
+              gene<lb ed="#D" n="116" break="no"/>re causae, reducitur in causam superiorem per
+              cau<lb ed="#D" n="117" break="no"/>sam mediam, vt patet in syllogismis. Conclusio enim
+              <lb ed="#D" n="118"/>contingens quamuis reducatur in praemissam
+              con<lb ed="#D" n="119" break="no"/>tingentem, &amp; alteram necessariam, contingentia
+              <lb ed="#D" n="120"/>tamen eius non reducitur in praemissam
+              necessa<lb ed="#D" n="121" break="no"/>riam mediante alia contingente, quasi contingentia
+              <lb ed="#D" n="122"/>conclusionis sit a contingentia praemissae, &amp;
+              con<lb ed="#D" n="123" break="no"/>tingentia praemissae sit ab altera praemissa
+              necessa<lb ed="#D" n="124" break="no"/>ria: sed sat est, quod conclusio ipsa &amp; eius
+              contin<lb ed="#D" n="125" break="no"/>gentia reducantur in praemissam necessariam, vt
+              <lb ed="#D" n="126"/>modificatam in praemissa contingente. Et quia ipsa
+              <lb ed="#D" n="127"/>modificata in contingente est contingens, licet in
+              <lb ed="#D" n="128"/>se sit necessaria, ideo conclusio sequitur
+              contin<lb ed="#D" n="129" break="no"/>gens, &amp; non necessaria. Etsi ipsa praemissa
+              contin<lb ed="#D" n="130" break="no"/>gens reducenda est in necessariam, non secundum
+              <lb ed="#D" n="131"/>se totam in cam reducitur: sed resoluenda est in id
+              <lb ed="#D" n="132"/>quod est sibi proprium ex quo habet
+              contingen<lb ed="#D" n="133" break="no"/>tiam, &amp; in id quod participat in superiori ex quo
+              <lb ed="#D" n="134"/>participat esse seu causare.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3656">De tertio autem, constant
+              <lb ed="#D" n="135"/>duae proportiones scilicet motiui ad mobile &amp; agentis
+              <lb ed="#D" n="136"/>principalis ad instrumentale, sen superioris ad
+              in<lb ed="#D" n="137" break="no"/>ferius. Patet enim ex lum agere in haec corpora, &amp;
+              cae<lb ed="#D" n="138" break="no"/>lum cum istis corporibus causare effectiue aliquid:
+              <lb ed="#D" n="139"/>Sol enim &amp; homo generant hominem. Sed
+              aduer<lb ed="#D" n="140" break="no"/>tendum diligenter est, quod quamuis istae duae
+              pro<pb ed="#D" n="558"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>portiones sint diuersorum generum: quia altera
+              <lb ed="#D" n="2"/>spectat ad genus efficientis: altera ad genus
+              mate<lb ed="#D" n="3" break="no"/>riae, &amp; rursus altera sit inter caelum &amp; haec
+              corpo<lb ed="#D" n="4" break="no"/>ra absolute, altera vero inter caelum &amp; hoc corpus
+              <lb ed="#D" n="5"/>in ordine ad tertium faciens scilicet &amp; effectum
+              produ<lb ed="#D" n="6" break="no"/>cendum a caelo, &amp; hoc proximo agente:
+              nihilomi<lb ed="#D" n="7" break="no"/>nus sunt tali vinculo connexae &amp; ordinatae vt prior
+              <lb ed="#D" n="8"/>posteriorem modificet. Connexio quidem est, quia
+              <lb ed="#D" n="9"/>nunquam agentia inferiora coagunt caelo, nisi
+              si<lb ed="#D" n="10" break="no"/>mul patiantur a caelo, quoniam non mouent nisi
+              <lb ed="#D" n="11"/>mota. Ordo vero est, quia prius naturaliter est,
+              in<lb ed="#D" n="12" break="no"/>feriora corpora pati, &amp; moueri a caelo, quam
+              coa<lb ed="#D" n="13" break="no"/>gere illi, vt patet ex eadem radice. Modificatio
+              au<lb ed="#D" n="14" break="no"/>tem est, quia omne esse &amp; agere cuiuscunque
+              mo<lb ed="#D" n="15" break="no"/>dificatur secundum dispositiones recipientis esse,
+              <lb ed="#D" n="16"/>aut elicientis actionem. Omnis n. actus est illius,
+              <lb ed="#D" n="17"/>cuius est actus per modum illius, propter quod
+              o<lb ed="#D" n="18" break="no"/>portet fieri in patiente disposito, vt dicitur 2. de
+              <lb ed="#D" n="19"/>Anima: sed agere corporum inferiorum
+              cooperan<lb ed="#D" n="20" break="no"/>tium caelo, consequitur passionem eorundem a
+              cae<lb ed="#D" n="21" break="no"/>lo. Esse igitur actiuum seu actio iuxta passionem
+              <lb ed="#D" n="22"/>modificatur, &amp; propterea si passio non totaliter
+              <lb ed="#D" n="23"/>subijcitur corpori caelesti, nec actio etiam totaliter
+              <lb ed="#D" n="24"/>reducitur in illud. His itaque praelibatis dico tria.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3726">
+              <lb ed="#D" n="25"/>Primum est, quod licet omnes effectus naturae
+              in<lb ed="#D" n="26" break="no"/>ferioris cum omni eius naturali conditione
+              depen<lb ed="#D" n="27" break="no"/>deant a caelo ratione primi motus, tanquam a
+              cau<lb ed="#D" n="28" break="no"/>sa communissima, sine qua nihil fieret: non omnis
+              <lb ed="#D" n="29"/>tamen conditio effectus naturalis est reducibilis in
+              <lb ed="#D" n="30"/>aliquam causam caelestem pure, siue mediate siue
+              <lb ed="#D" n="31"/>immediate. Probatur: quia conditio effectus,
+              pro<lb ed="#D" n="32" break="no"/>ueniens ex impedimento materiae non reducitur in
+              <lb ed="#D" n="33"/>motorem, seu actiuum in illam, yt patet: sed
+              mul<lb ed="#D" n="34" break="no"/>tae sunt conditiones in effectibus inferioribus,
+              pro<lb ed="#D" n="35" break="no"/>uenientes ex dispositione materiae, id est corporum
+              <lb ed="#D" n="36"/>inferiorum, qui sunt materia &amp; patiens respectu
+              <lb ed="#D" n="37"/>caeli. Etsi dicatur cum Auicenna, quod illae
+              dispo<lb ed="#D" n="38" break="no"/>sitiones materiae causantur ab aliquo corpore
+              cae<lb ed="#D" n="39" break="no"/>lesti, &amp; sic redit idem: ad excludendum hoc
+              forme<lb ed="#D" n="40" break="no"/>tur ratio non de aliqua parte caelesti, sed toto
+              si<lb ed="#D" n="41" break="no"/>mul, vt prius subsumendo: sed respectu totius
+              cae<lb ed="#D" n="42" break="no"/>li corpora inferiora sunt materia &amp; patiens, ergo
+              <lb ed="#D" n="43"/>habent proprias conditiones praesuppositas a toto
+              <lb ed="#D" n="44"/>caelo in co, vt actiuum est in haec inferiora, &amp;
+              con<lb ed="#D" n="45" break="no"/>sequenter conditiones effectuum consequentes
+              con<lb ed="#D" n="46" break="no"/>ditiones corporum horum vt materia sunt, non
+              re<lb ed="#D" n="47" break="no"/>soluuntur in actiones caelestium corporum, sed in
+              <lb ed="#D" n="48"/>conditiones corporum inferiorum. Etsi adiungas
+              <lb ed="#D" n="49"/>huic fundamento, quod horum inferiorum
+              corpo<lb ed="#D" n="50" break="no"/>rum propriae conditiones sunt posse deficere, &amp; ab
+              <lb ed="#D" n="51"/>esse tam substantiali, quam accidentali, &amp;
+              conse<lb ed="#D" n="52" break="no"/>quenter a pati, &amp; agere, varium &amp; mutabile
+              sem<lb ed="#D" n="53" break="no"/>per habere esse, contrarium habere, &amp;c.
+              conse<lb ed="#D" n="54" break="no"/>quens est, &amp; quod influxus caelestes in his
+              corpori<lb ed="#D" n="55" break="no"/>bus modificentur iuxta conditiones eorum: ac per
+              <lb ed="#D" n="56"/>hoc effectus, non oportet imitari causas caelestes
+              <lb ed="#D" n="57"/>tantum, sed oportet esse tales, quales in fluxu caeli
+              <lb ed="#D" n="58"/>recepto &amp; modificato in tali materia
+              consequun<lb ed="#D" n="59" break="no"/>tur. Etsi his adiunxeris quod coagere horum
+              infe<lb ed="#D" n="60" break="no"/>riorum modificatur secundum proprias passiones
+              <lb ed="#D" n="61"/>horum, &amp; conditiones eorundem a caelo,
+              conse<lb ed="#D" n="62" break="no"/>quens erit, quod actio istorum, quamuis
+              subordine<lb ed="#D" n="63" break="no"/>tur actioni caelesti, non tamen reducitur secundum
+              <lb ed="#D" n="64"/>omnem eius conditionem in causam aliquam
+              caele<lb ed="#D" n="65" break="no"/>stem puram, sed modificatam corpori vt patienti,
+              <lb ed="#D" n="66"/>&amp;c. Et quoniam manifeste patet, quod posse
+              defi<lb ed="#D" n="67" break="no"/>cere in minori parte, quod est radix casus &amp;
+              fortu<lb ed="#D" n="68" break="no"/>ne, &amp; omnis contingentiae in naturalibus,
+              consequi<lb ed="#D" n="69" break="no"/>tur posse non esse, &amp; vt vno verbo dicatur,
+              conse<lb ed="#D" n="70" break="no"/>quitur imperfectionem propriam corporibus
+              infe<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>oribus, consequens est, vt contingentia vt sic, nont
+              <lb ed="#D" n="72"/>reducatur in aliquam causam celestem puram, nec imo
+              <lb ed="#D" n="73"/>mediare, cum aliquid tale fit a caelo corporibus
+              infe<lb ed="#D" n="74" break="no"/>rioribus pure passiue concurrentibus, nec mediate,
+              <lb ed="#D" n="75"/>cum aliquid contingens sit a caelo, &amp; inferiori agente:
+              <lb ed="#D" n="76"/>Sed vtrobique contingentia resoluitur in
+              conditio<lb ed="#D" n="77" break="no"/>nem corporum inferiorum, differenter tamen: quia
+              <lb ed="#D" n="78"/>cum caelum tantum concurrit actiue, contingentia
+              <lb ed="#D" n="79"/>effectus reducitur in conditionem corporum
+              ho<lb ed="#D" n="80" break="no"/>rum, tanquam in conditionem materiae. Cum vero
+              <lb ed="#D" n="81"/>agentia haec cooperantur, contingentia effectus
+              re<lb ed="#D" n="82" break="no"/>ducitur in conditionem horum corporum, vt in
+              con<lb ed="#D" n="83" break="no"/>ditionem agentis, quod tamen comparatur ad
+              cae<lb ed="#D" n="84" break="no"/>lu, vt patiens, vt praedictum est.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3861">
+              Et ideo diuinum
+              Ari<lb ed="#D" n="85" break="no"/>stotelis ingenium &amp; in 1. Perihermenias, &amp; ino.
+              <lb ed="#D" n="86"/>metaphy. &amp; in 2. Physic. semper resoluit
+              contin<lb ed="#D" n="87" break="no"/>gentiam naturalium in conditionem corporum
+              in<lb ed="#D" n="88" break="no"/>feriorum, quia scilicet possunt deficere. Sed de genere
+              <lb ed="#D" n="89"/>reductionis in 6. metaphy. relinquit sub dubio An
+              <lb ed="#D" n="90"/>sicut ad materiam, An sicut ad agens. In secundo
+              <lb ed="#D" n="91"/>autem Physi. reducit ad agens casum, &amp; fortunam:
+              <lb ed="#D" n="92"/>In primo autem Periher, reducit ad materiam, seu
+              <lb ed="#D" n="93"/>potentiam passiuam. Et omnia sunt vera si dicta
+              <lb ed="#D" n="94"/>considerentur, quae inspicere poteris radicaliter in
+              <lb ed="#D" n="95"/>3. contra gentes c. 86. Et quoniam haec ratio
+              de<lb ed="#D" n="96" break="no"/>struens fundamentum Auicennae, in hoc fundatur,
+              <lb ed="#D" n="97"/>quod corpora inferiora sunt materia, &amp; patiens
+              <lb ed="#D" n="98"/>prae suppositum toti actioni caelesti, praeter
+              proba<lb ed="#D" n="99" break="no"/>tionem allatam, quia scilicet omne agens per motum,
+              <lb ed="#D" n="100"/>aut mutationem praesupponit materiam, in quam
+              <lb ed="#D" n="101"/>agit, sed totum caelum &amp;c. Affero contra proteruos
+              <lb ed="#D" n="102"/>rationem, quam nec ipse Auicenna poterit
+              inficia<lb ed="#D" n="103" break="no"/>ri ex 2. caeli text. 17. &amp; sequentibus.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3905">
+              Vnde
+              argui<lb ed="#D" n="104" break="no"/>tur sic: Elementa spectant ad substantialem
+              integri<lb ed="#D" n="105" break="no"/>tatem vniuersi, igitur praesupponuntur actioni
+              cae<lb ed="#D" n="106" break="no"/>lesti. Antecedens patet ibidem, vbi probatur quod
+              <lb ed="#D" n="107"/>terra naturaliter praecedit, etiam primum motum
+              <lb ed="#D" n="108"/>caeli: &amp; cum terra sit infimum elementorum, omnia
+              <lb ed="#D" n="109"/>ergo elementa naturaliter praecedunt. Nec obstat,
+              <lb ed="#D" n="110"/>quod in primo Metheororum declaratur, quod
+              <lb ed="#D" n="111"/>difformitas elementorum est secundum
+              appropin<lb ed="#D" n="112" break="no"/>quationem &amp; elongationem a motu caeli: quoniam
+              <lb ed="#D" n="113"/>ibi non declaratur difformitas, nam stabilita erat
+              <lb ed="#D" n="114"/>in secundo caeli: sed talis difformitas, scilicet quod
+              <lb ed="#D" n="115"/>supremum est calidissimum &amp;c. Et rursus talis
+              dif<lb ed="#D" n="116" break="no"/>formitas consequitur conditionem materiae, &amp; non
+              <lb ed="#D" n="117"/>solam elongationem, aut approximationem vt
+              <lb ed="#D" n="118"/>patet.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3940">
+              <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Secundum vero est, quod vt iam ex dictis
+              po<lb ed="#D" n="120" break="no"/>test patere, impedimentum est duplex, Alterum
+              a<lb ed="#D" n="121" break="no"/>ctiuum; alterum materiale. Actiuum enim est, quod
+              <lb ed="#D" n="122"/>impedit actionem, ex parte agentis, seu vt exit ab
+              <lb ed="#D" n="123"/>agente: materiale autem, quod impedit actionem
+              <lb ed="#D" n="124"/>vt recipitur in passo. Et rursus, materiale contingit
+              <lb ed="#D" n="125"/>dupliciter. Vno modo ex actione alterius agentis,
+              <lb ed="#D" n="126"/>sicut aquositas ligni impedit combustionem: ca
+              e<lb ed="#D" n="127" break="no"/>nim quamuis materiale impedimentum sit, est
+              ta<lb ed="#D" n="128" break="no"/>men effectiue a pluuia, quae madefecit lignum. Alio
+              <lb ed="#D" n="129"/>modo ex ipsa conditione materiae, sicut frigiditas
+              <lb ed="#D" n="130"/>aquae impedit calefactionem, cuius tamen
+              frigidi<lb ed="#D" n="131" break="no"/>tatis non est alia causa, nisi ipsa natura aquae quae
+              <lb ed="#D" n="132"/>concurrit, vt materia calefactibilis. Ex hoc clarius
+              <lb ed="#D" n="133"/>patet primum quod diximus, &amp; quod conditio
+              ef<lb ed="#D" n="134" break="no"/>fectuum inferiorum consequens impedimentum
+              <lb ed="#D" n="135"/>materiale, tenens se ex conditione ipsius materiae,
+              <lb ed="#D" n="136"/>non ex actione agentis, non causatur a caelo. Et hoc
+              <lb ed="#D" n="137"/>intendebat D. Thom. in 6. Metaph. Vbi
+              contin<lb ed="#D" n="138" break="no"/>gentiam reduxit ad impedimentum materiale.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e3987">
+              <lb ed="#D" n="139"/><milestone ed="#D" unit="p" rend="indent"/> Nec oppositum dicitur hic, dicendo quod
+              cau<lb ed="#D" n="140" break="no"/>sae, non deficiunt in minori parte nisi propter
+              ali<pb ed="#D" n="559"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>quam causam-impedientem. Tum quia hic
+              loqui<lb ed="#D" n="2" break="no"/>tur de defectu causae actiuae ex parte actionis, vt
+              <lb ed="#D" n="3"/>est ab agente, &amp; consequenter de impedimento
+              a<lb ed="#D" n="4" break="no"/>ctiuo, vt series literae prae se fert. Tum quia dato,
+              <lb ed="#D" n="5"/>quod loquatur de omni modo impedimenti, non
+              <lb ed="#D" n="6"/>dicit quod causa impediens sit causa actiua, sed
+              ab<lb ed="#D" n="7" break="no"/>solute dicit, quod est aliqua causa impediens.
+              Vn<lb ed="#D" n="8" break="no"/>de non solum actiua, sed potest esse materialis; vt
+              <lb ed="#D" n="9"/>expresse dicitur in litera in responsione ad
+              secun<lb ed="#D" n="10" break="no"/>dum. Et si instetur contra hanc glossam quod male
+              <lb ed="#D" n="11"/>litera intulit ex appositione causae impedientis cum
+              <lb ed="#D" n="12"/>causa deficiente in minori parte, ergo non euitatur
+              <lb ed="#D" n="13"/>necessitas effectus, quia ipsum impedimentum est
+              <lb ed="#D" n="14"/>necessarium. Respondetur &amp; sufficienter &amp; ad
+              men<lb ed="#D" n="15" break="no"/>tem S. Thom, quod illatio illa non est facta
+              secun<lb ed="#D" n="16" break="no"/>dum veritatem, sed apparentiam tantum: quod ex
+              <lb ed="#D" n="17"/>duobus patet. Primo, quia dicitur. Videtur adhuc
+              <lb ed="#D" n="18"/>praedictum inconueniens non vitari. Secundo, quia
+              <lb ed="#D" n="19"/>in hoc codem articulo confutat praedictam
+              illatio<lb ed="#D" n="20" break="no"/>nem in illis verbis, Manifestum est autem, quod
+              <lb ed="#D" n="21"/>causa impediens actionem alicuius causae, vbi
+              ex<lb ed="#D" n="22" break="no"/>presse ostendit, quod ex illo antecedente, Agens in
+              <lb ed="#D" n="23"/>minori deficit propter aliquam causam
+              impedien<lb ed="#D" n="24" break="no"/>tem, non sequitur, ergo ea quae eueniunt in minori
+              <lb ed="#D" n="25"/>parte, eueniunt necessario: quia concursus ad
+              <lb ed="#D" n="26"/>impediendum est per accidens, dato quod ipsa
+              <lb ed="#D" n="27"/>causa impediens sit per se causa illius rei quae
+              im<lb ed="#D" n="28" break="no"/>pedit.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4058">
+              <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Sed adhuc non quiescit intellectus: quoniam
+              <lb ed="#D" n="30"/>secundum hanc responsionem, consequentia illa non
+              <lb ed="#D" n="31"/>est inducta vt bona, sed vt apparens &amp; confutanda,
+              <lb ed="#D" n="32"/>si sic est, cum inducatur ad examen illius
+              proposi<lb ed="#D" n="33" break="no"/>tionis, Posita causa ponitur effectus. Et poterat
+              con<lb ed="#D" n="34" break="no"/>futari ex proprijs: scilicet ex natura
+              impedimen<lb ed="#D" n="35" break="no"/>ti materialis tenentis se ex conditione materiae;
+              <lb ed="#D" n="36"/>quare dimissa est, &amp; confutata ex extraneis scilicet ex
+              <lb ed="#D" n="37"/>examine alterius propositionis, scilicet, Omne quod
+              <lb ed="#D" n="38"/>est, habet causam, quia concursus non habet
+              cau<lb ed="#D" n="39" break="no"/>sam.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4085">
+              Respondetur quod confutatio illa ex parte
+              <lb ed="#D" n="40"/>materiae, aut est omnino eadem cum confutatione
+              <lb ed="#D" n="41"/>Illa ex parte concursus, aut includit illam, &amp;
+              distin<lb ed="#D" n="42" break="no"/>guitur ab illa, sicut inferius a superiori cum
+              maxi<lb ed="#D" n="43" break="no"/>ma difficultate, Impedimentum enim duo dicit,
+              <lb ed="#D" n="44"/>scilicet rem quae impedit, &amp; relationem ad aliud, ex
+              <lb ed="#D" n="45"/>qua denominatur impedimentum. Et de
+              impedi<lb ed="#D" n="46" break="no"/>mento quidem actiuo, dato quod inquantum res
+              <lb ed="#D" n="47"/>est, habeat causam per se, sed inquantum impedit
+              <lb ed="#D" n="48"/>non oportet: quia impedire pertinet ad
+              concur<lb ed="#D" n="49" break="no"/>sum, qui potest esse per accidens. De impedimento
+              <lb ed="#D" n="50"/>autem materiali si codem modo est, quod scilicet
+              <lb ed="#D" n="51"/>inquantum res est, habet aliquam causam
+              necessa<lb ed="#D" n="52" break="no"/>riam, siue illa sit aliud agens, siue sit conditio
+              mate<lb ed="#D" n="53" break="no"/>riae, oportet dicere quod inquantum
+              impedimen<lb ed="#D" n="54" break="no"/>tum est, est per accidens. Et hoc est venire ad
+              con<lb ed="#D" n="55" break="no"/>cursum: quia nihil aliud est dicere, quam quod
+              con<lb ed="#D" n="56" break="no"/>cuesus talis agentis cum tali materia hic non habet
+              <lb ed="#D" n="57"/>causam, &amp; sic impedimentum ex parte materiae, &amp;
+              <lb ed="#D" n="58"/>hic concursus est omnino idem. Si autem
+              impedi<lb ed="#D" n="59" break="no"/>mentum materiae, etiam inquantum res est, in
+              par<lb ed="#D" n="60" break="no"/>ticulari sumptum non habet causam aliquam, quam
+              <lb ed="#D" n="61"/>necessario sequitur, tum ex impedimento
+              materia<lb ed="#D" n="62" break="no"/>li dupliciter fit per accidens, &amp; ex parte concursus,
+              <lb ed="#D" n="63"/>&amp; ex parte rei concurrentis. Et sic impedimentum
+              <lb ed="#D" n="64"/>materiale includit impedimentum concursus, &amp;
+              <lb ed="#D" n="65"/>addit: &amp; sic distinguitur vt minus commune a
+              ma<lb ed="#D" n="66" break="no"/>gis communi. Vnde cum hoc fit valde difficile, &amp;
+              <lb ed="#D" n="67"/>ambiguum, &amp; prolixa egens discussione, &amp;
+              prae<lb ed="#D" n="68" break="no"/>sens opus vr in proemio dixit, propter nouitios in
+              <lb ed="#D" n="69"/>Theologiam instruendos breuius, ac clarius
+              confi<lb ed="#D" n="70" break="no"/>ciendum erat: ideo propter claritatem doctrinae ac
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>breuitatem transiuit, ad confutandam illam
+              illatio<lb ed="#D" n="72" break="no"/>nem ex secunda propositione.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4162">
+              <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Nec talis confutatio est ex extraneis, imo ex
+              <lb ed="#D" n="74"/>proprijs impedimenti, inquantum impedimentum
+              <lb ed="#D" n="75"/>est: quoniam vt patet ex dictis, concursus conuenit
+              <lb ed="#D" n="76"/>impedimento vt sic: imo in communi loquendo, vt
+              <lb ed="#D" n="77"/>litera loquitur, descendere ad impedimentum
+              in<lb ed="#D" n="78" break="no"/>quantum materiale, &amp; sic confutare illam
+              conse<lb ed="#D" n="79" break="no"/>quentiam, erat potius a proprijs diuertere. Et hoc
+              <lb ed="#D" n="80"/>potest assignari pro alia ratione huius transitus, vt
+              <lb ed="#D" n="81"/>scilicet staret in proprijs impedimenti, vt sic. Potest &amp;
+              a<lb ed="#D" n="82" break="no"/>liter etiam ad mentem literae dici, quod D.
+              Thom<lb ed="#D" n="83" break="no"/>non absolute dixit, transeundum esse ad alteram
+              <lb ed="#D" n="84"/>propositionem, sed cum limitatione scilicet secundum
+              <lb ed="#D" n="85"/>haec duo, quasi diceret. Si nolumus egredi haec duo
+              <lb ed="#D" n="86"/>ab antiquis posita, &amp; ab Aristotele reprehensa in
+              com<lb ed="#D" n="87" break="no"/>muni, oportet transire ad alteram. Et ratio est, quia
+              <lb ed="#D" n="88"/>instantia contra propositionem primo examinatam
+              <lb ed="#D" n="89"/>s. Posita causa ponitur effectus, non excludit
+              for<lb ed="#D" n="90" break="no"/>maliter illam: quoniam instantia non accipit
+              tota<lb ed="#D" n="91" break="no"/>lem causam effectus in paucioribus. Accipit enim
+              <lb ed="#D" n="92"/>naturalem causam deficientem in minori parte, &amp;
+              <lb ed="#D" n="93"/>tamen causa effectus in minori parte, non est illa
+              so<lb ed="#D" n="94" break="no"/>la, sed illa cum causa impediente, quia nunquam
+              <lb ed="#D" n="95"/>deficit, nisi impedita. Vnde oportet dare
+              instan<lb ed="#D" n="96" break="no"/>tiam, quod vtraque simul posita non sequatur
+              effe<lb ed="#D" n="97" break="no"/>ctus: &amp; ideo transire oportet ad concursum, quod
+              <lb ed="#D" n="98"/>careat causa. Virtualiter tamen vt patebit inferius,
+              <lb ed="#D" n="99"/>instantia data sufficienter falsificat illam: quia ex
+              <lb ed="#D" n="100"/>natura possibilis inuenta in causa deficiente,
+              con<lb ed="#D" n="101" break="no"/>cursus illius alterius, est per accidens.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4228">
+              <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Tertium dicendum est, quod concursus, sicut,
+              <lb ed="#D" n="103"/>&amp; impedimentum est, multiplex scilicet actiuorum, vel
+              <lb ed="#D" n="104"/>actiui &amp; passiui cum conditionibus eorum. &amp;c.
+              <lb ed="#D" n="105"/>Nec refert in proposito de quo concursu sit sermo.
+              <lb ed="#D" n="106"/>Vnde in litera in corpore articuli datur exemplum
+              <lb ed="#D" n="107"/>de concursu agentis, &amp; materiae. In responsione
+              <lb ed="#D" n="108"/>vero ad tertium est sermo etiam de concursu
+              acti<lb ed="#D" n="109" break="no"/>uorum vniuersaliter, siquidem oportet esse verum
+              <lb ed="#D" n="110"/>quod si aliqua duo concurrunt, &amp; quodlibet
+              illo<lb ed="#D" n="111" break="no"/>rum seorsum habeat totam seriom suarum
+              causa<lb ed="#D" n="112" break="no"/>rum necessariam, &amp; supremae causae vtriusque
+              or<lb ed="#D" n="113" break="no"/>dinis per se concurrant; quod oportet, concursum
+              <lb ed="#D" n="114"/>omnium mediorum, &amp; vltimorum effectuum
+              ne<lb ed="#D" n="115" break="no"/>cessario causari a concursu supremarum causarum:
+              <lb ed="#D" n="116"/>non n. possunt intelligere oppositum. Sed si hae duae
+              <lb ed="#D" n="117"/>conditiones positae in antecedente non saluantur scilicet
+              <lb ed="#D" n="118"/>quia supremae causae non per se concurrunt, aut
+              ro<lb ed="#D" n="119" break="no"/>ta series alicuius ordinis non est necessaria, non
+              <lb ed="#D" n="120"/>oportet concursum proximarum causarum, aut
+              <lb ed="#D" n="121"/>effectuum, habere causam, ex qua de necessitate
+              <lb ed="#D" n="122"/>sequatur. Ex praedictis autem patet iam, quod cum
+              <lb ed="#D" n="123"/>aliquid, quod vocamus per accidens, sit, quod
+              <lb ed="#D" n="124"/>tunc concurrunt duo simul, puta, in exemplo literae,
+              <lb ed="#D" n="125"/>combustio, &amp; huius materiae puta frumenti
+              con<lb ed="#D" n="126" break="no"/>sumptio: &amp; quod quamuis alterum illorum
+              reduca<lb ed="#D" n="127" break="no"/>tur in aliquod corpus caeleste, alterum
+              quando<lb ed="#D" n="128" break="no"/>que reducitur inconditionem corporum
+              inferio<lb ed="#D" n="129" break="no"/>rum tanquam in supremam causam. Et sic cum
+              con<lb ed="#D" n="130" break="no"/>cursus caeli, &amp; huius corporis inferioris, quae sunt
+              <lb ed="#D" n="131"/>supremae causae effectuum concurrentium, non sit
+              <lb ed="#D" n="132"/>per se, sed possit esse per accidens: sequitur quod
+              <lb ed="#D" n="133"/>concursus horum effectuum non semper habet
+              cau<lb ed="#D" n="134" break="no"/>sam per se. Et similiter quamuis quandoque
+              vter<lb ed="#D" n="135" break="no"/>que effectus reducatur, in causas caelestes vt
+              supre<lb ed="#D" n="136" break="no"/>mas, quia tamen tota series causarum singularum
+              <lb ed="#D" n="137"/>seorsum non est necessaria, quia fit resolutio huius
+              <lb ed="#D" n="138"/>effectus ad supremam causam caelestem media
+              cau<lb ed="#D" n="139" break="no"/>sa non necessaria, sed potente deficere, seu
+              possibi<lb ed="#D" n="140" break="no"/>li, non sequitur: ergo concursus effectuum habet
+              <pb ed="#D" n="560"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>causam persse, aut necessarium concursum
+              causa<lb ed="#D" n="2" break="no"/>rum supremarum caelestium. Et merito, quia
+              con<lb ed="#D" n="3" break="no"/>cursus ille syderum, quamuis in se sit per se, &amp;
+              neces<lb ed="#D" n="4" break="no"/>sarius, applicatus tamen ad hos effectus, est
+              contin<lb ed="#D" n="5" break="no"/>gens: quia applicatur mediantibus corporibus
+              po<lb ed="#D" n="6" break="no"/>tentibus deficere, sicut, &amp; singula agentia caelestia,
+              <lb ed="#D" n="7"/>licet in se sint necessaria tamen ad haec inferiora,
+              <lb ed="#D" n="8"/>sunt agentia vt in pluribus, &amp; deficientia
+              quando<lb ed="#D" n="9" break="no"/>que: quia modificantur in his corporibus
+              porenti<lb ed="#D" n="10" break="no"/>bus deficere.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4342">
+              <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Et es his patet responsio ad obiecta. Ad
+              dubi<lb ed="#D" n="12" break="no"/>tationem enim simpliciter iam nunc dictum est, quod
+              <lb ed="#D" n="13"/>non semper concuisus est ex concursu, vt ex causa
+              <lb ed="#D" n="14"/>necessaria: &amp; quare &amp;c. Ad dubitationem vero
+              se<lb ed="#D" n="15" break="no"/>cundam ad hominem, primo respondetur
+              sigilla<lb ed="#D" n="16" break="no"/>tim, ad obiecta, dicendo: quod nulla penitus est
+              <lb ed="#D" n="17"/>contradictio: quoniam ibi particulariter affirmat
+              <lb ed="#D" n="18"/>concursum habere causam, hic vero destruit
+              vni<lb ed="#D" n="19" break="no"/>uersalem, Omnis concursus habet causam per se.
+              <lb ed="#D" n="20"/>Similiter ibi particulariter concedit negatiuam,
+              <lb ed="#D" n="21"/>scilicet impedimentum materiale non habet
+              cau<lb ed="#D" n="22" break="no"/>sam caelestem, vbi duae particularizationes sunt,
+              <lb ed="#D" n="23"/>prima impedimenti, secunda causae. Hic vero
+              assu<lb ed="#D" n="24" break="no"/>mit, omne impedimentum habere causam, sed non
+              <lb ed="#D" n="25"/>caelestem aut effectiuam, nec necessariam, sed
+              ab<lb ed="#D" n="26" break="no"/>solute habere causam, quod patet non repugnare illi.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4380">
+              <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Scito tamen hic, Quod ratio contingentiae
+              na<lb ed="#D" n="28" break="no"/>turalium rerum potest dupliciter assignari, vno
+              mo<lb ed="#D" n="29" break="no"/>do ex parte complementi alio modo ex parte
+              radi<lb ed="#D" n="30" break="no"/>cis. Radix quidem huiusmodi contingentiae est
+              na<lb ed="#D" n="31" break="no"/>tura potentiae inuenta in naturalibus, quae &amp;
+              pos<lb ed="#D" n="32" break="no"/>sunt deficere in minori parte, &amp; sunt in potentia
+              <lb ed="#D" n="33"/>contradictionis, vt dicitur primo Periher.
+              comple<lb ed="#D" n="34" break="no"/>mentum vero contingentiae ex concursu
+              acciden<lb ed="#D" n="35" break="no"/>talium causarum, sine actiuae &amp; passiuae, sine
+              acti<lb ed="#D" n="36" break="no"/>uarum inter se &amp;c. Et propterea non opposita
+              di<lb ed="#D" n="37" break="no"/>xit, sed vtrumque assignauit in diuersis locis Diu.
+              <lb ed="#D" n="38"/>Tho. in 6. siquidem Metaphysic. radicem: hic vero
+              <lb ed="#D" n="39"/>&amp; in primo l'eriher. &amp; in lib. cont. Gen.
+              comple<lb ed="#D" n="40" break="no"/>mentum tetigit.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4414">
+              <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> In responsione ad tertium, occurrit. An
+              om<lb ed="#D" n="42" break="no"/>nis naturalis res, accipiendo rem vt distinguitur
+              <lb ed="#D" n="43"/>contra concursum, habeat causam ex qua
+              necessa<lb ed="#D" n="44" break="no"/>rio fiat. Videtur enim litera huius articuli bis hoc
+              <lb ed="#D" n="45"/>concedere scilicet in hac responsione, vbi vult, quod
+              ef<lb ed="#D" n="46" break="no"/>fectus causae impedientis causam naturalem a suo
+              <lb ed="#D" n="47"/>effectu, reducatur in aliquam causam caelestem. Et
+              <lb ed="#D" n="48"/>si talis res habet causam necessariam, nulla res
+              re<lb ed="#D" n="49" break="no"/>stat sine necessaria causa, quoniam talis res fit ita
+              <lb ed="#D" n="50"/>semper &amp; frequenter. In corpore quoque articuli
+              <lb ed="#D" n="51"/>dixit, quod quia causa non deficit in minori parte,
+              <lb ed="#D" n="52"/>nisi per aliquam causam impedientem, ideo
+              impe<lb ed="#D" n="53" break="no"/>dimentum ipsum videtur necessarium. Et non est
+              <lb ed="#D" n="54"/>negatum antecedens; sed propter concursum
+              con<lb ed="#D" n="55" break="no"/>futata consequentia.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4450">
+              <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Ad oppositum autem est ratio superius
+              addu<lb ed="#D" n="57" break="no"/>cta, scilicet quod quando tota series causarum
+              ali<lb ed="#D" n="58" break="no"/>cuius effectus non est necessaria, effectus non
+              sequi<lb ed="#D" n="59" break="no"/>tur necessario: sed effectus vt in paucioribus non
+              <lb ed="#D" n="60"/>habet seriem causarum suarum totam necessariam,
+              <lb ed="#D" n="61"/>quia causae caelestes attingunt ipsum, modificatae in
+              <lb ed="#D" n="62"/>natura possibili vt fic, quae vt sic deficit in minori
+              <lb ed="#D" n="63"/>parte, ergo, &amp;c.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4472">
+              <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc breuiter dicitur, quod cum sint tria
+              ge<lb ed="#D" n="65" break="no"/>nera rerum quae fiunt, quaedam enim fiunt semper, &amp;
+              <lb ed="#D" n="66"/>de his non est quaestio: quaedam vt in pluribus, de
+              <lb ed="#D" n="67"/>his etiam patet, quod fiunt necessario, non
+              simpli<lb ed="#D" n="68" break="no"/>citer, sed necessitate physica: quaedam vero fiunt
+              <lb ed="#D" n="69"/>extra semper &amp; frequenter, &amp; haec non fiunt ab
+              v<lb ed="#D" n="70" break="no"/>na sola causa, sed a pluribus vt in litera dicitur,
+              sci<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>licet, causa deficiente in minori parte, &amp; ab alia
+              <lb ed="#D" n="72"/>causa faciente illam deficere in hac parte, ita quod
+              <lb ed="#D" n="73"/>nunquam fit talis effectus nisi existente plurium
+              <lb ed="#D" n="74"/>causarum concursu, non curando modo de
+              generi<lb ed="#D" n="75" break="no"/>bus causarum. Vnde si ambae causae considerentur
+              <lb ed="#D" n="76"/>secundum se, non habebitur aliquod ens per
+              acci<lb ed="#D" n="77" break="no"/>dens. Et si ambae concurrant ex ea parte qua habent
+              <lb ed="#D" n="78"/>naturam necessitatis, nunquam etiam fiet aliquid
+              <lb ed="#D" n="79"/>per accidens. Sed si concurrant ambae, aut altera,
+              <lb ed="#D" n="80"/>ex ea parte qua habent, vel habet naturam
+              passibi<lb ed="#D" n="81" break="no"/>litatis, iam concursus est contingens. Et sic
+              quid<lb ed="#D" n="82" break="no"/>quid ex causis illis vt sic concurrentibus fiet,
+              con<lb ed="#D" n="83" break="no"/>tingenter fiet. Et quoniam vt iam patet causae
+              na<lb ed="#D" n="84" break="no"/>turales habent aliquid naturae necessariae, &amp;
+              ali<lb ed="#D" n="85" break="no"/>quod naturae possibilitatis, vt patet ex operibus
+              eo<lb ed="#D" n="86" break="no"/>trum: opera enim sua sunt vt in pluribus, &amp; vt
+              fre<lb ed="#D" n="87" break="no"/>quenter, &amp; hoc est ex natura possibilitatis. Vnde
+              <lb ed="#D" n="88"/>causae penitus necessariae non habent vtraque
+              ope<lb ed="#D" n="89" break="no"/>ra, sed semper eadem agunt. Causis igitur &amp; rebus
+              <lb ed="#D" n="90"/>naturalibus habentibus naturam possibilis, &amp; ex ca
+              <lb ed="#D" n="91"/>parte qua deficiunt in minori parte, sit concursus
+              <lb ed="#D" n="92"/>cum alia causa, ex ista parte erit concursus
+              con<lb ed="#D" n="93" break="no"/>tingens, &amp; causa illa alia quamuis in se esset
+              necessa<lb ed="#D" n="94" break="no"/>ria, vt coniuncta tamen possibili vt sic, ad
+              contin<lb ed="#D" n="95" break="no"/>gentiam declinat, &amp; contingenter attingit effectum
+              <lb ed="#D" n="96"/>illum qui ex vtriusque concursu fit.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4548">
+              <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Ex his patet primo responsio ad quaesitum, quia
+              <lb ed="#D" n="98"/>non omnes res habent causam necessariam: quia
+              <lb ed="#D" n="99"/>non illa quae fiunt extra semper &amp; frequenter. Patet
+              <lb ed="#D" n="100"/>secundo quomodo concursus sit complementum
+              <lb ed="#D" n="101"/>contingentiae, &amp; possibilitas radix Patet tertio
+              ra<lb ed="#D" n="102" break="no"/>tio verborum Sanct. Thom. &amp; hic &amp; vbique, quod
+              <lb ed="#D" n="103"/>scilicet intendit, non quod omnis res, nec quod res
+              <lb ed="#D" n="104"/>quae fit in minori parte, sed quod effectus illarum
+              <lb ed="#D" n="105"/>duarum causarum concurrentium, non vt
+              concur<lb ed="#D" n="106" break="no"/>rentes sunt, sed vt seorsum sumptarum, reducuntur
+              <lb ed="#D" n="107"/>lin aliquas causas necessarias: quia nulla mistio fit
+              <lb ed="#D" n="108"/>necessarij ad possibile, vt possibile est, quoniam
+              om<lb ed="#D" n="109" break="no"/>nis talis mistio concursu fit plurium causarum. Sed
+              <lb ed="#D" n="110"/>res quae est effectus causae impedientis, &amp; impeditae
+              <lb ed="#D" n="111"/>vt sic, non habet causam. Et hoc intendit hic &amp; in
+              <lb ed="#D" n="112"/>corpore articuli &amp; vbique vt patet. Quamuis
+              pos<lb ed="#D" n="113" break="no"/>set dici, quod litera non vniuersaliter affirmat,
+              ef<lb ed="#D" n="114" break="no"/>fectus causarum seorsum reduci in causas
+              necessa<lb ed="#D" n="115" break="no"/>rias: sed hic respondet, dato quod ita esset, vt
+              pa<lb ed="#D" n="116" break="no"/>tet ex ly licet. Et rursus non loquitur, nisi de effectu
+              <lb ed="#D" n="117"/>causarum, quae subduntur caelestibus corporibus,
+              <lb ed="#D" n="118"/>&amp; non de conditionibus materiae praesuppositae
+              to<lb ed="#D" n="119" break="no"/>ti actioni caelesti. In corpore quoque articuli, vt
+              <lb ed="#D" n="120"/>iam patet, nihil aliud habetur affirmatiue, nisi quod
+              <lb ed="#D" n="121"/>nulla causa actualiter deficit in minori parte, nisi
+              <lb ed="#D" n="122"/>propter causam aliquam impedientem, sed vtrum
+              <lb ed="#D" n="123"/>effectus illius causae impedientis etiam seorsum
+              <lb ed="#D" n="124"/>sumptae fiat necessario, vel non, in litera non
+              dici<lb ed="#D" n="125" break="no"/>tur. Nec valet arguere negatiue. Non confutauit
+              <lb ed="#D" n="126"/>hoc, ergo. Iam enim dicta est causa, quare non
+              <lb ed="#D" n="127"/>lexaminauit hoc, ex natura possibilis &amp; necessarij.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4619">
+              <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="indent"/> Hactenus ex Caietano libuit de verbo ad
+              ver<lb ed="#D" n="129" break="no"/>bum referre, vt tam acuta &amp; erudita meditatio ad
+              <lb ed="#D" n="130"/>exercenda iuniorum Theologorum ingenia esset in
+              <lb ed="#D" n="131"/>promptu. Fateor non modicum obscuritatis in
+              prae<lb ed="#D" n="132" break="no"/>dicto processu inueniri, tum ob rei difficultatem,
+              <lb ed="#D" n="133"/>tum ob stylum concisum &amp;formalitatibus plenum,
+              <lb ed="#D" n="134"/>tum denique, quia ipse Caiet. sententiam cui tot
+              <lb ed="#D" n="135"/>annos adhaeserat, exuebat ob solam S. Tho.
+              autori<lb ed="#D" n="136" break="no"/>tatem. Mihi sane facilior ad defendendum visa est
+              <lb ed="#D" n="137"/>olim sententia, quae asserit nullam esse
+              contingen<lb ed="#D" n="138" break="no"/>tiam in rebus naturalibus, quae non dependent a
+              <lb ed="#D" n="139"/>libero arbitrio creato. Ratio potissima est. Quia
+              <lb ed="#D" n="140"/>omnia illa quae non pendent ab operatione libell
+              <pb ed="#D" n="561"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>arbitrij, &amp; incipiunt esse, habent necessariam
+              cau<lb ed="#D" n="2" break="no"/>sam super caeleste m vel ad illam reducibilem. v. g.
+              <lb ed="#D" n="3"/>Quod terra hoc loco &amp; tepore germinet vltro
+              foe<lb ed="#D" n="4" break="no"/>num, quod foenum exsiccetur, quod sic exsiccatum
+              <lb ed="#D" n="5"/>intendatur hic &amp; nunc a fulmine; omnes hi effectus
+              <lb ed="#D" n="6"/>habent causam caelestem scilicet concursum planetarum,
+              <lb ed="#D" n="7"/>&amp; motum caelestium syderum. Etenim talis
+              con<lb ed="#D" n="8" break="no"/>cursus talem effectum singularem cum omnibus
+              <lb ed="#D" n="9"/>suis circunstantijs necessario producit. Et talis
+              effe<lb ed="#D" n="10" break="no"/>ctus non nisi a tali causarum concursu producibilis
+              <lb ed="#D" n="11"/>est. Et insuper angeli &amp; daemones ex notitia
+              euiden<lb ed="#D" n="12" break="no"/>ti, quam naturaliter habent de motibus &amp;
+              virtuti<lb ed="#D" n="13" break="no"/>bus syderum perfectam, certo iudicare valent &amp;
+              <lb ed="#D" n="14"/>praedicere huiusmodi effectus, ergo non sunt
+              con<lb ed="#D" n="15" break="no"/>tingentes. Probatur consequentia, quia futura
+              con<lb ed="#D" n="16" break="no"/>tingentia solus Deus naturali virtute valet
+              praeco<lb ed="#D" n="17" break="no"/>gnoscere. At vero angeli tales effectus in suis
+              cau<lb ed="#D" n="18" break="no"/>sis necessarijs praecognoscunt. Nec video, qua
+              ratio<lb ed="#D" n="19" break="no"/>ne talis cognitio angelis denegetur.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4696">
+              <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Nec videtur satis facere ratio illa quam S.
+              <lb ed="#D" n="21"/>Thom. in hoc articulo format, s. Omne quod est
+              <lb ed="#D" n="22"/>per se, habet causam, quod autem est per accidens
+              <lb ed="#D" n="23"/>non habet causam, quia non est vere ens, cum non
+              <lb ed="#D" n="24"/>sit vere vnum. Manifestum est autem, quod causa
+              <lb ed="#D" n="25"/>impediens actionem alicuius causae ordinatae ad
+              <lb ed="#D" n="26"/>suum effectum vt in pluribus, concurrit ei
+              inter<lb ed="#D" n="27" break="no"/>dum per acidens: vnde talis concursus non habet
+              <lb ed="#D" n="28"/>causam inquantum est per accidens. Haec ille. Sed
+              <lb ed="#D" n="29"/>aliquis respondebit quod in huiusmodi effectibus,
+              <lb ed="#D" n="30"/>de quibus loquimur, nulla causa impedit per
+              acci<lb ed="#D" n="31" break="no"/>dens simpliciter loquendo, scilicet respectu totius
+              <lb ed="#D" n="32"/>ordinis caelestium syderum, aliam causam quae vt
+              <lb ed="#D" n="33"/>in pluribus producit certum quendam effectum,
+              <lb ed="#D" n="34"/>quin potius per se est vt talis effectus pro tunc non
+              <lb ed="#D" n="35"/>eueniat, sed alius ex concursu ordinatissimo
+              caele<lb ed="#D" n="36" break="no"/>stium syderum. Nec verum esse videtur quod non
+              <lb ed="#D" n="37"/>sit vna causa vnitate ordinis respectu talis effectus
+              <lb ed="#D" n="38"/>qui ex tali concursu prouenit. Quemadmodum
+              v<lb ed="#D" n="39" break="no"/>na causa censenda est inclinationis naturalis Petri,
+              <lb ed="#D" n="40"/>quam a natiuitate sortitus est, scilicet, concursus
+              <lb ed="#D" n="41"/>&amp; aspectus Planetarum &amp; syderum.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4747">
+              Quod si quid
+              <lb ed="#D" n="42"/>illi per accidens &amp; contingenter euenit, illud
+              iudi<lb ed="#D" n="43" break="no"/>catur respectu hominum, quibus talis concursus est
+              <lb ed="#D" n="44"/>incognitus, &amp; qui tantum contemplantur vnius
+              <lb ed="#D" n="45"/>causae aut syderis influxum ex quo in materia
+              cor<lb ed="#D" n="46" break="no"/>porali vt in plurimum talis effectus enenire solet:
+              <lb ed="#D" n="47"/>At penetranti concursum syderum, &amp; materiae
+              dis<lb ed="#D" n="48" break="no"/>positionem, non erit per accidens &amp; contingens
+              effe<lb ed="#D" n="49" break="no"/>ctus, sed nec&amp; per se consecutus. Imo semper ita
+              eue<lb ed="#D" n="50" break="no"/>niet quoties talis caelestium syderum concursus
+              fue<lb ed="#D" n="51" break="no"/>rit, talemque materiae dispositionem inuenerit.
+              Fa<lb ed="#D" n="52" break="no"/>teor quod vix possum me eripere quo minus
+              assen<lb ed="#D" n="53" break="no"/>tiam nullum effectum esse simpliciter
+              contingen<lb ed="#D" n="54" break="no"/>tem, qui proueniat ex influxum caelestium in rebus
+              <lb ed="#D" n="55"/>corporalibus quae a libero arbitrio non
+              permutan<lb ed="#D" n="56" break="no"/>4F, Cum enim Angeli non cognoscant futura
+              con<lb ed="#D" n="57" break="no"/>ingentia, cognoscant autem futuros effectus ex
+              <lb ed="#D" n="58"/>roncursu corporum caelestium, plane colligitur,
+              <lb ed="#D" n="59"/>ros effectus non esse inter futura contingentia
+              nu<lb ed="#D" n="60" break="no"/>merandos. Veruntamen propter authoritatem D.
+              <lb ed="#D" n="61"/>Tho. &amp; Aristotelis videtur mihi dicendum, quod
+              <lb ed="#D" n="62"/>effectus per accidens &amp; contingentes sunt in
+              du<lb ed="#D" n="63" break="no"/>plici differentia, quidam qui neque vnam neque
+              <lb ed="#D" n="64"/>plures habent causas determinatas antequam fiant,
+              <lb ed="#D" n="65"/>&amp; huiusmodi sunt plurima quae contingunt in
+              re<lb ed="#D" n="66" break="no"/>bus naturalibus ex motione vel applicatione liberi
+              <lb ed="#D" n="67"/>arbitrij mouentis vel applicantis actiua ad passiua.
+              <lb ed="#D" n="68"/>Et de huiusmodi futuris contingentibus solus Deus
+              <lb ed="#D" n="69"/>potest habere certam cognitionem. Alij vero sunt
+              effe<lb ed="#D" n="70" break="no"/>ctus qui dicuntur per accidens &amp; contingentes, co
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>solum quod non habent vnam causam naturalem
+              <lb ed="#D" n="72"/>&amp; creatam, ad quam per se &amp; formaliter
+              reducan<lb ed="#D" n="73" break="no"/>tur Et de huiusmodi effectibus loquitur D. Tho. in
+              <lb ed="#D" n="74"/>hoc articu. &amp; de illis procedit ratio ipsius. Et
+              exem<lb ed="#D" n="75" break="no"/>plum quod ponit in fine articuli, dum inquit, quod
+              <lb ed="#D" n="76"/>potest reduci in aliquod caeleste principium, quod
+              <lb ed="#D" n="77"/>materia combustibilis sit in superficie terrae:
+              verun<lb ed="#D" n="78" break="no"/>tamen quod ignis cadens huic materiae occurat, &amp;
+              <lb ed="#D" n="79"/>comburat eam, non habet causam caeleste corpus:
+              <lb ed="#D" n="80"/>quamuis descensus ignis habeat causam aliquam
+              <lb ed="#D" n="81"/>virtutem caelestem. Ecce quomodo D. Tho. vocat
+              <lb ed="#D" n="82"/>effectum per accidens, propterea quod non
+              inue<lb ed="#D" n="83" break="no"/>nitur vnitas causae actiuae. Neque n. virtus coelestis
+              <lb ed="#D" n="84"/>quae mouebat ignem deorsum, ex natura sua
+              ordi<lb ed="#D" n="85" break="no"/>nabatur ad combustionem materiae: neque rursus
+              <lb ed="#D" n="86"/>virtus caelestis quae fuit causa, vt materia
+              combusti<lb ed="#D" n="87" break="no"/>bilis esset in superficie terrae, intendebat vt
+              combu<lb ed="#D" n="88" break="no"/>reretur, sed omnino talis combustio fuit effectus
+              <lb ed="#D" n="89"/>per accidens respectu vtriusque caelestis virtutis.
+              <lb ed="#D" n="90"/>Neque potest reduci talis effectus ad vnicam
+              cau<lb ed="#D" n="91" break="no"/>sam etiam vnitate subordinationis, praeter diuinam
+              <lb ed="#D" n="92"/>voluntatem &amp; prouidentiam.
+            </p>
+            <p xml:id="dbzsth-b33htg-d1e4862">
+              Caeterum, quod
+              An<lb ed="#D" n="93" break="no"/>geli praecognoscant huiusmodi effectus futuros, est
+              <lb ed="#D" n="94"/>per accidens. Ratio est quia materialiter sumpti,
+              <lb ed="#D" n="95"/>sunt annexi cum effectibus per se caelestium
+              causa<lb ed="#D" n="96" break="no"/>rum. Atque per huiusmodi distinctionem potest
+              <lb ed="#D" n="97"/>bene intelligi doctrina D. Tho. quae est
+              Aristoteli<lb ed="#D" n="98" break="no"/>ca. Intelligentur etiam quae Caietanus docet in
+              <lb ed="#D" n="99"/>hoc prolixo Commentario. Nostra vero
+              intelligen<lb ed="#D" n="100" break="no"/>tia manifestior erit attente legenti articulum
+              pri<lb ed="#D" n="101" break="no"/>mum quaestionis sequentis.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

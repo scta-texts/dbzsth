@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 65</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 65</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p04">Douai, 1615, Vol. 4</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="204"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-d1ucxb"><!-- p2p2q65 -->
+        <head xml:id="dbzsth-d1ucxb-Hd1e101">Quaestio 65</head>
+        <head xml:id="dbzsth-d1ucxb-Hd1e103" type="question-title">De mutilatione membrorum</head>
+        <p xml:id="dbzsth-d1ucxb-d1e106">
+          <lb ed="#D" n="101"/>QUAESTIO LXV.
+          <lb ed="#D" n="102"/>De mutilatione membrorum.
+        </p>
+        <p xml:id="dbzsth-d1ucxb-d1e113">
+          <lb ed="#D" n="103"/>Deinde considerandum est de peccatis aliarum
+          <lb ed="#D" n="104"/>iniuriarum, quae in personam commituntur.
+          <lb ed="#D" n="105"/>Et circa hoc quaeruntur quatuor.
+        </p>
+        <div xml:id="dbzsth-d1ucxb-Dd1e122">
+          <head xml:id="dbzsth-d1ucxb-Hd1e124">Articulus 1</head>
+          <head xml:id="dbzsth-d1ucxb-Hd1e126" type="question-title">Utrum mutilare aliquem membro suo, in aliquo casu possit esse licitum</head>
+          <p xml:id="dbzsth-d1ucxb-d1e129">
+            <lb ed="#D" n="106"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="107"/>Vtrum mutilare aliquem membro suo, in aliquea
+            <lb ed="#D" n="108"/>casu possit esse licitum?
+          </p>
+          <div xml:id="dbzsth-d1ucxb-Dd1e138">
+            <head xml:id="dbzsth-d1ucxb-Hd1e140">Summa textus</head>
+            <p xml:id="dbzsth-d1ucxb-d1e142">
+              <lb ed="#D" n="109"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e147">
+              <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Licitum est autoritate
+              publira<lb ed="#D" n="111" break="no"/>mutilare peccatores.
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e155">
+              <lb ed="#D" n="112"/>Secunda conclusio. Licitum etiam est propter
+              sa<lb ed="#D" n="113" break="no"/>lutem corporis, &amp; vitae, mut ilare hominem de voluntate
+              ip<lb ed="#D" n="114" break="no"/>sius, vel de voluntate eius, qui curam illius gerit.
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e164">
+              <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Aliter mutilare est illicitum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1ucxb-Dd1e171">
+            <head xml:id="dbzsth-d1ucxb-Hd1e173">Commentarium</head>
+            <p xml:id="dbzsth-d1ucxb-d1e175">
+              <lb ed="#D" n="116"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e180">
+              <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo notandum est, quod etiam
+              mem<lb ed="#D" n="118" break="no"/>brum sanum in seipso licitum erit abscindere,
+              <lb ed="#D" n="119"/>quando opus fuerit ad salutem hominis, &amp; vitam.
+              <lb ed="#D" n="120"/>Ratio est quam assignauimus in quaestione 64.
+              atti<lb ed="#D" n="121" break="no"/>cul. 2. quia totum esse membri est propter totum:
+              <lb ed="#D" n="122"/>vnde quando fuerit necessarium propter totum vt
+              <lb ed="#D" n="123"/>membrum pereat, licitum erit abscindere. Quod
+              <lb ed="#D" n="124"/>lautem Dia. Thom, dicit in tertia conclusione,
+              <pb ed="#D" n="205"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>quod aliter mutilare est illicitum, intelligitur
+              <lb ed="#D" n="2"/>quando homo consistit in plenaria sanitate.
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e210">
+              <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Secundo est notandum, quod nemo potest
+              co<lb ed="#D" n="4" break="no"/>gi, vt patiatur abscissionem membri propter vitam:
+              <lb ed="#D" n="5"/>nisi ab illo, qui curam illius gerit, vt a republica,
+              <lb ed="#D" n="6"/>quando vita illius fuerit necessaria bono
+              commu<lb ed="#D" n="7" break="no"/>ni, &amp; non alias. Ratio, quia homo non potest cogi
+              <lb ed="#D" n="8"/>a republica nisi secundum operationes politicas
+              ne<lb ed="#D" n="9" break="no"/>cessarias reipublicae, secundum quas habet
+              ratio<lb ed="#D" n="10" break="no"/>nem partis: potest etiam cogi filius a patre quando
+              <lb ed="#D" n="11"/>est sub eius potestate: item seruus a domino, quia
+              <lb ed="#D" n="12"/>non est sui iuris: similiter etiam religiosus potest
+              co<lb ed="#D" n="13" break="no"/>gi a suo praelato, maxime si vita illius necessaria est
+              <lb ed="#D" n="14"/>religioni, quod debet iudicare praelatus. Sed
+              quae<lb ed="#D" n="15" break="no"/>ret aliquis, An ipsemet homo teneatur pati
+              abseis<lb ed="#D" n="16" break="no"/>sionem membri propter seruandam vitam? Et
+              vide<lb ed="#D" n="17" break="no"/>tur quod sic: quia tenetur seruare vitam per media
+              <lb ed="#D" n="18"/>ordinata, &amp; proportionata: sed abscissio membri est
+              <lb ed="#D" n="19"/>medium proportionatum ad seruandam vitam,
+              er<lb ed="#D" n="20" break="no"/>go tenetur pati abscissionem. Respondetur &amp; sit
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e253">
+              <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e260">
+              <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Quod non tenetur absolute loquendo. Et ratio
+              <lb ed="#D" n="23"/>est. Quia quamuis homo teneatur conseruare vitam
+              <lb ed="#D" n="24"/>propriam, non tenetur per media extraordinaria,
+              <lb ed="#D" n="25"/>sed per victum &amp; vestitum commune, per
+              medici<lb ed="#D" n="26" break="no"/>nas communes, per dolorem quendam
+              commu<lb ed="#D" n="27" break="no"/>nem &amp; ordinarium: non tamen per quendam
+              do<lb ed="#D" n="28" break="no"/>lorem extraordinarium, &amp; horribilem, neque etiam
+              <lb ed="#D" n="29"/>per sumptus extraordinarios, secundum
+              propor<lb ed="#D" n="30" break="no"/>tionem status ipsius hominis. Vt si v. g. communem
+              <lb ed="#D" n="31"/>ciuem salutem consequuturum esset certum, si
+              in<lb ed="#D" n="32" break="no"/>sumeret tria millia ducatorum in quadam
+              medici<lb ed="#D" n="33" break="no"/>na, ille non tenetur insumere. Per hoc patet ad
+              ar<lb ed="#D" n="34" break="no"/>gumentum. Nam quamuis illud medium sit
+              pro<lb ed="#D" n="35" break="no"/>portionatum secundum rectam rationem, &amp; ex
+              <lb ed="#D" n="36"/>consequenti licitum, est tamen extraordinarium.
+            </p>
+            <div xml:id="dbzsth-d1ucxb-Dd1e296">
+              <head xml:id="dbzsth-d1ucxb-Hd1e298">Dubium 1</head>
+              <head xml:id="dbzsth-d1ucxb-Hd1e300" type="question-title">An sit licitum ut quis seipsum mutilet ut evadat periculum mortis ab extrinseco imminens</head>
+              <p xml:id="dbzsth-d1ucxb-d1e303">
+                <lb ed="#D" n="37"/>Circa tertiam conclusionem est dubium, An sit
+                li<lb ed="#D" n="38" break="no"/>citum, vt quis seipsum mutilet, vt euadat
+                pericu<lb ed="#D" n="39" break="no"/>lum mortis ab extrinseco imminens? Vt v. g. an sit
+                <lb ed="#D" n="40"/>licitum quod scindat manum, quam habet ligatam
+                <lb ed="#D" n="41"/>vt effugiat flammam, aut feram, aut tyrannum
+                <lb ed="#D" n="42"/>comminantem mortem: nisi ipsemet homo se
+                mu<lb ed="#D" n="43" break="no"/>tilet? Respondetur, quod in hoc tertio casu non sit
+                <lb ed="#D" n="44"/>licitum, quia esset consentire cum malitia tyranni,
+                <lb ed="#D" n="45"/>qui intendit inferre iniuriam naturae rationali, vt
+                <lb ed="#D" n="46"/>ipsamet in seipsam manus inijciat. Ita tenet Soto
+                <lb ed="#D" n="47"/>lib 5 de iustitia. q. 2. artic. 5. Caeterum in alijs
+                ca<lb ed="#D" n="48" break="no"/>sibus licitum est: quia pars ordinatur in bonum
+                to<lb ed="#D" n="49" break="no"/>tius &amp; non est aliqua causa, quae faciat actum
+                illici<lb ed="#D" n="50" break="no"/>tum sicut in tertio casu.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1ucxb-Dd1e340">
+          <head xml:id="dbzsth-d1ucxb-Hd1e342">Articulus 2</head>
+          <head xml:id="dbzsth-d1ucxb-Hd1e344" type="question-title">Utrum liceat patribus verberare filios, aut dominis servos</head>
+          <p xml:id="dbzsth-d1ucxb-d1e347">
+            <lb ed="#D" n="51"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="52"/>Etrum liceat patribus verberare filios, aut dominis seruos?
+          </p>
+          <div xml:id="dbzsth-d1ucxb-Dd1e354">
+            <head xml:id="dbzsth-d1ucxb-Hd1e356">Summa textus</head>
+            <p xml:id="dbzsth-d1ucxb-d1e358">
+              <lb ed="#D" n="53"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e363">
+              <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Causa correctionis, &amp; disciplinae
+              <lb ed="#D" n="55"/>licitum est.
+              <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Non est licitum mutilare aut
+              <lb ed="#D" n="57"/>occidere.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1ucxb-Dd1e377">
+            <head xml:id="dbzsth-d1ucxb-Hd1e379">Commentarium</head>
+            <p xml:id="dbzsth-d1ucxb-d1e381">
+              <lb ed="#D" n="58"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e386">
+              <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="initial"/> De hoc articulo vide Soto vbi supra, art. 2. &amp;
+              <lb ed="#D" n="60"/>nota, quod legibus cinilibus cautum est
+              quan<lb ed="#D" n="61" break="no"/>tum se debeat extendere illa potestas patrum erga
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="62"/>filios, vt patet iu l, si filius. C. de patria potestate,
+              <lb ed="#D" n="63"/>&amp; in l. praetor. fr. de iureiurando scilicet praeterea. Sed
+              <lb ed="#D" n="64"/>quaeritur, An liceat patribus verberare filios
+              cleri<lb ed="#D" n="65" break="no"/>cos? Syluester in verbo excommunicatio. 6. S. 4
+              <lb ed="#D" n="66"/>refert sententiam Papor. in c. cum voluntate de
+              <lb ed="#D" n="67"/>sententia excommunicationis, quod non est
+              lici<lb ed="#D" n="68" break="no"/>tum patribus verberare filios in sacris constitutos,
+              <lb ed="#D" n="69"/>bene tamen in minoribus: sed ipse Syluest. tenet
+              es<lb ed="#D" n="70" break="no"/>se licitum verberare filios etiam in sacris
+              constitu<lb ed="#D" n="71" break="no"/>tos: &amp; ratio eius est, quia hoc conceditur magistris
+              <lb ed="#D" n="72"/>circa discipulos, etiam in sacris constitutos, vt patet
+              <lb ed="#D" n="73"/>ex c. super eo. de sent. excommunicationis, ergo erit
+              <lb ed="#D" n="74"/>licitum patribus. Patet consequentia. Quia patres non
+              <lb ed="#D" n="75"/>habent minorem iurisdictionem ad erudiendos
+              fi<lb ed="#D" n="76" break="no"/>lios, quam magistri. Et haec sententia est tenenda.
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e431">
+              <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Sed notandum est, quod praelatis religionum
+              li<lb ed="#D" n="78" break="no"/>citum erit flagellare subditos secundum leges &amp;
+              <lb ed="#D" n="79"/>&amp; constitutiones eorum, &amp; non alias: incurreret n.
+              <lb ed="#D" n="80"/>sententiam excommunicationis praelatus, qui ira
+              <lb ed="#D" n="81"/>quadam subditum pedibus conculcaret aut
+              alapis<lb ed="#D" n="82" break="no"/>caederet. Et hoc quod diximus patet ex ca. ex tenore
+              <lb ed="#D" n="83"/>de sententia excommunicationis. Notandum vero
+              <lb ed="#D" n="84"/>est, quod si pater, vel magister, vel praelatus
+              exces<lb ed="#D" n="85" break="no"/>serit modum verberandi, aut flagellandi, postquam
+              <lb ed="#D" n="86"/>iam semel caepit iuste punire non statim incurrit
+              <lb ed="#D" n="87"/>sententiam excommunicationis: nisi sit notabilis
+              <lb ed="#D" n="88"/>excessus, quod quidem arbitrio boni viri
+              iudican<lb ed="#D" n="89" break="no"/>dum erit: si autem fuerit res dubia, Episcopus
+              po<lb ed="#D" n="90" break="no"/>terit dispensare de iure communi. Etenim illa
+              ex<lb ed="#D" n="91" break="no"/>communicatio canonis, si quis suadente diabolo,
+              re<lb ed="#D" n="92" break="no"/>seruatur Pontifici, quando certum est aliquem
+              in<lb ed="#D" n="93" break="no"/>currisse canonem, &amp; fuit notabilis percussio. Vide
+              <lb ed="#D" n="94"/>Caictanum in verbo excommunicatio.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1ucxb-Dd1e476">
+          <head xml:id="dbzsth-d1ucxb-Hd1e478">Articulus 3</head>
+          <head xml:id="dbzsth-d1ucxb-Hd1e480" type="question-title">Utrum liceat aliquem hominem incarcerare</head>
+          <p xml:id="dbzsth-d1ucxb-d1e483">
+            <lb ed="#D" n="95"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="96"/>Vtrum liceat aliquem hominem incarcerare?
+          </p>
+          <div xml:id="dbzsth-d1ucxb-Dd1e490">
+            <head xml:id="dbzsth-d1ucxb-Hd1e492">Summa textus</head>
+            <p xml:id="dbzsth-d1ucxb-d1e494">
+              <lb ed="#D" n="97"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e499">
+              <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Incarcerare, vel qualitercunque
+              homi<lb ed="#D" n="99" break="no"/>nem detinere, est illicitum: nisi fiat secundum
+              ordi<lb ed="#D" n="100" break="no"/>nem iustitiae.
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e509">
+              <lb ed="#D" n="101"/>Secunda conclusio notetur in solutione ad tertium.
+              De<lb ed="#D" n="102" break="no"/>tinere hominem ad horam, cuilibet est licitum ad
+              impedi<lb ed="#D" n="103" break="no"/>endum illum a perpetratione alicuius mali.
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e518">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio ibidem. Simpliciter aliquem
+              include<lb ed="#D" n="105" break="no"/>re vel ligare, ad eum solum pertinet qui habet simpliciter
+              <lb ed="#D" n="106"/>disponere, &amp; vniuersaliter, de actibus &amp; vita alterius.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d1ucxb-Dd1e529">
+            <head xml:id="dbzsth-d1ucxb-Hd1e531">Commentarium</head>
+            <p xml:id="dbzsth-d1ucxb-d1e533">
+              <lb ed="#D" n="107"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-d1ucxb-Dd1e538">
+              <head xml:id="dbzsth-d1ucxb-Hd1e540">Dubium 1</head>
+              <head xml:id="dbzsth-d1ucxb-Hd1e542" type="question-title">An licitum sit cuilibet detinere proximum ad horam ne perpetret aliquod malum</head>
+              <p xml:id="dbzsth-d1ucxb-d1e545">
+                <lb ed="#D" n="108"/>Circa istum articulum sunt duo dubia. Primum
+                <lb ed="#D" n="109"/>est. An licitum sit cuilibet detinere proximum
+                <lb ed="#D" n="110"/>ad horam ne perperret aliquod malum? Nam Diu.
+                <lb ed="#D" n="111"/>Thom. videtur vniuersaliter id asserere.
+                Respon<lb ed="#D" n="112" break="no"/>detur &amp; sit
+              </p>
+              <p xml:id="dbzsth-d1ucxb-d1e558">
+                <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1ucxb-d1e564">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Si malum quod aliquis vult facere sit contra
+                <lb ed="#D" n="115"/>iustitiam, licitum erit cuilibet illum detinere. Ratio
+                <lb ed="#D" n="116"/>est, quia tunc illa detentio habet rationem
+                defen<lb ed="#D" n="117" break="no"/>sionis.
+              </p>
+              <p xml:id="dbzsth-d1ucxb-d1e577">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1ucxb-d1e583">
+                <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Si autem malum, quod vult facere est contra
+                <lb ed="#D" n="120"/>alias virtutes, vt contra temperantiam, aut
+                castita<pb ed="#D" n="206"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>tem: non est licitum cuilibet detinere illum. Ratio
+                <lb ed="#D" n="2"/>est, quia homo est dominus suarum operationum:
+                <lb ed="#D" n="3"/>ergo fit illiiniuria, si detineatur, nisi ab co qui
+                ha<lb ed="#D" n="4" break="no"/>bent aliquam iurisdictionem supra illum. Ex quo
+                <lb ed="#D" n="5"/>sequitur, quod in tali casu potest ille homo detineri
+                <lb ed="#D" n="6"/>ad breuc tempus a paedagogo ipsius, a Magistro, a
+                <lb ed="#D" n="7"/>praefecto ipsius domus.
+              </p>
+              <p xml:id="dbzsth-d1ucxb-d1e608">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d1ucxb-d1e614">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Si peccatum fuerit scandalosum non solum contra
+                <lb ed="#D" n="10"/>communitatem quale est peccatum haeresis quam
+                <lb ed="#D" n="11"/>aliquis vult praedicare, sed etiam si fuerit
+                scandalo<lb ed="#D" n="12" break="no"/>sum pusillorum, vt v. g. Si aliquis vult ire ad
+                scan<lb ed="#D" n="13" break="no"/>dalizandam virginem honestam: poterit detineri a
+                <lb ed="#D" n="14"/>quolibet ad breue tempus Ratio huius est: quia
+                ta<lb ed="#D" n="15" break="no"/>lis detentio habet rationem defensionis, aut boni
+                <lb ed="#D" n="16"/>communis, &amp; religionis, aut etiam innocentis &amp;
+                <lb ed="#D" n="17"/>pusilli, quatenus inuoluntarie aggreditur illum
+                <lb ed="#D" n="18"/>scandalizator.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d1ucxb-Dd1e640">
+              <head xml:id="dbzsth-d1ucxb-Hd1e642">Dubium 2</head>
+              <head xml:id="dbzsth-d1ucxb-Hd1e644" type="question-title">An possim ego detinere illum qui me affecit iniuria ad breve tempus donec iudicem voco</head>
+              <p xml:id="dbzsth-d1ucxb-d1e647">
+                <lb ed="#D" n="19"/>Dubium secundum est. An possim ego detinere illum
+                <lb ed="#D" n="20"/>qui me affecit miuria, ad breue tempus donec iudicem
+                <lb ed="#D" n="21"/>voco? Soto vhi super. q. 2. att. 3. Respondet
+                affirmati<lb ed="#D" n="22" break="no"/>ue. Nihilominus nobis oppositum videtur, nisi in
+                <lb ed="#D" n="23"/>casu, quo talis detentio haberet rationem
+                defensio<lb ed="#D" n="24" break="no"/>nis: ve verbi gratia. Si ille adhuc pergerct in
+                infe<lb ed="#D" n="25" break="no"/>renda miuria, &amp; nocumento, &amp; in auferendo a me
+                <lb ed="#D" n="26"/>bona mea: quia tunc est in fragranti delicto.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d1ucxb-Dd1e670">
+          <head xml:id="dbzsth-d1ucxb-Hd1e672">Articulus 4</head>
+          <head xml:id="dbzsth-d1ucxb-Hd1e674" type="question-title">Utrum peccatum aggravetur in hoc quod praedictae iniuriae inferuntur in personas aliis coniunctas</head>
+          <p xml:id="dbzsth-d1ucxb-d1e677">
+            <lb ed="#D" n="27"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="28"/>Vtrum peccatum aggrauetur in hoc quod praedictae iniuriae
+            <lb ed="#D" n="29"/>inferuntur in personas alijs coniunctas?
+          </p>
+          <div xml:id="dbzsth-d1ucxb-Dd1e686">
+            <head xml:id="dbzsth-d1ucxb-Hd1e688">Summa textus</head>
+            <p xml:id="dbzsth-d1ucxb-d1e690">
+              <lb ed="#D" n="30"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d1ucxb-d1e695">
+              <lb ed="#D" n="31"/>Condlusio est affirmatiua.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

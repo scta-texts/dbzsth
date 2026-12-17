@@ -1,0 +1,1321 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 92</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 92</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="447"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2jljj"><!-- p1q92 -->
+        <head xml:id="dbzsth-b2jljj-Hd1e101">Quaestio 92</head>
+        <head xml:id="dbzsth-b2jljj-Hd1e103" type="question-title">De productione mulieris</head>
+        <p xml:id="dbzsth-b2jljj-d1e106">
+          <lb ed="#D" n="53"/>QVAESTIO XCII.
+          <lb ed="#D" n="54"/>De productione mulieris.
+        </p>
+        <p xml:id="dbzsth-b2jljj-d1e113">
+          <lb ed="#D" n="55"/>Deinde considerandum est de productione
+          <lb ed="#D" n="56"/>mulieris.
+        </p>
+        <div xml:id="dbzsth-b2jljj-Dd1e120">
+          <head xml:id="dbzsth-b2jljj-Hd1e122">Articulus 1</head>
+          <head xml:id="dbzsth-b2jljj-Hd1e124" type="question-title">Utrum mulier debuerit produci in prima rerum productione</head>
+          <p xml:id="dbzsth-b2jljj-d1e127">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="57"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="58"/>Ptrum mulier debuerit produci in
+            <lb ed="#D" n="59"/>prima rerum productione.
+          </p>
+          <div xml:id="dbzsth-b2jljj-Dd1e138">
+            <head xml:id="dbzsth-b2jljj-Hd1e140">Summa textus</head>
+            <p xml:id="dbzsth-b2jljj-d1e142">
+              <lb ed="#D" n="60"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2jljj-d1e147">
+              <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio. Necessum fuit foeminam fieri in
+              <lb ed="#D" n="62"/>adiutorium viri. Ratio est. Necesse fuit dari
+              <lb ed="#D" n="63"/>viro adiutorium ad generationis opus, ergo
+              <lb ed="#D" n="64"/>necefrum fuit fieri faminam. Confequencia
+              <lb ed="#D" n="65"/>probatur. Quia faemina ad generationem adiuuat, &amp; ad
+              <lb ed="#D" n="66"/>nullum aliud opus est necessarta: quia vir potest ad
+              quodli<lb ed="#D" n="67" break="no"/>bet aliud melius per virum quam per foeminam adiuuari.
+              <lb ed="#D" n="68"/>Antecedens patet. Quia vir solus non sufficit ad
+              generatio<lb ed="#D" n="69" break="no"/>nis opus perficiendum, &amp; consequenter cum sit generatiuus,
+              <lb ed="#D" n="70"/>eget ad hoc, adiutorio.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2jljj-Dd1e173">
+            <head xml:id="dbzsth-b2jljj-Hd1e175">Commentarium</head>
+            <p xml:id="dbzsth-b2jljj-d1e177">
+              <lb ed="#D" n="71"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2jljj-Dd1e182">
+              <head xml:id="dbzsth-b2jljj-Hd1e184">Dubium 1</head>
+              <head xml:id="dbzsth-b2jljj-Hd1e186" type="question-title">An ad omne aliud opus praeter generationem melius adiuvetur vir per alium virum quam per feminam</head>
+              <p xml:id="dbzsth-b2jljj-d1e189">
+                <lb ed="#D" n="72"/>Nota difficultas huius articuli est circa
+                ratio<lb ed="#D" n="73" break="no"/>nem D. Thomae, in qua dicit, quod ad omne
+                <lb ed="#D" n="74"/>aliud opus praeter generationem, melius adiuuatur
+                <lb ed="#D" n="75"/>vir per alium virum, quam per foeminam. Hoc n.
+                <lb ed="#D" n="76"/>videtur falsissimum.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e202">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Primo. Quoniam Aristot. libr. 2. oeconom.
+                <lb ed="#D" n="78"/>capit. 1. &amp; 4. docet, quod in operibus familiae
+                <lb ed="#D" n="79"/>alia sunt opera propria viri, &amp; alia sunt opera
+                <lb ed="#D" n="80"/>propria mulieris. &amp; in 8. Ethicorum capit. 12.
+                do<lb ed="#D" n="81" break="no"/>cet; quod vir &amp; mulier non tantum conueniunt in
+                <lb ed="#D" n="82"/>vnum propter generationem, sed etiam propter
+                a<lb ed="#D" n="83" break="no"/>lia opera domestica. Quem locum adducit ipse D.
+                <lb ed="#D" n="84"/>Tho. art. 2. &amp; approbat. Eundem etiam locum
+                ad<lb ed="#D" n="85" break="no"/>ducit in 4. dist. 26. quaestio. 1. artic. 1. ergo in his
+                <lb ed="#D" n="86"/>operibus melius iuuatur vir per mulierem, quam
+                <lb ed="#D" n="87"/>per alium virum.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e229">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Quoniam ex ipsa Sacra scriptura hoc
+                <lb ed="#D" n="89"/>videtur colligi. Nam Prouerb. 31. dicitur in laudem
+                <lb ed="#D" n="90"/>mulieris. Quaesiuit lanam &amp; linum, &amp; operata est
+                <lb ed="#D" n="91"/>consilio manuum suarum. Et iterum dicitur
+                ibi<lb ed="#D" n="92" break="no"/>dem. De nocte surrexit, deditque praedam
+                domesti<lb ed="#D" n="93" break="no"/>cis suis, &amp; cibaria ancillis suis. Et iterum. Manum
+                <lb ed="#D" n="94"/>suam misit ad fortia, &amp; digiti eus apprehenderant,
+                <lb ed="#D" n="95"/>fusnm. Et Ecclesiastici 36. vbi non est mulier,
+                inge<lb ed="#D" n="96" break="no"/>miscit aeger, ergo ista opera sunt propria mulieris,
+                <lb ed="#D" n="97"/>&amp; in quibus melius iuuatur vir per mulierem.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e255">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Homines in hoc brutis
+                ani<lb ed="#D" n="99" break="no"/>malibus praestant, quod illa consortio maris &amp;
+                foe<lb ed="#D" n="100" break="no"/>mine non egent nisi solius procreationis causa:
+                ho<lb ed="#D" n="101" break="no"/>mines vero non solum propter illam, sed &amp; eorum
+                <lb ed="#D" n="102"/>gratia, quae ad vitam conferunt, habent enim sua
+                <lb ed="#D" n="103"/>officia diuersa. Vxori namque illa congruunt
+                offi<lb ed="#D" n="104" break="no"/>cia, quae domi exercentur, vt nere, &amp; res
+                domesti<lb ed="#D" n="105" break="no"/>cas curare, viris autem ea incumbunt, quae foris
+                <lb ed="#D" n="106"/>exercentur, vt victum procurare, &amp; publica gerere
+                <lb ed="#D" n="107"/>negotia, ergo in his officijs melius adiuuatur vir
+                <lb ed="#D" n="108"/>per mulierem, quam per alium virum.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e282">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dubium, aliqui ex discipulis D. Tho.
+                <lb ed="#D" n="110"/>conantur respondere facile, quod D. Tho.
+                loquu<lb ed="#D" n="111" break="no"/>tus est solum de illis operibus, quae per ipsum virum
+                <lb ed="#D" n="112"/>exerceri solent &amp; debent, ad quae opera
+                procul<lb ed="#D" n="113" break="no"/>dubio melius iuuatur vir per alium virum, quam
+                <lb ed="#D" n="114"/>per mulierem; secus autem est de alijs
+                operi<lb ed="#D" n="115" break="no"/>bus domesticis, quae solent esse propria
+                mulieri<lb ed="#D" n="116" break="no"/>bus, in quibus multo melius iuuatur per
+                mulie<lb ed="#D" n="117" break="no"/>rem. Sed haec responsio est adeo facilis, vt non sit ad
+                <pb ed="#D" n="448"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>mentem Diui Thom. Nam D. Thom. non
+                loqui<lb ed="#D" n="2" break="no"/>tur de his operibus cum aliqua limitatione, sed
+                ab<lb ed="#D" n="3" break="no"/>solute &amp; vniuersaliter dicit, quod ad quodlibet
+                o<lb ed="#D" n="4" break="no"/>pus praeter generationem, melius iuuatur vir per
+                <lb ed="#D" n="5"/>alium virum, quam per mulierem.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e320">
+                <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Secunda ergo solutio aliorum est, quod
+                nomi<lb ed="#D" n="7" break="no"/>ne generationis intellexit D. Thom. omnia illa
+                o<lb ed="#D" n="8" break="no"/>pera, quae pertinent ad prolis &amp; familiae
+                genera<lb ed="#D" n="9" break="no"/>tionem, educationem &amp; bonam gubernationem,
+                <lb ed="#D" n="10"/>&amp; totam negotij oeconomiam, id est, rerum
+                admi<lb ed="#D" n="11" break="no"/>nistrationem. Haec autem vniuersa &amp; ad haec
+                perti<lb ed="#D" n="12" break="no"/>nentia, solent dici aliquando generatio, quoniam
+                <lb ed="#D" n="13"/>ordinantur ad perfectam filiorum procreationem.
+                <lb ed="#D" n="14"/>Atque hoc pacto solet dici quod matrimonium est
+                <lb ed="#D" n="15"/>necessarium ad procreationem filiorum, vbi
+                nomi<lb ed="#D" n="16" break="no"/>ne procreationis intelliguntur omnia officia
+                requi<lb ed="#D" n="17" break="no"/>sita ad optimam educationem filiorum.
+                Quapro<lb ed="#D" n="18" break="no"/>pter nulla est contradictio inter Aristotelem &amp;
+                Di<lb ed="#D" n="19" break="no"/>uum Thomam. Nam omnia illa opera, quae
+                Ari<lb ed="#D" n="20" break="no"/>stot. apposuit praeter generationem, in quibus vir
+                <lb ed="#D" n="21"/>adiuuatur per mulierem, comprehendit hic Diu.
+                <lb ed="#D" n="22"/>Thomas sub illo nomine, generatio. Et potest
+                <lb ed="#D" n="23"/>suaderi hie modus explicandi Diuum Thomam ex
+                <lb ed="#D" n="24"/>eo, quod istud nomen generatio: aliquando
+                acci<lb ed="#D" n="25" break="no"/>pitur pro toto decursu vitae, &amp; operum, quae
+                con<lb ed="#D" n="26" break="no"/>sequuntur post natiuitatem, in qua acceptione D.
+                <lb ed="#D" n="27"/>Chrysostomus homiliaa. super Matth. dicit
+                inter<lb ed="#D" n="28" break="no"/>pretandum esse illud, quod dicitur Matthaei. 1.
+                Li<lb ed="#D" n="29" break="no"/>ber generationis Iesu Christi, vbi generatio non
+                so<lb ed="#D" n="30" break="no"/>lum significat Christi natiuitatem, sed totum vitae
+                <lb ed="#D" n="31"/>eius decursum. Ista solutio quamuis alicui posset
+                <lb ed="#D" n="32"/>videri probabilis, tamen non videtur ad mentem
+                <lb ed="#D" n="33"/>Diui Thomae, quoniam Diu. Tho. distinguit opus
+                <lb ed="#D" n="34"/>generationis a quocunque alio opere, quod per
+                <lb ed="#D" n="35"/>virum &amp; mulierem exerceri solet. Quapropter
+                ter<lb ed="#D" n="36" break="no"/>tia solutio, quam hic assignat Caietanus, nobis
+                vi<lb ed="#D" n="37" break="no"/>detur eligenda.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e393">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Pro cuius intelligentia notandum est primo,
+                <lb ed="#D" n="39"/>quod mulier potest considerari dupliciter: vno
+                mo<lb ed="#D" n="40" break="no"/>do secundum quod est coniuncta viro, &amp; habet
+                or<lb ed="#D" n="41" break="no"/>dinem ad ipsum Secundo modo considerando tam
+                <lb ed="#D" n="42"/>mulierem, quam virum absolute &amp; simpliciter sine
+                <lb ed="#D" n="43"/>ordine vnius ad alterum. Quo posito sit
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e410">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e416">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Si loquamur de muliere secundum quod est
+                <lb ed="#D" n="46"/>coniuncta viro, &amp; habet ordinem ad ipsum, multa
+                <lb ed="#D" n="47"/>opera sunt domestica, quae melius fient per
+                mulie<lb ed="#D" n="48" break="no"/>rem, quam per virum. Hanc conclusionem
+                pro<lb ed="#D" n="49" break="no"/>bant argumenta facta a principio, &amp; praeterea
+                pro<lb ed="#D" n="50" break="no"/>batur. Quoniam supposita illa coniunctione
+                mul<lb ed="#D" n="51" break="no"/>ta opera sunt, quae conuenit fieri a muliere, &amp;
+                <lb ed="#D" n="52"/>nullo modo docent virum, maxime vero si
+                consi<lb ed="#D" n="53" break="no"/>deretur mulier sic affecta, &amp; assuefacta ad plura
+                o<lb ed="#D" n="54" break="no"/>pera, quae a viris secundum communem viuendi
+                <lb ed="#D" n="55"/>modum exerceri non solent. Et in hoc sensu
+                intel<lb ed="#D" n="56" break="no"/>ligenda sunt omnia, quae diximus inter arguendum
+                <lb ed="#D" n="57"/>ex Aristotele &amp; ex Sacra scriptura.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e449">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="59"/>Si loquamur de viro &amp; muliere absolute &amp;
+                <lb ed="#D" n="60"/>simpliciter, &amp; absque comparatione vnius ad
+                alte<lb ed="#D" n="61" break="no"/>rum omnia opera praeter generationem, quae fiunt
+                <lb ed="#D" n="62"/>per mulierem, melius &amp; commodius possent fieri
+                <lb ed="#D" n="63"/>per virum, quam per mulierem. Hanc
+                conclusio<lb ed="#D" n="64" break="no"/>nem tenet Diuus Thomas in isto articulo, &amp; hoc
+                <lb ed="#D" n="65"/>vult dicere, quando ait, quod foemina ad
+                genera<lb ed="#D" n="66" break="no"/>tionem adiuuat, &amp; ad nullum aliud opus est
+                neces<cb ed="#D" n="b"/><lb ed="#D" n="67" break="no"/>saria, quia vir potest ad quodlibet aliud melius per
+                <lb ed="#D" n="68"/>virum, quam per foeminam adiuuari. Et praeterea
+                <lb ed="#D" n="69"/>probatur. Quoniam vir habet maiorem
+                indu<lb ed="#D" n="70" break="no"/>striam, &amp; maiores vires ad omnia opera quam
+                mu<lb ed="#D" n="71" break="no"/>lier, ergo.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e484">
+                <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO,
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e490">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Praecipuus &amp; principalis finis, propter quem
+                <lb ed="#D" n="74"/>foemina creata est in adiutorium viri, est procreatio
+                <lb ed="#D" n="75"/>&amp; generatio filiorufn, licet etiam secundario
+                qua<lb ed="#D" n="76" break="no"/>si minus principaliter, sit creata, propter mutuum
+                <lb ed="#D" n="77"/>obsequium viri &amp; foeminae. Haec conclusio
+                praeci<lb ed="#D" n="78" break="no"/>pue quoad primam partem, est communis omnibus
+                <lb ed="#D" n="79"/>sanctis, dum interpretantur illud Genes. 2.
+                Facia<lb ed="#D" n="80" break="no"/>mus ei adiutorium simile, &amp;c. vbi causam
+                produ<lb ed="#D" n="81" break="no"/>ctionis foeminae, adhibent generationem filiorum,
+                <lb ed="#D" n="82"/>quae sine foemina fieri nullo modo potest. Ita
+                con<lb ed="#D" n="83" break="no"/>stat ex D. Ambrosi. lib. de paradiso cap. 11. &amp;
+                mul<lb ed="#D" n="84" break="no"/>to apertius ex D. August. lib. 9, super Genes. ad lit.
+                <lb ed="#D" n="85"/>cap. 3. vbi dicit: Si quaeritur ad quam rem fieri
+                o<lb ed="#D" n="86" break="no"/>portuit hoc adiutorium, nihil aliud probabiliter
+                <lb ed="#D" n="87"/>occurrit, quam propter filios procreandos, sicut
+                <lb ed="#D" n="88"/>semini adiutorium est terra, vt virgultum nascatur.
+                <lb ed="#D" n="89"/>Et in huius rei confirmationem adducit D. August.
+                <lb ed="#D" n="90"/>quod cum Genesi. 1. dixisset Moyses: Masculum
+                <lb ed="#D" n="91"/>&amp; foeminam fecit eos, statim adiecit eis dixisse
+                <lb ed="#D" n="92"/>Deum; Crescite &amp; multiplicamini &amp; replete
+                ter<lb ed="#D" n="93" break="no"/>ram, ad significandum idcirco foeminam esse
+                pro<lb ed="#D" n="94" break="no"/>ductam, vt adiutorium esset viro ad opus
+                genera<lb ed="#D" n="95" break="no"/>tionis. Et eandem doctrinam cum D. August.
+                ha<lb ed="#D" n="96" break="no"/>bet D. Cyrillus libro 3. contra Iulianum circa
+                pri<lb ed="#D" n="97" break="no"/>mum, &amp; confirmat ex eodem testimonio.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e548">
+                Praeterea
+                <lb ed="#D" n="98"/>haec conclusio quoad vtramque partem est expressa
+                <lb ed="#D" n="99"/>aD. Thom. in addit. ad tertiam partem qual. art. I.
+                <lb ed="#D" n="100"/>vbi ait, quod matrimonium, ac per consequens
+                ad<lb ed="#D" n="101" break="no"/>iutorium foeminae est naturale viro, &amp; necessarium
+                <lb ed="#D" n="102"/>dupliciter, Primo, Quantum ad principalem eius
+                <lb ed="#D" n="103"/>finem qui est generatio prolis, vsque ad statum
+                per<lb ed="#D" n="104" break="no"/>fectum hominis inquantum homo est. Secundo.
+                <lb ed="#D" n="105"/>Quantum ad secundarium eius finem, qui est
+                mu<lb ed="#D" n="106" break="no"/>tuum obsequium sibi a coniugibus, in rebus
+                do<lb ed="#D" n="107" break="no"/>mesticis impensum, vide D. Tho. ibi &amp; Magistrum
+                <lb ed="#D" n="108"/>Soto in 4. dist. 26. quaest. 1.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e574">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra hanc conclusionem praecipue quoad
+                <lb ed="#D" n="110"/>secundam probationem videtur esse autoritas D.
+                <lb ed="#D" n="111"/>August. vbi supra c. y in quo loco contendit
+                pro<lb ed="#D" n="112" break="no"/>bare ad nullum alium finem, nisi ad generationem
+                <lb ed="#D" n="113"/>filiorum procreatam esse foeminam; Ait enim.: Si ad
+                <lb ed="#D" n="114"/>hoc adiutorium gignendi filios, non est facta
+                mu<lb ed="#D" n="115" break="no"/>lier viro, ad quod ergo adiutorium facta est? Si
+                <lb ed="#D" n="116"/>quia simul operarentur terram, nondum erat labor.
+                <lb ed="#D" n="117"/>vt adiumento indigeret, etsi opus esset, melius
+                ad<lb ed="#D" n="118" break="no"/>iutorium masculus faceret: hoc &amp; desolatio dici
+                <lb ed="#D" n="119"/>non potest, si solitudinis fortasse taedebat.
+                Quan<lb ed="#D" n="120" break="no"/>to enim congruentius ad conuiuendum &amp;
+                collo<lb ed="#D" n="121" break="no"/>quendum duo amici pariter, quam vir &amp; mulier
+                <lb ed="#D" n="122"/>habitarent? &amp; post alia tandem concludit:
+                Qua<lb ed="#D" n="123" break="no"/>propter non inuenio ad quod adiutorium facta
+                <lb ed="#D" n="124"/>sit mulier viro, si pariendi causa substrahatur:
+                er<lb ed="#D" n="125" break="no"/>go male diximus in conclusione, quod creata est
+                <lb ed="#D" n="126"/>mulier propter mutuum obsequium viri &amp;
+                foemi<lb ed="#D" n="127" break="no"/>nae. Ad hoc respondetur, quod haec autoritas D.
+                <lb ed="#D" n="128"/>Augustin. facit maxime pro his, quae dicit D.
+                Tho<lb ed="#D" n="129" break="no"/>in thoc art intelligenda tamen est quantum ad
+                fi<lb ed="#D" n="130" break="no"/>nem principalem, qui quidem est procreatio
+                fi<lb ed="#D" n="131" break="no"/>liorum. Vt tamen istum finem suauius &amp;
+                commo<lb ed="#D" n="132" break="no"/>dius consequi posset homo, Deus qui suauiter
+                om<lb ed="#D" n="133" break="no"/>nia disponit, impressit illis secundarium finem, scili
+                <lb ed="#D" n="134"/>Icet, mutuum ipsorum obsequium.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e634">
+                Verum tamen est
+                <pb ed="#D" n="449"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>quod istud obsequium melius poterat fieri viro per
+                <lb ed="#D" n="2"/>alium virum, quam per mulierem, si absolute vir
+                <lb ed="#D" n="3"/>&amp; mulier considerentur, non tamen si
+                consideren<lb ed="#D" n="4" break="no"/>tur secundum quod mulier dicit ordinem ad
+                vi<lb ed="#D" n="5" break="no"/>rum, &amp; habet coniunctionem cum eo, iuxta dicta
+                <lb ed="#D" n="6"/>in 1. &amp; 2. conclusione. Ad argumenta in principio
+                <lb ed="#D" n="7"/>facta patet ex dictis.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2jljj-Dd1e660">
+          <head xml:id="dbzsth-b2jljj-Hd1e662">Articulus 2</head>
+          <head xml:id="dbzsth-b2jljj-Hd1e664" type="question-title">Utrum mulier debuerit fieri ex viro</head>
+          <p xml:id="dbzsth-b2jljj-d1e667">
+            <lb ed="#D" n="8"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="9"/>Vtrum mulier debuerit fieri ex viro?
+          </p>
+          <div xml:id="dbzsth-b2jljj-Dd1e674">
+            <head xml:id="dbzsth-b2jljj-Hd1e676">Summa textus</head>
+            <p xml:id="dbzsth-b2jljj-d1e678">
+              <lb ed="#D" n="10"/>SVMMA TEXTVS,
+            </p>
+            <p xml:id="dbzsth-b2jljj-d1e683">
+              <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Concluso est affirmatiua.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2jljj-Dd1e691">
+          <head xml:id="dbzsth-b2jljj-Hd1e693">Articulus 3</head>
+          <head xml:id="dbzsth-b2jljj-Hd1e695" type="question-title">Utrum mulier debuerit formari de costa viri</head>
+          <p xml:id="dbzsth-b2jljj-d1e698">
+            <lb ed="#D" n="12"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="13"/>Etum mulier debuerit formari de costa viri?
+          </p>
+          <div xml:id="dbzsth-b2jljj-Dd1e705">
+            <head xml:id="dbzsth-b2jljj-Hd1e707">Summa textus</head>
+            <p xml:id="dbzsth-b2jljj-d1e709">
+              <lb ed="#D" n="14"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2jljj-d1e714">
+              <lb ed="#D" n="15"/>Prima conclusio est affirmatiua.
+            </p>
+            <p xml:id="dbzsth-b2jljj-d1e719">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio ad primum. Mulier producta
+              <lb ed="#D" n="17"/>est de costa viri per additionem nouae materiae, siue illa
+              <lb ed="#D" n="18"/>additio materiae facta fuerit per creationem quod est
+              probabi<lb ed="#D" n="19" break="no"/>lius, siue facta fuerit per conuersionem alterius materiae.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2jljj-Dd1e732">
+            <head xml:id="dbzsth-b2jljj-Hd1e734">Commentarium</head>
+            <p xml:id="dbzsth-b2jljj-d1e736">
+              <lb ed="#D" n="20"/>COMMENTARIVM,
+            </p>
+            <p xml:id="dbzsth-b2jljj-d1e741">
+              <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> In his articulis in primis oportet reijcere
+              quan<lb ed="#D" n="22" break="no"/>dam sententiam fabulosam, &amp; haereticam, quam
+              <lb ed="#D" n="23"/>docuerunt Gnostici de productione mulieris,
+              si<lb ed="#D" n="24" break="no"/>cut refert Di. Irenaeus lib. 1. cont. haeres. c. 34.
+              <lb ed="#D" n="25"/>quam breuitatis causa omirto, aD, enim Irenaeo
+              <lb ed="#D" n="26"/>copiosissime refertur. Praeterea, est alia haeresis
+              fa<lb ed="#D" n="27" break="no"/>bulosa etiam &amp; haeretica, quam docuerunt
+              Mani<lb ed="#D" n="28" break="no"/>chaei, sicut refert Epiphanius lib. 2. cont. haeres. c.
+              <lb ed="#D" n="29"/>66. de qua vide ipsum. Irem etiam adnotanda est
+              <lb ed="#D" n="30"/>altera sententia fabulosa &amp; haeretica quorum Iam,
+              <lb ed="#D" n="31"/>quos refert Sixtus Senens. lib. 5 Biblioth. Sanctae,
+              <lb ed="#D" n="32"/>annot. 45. qui asserebant primum hominem esse
+              <lb ed="#D" n="33"/>creatum Androgynum &amp; postea facta sectione per
+              <lb ed="#D" n="34"/>dorsum productam esse mulierem. Cuius fabulosi
+              <lb ed="#D" n="35"/>erroris meminit etiam D. August. libro;. super
+              <lb ed="#D" n="36"/>Genes. ad literam capi. 22. &amp; Strabus super Genes.
+              <lb ed="#D" n="37"/>affirmat esse Iudaeorum fabulam. His autem
+              omis<lb ed="#D" n="38" break="no"/>sis, quae propter vetustatem &amp; euidentem
+              falsita<lb ed="#D" n="39" break="no"/>tem, iam sunt ex hominum memoria obliterata, in
+              <lb ed="#D" n="40"/>praesenti sunt aliquae quaestiones diligentius
+              exa<lb ed="#D" n="41" break="no"/>minandae.
+            </p>
+            <div xml:id="dbzsth-b2jljj-Dd1e790">
+              <head xml:id="dbzsth-b2jljj-Hd1e792">Dubium 1</head>
+              <head xml:id="dbzsth-b2jljj-Hd1e794" type="question-title">Utrum secundum rei veritatem mulier producta sit ex viro et ex costa illius, an vero illud sit accipiendum secundum figuram et metaphoram</head>
+              <p xml:id="dbzsth-b2jljj-d1e797">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="initial"/> Qvapropter dubitatur primo, Vtrum
+                secun<lb ed="#D" n="43" break="no"/>dam rei veritatem mulier producta sit ex viro
+                <lb ed="#D" n="44"/>&amp; ex costa illius; an vero illud sit accipiendum
+                se<lb ed="#D" n="45" break="no"/>cundam figuram &amp; metaphoram?
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e809">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Et videtur quod haec mulieris productio
+                tan<lb ed="#D" n="47" break="no"/>tum sit accipienda secundum metaphoram &amp;
+                figu<lb ed="#D" n="48" break="no"/>ram. Primae ex D. Chrysost. homil. 15. super Genes.
+                <lb ed="#D" n="49"/>vbi dicit explicando productionem mulieris ex
+                vi<lb ed="#D" n="50" break="no"/>ro. Ne humano more accipias, quae dicuntur, sed
+                <lb ed="#D" n="51"/>erassa verba haec, humanae imbecillitati
+                accommo<lb ed="#D" n="52" break="no"/>data cogites. Et postea subdit: Ne igitur verbis
+                tan<lb ed="#D" n="53" break="no"/>tum simus addicti, sed omnia, vt par est, de Deo
+                <lb ed="#D" n="54"/>sentiamus Quando enim dicitur; quod accepit Deus,
+                <lb ed="#D" n="55"/>&amp; omnia talia fecit, propter nostram infirmitatem
+                <lb ed="#D" n="56"/>ita dicta sunt, ergo secundum Chrysost. illa verba
+                <lb ed="#D" n="57"/>non sunt accipienda secundum literam.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e839">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Secundo arguitur Genes. 1 dicitur, quod
+                for<cb ed="#D" n="b"/><lb ed="#D" n="59" break="no"/>mauit Deus hominem ad imaginem &amp;
+                similitudi<lb ed="#D" n="60" break="no"/>nem suam, masculum, &amp; foeminam creauit illos. Ex
+                <lb ed="#D" n="61"/>quo testimonio colligitur, quod simul creati sunt,
+                <lb ed="#D" n="62"/>ergo illa quae narrantur Genes. 2. accipienda sunt
+                <lb ed="#D" n="63"/>secundum figuratam loquutionem.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e858">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Tertio, Si foemina producta fuit de costa viri
+                <lb ed="#D" n="65"/>sequitur, quod vel Adam ante formationem
+                mulie<lb ed="#D" n="66" break="no"/>ris fuit monstrum, vel quod post formationem eius
+                <lb ed="#D" n="67"/>remanserit mancus. Sed vtrumque repugnat primae
+                <lb ed="#D" n="68"/>rerum conditioni, ergo. Quod si ad hoc
+                respon<lb ed="#D" n="69" break="no"/>deas cum D. Thom. hic arti. 3. ad secundum, quod
+                <lb ed="#D" n="70"/>costa illa erat de perfectione Adae non prout erat
+                <lb ed="#D" n="71"/>quoddam indiuiduum, sed prout erat principium
+                <lb ed="#D" n="72"/>speciei, sicut semen est de perfectione generantis.
+                <lb ed="#D" n="73"/>prout est principium speciei, licet non prout est
+                <lb ed="#D" n="74"/>indiuiduum quoddam. Contra hoc est
+                argumen<lb ed="#D" n="75" break="no"/>tum. Nam licet bene stet, secundum istam
+                solutio<lb ed="#D" n="76" break="no"/>nem Adam ante costam ablatam non fuisse
+                mon<lb ed="#D" n="77" break="no"/>struosum principium, quia costa illa in ratione
+                <lb ed="#D" n="78"/>principij erat illi necessaria, non tamen constat
+                <lb ed="#D" n="79"/>non fuisse ipsum monstruosum hominem,
+                siqui<lb ed="#D" n="80" break="no"/>dem in ratione hominis illa costa non erat illi
+                ne<lb ed="#D" n="81" break="no"/>cessaria.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e901">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Secundum regulam D. Aug lib. 2.
+                <lb ed="#D" n="83"/>super Genes. ad liter. c. 1. In prima rerum
+                conditio<lb ed="#D" n="84" break="no"/>ne, non est quaerendum miraculum, sed quid
+                po<lb ed="#D" n="85" break="no"/>stulet ipsa natura rerum, &amp; quid habeat. Sed
+                ma<lb ed="#D" n="86" break="no"/>gnum miraculum esset quod mulier produceretur
+                <lb ed="#D" n="87"/>ex costa viri, ergo.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e918">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="indent"/> Quinto. Multa narrantur Genes. 1. 2. &amp; 3. quae
+                <lb ed="#D" n="89"/>sine aliquo periculo possunt explicari secundum
+                <lb ed="#D" n="90"/>metaphoram; quaedam vero quae necessario
+                de<lb ed="#D" n="91" break="no"/>bent intelligi secundum metaphoram, ergo etiam
+                <lb ed="#D" n="92"/>id quod narratur de costa viri, &amp;c. Antecedens
+                pa<lb ed="#D" n="93" break="no"/>tet primo. Quoniam illos sex dies explicuit Aug. in
+                <lb ed="#D" n="94"/>sensu metaphorico, &amp; hoc sine periculo fidei, vt
+                <lb ed="#D" n="95"/>ostensum est supra in tractatu de opere sex dierum.
+                <lb ed="#D" n="96"/>Secundo: Quoniam maledictio serpentis, &amp;
+                deam<lb ed="#D" n="97" break="no"/>bulatio Dei ad auram post meridiem, necessario
+                <lb ed="#D" n="98"/>debent intelligi in sensu metaphorico.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e945">
+                <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Sexto: Somnus ille non videtur posse accipi
+                se<lb ed="#D" n="100" break="no"/>cundum literam. Nam verus somnus causatur ex
+                <lb ed="#D" n="101"/>ciborum euaporatione ad cerebrum. Adam vero co
+                <lb ed="#D" n="102"/>tempore nondum sumpserat cibum, ergo etiam
+                il<lb ed="#D" n="103" break="no"/>la, quae narrantur accidisse in somno, non sunt
+                ac<lb ed="#D" n="104" break="no"/>cipienda secundum literam. Confirmatur.
+                Quo<lb ed="#D" n="105" break="no"/>niam Genes. 2. habetur, quod formata muliere
+                Do<lb ed="#D" n="106" break="no"/>minus adduxit illam ad Adam; sed si producta fuisset
+                <lb ed="#D" n="107"/>ex eius costa, non oportuisset illam adduci ad
+                A<lb ed="#D" n="108" break="no"/>dam; quoniam illi esset propinqua, ergo signum
+                <lb ed="#D" n="109"/>est, quod secundum metaphoram debet accipi.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e972">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Septimo. In Hebraeo habetur dictio, quae non
+                <lb ed="#D" n="111"/>solum significat costam, sed etiam latus. Et hoc
+                no<lb ed="#D" n="112" break="no"/>men homo, &amp; Adam, non solam primo parenti
+                <lb ed="#D" n="113"/>conuenit, sed etiam Euae, quia Adam significat
+                <lb ed="#D" n="114"/>idem, quod terrenus, ergo quando dicitur, quod
+                <lb ed="#D" n="115"/>formauit Deus hominem de limo terrae, illic
+                possu<lb ed="#D" n="116" break="no"/>mus intelligere foeminam formatam esse de limo
+                <lb ed="#D" n="117"/>terrae. Confirmatur primo. Nam si Eua producta
+                <lb ed="#D" n="118"/>est ex costa, vel ex costa, id est, osse tantum, aut ex
+                <lb ed="#D" n="119"/>osse cum carne, sed neutrum horum, ergo.
+                Confir<lb ed="#D" n="120" break="no"/>matur secundo. Si facta fuit ex costa, quare non
+                <lb ed="#D" n="121"/>suppleuit Deus aliam costam pro illa, sed carnem,
+                <lb ed="#D" n="122"/>vt fic in nullo damnificaretur vir ex formatione
+                <lb ed="#D" n="123"/>mulieris?
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1006">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="initial"/> In hac quaestione multi grauissimi viri
+                erraue<lb ed="#D" n="125" break="no"/>runt. In primis enim Plotinus. Ammonius, &amp;
+                <lb ed="#D" n="126"/>Origenes (vt refert Coelius Rodignus lib. 1. antique
+                <lb ed="#D" n="127"/>lectio. c. 45. &amp; lb. 11. cap. 47.) hanc Moysi
+                do<lb ed="#D" n="128" break="no"/>ctrinam de productione mulieris ex costa viri, per
+                <pb ed="#D" n="450"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>allegoriae secretiora acumina interpretati funt.
+                A<lb ed="#D" n="2" break="no"/>stituunt enim primum, personas duas, hominem
+                <lb ed="#D" n="3"/>ipsum quasi Adam, &amp; humanum animal inde
+                di<lb ed="#D" n="4" break="no"/>manans, atque degenerans quasi Euam, quae ex
+                <lb ed="#D" n="5"/>consopito Adam tracta narratur; quoniam animal
+                <lb ed="#D" n="6"/>ex se tunc propagatur anima, quando ex priore
+                in<lb ed="#D" n="7" break="no"/>ter caelestes vigilia ad naturalia labens,
+                diuinorum<lb ed="#D" n="8" break="no"/>que oblita, iam dermit, &amp; somniat. Proinde tunc
+                <lb ed="#D" n="9"/>effundere vitam corpori dicitur, Euae nomine
+                si<lb ed="#D" n="10" break="no"/>gnificatam, quae &amp; prior errore deuio prolapsa,
+                <lb ed="#D" n="11"/>illius denique suffragium impetrat.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1050">
+                Quamobrem
+                <lb ed="#D" n="12"/>cum esse traduntur duo in carne vna, duas velut in
+                <lb ed="#D" n="13"/>corpore vno animas recte accipi posse arbitrantut.
+                <lb ed="#D" n="14"/>Honorius autem presbiter libr. de Philosophia
+                <lb ed="#D" n="15"/>mundic. an. opinatus est, quod illa formatio
+                mulie<lb ed="#D" n="16" break="no"/>ris de costa viri accipienda est secundum
+                metapho<lb ed="#D" n="17" break="no"/>ram, non autem secundum literam. Existimat enim
+                <lb ed="#D" n="18"/>iste autor, quod mulier non est formata ex costa
+                <lb ed="#D" n="19"/>viri, sed ex latere illius limi, ex quo formatus est
+                <lb ed="#D" n="20"/>Adam: quasi acceperit Deus ex limo illo
+                particu<lb ed="#D" n="21" break="no"/>lam quandam, vnde fecit Euam. Denique Caiet.
+                <lb ed="#D" n="22"/>in commentarijs Gene. 2. opinatur virum &amp;
+                foemi<lb ed="#D" n="23" break="no"/>nam simul esse productos. Ex quo colligit, quod
+                <lb ed="#D" n="24"/>ea, quae narrantur Genes. z. de productione
+                foemi<lb ed="#D" n="25" break="no"/>nae ex costa viri, non sunt accipienda secundum
+                ve<lb ed="#D" n="26" break="no"/>ritatem, sed secundum metaphoram, sicut
+                accipi<lb ed="#D" n="27" break="no"/>tur Genes. 3. maledictio serpentis. Non enim erat
+                <lb ed="#D" n="28"/>verus serpens, sed diabolus. Augustinus etiam
+                Eu<lb ed="#D" n="29" break="no"/>gabinus propter argumentum septimum a nobis
+                <lb ed="#D" n="30"/>factum in sua Cosmopoeia super c. 2. Genes.
+                exi<lb ed="#D" n="31" break="no"/>stimat non de costa Adae viuentis esse productam
+                <lb ed="#D" n="32"/>foeminam, sed factum esse corpus illius ex limo
+                ter<lb ed="#D" n="33" break="no"/>rae sicut corpus primi parentis. Nihilominus tamen
+                <lb ed="#D" n="34"/>contra has omnes &amp; huiusmodi sententias sit
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1102">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="centred"/> CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1108">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Sententiae istae omnes, &amp; aliae si quae sunt, quae
+                <lb ed="#D" n="37"/>affirmant formationem mulieris ex costa viri non
+                <lb ed="#D" n="38"/>ita contigisse secundum rem, sed metaphorice
+                acci<lb ed="#D" n="39" break="no"/>piendam esse, non solum sunt periculosae in fide, sed
+                <lb ed="#D" n="40"/>ctiam contra fidem &amp; erroneae. Ista conclusio
+                pro<lb ed="#D" n="41" break="no"/>batur primo. Communis consensus Ecclesiae &amp;
+                San<lb ed="#D" n="42" break="no"/>ctorum &amp; Doctorum tenet historiam illam Genes.
+                <lb ed="#D" n="43"/>2. accipiendam esse in sensu proprio, non autem
+                <lb ed="#D" n="44"/>in sensu metaphorico, ergo oppositum asserere est
+                <lb ed="#D" n="45"/>erroneum.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1133">
+                Confirmatur. Quoniam in rebus, quae
+                <lb ed="#D" n="46"/>ad fidem pertinent, non est liberum vnicuique pro
+                <lb ed="#D" n="47"/>suo arbitratu adinuenire nouos sensus Sacrae
+                scri<lb ed="#D" n="48" break="no"/>pturae contra communem intelligentiam
+                Sancto<lb ed="#D" n="49" break="no"/>rum Patrum: sed communis intelligentia
+                Sancto<lb ed="#D" n="50" break="no"/>rum explicat illum locum in sensu proprio, ergo
+                <lb ed="#D" n="51"/>negare hanc intelligentiam est periculosum &amp;
+                er<lb ed="#D" n="52" break="no"/>roneum. Maiorem satis superque, ostendimus
+                su<lb ed="#D" n="53" break="no"/>pra quaest. 1. artic. 8. &amp; 10. Minor vero probatur.
+                <lb ed="#D" n="54"/>Quoniam omnes Sancti Patres sic explicant illum
+                <lb ed="#D" n="55"/>locum. D. Cyrillus in;. lib. contra Iulianum circa
+                <lb ed="#D" n="56"/>principium. D. August. lib. 12. de Ciuit. ca. 26. &amp;
+                <lb ed="#D" n="57"/>lib. 9. super Genes. ad lit. C. 13. D. Chrysost. super
+                <lb ed="#D" n="58"/>Genes. homil. 15. &amp; super epist. ad Coloss. homil.
+                <lb ed="#D" n="59"/>12. D. Ambros. lib. de parad. cap. 11. &amp; D. Hieron. in
+                <lb ed="#D" n="60"/>comment. super Amos c. o. &amp; Origenes homil. i
+                su<lb ed="#D" n="61" break="no"/>per Exodum, &amp; D. Bernard sermo. 2de
+                Septuage<lb ed="#D" n="62" break="no"/>sima.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1172">
+                Probatur secundo. Si vnicuique liberum esset
+                <lb ed="#D" n="63"/>adinuenire sensus metaphoricos aut mysticos, vbi
+                <lb ed="#D" n="64"/>sancti Patres non admittunt, sine dubio
+                enerua<lb ed="#D" n="65" break="no"/>retur autoritas, &amp; tota vis quam habet Sacra
+                scri<lb ed="#D" n="66" break="no"/>ptura ad confirmandas res fidei, sed non admittunt
+                <lb ed="#D" n="67"/>sancti Patres Ecclesiae illum sensum metaphoricum,
+                <lb ed="#D" n="68"/>Genes. 2. ergo falsum &amp; erroneum est illum
+                admit<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>tere. Maior est certa, &amp; eam docet optime Hosius
+                <lb ed="#D" n="70"/>to. I. confess. catholicae c. 18. Minor vero patet ex
+                <lb ed="#D" n="71"/>locis Sanctorum citatis in argumento praecedenti.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1195">
+                <lb ed="#D" n="72"/>Et confirmatur primo, ex doctrina illorum
+                Sancto<lb ed="#D" n="73" break="no"/>rum, qui damnant eos, qui explicant parabolice &amp;
+                <lb ed="#D" n="74"/>metaphorice ea, quae narrantur Genes. I. &amp; 2. Nam
+                <lb ed="#D" n="75"/>Diuus Epiphanius in epistola ad Ioannem
+                Hiero<lb ed="#D" n="76" break="no"/>solymitanum episcopum (quae inter epistolas Diu.
+                <lb ed="#D" n="77"/>Hieronymi est nu. 60.) &amp; ipse Hieronymus in
+                epi<lb ed="#D" n="78" break="no"/>stola ad Pammachium. 61. de erroribus Ioan.
+                Hie<lb ed="#D" n="79" break="no"/>rosolymitani damnant illum Ioannem, propterea
+                <lb ed="#D" n="80"/>quod allegorice explicat omnia illa loca cum
+                Ori<lb ed="#D" n="81" break="no"/>genistis. Quod etiam damnatur in 6. Synodo
+                Con<lb ed="#D" n="82" break="no"/>stantinopolitana, actione ui. contra Origenistas
+                <lb ed="#D" n="83"/>Quibus addendum est, quod in Concilio
+                Vien<lb ed="#D" n="84" break="no"/>nensi sicut refertur in Clement. vnica, de
+                sum<lb ed="#D" n="85" break="no"/>ma Trinitate, &amp;c. habetur, &amp; ab Innocent. II I. in
+                <lb ed="#D" n="86"/>capit. Gaudemus extra de diuortijs, expresse
+                expli<lb ed="#D" n="87" break="no"/>catur ille locus de formatione mulieris in sensu
+                pro<lb ed="#D" n="88" break="no"/>prio, &amp; literali, quamuis dicatur id factum esse in
+                fi<lb ed="#D" n="89" break="no"/>gura etiam Christi &amp; Ecclesiae.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1238">
+                Confirmatur
+                secun<lb ed="#D" n="90" break="no"/>do. Iuxta regulam D. Basilij homi. 3. Hexameron, &amp;
+                <lb ed="#D" n="91"/>D. August. &amp; aliorum Sanctorum; Sacra scriptura
+                <lb ed="#D" n="92"/>semper est explicanda in sensu proprio, nisi quando
+                <lb ed="#D" n="93"/>consequeretur inde aliqua absurditas, sed nulla
+                <lb ed="#D" n="94"/>consequitur absurditas ex eo quod dicamus
+                mulie<lb ed="#D" n="95" break="no"/>rem reuera productam esse de costa viri, imo vero
+                <lb ed="#D" n="96"/>potius sequitur maxima congruentia &amp;
+                conuenien<lb ed="#D" n="97" break="no"/>tia, vt D. Thom. explicat in artic. 1. &amp; 3. ergo.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1258">
+                Ter<lb ed="#D" n="98" break="no"/>tio probatur conclusio ex locis Sacrae scripturae.
+                Ge<lb ed="#D" n="99" break="no"/>nes. 2. dicitur: AEdificauit Dominus costam, quam
+                <lb ed="#D" n="100"/>tulerat de Adam in mulierem. Quem locum
+                vni<lb ed="#D" n="101" break="no"/>uersi Sancti, quos supra citauimus interpretantur
+                <lb ed="#D" n="102"/>ad literam in sensu proprio: sic habet D. Augu. lib.
+                <lb ed="#D" n="103"/>n. de Ciuita. cap. 23. &amp; 26. vbi docet, quod illi, qui
+                <lb ed="#D" n="104"/>historiam in Genesis principio allegorice credunt
+                <lb ed="#D" n="105"/>esse dictam, fabulose credunt, &amp; infideliter
+                cogi<lb ed="#D" n="106" break="no"/>tant.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1280">
+                Praeterea Ecclesiastici 17. dicitur: Deus
+                crea<lb ed="#D" n="107" break="no"/>uit de terra hominem, &amp; ex ipso adiutorium simile
+                <lb ed="#D" n="108"/>sibi. Et 1. Corin. 11. dicitur: Non enim vir ex
+                mulie<lb ed="#D" n="109" break="no"/>re, sed mulier ex viro. Super quem locum D.
+                Am<lb ed="#D" n="110" break="no"/>bros. animaduertit illam congruentiam, quam Di.
+                <lb ed="#D" n="111"/>Tho. adduxit in art. 2. quod sicut Deus est
+                princi<lb ed="#D" n="112" break="no"/>pium totius vniuersi, ita primus homo est
+                princi<lb ed="#D" n="113" break="no"/>pium totius generis humani. Et hac ratione, vt
+                di<lb ed="#D" n="114" break="no"/>citur Geness2. Mulier dicta est virago, quia de
+                vi<lb ed="#D" n="115" break="no"/>ro sumpta est. Denique Diu. August. lib. 9. super
+                <lb ed="#D" n="116"/>Genes. ad lite. c. 16. ait Fideliter credimus primam
+                <lb ed="#D" n="117"/>foeminam ex primo viro factam sine concubitu,
+                si<lb ed="#D" n="118" break="no"/>cut fideliter credimus vnum virum factum ex
+                foe<lb ed="#D" n="119" break="no"/>mina sine concubitu, vbi Diu. Aug. videtur docere
+                <lb ed="#D" n="120"/>quod pertineat ad fidem primam mulierem reuera
+                <lb ed="#D" n="121"/>productam ex costa viri. Quapropter negare non
+                <lb ed="#D" n="122"/>possumus quin Caietan. maxime errauerit in sua
+                <lb ed="#D" n="123"/>assertione, nihilominus tamen ipse non minus
+                ca<lb ed="#D" n="124" break="no"/>tholicus existimandus est quam doctissimus. Quod
+                <lb ed="#D" n="125"/>dixerim propter Ambrosium Catharinum in
+                Com<lb ed="#D" n="126" break="no"/>mentarijs super Genesim, &amp; lib. 2. annot. contra
+                <lb ed="#D" n="127"/>Caiet. &amp; Alphonsum de Castro lib. 2. aduersus
+                hae<lb ed="#D" n="128" break="no"/>reses, titul de anima, haeresi, 6. Gabrielem de
+                Pra<lb ed="#D" n="129" break="no"/>teolo lib. 18. de vitis haeret. c. 20. qui ausi sunt non
+                <lb ed="#D" n="130"/>sine maxima iniuria grauissimi viri, propter hanc
+                <lb ed="#D" n="131"/>sententiam ipsum recensere inter haereticos. Qua in
+                <lb ed="#D" n="132"/>re certe potest dici de istis, quod de Graecis
+                insultan<lb ed="#D" n="133" break="no"/>tibus Hectori iam mortuo, dixit Homerus, quod
+                <lb ed="#D" n="134"/>leoni mortuo etiam lepores insultant.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1343">
+                <lb ed="#D" n="135"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="136"/>quemadmodum animaduertit Sixtus
+                Senen<lb ed="#D" n="137" break="no"/>sis lib. 5. annot. 46. quidam autores existimauerunt
+                <lb ed="#D" n="138"/>illa verba Chrysost. sententiae Caiet. fauere, sed
+                <pb ed="#D" n="451"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>maxime decipiuntur; Nam Chrysost. in illis verbis
+                <lb ed="#D" n="2"/>solum reprehendit cos, qui ita crasse intelligebant
+                <lb ed="#D" n="3"/>historiam illam, vt inde colligerent Deum habere
+                <lb ed="#D" n="4"/>manus &amp; alia membra corporea, quibus tulit
+                co<lb ed="#D" n="5" break="no"/>stam de Adam, &amp; formauit mulierem: quod tamen
+                <lb ed="#D" n="6"/>est manfesta haeresis; alias autem D. Chrysostom.
+                <lb ed="#D" n="7"/>vt supra citauimus, expresse docet nostram
+                conclu<lb ed="#D" n="8" break="no"/>sionem.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1377">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod absque
+                du<lb ed="#D" n="10" break="no"/>bio, vir productus est antequam mulier: quod
+                qui<lb ed="#D" n="11" break="no"/>dem &amp; ex dictis patet, &amp; aperte Sacra scriptura
+                di<lb ed="#D" n="12" break="no"/>cere videtur. Nam Sap. 10. dicitur. Haec illum, qui
+                <lb ed="#D" n="13"/>primus formatus est a Deo patet orbis terrarum,
+                <lb ed="#D" n="14"/>cam solus esset creatus, custodiuit, &amp;c. Et r. ad
+                Ti<lb ed="#D" n="15" break="no"/>motheum a. Adam enim primus formatus est,
+                de<lb ed="#D" n="16" break="no"/>inde Eua. Super quem locum D. Amb. docet, quod
+                <lb ed="#D" n="17"/>mulier post virum &amp; ex viro facta est. Hoc ipsum
+                <lb ed="#D" n="18"/>satis aperte colligitur ex i. &amp;2. capite Genesis.
+                Ni<lb ed="#D" n="19" break="no"/>hilominus tamen credo, quod hoc ipso sexto die
+                <lb ed="#D" n="20"/>creata etiam fuerit mulier, &amp; ita quod breue
+                tem<lb ed="#D" n="21" break="no"/>pus fuerit, quo Adam solus extiterit. Licet enim
+                <lb ed="#D" n="22"/>mihi nunc non se offerat aliquis expressus locus
+                <lb ed="#D" n="23"/>Sanctorum Patrum, qui id aperte asserant, colligo
+                <lb ed="#D" n="24"/>tamen primo ex eo quod Genes. 1. mulieris
+                produ<lb ed="#D" n="25" break="no"/>ctio computatur inter opera sextae diei, vbi dicitur,
+                <lb ed="#D" n="26"/>quodicreauit Deus hominem ad imaginem suam,
+                <lb ed="#D" n="27"/>ad imaginem Dei creauit illum, masculum &amp;
+                foe<lb ed="#D" n="28" break="no"/>minam creauit eos. Quamuis enim ex isto loco
+                nul<lb ed="#D" n="29" break="no"/>la ratione deduci possit, vt Caietanus deduxit, illos
+                <lb ed="#D" n="30"/>simul productos fuisse, &amp; in eodem temporis
+                in<lb ed="#D" n="31" break="no"/>stanti, colligi tamen certo mihi videtur, illos eodem
+                <lb ed="#D" n="32"/>die productos fuisse, quia vnicuique dici singula
+                <lb ed="#D" n="33"/>opera Sacra scriptura ordinatissime tribuit.
+                Secun<lb ed="#D" n="34" break="no"/>do; Quia eadem sexta die posuit Deus praeceptum
+                <lb ed="#D" n="35"/>homini de propaganda specie humana. Dicitur
+                e<lb ed="#D" n="36" break="no"/>nim ibidem: Crescite, &amp; multiplicamini, &amp; replete
+                <lb ed="#D" n="37"/>terram, &amp;c. ergo iam erat producta mulier,
+                siqui<lb ed="#D" n="38" break="no"/>dem sine illa vir non poterat propagare speciem.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1446">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> His suppositis ad argumentum respondetur
+                pri<lb ed="#D" n="40" break="no"/>mo, quod in illo loco Gen. 1. refertur productio
+                vi<lb ed="#D" n="41" break="no"/>ri &amp; foeminae per quandam recapitulationem,
+                si<lb ed="#D" n="42" break="no"/>ue anticipationem qui modus loquendi frequens
+                <lb ed="#D" n="43"/>est in Sacra scriptura, &amp; de ipso est sexta regula
+                <lb ed="#D" n="44"/>Ticonij, quam explicat D. Aug. libro 3. de
+                doctri<lb ed="#D" n="45" break="no"/>na Christiana cap. 36. Et exemplum Sacrae
+                scrip<lb ed="#D" n="46" break="no"/>turae, quod communiter solet adduci, est illud, quod
+                <lb ed="#D" n="47"/>D. Augus adducit in epistola 99. ad Euodium ex
+                <lb ed="#D" n="48"/>Matth. cap. 27. Et monumenta aperta sunt, &amp;
+                <lb ed="#D" n="49"/>multa corpora Sanctorum qui dormierant,
+                resur<lb ed="#D" n="50" break="no"/>rexerunt, &amp;c. Certum est autem, quod haec
+                resur<lb ed="#D" n="51" break="no"/>rectio facta est post Christi resurrectionem,
+                narra<lb ed="#D" n="52" break="no"/>tur autem in illo capite per anticipationem. Ita in
+                <lb ed="#D" n="53"/>proposito, licet enim Adam &amp; Eua eodem die fuerint
+                <lb ed="#D" n="54"/>producti, non tamen eodem temporis instanti, &amp;
+                <lb ed="#D" n="55"/>sic, cum eorum productio veluti simul facta
+                narra<lb ed="#D" n="56" break="no"/>tur Genes. 1. id per anticipationem intelligere
+                con<lb ed="#D" n="57" break="no"/>pellimur. At vero Genes. 2. explicatur modus, &amp;
+                <lb ed="#D" n="58"/>ordo productionis, tam viri, quam mulieris.
+                Res<lb ed="#D" n="59" break="no"/>ponderi potest secundo ad mentem D. Grego. lib.
+                <lb ed="#D" n="60"/>32. moral. c. 10. quod quia ex latere viri foemina
+                <lb ed="#D" n="61"/>esset processura, in illo iam computatur per
+                substan<lb ed="#D" n="62" break="no"/>tiam, a quo erat producenda per formam: ad eum
+                <lb ed="#D" n="63"/>modum quo omnis creatura simul per substantiam
+                <lb ed="#D" n="64"/>extitit; quamuis non simul per speciem processit.
+                <lb ed="#D" n="65"/>Quam solutionem etiam insinuat D. Th. supra q
+                <lb ed="#D" n="66"/>73. art. 1. ad tertium, vbi de ordine, quo cuncta a
+                <lb ed="#D" n="67"/>Deo creata sunt, copiose actum est.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1513">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod solutio ibi
+                ad<lb ed="#D" n="69" break="no"/>hibita est optima, quam ad hoc argumentum
+                assi<lb ed="#D" n="70" break="no"/>gnat D. Tho. hic, &amp; in a. d. 18. quaest. I. ar. 1. ad
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>tertium, quam etiam omnes communiter acceptant.
+                <lb ed="#D" n="72"/>Quare dicimus, quod illa costa non erat de
+                perfe<lb ed="#D" n="73" break="no"/>ctione Adae, secundum quod erat indiuiduum
+                <lb ed="#D" n="74"/>quoddam, sed secundum quod erat principium
+                ge<lb ed="#D" n="75" break="no"/>neris humani. Sicut semen, quod est superfluum
+                <lb ed="#D" n="76"/>respectu indiuidui, in quo est, absque dubio est
+                ne<lb ed="#D" n="77" break="no"/>cessarium ad conseruationem speciei. Quapropter
+                <lb ed="#D" n="78"/>non sequitur, quod primus homo esset monstrum
+                <lb ed="#D" n="79"/>magis quam homo habens semen, vel mulier
+                ha<lb ed="#D" n="80" break="no"/>bens foetum. Neque etiam sequitur quod homo
+                <lb ed="#D" n="81"/>esset mancus magis, quam homo qui emisit semen,
+                <lb ed="#D" n="82"/>aut mulier quae emisit foetum. Ex quo patet ad
+                re<lb ed="#D" n="83" break="no"/>plicam ibi factam. Quod si quaeras, vbi resurget illa
+                <lb ed="#D" n="84"/>costa in die iudicij, An in Adam an in Eua?
+                Respon<lb ed="#D" n="85" break="no"/>detur, quod resurget in Eua, quia illa costa erat
+                su<lb ed="#D" n="86" break="no"/>perflua primo parenti, vt indiuiduum, erat tamen
+                <lb ed="#D" n="87"/>intrinseca ipsi Euae, quatenus erat indiuiduum.
+                So<lb ed="#D" n="88" break="no"/>lutio est D. Bonauen. vbi supra, quam adhibet D.
+                <lb ed="#D" n="89"/>Thi in 2. d. 18 q 1. art. 1. ad tertium.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1566">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, cum D. Th. ibidem.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1572">
+                <lb ed="#D" n="91"/>Ad quintum, quod in prima rerum conditione
+                <lb ed="#D" n="92"/>ex necessitate debuerunt interuenire aliqua
+                mira<lb ed="#D" n="93" break="no"/>cula. Ratio est, quoniam supposito, quod primi
+                <lb ed="#D" n="94"/>homines non potuerunt produci per
+                generatio<lb ed="#D" n="95" break="no"/>nem seminalem, necesse fuit interuenire in modo
+                <lb ed="#D" n="96"/>productionis aliquod miraculum. Atque adeo
+                <lb ed="#D" n="97"/>quemadmodum vir miraculose est productus ex
+                <lb ed="#D" n="98"/>limo, ita etiam mulier miraculose est producta
+                <lb ed="#D" n="99"/>ex costa viri.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1594">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum respondetur negando
+                consequen<lb ed="#D" n="101" break="no"/>tiam. Et ratio est. Quoniam Sancti Patres illa loca
+                <lb ed="#D" n="102"/>Sacrae scripturae accipiunt in sensu metaphorico,
+                <lb ed="#D" n="103"/>quae non possunt explicari in proprio sensu sine
+                ab<lb ed="#D" n="104" break="no"/>surditate, vt iam diximus ex regula D. Basilij. Haec
+                <lb ed="#D" n="105"/>autem absurditas nullo modo sequitur ex eo, quod
+                <lb ed="#D" n="106"/>explicemus productionem mulieris ex viro in
+                sen<lb ed="#D" n="107" break="no"/>su proprio, sicut explicuerunt omnes sancti, sic
+                <lb ed="#D" n="108"/>adeo vt D. Thom. in loco modo citato dixerit,
+                <lb ed="#D" n="109"/>quod apud catholicos hoc non debet verti in
+                du<lb ed="#D" n="110" break="no"/>bium, quod secundum veritatem mulier producta
+                <lb ed="#D" n="111"/>sit ex costa viri.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1624">
+                <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum respondetus cum D. Aug. lib. 9.
+                <lb ed="#D" n="113"/>super Genes. ad literam cap. 19. quod ille somnus
+                <lb ed="#D" n="114"/>non fuit naturalis, sed miraculosus ex diuina
+                vir<lb ed="#D" n="115" break="no"/>tute, quod &amp; ipsa Sacra scriptura satis insinuauit,
+                <lb ed="#D" n="116"/>quando dixit; Immisit Dominus soporem in Adam;
+                <lb ed="#D" n="117"/>ad significandum, quod ille somnus fuit immissus
+                <lb ed="#D" n="118"/>siue causatus ab ipso Deo.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1643">
+                Itaque primus homo
+                <lb ed="#D" n="119"/>vere passus est alienationem sensuum, &amp; dormiuit.
+                <lb ed="#D" n="120"/>Propter quas vero causas illa productio mulieris
+                <lb ed="#D" n="121"/>facta sit dormiente viro, refert Abul. Gen. 13, q.
+                <lb ed="#D" n="122"/>10. quo loco multa etiam de tota hac quaestione
+                <lb ed="#D" n="123"/>adducit Magister autem Sententiarum in illa d. 18.
+                <lb ed="#D" n="124"/>duas huius rei causas assignat. Prima est, vt nullam
+                <lb ed="#D" n="125"/>sensisse poenam in illa detractione costae Adam
+                mon<lb ed="#D" n="126" break="no"/>straretur, &amp; diuinɇ simul potentiae opus mirabile
+                <lb ed="#D" n="127"/>ostenderetur, qua hominis dormientis latus aperuit,
+                <lb ed="#D" n="128"/>nec eum tamen a quiete soporis excitauit. Secunda
+                <lb ed="#D" n="129"/>propter sacramentum Christi &amp; Ecclesiae, quod m
+                <lb ed="#D" n="130"/>isto opere figuratum est. Quia sicut mulier de
+                late<lb ed="#D" n="131" break="no"/>re viri dormientis formata est, ita Ecclesia ex
+                sacra<lb ed="#D" n="132" break="no"/>mentis, quae de latere Christi in cruce dormientis
+                <lb ed="#D" n="133"/>profluxerunt, scilicet sanguine &amp; aqua, quibus
+                re<lb ed="#D" n="134" break="no"/>dimimur a poenis, atque abluimur a culpis. Tertiam
+                <lb ed="#D" n="135"/>rationem assignat D. Aug. loco modo citato,
+                scili<lb ed="#D" n="136" break="no"/>cet, quod ideo immisit Dominus illam extasim in
+                <lb ed="#D" n="137"/>Adam, vt soporatus obdormiret, vt sic ipsius mens
+                <lb ed="#D" n="138"/>per extasim particeps fieret tanquam angelicae
+                cu<lb ed="#D" n="139" break="no"/>riae, &amp; intrans sanctuarium Dei itelliger et
+                nouissi<lb ed="#D" n="140" break="no"/>ma. Vnde cuigilans tanquam prophetiae plenus,
+                <pb ed="#D" n="452"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>An ad fe mulierem adductam vidit, crudtanir
+                con<lb ed="#D" n="2" break="no"/>tinuo quod magnum sacramentum commendat
+                A<lb ed="#D" n="3" break="no"/>postolus ad Ephes. Hoc nunc os ex ossibus, &amp; c. De
+                <lb ed="#D" n="4"/>quo sopore Ade vide Diuum Bernardum in
+                sermo<lb ed="#D" n="5" break="no"/>ne particulari, quem composuit super illa verba:
+                <lb ed="#D" n="6"/>Immisit Dominus soporem in Adam. Vtrum vero
+                <lb ed="#D" n="7"/>A dam in illo sopore viderit diuinam essentiam,
+                in<lb ed="#D" n="8" break="no"/>fra quaest. 94, art. 1. videbimus. Ad
+                confirmatio<lb ed="#D" n="9" break="no"/>nem respondetur, quod illa costa, quae extracta est
+                <lb ed="#D" n="10"/>a viro, statim delata est ab angelis in alterum
+                lo<lb ed="#D" n="11" break="no"/>cum, vbi mulier formata est, quam ipsi angeli
+                po<lb ed="#D" n="12" break="no"/>stea adduxerunt ad Adam, &amp; eam cognouit spiritu
+                <lb ed="#D" n="13"/>prophetico esse ex se desumptam, vnde dixit: Hoc
+                <lb ed="#D" n="14"/>nunc os ex ossibus, &amp;c. Quod vero mulier formata
+                <lb ed="#D" n="15"/>sit in aliquo loco distantia viro, fatetur &amp; explicat
+                <lb ed="#D" n="16"/>Abulen. in illo Genes. 13. q. 396. &amp; 397. vbir obiter
+                <lb ed="#D" n="17"/>reprehendit opinionem illorum, qui asserunt
+                mu<lb ed="#D" n="18" break="no"/>lierem productam esse extra paradisum, &amp; postea
+                <lb ed="#D" n="19"/>introductam ab angelis &amp; adductam ad Adam.
+                Do<lb ed="#D" n="20" break="no"/>cet autem D. Thom. infra quaest. 102. arti 6. quod
+                <lb ed="#D" n="21"/>quamuis Adam productus fuerit extra paradisum,
+                <lb ed="#D" n="22"/>mulier tamen in paradiso producta est, quam
+                sen<lb ed="#D" n="23" break="no"/>tentiam expresse tenet Magister in d. 18. in
+                prin<lb ed="#D" n="24" break="no"/>cipio.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1751">
+                <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Ad septimum argumentum respondetur, quod
+                <lb ed="#D" n="26"/>de significatione vocis positae in Hebraeo. Genes. 2.
+                <lb ed="#D" n="27"/>ca loco illius, quae habetur in vulgata, scilicet,
+                co<lb ed="#D" n="28" break="no"/>sta, longam disputationem facit Lyranus ibi, qui est
+                <lb ed="#D" n="29"/>videndus. Pro nunc breuiter respondetur, quod
+                <lb ed="#D" n="30"/>nos sequimur vulgatam interpretationem iuxta
+                de<lb ed="#D" n="31" break="no"/>cretum Concilij Tridentini, secundum quam
+                expli<lb ed="#D" n="32" break="no"/>cari debet textus Hebraeus, vt diximus in 2. 2. q. 11.
+                <lb ed="#D" n="33"/>art. 2. circa secundam conclusionem. Ad primam
+                <lb ed="#D" n="34"/>confirmationem respondetur cum D. Bonauent. in
+                <lb ed="#D" n="35"/>2. d. 18. q. 1. circa finem, &amp; Alexandro Alensi in 2.
+                <lb ed="#D" n="36"/>par. q. 78. membroa, etiam in fine, costam illam, ex
+                <lb ed="#D" n="37"/>qua fuit formata Eua, non fuisse nudam, sed
+                vesti<lb ed="#D" n="38" break="no"/>ram carne, quod patet etiam ex illo Genc. 2. Os de
+                <lb ed="#D" n="39"/>ossibus meis, &amp; caro de carne mea.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1787">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundam confirmastonem respondetur,
+                <lb ed="#D" n="41"/>quod vt refert Alexander Alens. vbi supra, quidam
+                <lb ed="#D" n="42"/>dicant quod Dominus locum constae repleuit carne,
+                <lb ed="#D" n="43"/>sicut dicitur Genes 2. vnde etiam asserunt, quod
+                <lb ed="#D" n="44"/>mulier in dextera parte abundat in vna costa
+                res<lb ed="#D" n="45" break="no"/>pectu viri. Alij dicunt, quod Dominus pro costa
+                <lb ed="#D" n="46"/>illa suppleuit aliam, &amp; quod caro ponitur in illo
+                lo<lb ed="#D" n="47" break="no"/>co Genes. 2. pro costa, vt significetur affectio viri
+                <lb ed="#D" n="48"/>ad mulierem de se formatam, &amp; inclinatio amoris
+                <lb ed="#D" n="49"/>carnalis, &amp; hoc dicunt insinuare hoc nomen
+                mu<lb ed="#D" n="50" break="no"/>lier. Dicitur enim mulier secundum istos, quasi
+                mol<lb ed="#D" n="51" break="no"/>liens herum. Dicendum tamen videtur cum eodem
+                <lb ed="#D" n="52"/>Alexandro, ibi, quod locum costae repleuit
+                Domi<lb ed="#D" n="53" break="no"/>nus carne, &amp; non costa alia, vt expresse dicit
+                tex<lb ed="#D" n="54" break="no"/>tus sacer. Quod etiam dicit glossa Augustin. super
+                <lb ed="#D" n="55"/>Genes. 2. in illud; Adae autem non
+                inueniebatur<lb ed="#D" n="56" break="no"/>adiutor, &amp;c. quae glossa sumpta est ex libro 9. de
+                <lb ed="#D" n="57"/>Genes. ad liter, c. 18, vbi dicit Diuus Augustinus.
+                <lb ed="#D" n="58"/>In locum costae non costa, sed caro suppleta est. Ad
+                <lb ed="#D" n="59"/>illud autem, quod quaeritur; Quare Deus non
+                super<lb ed="#D" n="60" break="no"/>pleuit costam sed carnem. Dici potest, quod id
+                fa<lb ed="#D" n="61" break="no"/>ctum est, vt vir gereret signum, &amp; memoriale
+                for<lb ed="#D" n="62" break="no"/>mationis mulieris ex se, &amp; sic plus eam diligeret, vt
+                <lb ed="#D" n="63"/>partem sui, &amp; ipsa magis ei fieret obnoxia vt sui
+                <lb ed="#D" n="64"/>principio, &amp; quasi in membro damnificato propter
+                <lb ed="#D" n="65"/>ipsam. Et haec de ista grauissima quaestione.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b2jljj-Dd1e1848">
+              <head xml:id="dbzsth-b2jljj-Hd1e1850">Dubium 2</head>
+              <head xml:id="dbzsth-b2jljj-Hd1e1852" type="question-title">Utrum mulier formata sit ex costa viri absque aliqua additione alterius materiae</head>
+              <p xml:id="dbzsth-b2jljj-d1e1855">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo circa secundam
+                conclusio<lb ed="#D" n="67" break="no"/>nem articuli 3. Vtrum mulier formata sit ex
+                <lb ed="#D" n="68"/>costa viri absque aliqua additione alterius materiae,
+                <lb ed="#D" n="69"/>an vero formata sit cum additione alterius materiae
+                <lb ed="#D" n="70"/>ad ipsam costam:
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>Et videtur quod formata fuerit sine additione
+                <lb ed="#D" n="72"/>alicuius nouae materiae. Primo. Si Deus ad
+                forman<lb ed="#D" n="73" break="no"/>dum corpus mulieris addidisset nouam materiam,
+                <lb ed="#D" n="74"/>illud additum fuisset multo maius quam ipsa costa,
+                <lb ed="#D" n="75"/>&amp; ex consequenti potius dicendum esset, quod
+                mu<lb ed="#D" n="76" break="no"/>lier esset formata ex illa materia quam ex costa.
+                <lb ed="#D" n="77"/>Consequens est contra modum loquendi Sacrae
+                <lb ed="#D" n="78"/>scripturae &amp; Sanctorum, vt patet ex dubio
+                praece<lb ed="#D" n="79" break="no"/>denti, ergo.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1891">
+                <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Ioan, 6. multiplicauit Christus panem
+                <lb ed="#D" n="81"/>sine additione alterius materiae, saltem non constat
+                <lb ed="#D" n="82"/>de huiusmodi additione, ergo similiter
+                multiplica<lb ed="#D" n="83" break="no"/>uit costam sine additione alterius materiae.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1903">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Deus potuit producere materiam ex
+                <lb ed="#D" n="85"/>nihilo, ergo multo magis potuit ex parua materia
+                <lb ed="#D" n="86"/>efficere magnam sine additione materiae, quae
+                a<lb ed="#D" n="87" break="no"/>liunde sumatur, sed multiplicando ipsam in seipsa.
+                <lb ed="#D" n="88"/>Probatur consequentia. Quoniam maioris virtutis
+                <lb ed="#D" n="89"/>videtur esse producere rem ex nihilo, quam
+                multi<lb ed="#D" n="90" break="no"/>plicare eam iam productam.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1923">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Multiplicatio materiae, est actio
+                distin<lb ed="#D" n="92" break="no"/>cta a rarefactione &amp; additione, ergo potuit dari
+                <lb ed="#D" n="93"/>per diuinam virtutem multiplicatio sine additione,
+                <lb ed="#D" n="94"/>&amp; rarefactione. Probatur consequentia. Quomam
+                <lb ed="#D" n="95"/>ea, quae sunt distincta, possunt separari per diuinam
+                <lb ed="#D" n="96"/>virtutem. Antecedens probatur. Quoniam
+                multi<lb ed="#D" n="97" break="no"/>plicatio terminatur ad quantitatem; rarefactio
+                ve<lb ed="#D" n="98" break="no"/>ro ad qualitatem, additio autem ad' materiam.
+                <lb ed="#D" n="99"/>Constat autem ex quod. Thysico. text. 18. quod
+                actio<lb ed="#D" n="100" break="no"/>nes distinguuntur inter se penes terminos ad quos.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e1948">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="initial"/> Haec quaestio absque vlla dubitatione habet
+                <lb ed="#D" n="102"/>maximam difficultatem, quam insinuans D.
+                <lb ed="#D" n="103"/>Chrysost. homil. 15 super Genes. dicit: Magna
+                ver<lb ed="#D" n="104" break="no"/>borum vis est, &amp; omnem humanum conceptum
+                <lb ed="#D" n="105"/>transcendens, Et postea dicit: Admirabile dictum
+                <lb ed="#D" n="106"/>nostram rationem nimia excellentia vincens. In
+                <lb ed="#D" n="107"/>qua propter eius difficultatem sunt variae
+                Docto<lb ed="#D" n="108" break="no"/>rum sententiae. In primis tamen reijcienda est
+                quo<lb ed="#D" n="109" break="no"/>rundam falsa opinio, quos refert Abulens. loco
+                su<lb ed="#D" n="110" break="no"/>pra quaestione 381. qui asserebant, quod mulier
+                for<lb ed="#D" n="111" break="no"/>mata est a Deo in quantitate tam parua, sicut
+                <lb ed="#D" n="112"/>erat quantitas ipsius costae, quemadmodum
+                for<lb ed="#D" n="113" break="no"/>mari solent foetus in vtero, atque adeo nulla
+                neces<lb ed="#D" n="114" break="no"/>sitas fuit superaddendi nouam materiam. Haec
+                au<lb ed="#D" n="115" break="no"/>tem opinio est prorsus irrationabilis &amp; aliena a
+                <lb ed="#D" n="116"/>communi sententia Sanctorum &amp; doctorum, &amp;
+                <lb ed="#D" n="117"/>etiam a legitimo sensu Sacrae scripturae. Quoniam
+                <lb ed="#D" n="118"/>Sancti, &amp; Doctores vniuersi docent, quod sicut
+                <lb ed="#D" n="119"/>Adam creatus est in perfecta quantitate, vltra quam
+                <lb ed="#D" n="120"/>non creauit, ita etiam mulier in quantitate
+                perfe<lb ed="#D" n="121" break="no"/>cta producta est. Illa enim quae producuntur
+                im<lb ed="#D" n="122" break="no"/>mediate a solo Deo, producuntur in statu
+                perfe<lb ed="#D" n="123" break="no"/>cto.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2001">
+                Praeterea haec sententia ex eo aliena est a sensu
+                <lb ed="#D" n="124"/>Sacrae scripturae, quoniam Genes. 2. constat
+                mulie<lb ed="#D" n="125" break="no"/>rem illam formatam esse in adiutorium viri, &amp; ad
+                <lb ed="#D" n="126"/>opus generationis filiorum; sed in illa modica
+                quan<lb ed="#D" n="127" break="no"/>titate mulier fuisset inepta ad ministrandum viro,
+                <lb ed="#D" n="128"/>&amp; ad opus generationis, ergo. Supponimus ergo
+                <lb ed="#D" n="129"/>tanquam certissimum ez costa illa mulierem,
+                pro<lb ed="#D" n="130" break="no"/>ductam esse in quantitate maiori, quam habebat
+                <lb ed="#D" n="131"/>costa, &amp; quaerimus quomodo facta fuerit illa
+                mul<lb ed="#D" n="132" break="no"/>tiplicatio costae: An per additionem materiae, an
+                <lb ed="#D" n="133"/>per rarefactionem, aut quo alio modo? In qua re
+                <lb ed="#D" n="134"/>multi Theologi, inter quos principes sunt AEgid.
+                <lb ed="#D" n="135"/>in quodlibusz quaestione iI. &amp; Durandus d. 18. quaest.
+                <lb ed="#D" n="136"/>1. definiunt hanc quaestionem magis de possibili,
+                <lb ed="#D" n="137"/>quam de facto. &amp; opinantur Deum potuisse facere
+                <lb ed="#D" n="138"/>magnum ex paruo sine aliqua rarefactione, vel sine
+                <lb ed="#D" n="139"/>aliqua additione nouae materiae, de facto vero quie
+                <lb ed="#D" n="140"/>contigerit non aperte definiunt. Sed quoniam iuxt
+                <pb ed="#D" n="453"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>citatam saepe regulam ex Diuo Augustino lib. 2.
+                <lb ed="#D" n="2"/>super Genes. ad liter. cap. 1. in prima rerum
+                con<lb ed="#D" n="3" break="no"/>ditione non est attendendum, quid Deus potuerit
+                <lb ed="#D" n="4"/>facere, sed quid magis decens &amp; conueniens fuit,
+                <lb ed="#D" n="5"/>haec quaestio potius disputanda videtur de facto,
+                <lb ed="#D" n="6"/>quam de possibili. Nos tamen in vtroque sensu
+                <lb ed="#D" n="7"/>eam disputabimus, vt omnibus numeris absoluta
+                <lb ed="#D" n="8"/>maneat. Alij autem Theologi, quos refert Duran.
+                <lb ed="#D" n="9"/>vbi supra putant, quod non solum virtute diuina,
+                <lb ed="#D" n="10"/>sed virtute etiam naturae fieri potest, vt paruum fiat
+                <lb ed="#D" n="11"/>magnum absque rarefactione aut additione,
+                quo<lb ed="#D" n="12" break="no"/>rum argumentum (quod adducit Durandus) non
+                <lb ed="#D" n="13"/>refero, quia friuolum est, &amp; bene soluitur ab ipso
+                <lb ed="#D" n="14"/>Durando. Loquentes autem de facto, quomodo
+                <lb ed="#D" n="15"/>multiplicata fuerit costa ista in quantitatem
+                mulie<lb ed="#D" n="16" break="no"/>ri debitam, multi Theologi absolute docent
+                sen<lb ed="#D" n="17" break="no"/>tentiam, quam D. Thom. reprobat hic ad primum,
+                <lb ed="#D" n="18"/>quod Deus de sola ipsius coste substantia, sine
+                om<lb ed="#D" n="19" break="no"/>ni extrinseco additamento, per suam
+                omnipoten<lb ed="#D" n="20" break="no"/>tiam, semetipsa multiplicata, mulieris corpus fecit,
+                <lb ed="#D" n="21"/>eo sane miraculo, quo postea de quinque panibus
+                <lb ed="#D" n="22"/>a Iesu caelesti benedictione multiplicatis quinque
+                <lb ed="#D" n="23"/>millia hominum satiata sunt. Quam sententiam
+                <lb ed="#D" n="24"/>expresse docet Magister Sententiarum in d. 18. C. 5.
+                <lb ed="#D" n="25"/>&amp; in eandem sententiam adducitur communiter
+                <lb ed="#D" n="26"/>Hugo de Sancto Victore li. I. de sacramentis par.
+                <lb ed="#D" n="27"/>6. c. 37. Idem tenet Henric. quodlibus 7. quaestione
+                <lb ed="#D" n="28"/>9. quamuis etiam iste potius videatur definire de
+                <lb ed="#D" n="29"/>possibili, quam de facto. Lyranus etiam super ca.
+                <lb ed="#D" n="30"/>2. Genes. dicit esse sententiam magis conformem
+                <lb ed="#D" n="31"/>textui, quod mulier fuerit formata ex costa Adae
+                <lb ed="#D" n="32"/>sine additione materiae. Aliqui ex iunioribus
+                do<lb ed="#D" n="33" break="no"/>cent hanc sententiam non esse ita intelligibilem,
+                si<lb ed="#D" n="34" break="no"/>cut est opposita, imo vero esse asperrimam
+                intelle<lb ed="#D" n="35" break="no"/>ctu; nihilominus dicunt illam esse magis consonam
+                <lb ed="#D" n="36"/>Sacrae scripturae &amp; autoritati Sanctorum. Et ratio
+                <lb ed="#D" n="37"/>istorum est, quoniam Scriptura &amp; Sancti
+                simplici<lb ed="#D" n="38" break="no"/>ter asserunt mulierem formatam esse ex costa,
+                nul<lb ed="#D" n="39" break="no"/>la facta mentione de additione alterius materiae.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2129">
+                <lb ed="#D" n="40"/>At vero Sanctus Thomas oppositam sententiam
+                <lb ed="#D" n="41"/>tenet; quod mulier producta est ex costa viri per
+                <lb ed="#D" n="42"/>additionem nouae materiae. Consentit cum D. Tho.
+                <lb ed="#D" n="43"/>Gregorius in illa distinct. 18. quaestione vnica,
+                con<lb ed="#D" n="44" break="no"/>clusione 4. Abulens. Genes. 15, quaestione 383.
+                Dio<lb ed="#D" n="45" break="no"/>nys. Carthus in 2. distinctione 18. quaestione1. &amp;
+                <lb ed="#D" n="46"/>plures alij Doctores. Alij autem Theologi
+                proble<lb ed="#D" n="47" break="no"/>matice respondent, &amp; defendunt vtramque
+                sen<lb ed="#D" n="48" break="no"/>tentiam tanquam probabilem. Ita respondet
+                Ri<lb ed="#D" n="49" break="no"/>cardus in illa distinct. 18. art. 1. q. 1. ad sextum, &amp;
+                <lb ed="#D" n="50"/>multo copiosius Gabr cadem q. vnica art. 3, dub.
+                <lb ed="#D" n="51"/>1. Pro decisione tamen, &amp; defensione D. Thom. sit
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2158">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="53"/>Loquendo naturaliter impossibile est
+                mate<lb ed="#D" n="54" break="no"/>riam, quae est sub aliqua quantitate, effici maiorem,
+                <lb ed="#D" n="55"/>nisi aut per rarefactionem, aut per additionem
+                no<lb ed="#D" n="56" break="no"/>uae materiae. Hanc conclusionem certam existimo,
+                <lb ed="#D" n="57"/>&amp; eam satis probat Soncin. in 8. Metaphy. q. 4. vbi
+                <lb ed="#D" n="58"/>multa dicit ad nostram quaestionem pertinentia, &amp;
+                <lb ed="#D" n="59"/>eius certitudo amplius patebit ex probationibus
+                <lb ed="#D" n="60"/>sequentium conclusionum.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2181">
+                <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="initial"/> SEGVNDA CONCLVSIO.
+                <lb ed="#D" n="62"/>Loquendo etiam de potentia Dei absoluta
+                pu<lb ed="#D" n="63" break="no"/>to fieri non posse, vt paruum fiat magnum nisi per
+                <lb ed="#D" n="64"/>rarefactionem aut per additionem nouae materiae.
+                <lb ed="#D" n="65"/>Probatur ista conclusio. Id, quod implicat
+                contra<lb ed="#D" n="66" break="no"/>dictionem, per nullam potentiam fieri potest, sed
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="67"/>oppositum huius conclusionis implicat
+                contradi<lb ed="#D" n="68" break="no"/>ctionem, ergo. Maior supra probata est quaest. 25.
+                <lb ed="#D" n="69"/>Minor autem probari potest omnibus rationibus,
+                <lb ed="#D" n="70"/>quas adducemus pro3. conclusione, quae illam
+                mi<lb ed="#D" n="71" break="no"/>norem euidenter mihi concludere videntur.
+                Con<lb ed="#D" n="72" break="no"/>firmatur. Nam fieri non potest, vt duae
+                contradi<lb ed="#D" n="73" break="no"/>ctoriae sint verae, sed ponere materiam multiplicari
+                <lb ed="#D" n="74"/>sine additione nouae materiae, vel absque
+                rarefa<lb ed="#D" n="75" break="no"/>ctione, est ponere contradictoria simul, scilicet
+                <lb ed="#D" n="76"/>diffinitionem absque diffinito, vt hic expresse ait
+                <lb ed="#D" n="77"/>S. Tho. ergo.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2225">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2231">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Ex costa facta est mulier per additionem nouae
+                <lb ed="#D" n="80"/>materiae. Conclusio est Diui Thomae, &amp; sequitur
+                <lb ed="#D" n="81"/>ex praecedenti. Et probatur primo. Nam cum illa
+                <lb ed="#D" n="82"/>costa non haberet materiam sufficientem ad corpus
+                <lb ed="#D" n="83"/>mulieris, debuit multiplicari; sed non est
+                multipli<lb ed="#D" n="84" break="no"/>cata perrarefactionem cum talis rarefactio nullo
+                <lb ed="#D" n="85"/>modo deceret corpus mulieris, ergo per
+                additio<lb ed="#D" n="86" break="no"/>nem nouae materiae. Patet consequentia. Quia
+                nul<lb ed="#D" n="87" break="no"/>lo alio modo poterat multiplicari. Secundo
+                pro<lb ed="#D" n="88" break="no"/>batur ratione Diui Thomae. Nullo modo potest
+                in<lb ed="#D" n="89" break="no"/>telligi multiplicatio materiae, eadem materia
+                ma<lb ed="#D" n="90" break="no"/>nente &amp; sine alia additione, nisi per hoc quod illa
+                <lb ed="#D" n="91"/>materia, quae manet, accipiat maiores dimensiones
+                <lb ed="#D" n="92"/>quantitatis, quod est ipsam rarefieri, vt constat ex
+                <lb ed="#D" n="93"/>doctrina Aristotelis a. Physicorum text. 84. Haec
+                <lb ed="#D" n="94"/>autem rarefactio nunquam apparuit in corpore
+                <lb ed="#D" n="95"/>mulieris, neque conueniebat vt appareret, vt iam
+                <lb ed="#D" n="96"/>dictum est, ergo manifestum est factam esse
+                addi<lb ed="#D" n="97" break="no"/>tionem materiae. Ad hoc argumentum respondet
+                <lb ed="#D" n="98"/>Durandus vbi supra, negando, quod rarefieri sit,
+                <lb ed="#D" n="99"/>manente eadem materia maiores dimensiones
+                <lb ed="#D" n="100"/>quantitatis accipere, quod &amp; probat argumento
+                <lb ed="#D" n="101"/>4. a nobis proposito, &amp; praeterea. Quia sequeretur,
+                <lb ed="#D" n="102"/>inquit, quod vbi non esset materia, non posset esse
+                <lb ed="#D" n="103"/>rarefactio, quod tamen est falsum: siquidem Deus
+                <lb ed="#D" n="104"/>posset rarefacere albedinem, quae est in sacramento
+                <lb ed="#D" n="105"/>Eucharistae, licet ibi nulla sit materia.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2293">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Sed certe in hac re nullo modo audiendus est
+                <lb ed="#D" n="107"/>Durandus; etenim praeterquam quod in hac parte
+                <lb ed="#D" n="108"/>expresse deserit Aristotelem in loco modo citato,
+                <lb ed="#D" n="109"/>de quo vide quae diximus copiose in 1. lib. de
+                Ge<lb ed="#D" n="110" break="no"/>neratione capite quinto quaestione n cuius
+                senten<lb ed="#D" n="111" break="no"/>tia est contra Diuum Augustinum, qui disputans
+                <lb ed="#D" n="112"/>contra Tertullianum asserentem animam esse
+                cor<lb ed="#D" n="113" break="no"/>pus, &amp; ex semine humano in magnitudinem suam
+                <lb ed="#D" n="114"/>crescere sine additione nouae substantiae, inter alia
+                <lb ed="#D" n="115"/>contra ipsum ait: l. 10. de Genes. ad lit. capitu.
+                <lb ed="#D" n="116"/>vltim. in fin. Quid absurdius, quam putare
+                vl<lb ed="#D" n="117" break="no"/>lum esse corpus manente suae naturae quantitate,
+                <lb ed="#D" n="118"/>quod vndique crescat, nisi rarescat? Quomodo
+                <lb ed="#D" n="119"/>igitur implebit anima ex illa stilla seminis
+                magnitu<lb ed="#D" n="120" break="no"/>dinem corporis, quod animat, si &amp; ipsa corpus est,
+                <lb ed="#D" n="121"/>cuius substantia nullo accessu crescat? Quomodo,
+                <lb ed="#D" n="122"/>inquam, implebit carnem quam viuificat, nisi
+                tan<lb ed="#D" n="123" break="no"/>to rarior fuerit, quanto grandius quod
+                animad<lb ed="#D" n="124" break="no"/>uertit? Haec Diuus Augustinus. Neque vero ex hoc
+                <lb ed="#D" n="125"/>sequitur, vt Durandus vult, quod in sacramento
+                <lb ed="#D" n="126"/>Eucharistiae non possint raretieri accidentia. Nam
+                <lb ed="#D" n="127"/>licet ibi non sit materia, est tamen quantitas, quae
+                <lb ed="#D" n="128"/>gerit vicem materiae, ratione cuius quantitatis
+                pos<lb ed="#D" n="129" break="no"/>sunt accidentia maiores dimensiones accipere, ac
+                <lb ed="#D" n="130"/>per consequens rarefieri. De quo vide Sanctum Thomam in
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2351">
+                <lb ed="#D" n="131"/>5. par. quaest. 97, artic. 2. ad tertium.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2356">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> Relicto ergo Durando probatur conclusio
+                ter<lb ed="#D" n="133" break="no"/>tio Si nihil materiae superadditum esset costae, sed
+                <lb ed="#D" n="134"/>illa in se esset multiplicata: sequitur, quod corpus
+                <pb ed="#D" n="454"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>formatum non esset maius ipsam costa, nisi tantum!
+                <lb ed="#D" n="2"/>per extensionem earundem partium: consequens
+                <lb ed="#D" n="3"/>est falsum, ergo. Probatur minor. Quoniam tunc
+                <lb ed="#D" n="4"/>corpus mulieris non fuisset maius substantialiter
+                <lb ed="#D" n="5"/>ipsa costa, &amp; ex consequenti illud corpus non esset
+                <lb ed="#D" n="6"/>ita perfectum substantialiter, sicut corpora aliarum
+                <lb ed="#D" n="7"/>mulierum, quod tamen est manifeste falsum.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2386">
+                Quar<lb ed="#D" n="8" break="no"/>to probatur. Aut tota materia costae fuit, v. gratia. in
+                <lb ed="#D" n="9"/>brachio, aut non. Hoc secundum non potest dici,
+                <lb ed="#D" n="10"/>quoniam brachium multo amplius habet de
+                mate<lb ed="#D" n="11" break="no"/>ria substantiali, quam ipsa costa. Quod autem non
+                <lb ed="#D" n="12"/>possit dici primum, probatur Quia si tota illa
+                ma<lb ed="#D" n="13" break="no"/>teria fuit in brachio, nihil illius fuit in capite aut in
+                <lb ed="#D" n="14"/>pedibus, ergo in capite &amp; in pedibus fuit alia
+                mate<lb ed="#D" n="15" break="no"/>ria, quae superaddita est costae. Ad hoc
+                argumen<lb ed="#D" n="16" break="no"/>tum si quis respondeat, totam materiam costae
+                fuis<lb ed="#D" n="17" break="no"/>se in brachio, &amp; totam in capite &amp;c. Haec solutio
+                <lb ed="#D" n="18"/>est impossibilis. Primo. Quia sequeretur quod
+                bra<lb ed="#D" n="19" break="no"/>chium non esset aliquid distinctum a capite, cum
+                <lb ed="#D" n="20"/>vtrobique sit eadem numero materia &amp; eadem
+                for<lb ed="#D" n="21" break="no"/>ma. Secundo. Quoniam cum materia costae sit
+                <lb ed="#D" n="22"/>quantitatiue in corpore mulieris; sequeretur quod
+                <lb ed="#D" n="23"/>eadem numero materia corporea &amp; quanta, esset in
+                <lb ed="#D" n="24"/>diuersis locis circunscriptiue, quod tamen (saltem
+                <lb ed="#D" n="25"/>de potentia ordinaria) reputatur impossibile ab
+                om<lb ed="#D" n="26" break="no"/>nibus Theologis, &amp; aD. Th. etiam de potentia
+                ab<lb ed="#D" n="27" break="no"/>soluta.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2433">
+                Quinto probatur. Quoniam licet de
+                poten<lb ed="#D" n="28" break="no"/>tia Dei absoluta alicui concederemus probabile
+                <lb ed="#D" n="29"/>esse, quod Deus posset multiplicare materiam sine
+                <lb ed="#D" n="30"/>noua additione, (cuius tamen contrarium nos
+                as<lb ed="#D" n="31" break="no"/>seruimus in secunda conclusione) tamen de
+                poten<lb ed="#D" n="32" break="no"/>tia ordinaria, secundum quam Deus semper
+                opera<lb ed="#D" n="33" break="no"/>tur, videtur id prorsus improbabile, &amp; multo
+                ma<lb ed="#D" n="34" break="no"/>gis de facto, cum id sit contra ordinem naturae, vt
+                <lb ed="#D" n="35"/>patet ex prima conclusione, ergo.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2453">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Quod si quis roget, quo pacto fit ista additio
+                <lb ed="#D" n="37"/>nouae materiae, an per creationem ex nihilo, an
+                ve<lb ed="#D" n="38" break="no"/>ro per conuersionem praeexistentis materiae?
+                Res<lb ed="#D" n="39" break="no"/>pondetur &amp; sit
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2465">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="centred"/> QVARTA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2471">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> In hac re ex D. Th. nihil habemus certum, sed
+                <lb ed="#D" n="42"/>vtramque partem probabiliter proponit. Verum est
+                <lb ed="#D" n="43"/>tamen, quod in 2. d. 18. q. 1. art. 1. videtur docere,
+                <lb ed="#D" n="44"/>quod illa additio materiae facta est per
+                conuersio<lb ed="#D" n="45" break="no"/>nem materiae praeexistentis. Et ira tenet autor
+                tabu<lb ed="#D" n="46" break="no"/>lae aureae in dubio 968. At vero hic ad primum
+                do<lb ed="#D" n="47" break="no"/>cet contrarium scilicet probabilius esse, quod illa
+                addi<lb ed="#D" n="48" break="no"/>tio facta sit per creationem nouae materiae.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2492">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Sed rogat Abulens: Gen. 13. q. 385. An ista
+                ad<lb ed="#D" n="50" break="no"/>ditio materiae ita sit intelligenda, quod materia
+                su<lb ed="#D" n="51" break="no"/>peraddita conuersa sit primo in ipsam costam, &amp;
+                de<lb ed="#D" n="52" break="no"/>inde ex illa materia, formata sit mulier? An vero
+                <lb ed="#D" n="53"/>ita sit intelligendum, quod ex ipsa costa &amp; materia
+                <lb ed="#D" n="54"/>superaddita formauerit Deus immediate corpus
+                <lb ed="#D" n="55"/>mulieris, non praecedente prima conuersione
+                ma<lb ed="#D" n="56" break="no"/>teriae in costam? Et quamuis vterque modus
+                dicen<lb ed="#D" n="57" break="no"/>di sit probabilis, tamen Abul potius eligit primum
+                <lb ed="#D" n="58"/>modum, &amp; videtur illi fauere (quamuis non
+                ex<lb ed="#D" n="59" break="no"/>presse) D. Tho. in illa di. 18. q. 1. ar. 1. ad secundum.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2519">
+                <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum argumentum respondetur primo.
+                <lb ed="#D" n="61"/>quod si est vera haec doctrina, quam modo
+                <lb ed="#D" n="62"/>attulimus ex Abulens. facilis est solutio &amp; clara,
+                <lb ed="#D" n="63"/>quod idcirco mulier dicitur esse producta ex costa,
+                <lb ed="#D" n="64"/>potius quam ex illa materia addita, quoniam illa
+                <lb ed="#D" n="65"/>materia superaddita conuersa est primo in costam,
+                <lb ed="#D" n="66"/>&amp; dein le ex tota ipsa costa, formata est mulier.
+                Ni<lb ed="#D" n="67" break="no"/>hilominus tamen respondetur secundo communi
+                <lb ed="#D" n="68"/>solutione, negando consequentiam, Quoniam illa
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>costa, quamuis fuerit minor secundum quantitatem,
+                <lb ed="#D" n="70"/>fuit tamen fundamentum &amp;principium
+                aedificatio<lb ed="#D" n="71" break="no"/>nis mulieris, &amp; hac ratione potius dicitur mulier
+                <lb ed="#D" n="72"/>producta ex costa, quam ex materia superaddita.
+                <lb ed="#D" n="73"/>Quemadmodum arbor dicitur fieri ex semine,
+                po<lb ed="#D" n="74" break="no"/>¡tius quam ex materia nutrimenti, quae postea
+                su<lb ed="#D" n="75" break="no"/>peradditur, &amp; animal ex femines ita in proposito.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2560">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur ex mente D. Tho
+                <lb ed="#D" n="77"/>hic &amp; expressius in 3. par. q. 44. ar. 4. ad quartum,
+                <lb ed="#D" n="78"/>negando antecedens; imo vero multiplicatio
+                pa<lb ed="#D" n="79" break="no"/>num facta est per additionem nouae materiae, siue illa
+                <lb ed="#D" n="80"/>additio facta sit per creationem nouae materiae,
+                si<lb ed="#D" n="81" break="no"/>ue per additionem iam praeexistentis. Quamuis
+                <lb ed="#D" n="82"/>quod attinet ad istam multiplicationem panum
+                ex<lb ed="#D" n="83" break="no"/>presse dicat S. Tho. in 3. par. vbi supra, quod non
+                <lb ed="#D" n="84"/>est facta per modum creationis, sed per additionem
+                <lb ed="#D" n="85"/>extraneae materiae in panes conuersae. Quod &amp;
+                pro<lb ed="#D" n="86" break="no"/>bat ex D. Augu. to. 6. tract. 24. Ioan. dicente, quod
+                <lb ed="#D" n="87"/>ille in manibus suis multiplicauit panes, qui de
+                pau<lb ed="#D" n="88" break="no"/>cis granis creat segetes. Certum est autem segetes
+                pro<lb ed="#D" n="89" break="no"/>duci per additionem &amp; conuersionem materiae
+                nutri<lb ed="#D" n="90" break="no"/>menti iam praeexistentis. Vide Lyranum. Matt. 14.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2596">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium concesso antecedenti negatur
+                con<lb ed="#D" n="92" break="no"/>sequentia. Et ratio discriminis est. Quoniam Deus
+                <lb ed="#D" n="93"/>de nihilo potest creare materiam aut paruam aut
+                <lb ed="#D" n="94"/>magnam, sicut ipse voluerit, vt constat ex
+                supradi<lb ed="#D" n="95" break="no"/>ctis quaest. 44. &amp; 45. at vero quod ex materia
+                prae<lb ed="#D" n="96" break="no"/>existenti faciat corpus substantialiter maius
+                absgad<lb ed="#D" n="97" break="no"/>ditione nouae materiae, D. Th. &amp; nos cum illo
+                repu<lb ed="#D" n="98" break="no"/>tamus omnino inintelligibile &amp; impossibile. Hoc.
+                <lb ed="#D" n="99"/>n. nihil aliud esse videtur, quam quod materiam
+                fa<lb ed="#D" n="100" break="no"/>ciat maiorem, sine materia, &amp; absque rarefactione.
+                <lb ed="#D" n="101"/>Quod, quis non videat impossibile esse?
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2623">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, transeat antecedens,
+                <lb ed="#D" n="103"/>&amp; negatur consequentia. Ratio est. Quoniam, vt
+                <lb ed="#D" n="104"/>D. Tho. docet in ipsa solutione ad primum,
+                impos<lb ed="#D" n="105" break="no"/>sibile est eandem substantiam corpoream
+                multipli<lb ed="#D" n="106" break="no"/>cari nisi aut substantialiter per additionem nouae
+                <lb ed="#D" n="107"/>materiae, aut accidentaliter, ex hoc quod eadem
+                <lb ed="#D" n="108"/>materia accipiat maiores dimensiones, quod est
+                ip<lb ed="#D" n="109" break="no"/>sam rarefieri. Cum ergo illa materia costae, ex qua
+                <lb ed="#D" n="110"/>formata est mulier, facta fuerit maior
+                substantiali<lb ed="#D" n="111" break="no"/>ter, consequens est manifestum, quod necessario
+                <lb ed="#D" n="112"/>interuenit ibi additio nouae materiae.
+              </p>
+              <p xml:id="dbzsth-b2jljj-d1e2650">
+                <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="initial"/> Hic solent disputare Theologi; Vtrum ex illa
+                <lb ed="#D" n="114"/>costa Adae producta fuerit mulier secundum
+                <lb ed="#D" n="115"/>rationem seminalemoccasione cuius in d. 18. agunt
+                <lb ed="#D" n="116"/>multa de rationibus seminalibus. Sed de illis in
+                <lb ed="#D" n="117"/>praesenti non est locus disputandi, proprius locus
+                <lb ed="#D" n="118"/>est infra quaest. 115. arti. 2. Ad quaestionem autem,
+                <lb ed="#D" n="119"/>ex mente D. Aug. lib. 9. de Genes. ad lite cap. 18.
+                <lb ed="#D" n="120"/>&amp; 19. respondetur negatiue. Cuius ratio ctiam est,
+                <lb ed="#D" n="121"/>quia per nullum agens naturale ex potentia
+                mate<lb ed="#D" n="122" break="no"/>riae poterat educi corpus mulieris, ac per
+                conse<lb ed="#D" n="123" break="no"/>quens non erat in illa secundum rationem
+                semina<lb ed="#D" n="124" break="no"/>lem. Hoc ipsum patet ratione D. Thom. in arti.
+                <lb ed="#D" n="125"/>sequenti in corpore, &amp; ad tertium, vide D.
+                Bona<lb ed="#D" n="126" break="no"/>uentu. quaestione 2. illius distinct. 18.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2jljj-Dd1e2687">
+          <head xml:id="dbzsth-b2jljj-Hd1e2689">Articulus 4</head>
+          <head xml:id="dbzsth-b2jljj-Hd1e2691" type="question-title">Utrum mulier fuerit immediate formata a Deo</head>
+          <p xml:id="dbzsth-b2jljj-d1e2694">
+            <lb ed="#D" n="127"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="128"/>Vtrum mulier fuerit immediate formata a Deo?
+          </p>
+          <div xml:id="dbzsth-b2jljj-Dd1e2701">
+            <head xml:id="dbzsth-b2jljj-Hd1e2703">Summa textus</head>
+            <p xml:id="dbzsth-b2jljj-d1e2705">
+              <lb ed="#D" n="129"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2jljj-d1e2710">
+              <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua, de qua vide Diuum
+              Au<lb ed="#D" n="131" break="no"/>gustin. lib. 9 Genes. capi. 16. &amp; 17. Alexandrum
+              <lb ed="#D" n="132"/>Elensem secunda parte questio. 88, membrey.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

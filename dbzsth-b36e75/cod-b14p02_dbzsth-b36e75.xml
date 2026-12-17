@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 119</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 119</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="568"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b36e75"><!-- p1q119 -->
+        <head xml:id="dbzsth-b36e75-Hd1e101">Quaestio 119</head>
+        <head xml:id="dbzsth-b36e75-Hd1e103" type="question-title">De propagatione hominis quantum ad corpus</head>
+        <p xml:id="dbzsth-b36e75-d1e106">
+          <lb ed="#D" n="5"/>QVAESTIO CXIX.
+          <lb ed="#D" n="6"/>De Propagatione hominis
+          <lb ed="#D" n="7"/>quantum ad corpus.
+        </p>
+        <p xml:id="dbzsth-b36e75-d1e115">
+          <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> Deinde considerandum est de propagatione
+          <lb ed="#D" n="9"/>hominis quantum ad corpus.
+        </p>
+        <div xml:id="dbzsth-b36e75-Dd1e123">
+          <head xml:id="dbzsth-b36e75-Hd1e125">Articulus 1</head>
+          <head xml:id="dbzsth-b36e75-Hd1e127" type="question-title">Utrum aliquid de alimento convertatur in veritatem humanae naturae</head>
+          <p xml:id="dbzsth-b36e75-d1e130">
+            <lb ed="#D" n="10"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="11"/>Vtrum aliquid de alimento conuertatur in
+            <lb ed="#D" n="12"/>veritatem humanae naturae?
+          </p>
+          <div xml:id="dbzsth-b36e75-Dd1e139">
+            <head xml:id="dbzsth-b36e75-Hd1e141">Summa textus</head>
+            <p xml:id="dbzsth-b36e75-d1e143">
+              <lb ed="#D" n="13"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b36e75-d1e148">
+              <lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b36e75-Dd1e155">
+            <head xml:id="dbzsth-b36e75-Hd1e157">Commentarium</head>
+            <p xml:id="dbzsth-b36e75-d1e159">
+              <lb ed="#D" n="15"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b36e75-d1e164">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="initial"/> De haec re multa diximus in li. 1. de Gener. &amp;
+              <lb ed="#D" n="17"/>corruptione c. 5. q 8. &amp; deinceps. Irem
+              quo<lb ed="#D" n="18" break="no"/>modo maneat idem homo numero senex qui fuit
+              <lb ed="#D" n="19"/>iuuenis facta commutatione materiae, late
+              dispu<lb ed="#D" n="20" break="no"/>tauimus vbi supra q. 3. vbi per multos articulos
+              dis<lb ed="#D" n="21" break="no"/>putauimus de principio indiuiduationis. De qua re
+              <lb ed="#D" n="22"/>vide Sonzin q. 33. lib. 7. metaphy &amp; Soto lib. 7.
+              <lb ed="#D" n="23"/>Sumulatum c. 8. &amp; in Logica. q. vnica super c. 3.
+              <lb ed="#D" n="24"/>praedicabilium, vbi mutauit sententiam quam
+              ha<cb ed="#D" n="b"/><lb ed="#D" n="25" break="no"/>puit in Sumulis, &amp; tenet quod esset idem homo si
+              <lb ed="#D" n="26"/>Deus reproduceret materiam iuuenis &amp;
+              informa<lb ed="#D" n="27" break="no"/>retur cadem anima, sed plura disputat in 4. sent. d.
+              <lb ed="#D" n="28"/>44. q. i. vbi D. Th. &amp; Scholastici multa dicunt de
+              <lb ed="#D" n="29"/>identitate corporum resurgentium in nouissimo
+              <lb ed="#D" n="30"/>die.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b36e75-Dd1e204">
+          <head xml:id="dbzsth-b36e75-Hd1e206">Articulus 2</head>
+          <head xml:id="dbzsth-b36e75-Hd1e208" type="question-title">Utrum semen sit de superfluo alimenti</head>
+          <p xml:id="dbzsth-b36e75-d1e211">
+            <lb ed="#D" n="31"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="32"/>Vtrum semen sit de superfluo alimenti?
+          </p>
+          <div xml:id="dbzsth-b36e75-Dd1e218">
+            <head xml:id="dbzsth-b36e75-Hd1e220">Summa textus</head>
+            <p xml:id="dbzsth-b36e75-d1e222">
+              <lb ed="#D" n="33"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b36e75-d1e227">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est. Semen est ex superfluo alimenti,
+              <lb ed="#D" n="35"/>quod non est determinatum ad substantiam alicuius,
+              <lb ed="#D" n="36"/>partis, sed in potentia ad quamuis partem.
+              <lb ed="#D" n="37"/>Secunda ronclusio. Quando D. August. &amp; Theologi
+              <lb ed="#D" n="38"/>aiunt Christum Dominum fuisse in Adam, ita sunt
+              ex<lb ed="#D" n="39" break="no"/>plicandi, videlicet, quia materia corporis Christi quam
+              vir<lb ed="#D" n="40" break="no"/>go ministrauit, deriuata est ab Adam, non autem virtus
+              <lb ed="#D" n="41"/>actiua ad formandum corpus. Haec enim non fuit nisi ipse
+              <lb ed="#D" n="42"/>Spiritus sanctus.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b36e75-Dd1e251">
+            <head xml:id="dbzsth-b36e75-Hd1e253">Commentarium</head>
+            <p xml:id="dbzsth-b36e75-d1e255">
+              <lb ed="#D" n="43"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b36e75-d1e260">
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="initial"/> Dubium valde physicum &amp; medicorum
+              pro<lb ed="#D" n="45" break="no"/>prium disputari potest in hoc loco, An semen
+              <lb ed="#D" n="46"/>fiat per resolutionem partium corporis, an vero sit
+              <lb ed="#D" n="47"/>superfluum alimenti, quod nondum conuersum est
+              <lb ed="#D" n="48"/>in substantiam animalis? sed haec disputatio merito
+              <lb ed="#D" n="49"/>a Theologo relinquitur, eo quod propria sit
+              medi<lb ed="#D" n="50" break="no"/>corum, atque hactenus de Commentarijs in
+              Pri<lb ed="#D" n="51" break="no"/>mam Partem dicta sufficiant. Quae omnia vtinam
+              <lb ed="#D" n="52"/>in gloriam Dei &amp; scholae Theologorum vtilitatem
+              <lb ed="#D" n="53"/>cedant. Nos vero in multis defecisse pro materiae
+              <lb ed="#D" n="54"/>dignitate libenter fatemur, libenterque veniam
+              pe<lb ed="#D" n="55" break="no"/>timus. Caeterum vniuersa quae dixi correctioni
+              sa<lb ed="#D" n="56" break="no"/>crosanctae matris Ecclesiae subijcio.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

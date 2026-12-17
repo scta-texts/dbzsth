@@ -1,0 +1,946 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 46</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 46</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="439"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a38pbf"><!-- p1q46 -->
+        <head xml:id="dbzsth-a38pbf-Hd1e101">Quaestio 46</head>
+        <head xml:id="dbzsth-a38pbf-Hd1e103" type="question-title">De principio durationis rerum creaturarum</head>
+        <p xml:id="dbzsth-a38pbf-d1e106">
+          <lb ed="#D" n="69"/>QVAESTIO XLVI.
+          <lb ed="#D" n="70"/>De principio durationis rerum
+          <lb ed="#D" n="71"/>creaturarum.
+        </p>
+        <div xml:id="dbzsth-a38pbf-Dd1e115">
+          <head xml:id="dbzsth-a38pbf-Hd1e117">Articulus 1</head>
+          <head xml:id="dbzsth-a38pbf-Hd1e119" type="question-title">Utrum universitas creaturarum semper fuerit</head>
+          <p xml:id="dbzsth-a38pbf-d1e122">
+            <lb ed="#D" n="72"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="73"/>Vtrum vniuersitas creaturarum semper fuerit?
+          </p>
+          <div xml:id="dbzsth-a38pbf-Dd1e129">
+            <head xml:id="dbzsth-a38pbf-Hd1e131">Summa textus</head>
+            <p xml:id="dbzsth-a38pbf-d1e133">
+              <lb ed="#D" n="74"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e138">
+              <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Nihil prater Deum fuit
+              <lb ed="#D" n="76"/>ab aeterno. Ista conclusio non probatur: est
+              <lb ed="#D" n="77"/>enim anticulus fidei ut articulo sequenti
+              <lb ed="#D" n="78"/>docet D. Thom,
+              <lb ed="#D" n="79"/>Secunda Conclusio, Haec assertio non est
+              <lb ed="#D" n="80"/>impossibilis. Ratio est, voluntas Dei est causa rerum, sed
+              <lb ed="#D" n="81"/>non est necessarium absolute loquendo Deum velle aliquid
+              <lb ed="#D" n="82"/>nisi seipsum, ergo non est necessarium quod mandus fuerit
+              <lb ed="#D" n="83"/>semper, sed eatenus est, quatenus vult Deus illum esse.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e161">
+              <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Tertia Conclusio. Non potest demonstrari mundum
+              sem<lb ed="#D" n="85" break="no"/>per fuisse, nec Arist. hoc demonstrauit.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a38pbf-Dd1e170">
+            <head xml:id="dbzsth-a38pbf-Hd1e172">Commentarium</head>
+            <p xml:id="dbzsth-a38pbf-d1e174">
+              <lb ed="#D" n="86"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e179">
+              <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo notandum est, quod sententia
+              <lb ed="#D" n="88"/>Arist. asserentis mundum secundum omnes sui
+              <lb ed="#D" n="89"/>partes principales &amp; secundum omnes species
+              re<lb ed="#D" n="90" break="no"/>rum fuisse ab aeterno recepta fuit communiter a
+              <lb ed="#D" n="91"/>grauissimis Philosophis. Caeterum alipetiam
+              gra<lb ed="#D" n="92" break="no"/>uissimi Philosophi commentati suntmateriam
+              pri<lb ed="#D" n="93" break="no"/>mam ab aeterno fuisse productam, ex qua postea in
+              <lb ed="#D" n="94"/>tempore productum fuit totum vniuersum. De
+              <lb ed="#D" n="95"/>his erroribus. Philosophorum vide D. Tho. lib. 1.
+              <lb ed="#D" n="96"/>cont. gent. a ca. 33. vsque ad 39. sed praecipue c. 38.
+              <lb ed="#D" n="97"/>circa finem, &amp; Albertum Magnum in 2. parte de
+              <lb ed="#D" n="98"/>mirabili scientia Dei tractatu primo, referentem
+              <lb ed="#D" n="99"/>sententias vatum, Poetatum ac Philosophorum.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e211">
+              <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Nota etiam omnia argumenta huius articuli
+              <lb ed="#D" n="101"/>cum eorum solutionibus, quoniam sunt praecipua
+              <lb ed="#D" n="102"/>argumenta Philosophorum &amp; aliorum qui
+              erraue<lb ed="#D" n="103" break="no"/>runt circa mundi productionem.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e223">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Aduersus omnes Philosophorum errores
+              sta<lb ed="#D" n="105" break="no"/>tuenda est veritas fidei, quae docet mundum
+              quo<lb ed="#D" n="106" break="no"/>ad omnes sui partes &amp; etiam quantum ad
+              mate<lb ed="#D" n="107" break="no"/>riam primam, non ab aeterno sed in tempore
+              fuis<lb ed="#D" n="108" break="no"/>se productum. Constat haec veritas ex scripturis
+              <lb ed="#D" n="109"/>sanctis Genes. 1. In principio creauit Deus &amp;c.
+              <lb ed="#D" n="110"/>Prouer. 8. Dominus possedit me &amp;c. antequam
+              <lb ed="#D" n="111"/>quicquam faceret. Ioan. 17. Clarifica me Pater
+              cla<lb ed="#D" n="112" break="no"/>ritate quam habui apud temetipsum priusquam
+              <pb ed="#D" n="440"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>mundus fieret. Diffinitur ctiam haec veritas in
+              <lb ed="#D" n="2"/>Concilio Lateranensi. I. &amp; refertur in cap
+              firmi<lb ed="#D" n="3" break="no"/>ter de summa Trinitate. Deus (inquit) ab initio
+              <lb ed="#D" n="4"/>temporis vtranque &amp;c. Congruentiae optimae
+              pro<lb ed="#D" n="5" break="no"/>pter quas Deus non ab aeterno, sed in tempore
+              <lb ed="#D" n="6"/>creauit mundum colliguntur ad sextum huius art.
+              <lb ed="#D" n="7"/>&amp; ex secundo cont. gent. cap. 38. prope finem.
+              <lb ed="#D" n="8"/>Quae omnes ad has reducuntur. Quia ex
+              produ<lb ed="#D" n="9" break="no"/>ctione vniuersi in tempore manifestius apparet
+              <lb ed="#D" n="10"/>Deum esse autorem &amp; primam omnium rerum
+              <lb ed="#D" n="11"/>causam. Item, euidentius apparet Deum
+              produ<lb ed="#D" n="12" break="no"/>xisse mundum per intellectum &amp; secundum
+              liber<lb ed="#D" n="13" break="no"/>tatem suae voluntatis &amp; non ex necessitate naturae,
+              <lb ed="#D" n="14"/>vt putabant fere omnes Philosophi, qui docuerunt
+              <lb ed="#D" n="15"/>mundum fuisse ab aeterno. Praeterea etiam
+              mani<lb ed="#D" n="16" break="no"/>festius apparet infinitas diuinae virtutis, quia non
+              <lb ed="#D" n="17"/>solum potuit producere res omnes ex nihilo, sed
+              <lb ed="#D" n="18"/>etiam potuit producere tempore ab ipso disposito.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a38pbf-Dd1e291">
+          <head xml:id="dbzsth-a38pbf-Hd1e293">Articulus 2</head>
+          <head xml:id="dbzsth-a38pbf-Hd1e295" type="question-title">Utrum mundum incepisse sit articulus fidei</head>
+          <p xml:id="dbzsth-a38pbf-d1e298">
+            <lb ed="#D" n="19"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="20"/>Ftrum mundum incepisse sit articulus fidei?
+          </p>
+          <div xml:id="dbzsth-a38pbf-Dd1e305">
+            <head xml:id="dbzsth-a38pbf-Hd1e307">Summa textus</head>
+            <p xml:id="dbzsth-a38pbf-d1e309">
+              <lb ed="#D" n="21"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e314">
+              <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="initial"/> Prima Conclusio est affirmatiua. Patet quia fides est
+              <lb ed="#D" n="23"/>de non apparentibus, &amp; dicimus crede in vnum
+              <lb ed="#D" n="24"/>Deum &amp;c. ergo.
+              <lb ed="#D" n="25"/>Secunda Conclusio. Non potest demonstratiue probari
+              <lb ed="#D" n="26"/>quod mundus caeperit.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a38pbf-Dd1e329">
+            <head xml:id="dbzsth-a38pbf-Hd1e331">Commentarium</head>
+            <p xml:id="dbzsth-a38pbf-d1e333">
+              <lb ed="#D" n="27"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e338">
+              <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="initial"/> Circa hunc articulum nota primo quod licet
+              <lb ed="#D" n="29"/>non possit demonstrari mundum incepisse in
+              <lb ed="#D" n="30"/>tempore, vt explicat D. Thom. in hoc articulo,
+              <lb ed="#D" n="31"/>tamen euidenter potest ostendi non est
+              necessa<lb ed="#D" n="32" break="no"/>rium asserere, quod mundus fuerit ab aeterno,
+              <lb ed="#D" n="33"/>quoniam ad habendam istam euidentem
+              cognitio<lb ed="#D" n="34" break="no"/>nem sat fuerit ostendere omnia argumenta
+              philo<lb ed="#D" n="35" break="no"/>sophorum, qui errauerunt in hac parte, habere
+              <lb ed="#D" n="36"/>verosimilem solutionem, &amp; ita fere omnia
+              dis<lb ed="#D" n="37" break="no"/>soluuntur aD. Thom. in hac quaest. &amp; 2 contra
+              <lb ed="#D" n="38"/>gent. vbi supra, &amp; aduerte quod in Concilio Later.
+              <lb ed="#D" n="39"/>11. Sess. 8. diffinitur solubilia esse omnium
+              Philo<lb ed="#D" n="40" break="no"/>sophorum argumenta, &amp; stricte praecipitur ibi
+              <lb ed="#D" n="41"/>Christianis Philosophis, vt quoties in publicis
+              le<lb ed="#D" n="42" break="no"/>ctionibus recensuerint conclusiones &amp; principia
+              <lb ed="#D" n="43"/>Philosophorum circa mundi aeternitatem,
+              conen<lb ed="#D" n="44" break="no"/>tur totis viribus explicare veritatem catholicam, &amp;
+              <lb ed="#D" n="45"/>Philosophorum argumenta dissoluere.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e381">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Notandum secundo, quod si loquamur
+              pro<lb ed="#D" n="47" break="no"/>prie &amp; in rigore de articulo fidei vt in praesentia
+              <lb ed="#D" n="48"/>loquitur D. Thom. duo sunt necessaria, vt aliqua
+              <lb ed="#D" n="49"/>veritas censeatur articulus fidei. Primum, quod
+              <lb ed="#D" n="50"/>non sit demonstrabilis lumine naturali. Secundum
+              <lb ed="#D" n="51"/>quod habeat peculiarem difficultatem, vt
+              creda<lb ed="#D" n="52" break="no"/>turs propter vtriusque defectum ista veritas; Deus
+              <lb ed="#D" n="53"/>est, non est articulus fidei, sed, quid
+              praeambu<lb ed="#D" n="54" break="no"/>lum ad fidem si intelligatur de Deo, vt autor est
+              <lb ed="#D" n="55"/>naturae, ergo veritas de creatione mundi in
+              tem<lb ed="#D" n="56" break="no"/>pore facta est proprie articulus fidei, quia neque
+              <lb ed="#D" n="57"/>demonstrabilis est per naturam, vt diximus, &amp;
+              <lb ed="#D" n="58"/>specialis requiritur difficultas in eius persuasione,
+              <lb ed="#D" n="59"/>quod vel ex eo constat, quia grauissimis
+              Philoso<lb ed="#D" n="60" break="no"/>phis haec veritas apparuit impossibilis, &amp;
+              incredi<lb ed="#D" n="61" break="no"/>bilis. Sed de hac re copiosius. in 2. 2. quaest. 1. artic.
+              <lb ed="#D" n="62"/>6. &amp;8.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e421">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Notandum tertio, quod mundum non
+              sem<lb ed="#D" n="64" break="no"/>per fuisse, potest dupliciter intelligi, vno modo vt
+              <lb ed="#D" n="65"/>loquamur de mundo isto cum omnibus suis
+              parti<lb ed="#D" n="66" break="no"/>bus, &amp; speciebus rerum, &amp; motibus &amp;
+              genera<lb ed="#D" n="67" break="no"/>tionibus collectiue. Altero modo vt sit sensus,
+              <lb ed="#D" n="68"/>quod nihil huius mundi neque Angelus neque
+              <lb ed="#D" n="69"/>homo, nec coelum, nec terra fuerit ab aeterno. Hoc
+              <lb ed="#D" n="70"/>secundo modo videtur loqui S. Thom. vt patet ex
+              <lb ed="#D" n="71"/>solutione ad vltimum, Vbi ait: nos intendimus
+              <lb ed="#D" n="72"/>vniuersaliter, an aliqua creatura fuerit ab aeterno.
+              <lb ed="#D" n="73"/>Itaque doctrina Sancti Thomae est, quod quamuis
+              pos<lb ed="#D" n="74" break="no"/>sit demonstrari de aliqua creatura, quod coeperit. v.
+              <lb ed="#D" n="75"/>quod. de homine, at non de qualibet. Nam de
+              Ange<lb ed="#D" n="76" break="no"/>lo, de coelo non potest ostendi, quod coeperit, sed
+              <lb ed="#D" n="77"/>sola fide tenetur.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e460">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="initial"/> His suppositis est quaestio solennis, An
+              mun<lb ed="#D" n="79" break="no"/>dus potuerit esse ab aeterno.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e468">
+              <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="indent"/> Et quidem in hac celebri disputatione
+              innu<lb ed="#D" n="81" break="no"/>merae grauissimorum Theologorum circumferuntur
+              <lb ed="#D" n="82"/>sententiae. Prima est, quae docet, implicare
+              contra<lb ed="#D" n="83" break="no"/>dictionem, quod aliqua creatura produceretur ab
+              <lb ed="#D" n="84"/>aeterno. Hanc sententiam tenet Heru. quodlibus 1.
+              <lb ed="#D" n="85"/>q. 7. Ricar. in 2. di. 1. &amp; aliqui moderni
+              sequun<lb ed="#D" n="86" break="no"/>tur eam. Et hisce diebus surrexit quidam nouus
+              <lb ed="#D" n="87"/>Philosophus qui in 8. Physic. q. 2. putat se hanc
+              <lb ed="#D" n="88"/>opinionem demonstrare, cum tamen nihil minus
+              <lb ed="#D" n="89"/>faciat quin potius sibi ipsi contradicat, vt
+              pate<lb ed="#D" n="90" break="no"/>bit in processu quaestionis. Haec non animo
+              de<lb ed="#D" n="91" break="no"/>trahendi dixerim, sed vt discant esse veri dis.
+              <lb ed="#D" n="92"/>cipuli D. Thom. &amp; eius rationes diligenter
+              expen<lb ed="#D" n="93" break="no"/>dere.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e502">
+              <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Potissima argumenta pro hac opinione sunt il.
+              <lb ed="#D" n="95"/>la, quae soluit D. Thom. in hoc art. &amp; 2. cont. gent.
+              <lb ed="#D" n="96"/>vbi supra. Sed arguitur praeterea in fauorem illius
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e512">
+              <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Primo. Si aliqua creatura ab aeterno fuisset pro
+              <lb ed="#D" n="98"/>ducta. sequeretur, quod coepisset &amp; non coepisset,
+              <lb ed="#D" n="99"/>quae est manifesta contradictio. Sequela probatur
+              <lb ed="#D" n="100"/>&amp; primo quod incoepisset: Habet esse illa
+              creatu<lb ed="#D" n="101" break="no"/>ra per veram creationem, siue productionem,
+              <lb ed="#D" n="102"/>ergo incoepit. Quod non incepisset probatur:
+              <lb ed="#D" n="103"/>Quod habet esse ab aeterno, non incepit, quamuis
+              <lb ed="#D" n="104"/>habeat esse per veram productionem, nam alias
+              <lb ed="#D" n="105"/>filius Dei incepisset, quia habet esse per aeternam
+              <lb ed="#D" n="106"/>generationem, ergo.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e537">
+              <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Creatio qua produceretur
+              <lb ed="#D" n="108"/>illa creatura, quae habuit esse ab aeterno,
+              mensu<lb ed="#D" n="109" break="no"/>raretur instanti indiuisibili, ergo daretur primum
+              <lb ed="#D" n="110"/>instans, in quo illa esset producta &amp; ex
+              conse<lb ed="#D" n="111" break="no"/>quenti non esset producta ab aeterno, quia in
+              aeter<lb ed="#D" n="112" break="no"/>nitate non datur primum. Probatur antecedens.
+              <lb ed="#D" n="113"/>Creatio illius creaturae non mensuraretur
+              aeternita<lb ed="#D" n="114" break="no"/>te neque aeuo, quia illa creatio transuit, aeternitas
+              <lb ed="#D" n="115"/>autem &amp; aeuum non mensurant nisi res
+              permanen<lb ed="#D" n="116" break="no"/>tes, neque etiam mensuraretur tempore, quoniam
+              <lb ed="#D" n="117"/>creatio non est motus successiuus, ergo
+              mensurare<lb ed="#D" n="118" break="no"/>tur instanti.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e567">
+              <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Mundum esse factum, &amp; esse aeternum
+              <lb ed="#D" n="120"/>implicat, ergo id est impossibile. Probatur
+              antece<lb ed="#D" n="121" break="no"/>dens. Si mundus factus est, in aliquo instanti
+              posi<lb ed="#D" n="122" break="no"/>tiuo &amp; determinato saltem a Deo cognito, factus
+              <lb ed="#D" n="123"/>est; at nullum est instans, in quo Deus primo sit,
+              <lb ed="#D" n="124"/>quia non fuit primo, sed sine principio, ergo
+              <lb ed="#D" n="125"/>non potest mundus cum Deo habere
+              coaeterni<lb ed="#D" n="126" break="no"/>tatem.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e589">
+              <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Quarto arguitur. Sequeretur quoddam
+              ab<lb ed="#D" n="128" break="no"/>surdum valde graue &amp; paradoxum, imo &amp;
+              om<lb ed="#D" n="129" break="no"/>nino incredibile, scilicet si mundus fuit ab
+              aeter<lb ed="#D" n="130" break="no"/>no, ergo tot praecessere instantia quot horae, &amp;
+              <lb ed="#D" n="131"/>tot horae quot dies, &amp; tot dies quot menses, &amp;c.
+              <lb ed="#D" n="132"/>Nam essent haec omnia infinita quae
+              praeces<pb ed="#D" n="441"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>serunt, &amp; tamen vnum infinitum non est maius
+              <lb ed="#D" n="2"/>altero etiam secundum Aristotelem ergo. Haec duo
+              vl<lb ed="#D" n="3" break="no"/>tima &amp; alia argumenta congerit hic autor vbi
+              su<lb ed="#D" n="4" break="no"/>pra, sed ex horum solutione omnia manebunt
+              so<lb ed="#D" n="5" break="no"/>luta.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e619">
+              <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro hac opinione est aliud argumentum
+              <lb ed="#D" n="7"/>nostrum satis difficile. Nam ex opposita sententia
+              <lb ed="#D" n="8"/>sequuntur duae contradictoriae verae &amp; falsae, ergo.
+              <lb ed="#D" n="9"/>Probatur antecedens. Istae sunt contradictoriae:
+              <lb ed="#D" n="10"/>Deus creauit mundum: Deus non creauit
+              mun<lb ed="#D" n="11" break="no"/>dum: Affirmatiua iam est vera vt constat. Probatur
+              <lb ed="#D" n="12"/>negatiua vera. Sua de inesse, scilicet, Deus non
+              <lb ed="#D" n="13"/>creat, nunc est vera, &amp; nunquam incepit esse vera,
+              <lb ed="#D" n="14"/>ergo semper est vera, ergo illa de praeterito semper
+              <lb ed="#D" n="15"/>est vera; Nam veritas vel falsitas propositionum
+              <lb ed="#D" n="16"/>de extrinseco tempore vt est dialecticorum dogma
+              <lb ed="#D" n="17"/>ab omnibus receptum, dignoscitur per suas de
+              in<lb ed="#D" n="18" break="no"/>esse. Probantur falsae. Iam negatiua est falsa.
+              Pro<lb ed="#D" n="19" break="no"/>batur affirmatiua falsa: Sua de inesse, nempe, Deus
+              <lb ed="#D" n="20"/>creat, nunc est falsa &amp; nunquam incepit esse falsa,
+              <lb ed="#D" n="21"/>ergo semper est falsa, ac per consequens illa de
+              <lb ed="#D" n="22"/>praeterito est falsa, quia nunquam habuit de inesse
+              <lb ed="#D" n="23"/>veram.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e662">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Vltimo probatur autoritate S. Doctorum qui
+              <lb ed="#D" n="25"/>hoc expresse asserere videntur. Imprimis D. Aug.
+              <lb ed="#D" n="26"/>lib. super gen. ad litteram c. 23. tom. 3. ait,
+              omni<lb ed="#D" n="27" break="no"/>no incommutabilis est illa natura Trinitatis ob hoc
+              <lb ed="#D" n="28"/>ita est aeterna, vt ei coaeternum aliquid esse non
+              <lb ed="#D" n="29"/>possit. Praeterea Aug. 12. de ciuitate c. 15. dicit
+              an<lb ed="#D" n="30" break="no"/>gelos non potuisse esse coaeternos creatori &amp; D.
+              <lb ed="#D" n="31"/>Damasc. lib 1. de orthodoxa fide. c. 8. creatio
+              (in<lb ed="#D" n="32" break="no"/>quit) est ex Dei voluntate opus existens &amp; non
+              <lb ed="#D" n="33"/>coaeternum cum Deo, quia non aptum natum est
+              <lb ed="#D" n="34"/>quod ex non ente ad esse deducitur, coaeternum
+              <lb ed="#D" n="35"/>esse ei, quod sine principio &amp; semper est. Et Basil.
+              <lb ed="#D" n="36"/>dicit esse blasphemum. Amb. li. primo, exame. c. 3.
+              <lb ed="#D" n="37"/>dicit esse inconueniens putare creationem posse
+              <lb ed="#D" n="38"/>esse coaeternam creatori.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e698">
+              <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Secunda sententia in alio extremo docet totum
+              <lb ed="#D" n="40"/>mundum vniuersum &amp; quamlibet eius creaturam
+              <lb ed="#D" n="41"/>potuisse produci ab aeterno in ea dispositione,
+              <lb ed="#D" n="42"/>quam de facto habet. Hanc sententiam docet Gregorius.
+              <lb ed="#D" n="43"/>Arim. in 2. d. 1. q. 3. art. 1. &amp; Herue. eadem d. qu. 1.
+              <lb ed="#D" n="44"/>ar. 2. &amp; in eandem videtur propendere D. Bona.
+              <lb ed="#D" n="45"/>in secundo sententiarum dist. 1. q. 6.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e717">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Et probatur primo haec opinio: Deus ab
+              aeter<lb ed="#D" n="47" break="no"/>no habuit infinitam virtutem creatiuam, ergo ab
+              <lb ed="#D" n="48"/>aeterno potuit creare mundum. Confirmatur: Si
+              <lb ed="#D" n="49"/>Deus operaretur ex necessitate naturae, ab aeterno
+              <lb ed="#D" n="50"/>creasset mundum ergo operans ex libertate potuit
+              <lb ed="#D" n="51"/>illum ab aeterno creare. Hanc consequentiam
+              ne<lb ed="#D" n="52" break="no"/>gat Mars. in 2. q. 1 ar. 2. circa finem. Quoniam
+              in<lb ed="#D" n="53" break="no"/>quit, causa naturalis non est necesse, quod tempore
+              <lb ed="#D" n="54"/>praecedat effectum suum, vr patet in splendore
+              So<lb ed="#D" n="55" break="no"/>lis, qui est in eodem instanti cum ipso Sole, a quo
+              <lb ed="#D" n="56"/>procedit. Caeterum causa quae operatur per
+              liber<lb ed="#D" n="57" break="no"/>tatem, necesse est tempore praecedat suum
+              effe<lb ed="#D" n="58" break="no"/>ctum. Verumtamen doctrina huius distinctionis
+              <lb ed="#D" n="59"/>est impertinens. Nam causa libera, quae non eget
+              <lb ed="#D" n="60"/>tempore, ad deliberandum &amp; consultandum,
+              qua<lb ed="#D" n="61" break="no"/>Iis est Deus, non est necesse, quod tempore
+              praece<lb ed="#D" n="62" break="no"/>dat effectum, neque oppositum poterit
+              verosimili<lb ed="#D" n="63" break="no"/>ter suaderi.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e760">
+              <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Si Deus non potuit
+              mun<lb ed="#D" n="65" break="no"/>dum ab aeterno producere, sequitur, quod
+              necessa<lb ed="#D" n="66" break="no"/>rio debuit expectare infinitum tempus, vt
+              mun<lb ed="#D" n="67" break="no"/>dum posset producere. Aeternitas autem maior
+              <lb ed="#D" n="68"/>est quocunque tempore, ergo expectaret per
+              infi<lb ed="#D" n="69" break="no"/>nitum tempus, quod est absurdum, &amp; impossibile.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e778">
+              <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Deus ab aeterno cognouit mundum, &amp;
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>¡voluit, ergo potuit mundum producere.
+              Proba<lb ed="#D" n="72" break="no"/>tur consequentia. Quia tantae facilitatis est ipsi
+              <lb ed="#D" n="73"/>mundum producere, quantae cognoscere, &amp;
+              vel<lb ed="#D" n="74" break="no"/>le, imo sola cognitione &amp; voluntate producit
+              <lb ed="#D" n="75"/>has res.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e797">
+              <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Tertia sententia docet mundum potuisse ab
+              <lb ed="#D" n="77"/>aeterno produci cum dispositione quam modo
+              ha<lb ed="#D" n="78" break="no"/>bet excepta vna specie humana, quia ea posita
+              se<lb ed="#D" n="79" break="no"/>queretur, quod modo essent infinitae animae, vt
+              <lb ed="#D" n="80"/>docuit D. Tho. in solutione vltimi argumenti.
+              <lb ed="#D" n="81"/>Consequens autem reputatur impossibile a
+              gra<lb ed="#D" n="82" break="no"/>uissimis Philosophis tum ab Aristotele 5. phys. tex, 56.
+              <lb ed="#D" n="83"/>&amp; ibi a Magistro Soto, tum etiam ab alijs; asserunt
+              <lb ed="#D" n="84"/>enim implicare contradictionem, quod detur
+              in<lb ed="#D" n="85" break="no"/>finitum in actu, siue in quantitate continua, siue
+              <lb ed="#D" n="86"/>in discreta, siue in numero transcendentali. Haec
+              <lb ed="#D" n="87"/>sententia colligitur ex D. Tho. in hac q. ar. 1. ad
+              vl<lb ed="#D" n="88" break="no"/>timum &amp; illi suffragatur Caietanus. Quamuis non
+              <lb ed="#D" n="89"/>desint qui etiam affirment speciem humanam
+              po<lb ed="#D" n="90" break="no"/>tuisse esse ab aeterno. Sic Capre. 2. d. 1. q. 1. &amp; Bas. q.
+              <lb ed="#D" n="91"/>5. &amp; antiqui Philosophi &amp; Arist. sed necessario
+              de<lb ed="#D" n="92" break="no"/>bent concedere vnum inconueniens, vel
+              transmi<lb ed="#D" n="93" break="no"/>grationem animarum vel mortalitatem vel
+              infini<lb ed="#D" n="94" break="no"/>tatem.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e842">
+              <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="indent"/> Quarta opinio est Duran. in 2. d. 1. qu. 2. ad
+              <lb ed="#D" n="96"/>tertium qui asserit duo. Primum est, quod omnes
+              <lb ed="#D" n="97"/>res permanentes potuerunt ab aeterno produci.
+              Se<lb ed="#D" n="98" break="no"/>cundum est, quod entia successiua, vel quae
+              inci<lb ed="#D" n="99" break="no"/>piunt per motum, &amp; successionem non potuerunt
+              <lb ed="#D" n="100"/>esse ab aeterno. Probat Duran. hanc secundam
+              as<lb ed="#D" n="101" break="no"/>sertionem multis argumentis. Et primum, illud
+              <lb ed="#D" n="102"/>sextum D. Tho. in hoc art. est vnum ex praecipuis
+              <lb ed="#D" n="103"/>Durandi. Deinde arguit, quia si pertransierunt
+              in<lb ed="#D" n="104" break="no"/>finitae circulationes coelorum, quod est
+              necessa<lb ed="#D" n="105" break="no"/>rium dicere supposito quod motus coeli coeperit
+              <lb ed="#D" n="106"/>ab aeterno, sequitur, quod vnum infinitum sit maius
+              <lb ed="#D" n="107"/>alio, consequens est falsum, &amp; contra rationem
+              <lb ed="#D" n="108"/>infiniti. Similiter sequitur, quod infinito possit
+              <lb ed="#D" n="109"/>fieri additio quod etiam est falsum. Probatur
+              vtra<lb ed="#D" n="110" break="no"/>que sequela. Nam si hodie est verum dicere, quod
+              <lb ed="#D" n="111"/>transiere infinitae circulationes, cras verum erit, quod
+              <lb ed="#D" n="112"/>transierint plures quam infinitae, quia iam additur
+              <lb ed="#D" n="113"/>vna circulatio infinitis circulationibus, quae
+              prae<lb ed="#D" n="114" break="no"/>cesserunt.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e889">
+              <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Vltima sententia est, quam sequitur Magister
+              <lb ed="#D" n="116"/>Soto. 8. phy. q. 2. vbi asserit tria. Primum est, quod
+              <lb ed="#D" n="117"/>potuit Deus producere ab aeterno mundum cum
+              <lb ed="#D" n="118"/>omnibus suis partibus, si eius naturam inuerteret,
+              <lb ed="#D" n="119"/>&amp; immutaret, quod potuit facere de potentia
+              ab<lb ed="#D" n="120" break="no"/>soluta. v. g. potuit ab aeterno producere equum hac
+              <lb ed="#D" n="121"/>tamen lege vt conseruaret illum per infinitum
+              <lb ed="#D" n="122"/>tempus. Dicit secundo, quod creatura
+              incorrupti<lb ed="#D" n="123" break="no"/>bilis, verbi gratia, angelus, coelum, potuit esse ab
+              <lb ed="#D" n="124"/>aeterno, &amp; relinqui suae naturae. Ratio est. Quia
+              <lb ed="#D" n="125"/>nulla est contradictio neque ex parte Dei creantis,
+              <lb ed="#D" n="126"/>neque ex parte rerum creatarum, propter quam
+              <lb ed="#D" n="127"/>repugnet oppositum. Dicit tertio. Nulla creatura
+              <lb ed="#D" n="128"/>corruptibilis potuit esse ab aeterno si suae
+              relinque<lb ed="#D" n="129" break="no"/>retur naturae. Ratio est, si equus ab aeterno
+              produ<lb ed="#D" n="130" break="no"/>ceretur, &amp; relinqueretur suae naturae, ille
+              morere<lb ed="#D" n="131" break="no"/>tur. Tunc sic Aut ab aeterno esset mortuus, quod
+              <lb ed="#D" n="132"/>videtur esse impossibile, aut vixisset aeterno
+              tempo<lb ed="#D" n="133" break="no"/>re, aut dura ione infinita, quod est contra naturam
+              <lb ed="#D" n="134"/>equi, vel vixisset finita duratione viginti annos
+              ver<lb ed="#D" n="135" break="no"/>bi gratia, ergo posset tunc accipi principium &amp; finis
+              <lb ed="#D" n="136"/>durationis, quod est contra rationem aeterni. Simili
+              <lb ed="#D" n="137"/>argumentatione vtitur, vt probet nullam speciem
+              <lb ed="#D" n="138"/>rerum corruptibilium potuisse ab aeterno esse, quia
+              <lb ed="#D" n="139"/>inquit non potuit produci talis species nisi in
+              qui<lb ed="#D" n="140" break="no"/>busdam, vel in quodam indiuiduo, de quibus
+              in<pb ed="#D" n="442"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>diuiduis rogat, an finito tempore durauerint, vel
+              <lb ed="#D" n="2"/>infinito &amp;c? Vnde infert Aristotelem in lumine
+              na<lb ed="#D" n="3" break="no"/>turali non debuisse asserere has species ab aeterno
+              <lb ed="#D" n="4"/>esse. Huic argumento solet responderi, quod si
+              <lb ed="#D" n="5"/>Deus creasset mundum ab aeterno, non esset
+              ne<lb ed="#D" n="6" break="no"/>cesse, quod signaretur aliquis primus productus,
+              <lb ed="#D" n="7"/>sed ante quemlibet equum est alius signabilis ita
+              <lb ed="#D" n="8"/>quod praecesserint equi infiniti.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e968">
+              Sed contra Si Deus
+              <lb ed="#D" n="9"/>crearet mundum ab aeterno, quamlibet speciem
+              e<lb ed="#D" n="10" break="no"/>ius signaret in aliquo indiuiduo particulari deter.
+              <lb ed="#D" n="11"/>minato, ergo necessarium erat signare primum
+              in<lb ed="#D" n="12" break="no"/>diuiduum creatum. Antecedens probatur.
+              Quo<lb ed="#D" n="13" break="no"/>niam creatio diuina, qua produxit speciem
+              equi<lb ed="#D" n="14" break="no"/>nam non fuit in communi facta, ergo determinata
+              <lb ed="#D" n="15"/>ad hic &amp; nunc, &amp; ad signatum indiuiduum.
+              Con<lb ed="#D" n="16" break="no"/>firmatur Deus creauit speciem equinam per
+              cog<lb ed="#D" n="17" break="no"/>nitionem rei, quam creauit, ergo cognouit equum
+              <lb ed="#D" n="18"/>illum in particulari, quem produxit. Confirmatur
+              <lb ed="#D" n="19"/>secundo. Tota species equina esset facta per
+              crea<lb ed="#D" n="20" break="no"/>tionem ex nihilo, ergo oportet signare aliquid
+              <lb ed="#D" n="21"/>quod esset indiuiduum ex nihilo productum, at
+              <lb ed="#D" n="22"/>iuxta solutionem assignatam, non signatur aliquod
+              <lb ed="#D" n="23"/>indiuiduum productum per creationem, sed
+              om<lb ed="#D" n="24" break="no"/>nia essent per generationem producta, ergo.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1005">
+              <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Pro intelligentia huius quaestionis notandum
+              <lb ed="#D" n="26"/>est ex dictis, quod dupliciter potest intelligi. Primo,
+              <lb ed="#D" n="27"/>de toto vniuerso, vt ambit omnes creaturas
+              corru<lb ed="#D" n="28" break="no"/>ptibiles, &amp; incorruptibiles, &amp; entia successiua &amp;
+              <lb ed="#D" n="29"/>permanentia. Secundo, quod intelligatur in
+              parti<lb ed="#D" n="30" break="no"/>culari de hac, vel illa creatura, ita vt sit sensus. An
+              <lb ed="#D" n="31"/>aliqua creatura potuerit esse ab aeterno. Praeterea
+              <lb ed="#D" n="32"/>haec quaestio in vtroque sensu potest procedere
+              pri<lb ed="#D" n="33" break="no"/>mo considerando creaturas secundum naturalem
+              <lb ed="#D" n="34"/>earum ordinem, &amp; est sensus. An totum
+              vniuer<lb ed="#D" n="35" break="no"/>sum, vel aliqua particularis creatura potuerit ab
+              <lb ed="#D" n="36"/>aeterno produci relicta suae naturae, ita vt productio
+              <lb ed="#D" n="37"/>naturae non mutaret ordinem, quem creaturae
+              na<lb ed="#D" n="38" break="no"/>turaliter seruant in modo essendi? Aliter etiam
+              pons<lb ed="#D" n="39" break="no"/>set quaestio haec disputari non attendendo ad
+              mo<lb ed="#D" n="40" break="no"/>dum &amp; ordinem connaturalem in rebus creatis,
+              <lb ed="#D" n="41"/>sed ad illud quod non implicat contradictionem
+              <lb ed="#D" n="42"/>fieri, siue saluetur modus naturalis essendi
+              creatu<lb ed="#D" n="43" break="no"/>rarum, siue per diuinam potentiam mutetur. Pro
+              <lb ed="#D" n="44"/>decisione veritatis est
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1053">
+              <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1059">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Possibile est mundum vniuersum vt ambit
+              om<lb ed="#D" n="47" break="no"/>nes creaturas corruptibiles, &amp; incorruptibiles,
+              <lb ed="#D" n="48"/>entia successiua, &amp; permanentia ab aeterno potuisse
+              <lb ed="#D" n="49"/>produci, &amp; oppositum demonstrari non potest.
+              <lb ed="#D" n="50"/>Haec conclusio est contra primam opinionem, &amp;
+              <lb ed="#D" n="51"/>&amp; probatur primo argumentis factis pro secunda
+              <lb ed="#D" n="52"/>sententia, quae tantum probant hanc
+              conclusio<lb ed="#D" n="53" break="no"/>nem, non vero quod seruata dispositione &amp;
+              mo<lb ed="#D" n="54" break="no"/>do essendi naturali, quem modo habet vniuersum,
+              <lb ed="#D" n="55"/>ab aeterno fieri potuerit, Secundo probatur, quia
+              <lb ed="#D" n="56"/>nullam implicat contradictionem. Tertio, Quia
+              <lb ed="#D" n="57"/>est articulus fidei mundum incoepisse in tempore,
+              <lb ed="#D" n="58"/>ergo non potest demonstrari mundum non
+              potuis<lb ed="#D" n="59" break="no"/>se ab aeterno produci, alias demonstraretur
+              mun<lb ed="#D" n="60" break="no"/>dum incoepisse in tempore. Ex quo sequitur contra
+              <lb ed="#D" n="61"/>secundam opinionem, quod implicat
+              contradictio<lb ed="#D" n="62" break="no"/>nem mundum fuisse ab aeterno in ea disposttione.
+              <lb ed="#D" n="63"/>Et seruato eo ordine naturali, quem modo habet
+              <lb ed="#D" n="64"/>&amp; hoc probant euidenter argumenta pro prima
+              <lb ed="#D" n="65"/>opinione.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1106">
+              Et confirmatur. Quia impossibile est
+              <lb ed="#D" n="66"/>mundum produci cum specie humana, quia
+              seque<lb ed="#D" n="67" break="no"/>retur infinitas animarum, vt deducit tertia opinio.
+              <lb ed="#D" n="68"/>rgo. Haec conclusio, vt iacet ab omnibus (meo
+              iu<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>dicio) concedi debet, &amp; eandem omnes Thomistae
+              <lb ed="#D" n="70"/>admittunt.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1120">
+              Caeterum dissensio est, &amp; non parua
+              dif<lb ed="#D" n="71" break="no"/>ficultas, de modo quo Deus produceret mundum,
+              <lb ed="#D" n="72"/>an relinquendo illum suae naturae, an vero
+              immu<lb ed="#D" n="73" break="no"/>tando naturalem rerum dispositionem, quam mo.
+              <lb ed="#D" n="74"/>do habet. Nos enim in praesenti conclusione ab his
+              <lb ed="#D" n="75"/>omnibus abstrahendo, quid potentiae Dei non
+              re<lb ed="#D" n="76" break="no"/>pugnaret definiuimus. Et in hoc explicando est
+              dis<lb ed="#D" n="77" break="no"/>sentio inter doctores. Pro cuius explicatione sit
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1138">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+              <lb ed="#D" n="79"/>Non est possibile ctiam per potentiam diuinam
+              <lb ed="#D" n="80"/>Deum producere mundum ab aeterno tam quoad
+              <lb ed="#D" n="81"/>res corrupptibiles, quam incorruptibiles
+              relin<lb ed="#D" n="82" break="no"/>quendo illas suae naturae &amp; dispositioni, quam
+              mo<lb ed="#D" n="83" break="no"/>do habent, &amp; illis debetur. Haec conclusio quoad
+              <lb ed="#D" n="84"/>primam partem quae loquitur de rebus
+              corrupti<lb ed="#D" n="85" break="no"/>bilibus satis probatur rationibus factis pro tertio
+              <lb ed="#D" n="86"/>dicto Magistri Soto. Secunda vero pars est contra
+              <lb ed="#D" n="87"/>secundum eius dictum. Sed tamen probatur, quia
+              <lb ed="#D" n="88"/>simili ratione quam facit M. Soto de rebus
+              corru<lb ed="#D" n="89" break="no"/>ptibilibus, vti possumus ad probandum, quod nec
+              <lb ed="#D" n="90"/>vnum angelum potuisset Deus ab aeterno create, &amp;
+              <lb ed="#D" n="91"/>relinquere illum suae naturae: est enim natura ange.
+              <lb ed="#D" n="92"/>li esse intellectiuum &amp; liberi arbitrij, &amp; in eius
+              fa<lb ed="#D" n="93" break="no"/>cultate situm est mutare voluntatem liberam &amp;
+              ope<lb ed="#D" n="94" break="no"/>rationes intellectus, sicut de natura rei corruptibi.
+              <lb ed="#D" n="95"/>lis, quod corrumpatur, Tunc sic, aut angelus ille
+              <lb ed="#D" n="96"/>creatus est cum aliqua operatione liberam
+              intelle<lb ed="#D" n="97" break="no"/>ctus, aut voluntatis, aut sine aliqua operatione
+              li<lb ed="#D" n="98" break="no"/>bera Si primum, illa operatio naturaliter est
+              corru<lb ed="#D" n="99" break="no"/>ptibilis, ergo desijt esse aliquando. Rursus cum desijt
+              <lb ed="#D" n="100"/>este, aut durauerat per infinitam durationem, quod
+              <lb ed="#D" n="101"/>esse non potuit iuxta naturam libertatis angeli, quae
+              <lb ed="#D" n="102"/>potest tales operationes mutare. Quod si fuit
+              du<lb ed="#D" n="103" break="no"/>rationis finitae, sequitur quod non fuit creatus ab
+              <lb ed="#D" n="104"/>aeterno, quia datur primum &amp; vltimum illius o
+              pe<lb ed="#D" n="105" break="no"/>rationis, ergo &amp; ipsius angeli Si autem dicatur,
+              <lb ed="#D" n="106"/>quod fuit creatus sine operatione libera, sed solum
+              <lb ed="#D" n="107"/>cum naturali cognitione sui &amp; amore, &amp; quod per
+              <lb ed="#D" n="108"/>infinitam durationem fuit sine operatione libera,
+              <lb ed="#D" n="109"/>hoc est contra naturam angeli, quod non vtaetur
+              <lb ed="#D" n="110"/>libero arbitrio per infinitam durationem. Secundo
+              <lb ed="#D" n="111"/>probatur specialiter de caelo, quia est de natura
+              cae<lb ed="#D" n="112" break="no"/>li vt modo est, quod habeat motum, sed si ab ae
+              tet<lb ed="#D" n="113" break="no"/>no produceretur, implicat quod haberet mor um
+              <lb ed="#D" n="114"/>ab aeterno, ergo implicat, quod relictum suae
+              natu<lb ed="#D" n="115" break="no"/>rae ab aeterno produceretur. Probatur minor.
+              <lb ed="#D" n="116"/>Motus coeli ex natura sua ordinatur ad
+              genera<lb ed="#D" n="117" break="no"/>tionem &amp; corruptionem rerum corruptibilium,
+              <lb ed="#D" n="118"/>sed non poterant esse ab aeterno res corruptibiles
+              <lb ed="#D" n="119"/>relictae suae naturae, vt etiam ipse Magister Soto
+              <lb ed="#D" n="120"/>concedit, ergo neque motus caeli.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1235">
+              Confirmatur.
+              <lb ed="#D" n="121"/>Si coelum ab aeterno moueretur, suum finem
+              con<lb ed="#D" n="122" break="no"/>sequi aliquando deberet, vel ergo consequeretur
+              <lb ed="#D" n="123"/>alium finem post infinitum tempus a sua creatione.
+              <lb ed="#D" n="124"/>quod est contra naturam caeli, nam ex natura sua
+              <lb ed="#D" n="125"/>motus caeli ordinatur ad hoc, vt essent
+              generatio<lb ed="#D" n="126" break="no"/>nes, &amp; corruptiones, vel post finitum tempus a sua
+              <lb ed="#D" n="127"/>creatione, &amp; tunc sequitur, quod non sit creatum
+              <lb ed="#D" n="128"/>ab aeterno, vel quod aeternitas sit finita. Neque
+              po<lb ed="#D" n="129" break="no"/>terant esse generationes rerum corruptibilium ab
+              <lb ed="#D" n="130"/>aeterno, vt conuincunt rattones pro prima parte
+              <lb ed="#D" n="131"/>conclusionis, ergo caelum cum motu non potuisset
+              <lb ed="#D" n="132"/>coeterno esse, ac per consequens, neque caelum
+              <lb ed="#D" n="133"/>rehctum suae naturae, &amp; dispositioni quam modo
+              <lb ed="#D" n="134"/>habet.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1269">
+              Item sequeretur, quod non potuisset Deus
+              <lb ed="#D" n="135"/>singulis annis creare vnam animam, vel angelum.
+              <lb ed="#D" n="136"/>quia iam nunc essent infiniti angeli, vel animae,
+              <pb ed="#D" n="443"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>Magister Soto concedit, quod posset creare, sed
+              <lb ed="#D" n="2"/>non conseruare, hoc autem est magis
+              inintelligibi<lb ed="#D" n="3" break="no"/>le, quia talis annihilatio aut esset plurium
+              angelo<lb ed="#D" n="4" break="no"/>rum simul, aut singulorum seorsum. Si plurium aut
+              <lb ed="#D" n="5"/>infinitorum, aut finitorum. Si infinitorum, iam
+              e<lb ed="#D" n="6" break="no"/>rant infiniti, si finitorum, propter eorum
+              annihila<lb ed="#D" n="7" break="no"/>tionem non tolleretur infinitum. Si autem fuit
+              an<lb ed="#D" n="8" break="no"/>nihilatio seorsum cuiussibet angeli, sic vt singulis
+              <lb ed="#D" n="9"/>annis annihilasset singulos angelos, quos creauit,
+              <lb ed="#D" n="10"/>sequitur quod nunquam desijt annihilare, aut
+              da<lb ed="#D" n="11" break="no"/>tur yltimus annihilatus. Tunc sic, quando ille
+              vl<lb ed="#D" n="12" break="no"/>timus annihilatus fuit, aut erant infiniti, vel non,
+              <lb ed="#D" n="13"/>si non, quare Deus non potuit conseruare?
+              Quar<lb ed="#D" n="14" break="no"/>to. Si Sol cum motu creatus est ab aeterno, ergo
+              <lb ed="#D" n="15"/>creatus est in aliquo loco Zodiaci, aut in toto
+              <lb ed="#D" n="16"/>simul. Hoc secundum non est secundum naturam
+              <lb ed="#D" n="17"/>Solis.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1317">
+              Item non moueretur per suum circulum,
+              <lb ed="#D" n="18"/>quia erat in toto. Si autem in vno loco
+              determi<lb ed="#D" n="19" break="no"/>nato, verbi gratia, in Librae principio, sequitur. quod
+              <lb ed="#D" n="20"/>datur prima circulatio, Probatur sequela, Quia
+              de<lb ed="#D" n="21" break="no"/>inde fuit per sex menses in Ariete, &amp; ab Ariete
+              ve<lb ed="#D" n="22" break="no"/>nit rursus ad Libram, &amp; tunc esset primus annus.
+              <lb ed="#D" n="23"/>Si autem dicis, quod iam antea fuerat in Ariete,
+              <lb ed="#D" n="24"/>priusquam in Libra, Contra, quia tunc non datur
+              <lb ed="#D" n="25"/>locus vbi fuit creat us
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1337">
+              <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1343">
+              <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Possibile est a Deo produci ab aeterno
+              vniuer<lb ed="#D" n="28" break="no"/>sum quatenus complectitur omnia entia tam
+              cor<lb ed="#D" n="29" break="no"/>ruptibilia quam incorruptibilia, tam successiua,
+              <lb ed="#D" n="30"/>quam permanentia immutando earum naturas, &amp;
+              <lb ed="#D" n="31"/>ordinem quem modo habent, quod non repugnat
+              <lb ed="#D" n="32"/>potentiae Dei. Aduertendum quod ista immutatio
+              <lb ed="#D" n="33"/>non esset in essentialibus ipsarum rerum, hoc enim
+              <lb ed="#D" n="34"/>fieri non potest remanente ipsa re, sed in aliquibus
+              <lb ed="#D" n="35"/>proprietatibus accidentalibus, verbi gratia, potuit
+              <lb ed="#D" n="36"/>ab aeterno producere equum, hac tamen lege, vt
+              <lb ed="#D" n="37"/>illum conseruaret infinito tempore, &amp;
+              ange<lb ed="#D" n="38" break="no"/>Ium, qui per infinitam durationem non haberet
+              <lb ed="#D" n="39"/>operationem liberam, aut in illa duraret infinito
+              <lb ed="#D" n="40"/>tempore. Haec conclusio sic explicata sequitur ex
+              <lb ed="#D" n="41"/>praecedentibus. Nam vt ex prima patet, potuit
+              <lb ed="#D" n="42"/>Deus producere mundum ab aterno, &amp; non
+              po<lb ed="#D" n="43" break="no"/>tuit seruata naturali rerum dispositione, vt ex
+              <lb ed="#D" n="44"/>secunda conclusione patet, ergo. Et haec
+              con<lb ed="#D" n="45" break="no"/>clusio est primum dictum Magistri Soto.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1388">
+              Cae<lb ed="#D" n="46" break="no"/>terum aduertendum est, quod modus essendi
+              re<lb ed="#D" n="47" break="no"/>rum, quem daret illis Deus, si crearet ab
+              aeter<lb ed="#D" n="48" break="no"/>no, esset conueniens naturis earum ex modo
+              pro<lb ed="#D" n="49" break="no"/>cedendi, quem tunc haberent a Deo.
+              Quemadmo<lb ed="#D" n="50" break="no"/>dum enim multa conueniunt homini extra
+              ven<lb ed="#D" n="51" break="no"/>trem matris suae, quae illic habere non posset, &amp;
+              <lb ed="#D" n="52"/>rursus multa illic, quae extra non habet, verbi
+              gra<lb ed="#D" n="53" break="no"/>tia. Intra vterum viuit non comedens, &amp; non
+              res<lb ed="#D" n="54" break="no"/>pirans, extra vero ea facit, &amp; vtrumque conuenit
+              <lb ed="#D" n="55"/>illi naturaliter secundum diuersos status, sic aliud
+              <lb ed="#D" n="56"/>est iudicium de mundo, si consideratur, vt est in
+              v<lb ed="#D" n="57" break="no"/>tero aeternitatis, aliud si ex tempore coepisset. Non
+              <lb ed="#D" n="58"/>enim repugnat naturae rei corruptibilis in tempore,
+              <lb ed="#D" n="59"/>quod si ab aeterno fuerit, conseruetur per infinitam
+              <lb ed="#D" n="60"/>durationem, quin potius naturaliter conueniret
+              <lb ed="#D" n="61"/>illi ex modo essendi, quem tunc in aeternitate
+              <lb ed="#D" n="62"/>haberet.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1427">
+              <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta respondendum est, &amp; ad omnia
+              <lb ed="#D" n="64"/>primae opinionis respondetur primo, quod
+              tan<lb ed="#D" n="65" break="no"/>tum probant, quod Deus non potuit mundum
+              <lb ed="#D" n="66"/>per reducere in ea dispositione, quam modo habet.
+              <lb ed="#D" n="67"/>Caeterum respondetur ad ea sigillatim quatenus
+              <lb ed="#D" n="68"/>videntur impugnare resolutionem factam. Et ad
+              pri<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>mum respondetur, quod in tali casu absolute essee
+              <lb ed="#D" n="70"/>dicendum, quod mundus non incaepisset. Ad
+              pro<lb ed="#D" n="71" break="no"/>bationem respondetur, quod ad inceptionem
+              vni<lb ed="#D" n="72" break="no"/>uersi non satis est, quod procederet a peo tanquam
+              <lb ed="#D" n="73"/>a causa effectrice dante esse, sed requirebatur
+              no<lb ed="#D" n="74" break="no"/>uitas essendi, ita vt haberet esse post non esse. Ad
+              <lb ed="#D" n="75"/>secundum respondetur, quod productio vniuersi
+              <lb ed="#D" n="76"/>&amp; cuiusuis creaturae particularis facta ab aeterno,
+              <lb ed="#D" n="77"/>mensuraretur eadem mensura, qua mensuraretur
+              <lb ed="#D" n="78"/>totum esse ipsius creaturae &amp; vniuersi, verbi gratia,
+              <lb ed="#D" n="79"/>productio angeli mensuraretur aeuo, sicut
+              mensu<lb ed="#D" n="80" break="no"/>ratur esse angeli. Imo absolute dicendum est, quod
+              <lb ed="#D" n="81"/>productio cuiusuis creaturae facta ab aeterno
+              men<lb ed="#D" n="82" break="no"/>suraretur aeuo, quia quaecunque creatura ab
+              aeter<lb ed="#D" n="83" break="no"/>no producta, etiam si sua natura corruptibilis esset,
+              <lb ed="#D" n="84"/>conseruaretur per infinitum tempus, &amp; illa
+              pro<lb ed="#D" n="85" break="no"/>ductio diuina continuaretur per infinitam
+              duratio<lb ed="#D" n="86" break="no"/>nem tota simul &amp; inuariabilis: Sicut modo de facto
+              <lb ed="#D" n="87"/>creatio, qua Deus creauit Gabrielem angelum
+              se<lb ed="#D" n="88" break="no"/>cundum rem mensuratur aeuo, &amp; durabit inuariata
+              <lb ed="#D" n="89"/>&amp; immutabilis, quamdiu durabit ipsum esse
+              Ga<lb ed="#D" n="90" break="no"/>brielis.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1493">
+              <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Pro quo nota quod creatio &amp; conseruatio
+              re<lb ed="#D" n="92" break="no"/>rum, vt diximus supra, est eadem actio, &amp; creatio
+              <lb ed="#D" n="93"/>solum addit supra conseruationem quendam
+              res<lb ed="#D" n="94" break="no"/>pectum nouitatis rei creatae. Si autem aliqua res, v.
+              <lb ed="#D" n="95"/>quod. Angelus ab aeterno esset creatus, creatio &amp;
+              con<lb ed="#D" n="96" break="no"/>seruatio non differrent, quia tunc in creatione non
+              <lb ed="#D" n="97"/>reperiretur respectus ille nouitatis essendi, eo quod
+              <lb ed="#D" n="98"/>esset ab aeterno.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1514">
+              <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Secundo aduerte, quod supposito quod
+              ad<lb ed="#D" n="100" break="no"/>mittimus mundum potuisse produci ab aeterno,
+              <lb ed="#D" n="101"/>non debemus aliquid concedere quod designet
+              <lb ed="#D" n="102"/>mundi inceptionem. v. g. quod non est
+              admitten<lb ed="#D" n="103" break="no"/>tendum aliquod signabile instans, quod fuerit
+              men<lb ed="#D" n="104" break="no"/>sura creationis mundi, nisi instans permanens
+              assi<lb ed="#D" n="105" break="no"/>gnemus in tota aeternitate quod supra
+              appellaui<lb ed="#D" n="106" break="no"/>mus aeuum, quod nos dicebamus mensurare
+              quam<lb ed="#D" n="107" break="no"/>libet creaturam ab aeterno productam, &amp; tunc (quod
+              <lb ed="#D" n="108"/>est diligenter animaduertendum) non debemus
+              <lb ed="#D" n="109"/>assignare terminum inceptionis, primum esse, aut
+              <lb ed="#D" n="110"/>vltimum non esse, isti enim termini inceptionis
+              <lb ed="#D" n="111"/>sunt rerum quae producuntur in tempore, tunc
+              au<lb ed="#D" n="112" break="no"/>tem res non incoepissent, quia semper fuissent. Et
+              <lb ed="#D" n="113"/>in hac parte contingit error quibusdam
+              grauissi<lb ed="#D" n="114" break="no"/>mis Doctoribus, qui assuefacti ad ea quae de facto
+              <lb ed="#D" n="115"/>reperiuntur circa productionem creaturarum,
+              assi<lb ed="#D" n="116" break="no"/>gnant aliquod determinatum instans, quod esset
+              <lb ed="#D" n="117"/>mensura creationis mundi, si ab aeterno fuisset
+              pro<lb ed="#D" n="118" break="no"/>ductus.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1561">
+              <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium negatur antecedens, &amp; ad
+              proba<lb ed="#D" n="120" break="no"/>tionem ex dictis patet.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1569">
+              <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur negando sequelam,
+              <lb ed="#D" n="122"/>&amp; probationem, in qua dicitur, quod alias daretur
+              <lb ed="#D" n="123"/>vnum infinitum maius altero, respondetur
+              secun<lb ed="#D" n="124" break="no"/>dum D. Thom. 3. p. q. 10. artic. 3. ad;. vbi dicit,
+              <lb ed="#D" n="125"/>quod infinito simpliciter quoad omnia nihil est
+              <lb ed="#D" n="126"/>maius simpliciter, infinito autem secundum
+              ali<lb ed="#D" n="127" break="no"/>quid determinatum, non est maius in illo ordine,
+              <lb ed="#D" n="128"/>potest tamen accipi aliquid maius extra illum
+              or<lb ed="#D" n="129" break="no"/>dinem. Vbi D. Thom. praeclare docet (vt docte
+              <lb ed="#D" n="130"/>animaduertit Caietanus ibi, &amp; in opusculo de
+              in<lb ed="#D" n="131" break="no"/>finitate Dei ad tertium principale) quod non est
+              <lb ed="#D" n="132"/>proprietas infiniti non excedi simpliciter sed non
+              <lb ed="#D" n="133"/>excedi in illo ordine, in quo ponitur, Et fundat
+              <lb ed="#D" n="134"/>hoc super textum. 37. &amp; 38. 3. phys. vbi dicitur, Et
+              in<lb ed="#D" n="135" break="no"/>finitum non est, vt substantia, sed vt accidens
+              quae<lb ed="#D" n="136" break="no"/>rendum, accidentis autem proprium est
+              qualefica<lb ed="#D" n="137" break="no"/>re id, cuius est accidens, &amp; propterea infinitas
+              ad<lb ed="#D" n="138" break="no"/>ueniens alicui, puta diebus, non infinitae nisi
+              nu<pb ed="#D" n="444"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>merum dierum, &amp; idcirco infinitis diebus
+              simpli<lb ed="#D" n="2" break="no"/>citer non possunt dari plures dies, sunt tamen
+              mul<lb ed="#D" n="3" break="no"/>to plures horae illorum dierum, quam ipsi dies,
+              <lb ed="#D" n="4"/>quia cuilibet diei respondent viginti quatuor hore,
+              <lb ed="#D" n="5"/>Similiter infinitis horis non dantur plures horae,
+              <lb ed="#D" n="6"/>sunt tamen multo plura minuta illarum horarum
+              <lb ed="#D" n="7"/>quam horae ipsae.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1629">
+              <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum quod nos fecimus multae adhiberi
+              <lb ed="#D" n="9"/>solent solutiones, quae non euacuant vim
+              argu<lb ed="#D" n="10" break="no"/>menti. Sed illis relictis vera est quae colligitur ex
+              <lb ed="#D" n="11"/>ijs quae diximus in solutione secundi
+              argumen<lb ed="#D" n="12" break="no"/>ti. Nam in tali casu negatiua semper est falsa
+              <lb ed="#D" n="13"/>&amp; eius propositio de inesse. Etenim Deus tunc
+              <lb ed="#D" n="14"/>semper crearet, quia creare dupliciter accipitur,
+              <lb ed="#D" n="15"/>vno modo pro eo quod est dare esse post non
+              <lb ed="#D" n="16"/>esse, alio modo pro productione totius entis in
+              <lb ed="#D" n="17"/>quantum ens, &amp; hoc est de intrinseca ratione
+              <lb ed="#D" n="18"/>creationis. Nam quod aliquid accipiat esse post
+              <lb ed="#D" n="19"/>non esse per creationem, solum est rerum quae
+              <lb ed="#D" n="20"/>incipiunt creari in tempore. Mundus igitur si ab
+              <lb ed="#D" n="21"/>aeterno produceretur, diceretur creatus
+              proprijs<lb ed="#D" n="22" break="no"/>sime, tum quia ex nullo praesupposito subiecto
+              <lb ed="#D" n="23"/>fieret, tum etiam quia fieret secundum totam suam
+              <lb ed="#D" n="24"/>entitatem. Et quia in tali casu creatio &amp;
+              conser<lb ed="#D" n="25" break="no"/>uatio nulla ratione differrent, sicut est verum
+              dice<lb ed="#D" n="26" break="no"/>re, quod conseruat semper mundum ita esset
+              ve<lb ed="#D" n="27" break="no"/>rum dicere, quod semper creat, &amp; ex consequenti,
+              <lb ed="#D" n="28"/>propositio de inesse affirmatiue semper esset vera,
+              <lb ed="#D" n="29"/>&amp; viceuersa propositio de inesse negatiue semper
+              <lb ed="#D" n="30"/>est falsa. Sicut si sol ab aeterno esset semper esset
+              <lb ed="#D" n="31"/>verum dicere, quod producit lucem, &amp; falsum quod
+              <lb ed="#D" n="32"/>non producit.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1687">
+              <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum respondetur, quod sancti Patres
+              <lb ed="#D" n="34"/>tantum contendebant creaturas non esse coaeternas
+              <lb ed="#D" n="35"/>Deo taliter quod parificarentur Deo in aeternitate.
+              <lb ed="#D" n="36"/>Vel fortassis nomine coaeternitatis intelligebant
+              <lb ed="#D" n="37"/>omnimodam independentiam a Deo, in quo sensu
+              <lb ed="#D" n="38"/>haereticum esset asserere creaturam posse esse
+              coae<lb ed="#D" n="39" break="no"/>ternam Deo.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1707">
+              <lb ed="#D" n="40"/>Ad argumenta secundae opinionis respondetur,
+              <lb ed="#D" n="41"/>quod tantum probant id quod nos concessimus
+              <lb ed="#D" n="42"/>in prima conclusione, scilicet, Deum potuisse
+              <lb ed="#D" n="43"/>mundum producere ab aeterno quantum ad
+              <lb ed="#D" n="44"/>substantiam creaturarum, non tamen probant,
+              <lb ed="#D" n="45"/>quod potuerit illum creare relinquendo illum
+              <lb ed="#D" n="46"/>suae naturae &amp; dispositioni quam modo habet.
+              <lb ed="#D" n="47"/>Vnde ad primum patet. Caeterum quidam
+              mo<lb ed="#D" n="48" break="no"/>dernus. 8. Phys. q. 2. ad primum existimat hoc
+              <lb ed="#D" n="49"/>argumento non probari nostram primam
+              con<lb ed="#D" n="50" break="no"/>clusionem atque ita conatur illud soluere &amp;
+              con<lb ed="#D" n="51" break="no"/>cedit Deum esse omnipotentem ab aeterno, &amp;
+              <lb ed="#D" n="52"/>quod ab aeterno potuit mundum producere. Et
+              <lb ed="#D" n="53"/>tamen postea mirabile quoddam subdit, quod
+              <lb ed="#D" n="54"/>non potuit mundus aeternus fieri. Haec tamen
+              e<lb ed="#D" n="55" break="no"/>uidentem in se inuoluunt contradictionem. Ete.
+              <lb ed="#D" n="56"/>nim vt etiam infimae classis grammatici norunt,
+              <lb ed="#D" n="57"/>bene valet ab actiua ad passiuam, &amp; e conuerso,
+              <lb ed="#D" n="58"/>ergo bene valet Deus potuit mundum producere
+              <lb ed="#D" n="59"/>ab aeterno, ergo mundus potuit ab aeterno
+              pro<lb ed="#D" n="60" break="no"/>duci a Deo. Secundo, quia si in Deo est potentia
+              <lb ed="#D" n="61"/>vt producat ab aeterno mundum, ergo mundus
+              <lb ed="#D" n="62"/>producendus ab aeterno praeexistit in illa potentia,
+              <lb ed="#D" n="63"/>ac per consequens potuit ab aeterno produci.
+              De<lb ed="#D" n="64" break="no"/>inde quia eadem ratione possemus dicere, quod
+              <lb ed="#D" n="65"/>Deus potuit alium Filium generare, quamuis
+              <lb ed="#D" n="66"/>alius Filius generari non posset, &amp; quod posset
+              <lb ed="#D" n="67"/>Deus facere duas contradictorias veras, licet
+              con<lb ed="#D" n="68" break="no"/>tradictoriae non possint fieri verae, &amp; multa
+              eiusmo<lb ed="#D" n="69" break="no"/>di absurda deduci possent quae breuitatis causa
+              o<lb ed="#D" n="70" break="no"/>mit timus.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1777">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum quod potest fieri contra nostram
+              <lb ed="#D" n="72"/>secundam conclusionem dicimus, quod Deus non
+              <lb ed="#D" n="73"/>potest producere mundum ab aeterno in ea
+              dispo<lb ed="#D" n="74" break="no"/>sitione, quam modo habet, non quidem ex
+              defe<lb ed="#D" n="75" break="no"/>ctu suae potentiae, sed quia ex parte facti repugnat,
+              <lb ed="#D" n="76"/>quod nihil derogat Dei omnipotentiae.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1796">
+              <lb ed="#D" n="77"/>Ad tertium dicimus, quod multa Deus cognoscit
+              <lb ed="#D" n="78"/>quae non facit, imo neque potest facere, vt
+              cogno<lb ed="#D" n="79" break="no"/>scit omnes Angelos possibiles, &amp; tamen non potest
+              <lb ed="#D" n="80"/>omnes simul facere. Caeterum quanquam ab
+              aeter<lb ed="#D" n="81" break="no"/>no habuit volitionem mundum producendi, illa
+              <lb ed="#D" n="82"/>tamen volitio fuit vt mundum in tempore
+              produ<lb ed="#D" n="83" break="no"/>ceret. Argumentum tamen satis apparenter probat
+              <lb ed="#D" n="84"/>nostram primam conclusionem.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1816">
+              <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertiam opinionem, quae videtur esse D.
+              <lb ed="#D" n="86"/>Tho. in hoc articulo respondemus, quod D.
+              Tho<lb ed="#D" n="87" break="no"/>vt videre est ex contextu literae noluit ostendere,
+              <lb ed="#D" n="88"/>quod erat possibile mundum fuisse ab aeterno, nec
+              <lb ed="#D" n="89"/>vllam rationem fecit, qua id directe probaret, sed
+              <lb ed="#D" n="90"/>solum vult efficere &amp; efficit, quod non
+              demonstra<lb ed="#D" n="91" break="no"/>tur fuisse ab aeterno, nec coepisse in tempore, sed
+              <lb ed="#D" n="92"/>quod sola fide tenetur tanquam certum ac firmum,
+              <lb ed="#D" n="93"/>quod coeperit in tempore quod &amp; nos fatemur, &amp;
+              <lb ed="#D" n="94"/>omnes fateri debent. Caeterum manifestior
+              im<lb ed="#D" n="95" break="no"/>plicatio est, si species humana ab aeterno esset
+              pro<lb ed="#D" n="96" break="no"/>ducta, &amp; ob id excipit specialiter illam Ex didis
+              <lb ed="#D" n="97"/>patet ad opinionem vltimam, quae est Magistri
+              <lb ed="#D" n="98"/>Soto.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a38pbf-Dd1e1853">
+          <head xml:id="dbzsth-a38pbf-Hd1e1855">Articulus 3</head>
+          <head xml:id="dbzsth-a38pbf-Hd1e1857" type="question-title">Utrum creatio rerum fuerit in principio rerum</head>
+          <p xml:id="dbzsth-a38pbf-d1e1860">
+            <lb ed="#D" n="99"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="100"/>Vtrum creatio rerum fuerit in principio
+            <lb ed="#D" n="101"/>rerum?
+          </p>
+          <div xml:id="dbzsth-a38pbf-Dd1e1869">
+            <head xml:id="dbzsth-a38pbf-Hd1e1871">Summa textus</head>
+            <p xml:id="dbzsth-a38pbf-d1e1873">
+              <lb ed="#D" n="102"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1878">
+              <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Probatur ex illo Gones. I.
+              <lb ed="#D" n="104"/>In principio creauit Deus coelum &amp; tenam.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a38pbf-Dd1e1887">
+            <head xml:id="dbzsth-a38pbf-Hd1e1889">Commentarium</head>
+            <p xml:id="dbzsth-a38pbf-d1e1891">
+              <lb ed="#D" n="105"/>COMMENTARIV M.
+            </p>
+            <p xml:id="dbzsth-a38pbf-d1e1896">
+              <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="initial"/> Circa istum articulum notandum est, quod ille
+              <lb ed="#D" n="107"/>triplex sensus, quem D. Tho. assignat illi
+              te<lb ed="#D" n="108" break="no"/>stimonio, Gen. 1. In principio, &amp;c. reputari debet
+              <lb ed="#D" n="109"/>literalis, &amp; nullus illorum debet censeri spiritualis,
+              <lb ed="#D" n="110"/>quoniam omnes tres sensus immediate fundantur
+              <lb ed="#D" n="111"/>in significatione vocum, &amp; non in aliqua re
+              signa<lb ed="#D" n="112" break="no"/>ta. Caeterum non pertinet ad fidem asserere, quod
+              <lb ed="#D" n="113"/>illud testimonium debeat explicari his tribus
+              sensi<lb ed="#D" n="114" break="no"/>bus, quoniam licet reperiatur apud sanctos patres
+              <lb ed="#D" n="115"/>aliquos praesertim apud Augustinum lib. 1. super Gen.
+              <lb ed="#D" n="116"/>non tamen extat expressa definitio Ecclesiae, vel re
+              <lb ed="#D" n="117"/>cepta traditio Apostolica, quae nos cogat ad hoc
+              <lb ed="#D" n="118"/>asserendum. Verum est tamen quod esset maxime
+              <lb ed="#D" n="119"/>temerarium negare primum sensum, qui est de
+              <lb ed="#D" n="120"/>principio temporis, eo quod est valde receptus a
+              <lb ed="#D" n="121"/>sanctis patribus &amp; doctoribus. Et praeterea
+              suffra<lb ed="#D" n="122" break="no"/>gatur illi optima ratio, quia cum sit veritas fidei,
+              <lb ed="#D" n="123"/>quod mundus incoeperit in principio temporis, &amp;
+              <lb ed="#D" n="124"/>in illo c. 1. Genes. Moyses cum intenderet
+              signifi<lb ed="#D" n="125" break="no"/>care nobis creationem mundi &amp; ordinem eius, non
+              <lb ed="#D" n="126"/>est credibile, quod in illis verbis non intenderet
+              ex<lb ed="#D" n="127" break="no"/>plicare mundum fuisse creatum in exordio
+              tempo<lb ed="#D" n="128" break="no"/>ris, cum hoc scire quam plurimum referat: alias
+              e<lb ed="#D" n="129" break="no"/>nim diminuta esset narratio Moysi circa mundi
+              <lb ed="#D" n="130"/>creationem. Et de hac quaestione satis dictum fit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

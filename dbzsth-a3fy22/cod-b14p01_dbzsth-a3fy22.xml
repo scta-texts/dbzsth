@@ -1,0 +1,1431 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 52</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 52</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="470"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a3fy22"><!-- p1q52 -->
+        <head xml:id="dbzsth-a3fy22-Hd1e101">Quaestio 52</head>
+        <head xml:id="dbzsth-a3fy22-Hd1e103" type="question-title">De comparatione angelorum ad locum</head>
+        <p xml:id="dbzsth-a3fy22-d1e106">
+          <lb ed="#D" n="24"/>QVAESTIO LII.
+          <lb ed="#D" n="25"/>De comparatione Angelorum
+          <lb ed="#D" n="26"/>ad locum.
+        </p>
+        <div xml:id="dbzsth-a3fy22-Dd1e115">
+          <head xml:id="dbzsth-a3fy22-Hd1e117">Articulus 1</head>
+          <head xml:id="dbzsth-a3fy22-Hd1e119" type="question-title">Utrum angelus sit in loco</head>
+          <p xml:id="dbzsth-a3fy22-d1e122">
+            <lb ed="#D" n="27"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="28"/>Vtrum angalus sit in loco?
+          </p>
+          <div xml:id="dbzsth-a3fy22-Dd1e129">
+            <head xml:id="dbzsth-a3fy22-Hd1e131">Summa textus</head>
+            <p xml:id="dbzsth-a3fy22-d1e133">
+              <lb ed="#D" n="29"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3fy22-d1e138">
+              <lb ed="#D" n="30"/>Prima canclusio est affirmatiua.
+            </p>
+            <p xml:id="dbzsth-a3fy22-d1e143">
+              <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusso, Aequiuoce dicitur
+              <lb ed="#D" n="32"/>angelus esse in loco, &amp;x corpus esse in
+              lo<lb ed="#D" n="33" break="no"/>co. Haec probatur quia non est vna ratio
+              <lb ed="#D" n="34"/>communis existendi in loco corpori &amp;
+              ange<lb ed="#D" n="35" break="no"/>lo, nam corpori ratia existendi in loco est
+              <lb ed="#D" n="36"/>contactus quantitatis, at vero angelis ratio existendi in
+              lo<lb ed="#D" n="37" break="no"/>ro est applicatio virtutis ad aliquem locum qualitercunque.
+              <lb ed="#D" n="38"/>Hinc sequitur, quod angelus non commensuratur loco neque
+              <lb ed="#D" n="39"/>habet situm in continuo, neque continetur a loco sed potius
+              <lb ed="#D" n="40"/>continet locum, quae omnia e contrario se habent in
+              corpori<lb ed="#D" n="41" break="no"/>bus in loco existentibus.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3fy22-Dd1e171">
+            <head xml:id="dbzsth-a3fy22-Hd1e173">Commentarium</head>
+            <p xml:id="dbzsth-a3fy22-d1e175">
+              <lb ed="#D" n="42"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a3fy22-Dd1e180">
+              <head xml:id="dbzsth-a3fy22-Hd1e182">Dubium 1</head>
+              <head xml:id="dbzsth-a3fy22-Hd1e184" type="question-title">Utrum angelus sit in loco</head>
+              <p xml:id="dbzsth-a3fy22-d1e187">
+                <lb ed="#D" n="43"/>Dubium primum in hoc articulo sit circa
+                prin<lb ed="#D" n="44" break="no"/>cipalem conclusionem. Vtrum angelus sit in
+                <lb ed="#D" n="45"/>loco? Ad quod aliqui antiqui philosophi dixerunt
+                <lb ed="#D" n="46"/>substantias separatas nullo modo esse in loco. Et
+                <lb ed="#D" n="47"/>ratio illorum erat quia putabant, quod substantiae
+                <lb ed="#D" n="48"/>separatae nullam haberent operationem
+                transeun<lb ed="#D" n="49" break="no"/>tem circa corpora. Quod si aliquis diceret illis,
+                <lb ed="#D" n="50"/>substantiae separatae mouebant caelos, ac proinde
+                <lb ed="#D" n="51"/>habebant operationem transeuntem,
+                responde<lb ed="#D" n="52" break="no"/>bant ad hoc, negantes caelestia corpora a separatis
+                <lb ed="#D" n="53"/>substantijs effectiue moueri, sed mouebantur ab
+                il<lb ed="#D" n="54" break="no"/>lis in ratione causae finalis, sicut amatum mouet
+                a<lb ed="#D" n="55" break="no"/>mantem, &amp; quod nihilominus caelestia corpora
+                ef<lb ed="#D" n="56" break="no"/>fectiue mouentur a proprijs formis viuentibus, vt
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="57"/>mouetur corpus humanum ab anima. Haec opimo
+                <lb ed="#D" n="58"/>quatenus negat angelum habere operationem
+                tran<lb ed="#D" n="59" break="no"/>seuntem, videtur aperta haeresis, nam frequentissime
+                <lb ed="#D" n="60"/>in scriptura legimus angelos exterius multa
+                opera<lb ed="#D" n="61" break="no"/>tos fuisse, vt occidisse multa millia hominum &amp;c.
+                <lb ed="#D" n="62"/>Vnde rursus conuincitur, quod sit in loco, eo
+                mo<lb ed="#D" n="63" break="no"/>do quo Deus dicitur esse vbique, scilicet, non per
+                <lb ed="#D" n="64"/>aliquam quantitatem, sed per aliquam
+                operatio<lb ed="#D" n="65" break="no"/>nem aut virtutem.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e242">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Altera sententia est Durandi in 1. d. 37. q. 1. in
+                <lb ed="#D" n="67"/>secunda parte distinctionis quae consistit in duobus
+                <lb ed="#D" n="68"/>dictis; primum est quod angelus proprie non est in
+                <lb ed="#D" n="69"/>loco, sed metaphorice &amp; abusiue, id quod D. Tho,
+                <lb ed="#D" n="70"/>ibidem q. 3. art. 1. ad 1. videtur asserere, &amp; ita
+                do<lb ed="#D" n="71" break="no"/>cet in hoc articulo, quod angelus &amp; corpus non
+                <lb ed="#D" n="72"/>sunt in loco vniuoce. Ita docet Augustinus 8. super Genes.
+                <lb ed="#D" n="73"/>ad litter. c. 20. &amp; lib. 83. quaestionum q. 20. vbi ait,
+                <lb ed="#D" n="74"/>quod Deus abusiue dicitur esse in loco, quia esse in
+                <lb ed="#D" n="75"/>loco est proprium corporum. Praeterea secundum
+                <lb ed="#D" n="76"/>Arist. 6. Physi. tex 86. quod est impartibile &amp;
+                indi<lb ed="#D" n="77" break="no"/>uisibile non proprie mouetur, ergo angelus non
+                <lb ed="#D" n="78"/>proprie mouetur secundum locum, ergo non
+                pro<lb ed="#D" n="79" break="no"/>prie est in loco, vtrumque enim istorum ad alterum
+                <lb ed="#D" n="80"/>sequitur. Secundum dictum Durandi est, quod
+                an<lb ed="#D" n="81" break="no"/>gelus eo modo quo dicitur esse in locque, non est
+                de<lb ed="#D" n="82" break="no"/>terminate in aliquo loco, quin potius est vbique,
+                <lb ed="#D" n="83"/>quamuis non eo modo quo Deus dicitur esse vbique
+                <lb ed="#D" n="84"/>Et probat quia angelus est in loco in quo potest
+                o<lb ed="#D" n="85" break="no"/>perari, sed potest operari vbique, ergo nullus est
+                lo<lb ed="#D" n="86" break="no"/>cus in quo non possit dici esse angelus. Caeterum
+                <lb ed="#D" n="87"/>non est vbique sicut Deus, quia Deus est vbique per
+                <lb ed="#D" n="88"/>essentiam, praesentiam, &amp; potentiam, &amp; operatur
+                <lb ed="#D" n="89"/>intime in omnibus rebus, vt super. q. 8. dictum est.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e298">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Hoc secundum dictum Durandi videtur nobis
+                <lb ed="#D" n="91"/>satis periculosum, &amp; non solum contra rationem
+                <lb ed="#D" n="92"/>naturalem sed etiam contra scripturam. Et
+                proba<lb ed="#D" n="93" break="no"/>tur ex illo Esaiae 14. quomodo cecidisti de caelo
+                <lb ed="#D" n="94"/>Lucifer qui mane oriebaris, cecidisti &amp; corruisti in
+                <lb ed="#D" n="95"/>terram, quod testimonium explicatur a sanctis de
+                <lb ed="#D" n="96"/>angelo malo in figura Regis Babylonis
+                repraesen<lb ed="#D" n="97" break="no"/>tato, ergo ille reliquit vnum locum &amp; ad alterum
+                <lb ed="#D" n="98"/>deuenit. Et Luc. 10. videbam Satanam tanquam
+                ful<lb ed="#D" n="99" break="no"/>gur de caelo cadentem, &amp; Apoc. 12. dicitur de malis
+                <lb ed="#D" n="100"/>angelis quod non est inuentus locus eorum amplius
+                <lb ed="#D" n="101"/>in caelo. Et sententia Durandi est contra
+                commu<lb ed="#D" n="102" break="no"/>nem sententiam theologorum asserentium
+                ange<lb ed="#D" n="103" break="no"/>los fuisse creatos in caelo empyreo, de quo vide D
+                <lb ed="#D" n="104"/>Tho. infra q. 61. art. 4. vbi adducit Strabonem, &amp;
+                <lb ed="#D" n="105"/>Isidorum in hac sententia. Id etiam dicit Damasc.
+                <lb ed="#D" n="106"/>fide Orthodoxa lib. 2. C. 11. &amp; lib. 1. c. 16. Item
+                phi<lb ed="#D" n="107" break="no"/>losophus in libris de caelo &amp; mundo statuit
+                intelli<lb ed="#D" n="108" break="no"/>gentias motrices caelorum esse in determinata
+                par<lb ed="#D" n="109" break="no"/>te caeli, ergo falsa est Durandi sententia. Neque
+                ra<lb ed="#D" n="110" break="no"/>tio eius quidquam valet, quia angelus non est in
+                lo<lb ed="#D" n="111" break="no"/>co per hoc solum, quod potest operari in loco, vel
+                <lb ed="#D" n="112"/>habet virtutem applicatam aliqualiter ad locum.
+                <lb ed="#D" n="113"/>Vnde semper erit in determinato loco, quia
+                opera<lb ed="#D" n="114" break="no"/>tio &amp; virtus operatiua angeli finita est.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e357">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Denique aduertendum est, quod quamuis
+                ange<lb ed="#D" n="116" break="no"/>lus dicatur esse in loco equiuoce respectu modi
+                exi<lb ed="#D" n="117" break="no"/>stendi in loco, qui communis est corporibus, tamen
+                <lb ed="#D" n="118"/>co modo, quo dicitur esse in loco realiter &amp;
+                simpli<lb ed="#D" n="119" break="no"/>citer, est in determinato loco, &amp; non vbique
+                pro<lb ed="#D" n="120" break="no"/>pter rationem D. Thom.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a3fy22-Dd1e375">
+              <head xml:id="dbzsth-a3fy22-Hd1e377">Dubium 2</head>
+              <head xml:id="dbzsth-a3fy22-Hd1e379" type="question-title">An angelus sit in loco per virtutem operandi in loco applicatam, an per ipsam actualem operationem, an per essentiam suam</head>
+              <p xml:id="dbzsth-a3fy22-d1e382">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="initial"/> Circa secundam conclusionem est dubium
+                se<lb ed="#D" n="122" break="no"/>cundum, An angelus sit in loco per virtutem
+                <lb ed="#D" n="123"/>operandi in loco applicatam, an vero per ipsam
+                a<lb ed="#D" n="124" break="no"/>ctualem operationem, an vero sit in loco per
+                es<lb ed="#D" n="125" break="no"/>sentiam suam vel praesentiam substantialem.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e396">
+                <pb ed="#D" n="471"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo &amp; probatur quod angelus
+                non<lb ed="#D" n="2" break="no"/>sit in loco alio modo quam per essentiam, vel
+                prae<lb ed="#D" n="3" break="no"/>sentiam substantialem. Si Deus auferret
+                quantita<lb ed="#D" n="4" break="no"/>tem ab aliqua substantia corporea quae est in loco,
+                <lb ed="#D" n="5"/>tunc illa substantia per seipsam manet praesens
+                ibi<lb ed="#D" n="6" break="no"/>dem vbi antea erat, &amp; tamen non per aliquam
+                vir<lb ed="#D" n="7" break="no"/>tutem operandi, vel contactum virtutis, ergo
+                si<lb ed="#D" n="8" break="no"/>militer angelus per praesentiam substantialem
+                po<lb ed="#D" n="9" break="no"/>test esse in loco.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e423">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Secundo Angelus potest detinere lapidem in
+                <lb ed="#D" n="11"/>acre, ne descendat, non mouendo lapidem,
+                ne<lb ed="#D" n="12" break="no"/>que aliquam aliam actionem transeuntem
+                operan<lb ed="#D" n="13" break="no"/>do, ergo saltem angelus non est in loco per
+                opera<lb ed="#D" n="14" break="no"/>tionem transeuntem, sed sufficiet, vt dicatur esse in
+                <lb ed="#D" n="15"/>loco. quod intelligat motum lapidis.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e441">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Prius est angelum esse quam
+                ope<lb ed="#D" n="17" break="no"/>rari, ergo prius est esse in loco, quam angelum
+                <lb ed="#D" n="18"/>operari, &amp; quam applicare contactum virtutis ad
+                <lb ed="#D" n="19"/>locum.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e453">
+                <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Quarto, si angelus esset in loco per
+                operatio<lb ed="#D" n="21" break="no"/>nem, sequitur, quod commensuretur loco.
+                Pro<lb ed="#D" n="22" break="no"/>batur consequentia. Quia ipsa operatio
+                com<lb ed="#D" n="23" break="no"/>mensuratur subiecto corporali in quo recipitur ad
+                <lb ed="#D" n="24"/>modum recipientis, ergo si ipsa est ratio existen.
+                <lb ed="#D" n="25"/>di in loco ipsi angelo, bene sequitur, quod ipse
+                <lb ed="#D" n="26"/>angelus commensuretur loco, secundum suam
+                <lb ed="#D" n="27"/>rationem existendi in loco, quemadmodum
+                sub<lb ed="#D" n="28" break="no"/>stantia corporea commensuratur loco secundum
+                <lb ed="#D" n="29"/>operationem suam, quae sibi est ratio existendi in
+                <lb ed="#D" n="30"/>loco.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e480">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Quintum argumentum. Si angelus esset in
+                lo<lb ed="#D" n="32" break="no"/>co per operationem, hoc non erit quia mediate
+                <lb ed="#D" n="33"/>operetur in aliquod subiectum, quia alias angelus
+                <lb ed="#D" n="34"/>mouens caelum diceretur esse in terra, in qua
+                mul<lb ed="#D" n="35" break="no"/>tos effectus operatur mediante motu caeli, erit
+                <lb ed="#D" n="36"/>igitur per hoc quod immediate operatur in
+                a<lb ed="#D" n="37" break="no"/>li quo corpore: tunc est argumentum, ergo
+                <lb ed="#D" n="38"/>prius est angelum esse immediate immediatione
+                <lb ed="#D" n="39"/>suppositi ibidem, vbi operatur immediatione
+                vir<lb ed="#D" n="40" break="no"/>tutis.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e505">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Sextum argumentum. Si angelus est in loco
+                <lb ed="#D" n="42"/>per operationem sequitur, quod etiam corpus
+                <lb ed="#D" n="43"/>est in loco non solum per quantitatem, sed etiam
+                <lb ed="#D" n="44"/>per operationem verbi gratia quando agens
+                corpo<lb ed="#D" n="45" break="no"/>rale operatur in aliud corpus immediate, dicetur
+                <lb ed="#D" n="46"/>esse in illo per operationem.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e522">
+                <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> Septimum argumentum. Si angelus non est in
+                <lb ed="#D" n="48"/>Ioco per suam essentiam immediate, sed potius per
+                <lb ed="#D" n="49"/>operationem, aut per applicationem virtutis,
+                se<lb ed="#D" n="50" break="no"/>quitur quod si angelus non applicaret suam
+                virtu<lb ed="#D" n="51" break="no"/>t em alicubi, quod nullibi esset, ac per consequens
+                <lb ed="#D" n="52"/>desineret esse in mundo angelus, qui antea erat in
+                <lb ed="#D" n="53"/>mundo, cum tamen non sit egressus a mundo,
+                ne<lb ed="#D" n="54" break="no"/>que est annihilatus.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e543">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> In hac difficultate sunt variae sententiae. Prima
+                <lb ed="#D" n="56"/>est Scoti in z. dist. 2, quaest. o quem sequitur
+                Ga<lb ed="#D" n="57" break="no"/>briel ibidem quaest. 1. Et omnes nominales, qui
+                <lb ed="#D" n="58"/>omnes tenent, quod angelus est in loco per suam
+                <lb ed="#D" n="59"/>essentiam, siue praesentiam substantialem.
+                Argu<lb ed="#D" n="60" break="no"/>menta pro hac opinione sunt fere omnia quae
+                fe<lb ed="#D" n="61" break="no"/>cimus.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e563">
+                <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Secunda sententia est Capreoli ibi. quaest. 1.
+                <lb ed="#D" n="63"/>quem sequitur Soncinas, &amp; multi ex Thomistis,
+                <lb ed="#D" n="64"/>quod angelus est in loco per operationem, non
+                <lb ed="#D" n="65"/>immanentem, sed transeuntem. Aduerte tamen
+                <lb ed="#D" n="66"/>in hac opinione, quod nomine operationis
+                intel<lb ed="#D" n="67" break="no"/>Tigunt non tantum motum aliquem realem
+                rece<lb ed="#D" n="68" break="no"/>ptum in corpore, siue mutationem aliquam, sed
+                <lb ed="#D" n="69"/>qquemlibet etiam contactum angelicae virtutis, qui
+                <lb ed="#D" n="70"/>Te habet per modum operationis &amp; per modum
+                a<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>ctus secundi verbi gratia quia angelus praesidet rali
+                <lb ed="#D" n="72"/>loco, quia custodit, quia continet &amp; defendit, vt
+                <lb ed="#D" n="73"/>si verbi gratia detineret lapidem in sublimi
+                dicere<lb ed="#D" n="74" break="no"/>tur esse in lapide, &amp; tamen nullam mutationem
+                <lb ed="#D" n="75"/>realem exerceret circa lapidem, quam sententiam
+                <lb ed="#D" n="76"/>contendunt esse D. Thom. quodli. 1. artic. 4. vbi
+                <lb ed="#D" n="77"/>postquam dixerat angelum esse in loco per
+                conta<lb ed="#D" n="78" break="no"/>ctum virtutis, inquit: Si quis autem velit
+                conta<lb ed="#D" n="79" break="no"/>ctum virtutis operationem vocare, propter hoc
+                <lb ed="#D" n="80"/>quod operari est proprius effectus virtutis, dicatur,
+                <lb ed="#D" n="81"/>quod angelus est in loco per operationem, ita
+                ta<lb ed="#D" n="82" break="no"/>men quod per operationem non intelligatur sola
+                <lb ed="#D" n="83"/>motio, sed quaecunque ynitio, qua sua virtute
+                an<lb ed="#D" n="84" break="no"/>gelus se corpori vnit, praesidendo, vel
+                continen<lb ed="#D" n="85" break="no"/>do, vel quocunque alio modo. Hactenus D. Tho,
+                <lb ed="#D" n="86"/>&amp; fortassis hoc ipsum est quod in hoc artic. huius
+                <lb ed="#D" n="87"/>quaest. 52. insinuat, cum inquit per applicationem
+                <lb ed="#D" n="88"/>igitur virtutis angelicae ad aliquem locum
+                quali<lb ed="#D" n="89" break="no"/>tercunque dicitur angelus esse in loco corporeo.
+                <lb ed="#D" n="90"/>Vbi aduerte illud verbum, qualitercunque. Imo
+                <lb ed="#D" n="91"/>vero in 1. dist. 37. quaest. z. artic. 1. inquit, angelus
+                <lb ed="#D" n="92"/>non potest diffiniri aut determinari ad locum nisi
+                <lb ed="#D" n="93"/>per operationem: dico autem operationem
+                com<lb ed="#D" n="94" break="no"/>muniter, secundum quod angelus se habet ad
+                cor<lb ed="#D" n="95" break="no"/>pus contentum in loco per modum praesidentis,
+                <lb ed="#D" n="96"/>aut ministrantis, aut aliquo modo agentis aut
+                pa<lb ed="#D" n="97" break="no"/>tientis. Haec D. Thom. Vbi aduerte obiter, quod
+                <lb ed="#D" n="98"/>daemones &amp; animae damnatorum sunt in loco
+                in<lb ed="#D" n="99" break="no"/>fernali per modum patientis.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e650">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Tertia opinio est Caie. hic, quod angelus non
+                <lb ed="#D" n="101"/>est immediate in loco per suam operationem, sed
+                <lb ed="#D" n="102"/>per applicationem virtutis ad operandum, quamuis
+                <lb ed="#D" n="103"/>non sequatur operatio: potest enim angelus per
+                <lb ed="#D" n="104"/>suam libertatem applicare virtutem operatiuam ad
+                <lb ed="#D" n="105"/>locum, &amp; non operari.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e667">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Pro cuius intelligentia nota, quod in agentibus
+                <lb ed="#D" n="107"/>corporeis quando vnum agens immediate agit in
+                <lb ed="#D" n="108"/>aliquod passum, intelligimus praeter substantias &amp;
+                <lb ed="#D" n="109"/>potentias agentis &amp; patientis alia duo. Primum
+                <lb ed="#D" n="110"/>est applicatio agentis &amp; eius virtutis actiuae, quae
+                <lb ed="#D" n="111"/>applicatio nihil est aliud quam modus quidam
+                <lb ed="#D" n="112"/>&amp; coaptatio agentis &amp; eius virtutis ad passum,
+                <lb ed="#D" n="113"/>ratione cuius sequitur secundum, quod est ipsa
+                <lb ed="#D" n="114"/>actio per quam quasi a posteriori intelligimus
+                <lb ed="#D" n="115"/>ibi esse Angelum. Quod autem ipsa actio &amp;
+                ap<lb ed="#D" n="116" break="no"/>plicatio virtutis agentis possint separari, patet
+                <lb ed="#D" n="117"/>exemplo - Si v. g. plures homines applicant suam
+                <lb ed="#D" n="118"/>virtutem nitentes trahere nauim, quam tamen non
+                <lb ed="#D" n="119"/>trahunt, quia e regione sunt alij aequaliter
+                con<lb ed="#D" n="120" break="no"/>tra nitentes, tunc certum est quod illi omnes
+                ha<lb ed="#D" n="121" break="no"/>bent applicatam virtutem ad mouendum
+                na<lb ed="#D" n="122" break="no"/>uim, non tamen sequitur motus igsius nauis. Ad
+                <lb ed="#D" n="123"/>hunc modum potest intelligi quod Angelus
+                con<lb ed="#D" n="124" break="no"/>tingit sua virtute locum, &amp; tamen non sequitur
+                <lb ed="#D" n="125"/>operatio, nisi quando ipse voluerit.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e714">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod applicatio virtutis
+                An<lb ed="#D" n="127" break="no"/>gelicae secundum sententiam Caierani multa
+                in<lb ed="#D" n="128" break="no"/>cludit. Primum ex parte substantiae Angeli
+                inclu<lb ed="#D" n="129" break="no"/>dit negationem distantiae, hoc est, quod Angelus
+                <lb ed="#D" n="130"/>non sit applicitus alteri loco distanti. Secundum
+                <lb ed="#D" n="131"/>ex parte intellectus, scilicet, cognitio quaedam
+                <lb ed="#D" n="132"/>practica operis exercendi in tali loco- Tertium
+                <lb ed="#D" n="133"/>est ex parte virtutis executiuae illius, quod per
+                <lb ed="#D" n="134"/>cognitionem practicam praestitutum est.
+                Requi<lb ed="#D" n="135" break="no"/>ritur enim quod illa potentia executiua non sit
+                <lb ed="#D" n="136"/>impedita neque alibi occupata, sed sit
+                expedi<lb ed="#D" n="137" break="no"/>ta in ordine ad talem operationem. Quartum
+                <lb ed="#D" n="138"/>est ex parte voluntatis, requiritur enim quod
+                <lb ed="#D" n="139"/>Angelus eligat &amp; velit supra dicta ita ise
+                habe<lb ed="#D" n="140" break="no"/>re, vt statim atque ipse voluerit, sequatur
+                ope<pb ed="#D" n="472"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>ratio. Hinc infert Caietanus quod huiusmodi
+                <lb ed="#D" n="2"/>applicatio in ordine ad operationem comparatur
+                <lb ed="#D" n="3"/>illi, non tanquam pura potentia, sed potius tanquam
+                <lb ed="#D" n="4"/>habitus, de cuius ratione est, quod sit dispositio
+                po<lb ed="#D" n="5" break="no"/>tentiae ad operationem, &amp; quod operans vtatur eo
+                <lb ed="#D" n="6"/>quando voluerit, &amp; ita se habet praedicta
+                applica<lb ed="#D" n="7" break="no"/>tio Angeli respectu potentiae operatiuae. Ex hoc
+                <lb ed="#D" n="8"/>sequitur aliud, quod eiusmodi applicatio est
+                me<lb ed="#D" n="9" break="no"/>dia inter substantiam &amp; potentiam Angeli ex
+                v<lb ed="#D" n="10" break="no"/>na parte, &amp; inter eius operationem ex alia. Et
+                <lb ed="#D" n="11"/>ex consequenti ipsa applicatio non solum
+                respi<lb ed="#D" n="12" break="no"/>cit Angelum in quo est formaliter, sed etiam
+                respi<lb ed="#D" n="13" break="no"/>cit, ipsum locum ratione operationis exercendae
+                <lb ed="#D" n="14"/>in ipso in potentia proxima propter
+                coadapta<lb ed="#D" n="15" break="no"/>tionem, quae est inter angelum sic applicatum
+                <lb ed="#D" n="16"/>&amp; locum ipsum. Quemadmodum quantitas per
+                <lb ed="#D" n="17"/>quam res corporea est in loco, formaliter est in
+                <lb ed="#D" n="18"/>ipso corpore locato tanquam accidens in
+                subie<lb ed="#D" n="19" break="no"/>cto, respicit tamen locum ipsum a quo quasi
+                <lb ed="#D" n="20"/>passiue tangitur &amp; continetur, &amp; non solum quia
+                <lb ed="#D" n="21"/>habet quantitatem est in loco, sed quia habet sic
+                <lb ed="#D" n="22"/>applicatam, ita angelus dicitur esse in loco non
+                <lb ed="#D" n="23"/>solum quia habet virtutem operandi
+                quomodo<lb ed="#D" n="24" break="no"/>libet, sed quasi actiue contingentem &amp;
+                continen<lb ed="#D" n="25" break="no"/>tem locum, &amp; sic applicatam, vt cum voluerit
+                <lb ed="#D" n="26"/>operetur absque aliqua noua dispositione sui,
+                <lb ed="#D" n="27"/>aut mutatione. Nota enim quod secundum
+                Caie<lb ed="#D" n="28" break="no"/>tanum per solam applicationem virtutis
+                angeli<lb ed="#D" n="29" break="no"/>cae quando non sequitur operatio, aut aliquid
+                <lb ed="#D" n="30"/>quod se habeat per modum operationis
+                com<lb ed="#D" n="31" break="no"/>muniter dictae, non dicitur angelus esse
+                perfe<lb ed="#D" n="32" break="no"/>cte in loco, sed imperfecte &amp; inchoatiue: quando
+                <lb ed="#D" n="33"/>autem sequitur operatio proprie dicta, scilicet
+                <lb ed="#D" n="34"/>communiter, tunc Angelus dicitur esse perfecte
+                <lb ed="#D" n="35"/>in loco eo modo quo ipse potest esse in loco. Ecce
+                <lb ed="#D" n="36"/>quomodo sententia. Ca. vix differt a sententia
+                prae<lb ed="#D" n="37" break="no"/>cedenti.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e832">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Est alia quorundam opinio, quod angelus non
+                <lb ed="#D" n="39"/>est in loco nisi per operationem proprie dictam:
+                <lb ed="#D" n="40"/>hanc tamen opinionem in sequentibus falsam esse
+                <lb ed="#D" n="41"/>ostendemus. Pro decisione huius difficultatis sit.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e844">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e851">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Quamuis substantia angeli sit in loco, tamen
+                <lb ed="#D" n="44"/>ratio existendi in loco non potest esse substantia,
+                <lb ed="#D" n="45"/>sed aliquid praeter ipsam. Probatur primo.
+                Si<lb ed="#D" n="46" break="no"/>cut Petrus siue substantia eius est in loco, non
+                <lb ed="#D" n="47"/>tamen substantia est immediata ratio existendi in
+                <lb ed="#D" n="48"/>loco, sed quantitas Petri contingens locum: ita
+                <lb ed="#D" n="49"/>&amp; multo magis substantia incorporea non erit
+                <lb ed="#D" n="50"/>propria ratio existendi in loco. Probatur
+                conse<lb ed="#D" n="51" break="no"/>quentia. Nam si substantia corporea cui
+                compe<lb ed="#D" n="52" break="no"/>tit proprie esse in loco, non est immediata
+                ra<lb ed="#D" n="53" break="no"/>tio existendi in loco, ergo multo minus
+                incor<lb ed="#D" n="54" break="no"/>porea substantia per seipsam immediate erit in
+                lo<lb ed="#D" n="55" break="no"/>co, sed per aliquid aliud quod respectu sui se
+                ha<lb ed="#D" n="56" break="no"/>beat proportionabiliter ad quantitatem respectu
+                <lb ed="#D" n="57"/>corporis, &amp; sit veluti quantitas virtualis, per
+                <lb ed="#D" n="58"/>quam virtuose contingit locum, &amp; continet
+                il<lb ed="#D" n="59" break="no"/>lum. Item probatur conclusio. Si substantia
+                <lb ed="#D" n="60"/>incorporea ratione suae essentiae immediate
+                es<lb ed="#D" n="61" break="no"/>set in loco non habita ratione ad operationem,
+                <lb ed="#D" n="62"/>sequitur quod angelus non esset in loco
+                diuisi<lb ed="#D" n="63" break="no"/>bili sed solum indiuisibili. Probatur sequela.
+                <lb ed="#D" n="64"/>Quia ipsa substantia angeli secundum se est
+                indi<lb ed="#D" n="65" break="no"/>uisibilis, ergo necesse est ad hoc vt sit in loco
+                di<lb ed="#D" n="66" break="no"/>uisibili, quod comparetur ad ipsum secundum
+                a<lb ed="#D" n="67" break="no"/>liquem effectum virtualem vel actualem. Denique
+                <lb ed="#D" n="68"/>substantia angeli secundum se est indifferens ad
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>quemcunque locum, ergo vt sit in loco singulari
+                <lb ed="#D" n="70"/>necesse erit assignare aliquid praeter ipsam, ratione
+                <lb ed="#D" n="71"/>cuius sit in isto loco.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e920">
+                <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="73"/>Non requiritur ad hoc quod angelus sit in
+                lo<lb ed="#D" n="74" break="no"/>co, quod operetur circa ipsum operationem
+                pro<lb ed="#D" n="75" break="no"/>prie dictam. Probatur. Nam angeli qui custodiunt
+                <lb ed="#D" n="76"/>ciuitatem non semper actu operantur circa rem
+                <lb ed="#D" n="77"/>custoditam. Non enim videtur intelligibile quid
+                <lb ed="#D" n="78"/>recipiat locus ille custoditus ab angelo. Item animae
+                <lb ed="#D" n="79"/>damnatorum &amp; daemonum sunt in loco infernali,
+                <lb ed="#D" n="80"/>&amp; tamen circa ipsum nihil operantur, quin
+                po<lb ed="#D" n="81" break="no"/>tius patiuntur ab illo, ac detinentur ab igne. Hanc
+                <lb ed="#D" n="82"/>conclusionem confirmant argumenta facta pro
+                <lb ed="#D" n="83"/>sententia Caietani, &amp; Capreoli.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e950">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e956">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Angelus est in loco per operationem communiter
+                <lb ed="#D" n="86"/>dictam iuxta modum quem explicat Capreolus &amp;
+                <lb ed="#D" n="87"/>Caietanus &amp; videtur expressa sententia D.
+                Tho<lb ed="#D" n="88" break="no"/>mae, vbi supra. Et probatur a sufficienti diuisione.
+                <lb ed="#D" n="89"/>Nam si angelus non est in loco immediate ratione
+                <lb ed="#D" n="90"/>substantiae, nec ratione operationis proprie dictae,
+                <lb ed="#D" n="91"/>necesse est ponere aliquem virtualem contactum
+                <lb ed="#D" n="92"/>&amp; realem, ratione cuius angelus dicatur realiter
+                <lb ed="#D" n="93"/>esse in loco, quamuis metaphorice per
+                compara<lb ed="#D" n="94" break="no"/>tionem ad modum existendi in. loco corporibus
+                <lb ed="#D" n="95"/>proprium.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e983">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur, quod
+                <lb ed="#D" n="97"/>illa substantia corporea ablata omnino quantitate,
+                <lb ed="#D" n="98"/>non maneret realiter in loco nisi forte in loco
+                ima<lb ed="#D" n="99" break="no"/>ginario a nobis.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e995">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod iam diximus
+                <lb ed="#D" n="101"/>cum opinione Capreoli &amp; Caietani, imo &amp; D.
+                <lb ed="#D" n="102"/>Thom. quod non requiritur ad hoc quod angelus
+                <lb ed="#D" n="103"/>dicatur realiter esse in loco, quod efficiat
+                operatio<lb ed="#D" n="104" break="no"/>nem proprie dictam in ipso loco, vbi existit, sed sat
+                <lb ed="#D" n="105"/>est, quod applicet virtutem ad operandum, vt
+                di<lb ed="#D" n="106" break="no"/>dum est.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1015">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum negatur
+                consequen<lb ed="#D" n="108" break="no"/>tia. Et est manifesta instantia. Nam prius natura est
+                <lb ed="#D" n="109"/>homo quam sit quantus, &amp; tamen non est prius,
+                <lb ed="#D" n="110"/>hominem esse in loco, quam esse quantum in illo
+                <lb ed="#D" n="111"/>loco. Similiter prius est esse Deum, quam Deum
+                <lb ed="#D" n="112"/>operari ad extra &amp; tamen non est prius Deum
+                <lb ed="#D" n="113"/>esse in creatura, quam operari in creatura.
+                I<lb ed="#D" n="114" break="no"/>mo vero prius natura operatur in creatura, quam
+                <lb ed="#D" n="115"/>sit in illa. In illa enim consequentia variatur
+                ap<lb ed="#D" n="116" break="no"/>pellatio.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1040">
+                <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum negatur sequela. Ad
+                probatio<lb ed="#D" n="118" break="no"/>nem respondetur esse discrimen inter
+                substan<lb ed="#D" n="119" break="no"/>tiam corpoream &amp; angelum, quod substantia
+                <lb ed="#D" n="120"/>corporea prius natura extenditur secundum
+                par<lb ed="#D" n="121" break="no"/>tes per quantitatem intrinsecam sibi, quam per
+                <lb ed="#D" n="122"/>candem commensuretur loco: at vero
+                opera<lb ed="#D" n="123" break="no"/>tio angeli, fiue applicatio virtutis ad
+                operan<lb ed="#D" n="124" break="no"/>dum non efficit substantiam angeli esse
+                diuisi<lb ed="#D" n="125" break="no"/>bilem. Vnde bene potest extendi operatio ipsius
+                <lb ed="#D" n="126"/>&amp; commensurari in subiecto corpore, &amp;
+                ta<lb ed="#D" n="127" break="no"/>men quod ipse angelus non commensuretur cum
+                <lb ed="#D" n="128"/>loco.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1070">
+                <lb ed="#D" n="129"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum respondetur, quod operatio
+                im<lb ed="#D" n="130" break="no"/>mediata angeli potest dupliciter intelligi. Vno
+                <lb ed="#D" n="131"/>modo, quia praeintelligitur angelus immediate
+                <lb ed="#D" n="132"/>assistere loco, antequam operetur, vel applicet
+                <lb ed="#D" n="133"/>virtutem operandi: &amp; haec est sententia Scoti,
+                <lb ed="#D" n="134"/>quam reiccimus. Altero modo dicitur immediata
+                <pb ed="#D" n="473"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>operatio immediatione causalitatis, quatenus
+                o<lb ed="#D" n="2" break="no"/>peratio est ab angelo non mediante alia causa, &amp;
+                <lb ed="#D" n="3"/>hunc modum admittimus, sed negamus ante
+                il<lb ed="#D" n="4" break="no"/>lum praeintelligi angelum esse in loco, imo ille
+                <lb ed="#D" n="5"/>est ratio formalis per quam angelus est in loco
+                <lb ed="#D" n="6"/>illo.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1104">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum negatur sequela. Est enim magna
+                <lb ed="#D" n="8"/>differentia inter agens corporale &amp; spirituale,
+                <lb ed="#D" n="9"/>quod corporale non potest aliter immediate
+                at<lb ed="#D" n="10" break="no"/>tingere passum nisi ratione quantitatis, spirituale
+                <lb ed="#D" n="11"/>autem potest agere contingendo intime corpus
+                <lb ed="#D" n="12"/>in quod agit vnde modus proprius existendi mn
+                <lb ed="#D" n="13"/>loco qui competit agenti corporeo, est ratione
+                <lb ed="#D" n="14"/>quantitatis, sed modus proprius existendi in loco
+                <lb ed="#D" n="15"/>qui competit substantiae spirituali est per
+                conta<lb ed="#D" n="16" break="no"/>ctum virtualem &amp; intimum ipsi corpori, in quo
+                <lb ed="#D" n="17"/>angelus dicitur esse tanquam in loco. Ex quo
+                se<lb ed="#D" n="18" break="no"/>quitur, quod si angelus contingit solum propria
+                <lb ed="#D" n="19"/>virtute vnam partem mobilis v. g. caeli, non erit
+                <lb ed="#D" n="20"/>in toto mobili, scilicet in toto coelo tanquam in
+                <lb ed="#D" n="21"/>loco, licet moueat totum coelum, sed solum in illa
+                <lb ed="#D" n="22"/>parte, in qua intime applicat contactum propriae
+                <lb ed="#D" n="23"/>virtutis immediate.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1144">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Ad septimum concedo sequelam, si tamen
+                <lb ed="#D" n="25"/>consequens intelligatur ita quod angelus nullibi sit
+                <lb ed="#D" n="26"/>tanquam in loco. Caeterum non est negandum,
+                <lb ed="#D" n="27"/>quod angelus maneat in vniuerso tanquam pars in
+                <lb ed="#D" n="28"/>toro, eo quod angelus, habet ordinem cum alijs
+                <lb ed="#D" n="29"/>partibus vniuersi, ex quibus consurgit vnum
+                <lb ed="#D" n="30"/>vniuersum: quemadmodum etiam supremum
+                <lb ed="#D" n="31"/>caelum est in mundo, &amp; tamen non est in
+                <lb ed="#D" n="32"/>loco, sed est tanquam pars praecipua inter
+                crea<lb ed="#D" n="33" break="no"/>turas corporales: nihilominus crediderim, quod
+                <lb ed="#D" n="34"/>de facto nunquam angelus desinit esse in aliquo
+                <lb ed="#D" n="35"/>loco, sed semper applicat virtutem operatiuam
+                <lb ed="#D" n="36"/>alicubi, siue in caelis, siue in terra. Et ratio est.
+                <lb ed="#D" n="37"/>Quia quamuis angeli non dependeant a loco,
+                <lb ed="#D" n="38"/>sunt tamen partes vniuersi ad perfectionem
+                crea<lb ed="#D" n="39" break="no"/>turae corporalis destinati a Deo, &amp; fortassis
+                <lb ed="#D" n="40"/>ita intelligitur illud Genesi. 2. Igitur perfecti
+                <lb ed="#D" n="41"/>sunt caeli &amp; terra, &amp; omnis ornatus eorum,
+                <lb ed="#D" n="42"/>vbi nomine ornatus possumus intelligere iuxta
+                <lb ed="#D" n="43"/>phrasim Hebraeam, exercitum, scilicet,
+                angelo<lb ed="#D" n="44" break="no"/>rum.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1193">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Sed est obiectio insignis contra hanc
+                doctri<lb ed="#D" n="46" break="no"/>nam. Nam quam plurimi angeli sunt in caelo
+                em<lb ed="#D" n="47" break="no"/>pyreo, &amp; tamen illic nihil operantur, neque suam
+                <lb ed="#D" n="48"/>virtutem operandi applicant, ergo angelus non
+                <lb ed="#D" n="49"/>est in loco semper de facto, &amp; sit sunt in loco illic,
+                <lb ed="#D" n="50"/>non sunt per contactum propriae virtutis.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1211">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Ad hanc obiectionem Capreolus vbi supra
+                <lb ed="#D" n="52"/>respondet, quod angeli sunt in caelo empyreo,
+                <lb ed="#D" n="53"/>tanquam in loco per hoc quod exornant illud. Et
+                <lb ed="#D" n="54"/>si quis rogct quo pacto exornant, respondet
+                <lb ed="#D" n="55"/>quod per suam praesentiam, &amp; sic ornatus ille
+                <lb ed="#D" n="56"/>nihil aliud est, quam relatio praesentialitatis
+                an<lb ed="#D" n="57" break="no"/>geli per modum actionis significata. Hanc
+                respon<lb ed="#D" n="58" break="no"/>sionem non recipit Caietanus quia prius est
+                an<lb ed="#D" n="59" break="no"/>gelum esse in loco, quam exornare illum sua
+                prae<lb ed="#D" n="60" break="no"/>sentia. Et confirmatur. Quia si ornatus ille non
+                <lb ed="#D" n="61"/>est nisi relatio praesentiae, necesse est, esse aliquod
+                <lb ed="#D" n="62"/>fundamentum illius relationis, quod nihil
+                a<lb ed="#D" n="63" break="no"/>liud videtur esse quam angelum esse in loco. Non
+                <lb ed="#D" n="64"/>enim est fundamentum illius relationis, quod
+                an<lb ed="#D" n="65" break="no"/>gelus sit concreatus, vt pars &amp; compars cum illo
+                <lb ed="#D" n="66"/>caelo respectu vniuersi: quoniam eiusmodi
+                rela<lb ed="#D" n="67" break="no"/>tio quae consurgit ex eo quod angelus sit creatus,
+                <lb ed="#D" n="68"/>vt compars cum ipso caelo, aequaliter etiam
+                respi<lb ed="#D" n="69" break="no"/>cit terram. quapropter non erit relatio
+                praesentia<lb ed="#D" n="70" break="no"/>litatis angeli in caelo potius quam in terta.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1258">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Alia solutio est quorundam, quod angeli sunt
+                <lb ed="#D" n="72"/>in caelo empyreo per applicationem virtutis
+                opera<lb ed="#D" n="73" break="no"/>tiuae, licet nunquam quidquam operentur, quod
+                <lb ed="#D" n="74"/>existimant colligi ex Caietano, sed omnino
+                fallun<lb ed="#D" n="75" break="no"/>tur. Nam quamuis Caietanus dicat angelum esse
+                <lb ed="#D" n="76"/>in loco per applicationem virtutis etiam si non se.
+                <lb ed="#D" n="77"/>quatur operatio, tamen asserit Caietanus, quod
+                po<lb ed="#D" n="78" break="no"/>test esse &amp; sequi operatio, quando angelus
+                volue<lb ed="#D" n="79" break="no"/>rit, at vero in caelo empyreo etiam si angelus velit,
+                <lb ed="#D" n="80"/>non intelligitur quid operetur. Deinde, si
+                nun<lb ed="#D" n="81" break="no"/>quam illic operatur, non est potentia naturalis in
+                <lb ed="#D" n="82"/>caelo, vt recipiat operationem ab angelo, alias esset
+                <lb ed="#D" n="83"/>superflua talis potentia, imo etiam sic esset
+                super<lb ed="#D" n="84" break="no"/>flua applicatio virtutis angelicae.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1294">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Quapropter Caietanus ponit duas solutiones.
+                <lb ed="#D" n="86"/>Prima quod angeli non sunt in caelo empyreo
+                tan<lb ed="#D" n="87" break="no"/>quam in loco. Et cum scriptura dicit, quod sunt
+                <lb ed="#D" n="88"/>in caelo, significat, quod sunt in beatitudine regni
+                <lb ed="#D" n="89"/>caelorum. Sed haec solutio non est bona, nam
+                se<lb ed="#D" n="90" break="no"/>cundum communem sententiam sanctorum
+                om<lb ed="#D" n="91" break="no"/>nes angeli creati sunt in caelo. Empyreo, &amp; tamen
+                <lb ed="#D" n="92"/>non sunt creati in beatitudine omnes, &amp; daemones
+                <lb ed="#D" n="93"/>ceciderunt de coelo Empyreo, &amp; tamen non de
+                vi<lb ed="#D" n="94" break="no"/>sione beatifica, quam nunquam habuerunt.
+                Se<lb ed="#D" n="95" break="no"/>cunda solutio Caietani est, quod angeli illic
+                ope<lb ed="#D" n="96" break="no"/>rantur aliquid circa coelum Empyreum, quod
+                <lb ed="#D" n="97"/>nobis occultum est. Est alia solutio mihi
+                probabi<lb ed="#D" n="98" break="no"/>lior quod coelum empyreum habet aliquam
+                ope<lb ed="#D" n="99" break="no"/>rationem &amp; actionem in haec inferiora.
+                Vnum<lb ed="#D" n="100" break="no"/>quodque enim creatum est a Deo propter suam
+                <lb ed="#D" n="101"/>operationem, cum igitur sit illud excellentissimum
+                <lb ed="#D" n="102"/>corpus, quod omnia corpora continet, necesse est
+                <lb ed="#D" n="103"/>quod habeat excellentissimam operationem, quam
+                <lb ed="#D" n="104"/>explicat D. Thom. infra q. 66. art. 3. ad secundum,
+                <lb ed="#D" n="105"/>&amp; latius in quodlibus6. art. 19. videlicet quod caelum
+                <lb ed="#D" n="106"/>empyreum cum in seipso habeat maximam
+                stabi<lb ed="#D" n="107" break="no"/>litatem, influit in haec inferiora perpetuitatem &amp;
+                <lb ed="#D" n="108"/>stabilitatem circum motus &amp; rerum generationes,
+                <lb ed="#D" n="109"/>&amp; consequenter angeli illic existentes perficiunt
+                <lb ed="#D" n="110"/>hanc virtutem caeli, vt efficacius attingat suum
+                ef<lb ed="#D" n="111" break="no"/>fectum, &amp; fortassis vt attingat ad aliquem
+                effe<lb ed="#D" n="112" break="no"/>ctum specificum, ad quem non attingeret, nisi vt
+                <lb ed="#D" n="113"/>instrumentum virtuose perfectum ab ipsis
+                ange<lb ed="#D" n="114" break="no"/>lis: sicut sol attingit ad generationem omnium
+                vi<lb ed="#D" n="115" break="no"/>uentium etiam hominis, ad quem effectum non
+                <lb ed="#D" n="116"/>poterat attingere vt causa principalis per propriam
+                <lb ed="#D" n="117"/>formam efficiens, sed attingit vt instrumentum
+                <lb ed="#D" n="118"/>angeli viuentis perfectiorem vitam, quam habeant
+                <lb ed="#D" n="119"/>omnia inferiora. Ita ergo caelum empyreum
+                <lb ed="#D" n="120"/>habebit aliquam influentiam in haec inferiora
+                <lb ed="#D" n="121"/>etiam viuentia, non propria virtute, sed in
+                vir<lb ed="#D" n="122" break="no"/>tute angeli illic operantis &amp; perficientis virtutem
+                <lb ed="#D" n="123"/>caeli.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3fy22-Dd1e1385">
+          <head xml:id="dbzsth-a3fy22-Hd1e1387">Articulus 2</head>
+          <head xml:id="dbzsth-a3fy22-Hd1e1389" type="question-title">Utrum angelus possit esse in pluribus locis simul</head>
+          <p xml:id="dbzsth-a3fy22-d1e1392">
+            <lb ed="#D" n="124"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="125"/>Vtrum angelus possit esse in pluribus
+            <lb ed="#D" n="126"/>locis simul?
+          </p>
+          <div xml:id="dbzsth-a3fy22-Dd1e1401">
+            <head xml:id="dbzsth-a3fy22-Hd1e1403">Summa textus</head>
+            <p xml:id="dbzsth-a3fy22-d1e1405">
+              <lb ed="#D" n="127"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3fy22-d1e1410">
+              <lb ed="#D" n="128"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Angelus non est vbique nec in
+              plu<lb ed="#D" n="129" break="no"/>ribus locis, sed in vno tantum. Ratio primi membri
+              <lb ed="#D" n="130"/>est. Quia angelus est virtutis &amp; essentiae finitae, ergo
+              <lb ed="#D" n="131"/>non est vbique. Probatur consequentia. Quia ut diximus
+              <pb ed="#D" n="474"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>anvelus est in loco per applicationem propriae virtutis. Ratio
+              <lb ed="#D" n="2"/>secundi &amp; tertij membri ea est, &amp; fundatur in quadam
+              <lb ed="#D" n="3"/>maxima, scilicet quidquid comparatur ad vnam virtutem,
+              <lb ed="#D" n="4"/>necesse est comparari vt vnum aliquid ad ipsam. Hinc est,
+              <lb ed="#D" n="5"/>quod sicut vniuersum ens comparatur vt vnum aliquid ad
+              <lb ed="#D" n="6"/>vniuersalem Dei virtutem, ita &amp; aliquod particulare ens
+              <lb ed="#D" n="7"/>comparetur vt aliquid vnum ad virtutem angeli. Vnde
+              <lb ed="#D" n="8"/>rursus probatur, quod si virtus angeli est finita &amp;
+              determi<lb ed="#D" n="9" break="no"/>nata, etiam locus vnus &amp; determinatus debeat comparari
+              <lb ed="#D" n="10"/>ad ipsum.
+            </p>
+            <p xml:id="dbzsth-a3fy22-d1e1448">
+              <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Non necesse est quod determinetur
+              <lb ed="#D" n="12"/>angelo vnus locus indiuisibilis secundum situm, sed vel
+              di<lb ed="#D" n="13" break="no"/>uisibilis, vel idiuisibilis, vel maior, vel minor, secundum
+              <lb ed="#D" n="14"/>quod voluntarie applicat suam virtutem ad corpus maius
+              <lb ed="#D" n="15"/>vd minus.
+            </p>
+            <p xml:id="dbzsth-a3fy22-d1e1462">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Esse in loco diuersimode competit
+              corpo<lb ed="#D" n="17" break="no"/>ri, angelo &amp; Deo, scilicet corpori circunscriptiue, angelo
+              dif<lb ed="#D" n="18" break="no"/>finitiue, Deo vero neque circunscriptiue, neque diffinitiue,
+              <lb ed="#D" n="19"/>sed est vbique.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3fy22-Dd1e1475">
+            <head xml:id="dbzsth-a3fy22-Hd1e1477">Commentarium</head>
+            <p xml:id="dbzsth-a3fy22-d1e1479">
+              <lb ed="#D" n="20"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a3fy22-Dd1e1484">
+              <head xml:id="dbzsth-a3fy22-Hd1e1486">Dubium 1</head>
+              <head xml:id="dbzsth-a3fy22-Hd1e1488" type="question-title">An prima conclusio sit vera et ratio eius bona</head>
+              <p xml:id="dbzsth-a3fy22-d1e1491">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="initial"/> Dubium primum est circa primam
+                conclusio<lb ed="#D" n="22" break="no"/>nem, an sit vera &amp; ratio eius bona? &amp; videtur
+                <lb ed="#D" n="23"/>quod non. Primo angelus potest operari, vel
+                appli<lb ed="#D" n="24" break="no"/>care virtutem operandi ad duas partes extremas
+                <lb ed="#D" n="25"/>huius aulae non applicando virtutem suam in
+                me<lb ed="#D" n="26" break="no"/>dio, ergo tunc erit in duobus locis distinctis.
+                An<lb ed="#D" n="27" break="no"/>tecedens probatur. Quia potest simul operari in
+                to<lb ed="#D" n="28" break="no"/>ta hac aula, ergo cum sua voluntate se applicet ad
+                <lb ed="#D" n="29"/>operationem circa singulas partes, poterit non
+                <lb ed="#D" n="30"/>operari in medio. Consequentia probatur. Quia
+                <lb ed="#D" n="31"/>vtraque pars aulae est rdistinctus locus ab altera.
+                <lb ed="#D" n="32"/>Vtraque enim contingitur distincto contactu
+                an<lb ed="#D" n="33" break="no"/>geli saltim numerica distinctione. Et propter
+                ma<lb ed="#D" n="34" break="no"/>torem vim argumenti ponamus quod operationes
+                <lb ed="#D" n="35"/>sint distinctae specie. Tunc enim ille due partes non
+                <lb ed="#D" n="36"/>videntur habere rationem vnius loci.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1529">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo &amp; suppono, quod
+                receptis<lb ed="#D" n="38" break="no"/>simum est, angelos &amp; quamlibet ipsorum
+                Hyerar<lb ed="#D" n="39" break="no"/>chiam esse in numero ita maximo, vt vere
+                innu<lb ed="#D" n="40" break="no"/>merabiles dicantur a nobis, iuxta illud Dan. 7.
+                <lb ed="#D" n="41"/>millia millium &amp;c. Tunc est argumentum.
+                Dici<lb ed="#D" n="42" break="no"/>mus angelos infimos posse se extendere ad certum
+                <lb ed="#D" n="43"/>quendam locum applicando &amp; extendendo
+                virtu<lb ed="#D" n="44" break="no"/>tem operatiuam quantum possunt: neque
+                creden<lb ed="#D" n="45" break="no"/>dum est, quod illud spatium non protendatur
+                sal<lb ed="#D" n="46" break="no"/>tem vsque ad yiginti milliaria, ergo supremus
+                an<lb ed="#D" n="47" break="no"/>gelus poterit extendere virtutem operandi ad
+                to<lb ed="#D" n="48" break="no"/>tum vniuersum. Probatur consequentia. Quia non
+                <lb ed="#D" n="49"/>minor, imo maior videtur esse proportio
+                perfectio<lb ed="#D" n="50" break="no"/>nis supremi angeli respectu minimi, quam
+                di<lb ed="#D" n="51" break="no"/>stantiae totius vniuersi ad distantiam viginti
+                mil<lb ed="#D" n="52" break="no"/>liarium, eo vel maxime quod angelus quilibet
+                dif<lb ed="#D" n="53" break="no"/>fert specie a quolibet angelo etiam eiusdem
+                Hye<lb ed="#D" n="54" break="no"/>rarchiae.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1572">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur contra rationem Deus potest
+                <lb ed="#D" n="56"/>creare vnum angelum, cuius virtus operatiua
+                po<lb ed="#D" n="57" break="no"/>test se extendere ad totam machinam mundi, ergo
+                <lb ed="#D" n="58"/>ratio D. Thom. quae fundatur in eo quod virtus
+                <lb ed="#D" n="59"/>angeli est finita, nihil valet. Antecedens probatur.
+                <lb ed="#D" n="60"/>Nam angelus supremus modo de facto potest
+                ap<lb ed="#D" n="61" break="no"/>plicare suam virtute operatiuam ad viginti
+                millia<lb ed="#D" n="62" break="no"/>ria, vel decem milliaria, vel habentem aliquam
+                pro<lb ed="#D" n="63" break="no"/>portionem, ergo poterit Deus vnum angelum
+                <lb ed="#D" n="64"/>creare cuius virtus in eadem proportione, vel
+                ma<lb ed="#D" n="65" break="no"/>iore se habeat ad supremum angelum qui modo
+                crea<lb ed="#D" n="66" break="no"/>tus est, tunc enim ille poterit esse in toto vniuerso.
+                <lb ed="#D" n="67"/>Confirmatur. Quia totum vniuersum magnitudo
+                <lb ed="#D" n="68"/>quaedam est finita, ergo non est necessaria virtus
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>infinita ad operandum in toto vniuerto hmul.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1611">
+                <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto contra aliud fundamentum
+                <lb ed="#D" n="71"/>rationis D. Tho. vbi ait quod, quidquid comparatui
+                <lb ed="#D" n="72"/>ad vnam virtutem oportet vt vnum aliquid
+                com<lb ed="#D" n="73" break="no"/>parari ad ipsam. Arguitur sic, ex hoc principio non
+                <lb ed="#D" n="74"/>infertur quod tota machina corporea non possit
+                <lb ed="#D" n="75"/>com parari, vt vnum aliquid &amp; sub vna ratione ad
+                <lb ed="#D" n="76"/>angelum saltem supremum. Confirmatur. Quia
+                v<lb ed="#D" n="77" break="no"/>niuersum ens non solum dicit corpoream machinam
+                <lb ed="#D" n="78"/>mundi, sed etiam includit Angelos vt partes
+                potissi<lb ed="#D" n="79" break="no"/>mas vniuersi, &amp; hoc pacto bene fortassis concludit,
+                <lb ed="#D" n="80"/>quod vniuersum ens comparatur ad vniuersalem
+                <lb ed="#D" n="81"/>Dei virtutem: sed inde non colligitur demonstratiue,
+                <lb ed="#D" n="82"/>quod tota machina corporea non possit esse vnus
+                <lb ed="#D" n="83"/>locus alicuius excellentis angeli qui sit causa
+                vni<lb ed="#D" n="84" break="no"/>uersalis subordinata Deo.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1647">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Quintum argumentum. Virtus agens a
+                propo<lb ed="#D" n="86" break="no"/>sito &amp; voluntarie, siue sit finita, siue infinita, non
+                <lb ed="#D" n="87"/>non est determinata ad vnum: sed potius se habet
+                <lb ed="#D" n="88"/>ad opposita, vt docet Aristoteles 10. lib. Met. ergo virtus
+                <lb ed="#D" n="89"/>angeli agentis a proposito non est determinata ad
+                <lb ed="#D" n="90"/>vnum.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1664">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="indent"/> Sexto arguitur. Omnis locus in quo potest esse
+                <lb ed="#D" n="92"/>angelus, comparatur ad vnam virtutem illius, &amp;
+                <lb ed="#D" n="93"/>tamen non comparatur, vt aliquid vnum, ergo
+                <lb ed="#D" n="94"/>falsa est maxima. Probatur minor. Quia omnes illi
+                <lb ed="#D" n="95"/>loci non habent rationem vnius loci respectu
+                vir<lb ed="#D" n="96" break="no"/>tutis angeli: alias posset esse simul in omnibus illis,
+                <lb ed="#D" n="97"/>atque adeo in toto vniuerso.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1683">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Pro solutione horum, nota primo quod
+                quam<lb ed="#D" n="99" break="no"/>uis in vno homine plures artes inueniantur
+                ope<lb ed="#D" n="100" break="no"/>ratiuae ad extra, tamen in angelo non inuenitur,
+                <lb ed="#D" n="101"/>nisi vna virtus operatiua ad extra. Ratio huius est
+                <lb ed="#D" n="102"/>simplicitas ipsius angeli, vnde prouenit, vt ea quae
+                <lb ed="#D" n="103"/>in inferioribus multiplicantur, in simplicioribus
+                <lb ed="#D" n="104"/>adunentur. Item quia respectu corporum est
+                spe<lb ed="#D" n="105" break="no"/>cialis difficultas in hominibus ad imprimendam
+                <lb ed="#D" n="106"/>formam in materia distincta, etiam si sit eadem
+                for<lb ed="#D" n="107" break="no"/>ma secundum se eiusdem rationis. Caeterum ipsis
+                <lb ed="#D" n="108"/>angelis non est specialis difficultas ad inferendam
+                <lb ed="#D" n="109"/>formam, siue quemlibet effectum circam vnam
+                ma<lb ed="#D" n="110" break="no"/>teriam, quam circa aliam, dummodo ipsa materia
+                <lb ed="#D" n="111"/>sit capax huiusmodi effectus.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1717">
+                <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod quamuis in Deo non sit
+                <lb ed="#D" n="113"/>nisi vnica &amp; simplicissima virtus operatiua ad extra,
+                <lb ed="#D" n="114"/>tamen propter suam infinitatem plurimum distat
+                <lb ed="#D" n="115"/>a virtute creaturae. Primo, quia est actiua omnium
+                <lb ed="#D" n="116"/>rerum, deinde quod semper attingit omnia quae
+                <lb ed="#D" n="117"/>sunt actualiter intuendo &amp; conseruando omnem
+                <lb ed="#D" n="118"/>rationem essendi in ipso vniuerso. Praeterea est
+                <lb ed="#D" n="119"/>causa totius vnitatis &amp; distinctionis rerum
+                om<lb ed="#D" n="120" break="no"/>nium, at vero virtus creaturae etiam su premi
+                ange<lb ed="#D" n="121" break="no"/>li, sicut est virtus substantiae, cuius esse est
+                limita<lb ed="#D" n="122" break="no"/>tum, ita ipsa multipliciter limitatur. Non enim
+                <lb ed="#D" n="123"/>potest esse causa omnium rerum, neque vnius
+                ef<lb ed="#D" n="124" break="no"/>fectus secundum omnem rationem essendi, neque
+                <lb ed="#D" n="125"/>oportet, quod semper adsit, vt conseruet effectum
+                <lb ed="#D" n="126"/>iam productum. Nec etiam est causa per se
+                distin<lb ed="#D" n="127" break="no"/>ctionis omnium rerum, nec virtus eius absque
+                ter<lb ed="#D" n="128" break="no"/>mino potest extendi ad operandum in
+                quantocun<lb ed="#D" n="129" break="no"/>que corpore.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1760">
+                <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> Nota tertio, quod aduertit Caie. hic, quod D.
+                <lb ed="#D" n="131"/>Tho. hoc loco non definit quid fieri possit de
+                po<lb ed="#D" n="132" break="no"/>tentia Dei absoluta, sed solum quid rerum ordo
+                <lb ed="#D" n="133"/>postulet circa locum angeli, qui etiam est pars
+                v<lb ed="#D" n="134" break="no"/>niuersi.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1775">
+                <lb ed="#D" n="135"/><milestone ed="#D" unit="p" rend="indent"/> Nota denique quod locus angeli potest esse.
+                <lb ed="#D" n="136"/>vel adaequatus virtuti angelicae ad quem se potest
+                <lb ed="#D" n="137"/>extendere totaliter intendendo totam suam
+                virtu<lb ed="#D" n="138" break="no"/>tem, vel potest esse inadaequatus, quando angelus
+                <pb ed="#D" n="475"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>pro libito suo applicat virtutem opera tiuam ad
+                <lb ed="#D" n="2"/>locum minorem, ad quem se potest extendere
+                vir<lb ed="#D" n="3" break="no"/>tus operatiua. Quaerimus ergo, an angelus possit
+                <lb ed="#D" n="4"/>esse simul in duobus locis adaequatis sibi. Si verbi
+                <lb ed="#D" n="5"/>gratia quaeramus, an Petrus possit esse in duobus
+                <lb ed="#D" n="6"/>locis sibi aequalibus. Item quaerimus an-possit
+                an<lb ed="#D" n="7" break="no"/>gelus in duobus locis inadaequatis quantumlibet
+                <lb ed="#D" n="8"/>distantibus simul existere, vt si v. g. sit locus
+                ange<lb ed="#D" n="9" break="no"/>li adaequatus viginti milliaria an possit angelus
+                exi<lb ed="#D" n="10" break="no"/>stere in caelo in decem milliaribus, &amp; in terra in
+                a<lb ed="#D" n="11" break="no"/>lijs decem. Sit
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1815">
+                <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="13"/>Angelus de facto &amp; secundum legem
+                ordina<lb ed="#D" n="14" break="no"/>riam mundo conuenientem non est aut esse potest
+                <lb ed="#D" n="15"/>in toto mundo. Probatur primo ex ratione D.
+                <lb ed="#D" n="16"/>Thom. quae quidem non est demonstratio
+                osten<lb ed="#D" n="17" break="no"/>dens, quod etiam supra ordinem vniuersi fieri non
+                <lb ed="#D" n="18"/>possit, vt vnus angelus sit vbique, neque ad hoc
+                <lb ed="#D" n="19"/>propositum assumpsit illam propositionem, quod
+                <lb ed="#D" n="20"/>Deus est infinitae essentiae &amp; virtutis, &amp; angelus
+                <lb ed="#D" n="21"/>vtroque modo finitus. Sed supponit D. Thom.
+                <lb ed="#D" n="22"/>quod totum vniuersum ordinatur ad ostendendam
+                <lb ed="#D" n="23"/>vniuersalem Dei virtutem qui est ens infinitum.
+                <lb ed="#D" n="24"/>Vnde oportet totum vniuersum esse ita ordinatum
+                <lb ed="#D" n="25"/>vt excederet sua magnitudine virtutem operandi
+                <lb ed="#D" n="26"/>cuiuscunque angeli, &amp; soli Deo reseruaretur, quod
+                <lb ed="#D" n="27"/>esset in toto vniuerso, reliquis vero spiritibus
+                li<lb ed="#D" n="28" break="no"/>mitaretur locus finitus. Huic doctrinae consonant
+                <lb ed="#D" n="29"/>sanctorum dicta &amp; scripturae testimonia. Isa. 66.
+                Coe<lb ed="#D" n="30" break="no"/>lum mihi sedes est &amp; terra scabellum pedum
+                meo<lb ed="#D" n="31" break="no"/>rum. Per quam metaphoram datur nobis intelligi,
+                <lb ed="#D" n="32"/>quod Deus solus est vbique attingens a fine vsque
+                <lb ed="#D" n="33"/>ad finem, &amp; quod non diffinitur loco eius
+                magni<lb ed="#D" n="34" break="no"/>tudo, quemadmodum sedens excedit sedile
+                iere<lb ed="#D" n="35" break="no"/>miae vigesimotertio. Coelum &amp; terram ego impleo.
+                <lb ed="#D" n="36"/>Vide quae dicta sunt supra quaestion. 8. de
+                existen<lb ed="#D" n="37" break="no"/>tia Dei in rebus.
+                <lb ed="#D" n="38"/>SECVNDA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1877">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Non potest angelus esse simul in duobus locis
+                <lb ed="#D" n="40"/>sibi adaequatis. Probatur primo. Quia pari ratione
+                <lb ed="#D" n="41"/>posset esse in tribus &amp; per consequens in omni
+                lo<lb ed="#D" n="42" break="no"/>co. Secundo probatur. Quia implicat
+                contradictio<lb ed="#D" n="43" break="no"/>nem, quod angelus sit in vno loco sibi adaequato,
+                <lb ed="#D" n="44"/>ad quem virtus angeli se potest extendere tanquam
+                <lb ed="#D" n="45"/>ad maximum quod sic, &amp; quod simul extendatur
+                <lb ed="#D" n="46"/>ad alium: imo haec ratio probat, quod non solum
+                <lb ed="#D" n="47"/>in duobus locis adaequatis non potest esse angelus,
+                <lb ed="#D" n="48"/>sed quod post quam fuerit in vno loco sibi
+                adaequa<lb ed="#D" n="49" break="no"/>to non potest esse in alio inadaequato
+                quantum<lb ed="#D" n="50" break="no"/>libet minimo.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1907">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="initial"/> TERTIA CONCLVSIO.
+                <lb ed="#D" n="52"/>Angelus bene potest esse in duobus locis
+                inad<lb ed="#D" n="53" break="no"/>aequatis, seu partialibus, dummodo ambo loca non
+                <lb ed="#D" n="54"/>excedant quantitatem loci adaequati, &amp; dummodo
+                <lb ed="#D" n="55"/>non distent ab inuicem maiori distantia quam
+                pos<lb ed="#D" n="56" break="no"/>sit comprehendi sub quantitate loci adaequati.
+                Pro<lb ed="#D" n="57" break="no"/>batur. Quia in voluntate angeli positum est intra
+                <lb ed="#D" n="58"/>circulum suae actiuitatis applicare suam virtutem,
+                <lb ed="#D" n="59"/>ad quam velit partem. Aduertendum est tamen,
+                <lb ed="#D" n="60"/>quod tunc simpliciter loquendo, Angelus est in
+                <lb ed="#D" n="61"/>vno loco, quia illae partes respectu angelicae
+                virtu<lb ed="#D" n="62" break="no"/>tis habent se per modum vnius loci, co quod ab
+                <lb ed="#D" n="63"/>eadem virtute angeli hic &amp; nunc continentur.
+                Si<lb ed="#D" n="64" break="no"/>cut baculus qui pro medietate est in aqua &amp; pro
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="65"/>Paltera parte in acre, simpliciter loquendo est in
+                v<lb ed="#D" n="66" break="no"/>no loco quamuis ipsae superficies aeris &amp; aquae,
+                <lb ed="#D" n="67"/>sint duae realiter distinctae, quia haec distinctio est
+                <lb ed="#D" n="68"/>multum materialis respectu vnitatis loci, quia
+                am<lb ed="#D" n="69" break="no"/>baus' simul habent rationem vnius mensurae
+                conti<lb ed="#D" n="70" break="no"/>nentis &amp; mensurantis locatum, ita in loco angeli
+                <lb ed="#D" n="71"/>consideranda est vnitas vice versa, ex eo quod
+                an<lb ed="#D" n="72" break="no"/>gelus vnica virtute &amp; operatione continet illas duas
+                <lb ed="#D" n="73"/>partes spatij, quae sunt intra circulum suae actiuitatis.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1963">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="centred"/> QVARTA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e1969">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Non potest angelus in duobus locis
+                partiali<lb ed="#D" n="76" break="no"/>bus quantumlibet minimis existere si ab inuicem
+                <lb ed="#D" n="77"/>distant extra sphaeram suae actiuitatis. Probatur.
+                <lb ed="#D" n="78"/>Quia alias angelus posset esse simul in caelo &amp; in
+                <lb ed="#D" n="79"/>terra, dummodo in caelo &amp; in terra non occuparet
+                <lb ed="#D" n="80"/>maius spatium, quam quod respondet quantitati
+                <lb ed="#D" n="81"/>sphaerae suae actiuitatis. Item sequitur, quod
+                ange<lb ed="#D" n="82" break="no"/>lus non opus haberet moueri localiter, vt
+                operare<lb ed="#D" n="83" break="no"/>tur in terra, Probatur. Quia non opus haberet
+                re<lb ed="#D" n="84" break="no"/>linquere terminum a quo. Et denique probatur.
+                <lb ed="#D" n="85"/>Quia illa duo loca partialia non possent habere
+                ra<lb ed="#D" n="86" break="no"/>tionem vnius loci, quia non possunt contineri
+                in<lb ed="#D" n="87" break="no"/>tra locum adaequatum, si angelus tunc vellet
+                ex<lb ed="#D" n="88" break="no"/>tendere virtutem suam ad locum sibi adaequatum.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2004">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Ex hac conclusione sequitur falsum esse, quod
+                <lb ed="#D" n="90"/>asserit Scotus in 2. dist. 2. q. 6. putat enim ille, quod
+                <lb ed="#D" n="91"/>angelus possit ad quamlibet distantiam suam
+                ope<lb ed="#D" n="92" break="no"/>ratiuam virtutem extendere, dummodo tantum
+                <lb ed="#D" n="93"/>minuat de operatione secundum latitudinem,
+                <lb ed="#D" n="94"/>quantum vult extendere secundum
+                longitudi<lb ed="#D" n="95" break="no"/>nem.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2023">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum respondetur ex tertia
+                <lb ed="#D" n="97"/>&amp; quarta conclusione.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2031">
+                Ad confirmationem dico,
+                <lb ed="#D" n="98"/>quod Caietanus hoc loco non admittit, quod
+                si<lb ed="#D" n="99" break="no"/>mul operetur angelus duos effectus distinctos
+                spe<lb ed="#D" n="100" break="no"/>cie, vel numero. Et ratio est, quia operatio angeli
+                <lb ed="#D" n="101"/>ex parte virtutis agentis vna est realiter &amp; vnius
+                <lb ed="#D" n="102"/>speciei. Et est valde probabilis cius sententia,
+                <lb ed="#D" n="103"/>sicut enim Aristoteles dixit, quod non possumus
+                <lb ed="#D" n="104"/>simul plura intelligere, scilicet, per modum
+                plu<lb ed="#D" n="105" break="no"/>rium, ita verificatur, quod nec plura possumus
+                <lb ed="#D" n="106"/>operari per modum plurium: quamuis ipsi
+                par<lb ed="#D" n="107" break="no"/>nales effectus possint differre specie secundum
+                <lb ed="#D" n="108"/>materiales considerationes: non autem possunt
+                <lb ed="#D" n="109"/>differre specie, quatenus ab angelo hic &amp; nunc
+                <lb ed="#D" n="110"/>fiunt.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2062">
+                <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod vniuersa
+                <lb ed="#D" n="112"/>mundi machina ita disposita est ab ipso Deo, quod
+                <lb ed="#D" n="113"/>nulla creatura angelica possit amplecti contactu
+                <lb ed="#D" n="114"/>suae virtutis totum mundum corporeum:
+                quo<lb ed="#D" n="115" break="no"/>niam huius possessio soli Deo reseruata est. Vnde
+                <lb ed="#D" n="116"/>dicendum est, quod multis partibus est maior
+                pro<lb ed="#D" n="117" break="no"/>portio machinae huius mundi respectu loci
+                adae<lb ed="#D" n="118" break="no"/>quati minimi angeli, quam proportio maximi
+                an<lb ed="#D" n="119" break="no"/>geli, respectu minimi, quantum ad virtutem
+                o<lb ed="#D" n="120" break="no"/>perandi. Nec obstat, quod supponitur in
+                argu<lb ed="#D" n="121" break="no"/>mento, Angelos esse fere in infinito numero, quia
+                <lb ed="#D" n="122"/>etiam ipsa magnitudo vniuersi dicitur a nobis
+                in<lb ed="#D" n="123" break="no"/>comprehensibilis, vt etiam hac in parte
+                verifi<lb ed="#D" n="124" break="no"/>cetur illud Baruc. 3. O Israel quam magna
+                <lb ed="#D" n="125"/>est domus Dei, quam ingens locus possessionis
+                <lb ed="#D" n="126"/>eius!
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2100">
+                <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod probat tertium
+                <lb ed="#D" n="128"/>notabile. Non enim negamus, quod possit Deus
+                <lb ed="#D" n="129"/>creare vnum Angelum de nouo tam excellentis
+                <lb ed="#D" n="130"/>virtutis, vt naturaliter possit operari in toto
+                vni<lb ed="#D" n="131" break="no"/>uerso, quamuis non secundum omnem rationem
+                <lb ed="#D" n="132"/>operandi secundum quam Deus operatur. Sed tunc
+                <pb ed="#D" n="476"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>deficeret iste ordo per quem modo de facto soli
+                <lb ed="#D" n="2"/>Deo reseruatur, quod vbique sit, &amp; vbique simul
+                <lb ed="#D" n="3"/>operetur.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2127">
+                Ad confirmationem dicitur quod de
+                po<lb ed="#D" n="4" break="no"/>tentia absoluta Dei, totum hoc corporeum
+                vniuer<lb ed="#D" n="5" break="no"/>sum finita virtus Angeli potest continere, &amp; in eo
+                <lb ed="#D" n="6"/>existere, sed de facto non decet vt in toto mundo
+                <lb ed="#D" n="7"/>existat Angelus, quia mundus factus est, vt Dei
+                vni<lb ed="#D" n="8" break="no"/>uersalem virtutem repraesentaret, &amp; propter hoc
+                <lb ed="#D" n="9"/>non decet.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2144">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod sensus illius
+                <lb ed="#D" n="11"/>maximae iste est, quod scilicet, eo modo quo est vna
+                <lb ed="#D" n="12"/>virtus operantis, necesse est, vt ea quae ad ipsam
+                <lb ed="#D" n="13"/>comparantur, secundum aliquam rationem vt
+                <lb ed="#D" n="14"/>vnum comparentur. v. g. ad potentiam visiuam
+                <lb ed="#D" n="15"/>comparantur albedo &amp; nigredo &amp; reliqui colores
+                <lb ed="#D" n="16"/>in se specie differentes, secundum vero quod
+                vi<lb ed="#D" n="17" break="no"/>sus est potentia vnitatem specificam habens,
+                ne<lb ed="#D" n="18" break="no"/>cesse erit vt albedo &amp; nigredo comparentur ad
+                vi<lb ed="#D" n="19" break="no"/>sum sicut vnum specie in ratione obiecti visibilis.
+                <lb ed="#D" n="20"/>Si autem albedo &amp; nigredo comparentur ad visum
+                <lb ed="#D" n="21"/>vt actualiter videntem, tunc sicut visio est vna
+                <lb ed="#D" n="22"/>singularis &amp; etiam ex obiecto singulari, ita hoc
+                <lb ed="#D" n="23"/>singulare obiectum, scilicet haec albedo &amp; haec
+                ni<lb ed="#D" n="24" break="no"/>gredo habent rationem vnius singularis in ratione
+                <lb ed="#D" n="25"/>visibilis. Similiter in ratione effectus si aliqua
+                com<lb ed="#D" n="26" break="no"/>parentur ad vnam virtutem causae, necesse est
+                ha<lb ed="#D" n="27" break="no"/>bere vnitatem effectus proportionabiliter respectu
+                <lb ed="#D" n="28"/>vnitatis causae &amp; virtutis eius. v. g. si sol vnica
+                illu<lb ed="#D" n="29" break="no"/>minatione singulari liquefacit ceram, &amp; indurat
+                <lb ed="#D" n="30"/>lutum, tunc liquefactio, &amp; exsiccatio sunt vnus
+                <lb ed="#D" n="31"/>effectus singularis respectu illuminationis solis,
+                <lb ed="#D" n="32"/>quia sol vnica illuminatione, sub cadem ratione
+                <lb ed="#D" n="33"/>operandi, exsiccat lutum, &amp; liquefacit ceram,
+                <lb ed="#D" n="34"/>quamuis inueniantur illic duo partiales effectus
+                <lb ed="#D" n="35"/>differentes specie. Haec enim differentia
+                mate<lb ed="#D" n="36" break="no"/>rialiter se habet respectu agentis naturalis. Sic
+                er<lb ed="#D" n="37" break="no"/>go in proposito, quia totum vniuersum etiam
+                cor<lb ed="#D" n="38" break="no"/>poreum comparatur ad virtutem Dei sicut ad
+                v<lb ed="#D" n="39" break="no"/>nam virtutem vniuersalem, oportet vt
+                compare<lb ed="#D" n="40" break="no"/>tur vt vnum aliquid respectu illius. Est enim vna
+                <lb ed="#D" n="41"/>ratio loci in toto vniuerso respectu Dei existentis
+                <lb ed="#D" n="42"/>in mundo: at vero quia virtus Angeli est ita vna
+                <lb ed="#D" n="43"/>de facto, quod non est vniuersalis in operando in
+                <lb ed="#D" n="44"/>toto mundo, ita totum vniuersum non potest
+                ha<lb ed="#D" n="45" break="no"/>bere rationem vnius loci respectu virtutis
+                Ange<lb ed="#D" n="46" break="no"/>licae.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2228">
+                Ad confirmationem dicitur, quod nomine
+                <lb ed="#D" n="47"/>vniuersi intellexit D. Thom. in praesenti, illud
+                v<lb ed="#D" n="48" break="no"/>niuersum quod potest habere rationem loci
+                respe<lb ed="#D" n="49" break="no"/>ctu spiritus, &amp; hoc constat esse mundum
+                corpo<lb ed="#D" n="50" break="no"/>reum.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2239">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum respondetur, quod omnem
+                vir<lb ed="#D" n="52" break="no"/>tutem esse determinatam ad vnum, nusquam dixit
+                <lb ed="#D" n="53"/>D. Thom. sed solum ait, quod quidquid
+                compa<lb ed="#D" n="54" break="no"/>ratur ad vnam virtutem, necesse est vt comparetur
+                <lb ed="#D" n="55"/>vr vnum. Et hoc etiam verificatur in virtute
+                agen<lb ed="#D" n="56" break="no"/>tis a proposito, respectu cuius etiam opposita si
+                so<lb ed="#D" n="57" break="no"/>lum comparentur ad virtutem prout est potentia
+                <lb ed="#D" n="58"/>operatiua, habent rationem vnius. v. g. loqui vel,
+                <lb ed="#D" n="59"/>non loqui respectu liberi arbitrij habent rationem
+                <lb ed="#D" n="60"/>vnius, quia vtrumque potest habere rationem
+                bo<lb ed="#D" n="61" break="no"/>ni respectu alterius finis: at vero si agens
+                considere<lb ed="#D" n="62" break="no"/>tur quatenus virtus eius est in actu secundo,
+                op<lb ed="#D" n="63" break="no"/>time verificatur maxima, quoniam obiectum, siue
+                <lb ed="#D" n="64"/>effectus illius actionis, comparantur ad ipsam
+                vir<lb ed="#D" n="65" break="no"/>tutem vt vnum determinatum ab ipso agente ex
+                <lb ed="#D" n="66"/>electione.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2277">
+                <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum respondetur, quod omnis locus in
+                <lb ed="#D" n="68"/>quo angelus potest esse sigillatim comparatur ad
+                <lb ed="#D" n="69"/>Illius virtutem per modum vnius. Est enim vna
+                ra<lb ed="#D" n="70" break="no"/>tio specifica, propter quam quilibet locus potest
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>contineri &amp; contingi ab Angelo. Caeterum si
+                om<lb ed="#D" n="72" break="no"/>nia haec loca collectiue considerentur respectu
+                <lb ed="#D" n="73"/>virtutis Angelicae, non comparantur reuera per
+                <lb ed="#D" n="74"/>modum vnius, quia non est potestas in Angelo.
+                <lb ed="#D" n="75"/>vt simul existat in omnibus simul. Et haec de hoc
+                <lb ed="#D" n="76"/>dubio.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a3fy22-Dd1e2305">
+              <head xml:id="dbzsth-a3fy22-Hd1e2307">Dubium 2</head>
+              <head xml:id="dbzsth-a3fy22-Hd1e2309" type="question-title">An possit angelus esse in loco indivisibili</head>
+              <p xml:id="dbzsth-a3fy22-d1e2312">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo, circa secundam
+                concla<lb ed="#D" n="78" break="no"/>sionem, An possit Angelus esse in loco
+                indi<lb ed="#D" n="79" break="no"/>uisibili. Et videtur quod non. Primo, quia
+                vide<lb ed="#D" n="80" break="no"/>tur implicare contradictionem, quod sit locus, &amp;
+                <lb ed="#D" n="81"/>sit indiuisibilis. Antecedens probatur. Quia alias
+                <lb ed="#D" n="82"/>anima posset esse locus angeli &amp; Dei, quatenus
+                <lb ed="#D" n="83"/>Deus vel Angelus operantur aliquid circa ipsam, &amp;
+                <lb ed="#D" n="84"/>essent in illa tanquam in loco.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2333">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Secundum argumentum Angelus dicitur esse
+                <lb ed="#D" n="86"/>in loco per applicationem virtutis ad operandum
+                <lb ed="#D" n="87"/>ibidem cui velit, sed non potest operari in
+                pun<lb ed="#D" n="88" break="no"/>cto lineae, ergo neque esse in illo tanquam in
+                <lb ed="#D" n="89"/>loco indiuisibili, quia punctus non videtur
+                es<lb ed="#D" n="90" break="no"/>se capax alicuius accidentis spiritualis aut
+                cor<lb ed="#D" n="91" break="no"/>poralis.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2352">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur quod difficile est nostra
+                ima<lb ed="#D" n="93" break="no"/>ginatione percipere, quomodo Angelus operetur
+                <lb ed="#D" n="94"/>ad extra in vno praecise puncto nihilominus quia
+                <lb ed="#D" n="95"/>punctus est initium lineae &amp; etiam medium &amp;
+                <lb ed="#D" n="96"/>finis, &amp; rursus ipsa linea est initium superficiei,
+                <lb ed="#D" n="97"/>&amp; superficies corporis mathematici habentis
+                <lb ed="#D" n="98"/>trinam dimensionem, &amp; Angelus potest operari
+                <lb ed="#D" n="99"/>in toto illo corpore, dicimus etiam quod in
+                <lb ed="#D" n="100"/>terminis illius possit operari, videtur nobis
+                pro<lb ed="#D" n="101" break="no"/>babile.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2378">
+                <lb ed="#D" n="102"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum concedo antecedens,
+                <lb ed="#D" n="103"/>si loquamur de loco rerum corporalium, non si
+                lo<lb ed="#D" n="104" break="no"/>quamur de loco spiritualis rei.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2388">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod Angelus
+                po<lb ed="#D" n="106" break="no"/>test per modum operationis custodire lineam, ne
+                <lb ed="#D" n="107"/>transeat. v. g. pestis per illius terminos, &amp; aliquid
+                st<lb ed="#D" n="108" break="no"/>mile quod nobis occultum est, &amp; sic etiam pun.
+                <lb ed="#D" n="109"/>ctum suo contactu potest continere. Caeterum
+                <lb ed="#D" n="110"/>quando Deus dicitur esse in Angelo aut in anima,
+                <lb ed="#D" n="111"/>non est consuetum apud Theologos dicere, quod
+                <lb ed="#D" n="112"/>sit in illis tanquam in loco, eo quod nomine loci
+                <lb ed="#D" n="113"/>semper intelligunt aliquid corporale, etiam si sit
+                <lb ed="#D" n="114"/>indiuisibile.
+              </p>
+            </div>
+            <div xml:id="dbzsth-a3fy22-Dd1e2414">
+              <head xml:id="dbzsth-a3fy22-Hd1e2416">Dubium 3</head>
+              <head xml:id="dbzsth-a3fy22-Hd1e2418" type="question-title">An tertia conclusio sit vera</head>
+              <p xml:id="dbzsth-a3fy22-d1e2421">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur tertio circa tertiam conclusionem.
+                <lb ed="#D" n="116"/>An sit vera? Et videtur quod non. Corpus est
+                <lb ed="#D" n="117"/>in loco non solum circunscriptiue, sed etiam
+                defi<lb ed="#D" n="118" break="no"/>nitiue, ergo diuisio existendi in loco non est bona.
+                <lb ed="#D" n="119"/>Antecedens probatur. Quia corpus ita definitur
+                <lb ed="#D" n="120"/>in vno loco quod non potest esse simul in alio, ergo
+                <lb ed="#D" n="121"/>est definitiue in loco.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2440">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Corpus Christi est in sacramento al.
+                <lb ed="#D" n="123"/>taris, &amp; tamen non est ibi circunscriptiue neque
+                <lb ed="#D" n="124"/>definitiue, ergo diuisio mala- Antecedens
+                proba<lb ed="#D" n="125" break="no"/>tur. Quia corpus Christi non commensuratur cum
+                <lb ed="#D" n="126"/>quantitate ipsius sacramenti item ex modo
+                existen<lb ed="#D" n="127" break="no"/>di ibidem, non repugnat corpori Christi quod sit
+                <lb ed="#D" n="128"/>alibi, imo de facto est in coelo &amp; in plurimis hostijs,
+                <lb ed="#D" n="129"/>ergo non est illic definitiue.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2461">
+                <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Deus est in toto mundo definitiue,
+                er<lb ed="#D" n="131" break="no"/>go falsa est tertia conclusio. Probatur antecedens.
+                <lb ed="#D" n="132"/>Quia extra mundum nihil est, ergo Deus non est
+                <lb ed="#D" n="133"/>alibi quam in mundo, ac per consequens
+                definiti<lb ed="#D" n="134" break="no"/>ue est in mundo.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2476">
+                <lb ed="#D" n="135"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Quando Angelus est in loco sibi
+                in<lb ed="#D" n="136" break="no"/>adaequato, non est illic circunscriptiue vt patet,
+                ne<lb ed="#D" n="137" break="no"/>que definitiue, ergo. Antecedens probatur. Quia
+                <lb ed="#D" n="138"/>ex modo existendi in tali loco non repugnat
+                Ange<lb ed="#D" n="139" break="no"/>lo simul esse in alio, vt v. g. si velit existere simul in
+                <lb ed="#D" n="140"/>alio loco sibi inadaequato.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2493">
+                <pb ed="#D" n="477"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dubium respondetur, quod tota haec
+                <lb ed="#D" n="2"/>difficultas pendet ex cognitione terminorum.
+                Vn<lb ed="#D" n="3" break="no"/>de notandum est, quod si esse in loco
+                circunscrip<lb ed="#D" n="4" break="no"/>tiue &amp; definitiue considerentur secundum
+                etymo<lb ed="#D" n="5" break="no"/>logiam verborum, idem videntur esse: &amp; ita
+                loqui<lb ed="#D" n="6" break="no"/>tur Magister sententiarum in 1. dist. 37. c. 1. sed
+                ni<lb ed="#D" n="7" break="no"/>hilominus vsu Scholasticorum receptumest, quod
+                <lb ed="#D" n="8"/>sit differentia inter existere in loco difinitiue &amp;
+                cir<lb ed="#D" n="9" break="no"/>cunscriptiue, ita sane quod esse in loco
+                circunscri<lb ed="#D" n="10" break="no"/>ptiue, conuenfat corporibus quatenus mediante
+                <lb ed="#D" n="11"/>quantitate circummensurantur ipso loco, esse
+                au<lb ed="#D" n="12" break="no"/>tem in loco definitiue nihil aliud sit quam quod ex
+                <lb ed="#D" n="13"/>modo existendi in aliquo loco repugnet simul esse
+                <lb ed="#D" n="14"/>alibi. Et in hac significatione etiam corpora sunt in
+                <lb ed="#D" n="15"/>loco definitiue, &amp; non solum circunscriptiue,
+                An<lb ed="#D" n="16" break="no"/>geli vero sunt in loco tantum definitiue.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2536">
+                <lb ed="#D" n="17"/><milestone ed="#D" unit="p" rend="indent"/> Sed Gabriel in 2. dist. 1. q. 2. ait quod esse
+                defi<lb ed="#D" n="18" break="no"/>nitiue est esse totum in toto, &amp; totum in qualibet
+                <lb ed="#D" n="19"/>parte, &amp; ita anima nostra est in corpore definitiue.
+                <lb ed="#D" n="20"/>Sed haec definitio non est bona, quia ex ea sequitur,
+                <lb ed="#D" n="21"/>quod corpus Christi esset definitiue in sacramento,
+                <lb ed="#D" n="22"/>&amp; quod Deus esset definitiue in toto mundo, quia
+                <lb ed="#D" n="23"/>est totus in toto &amp; totus in qualibet parte. Melius
+                <lb ed="#D" n="24"/>ergo definitur a nobis quid sit esse definitiue in
+                <lb ed="#D" n="25"/>loco.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2559">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> Vnde ad primum argumentum respondetur,
+                <lb ed="#D" n="27"/>quod illa diuisio vt sit bona, debet accipi illud
+                <lb ed="#D" n="28"/>membrum definitiue cum exclusione alterius
+                <lb ed="#D" n="29"/>membri, scilicet, circumscriptiue. Sicut Aristoteles in
+                <lb ed="#D" n="30"/>praedicamento de qualitate diuidit dispositionem
+                <lb ed="#D" n="31"/>in dispositionem &amp; habitum, &amp; nihilominus
+                om<lb ed="#D" n="32" break="no"/>nis habitus est dispositio.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2578">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum dicitur, quod corpus Christi non
+                <lb ed="#D" n="34"/>est in sacramento tanquam in loco, sed alio modo
+                <lb ed="#D" n="35"/>mirabili per transubstantiationem factam
+                substan<lb ed="#D" n="36" break="no"/>tiae panis in corpus Christi. Nihilominus eo modo,
+                <lb ed="#D" n="37"/>quo est illic corpus Christi, non est definitiue, quia
+                <lb ed="#D" n="38"/>ratio existendi illic non coarctat ipsum, vt non
+                pos<lb ed="#D" n="39" break="no"/>sit esse alibi vbi fiat transubstantiatio.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2597">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium negatur antecedens, ad
+                probatio<lb ed="#D" n="41" break="no"/>tionem dicitur, quod quamuis Deus non sit alibi
+                <lb ed="#D" n="42"/>extra mundum, vt explicatur q. 8. Nihilominus
+                <lb ed="#D" n="43"/>quia ex modo existendi Dei in toto mundo non ei
+                <lb ed="#D" n="44"/>repugnat, quod sit alibi v. g. Si crearet alium
+                mun<lb ed="#D" n="45" break="no"/>dum, propter eandem rationem esset in illo,
+                pro<lb ed="#D" n="46" break="no"/>pter quam est in isto, scilicet, quia est causa totius
+                <lb ed="#D" n="47"/>entis.
+              </p>
+              <p xml:id="dbzsth-a3fy22-d1e2619">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod quando
+                an<lb ed="#D" n="49" break="no"/>gelus se constituit in loco sibi inadaequato est illic
+                <lb ed="#D" n="50"/>definitiue inadaequate &amp; partialiter. Et ratio est.
+                <lb ed="#D" n="51"/>Quia ex modo existendi illic, repugnat angelo,
+                <lb ed="#D" n="52"/>quod sit alibi tanquam in loco adaequato. Quod si
+                <lb ed="#D" n="53"/>potest simul esse alibi, hoc erit tanquam in loco
+                ina<lb ed="#D" n="54" break="no"/>daequato &amp; partiali cum isto, Quemadmodum
+                <lb ed="#D" n="55"/>quando angelus existit in loco sibi adaequato,
+                exi<lb ed="#D" n="56" break="no"/>stit etiam totus in multis partibus eiusdem loci,
+                <lb ed="#D" n="57"/>quarum singulae partialiter definiunt contactum
+                <lb ed="#D" n="58"/>angeli, &amp; omnes simul definiunt totaliter
+                con<lb ed="#D" n="59" break="no"/>tactum.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3fy22-Dd1e2653">
+          <head xml:id="dbzsth-a3fy22-Hd1e2655">Articulus 3</head>
+          <head xml:id="dbzsth-a3fy22-Hd1e2657" type="question-title">Utrum plures angeli possint esse simul in eodem loco</head>
+          <p xml:id="dbzsth-a3fy22-d1e2660">
+            <lb ed="#D" n="60"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="61"/>Vtrum plures angeli possint esse simul in eodem loto?
+          </p>
+          <div xml:id="dbzsth-a3fy22-Dd1e2667">
+            <head xml:id="dbzsth-a3fy22-Hd1e2669">Summa textus</head>
+            <p xml:id="dbzsth-a3fy22-d1e2671">
+              <lb ed="#D" n="62"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3fy22-d1e2676">
+              <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est Duo angeli non sunt simul in codem
+              <lb ed="#D" n="64"/>loco. Ratio est, Quia duae causae immediatae &amp;
+              tota<lb ed="#D" n="65" break="no"/>les non possunt esse respectu vnius effectus v. g. in
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="66"/>genere causae materialis in homine non est nisi vna
+              mate<lb ed="#D" n="67" break="no"/>ria, in genere causae formalis non sunt plures formae, in
+              ge<lb ed="#D" n="68" break="no"/>nere causae efficientis, non est nisi vnum principium
+              proxi<lb ed="#D" n="69" break="no"/>mum mouens, ergo cum angelus vniatur loco in genere
+              <lb ed="#D" n="70"/>causae efficientis, non erunt duo angeli in vno loco.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3fy22-Dd1e2700">
+            <head xml:id="dbzsth-a3fy22-Hd1e2702">Commentarium</head>
+            <p xml:id="dbzsth-a3fy22-d1e2704">
+              <lb ed="#D" n="71"/>COMMENTARIV M.
+            </p>
+            <p xml:id="dbzsth-a3fy22-d1e2709">
+              <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="initial"/> Nota circa conclusionem, quod Gregorius de
+              <lb ed="#D" n="73"/>Arimino in dist. 2. q. 3. artic. 2. proponit
+              ean<lb ed="#D" n="74" break="no"/>dem quaestionem, &amp; per duas conclusiones
+              res<lb ed="#D" n="75" break="no"/>pondet. Prima est, quod supernaturaliter plures
+              <lb ed="#D" n="76"/>angeli possunt esse in eodem loco. Et probatur
+              pri<lb ed="#D" n="77" break="no"/>mo, quia Lucae. 2. habetur, quod apparuit
+              multi<lb ed="#D" n="78" break="no"/>tudo angelorum psallentium, &amp; c. Et non videtur,
+              <lb ed="#D" n="79"/>quod illi angeli essent in distinctis locis. Et
+              confir<lb ed="#D" n="80" break="no"/>matur. Nam Lucae &amp; dicitur, quod erat legio
+              dae<lb ed="#D" n="81" break="no"/>monum in quodam homine. Irem probat, quia in
+              <lb ed="#D" n="82"/>inferno sunt plures animae in eodem loco, scilicet,
+              <lb ed="#D" n="83"/>quae sunt aequalis demeriti, ergo plures angeli
+              pos<lb ed="#D" n="84" break="no"/>sunt esse in eodem loco. Et denique nulla est
+              re<lb ed="#D" n="85" break="no"/>pugnantia, quod duo corpora supernaturaliter sint
+              <lb ed="#D" n="86"/>in eodem loco: nam corpora beatorum glorificata
+              <lb ed="#D" n="87"/>pertransibunt caelos absque illorum diuisione, &amp;
+              <lb ed="#D" n="88"/>Christus natus est de virgine Maria, &amp; resurrexit a
+              <lb ed="#D" n="89"/>sepulchro clauso, ergo non repugnat esse. Addit
+              ta<lb ed="#D" n="90" break="no"/>men Gregorius, quod quidam, inter quos est D.
+              <lb ed="#D" n="91"/>Tho. negant, quod Deus possit hoc facere, sed
+              cer<lb ed="#D" n="92" break="no"/>te Diuus Thomas non dicit hoc, quia loquitur ipse
+              <lb ed="#D" n="93"/>naturaliter, &amp; eius ratio procedit naturaliter
+              lo<lb ed="#D" n="94" break="no"/>quendo.
+            </p>
+            <p xml:id="dbzsth-a3fy22-d1e2762">
+              <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio Gregorij est, quod etiam
+              na<lb ed="#D" n="96" break="no"/>turaliter loquendo probabile est, quod plures
+              an<lb ed="#D" n="97" break="no"/>geli possint esse in eodem loco. Probat, quia nulla
+              <lb ed="#D" n="98"/>repugnantia est, quod existente Gabriele in hac
+              au<lb ed="#D" n="99" break="no"/>la, Michael veniat ad
+              illam<lb ed="#D" n="100" break="no"/>Pro solutione huius dubij nota, quod dupliciter
+              <lb ed="#D" n="101"/>possumus loqui de angelis, vno modo secundum
+              <lb ed="#D" n="102"/>id quod possunt facere ex virtute naturali
+              absolu<lb ed="#D" n="103" break="no"/>te loquendo, alio modo secundum id quod decet
+              il<lb ed="#D" n="104" break="no"/>los facere ex viribus naturae.
+            </p>
+            <p xml:id="dbzsth-a3fy22-d1e2787">
+              <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Sit ergo prima conclusio. Angeli bene instituti
+              <lb ed="#D" n="106"/>non possunt esse in eodem loco naturaliter, &amp;
+              se<lb ed="#D" n="107" break="no"/>cundum legem decentem statum illorum.
+              Proba<lb ed="#D" n="108" break="no"/>tur. Quia saepe legimus in scriptura, vnum angelum
+              <lb ed="#D" n="109"/>tantum mitti ad magnos effectus patrandos v. g.
+              <lb ed="#D" n="110"/>Isai. 37. Angelus domini percussit viros 18s000.
+              <lb ed="#D" n="111"/>Praeterea ipse Ari. scrutator naturae lib. 12. Met. tex
+              <lb ed="#D" n="112"/>43. &amp; 44. singulis coelorum or bibus singulas
+              intel<lb ed="#D" n="113" break="no"/>ligentias motrices designat. Denique probatur
+              ra<lb ed="#D" n="114" break="no"/>tione D. Thom. quia angelus bene institutus nihil
+              <lb ed="#D" n="115"/>facit superflue, ergo si vnus sufficit ad applicandam
+              <lb ed="#D" n="116"/>virtutem actiuam ad quemlibet effectum in hoc
+              lo<lb ed="#D" n="117" break="no"/>co, superfluit alius. Et si aliquis obijciat, quod duo
+              <lb ed="#D" n="118"/>homines bene instituti pro suo libero arbitrio
+              vo<lb ed="#D" n="119" break="no"/>lunt concurrere ad eundem effectum, ergo etiam
+              <lb ed="#D" n="120"/>angeli concurrere possunt. Respondetur, quod non
+              <lb ed="#D" n="121"/>est eadem ratio, quia homo naturaliter est animal
+              <lb ed="#D" n="122"/>sociabile, &amp; non sufficit, sibi solus, quin potius
+              <lb ed="#D" n="123"/>maxime delectatur ex societate, sed Angelus solus
+              <lb ed="#D" n="124"/>sibi sufficit, &amp; ideo non est eadem ratio.
+            </p>
+            <p xml:id="dbzsth-a3fy22-d1e2835">
+              <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Daemones in eodem loco
+              <lb ed="#D" n="126"/>&amp; possunt esse &amp; sunt saepenumero. Haec non aliter
+              <lb ed="#D" n="127"/>probatur quam ex ipsa ratione D. Tho.
+              propte<lb ed="#D" n="128" break="no"/>rea enim asserit angelos non esse in eodem loco,
+              <lb ed="#D" n="129"/>non quia ipsorum naturae repugnet, sed quia esset
+              <lb ed="#D" n="130"/>confusio operationis, at vero in angelis malis, non
+              <lb ed="#D" n="131"/>est inconueniens asserere, quod in multis
+              inordina<lb ed="#D" n="132" break="no"/>te operantur &amp; confuse, ergo sunt in eodem loco
+              <lb ed="#D" n="133"/>v. g. aliquis homo vexatur a pluribus daemonibus,
+              <pb ed="#D" n="478"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>omnes sunt in illo corpore. Istae dux conclusiones
+              <lb ed="#D" n="2"/>fuerunt sententiae Magistri Cano.
+            </p>
+            <p xml:id="dbzsth-a3fy22-d1e2867">
+              <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Sed tamen sit tertia conclusio ex nostra
+              senten<lb ed="#D" n="4" break="no"/>tia. Si ita res habet, quod ratio existendi in loco
+              <lb ed="#D" n="5"/>ipsi angelo, non est actualis operatio proprie dicta
+              <lb ed="#D" n="6"/>circa ipsum locum, sed solum applicatio virtutis &amp;
+              <lb ed="#D" n="7"/>contactus ad ipsum locum nulla videtur
+              repugnan<lb ed="#D" n="8" break="no"/>tia esse, quominus angeli plures possint esse in
+              eo<lb ed="#D" n="9" break="no"/>dem loco. Probatur. Tunc enim nullus effectus est,
+              <lb ed="#D" n="10"/>qui possit dependere a duabus causis totalibus,
+              <lb ed="#D" n="11"/>quae videtur esse tota repugnantia, quam D. Tho.
+              <lb ed="#D" n="12"/>insinuat in articulo. Nec valet respondere, quod
+              <lb ed="#D" n="13"/>superfluum est duos angelos applicare virtutem
+              <lb ed="#D" n="14"/>suam ad eundem locum, si non possunt simul
+              ope<lb ed="#D" n="15" break="no"/>rari, &amp; si quilibet illorum potest facere eandem
+              <lb ed="#D" n="16"/>operationem. Ad hoc enim potest obijci, quod
+              <lb ed="#D" n="17"/>contingit duos angelos assistere vni personae, alter
+              <lb ed="#D" n="18"/>tanquam personae particulari, alter tanquam personae
+              <lb ed="#D" n="19"/>publicae, &amp; per consequens non erit superfluum,
+              <lb ed="#D" n="20"/>quod vterque applicet virtutem suam ad locum vbi
+              <lb ed="#D" n="21"/>homo ille existit, vt operetur quando opus fuerit
+              <lb ed="#D" n="22"/>Si vero ratio existendi in loco ipsi angelo sit opera.
+              <lb ed="#D" n="23"/>tio proprie dicta circa locum, tunc tota difficultas
+              <lb ed="#D" n="24"/>pendet ex illa maxima, an eadem operatio numero
+              <lb ed="#D" n="25"/>possit dependere a duabus causis proximis &amp;
+              tota<lb ed="#D" n="26" break="no"/>libus. Etenim in effectibus naturalibus &amp; physicis
+              <lb ed="#D" n="27"/>haec non potest verificari: semper enim
+              inuenic<lb ed="#D" n="28" break="no"/>mus, quod illae duae causae, vel se habent per
+              mo<lb ed="#D" n="29" break="no"/>dum vnius quantum ad substantiam effectus, vel
+              <lb ed="#D" n="30"/>quantum ad modum ipsius, vel etiam quantum ad
+              <lb ed="#D" n="31"/>modum applicandi virtutem causandi. v. g. duo
+              <lb ed="#D" n="32"/>homines conueniunt simul ad trahendam nauim,
+              <lb ed="#D" n="33"/>quorum vterque poterat trahere, tunc ambo simul
+              <lb ed="#D" n="34"/>trahunt nauim, aut velocius quam vterque posset,
+              <lb ed="#D" n="35"/>aut si non velocius trahunt, ideo est quia vterque
+              <lb ed="#D" n="36"/>per liberum arbitrium non applicat virtutem suam,
+              <lb ed="#D" n="37"/>sed partem virtutis, ac propterea iam non sunt due
+              <lb ed="#D" n="38"/>causae totales sed partiales.
+            </p>
+            <p xml:id="dbzsth-a3fy22-d1e2949">
+              Caeterum siquis dicat,
+              <lb ed="#D" n="39"/>quod duo angeli sic operantur circa eundem locum,
+              <lb ed="#D" n="40"/>quod alter eorum operatur vt causa artificialis
+              su<lb ed="#D" n="41" break="no"/>perior alteri, non videtur esse repugnantia aliqua.
+              <lb ed="#D" n="42"/>Nam inter homines ita contingit, quod artifex
+              con<lb ed="#D" n="43" break="no"/>currit directiue ad eundem effectum ad quem
+              con<lb ed="#D" n="44" break="no"/>currit inferior. Similiter non videtur esse
+              repug<lb ed="#D" n="45" break="no"/>nantia si vterque angelus faciat distinctam
+              opera<lb ed="#D" n="46" break="no"/>tionem circa eundem locum, sicut omnes
+              ange<lb ed="#D" n="47" break="no"/>li sunt distincti specie. Nihilominus huiusmodi
+              <lb ed="#D" n="48"/>praedictae rationes non destruunt rationem D. Th.
+              <lb ed="#D" n="49"/>quae fundatur in hoc, quod angelus superior altero,
+              <lb ed="#D" n="50"/>potest eandem operationem exercere circa locum
+              <lb ed="#D" n="51"/>quam exercet inferior, ac per consequens
+              concur<lb ed="#D" n="52" break="no"/>sus inferioris erit superfluus circa locum ipsum. Et
+              <lb ed="#D" n="53"/>haec de ista quaestione.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

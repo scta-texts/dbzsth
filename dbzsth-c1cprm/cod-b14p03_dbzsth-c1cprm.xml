@@ -1,0 +1,1138 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 6</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 6</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="230"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c1cprm"><!-- p2p2q6 -->
+        <head xml:id="dbzsth-c1cprm-Hd1e101">Quaestio 6</head>
+        <head xml:id="dbzsth-c1cprm-Hd1e103" type="question-title">De causa fidei</head>
+        <p xml:id="dbzsth-c1cprm-d1e106">
+          <lb ed="#D" n="82"/>QUAESTIO VI.
+          <lb ed="#D" n="83"/>De causa fidei.
+        </p>
+        <p xml:id="dbzsth-c1cprm-d1e113">
+          <lb ed="#D" n="84"/>Deinde considerandum est de causa fidei.
+        </p>
+        <div xml:id="dbzsth-c1cprm-Dd1e118">
+          <head xml:id="dbzsth-c1cprm-Hd1e120">Articulus 1</head>
+          <head xml:id="dbzsth-c1cprm-Hd1e122" type="question-title">Utrum fides sit homini a Deo infusa</head>
+          <p xml:id="dbzsth-c1cprm-d1e125">
+            <lb ed="#D" n="85"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="86"/>Vtrum fides sit homini a Deo infusa?
+          </p>
+          <p xml:id="dbzsth-c1cprm-d1e132">
+            <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="initial"/> Aduertendum est, in hac quaestione
+            disputa<lb ed="#D" n="88" break="no"/>tionem esse de causa efficienti. Nam de
+            mate<lb ed="#D" n="89" break="no"/>riali, &amp; formali satis dictum est.
+          </p>
+          <div xml:id="dbzsth-c1cprm-Dd1e142">
+            <head xml:id="dbzsth-c1cprm-Hd1e144">Summa textus</head>
+            <p xml:id="dbzsth-c1cprm-d1e146">
+              <lb ed="#D" n="90"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e151">
+              <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="initial"/> Hoc supposito sit prima conclusio: Necesse
+              <lb ed="#D" n="92"/>est, vt fides fit a Deo quantum ad
+              credibi<lb ed="#D" n="93" break="no"/>lium propositionem. Ratio est. Quia ca,
+              <lb ed="#D" n="94"/>qua sunt fidei, excedunt rationem humanam.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e163">
+              <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Non proponuntur
+              <lb ed="#D" n="96"/>omnibus a Deoimmediace, quae credenda sunte sed
+              quibus<lb ed="#D" n="97" break="no"/>dam, scilicet. Apostolis, &amp; Prophetis: quibusdam autem
+              <lb ed="#D" n="98"/>mediante praedicatione aliorum. Ratio est. Quia sic placuit
+              <lb ed="#D" n="99"/>Deo.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e177">
+              <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Solus Deus est causa propria &amp;
+              prin<lb ed="#D" n="101" break="no"/>cipalis &amp; sufficiens quantum ad assensum fidei, interius
+              <lb ed="#D" n="102"/>mouendo. Ratio est. Quia homo credendo eleuatur supra
+              na<lb ed="#D" n="103" break="no"/>turam suam.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1cprm-Dd1e191">
+            <head xml:id="dbzsth-c1cprm-Hd1e193">Commentarium</head>
+            <p xml:id="dbzsth-c1cprm-d1e195">
+              <lb ed="#D" n="104"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e200">
+              <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="initial"/> Circa hunc articulum est argumentum contra
+              <lb ed="#D" n="106"/>primam conclusionem. Haereticus assentit
+              <lb ed="#D" n="107"/>quibusdam articulis; &amp; tamen non sunt illi reuelati
+              <lb ed="#D" n="108"/>a Deo, nec credit illos, quatenus proponuntur ab
+              <lb ed="#D" n="109"/>Ecclesia, ergo non est necessaria talis propositio
+              ar<lb ed="#D" n="110" break="no"/>ticulorum.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e217">
+              <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur, quod ea ipsa, quae credit
+              haere<lb ed="#D" n="112" break="no"/>ticus, reuelata fuerunt Apostolis, &amp; haeretici
+              audie<lb ed="#D" n="113" break="no"/>runt eiusmodi reuelationem: &amp; ita possunt habere
+              <lb ed="#D" n="114"/>quandam humanam fidem aut opinionem. Sed
+              <lb ed="#D" n="115"/>conclusio intelligitur de vera fide.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e231">
+              <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Contra secundam conclusionem est
+              argumen<lb ed="#D" n="117" break="no"/>tum. Multi condemnabuntur, quia visis miraculis,
+              <lb ed="#D" n="118"/>&amp; audita praedicatione Euangelij non crediderunt
+              <lb ed="#D" n="119"/>ea quae sunt fidei; ergo illi habuerunt sufficiens
+              in<lb ed="#D" n="120" break="no"/>ductiuum, &amp; motiuum ad credendum, ergo
+              mi<lb ed="#D" n="121" break="no"/>racula, &amp; praedicatio sufficiens causa sunt, vt possit
+              <pb ed="#D" n="231"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>homo credere per liberum arbitrium. Patet
+              conse<lb ed="#D" n="2" break="no"/>quentia. Quia illi nihil amplius receperunt.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e257">
+              <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc argumentum respondetur, illud
+              mo<lb ed="#D" n="4" break="no"/>tiuum exterius sufficiens esse in suo genere, id est,
+              <lb ed="#D" n="5"/>in ratione causae exterioris. Sed tamen propter hoc
+              <lb ed="#D" n="6"/>solum non condemnarentur illi, nisi intus
+              restitis<lb ed="#D" n="7" break="no"/>sent pulsanti Deo &amp; mouenti sufficienter, vt
+              pos<lb ed="#D" n="8" break="no"/>sent credere, si vellent. Fatemur autem, non esse
+              il<lb ed="#D" n="9" break="no"/>lis datum vt crederent; nec receperunt interius
+              au<lb ed="#D" n="10" break="no"/>xilia efficacia, sed tantum sufficientia, vt possent
+              <lb ed="#D" n="11"/>credere. Et quoniam istis restiterunt, iuste
+              condem<lb ed="#D" n="12" break="no"/>nabuntur. De qua re copiose disputatur in 1. 2.
+              <lb ed="#D" n="13"/>quaest. 109. artic. o. &amp; etiam de refutanda haeresi
+              <lb ed="#D" n="14"/>Pelagiana.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e287">
+              <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra rationem primae &amp; tertiae
+              conclusio<lb ed="#D" n="16" break="no"/>nis est argumentum. Si ita est, quod ea quae sunt
+              fi<lb ed="#D" n="17" break="no"/>dei, excedunt humanam facultatem &amp; naturam,
+              <lb ed="#D" n="18"/>ergo poterit haberi experimentalis certitudo de
+              ha<lb ed="#D" n="19" break="no"/>bitu infuso, aut de illuminatione Dei. Patet
+              con<lb ed="#D" n="20" break="no"/>sequentia. Quia experimur in nobis actum, quo
+              <lb ed="#D" n="21"/>credimus omnibus reuelatis a Deo propositis ab
+              <lb ed="#D" n="22"/>Ecclesia: sed hoc non possumus facere ex nostris
+              <lb ed="#D" n="23"/>viribus, quod videtur euidens, ergo euidenter
+              col<lb ed="#D" n="24" break="no"/>ligimus, quod habemus habitum infusum aut
+              prin<lb ed="#D" n="25" break="no"/>cipium supernaturale ad assentiendum.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e314">
+              <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> De hac re videndus est Caietanus in hoc
+              arti<lb ed="#D" n="27" break="no"/>culo. Nos autem breuiter dicimus primo, certum
+              <lb ed="#D" n="28"/>esse secundum fidem, quod ea quae per se cadunt
+              <lb ed="#D" n="29"/>sub fide, excedunt omnino facultatem naturae,
+              <lb ed="#D" n="30"/>vt patet ex illo Isaiae 04. Oculus non vidit, Deus
+              <lb ed="#D" n="31"/>absque te, quae praeparasti diligentibus te &amp; 1. ad
+              <lb ed="#D" n="32"/>Corinth. 2. Vt fides vestra non sit in sapientia
+              ho<lb ed="#D" n="33" break="no"/>minum, sed in virtute Dei, &amp; caetera quae
+              sequun<lb ed="#D" n="34" break="no"/>tur vsque ad finem capitis. Et in Psal. 50. Incerta
+              <lb ed="#D" n="35"/>&amp; occulta sapientiae tuae manifestasti mihi. Et
+              <lb ed="#D" n="36"/>passim occurrunt in sacris literis multa, quibus
+              <lb ed="#D" n="37"/>asseritur mysterium Christi absconditum esse a
+              <lb ed="#D" n="38"/>seculis in Deo. De qua re videatur August. tract.
+              <lb ed="#D" n="39"/>1. super Ioan. &amp; D. Thom. 1. p. quaest. 32. Quin
+              <lb ed="#D" n="40"/>potius Pelagiani aiebant, necessarium esse, vt haec
+              <lb ed="#D" n="41"/>gratia fieret hominibus a Deo, vt reuelaret eis
+              <lb ed="#D" n="42"/>mysteria. Quamquam addebant illi posse
+              homi<lb ed="#D" n="43" break="no"/>nem per liberum arbitrium credere absque noua
+              <lb ed="#D" n="44"/>gratia, vt refert August. libr. 1. de gratia Christi
+              <lb ed="#D" n="45"/>C. 41.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e361">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Secundo dicimus, quod postquam semel
+              reue<lb ed="#D" n="47" break="no"/>lata sunt a Deo mysteria fidei, potest aliquis audita
+              <lb ed="#D" n="48"/>credere humana quadam ratione &amp; fide, non
+              <lb ed="#D" n="49"/>autem vt oportet ad finem vitae aeternae. Et sic
+              in<lb ed="#D" n="50" break="no"/>ueniuntur aliqua in libris Platonicorum, quae
+              per<lb ed="#D" n="51" break="no"/>tinent ad nostram fidem, quoniam legerunt illa in
+              <lb ed="#D" n="52"/>libris Hebraeorum, &amp; humana quadam fide
+              credi<lb ed="#D" n="53" break="no"/>deruntz &amp; opinati sunt vera esse illa.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e382">
+              <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumentum ergo respondetur, quod non
+              <lb ed="#D" n="55"/>experitur Christianus in se rationem credendi esse
+              <lb ed="#D" n="56"/>ex lumine &amp; principio supernaturali, quamuis
+              ex<lb ed="#D" n="57" break="no"/>periatur, se omnia ista credere quantum ad
+              sub<lb ed="#D" n="58" break="no"/>stantiam actus credendi. Et quanquam non videt,
+              <lb ed="#D" n="59"/>qua ratione credit, est tamen certus, quod credit per
+              <lb ed="#D" n="60"/>fidem supernaturalem siue ex habitu infuso siue ex
+              <lb ed="#D" n="61"/>diuina reuelatione. Quapropter illa argumenti
+              <lb ed="#D" n="62"/>consequentia nihil valet: quoniam antecedens non
+              <lb ed="#D" n="63"/>est euidens, scilicet, quod nemo possit haec credere
+              <lb ed="#D" n="64"/>humana quadam fide.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e409">
+              <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Posset etiam hic disputari alia quaestio, an fidei
+              <lb ed="#D" n="66"/>actus sit a nobis efficienter simul cum Deo. Ad
+              <lb ed="#D" n="67"/>quod respondetur affirmatiue. Et ratio est euidens.
+              <lb ed="#D" n="68"/>Quia credere est actus vitalis a nostro intellectu
+              e<lb ed="#D" n="69" break="no"/>licitus, ergo habet intrinsecum principium
+              effe<lb ed="#D" n="70" break="no"/>ctiuum in credente. Neque sufficit asserere,
+              ha<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>bitum infusum dumtaxat esse principium
+              effecti<lb ed="#D" n="72" break="no"/>uum. Nam nullus habitus est operatiuus, nisi quia
+              <lb ed="#D" n="73"/>potentia in qua existit, &amp; quam disponit, est
+              ope<lb ed="#D" n="74" break="no"/>ratiua. Sed de hac re legitima disputatio est in 1. 2.
+              <lb ed="#D" n="75"/>quaest. 63. art. 4.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c1cprm-Dd1e441">
+          <head xml:id="dbzsth-c1cprm-Hd1e443">Articulus 2</head>
+          <head xml:id="dbzsth-c1cprm-Hd1e445" type="question-title">Utrum fides informis sit donum Dei</head>
+          <p xml:id="dbzsth-c1cprm-d1e448">
+            <lb ed="#D" n="76"/>ARTICVLVS SE CVNDVS.
+            <lb ed="#D" n="77"/>Vtrum fides informis sit donum Dei?
+          </p>
+          <div xml:id="dbzsth-c1cprm-Dd1e455">
+            <head xml:id="dbzsth-c1cprm-Hd1e457">Summa textus</head>
+            <p xml:id="dbzsth-c1cprm-d1e459">
+              <lb ed="#D" n="78"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e464">
+              <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est, Quia fides dicitur
+              <lb ed="#D" n="80"/>informis propter defectum cuiusdam exterioris
+              for<lb ed="#D" n="81" break="no"/>mae, quae non pertinet ad rationem speciei ipsius
+              <lb ed="#D" n="82"/>fidei ergo Deus, qui est causa fidei, est causa fidei etiam
+              <lb ed="#D" n="83"/>informis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c1cprm-Dd1e479">
+            <head xml:id="dbzsth-c1cprm-Hd1e481">Commentarium</head>
+            <p xml:id="dbzsth-c1cprm-d1e483">
+              <lb ed="#D" n="84"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e488">
+              <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio huius articuli est certa secundum
+              fi<lb ed="#D" n="86" break="no"/>dem, &amp; probatur expressa definitione
+              Conci<lb ed="#D" n="87" break="no"/>lij Arausicani canone 5. 6. &amp; 7. &amp; Concilij
+              Mile<lb ed="#D" n="88" break="no"/>uitani cano. 4. &amp; Concilij Trident. Sessione sexta,
+              <lb ed="#D" n="89"/>canone 28. vbi anathematizatur, qui negauerit in
+              <lb ed="#D" n="90"/>peccatore manere fidem veram, &amp; facere illum
+              <lb ed="#D" n="91"/>Christianum. Vnde est argumentum euidens. Esse
+              <lb ed="#D" n="92"/>hominem Christianum est donum Dei; sed fides
+              <lb ed="#D" n="93"/>etiam informis facit hominem vere Christianum,
+              <lb ed="#D" n="94"/>ergo illaldonum Dei est.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e513">
+              <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="indent"/> Sed tamen haeretici, qui solam fidem diuinae
+              <lb ed="#D" n="96"/>promissionis, quod peccata remittat per Christum,
+              <lb ed="#D" n="97"/>aiunt esse veram fidem, &amp; quae facit hominem
+              <lb ed="#D" n="98"/>Christianum: aliam fidem qua credimus verum
+              <lb ed="#D" n="99"/>esse Euangelium &amp; articulos fidei, quia per illam
+              <lb ed="#D" n="100"/>non in particulari credimus remissa esse nobis
+              pec<lb ed="#D" n="101" break="no"/>cata; dicunt, non facere hominem Christianum,
+              <lb ed="#D" n="102"/>sed potius hypocritam, nec esse vere fidem. Et
+              ni<lb ed="#D" n="103" break="no"/>tuntur confirmare hanc haeresim testimonijs sacrae
+              <lb ed="#D" n="104"/>Scripturae in quibus asseritur, quod fideles sunt
+              <lb ed="#D" n="105"/>iusti, aut quod qui cognoscunt Deum, habent
+              iu<lb ed="#D" n="106" break="no"/>stificationem a peccato. Vt Sapient. 15. dicitur,
+              <lb ed="#D" n="107"/>Nosse te consummata iustitia est, &amp; scire iustitiam
+              <lb ed="#D" n="108"/>&amp; virtutem tuam, radix est immortalitatis &amp; Ioan.
+              <lb ed="#D" n="109"/>3. dixit Christus. Vt omnis, qui credit in eum,
+              <lb ed="#D" n="110"/>non pereat, ergo qui credit non potest perire; sed
+              <lb ed="#D" n="111"/>peccator perit, ergo non credit.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e553">
+              Item 1. Ioan. 2.
+              <lb ed="#D" n="112"/>Qui dicit se nosse Deum, &amp; mandata eius non
+              <lb ed="#D" n="113"/>obseruat, mendax est; sed peccator non seruat
+              <lb ed="#D" n="114"/>mandata Dei, ergo non vere cognoscit Deum.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e563">
+              <lb ed="#D" n="115"/>Praeterea citant isti haeretici aliquos sanctos, vt
+              <lb ed="#D" n="116"/>Augustinum tractatu 49. in Ioan. vbi ait;
+              Ani<lb ed="#D" n="117" break="no"/>mae tuae fides est anima, &amp; super Psalm. 32.
+              con<lb ed="#D" n="118" break="no"/>cione I. ait, idem omnino esse dicere; Exultate
+              <lb ed="#D" n="119"/>iusti in Domino, &amp; exultate fideles in Domino,
+              <lb ed="#D" n="120"/>&amp; libro z. Hypognost, dicit; Nec fides sine
+              gra<lb ed="#D" n="121" break="no"/>tia, nec gratia sine fide esse potest, &amp; hoc asserit
+              <lb ed="#D" n="122"/>paulo ante finem libri.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e583">
+              Item Diuus Cyrillus libro
+              <lb ed="#D" n="123"/>6. in Ioannem, qui super illud Ioannis 8. Si
+              man<lb ed="#D" n="124" break="no"/>seritis in sermone meo, vere discipuli mei eritis,
+              <lb ed="#D" n="125"/>dicit, peccatores non esse vere Christianos, sed
+              <lb ed="#D" n="126"/>nomine tantum. Et Diuus Hilarius super
+              Psal<lb ed="#D" n="127" break="no"/>mum primum ait, malos Christianos non
+              habe<lb ed="#D" n="128" break="no"/>re nomen fidelium, quia sunt peccatores. Et Di.
+              <lb ed="#D" n="129"/>Ambros. epistola 74. dicit, quod cum Apostolus
+              <lb ed="#D" n="130"/>ait, 1. ad Corinthios 13. Si habuero omnem fidem,
+              <lb ed="#D" n="131"/>ita vt montes transferam, charitatem autem non
+              <lb ed="#D" n="132"/>habuero, loquitur propositi gratia, id est,
+              con<lb ed="#D" n="133" break="no"/>ditionaliter.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e609">
+              Caeterum ipse Ambrosius reputat
+              im<pb ed="#D" n="232"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>possibile illud antecedens conditionalis, scilicet,
+              ha<lb ed="#D" n="2" break="no"/>bere fi lem sine charitate. Praeterea Diuus
+              Grego<lb ed="#D" n="3" break="no"/>rius homilia 29. super Euangelia inquit; Vera fides
+              <lb ed="#D" n="4"/>est, quae mn hos, quod verbis dicit, moribus non
+              <lb ed="#D" n="5"/>contradicit. Vnde de falsis fidelibus dicit
+              Aposto<lb ed="#D" n="6" break="no"/>lus ad Titum primo: Confitentur se nosse Deum,
+              <lb ed="#D" n="7"/>factis autem negant. Veraciter fideles sumus, cum
+              <lb ed="#D" n="8"/>id, quod verbis promittimus, opere implemus
+              Ha<lb ed="#D" n="9" break="no"/>ctenus Gregorius. Et est argumentum. Quia non
+              vi<lb ed="#D" n="10" break="no"/>detur possibile moraliter loquendo, quod aliquis
+              <lb ed="#D" n="11"/>firmiter credat, per peccatum incurrere poenam
+              in<lb ed="#D" n="12" break="no"/>ferni, &amp; nihilominus velit peccare, ergo si peccat,
+              <lb ed="#D" n="13"/>non credit.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e642">
+              Et confirmatur. Nam vt dicit
+              Aristo<lb ed="#D" n="14" break="no"/>tel. tertio de Anima tex. 154. Opinio sola turbat
+              <lb ed="#D" n="15"/>hominem, &amp; mouet ad aliquam operationem, ergo
+              <lb ed="#D" n="16"/>multo magis si est vera fides, mouet hominem ad
+              <lb ed="#D" n="17"/>operationem.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e653">
+              <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> In oppositum catholici possumus obijcere alia
+              <lb ed="#D" n="19"/>testimonia. Vt Matth. 7. dicit Christus; Multi
+              di<lb ed="#D" n="20" break="no"/>cent in illa die: Domine Domine nonne in nomine
+              <lb ed="#D" n="21"/>tuo prophetauimus, &amp; in nomine tuo daemonia
+              e<lb ed="#D" n="22" break="no"/>iecimus, &amp; in nomine tuo virtutes multas fecimus?
+              <lb ed="#D" n="23"/>Quibus respondet Christus; Nunquam noui vos.
+              <lb ed="#D" n="24"/>Discedite a me omnes, qui operamini iniquitatem.
+              <lb ed="#D" n="25"/>Non ait infideles, sed operarij iniquitatis, &amp; Ioan.
+              <lb ed="#D" n="26"/>12. Multi ex principibus crediderunt in eum, sed
+              <lb ed="#D" n="27"/>propter P'harisaeos non confitebantur. Vbi
+              notan<lb ed="#D" n="28" break="no"/>dum est posse esse fidem sine charitate. Dicit enim;
+              <lb ed="#D" n="29"/>Dilexerunt enim magis gloriam hominum, quam
+              <lb ed="#D" n="30"/>gloriam Dei. Item D. August. libro de fide &amp;
+              ope<lb ed="#D" n="31" break="no"/>rious cap. 15, libro 1. de Baptismo contra
+              Donati<lb ed="#D" n="32" break="no"/>ttas cap 8. &amp; lib. 15 de Trini. cap. 18. &amp; Diuus
+              <lb ed="#D" n="33"/>Gregorius 25 moral. ca. 14. docent, quod fides
+              po<lb ed="#D" n="34" break="no"/>test esse in peccatore. De qua re late disputauit
+              <lb ed="#D" n="35"/>soto lib. 2. de natura &amp; gratia a cap. 5. vsque ad
+              <lb ed="#D" n="36"/>octauum. Sed ratione probatur. Fides non pendet
+              <lb ed="#D" n="37"/>essentialiter a charitate, sed tantum a pia
+              affectio<lb ed="#D" n="38" break="no"/>ne voluntatis; sed haec pia affectio potest esse in
+              <lb ed="#D" n="39"/>peccatore, qui assentit omnibus articulis fidei,
+              <lb ed="#D" n="40"/>quia Deus reuelauit secundum quod ab Ecclesia
+              <lb ed="#D" n="41"/>proponuntur, ergo. Praeterea. Fides formata &amp;
+              in<lb ed="#D" n="42" break="no"/>formis potest esse eadem numero: sed fides formata
+              <lb ed="#D" n="43"/>est donum Dei, ergo &amp; fides informis.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e713">
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta vero opposita multis modis
+              <lb ed="#D" n="45"/>respondetur. Et primo, quod fides qua ratione
+              di<lb ed="#D" n="46" break="no"/>citur iustificare abstrahit a fide formata vel
+              infor<lb ed="#D" n="47" break="no"/>mi &amp; sensus est, quo l fides quantum in se est,
+              ha<lb ed="#D" n="48" break="no"/>bet rationem initi &amp; fundamenti &amp; radicis totius
+              <lb ed="#D" n="49"/>iustificationis &amp; salutis humanae: non autem est
+              <lb ed="#D" n="50"/>sensus, quod fides ex facto iustificet, si impediatur
+              <lb ed="#D" n="51"/>propter malitiam subiecti.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e735">
+              Secundo respondetur,
+              <lb ed="#D" n="52"/>quod fides absolute loquendo accipitur in illis
+              <lb ed="#D" n="53"/>testimonijs quasi per anthonomasiam pro fide
+              <lb ed="#D" n="54"/>formata, quae virtus est simpliciter. Cuius ratio
+              <lb ed="#D" n="55"/>est. Quia finis fidei est charitas, vt homo vniatur
+              <lb ed="#D" n="56"/>Deo perfecte vsque ad vitam aeternam.
+              Quapro<lb ed="#D" n="57" break="no"/>pter quando fides est sine charitate, dicitur
+              otio<lb ed="#D" n="58" break="no"/>sa, &amp; qui habet illam dicitur inanis, &amp; vacuus,
+              <lb ed="#D" n="59"/>vt explicat conc lium Triden. Sess. 6. cap. 7. Hinc
+              <lb ed="#D" n="60"/>igitur est quod per anthonomasiam cum simplici.
+              <lb ed="#D" n="61"/>ter loquuntur scripturae de fide intelligant
+              frequen<lb ed="#D" n="62" break="no"/>ter fidem veram.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e761">
+              Tertio respondetur, &amp;
+              notan<lb ed="#D" n="63" break="no"/>dum est, hoc nomen verum multipliciter posse
+              <lb ed="#D" n="64"/>accipi. Vno modo tantum secundum quod addit
+              <lb ed="#D" n="65"/>sopra ens ordinem ad intellectum. Et sic idem est
+              <lb ed="#D" n="66"/>dicere, Petrus est homo, &amp; est verus homo: quia
+              <lb ed="#D" n="67"/>non significatur aliquid aliud, nisi quod
+              secun<lb ed="#D" n="68" break="no"/>dum proprietatem &amp; sine metaphora Petrus est
+              <lb ed="#D" n="69"/>verus homo. Alio modo accipitur, vt significat
+              <lb ed="#D" n="70"/>perfectionem essentiae rei superadditam, ad quam
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>tanquam ad finem ordinatur ipsa ret essentia. Et
+              <lb ed="#D" n="72"/>ita solemus dicere in communi sermone, non esse
+              <lb ed="#D" n="73"/>verum hominem, qui non operatur opera
+              ratio<lb ed="#D" n="74" break="no"/>nalia, sed appellamus eum iumentum. Et solemus
+              <lb ed="#D" n="75"/>similiter dicere, non esse aliquem patrem verum,
+              <lb ed="#D" n="76"/>quia non praestat officia patris erga filium,
+              quam<lb ed="#D" n="77" break="no"/>uis genuerit illum. Ad quem modum D. August.
+              <lb ed="#D" n="78"/>considerans verum secundum perfectionem
+              su<lb ed="#D" n="79" break="no"/>peradditam essentiae ait tract. 38. in Ioan. exponens
+              <lb ed="#D" n="80"/>illa verba cap. 8. Si non credideritis, quia ego sum,
+              <lb ed="#D" n="81"/>ait; Res enim quaelibet priuata prorsus
+              qualicun<lb ed="#D" n="82" break="no"/>que excellentia si mutabilis est, non vere est: non
+              <lb ed="#D" n="83"/>enim est ibi verum esse, vbi est &amp; non esse. Vnde
+              <lb ed="#D" n="84"/>D. Thom. 1. p. q. 13. artic. 11. dicit, hoc nomen,
+              <lb ed="#D" n="85"/>qui est, proprium esse Dei, &amp; maxime proprium.
+              <lb ed="#D" n="86"/>In hac igitur posteriori acceptione dicitur a
+              san<lb ed="#D" n="87" break="no"/>ctis, quod fides peccatoris non est vera fides, &amp;
+              <lb ed="#D" n="88"/>quod peccatores non sunt vere Christiani &amp;
+              fide<lb ed="#D" n="89" break="no"/>les. Secundum quem modum dici potest, non esse
+              <lb ed="#D" n="90"/>veros homines, quia non operantur vt homines.
+              <lb ed="#D" n="91"/>Nihilominus propter malitiam temporum non
+              <lb ed="#D" n="92"/>est licitum in hac aetate vti eiusmodi verbis. Quiz
+              <lb ed="#D" n="93"/>illa verba sapiunt haeresim. Lutheranorum, qui
+              ne<lb ed="#D" n="94" break="no"/>gant in peccatoribus manere veram fidem, &amp; esse
+              <lb ed="#D" n="95"/>veros Christianos.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e837">
+              <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Quarto respondetur, fidem esse aequiuocum
+              <lb ed="#D" n="97"/>nomen, vt in quaest. 1. dictum est. Aliquando enim
+              <lb ed="#D" n="98"/>accipitur non pro virtute Theologica, sed pro
+              qua<lb ed="#D" n="99" break="no"/>dam virtute morali, quae residet in voluntate
+              tan<lb ed="#D" n="100" break="no"/>quam in subiecto, per quam homo inclinatur, vt
+              <lb ed="#D" n="101"/>ita se habeat in factis sicut in promissis: &amp; hoc
+              <lb ed="#D" n="102"/>modo ipse etiam Deus fidelis dicitur, quoniam
+              <lb ed="#D" n="103"/>implet promissa. Per hunc autem modum dici
+              <lb ed="#D" n="104"/>potest, quod peccator nec est fidelis, nec habet
+              fi<lb ed="#D" n="105" break="no"/>dem: quia non implet, quod professus est in
+              ba<lb ed="#D" n="106" break="no"/>ptismo de discedendo a Satana, &amp; pompis eius.
+              <lb ed="#D" n="107"/>In hac acceptione intelligitur illud Apoc. 2. vsque
+              <lb ed="#D" n="108"/>ad mortem esto fidelis, &amp; dabo tibi coronam vitae.
+              <lb ed="#D" n="109"/>Ad Diuum Ambros. respondetur, quod voluit
+              <lb ed="#D" n="110"/>significare, difficile esse, vt inueniatur fides vsque
+              <lb ed="#D" n="111"/>adeo perfecta vt montes transferat absque
+              charita<lb ed="#D" n="112" break="no"/>te: &amp; hoc appellauit impossibile vsitato sermone.
+              <lb ed="#D" n="113"/>Sed aduertendum est, quod Lutherani astute satis
+              <lb ed="#D" n="114"/>quaedam testimonia sacrae scripturae, in quibus
+              ser<lb ed="#D" n="115" break="no"/>mo est de cognitione &amp; de notitia, explicant de
+              fi<lb ed="#D" n="116" break="no"/>de, cum tamen cognitio &amp; notitia sit aliquid
+              gene<lb ed="#D" n="117" break="no"/>ralius quam fides. Vnde ad eiusmodi testimonia
+              fa<lb ed="#D" n="118" break="no"/>cile patet responsio, quod loquuntur de
+              cognitio<lb ed="#D" n="119" break="no"/>ne &amp; notitia, quae habetur per dona Spiritus sancti,
+              <lb ed="#D" n="120"/>scilicet sapientiae, scientiae, &amp; intellectus, quae sine
+              <lb ed="#D" n="121"/>charitate esse non possunt: &amp; ita efficiuntur vera
+              <lb ed="#D" n="122"/>illa testimonia.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e899">
+              <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> Ad rationem autem oppositam respondetur,
+              <lb ed="#D" n="124"/>possibile esse, vt propter bonum praesens peccet
+              ho<lb ed="#D" n="125" break="no"/>mo, etiamsi habeat fidem supplicij aeterni: maxime
+              <lb ed="#D" n="126"/>quoniam cum deliberat peccare, cessat ab actu
+              fi<lb ed="#D" n="127" break="no"/>dei: aut si tunc considerat quod rarum est ac d
+              ffi<lb ed="#D" n="128" break="no"/>cile, tamen illa consideratio est speculatiua &amp; non
+              <lb ed="#D" n="129"/>practica. Item etiam potest homo peccare etiamsi
+              <lb ed="#D" n="130"/>credat; quia malum, quod credit non concipit vt
+              <lb ed="#D" n="131"/>imminens &amp; impendens, sed vt possibile euitari
+              <lb ed="#D" n="132"/>per praesumptionem, quam habet de misericordia
+              <lb ed="#D" n="133"/>Dei. De quo nos docet Spiritus sanctus Eccles.
+              <lb ed="#D" n="134"/>8. Quia non prefertur cito contra malos
+              sen<lb ed="#D" n="135" break="no"/>tentia, absque timore vllo filij hominum perpetrant
+              <lb ed="#D" n="136"/>mala.
+            </p>
+            <p xml:id="dbzsth-c1cprm-d1e933">
+              <lb ed="#D" n="137"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad secundum legatur
+              Caieta<lb ed="#D" n="138" break="no"/>nus &amp; ea quae dici solent in 1. 2. quaest. 71. artic.
+              <lb ed="#D" n="139"/>vltimo &amp; quaest. 72. art. 1. an pura priuatio
+              perti<lb ed="#D" n="140" break="no"/>neat ad rationem peccati.
+            </p>
+            <div xml:id="dbzsth-c1cprm-Dd1e945">
+              <head xml:id="dbzsth-c1cprm-Hd1e947">Dubium 1</head>
+              <head xml:id="dbzsth-c1cprm-Hd1e949" type="question-title">Utrum fides vera et Christiana dependeat in sui infusione a gratia, vel saltem a baptismo</head>
+              <p xml:id="dbzsth-c1cprm-d1e952">
+                <pb ed="#D" n="233"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad tertium est dubium, vtrum
+                <lb ed="#D" n="2"/>fides vera &amp; Christiana dependeat in sui infusione
+                <lb ed="#D" n="3"/>a gratia, vel saltem a baptismo. De qua re tres sunt
+                <lb ed="#D" n="4"/>opiniones.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e969">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Prima est quorundam asserentium, quod ita
+                <lb ed="#D" n="6"/>pendet in sui infusione a gratia &amp; a baptismo, vt
+                <lb ed="#D" n="7"/>Baptizatus in peccato mortali, si non sit
+                attri<lb ed="#D" n="8" break="no"/>tus, non recipiat nisi solum characterem
+                baptis<lb ed="#D" n="9" break="no"/>malem.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e983">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Altera sententia est, quod fides non pendet in
+                <lb ed="#D" n="11"/>sui infusione a baptismo nec a gratia. Et haec
+                sen<lb ed="#D" n="12" break="no"/>tentia videtur nobis esse D. Tho, ad tertium vbi
+                <lb ed="#D" n="13"/>dicit, quod ille, qui accipit a Deo fidem absque
+                cha<lb ed="#D" n="14" break="no"/>ritate, non simpliciter sanatur ab infidelitate, quia
+                <lb ed="#D" n="15"/>non remouetur culpa praecedentis infidelitatis; sed
+                <lb ed="#D" n="16"/>sanatur secundum quid, vt scilicet, cesset a tali
+                <lb ed="#D" n="17"/>peccato. Vbi notandum est, quod qui accipit
+                fi<lb ed="#D" n="18" break="no"/>dem infidelis erat: Hanc etiam sententiam
+                sequi<lb ed="#D" n="19" break="no"/>tur Caietanus. Idem sentit D. Thomas 1. 2. quaest.
+                <lb ed="#D" n="20"/>62. artic. 4.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1011">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Tertia sententia est, quod actus fidei bene
+                po<lb ed="#D" n="22" break="no"/>test haberi sine gratia &amp; sine baptismo; habitus
+                ta<lb ed="#D" n="23" break="no"/>men fidei nunquam infunditur sine gratia ante
+                ba<lb ed="#D" n="24" break="no"/>ptismum, sed in baptismo bene potest infundi sine
+                <lb ed="#D" n="25"/>gratia. Hanc sententiam sequitur Soto libro2. de
+                <lb ed="#D" n="26"/>natura &amp; gratia c. 8. ad tertium.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1028">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Sed in fauorem huius sententiae &amp; primae
+                opinio<lb ed="#D" n="28" break="no"/>nis sit argumentum. In concilio Tridentino Sessio.
+                <lb ed="#D" n="29"/>6 cap. 7. dicitur. In ipsa iustificatione cum
+                remis<lb ed="#D" n="30" break="no"/>sione peccatorum haec omnia simul infusa accipit
+                <lb ed="#D" n="31"/>homo per Iesum Christum, cui inseritur, scilicet,
+                <lb ed="#D" n="32"/>fidem, spem, &amp; charitatem, &amp; D. Thomas 1. 2.
+                <lb ed="#D" n="33"/>quaest. 62. artic. 4. dicit, omnia haec simul infundi
+                <lb ed="#D" n="34"/>cum gratia.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1049">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Secundo est argumentum ex ijs, quae opponit
+                <lb ed="#D" n="36"/>Diuus Thomas in primo &amp; tertio argumento in
+                <lb ed="#D" n="37"/>hoc articulo, quibus vtitur Scotus in loco citato.
+                <lb ed="#D" n="38"/>Et confirmatur ex Innoc. 3. in capit. Maiores de
+                ba<lb ed="#D" n="39" break="no"/>ptismo in 3. parte capitis. Vbi ex illo testimonio
+                <lb ed="#D" n="40"/>Ioannis allegate in tertio argumento D. Thomae
+                <lb ed="#D" n="41"/>colligit, quod Deus non remittit vnum peccatum
+                <lb ed="#D" n="42"/>sine alio, ergo etiam potest colligi, quod non
+                in<lb ed="#D" n="43" break="no"/>fundit fidem sine charitate.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1072">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Fides ipsa secundum essentiam suam est
+                <lb ed="#D" n="45"/>magnum donum Dei, ergo non videtur decens,
+                <lb ed="#D" n="46"/>quod infundatur immundis &amp; inimicis. Hoc enim
+                <lb ed="#D" n="47"/>esset proijcere margaritas ante porcos. Quo
+                argu<lb ed="#D" n="48" break="no"/>mento vtitur Vega vbi supra.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1086">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Quarto est argumentum magistri Soto pro sua
+                <lb ed="#D" n="50"/>opinione, Homo in peccato mortali existens ante
+                <lb ed="#D" n="51"/>baptismum non est Christianus nec amicus Dei,
+                er<lb ed="#D" n="52" break="no"/>go non habet fidem. Pro decisione sit nobis
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1098">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="54"/>Homini disposito ad fidem infunditur in
+                Ba<lb ed="#D" n="55" break="no"/>ptismo fides quantum ad actum &amp; habitum,
+                etiam<lb ed="#D" n="56" break="no"/>si non infundatur gratia. Explicatur haec conclusio
+                <lb ed="#D" n="57"/>quantum ad illud, quod dicitur, homini disposito
+                <lb ed="#D" n="58"/>ad fidem. Dispositio ad fidem est pia affectio ex
+                <lb ed="#D" n="59"/>parte voluntatis circa omnia, quae Deus per
+                Ec<lb ed="#D" n="60" break="no"/>clesiam suam reuelat, &amp; simul assensus intellectus
+                <lb ed="#D" n="61"/>circa eadem saltem in communi. Sed notandum
+                <lb ed="#D" n="62"/>est, quod sicut ad charitatem &amp; gratiam Deus
+                <lb ed="#D" n="63"/>aliquando disponit hominem successiue,
+                aliquan<lb ed="#D" n="64" break="no"/>do vero in instanti, simul disponit, &amp; iustificat:
+                <lb ed="#D" n="65"/>ita etiam aliquando disponit Deus ad fidem,
+                an<lb ed="#D" n="66" break="no"/>tequam infundat fidem, scilicet, ostendendo prius
+                <lb ed="#D" n="67"/>homini credituro quandam excellentiam &amp;
+                om<lb ed="#D" n="68" break="no"/>nipotentiam, iustitiam &amp; benignitatem, &amp;
+                tan<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>dem tribuit illi, vt in vniuersum credat omnia,
+                <lb ed="#D" n="70"/>quae proponuntur ab Ecclesia tanquam reuelata
+                <lb ed="#D" n="71"/>a Deo. Ita docet Diuus Thomas quaestione
+                se<lb ed="#D" n="72" break="no"/>quenti articu. 1. ad primum. Aliquando vero
+                <lb ed="#D" n="73"/>Deus subito disponit hominem ad fidem, &amp;
+                tri<lb ed="#D" n="74" break="no"/>buit ei fidem. Probatur modo conclusio. Primum,
+                <lb ed="#D" n="75"/>quia illa est D. Aug. de fide &amp; operibus per totum
+                <lb ed="#D" n="76"/>librum, in quo accipit tanquam rem certam, cos
+                <lb ed="#D" n="77"/>qui baptizati sunt in mortali, habere veram fidem.
+                <lb ed="#D" n="78"/>Et ratione probatur. Nam homo sic dispositus est
+                <lb ed="#D" n="79"/>vere fidelis &amp; Christianus, ergo habet veram
+                fi<lb ed="#D" n="80" break="no"/>dem. Consequentia patet. Quia solus character
+                <lb ed="#D" n="81"/>baptismalis non sufficit facere hominem
+                Chri<lb ed="#D" n="82" break="no"/>stianum, cum in haereticis inueniatur. Sed
+                pro<lb ed="#D" n="83" break="no"/>batur antecedens. Quia ille homo non est
+                infide<lb ed="#D" n="84" break="no"/>lis: non enim est Paganus, Haereticus, aut
+                Iu<lb ed="#D" n="85" break="no"/>daeus: ergo vere est fidelis. Hanc conclusionem
+                <lb ed="#D" n="86"/>probant etiam argumenta adducta pro secunda
+                <lb ed="#D" n="87"/>conclusione.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1180">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="89"/>Fides quantum ad habitum &amp; actum infundi
+                <lb ed="#D" n="90"/>potest homini sic disposito etiam sine gratia, &amp;
+                an<lb ed="#D" n="91" break="no"/>te baptismum, ac per consequens multo magis post
+                <lb ed="#D" n="92"/>baptismum. Haec conclusio etiam est Diui
+                Augu<lb ed="#D" n="93" break="no"/>stini libro de fide &amp; operibus, cap. 21. 22. &amp; 23. vbi
+                <lb ed="#D" n="94"/>asserit, quod cathecumenus etiam concubinarius
+                <lb ed="#D" n="95"/>potest habere fidem ante baptismum. Idem
+                di<lb ed="#D" n="96" break="no"/>cit in libro 1. ad Simplicianum quaest. 2. &amp; hoc
+                <lb ed="#D" n="97"/>videtur definitum aliquo modo in Concilio
+                Arau<lb ed="#D" n="98" break="no"/>sicano canone 25. vbi dicitur: Hoc etiam
+                salu<lb ed="#D" n="99" break="no"/>briter profitemur, &amp; credimus, quod in omni
+                o<lb ed="#D" n="100" break="no"/>pere bono, nos non incipimus, &amp; postea per
+                <lb ed="#D" n="101"/>Oei misericordiam adiuuamur: sed ipse nobis:
+                <lb ed="#D" n="102"/>nullis praecedentibus bonis meritis, &amp; fidem &amp;
+                <lb ed="#D" n="103"/>amorem sui prius inspirat, vt baptismi
+                sacramen<lb ed="#D" n="104" break="no"/>tum fideliter requiramus, &amp;c. Et in Concilio
+                <lb ed="#D" n="105"/>Tridentino Sessione o. can. 6. dicitur
+                Dispo<lb ed="#D" n="106" break="no"/>nuntur autem ad iustitiam, dum excitati diuina
+                <lb ed="#D" n="107"/>gratia &amp; adiuti, fidem ex auditu concipientes
+                li<lb ed="#D" n="108" break="no"/>bere mouentur in Deum, credentes vera esse,
+                <lb ed="#D" n="109"/>quae diuinitus reuelata &amp; promissa sunt; atque
+                il<lb ed="#D" n="110" break="no"/>lud imprimis, a Deo iustificari impium per gratiam
+                <lb ed="#D" n="111"/>eius, per redemptionem quae est in Christo Iesu:
+                <lb ed="#D" n="112"/>&amp; dum peccatores se esse intelligentes a diuinae
+                iu<lb ed="#D" n="113" break="no"/>stitiae timore, quo vtiliter concutiuntur, ad
+                con<lb ed="#D" n="114" break="no"/>siderandam Dei misericordiam se conuertendo
+                <lb ed="#D" n="115"/>in spem eriguntur, fidentes Deum sibi propter
+                <lb ed="#D" n="116"/>Christum propitium fore: illumque tanquam
+                om<lb ed="#D" n="117" break="no"/>nis iustitiae fontem diligere incipiunt; ac
+                pro<lb ed="#D" n="118" break="no"/>pterea mouentur aduersus peccata per odium
+                ali<lb ed="#D" n="119" break="no"/>quod &amp; detestationem, hoc est, per eam
+                poeni<lb ed="#D" n="120" break="no"/>tentiam quam ante baptismum agi oportet; sed
+                <lb ed="#D" n="121"/>certum est, ante baptismum non esse necessariam
+                <lb ed="#D" n="122"/>contritionem tanquam dispositionem ad
+                baptis<lb ed="#D" n="123" break="no"/>mum, concilium autem praesupponit, quod iam
+                <lb ed="#D" n="124"/>illi habent fidem: ergo potest haberi fides sine
+                <lb ed="#D" n="125"/>gratia, &amp; sine baptismo: dicit enim Concilium:
+                <lb ed="#D" n="126"/>Dum proponit suscipere baptismum, &amp; cap. 8.
+                <lb ed="#D" n="127"/>definit: Ideo Apostolus dicit, nos gratis
+                iustifi<lb ed="#D" n="128" break="no"/>cari, quia nihil eorum, quae iustificationem
+                prae<lb ed="#D" n="129" break="no"/>cedunt, siue fides siue opera ipsam iustificationis
+                <lb ed="#D" n="130"/>gratiam promeretur. Vbi notandum est,
+                conci<lb ed="#D" n="131" break="no"/>lium ponere, quod fides potest antecedere
+                iu<lb ed="#D" n="132" break="no"/>stificationem per baptismum: Et probatur ratione.
+                <lb ed="#D" n="133"/>Aliquis existens in peccato mortali potest inuocare
+                <lb ed="#D" n="134"/>Deum ante baptismum: sed nemo potest inuocare
+                <lb ed="#D" n="135"/>Deum nisi credat, iuxta illud ad Rom. 10.
+                Quomo<lb ed="#D" n="136" break="no"/>do inuocabunt eum, in quem non crediderunt?
+                <pb ed="#D" n="234"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>ergo.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1296">
+                Praeterea, intellectus hominis sic dispositus,
+                <lb ed="#D" n="2"/>vt diximus: extollitur supra naturam suam ergo
+                ha<lb ed="#D" n="3" break="no"/>bet fidem: quae est ratio Diui Thomae in articulo
+                <lb ed="#D" n="4"/>primo. Haec autem argumenta non tantum
+                pro<lb ed="#D" n="5" break="no"/>bant de actu, sed communiter de habitu: nam
+                ha<lb ed="#D" n="6" break="no"/>bitus datur vt principium ad eliciendum actum. Et
+                <lb ed="#D" n="7"/>confirmatur. Nam omnis Christianus est certus, se
+                <lb ed="#D" n="8"/>habere fidem, certitudine cui non potest subesse
+                <lb ed="#D" n="9"/>falsum; at non est certus, quod fit baptizatus simili
+                <lb ed="#D" n="10"/>certitudine, ergo possibile est, quod sine baptismo,
+                <lb ed="#D" n="11"/>&amp; in peccato mortali infundatur fides. Rursus talis
+                <lb ed="#D" n="12"/>homo habet rationem formalem fidei: siquidem
+                <lb ed="#D" n="13"/>assentitur vniuersis articulis fidei propter primam
+                <lb ed="#D" n="14"/>veritatem reuelantem in sacra Scrippura, &amp; in
+                Ec<lb ed="#D" n="15" break="no"/>clesiae ministerio, ergo habet veram fidem sine
+                cha<lb ed="#D" n="16" break="no"/>ritate.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1331">
+                Praeterea. Fides in ratione sua essentiali non
+                <lb ed="#D" n="17"/>pendet a charitate, ergo sicut conseruatur sine
+                cha<lb ed="#D" n="18" break="no"/>ritate, infundi potest sine charitate, vt si aliquis
+                pa<lb ed="#D" n="19" break="no"/>ganus conuertatur per veram poenitentiam, &amp;
+                con<lb ed="#D" n="20" break="no"/>tritionem, aut etiam sine illa, recipit fidem ante
+                <lb ed="#D" n="21"/>baptismum, &amp; sine gratia, ergo.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1344">
+                <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Ad testimonium Diui Augustini, &amp; Diui
+                Tho<lb ed="#D" n="23" break="no"/>mae oppositum respondetur primo, debere
+                explica<lb ed="#D" n="24" break="no"/>ri illa verba de fide, &amp; spe in ratione virtutis.
+                Se<lb ed="#D" n="25" break="no"/>cundo respondetur cum Caietano 1. 2. quaest. 62.
+                <lb ed="#D" n="26"/>arti. a. quod quantum est parte Dei infundentis,
+                si<lb ed="#D" n="27" break="no"/>mul infunduntur fides, spes, &amp; charitas cum gratia:
+                <lb ed="#D" n="28"/>sed per accidens, &amp; ex malitia subiecti prouenit,
+                <lb ed="#D" n="29"/>quod non infundantur simul. Sicut Christiano
+                <lb ed="#D" n="30"/>poenitenti infunditur gratia &amp; charitas, quando
+                <lb ed="#D" n="31"/>non infunditur fides, eo quod iam inerat antea: &amp;
+                <lb ed="#D" n="32"/>tamen concilium loquitur de omni iustificatione,
+                <lb ed="#D" n="33"/>ergo necesse est explicare concilium, quantum est
+                <lb ed="#D" n="34"/>ex parte Dei infundentis. Caeterum ad argumenta
+                <lb ed="#D" n="35"/>Diui Thomae ipsemet respondet. Et quidem circa
+                <lb ed="#D" n="36"/>solutionem ad primum nihil restat dicendum.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1380">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Sed circa solutionem ad tertium notandum est,
+                <lb ed="#D" n="38"/>quod quando Deus operatur praeter legem
+                com<lb ed="#D" n="39" break="no"/>munem iustificando hominem, semper sanat
+                per<lb ed="#D" n="40" break="no"/>fecte illum. At vero quando operatur iuxta legem
+                <lb ed="#D" n="41"/>communem &amp; ordinariam, non semper sanat
+                ho<lb ed="#D" n="42" break="no"/>minem totum: quoniam assumit causam
+                deficien<lb ed="#D" n="43" break="no"/>tem creatam. Sed tunc imperfectio iustificationis
+                <lb ed="#D" n="44"/>tribuitur causae deficienti, cuius culpa non perfecte
+                <lb ed="#D" n="45"/>sanatur. Et hoc videtur Christus dominus
+                insinuas<lb ed="#D" n="46" break="no"/>se in illo miraculo Marci 8. coeci illuminati; Vbi
+                di<lb ed="#D" n="47" break="no"/>citur, quod coecus ille interrogatus, an videret,
+                <lb ed="#D" n="48"/>respondit, Video homines velut arbores
+                ambulan<lb ed="#D" n="49" break="no"/>tes. Et tunc Christus dominus imposuit manus
+                su<lb ed="#D" n="50" break="no"/>per oculos, &amp; omnino est ei restitutus visus, ita vt
+                <lb ed="#D" n="51"/>clare videret omnia.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1416">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem ex Innocentio adductam
+                <lb ed="#D" n="53"/>negatur consequentia. Est enim discrimen; Quia
+                <lb ed="#D" n="54"/>ad remissionem peccati originalis vel mortalis
+                ne<lb ed="#D" n="55" break="no"/>cessario requiritur gratia, quae quidem
+                contra<lb ed="#D" n="56" break="no"/>riatur omni peccato: at vero ad infusionem
+                so<lb ed="#D" n="57" break="no"/>lius fidei non requiritur, vt infundantur omnes
+                <lb ed="#D" n="58"/>virtutes.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1436">
+                <lb ed="#D" n="59"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur, non esse
+                <lb ed="#D" n="60"/>magnum incommodum, vt Deus inimicis, &amp;
+                im<lb ed="#D" n="61" break="no"/>mundis hominibus aliquid supernaturale
+                infun<lb ed="#D" n="62" break="no"/>dat; imo maxime hoc decet diuinam
+                misericor<lb ed="#D" n="63" break="no"/>diam, vt omnino non pereant, quod relinquatur in
+                <lb ed="#D" n="64"/>peccatoribus fides, quando illi per contrarium
+                a<lb ed="#D" n="65" break="no"/>ctum fidei directe non amittunt illam. Sic enim fit,
+                <lb ed="#D" n="66"/>vt homo possit inuocare Deum, in quem credit
+                <lb ed="#D" n="67"/>tanquam in iustificatorem peccatoris: ita vt is
+                pos<lb ed="#D" n="68" break="no"/>sit dicere illud Isaiae capite 1. Nisi dominus
+                reli<lb ed="#D" n="69" break="no"/>quisset nobis semen, quasi Sodoma fuissemus, &amp;
+                <lb ed="#D" n="70"/>quasi Gomorrha similes essemus. Est enim fides
+                se<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>men quoddam diuinum, quo possimus reparari
+                in<lb ed="#D" n="72" break="no"/>uocando diuinam misericordiam.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1471">
+                <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum argumentum negatur antecedens.
+                <lb ed="#D" n="74"/>Imo ille homo Christianus est &amp; fidelis, quamuis
+                <lb ed="#D" n="75"/>nondum sit incorporatus corpori mystico, &amp;
+                Ec<lb ed="#D" n="76" break="no"/>clesiae visibili per sacramentum baptismi: quare
+                Ec<lb ed="#D" n="77" break="no"/>clesia non poterit illum excommunicare, aut
+                pu<lb ed="#D" n="78" break="no"/>nire. Nihilominus ille est Christianus, &amp; pertinet
+                <lb ed="#D" n="79"/>ad Ecclesiam inuisibilem per fidem, quam habet
+                <lb ed="#D" n="80"/>inuisibilem.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1492">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Solet etiam dubitari a quibusdam in hoc
+                arti<lb ed="#D" n="82" break="no"/>culo, vtrum euidens sit Christiano, aut saltem sit
+                <lb ed="#D" n="83"/>certus certitudine, cui non potest subesse falsum,
+                <lb ed="#D" n="84"/>se habere fidem. Quae difficultas disputari etiam
+                <lb ed="#D" n="85"/>solet in 1. 2. quaestione 112. articulo 8. Mihi tamen
+                <lb ed="#D" n="86"/>in gratiam eorum, qui scrupulosi sunt, placuit in
+                <lb ed="#D" n="87"/>hoc loco eam exacte definire.
+              </p>
+            </div>
+            <div xml:id="dbzsth-c1cprm-Dd1e1513">
+              <head xml:id="dbzsth-c1cprm-Hd1e1515">Dubium 2</head>
+              <head xml:id="dbzsth-c1cprm-Hd1e1517" type="question-title">An Christianus sit certus infallibili certitudine se habere fidem</head>
+              <p xml:id="dbzsth-c1cprm-d1e1520">
+                <lb ed="#D" n="88"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur ergo, an Christianus sit certus
+                infal<lb ed="#D" n="89" break="no"/>libili certitudine, se habere fidem. Arguitur
+                <lb ed="#D" n="90"/>primo pro parte negatiua. Fides catholica tantum
+                <lb ed="#D" n="91"/>inclinat ad ea credenda, quae sunt Ecclesiae
+                reuela<lb ed="#D" n="92" break="no"/>ta, &amp; ab Ecclesia proposita ad credendum, sed me
+                <lb ed="#D" n="93"/>habere fidem supernaturalem non est de
+                huiusmo<lb ed="#D" n="94" break="no"/>di obiectis, ergo non sum certus infallibili
+                cogni<lb ed="#D" n="95" break="no"/>tione me habere fidem.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1541">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Haereticus credens Deum
+                <lb ed="#D" n="97"/>esse trinum, indicat se credere ex instinctu Spiritus
+                <lb ed="#D" n="98"/>sancti; &amp; tamen fallitur in tali iudicio, ergo
+                Chri<lb ed="#D" n="99" break="no"/>stianus habens fidem potest falli iudicans se credere
+                <lb ed="#D" n="100"/>ex instinctu Spiritus sancti, quod Deus est trinus &amp;
+                <lb ed="#D" n="101"/>vnus. Confirmatur. Quia Christianus non solum
+                <lb ed="#D" n="102"/>habet fidem infusam, sed etiam potest habere
+                ac<lb ed="#D" n="103" break="no"/>quisitam, &amp; ex hac credere aliquando, Deum esse
+                <lb ed="#D" n="104"/>hominem, tunc ergo si iudicauerit se credere ex
+                in<lb ed="#D" n="105" break="no"/>fusa fide, falletur, ergo non potest esse certus,
+                quan<lb ed="#D" n="106" break="no"/>do assentit ex fide infusa, vel acquisita.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1568">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Error in fide ex ignorantia
+                <lb ed="#D" n="108"/>culpabili destruit fidem, ergo nemo potest scire, se
+                <lb ed="#D" n="109"/>habere fidem, quia nemo est certus, se non habere
+                <lb ed="#D" n="110"/>talem ignorantiam.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1581">
+                <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Si alicui fideli dicatur ab
+                ho<lb ed="#D" n="112" break="no"/>mine fide digno v. g. ab Episcopo, esse rem certam,
+                <lb ed="#D" n="113"/>secundum fidem, quod etiam Spiritus sanctus
+                fa<lb ed="#D" n="114" break="no"/>ctus est homo, &amp; ille credat, tunc ille homo non
+                <lb ed="#D" n="115"/>minus iudicabit, se credere ex fide, quod Spiritus
+                <lb ed="#D" n="116"/>sanctus est homo, quam quod filius est homo, ergo
+                <lb ed="#D" n="117"/>suum iudicium de seipso quantum ad hoc non est
+                <lb ed="#D" n="118"/>infallibile. Confirmatur primo. Qui est certus se
+                <lb ed="#D" n="119"/>habere scientiam, scit distinguere ea quorum non
+                <lb ed="#D" n="120"/>habet scientiam, ab ijs quorum scientiam habet: ergo
+                <lb ed="#D" n="121"/>qui certus esset per fidem infusam, se illam
+                habe<lb ed="#D" n="122" break="no"/>re, sciet distinguere: at nescit in casu proposito,
+                er<lb ed="#D" n="123" break="no"/>go &amp;c. Confirmatur secundo. Si semel est certus
+                <lb ed="#D" n="124"/>Ioannes, se ex fide supernaturali credere aliquid,
+                <lb ed="#D" n="125"/>quod re vera est obiectum fidei, sequitur, quod
+                nul<lb ed="#D" n="126" break="no"/>lo modo posset oppositum credere, nisi amittendo
+                <lb ed="#D" n="127"/>fidem. Consequens est falsum: nam si accedat
+                Epis<lb ed="#D" n="128" break="no"/>copus, &amp; ex sua ignorantia oppositum doceat, &amp;
+                <lb ed="#D" n="129"/>proponat credendum, tunc Ioannes potest salua
+                fi<lb ed="#D" n="130" break="no"/>de Catholica credere, quod Episcopus docet: ergo
+                <lb ed="#D" n="131"/>non erat ita certus, quod credebat ex fide infusa.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1630">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> Quinto arguitur. Si qua ratione probaretur,
+                <lb ed="#D" n="133"/>posse Christianum habere hanc certitudinem,
+                ma<lb ed="#D" n="134" break="no"/>xime quia paratus est mori propter hanc veritatem,
+                <lb ed="#D" n="135"/>vel quia paratus est negare omnem certitudinem
+                <lb ed="#D" n="136"/>experimentalem, vel scientificam potius, quam
+                ob<lb ed="#D" n="137" break="no"/>iectum fidei; Sed haec ratio non concludit: quia
+                Lu<lb ed="#D" n="138" break="no"/>theranus paratus est ad omnia illa pro confessione
+                <lb ed="#D" n="139"/>Trinitatis, ergo non potest esse certus, se habere
+                ta<lb ed="#D" n="140" break="no"/>lem certitudinem.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1653">
+                <pb ed="#D" n="235"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur sexto &amp; vltimo. Si qua ratione pars,
+                <lb ed="#D" n="2"/>affirmatiua probaretur, maxime quia Christianus
+                <lb ed="#D" n="3"/>credit, vel paratus est credere omnia, quae credenda
+                <lb ed="#D" n="4"/>proponit Ecclesia Catholica visibilis, quae columna
+                <lb ed="#D" n="5"/>est, &amp; firmamentum veritatis: sed haec ratio non
+                vi<lb ed="#D" n="6" break="no"/>detur sufficere, quia fieri potest, vt haec omnia
+                cre<lb ed="#D" n="7" break="no"/>dat humana fide, non ergo poterit habere eam
+                cer<lb ed="#D" n="8" break="no"/>titudinem Christianus homo. Pro solutione huius
+                <lb ed="#D" n="9"/>difficultatis sit
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1680">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="initial"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="11"/>Omnis qui credit, videt se credere. Hoc enim
+                <lb ed="#D" n="12"/>experitur in se. Hanc conclusionem asserit D. Aug.
+                <lb ed="#D" n="13"/>lib. 13. de Trini, cap. 1. vbi ait; Fidem porro ipsam
+                <lb ed="#D" n="14"/>quam videt quisque in corde suo esse, si credit, vel
+                <lb ed="#D" n="15"/>non esse, si non credit, &amp; postea: Cum itaque
+                pro<lb ed="#D" n="16" break="no"/>pterea credere iubeamur, quia id quod credere
+                iu<lb ed="#D" n="17" break="no"/>bemur, videre non possumus, ipsam tamen fidem
+                <lb ed="#D" n="18"/>quando inest in nobis, videmus in nobis. Sed
+                diffi<lb ed="#D" n="19" break="no"/>cultas est, qua ratione credam. Ad quod
+                explican<lb ed="#D" n="20" break="no"/>dum. Sit
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1707">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1713">
+                <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Nullus Christianus potest esse certus
+                certitudi<lb ed="#D" n="23" break="no"/>ne fidei, cui non possit subesse falsum, se credere ex
+                <lb ed="#D" n="24"/>habitu fidei infuso. Probatur. Quia esse habitus
+                in<lb ed="#D" n="25" break="no"/>fusos non est omnino certum dogma fidei, quamuis
+                <lb ed="#D" n="26"/>temerarium sit oppositum asserere, ergo. Sit
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1728">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1734">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Fides Catholica directe &amp; immediate solum est
+                <lb ed="#D" n="29"/>de obiectis ab Ecclesia propositis. Probatur. Quia
+                <lb ed="#D" n="30"/>propterea dicitur Catholica: quia vniuersaliter
+                in<lb ed="#D" n="31" break="no"/>clinat ad credendum, quod tota Ecclesia credit.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1746">
+                <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="initial"/> QVARTA CONCLVSIO.
+                <lb ed="#D" n="33"/>Lumen fidei siue sit habitus, vt habet
+                commu<lb ed="#D" n="34" break="no"/>nis sententia Theologorum, siue sit actualis
+                illumi<lb ed="#D" n="35" break="no"/>natio, quoties fidelis credit, potest facere in ipso
+                <lb ed="#D" n="36"/>credente certitudinem infallibilem huius, quod est
+                <lb ed="#D" n="37"/>se credere propter testimonium supernaturale
+                Spi<lb ed="#D" n="38" break="no"/>ritus sancti. Hoc probatur ratione, quam D. Thom.
+                <lb ed="#D" n="39"/>habet in solutione ad secundum argumentum in
+                <lb ed="#D" n="40"/>1. 2. quaestione 112. artic. 5. Quia scientia
+                certifi<lb ed="#D" n="41" break="no"/>cat hominem, se habere demonstrationem &amp;
+                scien<lb ed="#D" n="42" break="no"/>tiam de obiecto: ergo fides poterit etiam
+                certitudi<lb ed="#D" n="43" break="no"/>nem causare, quod homo habet fidem infallibilem
+                <lb ed="#D" n="44"/>Item probatur ex illo 2. Corinth. vltimo:
+                Vosmet<lb ed="#D" n="45" break="no"/>ipsos tentate, isi estis in fide, ipsi vos probate. An
+                <lb ed="#D" n="46"/>non cognoscitis, quoniam Dominus Iesus in vobis
+                <lb ed="#D" n="47"/>est? Vbi Ambrosius, Chrysostomus, Theophil. &amp;
+                <lb ed="#D" n="48"/>Lyranus aiunt, posse nos cognoscere certo habere
+                <lb ed="#D" n="49"/>fidem miraculorum, quae perfecto diuina est &amp;
+                Ca<lb ed="#D" n="50" break="no"/>tholica. Et S. Thomas ibidem ait explicans dictum
+                <lb ed="#D" n="51"/>Apostoli, quod possumus certo cognoscere, nos
+                ha<lb ed="#D" n="52" break="no"/>bere fidem, siue illa sit formata, siue non. Hoc
+                e<lb ed="#D" n="53" break="no"/>nim distinguere nemo valet, nisi ex reuelatione
+                <lb ed="#D" n="54"/>speciali.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1799">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Caietanus in 1. 2. loco supra citato tenet, quod
+                <lb ed="#D" n="56"/>ex actibus fidei potest Christianus certo
+                cognosce<lb ed="#D" n="57" break="no"/>re, se habere fidem, quae est donum Dei.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1809">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Scotus autem in 3. dist. 22. q. vnica ait, quod
+                <lb ed="#D" n="59"/>sicut credimus Deum esse hominem, credimus, nos
+                <lb ed="#D" n="60"/>habere fidem infusam.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1819">
+                <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> Magister Soto in Apologia contra
+                Catheri<lb ed="#D" n="62" break="no"/>num, cap. 5. ait, quod dum credo, Deum esse
+                tri<cb ed="#D" n="b"/><lb ed="#D" n="63" break="no"/>num &amp; vnum, euidenter iudico, me credere. Sed
+                <lb ed="#D" n="64"/>vtrum c redam fide infusa, non video, sed fide
+                te<lb ed="#D" n="65" break="no"/>neo. Ratione probatur. Omnis qui ita credit
+                om<lb ed="#D" n="66" break="no"/>nia, quae Ecclesia Romana proponit, ita quod
+                pa<lb ed="#D" n="67" break="no"/>ratus est potius negare intellectu omnem sensus
+                ex<lb ed="#D" n="68" break="no"/>perientiam &amp; omnem aliam scientiam potius.
+                <lb ed="#D" n="69"/>quam Ecclesiae dogmata, est vere Christianus: sed
+                <lb ed="#D" n="70"/>ego sic assentio propositis ab Ecclesia, ergo sum
+                <lb ed="#D" n="71"/>Christianus, ac per consequens habeo fidem.
+                Ma<lb ed="#D" n="72" break="no"/>ior est certa. Quia nulla humana ratio, nulla
+                huma<lb ed="#D" n="73" break="no"/>na autoritas sufficit facere tantam certitudinem,
+                <lb ed="#D" n="74"/>nec vllus haereticus sic credit Ecclesiae proposita.
+                <lb ed="#D" n="75"/>Minorem vero quasi experientia cognosco: ergo
+                <lb ed="#D" n="76"/>certus sum de conclusione infallibiliter. Sit
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1859">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="initial"/> QVINTA CONCLVSIO,
+                <lb ed="#D" n="78"/>Haec certitudo; quod ego habeam fidei lumen
+                <lb ed="#D" n="79"/>supernaturale, nunquam est tanta, licet sit
+                infalli<lb ed="#D" n="80" break="no"/>bilis, quanta est ipsius fidei circa obiectum directe
+                <lb ed="#D" n="81"/>reuelatum a Deo, &amp; ab Ecclesia propositum.
+                Pro<lb ed="#D" n="82" break="no"/>batur haec conclusio. Quia fides non causat directe
+                <lb ed="#D" n="83"/>illum assensum, sed per reflectionem intellectus
+                su<lb ed="#D" n="84" break="no"/>pra suum actum, per quam expresse lumine
+                natura<lb ed="#D" n="85" break="no"/>li videt, se credere. Vtrum autem credat ex lumine
+                <lb ed="#D" n="86"/>fidei, colligit argumentatiue per bonam
+                conse<lb ed="#D" n="87" break="no"/>quentiam: sed nullus Theologicus discursus est tam
+                <lb ed="#D" n="88"/>certus, quam assensus principiorum: ergo nemo
+                <lb ed="#D" n="89"/>potest esse tam certus, se habere fidem, atque certus
+                <lb ed="#D" n="90"/>est, Deum esse hominem. Confirmatur. Quia non
+                <lb ed="#D" n="91"/>possum ego esse magis certus, quod habeam fidem
+                <lb ed="#D" n="92"/>supernaturalem, quam sim certus, quod puer
+                <lb ed="#D" n="93"/>quem ego baptizaui, sit iustificatus: sed hoc non est
+                <lb ed="#D" n="94"/>tam certum, quia pendet ex hoc, quod ego verba
+                <lb ed="#D" n="95"/>protulerim, ergo.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1904">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Ex hac conclusione sequuntur aliqua corollaria
+                <lb ed="#D" n="97"/>contra aliquos Theologos. Primum est. Nullus
+                <lb ed="#D" n="98"/>habet praeceptum, vt iudicet certo, &amp; credat actu,
+                <lb ed="#D" n="99"/>se credere fide supernaturali. Probatur. Quia
+                prae<lb ed="#D" n="100" break="no"/>ceptum fidei est de propositis ab Ecclesia
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1918">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Sequitur secundo, quod aliquis Catholicus
+                <lb ed="#D" n="102"/>non amittendo fidem potest ignorare, se habere
+                in<lb ed="#D" n="103" break="no"/>fusam fidem, imo dubitare, imo iudicare falso de
+                <lb ed="#D" n="104"/>seipso, quod sit haereticus. Hoc corollarium
+                proba<lb ed="#D" n="105" break="no"/>tur primo experientia. Sunt enim scrupulosi
+                Ca<lb ed="#D" n="106" break="no"/>tholici &amp; ignorantes, qui ita iudicant de se
+                ali<lb ed="#D" n="107" break="no"/>quando, &amp; falluntur. Sed nota, quod huiusmodi
+                <lb ed="#D" n="108"/>dubitationes &amp; iudicia falsa non sunt voluntaria:
+                <lb ed="#D" n="109"/>&amp; ita non refunduntur in assensum circa obiectum
+                <lb ed="#D" n="110"/>fidei. Ratione probatur. Quia illa certitudo, quae
+                <lb ed="#D" n="111"/>ex reflexione causatur per discursum, quem non
+                <lb ed="#D" n="112"/>facile est omni fideli habere, non est necessaria: sed
+                <lb ed="#D" n="113"/>sufficit cuique simpliciter credere articulos fidei,
+                <lb ed="#D" n="114"/>&amp; omnia quae tenet Ecclesia Romana.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e1952">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Sequitur tertio, non esse errorem in fide,
+                nega<lb ed="#D" n="116" break="no"/>re, illum discursum esse bonum &amp;
+                demonstrato<lb ed="#D" n="117" break="no"/>rium. Nam potest quis primo dicere, quod omnia,
+                <lb ed="#D" n="118"/>quae tenet Ecclesia: potest aliquis fide humana
+                cre<lb ed="#D" n="119" break="no"/>dere: quamuis non ita vt ei iustificationis gratia
+                <lb ed="#D" n="120"/>conferatur, sed iudicio suo ita firmiter, vt paratus
+                <lb ed="#D" n="121"/>sit negare omnem aliam certitudinem: quamuis
+                fal<lb ed="#D" n="122" break="no"/>latur in hoc. Secundo potest dici, quod licet illa
+                <lb ed="#D" n="123"/>maior sit certa secundum fidem, scilicet, Omnis
+                <lb ed="#D" n="124"/>qui credit omnia, quae tenet Ecclesia Romana ita
+                <lb ed="#D" n="125"/>firmiter, quod re vera paratus est omnem aliam
+                <lb ed="#D" n="126"/>certitudinem negare, &amp;c, tamen minor, quod ego
+                <lb ed="#D" n="127"/>sim ita paratus, non est mihi certa infallibili
+                iudi<lb ed="#D" n="128" break="no"/>cio; quamuis de me iudicem sic esse paratum. Et
+                <lb ed="#D" n="129"/>confirmatur. Nam si ex aliquo capite mihi esset
+                <lb ed="#D" n="130"/>certum infallibiliter, me ita paratum esse: maxime
+                <pb ed="#D" n="236"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>quia experior in me talem certitudinem: sed si hoc
+                <lb ed="#D" n="2"/>aliquid probat, probaret etiam, quod est mihi
+                eui<lb ed="#D" n="3" break="no"/>dens, me esse Christianum, &amp; non solum esset
+                cer<lb ed="#D" n="4" break="no"/>tum: nam experior in me, quod in maiore
+                vniuer<lb ed="#D" n="5" break="no"/>saliter dicitur. Vnde potest sine errore dici, quod
+                <lb ed="#D" n="6"/>sicut non experior in me, quod ita sim omnino
+                pa<lb ed="#D" n="7" break="no"/>ratus, sed quod videor mihi ita esse paratus
+                quan<lb ed="#D" n="8" break="no"/>tum ad substantiam actus nescio tamen certe, an
+                <lb ed="#D" n="9"/>secundum eandem rationem formalem credam,
+                <lb ed="#D" n="10"/>quae in maiori intelligitur, vt sit vera: &amp; ideo non
+                <lb ed="#D" n="11"/>est mihi infallibiliter certum, an ego sim talis, sed
+                <lb ed="#D" n="12"/>quod videor mihi esse talis.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e2021">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Sed arguunt quidam fic. Ab eo quod res est, vel
+                <lb ed="#D" n="14"/>non est, dicitur oratio vera vel falsa: sed ita est a
+                <lb ed="#D" n="15"/>parte rei, quod iste est Christianus, &amp; paratus
+                cre<lb ed="#D" n="16" break="no"/>dere omnia, quae Ecclesia proponit credenda, ergo
+                <lb ed="#D" n="17"/>iudicium suum de se est infallibile. Nego
+                conse<lb ed="#D" n="18" break="no"/>quentiam. Sed solum sequitur, ergo verum. Nam
+                <lb ed="#D" n="19"/>ctiam opiniones multae sunt verae, &amp; a parte rei
+                ob<lb ed="#D" n="20" break="no"/>iecta illarum necessaria. Et pari argumento
+                proba<lb ed="#D" n="21" break="no"/>retur, quod iudicium de se quod est in gratia &amp;
+                <lb ed="#D" n="22"/>praedestinatus, esset infallibile. Sed ratio
+                assentien<lb ed="#D" n="23" break="no"/>di est, quae facit iudicium esse infallibile, non
+                ob<lb ed="#D" n="24" break="no"/>iecta a parte rei.
+                <lb ed="#D" n="25"/>" Sed est alterum argumentum contra hanc
+                sen<lb ed="#D" n="26" break="no"/>tentiam. Ne mo potest dubitare de certitudine sui
+                <lb ed="#D" n="27"/>assensus, qui non dubitet de obiecti veritate:
+                <lb ed="#D" n="28"/>ergo qui dubitat, an suus assensus sit certus,
+                dubi<lb ed="#D" n="29" break="no"/>tat, an Deus sit homo.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e2061">
+                Respondetur, quod hoc
+                <lb ed="#D" n="30"/>est optimum argumentum ad probandum esse
+                <lb ed="#D" n="31"/>magis probabilem sententiam, quae asserit, fidelem
+                <lb ed="#D" n="32"/>esse certum infallibiliter: quia habet fidem
+                Catho<lb ed="#D" n="33" break="no"/>licam. Sed habet subterfugium. Primo nego
+                ante<lb ed="#D" n="34" break="no"/>cedens. Nam certitudo assensus circa obiectum
+                di<lb ed="#D" n="35" break="no"/>uinum non pendet ex eo, quod de assensu
+                iudice<lb ed="#D" n="36" break="no"/>fur certitudo, vel dubitetur. Quia in reflexionc
+                <lb ed="#D" n="37"/>potest esse defectus aliquis ex imperfectione
+                in<lb ed="#D" n="38" break="no"/>genij humani nescientis examinare suum
+                assen<lb ed="#D" n="39" break="no"/>sum: &amp; tamen de obiecto facilius iudicat
+                dire<lb ed="#D" n="40" break="no"/>cte.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e2088">
+                Secundo respondetur distinguendo
+                antece<lb ed="#D" n="41" break="no"/>dens. Nam dubitatio de certitudine assensus
+                du<lb ed="#D" n="42" break="no"/>plex esse potest, altera de certitudine assensus
+                se<lb ed="#D" n="43" break="no"/>cundum substantiam, altera de ratione formali
+                cre<lb ed="#D" n="44" break="no"/>dendi, an sit in homine supernaturalis. Primo
+                mo<lb ed="#D" n="45" break="no"/>do concedo antecedens &amp; consequentiam,
+                dum<lb ed="#D" n="46" break="no"/>modo sit voluntaria dubitatio. Secundo modo
+                ne<lb ed="#D" n="47" break="no"/>go antecedens. Nam etiam in scientia contingere
+                <lb ed="#D" n="48"/>potest, quod aliquis, habens scientiam
+                conclusio<lb ed="#D" n="49" break="no"/>nis &amp; sit certus de conclusione, dubitet, an
+                assen<lb ed="#D" n="50" break="no"/>tiat sub ratione formali metaphysica, an physica.
+                <lb ed="#D" n="51"/>Sic etiam aliquis certus de obiecto fidei potest
+                re<lb ed="#D" n="52" break="no"/>flectendo supra suum actum dubitare, quae sit
+                ra<lb ed="#D" n="53" break="no"/>tio huius certitudinis, an propria voluntas, an pia
+                <lb ed="#D" n="54"/>affectio Spiritus sancti simul cum lumine infuso.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e2121">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Denique respondetur ad aliud argumentum,
+                <lb ed="#D" n="56"/>quod sumitur ex S. Thoma, quod procedit ex
+                com<lb ed="#D" n="57" break="no"/>paratione scientiae, per quam homo est certus se
+                sci<lb ed="#D" n="58" break="no"/>re, &amp; non solum de obiecto. Respondetur, quod
+                <lb ed="#D" n="59"/>probat quartam conclusionem nostram, quod
+                pos<lb ed="#D" n="60" break="no"/>sibile est, vt causetur talis certitudo per
+                reflexio<lb ed="#D" n="61" break="no"/>nem supra actum verae fidei supernaturalis: non
+                au<lb ed="#D" n="62" break="no"/>tem probat, quod in hac reflexione non possit
+                ho<lb ed="#D" n="63" break="no"/>mo parallogizari propter obscuritatem obiecti &amp;
+                <lb ed="#D" n="64"/>&amp; assensus fidei. Quod in scientia non ita contingit:
+                <lb ed="#D" n="65"/>quia est assensus euidens lumine naturali.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e2148">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta partis negatiuae respondetur.
+                <lb ed="#D" n="67"/>Ad primum, quod probat tertiam conclusionem.
+                <lb ed="#D" n="68"/>Sed non destruit quartam.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e2158">
+                <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="70"/>haereticus fallitur, Christianus non fallitur. Nam
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>] haec est differentia etiam inter eos qui sciunt, &amp; eos
+                <lb ed="#D" n="72"/>qui nesciunt, non quod nescientes non putent, se
+                <lb ed="#D" n="73"/>scire aliquando, sed quia falluntur. Ad
+                confitma<lb ed="#D" n="74" break="no"/>tionem respondetur, quod fidelis ingeniosus &amp;
+                do<lb ed="#D" n="75" break="no"/>ctus bene potest distinguere, quando credit fide
+                hu<lb ed="#D" n="76" break="no"/>mana acquisita ex consideratione historiarum, &amp;
+                <lb ed="#D" n="77"/>miraculorum, &amp; quando credit ex infusa, scilicet,
+                <lb ed="#D" n="78"/>quando paratus est credere etiamsi haec desint.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e2185">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium argumentum respondetur, quod
+                <lb ed="#D" n="80"/>nullus error circa res fidei ex ignorantia etiam
+                cul<lb ed="#D" n="81" break="no"/>pabili destruit fidem, si non habeat pertinaciam.
+                <lb ed="#D" n="82"/>Nego etiam consequentiam. Quia fidelis est
+                cer<lb ed="#D" n="83" break="no"/>tus, quod non habet talem ignorantiam saltem cum
+                <lb ed="#D" n="84"/>pertinacia, quia paratus est credere Ecclesiae.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e2202">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum dictum est partim supra quaest. I.
+                <lb ed="#D" n="86"/>artic. 3. Sed modo dicimus, quod ille homo
+                falli<lb ed="#D" n="87" break="no"/>tur iudicando, quod a Spiritu sancto mouetur ad
+                <lb ed="#D" n="88"/>assensum falsum, &amp; non fallebatur prius iudicando
+                <lb ed="#D" n="89"/>a Spiritu sancto credere: &amp; tamen quod nesciat
+                di<lb ed="#D" n="90" break="no"/>stinguere, non facit illum infidelem, quia paratus
+                <lb ed="#D" n="91"/>est Ecclesiae obedire. Ad primam confirmationem
+                <lb ed="#D" n="92"/>respondetur, quod non est cadem ratio quartum
+                <lb ed="#D" n="93"/>ad omnia de scientia &amp; fide. Ad secundam
+                confir<lb ed="#D" n="94" break="no"/>mationem respondetur, quod est bona ratio pro
+                <lb ed="#D" n="95"/>tertio corrollario. Sed tamen dicimus, quod ille
+                <lb ed="#D" n="96"/>homo si habuit iam illam reflexionem, non de
+                fa<lb ed="#D" n="97" break="no"/>cile credet Episcopo, nisi a multis fide dignis
+                au<lb ed="#D" n="98" break="no"/>diat, quos sciat esse catholicos. Quod si mutauerit
+                <lb ed="#D" n="99"/>sententiam, etiam ex imprudentia putans ita
+                Eccle<lb ed="#D" n="100" break="no"/>siam docere, non amittit fidem, sed fallitur in
+                par<lb ed="#D" n="101" break="no"/>ticulari credibili, non circa formalem rationem,
+                <lb ed="#D" n="102"/>propter quam vere, credebat antea particulare
+                cre<lb ed="#D" n="103" break="no"/>dibile. Nihilominus argumentum probat, quod
+                <lb ed="#D" n="104"/>omnes valent facere illas reflexiones &amp; discursus,
+                <lb ed="#D" n="105"/>vt certi sint, se credere particulare credibile ex fide
+                <lb ed="#D" n="106"/>infusa<lb ed="#D" n="107" break="no"/>Ad quintum dicimus, quod esse paratum moris
+                <lb ed="#D" n="108"/>potius est signum charitatis quam certitudinis
+                fi<lb ed="#D" n="109" break="no"/>dei, in quo potest falli. Et haereticus est paratus
+                <lb ed="#D" n="110"/>mori, &amp; moritur aliquando pro sua sententia
+                erro<lb ed="#D" n="111" break="no"/>nea, quam veram putat. Sed esse paratum
+                intelle<lb ed="#D" n="112" break="no"/>ctu perfecto ex lumine fidei infuso, facit
+                christia<lb ed="#D" n="113" break="no"/>num. Cuius rei signum infallibile esse dicimus, si
+                <lb ed="#D" n="114"/>intellectus ex voluntate pia sit conuictus negare
+                <lb ed="#D" n="115"/>quiduis aliud, quam quod Ecclesia docet. Quod in
+                <lb ed="#D" n="116"/>haeretico non est, qui ab Ecclesia Romana mente
+                <lb ed="#D" n="117"/>discedit, quamuis respectu vnius articuli videatur
+                <lb ed="#D" n="118"/>sibi ita paratus.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e2280">
+                <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum respondetur, quod illa ratio est
+                <lb ed="#D" n="120"/>optima. Quia quamuis omnia, quae docet Ecclesia,
+                <lb ed="#D" n="121"/>humana fide ab aliquo credantur, quia credibilia
+                <lb ed="#D" n="122"/>euidenter sunt: sed non admittimus, quod quis
+                <lb ed="#D" n="123"/>habeat fidem certam acquisitam, nisi simul
+                ha<lb ed="#D" n="124" break="no"/>beat infusam. Cuius ratio, si quaeratur multiplex
+                <lb ed="#D" n="125"/>esse potest. Primo, quia sicut facienti quod in se est
+                <lb ed="#D" n="126"/>ex auxilio Dei, Deus non denegat gratiam: ita non
+                <lb ed="#D" n="127"/>negat fidem volenti credere quantum in se est
+                fa<lb ed="#D" n="128" break="no"/>ciendo, vt credat Ecclesiam veracem super omnem
+                <lb ed="#D" n="129"/>humanam authoritatem. Secundo, quia sicut sine
+                <lb ed="#D" n="130"/>gratia nemo omnia mandata implet naturalia: ita
+                <lb ed="#D" n="131"/>sine fide infusa nemo certe credit omnia credibilia
+                <lb ed="#D" n="132"/>necessaria ad salutem. Et tandem si concedatur,
+                <lb ed="#D" n="133"/>quod aliquis sola fide acquisita crederet, ille non
+                <lb ed="#D" n="134"/>iudicaret se ex infusa credere: alias falleretur.
+              </p>
+              <p xml:id="dbzsth-c1cprm-d1e2318">
+                <lb ed="#D" n="135"/><milestone ed="#D" unit="p" rend="indent"/> Ex dictis sequitur, valde probabiliter dici,
+                ho<lb ed="#D" n="136" break="no"/>minem posse esse certum, se habere spem
+                superna<lb ed="#D" n="137" break="no"/>turalem saltem informem; nam formata pendet ex
+                <lb ed="#D" n="138"/>charitate, cuius homo non est certus. Ratio huius
+                <lb ed="#D" n="139"/>est. Quia certus est homo se habere fidem Dei
+                iusti<lb ed="#D" n="140" break="no"/>ficatoris, &amp; experitur, se sperare veniam per
+                poeni<pb ed="#D" n="237"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>tentiam, quam habet in proposito facere auxilio
+                <lb ed="#D" n="2"/>Dei; hoc autem nemo potest viribus naturae
+                spera<lb ed="#D" n="3" break="no"/>re, ergo certus est se habere spem.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

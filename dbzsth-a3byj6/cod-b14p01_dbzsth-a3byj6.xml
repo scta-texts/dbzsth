@@ -1,0 +1,1153 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 48</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 48</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="446"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a3byj6"><!-- p1q48 -->
+        <head xml:id="dbzsth-a3byj6-Hd1e101">Quaestio 48</head>
+        <head xml:id="dbzsth-a3byj6-Hd1e103" type="question-title">De distinctione rerum in speciali</head>
+        <p xml:id="dbzsth-a3byj6-d1e106">
+          <pb ed="#D" n="446"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>QVAESTIO XLVIII.
+          <lb ed="#D" n="2"/>De distinctione rerum in
+          speciali
+        </p>
+        <div xml:id="dbzsth-a3byj6-Dd1e117">
+          <head xml:id="dbzsth-a3byj6-Hd1e119">Articulus 1</head>
+          <head xml:id="dbzsth-a3byj6-Hd1e121" type="question-title">Utrum malum sit aliqua natura positiva</head>
+          <p xml:id="dbzsth-a3byj6-d1e124">
+            <lb ed="#D" n="3"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="4"/>Virum malum sit aliqua natura positiua?
+          </p>
+          <div xml:id="dbzsth-a3byj6-Dd1e131">
+            <head xml:id="dbzsth-a3byj6-Hd1e133">Summa textus</head>
+            <p xml:id="dbzsth-a3byj6-d1e135">
+              <lb ed="#D" n="5"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e140">
+              <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Malum non importat aliquod
+              <lb ed="#D" n="7"/>esse, aut aliquam naturam vel formam. Ratio
+              <lb ed="#D" n="8"/>est. Quia esse &amp; perfectio cuiuscunque naturae est
+              <lb ed="#D" n="9"/>bonum, ergo malum non significat esse, aut aliquam
+              natu<lb ed="#D" n="10" break="no"/>ram vel formam.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e154">
+              <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Malum est quaedam absentia boni.
+              <lb ed="#D" n="12"/>Haec sequitur ex praecedenti.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e162">
+              <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio ad tertium. Malum non pertinet per se
+              <lb ed="#D" n="14"/>ad ordinem vniuersi, sed per accidens.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3byj6-Dd1e171">
+            <head xml:id="dbzsth-a3byj6-Hd1e173">Commentarium</head>
+            <p xml:id="dbzsth-a3byj6-d1e175">
+              <lb ed="#D" n="15"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e180">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="initial"/> De materia huius quaestionis agit Magister in
+              <lb ed="#D" n="17"/>2. d. 34 &amp; ibi doctores. S. Thom. 3. cont.
+              <lb ed="#D" n="18"/>gent. a c. 4. vsque ad 15. &amp; in quaestionibus de
+              ma<lb ed="#D" n="19" break="no"/>lo. D. August. in tractatibus contra Manicheum,
+              <lb ed="#D" n="20"/>specialiter in lib. 1. de lib. arb. &amp; lib. 2. de moribus
+              <lb ed="#D" n="21"/>Eccles.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e197">
+              <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Pro explicatione huius art. nota, quod de
+              <lb ed="#D" n="23"/>malo tripliciter possumus loqui, vno modo
+              secun<lb ed="#D" n="24" break="no"/>dum formalem significationem, &amp; sic est
+              priua<lb ed="#D" n="25" break="no"/>tio. Secundo modo secundum materialem
+              signi<lb ed="#D" n="26" break="no"/>ficationem, vt sumatur denominatiue a
+              priua<lb ed="#D" n="27" break="no"/>tione intrinseca, &amp; sic est aliquid positiuum
+              ma<lb ed="#D" n="28" break="no"/>terialiter, vel substantia, vel accidens, vt oculus
+              <lb ed="#D" n="29"/>est malus, cui est priuatio suae perfectionis.
+              Ter<lb ed="#D" n="30" break="no"/>tio. Sumitur denominatiue ab extrinseca
+              priuatio<lb ed="#D" n="31" break="no"/>ne, vel quam potest efficere, sicut aqua est mala
+              <lb ed="#D" n="32"/>igni, &amp; stomacho debili, vel cuius est signum, vt
+              ma<lb ed="#D" n="33" break="no"/>Ius color, malum verbum, iudicium malae mentis.
+              <lb ed="#D" n="34"/>Prima ergo conclusique &amp; Thom. sumitur primo
+              mo<lb ed="#D" n="35" break="no"/>do, quae acceptio fofmalissima est, &amp; vnde caetera
+              <lb ed="#D" n="36"/>dicuntur mala.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e233">
+              <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod vt aliquid dicatur malum,
+              <lb ed="#D" n="38"/>primo modo, non sat est, quod careat bono
+              a<lb ed="#D" n="39" break="no"/>liquo, quod natum est habere, sed quod debitum
+              <lb ed="#D" n="40"/>sit inesse v. g. priuatio formae equi non est malum
+              <lb ed="#D" n="41"/>materiae primae, quia secundum rationem materiae
+              <lb ed="#D" n="42"/>primae non est sibi debita, quamuis materia sit
+              ap<lb ed="#D" n="43" break="no"/>ta ad illam, sed priuatio formae est malum materiae
+              <lb ed="#D" n="44"/>primae, similiter priuatio frigiditatis est malum
+              <lb ed="#D" n="45"/>aquae, vnde ait August, lib. de moribus Manich.
+              <lb ed="#D" n="46"/>cap. 2. quis ita mente caecus est, vt id non videat
+              <lb ed="#D" n="47"/>cuique generi esse malum quod contra naturam
+              e<lb ed="#D" n="48" break="no"/>ius est? Similiter etiam in moralibus non dicitur
+              a<lb ed="#D" n="49" break="no"/>ctus malus, licet careat aliqua circunstantia bona,
+              <lb ed="#D" n="50"/>quam posset habere si non est debita in esse,
+              a<lb ed="#D" n="51" break="no"/>ctus charitatis remissus non est malus, licet sit
+              im<lb ed="#D" n="52" break="no"/>perfectus.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e272">
+              <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Nunc ergo probatur prima conclusio ex Augustino.
+              <lb ed="#D" n="54"/>lib. de fi. ad Pet. C. 21. &amp; lib. super Genesim ad
+              li<lb ed="#D" n="55" break="no"/>teram in imperfecto c. 4. &amp; lib. n1. de ciuit. c. 9. &amp;
+              <lb ed="#D" n="56"/>lib. contra epistolam Fund. c. 33. &amp; saepe alias etiam
+              <lb ed="#D" n="57"/>affirmata &amp; diffinita est etiam a Leone 1. contra
+              <lb ed="#D" n="58"/>Priscillianist. in epist. 91. c. 6. Eandem sententiam
+              <lb ed="#D" n="59"/>docent Sancti Patres D. Dionys. c. 4. de diuinis nom.
+              <lb ed="#D" n="60"/>D. Damas. lib. 3. de fid. C. 30. D. Anselmus in lib.
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="61"/>de casu diaboli. Et certe conclusio est secundum
+              fi<lb ed="#D" n="62" break="no"/>dem certa in hoc sensu, quo explicata est. Patet
+              <lb ed="#D" n="63"/>gen. 1. vidit Deus cuncta, quae fecerat, &amp; erant
+              <lb ed="#D" n="64"/>valde bona: &amp; primae ad Timoth. c. 4. &amp; Eccles. 3.
+              <lb ed="#D" n="65"/>cuncta fecit Deus bona in genere suo, vide D.
+              <lb ed="#D" n="66"/>Thom. 3. contra gent. cap. 7. Per haec conuincitur
+              <lb ed="#D" n="67"/>error Manichaeorum asserentium esse quandam
+              <lb ed="#D" n="68"/>naturam malam per essentiam suam, a qua
+              efflue<lb ed="#D" n="69" break="no"/>bant omnia mala, tanquam naturae quaedam, quem
+              <lb ed="#D" n="70"/>errorem habuerunt Gnostici vt insinuat D. Aug.
+              <lb ed="#D" n="71"/>lib. de haeres. ad. Quod vult Deum haeresi. 6. &amp; 21.
+              <lb ed="#D" n="72"/>vbi tribuit hunc errorem Cerdoni. Priscillianistae
+              e<lb ed="#D" n="73" break="no"/>tiam habuerunt hunc errorem.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e323">
+              <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Pro maiori explicatione primae conclusionis
+              <lb ed="#D" n="75"/>arguitur primo contra illam. Malum poenae est
+              ma<lb ed="#D" n="76" break="no"/>lum, sed est formaliter aliquid positiuum ergo
+              con<lb ed="#D" n="77" break="no"/>clusio est falsa. Probatur minor. Malum poenae est
+              <lb ed="#D" n="78"/>formaliter ipsa poena, sicut malum culpae est ipsa
+              <lb ed="#D" n="79"/>culpa, poena vero est aliqua entitas verbi gratia
+              <lb ed="#D" n="80"/>dolor, tristitia, ergo est positiuum. Ad hoc
+              argu<lb ed="#D" n="81" break="no"/>mentum respondetur, quod positiua poena
+              inclu<lb ed="#D" n="82" break="no"/>dit duo, alterum est motus quidam seu actus, alte.
+              <lb ed="#D" n="83"/>rum est, quod per talem actum aufertur efficienter.
+              <lb ed="#D" n="84"/>Item potest dici mala formaliter, a priuatione,
+              <lb ed="#D" n="85"/>quam secum habet intrinsece, &amp; nomine poenae
+              si<lb ed="#D" n="86" break="no"/>gnificatur. Vnde sequitur, quod si dolor, &amp;
+              tristi<lb ed="#D" n="87" break="no"/>tia non importarent boni priuationem non essent
+              <lb ed="#D" n="88"/>mala formaliter, neque esset dolor, aut tristitia.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e359">
+              <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Ipsum non esse, est malum,
+              <lb ed="#D" n="90"/>tamen non est priuatio boni, sed mera negatio,
+              er<lb ed="#D" n="91" break="no"/>go. Probatur maior. Voluntas naturaliter fugit
+              <lb ed="#D" n="92"/>non esse, ergo est malum. Patet consequentia.
+              <lb ed="#D" n="93"/>Quia voluntas sicut non fertur nisi ad bonum ita
+              <lb ed="#D" n="94"/>non fugit nisi malum. Sed respondetur, quod
+              <lb ed="#D" n="95"/>nullum malum potest esse nisi vbi aliquod bonum
+              <lb ed="#D" n="96"/>est. Ita docet Augustinus in Enchiridio. C. 12. &amp; 15. &amp;8.
+              <lb ed="#D" n="97"/>Thom. ar. 3. huius quaestionis. Nihilominus
+              vo<lb ed="#D" n="98" break="no"/>luntas potest refugere non esse, quia non solum
+              <lb ed="#D" n="99"/>fugit priuationem sui boni, sed negationem.
+              Se<lb ed="#D" n="100" break="no"/>cundo respondetur, quod sicut voluntas
+              aliquan<lb ed="#D" n="101" break="no"/>do vult aliquid, quod reuera non est bonum, sed
+              <lb ed="#D" n="102"/>quia aestimatur bonum verbi gratia qui se interficit,
+              <lb ed="#D" n="103"/>vt careat opprobrijs, ita etiam potest refugere
+              na<lb ed="#D" n="104" break="no"/>turali quodam motu ipsum non esse, quod
+              appre<lb ed="#D" n="105" break="no"/>hendit vt malum.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e399">
+              <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur. 3. Actus peccati verbi gratia
+              intem<lb ed="#D" n="107" break="no"/>perantiae est malus, tamen formaliter dicit aliquid
+              <lb ed="#D" n="108"/>positiuum, similiter odium Dei est malum, &amp; dicit
+              <lb ed="#D" n="109"/>aliquid positiuum, ergo. Ad hoc aliqui
+              respon<lb ed="#D" n="110" break="no"/>dent, quod duo considerantur in actu peccati:
+              alte<lb ed="#D" n="111" break="no"/>rum est ipsa substantia actus, alterum priuatio
+              con<lb ed="#D" n="112" break="no"/>formitatis ad rectam rationem, primum non est
+              <lb ed="#D" n="113"/>malum, nisi denominatiue, secundum est malum
+              <lb ed="#D" n="114"/>formaliter.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e422">
+              Sed contra hanc solutionem arguitur
+              <lb ed="#D" n="115"/>ex solutione ad secundum Sanctum Thomam Odium Dei,
+              <lb ed="#D" n="116"/>&amp; intemperantia est formaliter species peccati,
+              <lb ed="#D" n="117"/>ergo formaliter constituitur per aliquod bonum,
+              <lb ed="#D" n="118"/>cui intrinsece est adiuncta priuatio alicuius boni:
+              <lb ed="#D" n="119"/>&amp; non denominatiue solum. Hoc argumentum
+              <lb ed="#D" n="120"/>tangit difficultatem illam celebrem: An actus
+              pec<lb ed="#D" n="121" break="no"/>cati recipiat speciem per aliquid positiuum de
+              qua<lb ed="#D" n="122" break="no"/>re agitur in 1. 2. q. 7. art. vltimo &amp; q. 22. art. 1. &amp;
+              <lb ed="#D" n="123"/>Caiet. ibidem optime explicat quo modo species
+              <lb ed="#D" n="124"/>peccatorum constituantur. &amp; distinguantur per
+              <lb ed="#D" n="125"/>aliquid positiuum, scilicet ex obiecto ad quod
+              <lb ed="#D" n="126"/>conuertitur voluntas, cui annexa non est
+              pri<lb ed="#D" n="127" break="no"/>uatio rectitudinis. Sed hinc rursus emergit
+              a<lb ed="#D" n="128" break="no"/>lia difficultas maior, quia sequitur quod Deus
+              <lb ed="#D" n="129"/>esset causa illius differentiae constitutiuae
+              pec<lb ed="#D" n="130" break="no"/>cati, &amp; speciei ipsius: sed de hac quaest. dicturi
+              <pb ed="#D" n="447"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>lumus q. 49. art. 2. &amp; ibi explicabitur plenius quod
+              <lb ed="#D" n="2"/>S. Tho. docet hic ad secundum. Nunc satis est
+              res<lb ed="#D" n="3" break="no"/>pondere quod ratio mali semper in genere est
+              pri<lb ed="#D" n="4" break="no"/>uatio boni, quamuis talis mali scilicet moralis, qui est
+              <lb ed="#D" n="5"/>actus liberi arbitrij, sit aliquid positiuum.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e474">
+              <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Contra id quod docet Sanctus Thomas ad quartum
+              ar<lb ed="#D" n="7" break="no"/>guitur sic ex 1. 2. q 75. ar. 4. vbi ait Sanctus Thomas quod
+              <lb ed="#D" n="8"/>vnum peccatum potest esse causa alterius peccati
+              <lb ed="#D" n="9"/>secundum quadruplex genus causae, ergo malum
+              <lb ed="#D" n="10"/>potest esse causa efficiens, &amp; finalis.
+              <lb ed="#D" n="11"/>Confirmatur. Actus peccati generant habitum
+              <lb ed="#D" n="12"/>peccati efficienter, ergo malum est causa efficiens.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e494">
+              <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondetur quod omnis ratio
+              efficien<lb ed="#D" n="14" break="no"/>tiae realis, &amp; omnis ratio finis debet attribui
+              pecca<lb ed="#D" n="15" break="no"/>tis &amp; actibus siue habitibus secundum quod sunt
+              <lb ed="#D" n="16"/>aliquid positiuum habens formam, &amp;
+              bonita<lb ed="#D" n="17" break="no"/>tem, &amp; sic verificatur quod ait Sanctus Thom. 1.
+              <lb ed="#D" n="18"/>2. hic autem loquitur de malo formaliter
+              secun<lb ed="#D" n="19" break="no"/>dum rationem priuationis boni, &amp; esse.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3byj6-Dd1e515">
+          <head xml:id="dbzsth-a3byj6-Hd1e517">Articulus 2</head>
+          <head xml:id="dbzsth-a3byj6-Hd1e519" type="question-title">Utrum malum sit in rebus</head>
+          <p xml:id="dbzsth-a3byj6-d1e522">
+            <lb ed="#D" n="20"/>ARTICVLVS, SECVNDVS
+            <lb ed="#D" n="21"/>Vtrum malum sit in rebus?
+          </p>
+          <div xml:id="dbzsth-a3byj6-Dd1e529">
+            <head xml:id="dbzsth-a3byj6-Hd1e531">Summa textus</head>
+            <p xml:id="dbzsth-a3byj6-d1e533">
+              <lb ed="#D" n="22"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e538">
+              <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est. Perfectio
+              vni<lb ed="#D" n="24" break="no"/>uersi requirit inaequalitatem in rebus, ergo requirit,
+              <lb ed="#D" n="25"/>vt sint quaedam qua bonitatem efficere possint.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3byj6-Dd1e549">
+            <head xml:id="dbzsth-a3byj6-Hd1e551">Commentarium</head>
+            <p xml:id="dbzsth-a3byj6-d1e553">
+              <lb ed="#D" n="26"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e558">
+              <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="initial"/> Contra solutionem ad secundum arguitur sic.
+              <lb ed="#D" n="28"/>Malum formaliter nullam entitatem dicit in
+              <lb ed="#D" n="29"/>rebus, ergo est falsa propositio haec, malum est. Si
+              <lb ed="#D" n="30"/>dicas quod verbum (est) solum dicit
+              compositio<lb ed="#D" n="31" break="no"/>nem mentis, sequitur quod chimera est, quia in
+              <lb ed="#D" n="32"/>mente componitur cum esse.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e575">
+              <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur, cum ait Sanctus Thomas quod ens
+              signi<lb ed="#D" n="34" break="no"/>ficat veritatem propositionis, quae in
+              compositio<lb ed="#D" n="35" break="no"/>ne consistit, non intelligitur, quod in sola
+              compo<lb ed="#D" n="36" break="no"/>sitione consistit veritas, tanquam in mensura, sed
+              <lb ed="#D" n="37"/>tanquam in subiecto, alias omnis compositio esset
+              <lb ed="#D" n="38"/>vera. At vero ad veritatem compositionis
+              affirma<lb ed="#D" n="39" break="no"/>tiuae sat est, ita esse in re, sicut per illam
+              significa<lb ed="#D" n="40" break="no"/>tur, &amp; aliquando significat esse aliquid realiter
+              <lb ed="#D" n="41"/>existens in rebus, vt Petrus est. Aliquando asserit
+              <lb ed="#D" n="42"/>esse in rebus non aliquid reale formaliter, sed
+              re<lb ed="#D" n="43" break="no"/>motonem alicuius formae cum aptitudine reali,
+              <lb ed="#D" n="44"/>&amp; sic dicuntur esse priuationes in rebus formaliter,
+              <lb ed="#D" n="45"/>vt caecitas est in Petro. At negatio mera, vt non
+              <lb ed="#D" n="46"/>ens, non est nisi obiectiue in intellectu.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e609">
+              <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> Nota circa solutionem ad tertium causas,
+              <lb ed="#D" n="48"/>quare Deus permittit mala, &amp; peccata in mundo.
+              <lb ed="#D" n="49"/>Prima est. Quia vt habetur Sap. 8. disponit omnia
+              <lb ed="#D" n="50"/>suauiter. i. vnamquamque rem gubernat iuxta
+              na<lb ed="#D" n="51" break="no"/>turam ipsius rei vnde necessaria facit necessario
+              <lb ed="#D" n="52"/>euenire, contingentia contingenter: naturam
+              libe<lb ed="#D" n="53" break="no"/>ram non cogit, nec detinet quominus operetur
+              li<lb ed="#D" n="54" break="no"/>bere, secundum suam conditionem &amp; sic permit
+              <lb ed="#D" n="55"/>rit mala, ne tollat libertatem arbitrij defectibilis a
+              <lb ed="#D" n="56"/>bono, &amp; volentis deficere.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e635">
+              <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Secunda causa est, propter perfectionem, &amp;
+              <lb ed="#D" n="58"/>pulchritudinem vniuersi: nisi enim esset corruptio
+              <lb ed="#D" n="59"/>quorundam non conseruaretur vita in rebus
+              cor<lb ed="#D" n="60" break="no"/>poralibus v quod si non esset persecutio bonorum,
+              <lb ed="#D" n="61"/>non perficeretur, nec palam fieret virtus
+              patientiae<lb ed="#D" n="62" break="no"/>Sic Pau. ait. Necesse est haereses esse, vt ij qui
+              pro<lb ed="#D" n="63" break="no"/>bati sunt manifesti fiant.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e654">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Vide Augustinum in Enchind. c. 11. vbi ponit hanc
+              <lb ed="#D" n="65"/>causam &amp; lib. 11. de ciuit. Dei c. 18. sic ait. Neque
+              <lb ed="#D" n="66"/>enim Deus vllum, non dico angelorum, sed vel
+              <lb ed="#D" n="67"/>hominum crearet, quem malum futurum esse
+              prae<lb ed="#D" n="68" break="no"/>scisset, nisi pariter nosset, quibus eos bonorum
+              y<lb ed="#D" n="69" break="no"/>sibus commodaret. Atque ita ordinem seculorum
+              <lb ed="#D" n="70"/>(tanquam pulcherrimum carmen ex
+              quibutdam<lb ed="#D" n="71" break="no"/>antithetis) honestaret. &amp; c. 23. exemplum adducit
+              <lb ed="#D" n="72"/>imaginis quae ex colore nigro suo loco posito
+              pul<lb ed="#D" n="73" break="no"/>chrior apparet, sic explicat illud Ecclesiastici;
+              <lb ed="#D" n="74"/>contra malum bonum est, &amp; contra mortem vita,
+              <lb ed="#D" n="75"/>sic etiam contra virum iustum peccator &amp; sic
+              in<lb ed="#D" n="76" break="no"/>tuere in omnia opera altissimi, duo contra duo, &amp;
+              <lb ed="#D" n="77"/>vnum contra vnum. Idipsum docet Augustinus lib. 17.
+              <lb ed="#D" n="78"/>de ciu. Dei c. 11.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e692">
+              <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Denique tertia ratio est, vt palam fiat multa &amp;
+              <lb ed="#D" n="80"/>infinita perfectio diuinae simplicitatis &amp; bonitatis
+              <lb ed="#D" n="81"/>vt appareat, quod simul est misericordia &amp; iustitia,
+              <lb ed="#D" n="82"/>potentia, &amp; sapientia, quod ex malis scit &amp; potest
+              <lb ed="#D" n="83"/>bona elicere. Huic consonat illud ad Rom. o. Quod
+              <lb ed="#D" n="84"/>si Deus volens ostendere iram, &amp; notam facere
+              <lb ed="#D" n="85"/>potentiam suam &amp;c.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3byj6-Dd1e714">
+          <head xml:id="dbzsth-a3byj6-Hd1e716">Articulus 3</head>
+          <head xml:id="dbzsth-a3byj6-Hd1e718" type="question-title">Utrum malum sit in bono sicut in subiecto</head>
+          <p xml:id="dbzsth-a3byj6-d1e721">
+            <lb ed="#D" n="86"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="87"/>Vtrum malum sit in bono, sicut in subiecto?
+          </p>
+          <div xml:id="dbzsth-a3byj6-Dd1e728">
+            <head xml:id="dbzsth-a3byj6-Hd1e730">Summa textus</head>
+            <p xml:id="dbzsth-a3byj6-d1e732">
+              <lb ed="#D" n="88"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e737">
+              <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est. Malum est
+              <lb ed="#D" n="90"/>priuatio boni, ergo subiectum mali, est aliquod
+              <lb ed="#D" n="91"/>bonum. Probatur consequentia. Quia subiectum
+              <lb ed="#D" n="92"/>mali est id, quod est in potentia bonum: esse autem in
+              poten<lb ed="#D" n="93" break="no"/>tia bonum, bonum quid est.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3byj6-Dd1e753">
+          <head xml:id="dbzsth-a3byj6-Hd1e755">Articulus 4</head>
+          <head xml:id="dbzsth-a3byj6-Hd1e757" type="question-title">Utrum malum corrumpat totum bonum</head>
+          <p xml:id="dbzsth-a3byj6-d1e760">
+            <lb ed="#D" n="94"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="95"/>Ftrum malum corrumpat totum bonum?
+          </p>
+          <div xml:id="dbzsth-a3byj6-Dd1e767">
+            <head xml:id="dbzsth-a3byj6-Hd1e769">Summa textus</head>
+            <p xml:id="dbzsth-a3byj6-d1e771">
+              <lb ed="#D" n="96"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e776">
+              <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Malum non potest totaliter
+              consume<lb ed="#D" n="98" break="no"/>re totum bonum.
+              <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio, aliquod bonum totaliter
+              corrum<lb ed="#D" n="100" break="no"/>pitur per malum oppositum sibi priuatiue
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e789">
+              <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Tertia condlusio, aliquod bonum nec corrumpitur, nec
+              <lb ed="#D" n="102"/>diminuitur per malum, scilicet, bonum quod est subiectum
+              <lb ed="#D" n="103"/>mali.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e799">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio, aliquod bonum non totaliter
+              corrum<lb ed="#D" n="105" break="no"/>pitur; sed minuitur per malum, sicut est habilitas subiecti
+              <lb ed="#D" n="106"/>ad aliquam formam.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3byj6-Dd1e810">
+            <head xml:id="dbzsth-a3byj6-Hd1e812">Commentarium</head>
+            <p xml:id="dbzsth-a3byj6-d1e814">
+              <lb ed="#D" n="107"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a3byj6-Dd1e819">
+              <head xml:id="dbzsth-a3byj6-Hd1e821">Dubium 1</head>
+              <head xml:id="dbzsth-a3byj6-Hd1e823" type="question-title">An per peccatum diminuatur seu corrumpatur aliquid naturale ipsius animae</head>
+              <p xml:id="dbzsth-a3byj6-d1e826">
+                <lb ed="#D" n="108"/>Dubitatur. An per peccatum diminuatur, seu
+                <lb ed="#D" n="109"/>corrumpatur aliquid naturale ipsius animae.
+                <lb ed="#D" n="110"/>Arguitur 1. pro parte negatiua ex D. Diony. c. 4.
+                <lb ed="#D" n="111"/>de coelesti hierarch. naturalia in daemonibus
+                man<lb ed="#D" n="112" break="no"/>serunt integra post peccatum, ergo &amp; in anima.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e839">
+                <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Anima rationalis est
+                incor<lb ed="#D" n="114" break="no"/>ruptibilis secundum se &amp; secundum suas potentias,
+                <lb ed="#D" n="115"/>ergo &amp;c.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e849">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Tertio, si minui posset potentia aliqua ad
+                bo<lb ed="#D" n="117" break="no"/>num, sequitur, quod tandem corrumpitur, cum sit
+                <lb ed="#D" n="118"/>finita, quia tandem consumeretur &amp; sic maneret
+                <lb ed="#D" n="119"/>homo fine potentia ad bonum.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e862">
+                <lb ed="#D" n="120"/><milestone ed="#D" unit="p" rend="indent"/> In oppositum est sententia D. Thom. hic &amp;1.
+                <lb ed="#D" n="121"/>2. q. 3g. art. 1. &amp; 2. &amp; de malo q. 2. art. 12.
+                <pb ed="#D" n="448"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>In nec articulo notandum est. Primo quod sicut,
+                <lb ed="#D" n="2"/>malum non destruit bonum in quo est, ita nec
+                po<lb ed="#D" n="3" break="no"/>test destruere totam bonitatem ipsius subiecti,
+                <lb ed="#D" n="4"/>destruit tamen aliquam, illam, scilicet cui
+                oppo<lb ed="#D" n="5" break="no"/>nitur, sicut caecitas destruit visum, vt asserit D. Th.
+                <lb ed="#D" n="6"/>in I. conclusione. Sed aduertendum est, quod
+                <lb ed="#D" n="7"/>quando malum fuerit consummatum, totaliter
+                de<lb ed="#D" n="8" break="no"/>struit hoc bonum, cui opponitur, vt patet in
+                caeci<lb ed="#D" n="9" break="no"/>tate, quando vero non fuerit consummatum, sed
+                <lb ed="#D" n="10"/>tantum inchoatum, tunc non destruit totaliter
+                il<lb ed="#D" n="11" break="no"/>lud bonum, sed inchoatiue, vt patet in tenebris in
+                <lb ed="#D" n="12"/>crepusculo diei aut noctis, quae non totaliter
+                tol<lb ed="#D" n="13" break="no"/>lunt lumen, malum primi generis solet appellari
+                <lb ed="#D" n="14"/>priuatio in priuato esse vt mors, caecitas: malum
+                <lb ed="#D" n="15"/>vero inchoatum, solet appellari priuatio in priuari
+                <lb ed="#D" n="16"/>vt aegritudo, quae est quasi in via ad tollendam
+                to<lb ed="#D" n="17" break="no"/>taliter bonam corporis dispositionem.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e911">
+                <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est, quod triplex bonum
+                <lb ed="#D" n="19"/>possumus commentari in aliqua re scilicet
+                subie<lb ed="#D" n="20" break="no"/>ctum formam, seu potentiam, &amp; habilitatem
+                sub<lb ed="#D" n="21" break="no"/>iecti ad formam. v. g. homo est bonum, vt
+                subie<lb ed="#D" n="22" break="no"/>iectum, visus vt potentia proportio hominis ad
+                <lb ed="#D" n="23"/>hanc potentiam est bonum quod appellatur
+                habi<lb ed="#D" n="24" break="no"/>litas de quo loquitur. 4. conclusio artic. &amp; de quo
+                <lb ed="#D" n="25"/>est tota difficultas in hac parte.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e932">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est tertio quod Durandus in 2. dist.
+                <lb ed="#D" n="27"/>34. quaest. 4. non bene calluit mentem D. Thom.
+                <lb ed="#D" n="28"/>in hoc articulo, putat enim Durandus quod
+                habi<lb ed="#D" n="29" break="no"/>litas, de qua loquitur hic Diuus Thom. est vel
+                <lb ed="#D" n="30"/>potentia vel habitus illi superadditus. Et ita dicit
+                <lb ed="#D" n="31"/>Durandus; quod eiusmodi habilitas si accipiatur
+                <lb ed="#D" n="32"/>pro potentia, quae est habilitas remota, nec
+                tolli<lb ed="#D" n="33" break="no"/>tur, nec minuitur, si vero accipiatur pro habitu
+                <lb ed="#D" n="34"/>superaddito quae est habilitas proxima, non solum
+                <lb ed="#D" n="35"/>minuitur sed destruitur totaliter. Eadem fere fuit
+                <lb ed="#D" n="36"/>intelligentia Scoti in 2. dist. 35. quaest. 2. Caeterum
+                <lb ed="#D" n="37"/>Diuus Thom. nomine habilitatis nec intelligit
+                po<lb ed="#D" n="38" break="no"/>tentiam nec habitum, sed quandam
+                proportio<lb ed="#D" n="39" break="no"/>nem subiecti ad formam siue forma sit potentia
+                <lb ed="#D" n="40"/>siue actus siue habitus verbi gratia in natura
+                ani<lb ed="#D" n="41" break="no"/>malis est quaedam proportio ad potentiam visiuam
+                <lb ed="#D" n="42"/>quam caecitas priuat. Item in potentia visiua est
+                <lb ed="#D" n="43"/>quaedam proportio &amp; habilitas ad actum videndi,
+                <lb ed="#D" n="44"/>item in intellectu &amp; voluntate est etiam proportio
+                <lb ed="#D" n="45"/>seu habilitas ad habitus scientiae &amp; virtutis: &amp; haec
+                <lb ed="#D" n="46"/>quidem proportio non est realiter distincta ab
+                <lb ed="#D" n="47"/>ipso subiecto proportionato sed ratione
+                distin<lb ed="#D" n="48" break="no"/>guitur: habilitas enim potentiae visiuae ad
+                visio<lb ed="#D" n="49" break="no"/>nem sola ratione differt ab ipsa potentia: non
+                e<lb ed="#D" n="50" break="no"/>nim est aliud quam quaedam commensuratio &amp;
+                <lb ed="#D" n="51"/>proportio potentiae ad actum visionis: &amp; id ipsum
+                <lb ed="#D" n="52"/>dictum est de habilitate, quam habet natura
+                ani<lb ed="#D" n="53" break="no"/>malis ad potentiam visiuam.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e996">
+                <lb ed="#D" n="54"/><milestone ed="#D" unit="p" rend="indent"/> Ex dictis sequitur. Primo, quod habilitas haec
+                <lb ed="#D" n="55"/>est medium inter subiectum &amp; actum seu formam,
+                <lb ed="#D" n="56"/>vt docet D. Thom. ad secundum.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1006">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Secundo sequitur, quod habilitas haec
+                dimi<lb ed="#D" n="58" break="no"/>nuitur non ex parte subiecti, sed ex parte actus,
+                <lb ed="#D" n="59"/>quoniam subiectum manet invariatum in se, vt
+                <lb ed="#D" n="60"/>tenim docet Diuus Dionysius. 4. cap. de diuinis
+                <lb ed="#D" n="61"/>nominibus, naturalia post peccatum integra
+                ma<lb ed="#D" n="62" break="no"/>nent, quod etiam habet verum in daemonibus, vt
+                <lb ed="#D" n="63"/>ipse dicit, minuitur autem ex parte actus per
+                ap<lb ed="#D" n="64" break="no"/>positionem extrinseci impedimenti, quo
+                impedi<lb ed="#D" n="65" break="no"/>tur subiectum, ne reducatur in talem actum verbi
+                <lb ed="#D" n="66"/>gratia Diaphanum impeditur per corpus opacum
+                <lb ed="#D" n="67"/>interpositum inter ipsum &amp; Solem, ne reducatur
+                <lb ed="#D" n="68"/>in actum luminis, similiter potentia visiua potest
+                <lb ed="#D" n="69"/>impediri per appositionem alicuius humoris
+                exce<lb ed="#D" n="70" break="no"/>dentis, ne exeat in actum visionis; &amp; his
+                exem<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>plis apparet, quod habilitas, quantum est ex parte
+                <lb ed="#D" n="72"/>subiecti, nihil minuitur. Etenim per
+                appositio<lb ed="#D" n="73" break="no"/>nem corporis opaci non minuitur habilitas, quae
+                <lb ed="#D" n="74"/>est in diaphano ad recipiendam lucem.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1050">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Tertio sequitur, quod haec diminutio
+                habili<lb ed="#D" n="76" break="no"/>tatis ex parte actus potest crescere in infinitum,
+                <lb ed="#D" n="77"/>co quod in infinitum possunt apponi
+                impedimen<lb ed="#D" n="78" break="no"/>ta plura &amp; plura, vt explicat Diuus Thom. ad 3.
+                <lb ed="#D" n="79"/>At si diminutio habilitatis fieret ex parte subiecti
+                <lb ed="#D" n="80"/>non posset crescere in infinitum, quoniam non
+                ali<lb ed="#D" n="81" break="no"/>ter fieret, quam per remotionem &amp; subtractionem
+                <lb ed="#D" n="82"/>illius inclinationis, quam subiectum habet ad
+                a<lb ed="#D" n="83" break="no"/>ctum: at omne finitum per ablationem finiti
+                tan<lb ed="#D" n="84" break="no"/>dem finitur.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1076">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Quarto nota, quod quintuplex bonum
+                possu<lb ed="#D" n="86" break="no"/>mus considerare in anima. Primum est recta
+                opera<lb ed="#D" n="87" break="no"/>tio, Secundum habitus bonus superadditus
+                natu<lb ed="#D" n="88" break="no"/>rae. Tertium, potentia naturalis &amp; essentia.
+                Quar<lb ed="#D" n="89" break="no"/>tum, potentia obedientialis. Quintum, inclinatio
+                <lb ed="#D" n="90"/>naturalis ad bonum secundum habitum naturaliter
+                <lb ed="#D" n="91"/>inditum.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1095">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Quinto nota, quod tam potentia obedientialis
+                <lb ed="#D" n="93"/>ad gratiam &amp; alios habitus infusos, quam etiam
+                na<lb ed="#D" n="94" break="no"/>turalis inclinatio ad bene operandum, habent
+                du<lb ed="#D" n="95" break="no"/>plicem respectum, alterum ad subiectum, in quo
+                <lb ed="#D" n="96"/>est, alterum ad formam seu operationem ad quam
+                <lb ed="#D" n="97"/>est. Est autem differentia, quod secundum primum
+                <lb ed="#D" n="98"/>non potest tolli nec minui, respectu vero secundi
+                <lb ed="#D" n="99"/>potest impediri ne exeat in actum.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1116">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Notandum sexto, quod homo in hoc differt a
+                <lb ed="#D" n="101"/>quibusdam rebus inferioribus se &amp; superioribus,
+                <lb ed="#D" n="102"/>quod res aliae v. g. ignis &amp; angelus non egent ad
+                <lb ed="#D" n="103"/>suas operationes naturales exequendas nisi
+                poten<lb ed="#D" n="104" break="no"/>tijs &amp; virtutibus naturaliter inditis, homo vero
+                in<lb ed="#D" n="105" break="no"/>super opus habet acquirere aliquas formas, vt per
+                <lb ed="#D" n="106"/>eas operetur verbi gratia ad intelligendum
+                acqui<lb ed="#D" n="107" break="no"/>rit species, ad operandum recte secundum
+                volun<lb ed="#D" n="108" break="no"/>tatem opus habet virtutum habitibus. His
+                super<lb ed="#D" n="109" break="no"/>positis sit
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1141">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="centred"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1147">
+                <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Primum illud bonum quod diximus, scilicet
+                re<lb ed="#D" n="112" break="no"/>cta operatio totaliter destruitur per malam
+                opera<lb ed="#D" n="113" break="no"/>tionem sibi contrariam, hoc est, quod simul esse
+                <lb ed="#D" n="114"/>non possunt mala operatio &amp; bona operatio sibi
+                <lb ed="#D" n="115"/>contraria verbi gratia actus temperantiae &amp; actus
+                <lb ed="#D" n="116"/>intemperantiae Probatur. Quia duo actus
+                con<lb ed="#D" n="117" break="no"/>trarij non possunt esse simul. Si dicas in
+                gradi<lb ed="#D" n="118" break="no"/>bus remissis, bene possunt esse. Respondetur,
+                <lb ed="#D" n="119"/>quod in contrarijs quae non sunt actiones &amp;
+                mo<lb ed="#D" n="120" break="no"/>tus, verum est, at in motibus est impossibile, vt
+                <lb ed="#D" n="121"/>simul calefieri &amp; frigefieri, quia implicat simul
+                <lb ed="#D" n="122"/>accedere &amp; recedere, sic conformari rectae
+                re<lb ed="#D" n="123" break="no"/>gulae, &amp; deuiare ab illa, est impossibile.
+                Aduer<lb ed="#D" n="124" break="no"/>te tamen, quod haec conclusio est intelligenda
+                <lb ed="#D" n="125"/>si mala operatio &amp; bona operatio accipiantur
+                mo<lb ed="#D" n="126" break="no"/>raliter, nam si bona operatio sumatur
+                secun<lb ed="#D" n="127" break="no"/>dum bonitatem physicam, non totaliter
+                destrui<lb ed="#D" n="128" break="no"/>tur verbi gratia idem actus secundum
+                substan<lb ed="#D" n="129" break="no"/>tiam potest manere malus moraliter, vt velle
+                cae<lb ed="#D" n="130" break="no"/>nare carnes; bonum est feria quinta. At si
+                volun<lb ed="#D" n="131" break="no"/>tas perseueret &amp; actus vsque ad feriam sextam
+                ma<lb ed="#D" n="132" break="no"/>la est operatio.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1198">
+                <lb ed="#D" n="133"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1205">
+                <lb ed="#D" n="134"/><milestone ed="#D" unit="p" rend="indent"/> Habitus bonus supperadditus acquisitus
+                po<lb ed="#D" n="135" break="no"/>test non solum minui, sed tandem totaliter
+                cor<lb ed="#D" n="136" break="no"/>(rumpi per malos actus. Probatur. Quia contrarij
+                <pb ed="#D" n="449"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>actus generant habitum contrarium, igitur si
+                habi<lb ed="#D" n="2" break="no"/>tus contrarius generetur perfecte, totaliter
+                destrue<lb ed="#D" n="3" break="no"/>tur bonus. De infasis vero certum est, quod per
+                <lb ed="#D" n="4"/>mortale peccatum totaliter destruuntur, excepta
+                <lb ed="#D" n="5"/>fide &amp; spe, quae totaliter non destruuntur, nisi per
+                <lb ed="#D" n="6"/>actum infidelitatis &amp; desperationis, de quibus suo
+                <lb ed="#D" n="7"/>loco dicemus.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1235">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="centred"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1241">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Essentia animae &amp; potentiae illius, nec
+                minuun<lb ed="#D" n="10" break="no"/>tur, nec corrumpuntur. Probatur. Quia haec sunt
+                <lb ed="#D" n="11"/>incorruptibilia, &amp; nisi per annihilationem non
+                <lb ed="#D" n="12"/>possunt non esse. Item non habent contraria, ergo.
+                <lb ed="#D" n="13"/>Et de his intelligitur D. Dionys. cum ait, quod
+                na<lb ed="#D" n="14" break="no"/>turalia manent integra.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1258">
+                <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="initial"/> QVARTA CONCLVSIO.
+                <lb ed="#D" n="16"/>Potentia obedientialis ad gratiam, quae est
+                <lb ed="#D" n="17"/>aptitudo ad illam recipiendam, nunquam
+                minui<lb ed="#D" n="18" break="no"/>tur nec destruitur, si solum comparetur ad
+                po<lb ed="#D" n="19" break="no"/>tentiam Dei absolutam, qui ita facile potest
+                dae<lb ed="#D" n="20" break="no"/>mones iustificare, atque iustos glorificare. Dico de
+                <lb ed="#D" n="21"/>potentia absoluta, nam si consideretur secundum
+                <lb ed="#D" n="22"/>potentiam ordinariam &amp; legem factam, tunc
+                di<lb ed="#D" n="23" break="no"/>cendum est, quod in hac vita nunquam totaliter
+                <lb ed="#D" n="24"/>destruitur, quia semper est locus misericordiae; at
+                <lb ed="#D" n="25"/>minuitur per peccata mortalia ea parte qua talis
+                <lb ed="#D" n="26"/>aptitudo respicit gratiam. Ratio est. Quia quo
+                <lb ed="#D" n="27"/>plura sunt peccata, eo magis elongatur homo a
+                <lb ed="#D" n="28"/>Deo qui est principium gratiae, &amp; eo magis est
+                in<lb ed="#D" n="29" break="no"/>uisus &amp; inhabilis, vt fiat gratus, sicut quo magis
+                <lb ed="#D" n="30"/>aliquid est frigidum, eo est minus habile, vt sit
+                ca<lb ed="#D" n="31" break="no"/>lidum, at vero per finalem impoenitentiam
+                totali<lb ed="#D" n="32" break="no"/>ter destruitur potentia obedientialis ad gratiam
+                se<lb ed="#D" n="33" break="no"/>cundum legem ordinariam. Probatur. Quia
+                se<lb ed="#D" n="34" break="no"/>cundum legem, qui est in inferno, non est habilis
+                <lb ed="#D" n="35"/>ad gratiam, sed totaliter est sine spe veniae, ergo.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1307">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="centred"/> QVINTA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1313">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Inclinatio naturalis ad bonum secundum
+                ha<lb ed="#D" n="38" break="no"/>bitum naturaliter inditum scilicet synderesim
+                con<lb ed="#D" n="39" break="no"/>scientiae, ex ea quidem parte, qua respicit animam
+                <lb ed="#D" n="40"/>tanquam subiectum in quo est, &amp; a qua dimanat
+                <lb ed="#D" n="41"/>naturaliter, nec corrumpi, nec minui potest,
+                <lb ed="#D" n="42"/>quia propria passio est animae incorruptibilis,
+                si<lb ed="#D" n="43" break="no"/>cut lumen primorum principiorum
+                speculabi<lb ed="#D" n="44" break="no"/>lium, ita lumen primorum principiorum
+                practi<lb ed="#D" n="45" break="no"/>cum: at ex parte, qua respicit obiectum &amp; actum
+                <lb ed="#D" n="46"/>circa obiectum, potest minui, quae minutio
+                po<lb ed="#D" n="47" break="no"/>tius est secundum impedimenta extrinseca, quam
+                <lb ed="#D" n="48"/>respectu subiecti, cui inhaeret, non enim
+                re<lb ed="#D" n="49" break="no"/>mittitur habitus, sed impeditur actus, seu ligatur
+                <lb ed="#D" n="50"/>actus, id quod experientia docet, nam
+                consuetu<lb ed="#D" n="51" break="no"/>do peccandi facit homines ineptiores ad bona,
+                <lb ed="#D" n="52"/>ad quae ante consuetudinem erant naturaliter
+                <lb ed="#D" n="53"/>promptiores, imo tantum potest crescere
+                consue<lb ed="#D" n="54" break="no"/>tudo, vt fere suffocata sit synderesis ad aliquod
+                o<lb ed="#D" n="55" break="no"/>pus bonum contrarium malae consuetudini. Est
+                e<lb ed="#D" n="56" break="no"/>nim consuetudo altera natura. Sic explicatur illud
+                <lb ed="#D" n="57"/>Hierem. 13. Si potest aethiops mutare pellem suam,
+                <lb ed="#D" n="58"/>sic &amp; vos poteritis bene facere, cum didiceritis
+                <lb ed="#D" n="59"/>male. Primo quia certe naturalite on potest
+                ho<lb ed="#D" n="60" break="no"/>mo redire ad gratiam. Secundo, quia nec aliquod
+                <lb ed="#D" n="61"/>bonum opus contrarium consuetudini potest
+                ho<lb ed="#D" n="62" break="no"/>mo facere sine ingenti difficultate.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1374">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Sed pro maiori explicatione conclusionis
+                ar<lb ed="#D" n="64" break="no"/>guitur contra illam, &amp; probatur, quod habilitas
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="65"/>Iseu inclinatio, quam habet voluntas ad actum
+                vir<lb ed="#D" n="66" break="no"/>tutis minuatur non solum ex parte actus, sed etiam
+                <lb ed="#D" n="67"/>ex parte subiecti. Est argumentum. Per peccata
+                pe<lb ed="#D" n="68" break="no"/>nerantur in voluntate habitus vitiosi, qui inclinant
+                <lb ed="#D" n="69"/>voluntatem ad actus vitiosos. Haec autem
+                inclina<lb ed="#D" n="70" break="no"/>tio ad actum vitiosum minuit inclnationem quam
+                <lb ed="#D" n="71"/>sua natura voluntas habet ad actus studiosos,
+                er<lb ed="#D" n="72" break="no"/>go ex parte ipsius voluntatis minuitur habilitas
+                <lb ed="#D" n="73"/>ad actum virtutis.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1404">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondetur primo cum D. Tho. in3.
+                <lb ed="#D" n="75"/>cont. gen. c. 12. vbi est videndus Fer. f. quod
+                quam<lb ed="#D" n="76" break="no"/>uis admitteremus per peccata &amp; per habitus vi.
+                <lb ed="#D" n="77"/>tiosos diminui habilitatem ad actus studiosos ex
+                <lb ed="#D" n="78"/>parte subiecti. i. ex parte voluntatis, non inde
+                <lb ed="#D" n="79"/>inferendum esset, quod aliquando tandem con
+                <lb ed="#D" n="80"/>sumi potest inclinatio &amp; habilitas voluntatis
+                <lb ed="#D" n="81"/>ad actum virtutis, quoniam haec inclinauo &amp;
+                ha<lb ed="#D" n="82" break="no"/>bilitas est infinita syncathegorematice propter
+                <lb ed="#D" n="83"/>extensionem &amp; perfectionem potentiarum
+                ra<lb ed="#D" n="84" break="no"/>tionalium, voluntatis, scilicet &amp; intellectus, &amp; ita
+                <lb ed="#D" n="85"/>in infinitum potest minui. Praeterea habitus vitiosi,
+                <lb ed="#D" n="86"/>quamuis admittamus, quod possunt totaliter
+                au<lb ed="#D" n="87" break="no"/>ferre inclinationem &amp; habilitatem, quam habet
+                <lb ed="#D" n="88"/>voluntas ad habitus virtutis, non tamen inde
+                col<lb ed="#D" n="89" break="no"/>ligitur, quod possint totaliter auferre
+                inclinatio<lb ed="#D" n="90" break="no"/>nem &amp; habilitatem, quam voluntas habet ad
+                ope<lb ed="#D" n="91" break="no"/>rationes studiosas: quoniam habitus viti non
+                op<lb ed="#D" n="92" break="no"/>ponitur formaliter operationi studiosae, sed habitui
+                <lb ed="#D" n="93"/>virtutis. Etenim oppositio formalis ad actum
+                <lb ed="#D" n="94"/>virtutis solum reperitur in actu contrario vitioso.
+                <lb ed="#D" n="95"/>Quocirca sicut habitus vitiosus etiam si cresceret
+                <lb ed="#D" n="96"/>in infinitum, nunquam perueniret ad hoc vt esset
+                <lb ed="#D" n="97"/>actus &amp; operatio vitiosa, neque haberet illam
+                <lb ed="#D" n="98"/>actualitatem in actu vitioso quam habet
+                opera<lb ed="#D" n="99" break="no"/>tio, ita quamuis cresceret in infinitum, nunquam
+                <lb ed="#D" n="100"/>posset totaliter destruere inclinationem &amp;
+                habi<lb ed="#D" n="101" break="no"/>litatem, quam habet voluntas ad operationem
+                <lb ed="#D" n="102"/>studiosam.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1470">
+                <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur secundo, quod habitus vitiosi si
+                <lb ed="#D" n="104"/>comparentur ad inclinationem, quam habitus
+                stu<lb ed="#D" n="105" break="no"/>diosi faciunt in voluntate, possunt illam &amp;
+                minue<lb ed="#D" n="106" break="no"/>re ex parte subiecti, &amp; totaliter destruere, &amp; hoc
+                <lb ed="#D" n="107"/>est quod D. Thom. dicit in art. quod malum
+                de<lb ed="#D" n="108" break="no"/>struit totaliter bonum cui opponitur
+                formali<lb ed="#D" n="109" break="no"/>ter, habitus autem vitiosus formaliter
+                opponi<lb ed="#D" n="110" break="no"/>tur habitui virtutis, &amp; ex consequenti etiam
+                op<lb ed="#D" n="111" break="no"/>ponitur inclinationi studiosae habituali, quam
+                ha<lb ed="#D" n="112" break="no"/>bitus virtutis causat in voluntate. Caeterum si
+                <lb ed="#D" n="113"/>habitus vitiosus comparetur ad inclinationem
+                ra<lb ed="#D" n="114" break="no"/>dicalem &amp; essentialem quae est in voluntate ad
+                <lb ed="#D" n="115"/>opera virtutis, non minuit illam ex parte
+                subie<lb ed="#D" n="116" break="no"/>cti, sed illaesam relinquit, minuit autem ex
+                par<lb ed="#D" n="117" break="no"/>te actus studiosi per modum impedimenti
+                apposi<lb ed="#D" n="118" break="no"/>ti. Igitur habitus vitiosus ita se habet in
+                volunta<lb ed="#D" n="119" break="no"/>te respectu operationis studiosae, sicut se habet in
+                <lb ed="#D" n="120"/>potentia visiua humor superfluus, qui illam
+                im<lb ed="#D" n="121" break="no"/>pedit ne possit exire in actum visionis, quod
+                qui<lb ed="#D" n="122" break="no"/>dem non facit minuendo virtutem visiuam sed
+                im<lb ed="#D" n="123" break="no"/>pediendo illam. Et in hoc sensu intelligitur nostra
+                <lb ed="#D" n="124"/>conclusio.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1521">
+                <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="indent"/> Ex hoc sequitur resolutio alterius dubij, vtrum
+                <lb ed="#D" n="126"/>adeo possint crescere habitus vitiosi, vt homo per
+                <lb ed="#D" n="127"/>naturam non poflit redire ad virtutem quod
+                vide<lb ed="#D" n="128" break="no"/>tur affirmasse Arist. 3. Ethic. c. 5. &amp; in sacris literis
+                <lb ed="#D" n="129"/>frequenter affirmari videtur. Hier. 13. si potest
+                ae<lb ed="#D" n="130" break="no"/>thiops mutare pellem suam. Et ad Hebr. 6.
+                im<lb ed="#D" n="131" break="no"/>possibile est eos qui semel &amp;c. Et
+                confirma<lb ed="#D" n="132" break="no"/>tur ratione. Calor susceptus in aqua naturaliter
+                <lb ed="#D" n="133"/>impedit, ne ad frigiditatem redeat, ergo
+                ha<lb ed="#D" n="134" break="no"/>bitus vitiosus naturaliter impedit reditum ad
+                <pb ed="#D" n="450"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>virtutem. Non defuerunt Doctores, qui dixerunt,
+                <lb ed="#D" n="2"/>habitum vitiosum adeo crescere posse, vt
+                naturali<lb ed="#D" n="3" break="no"/>ter sit impossibilis reditus ad virtutem.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1557">
+                Caeterum
+                <lb ed="#D" n="4"/>secundum fidem asserendum est, quod quandiu
+                <lb ed="#D" n="5"/>homo perseuerat in statu viae cum auxilio diuino
+                <lb ed="#D" n="6"/>speciali possit reparari a vitio ad virtutem,
+                quiara<lb ed="#D" n="7" break="no"/>lias homo esset constitutus extra statum salutis,
+                <lb ed="#D" n="8"/>quod de homine viatore nulla ratione dici potest.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1570">
+                <lb ed="#D" n="9"/>Verum est quod adeo possent multiplicari &amp;
+                cres<lb ed="#D" n="10" break="no"/>cere vitia vt sint quasi aeonuersa in naturam
+                volun<lb ed="#D" n="11" break="no"/>tatis, &amp; ex consequenti difficillimum erit redire ad
+                <lb ed="#D" n="12"/>virtutem nisi adsit specialissimus Dei fauor, &amp; hoc
+                <lb ed="#D" n="13"/>est quod dicitur sapientiae. c 12 naturalis facta est
+                <lb ed="#D" n="14"/>malitia eorum, &amp; quia non potuerunt conuerti;
+                <lb ed="#D" n="15"/>nihilominus nunquam potest totaliter corrumpi
+                <lb ed="#D" n="16"/>synderesis circa tale obiectum bonum, quin
+                natu<lb ed="#D" n="17" break="no"/>raliter aliquando possit aliquid desiderium saltem
+                <lb ed="#D" n="18"/>bonum elicere. Quamuis non esset error asserere,
+                <lb ed="#D" n="19"/>quod circa tale obiectum post nimiam
+                assuetudi<lb ed="#D" n="20" break="no"/>nem malam non potest naturaliter aliquem actum
+                <lb ed="#D" n="21"/>elicere, simpliciter tamen loquendo fateri oportet
+                <lb ed="#D" n="22"/>quod voluntas potest relinquere vitia &amp; sequi
+                vir<lb ed="#D" n="23" break="no"/>tutem. Testimonia sacrae scripturae in contrarium
+                <lb ed="#D" n="24"/>citata difficultatem habent &amp; non
+                impossibilita<lb ed="#D" n="25" break="no"/>tem. Ani rationem vero negatur consequentia
+                Ra<lb ed="#D" n="26" break="no"/>tio discriminis est, quoniam habitus siue studiosi,
+                <lb ed="#D" n="27"/>siue vitiosi qui sunt in voluntate naturaliter
+                subij<lb ed="#D" n="28" break="no"/>ciuntur libertati voluntatis &amp; ita dici solet quod
+                <lb ed="#D" n="29"/>habitibus vtimur cum volumus, at calor
+                suscep<lb ed="#D" n="30" break="no"/>tus in aqua naturaliter ipsum immutat, neque
+                sub<lb ed="#D" n="31" break="no"/>ijcitur eius inclinationi.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1623">
+                <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur secundo, quod in illo exemplo
+                <lb ed="#D" n="33"/>magis explicatur veritas nostrae doctrinae, quia
+                a<lb ed="#D" n="34" break="no"/>qua poterat se reducere ad suam frigiditatem
+                sepa<lb ed="#D" n="35" break="no"/>rata ab igne quantamcunque intensionem habeat
+                <lb ed="#D" n="36"/>in illa calor susceptus, propter naturalem
+                inclina<lb ed="#D" n="37" break="no"/>tionem &amp; habilitatem, quae manet radicaliter in
+                <lb ed="#D" n="38"/>natura aquae respectu frigiditatis.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1642">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Per dicta patet ad argumenta, primum &amp;
+                se<lb ed="#D" n="40" break="no"/>cundum.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1650">
+                Ad tertium vero respondetur, quod
+                ha<lb ed="#D" n="41" break="no"/>bilitas ad bonum naturalis non minuitur, vt
+                dixi<lb ed="#D" n="42" break="no"/>mus respectu inhaesionis subiecti, sicut frigiditas
+                <lb ed="#D" n="43"/>remittitur, sed solum dicitur minui, quia
+                impedi<lb ed="#D" n="44" break="no"/>tur, &amp; ligatur potentia per malos actus &amp; habitus.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e1661">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra. Habitus contrarius corrumpit
+                bo<lb ed="#D" n="46" break="no"/>num habitum, sed habitus vitij est contrarius
+                ha<lb ed="#D" n="47" break="no"/>bitui &amp; inclinationi naturali ad bonum ergo.
+                Po<lb ed="#D" n="48" break="no"/>test responderi, quod habitus vitij specialis non
+                <lb ed="#D" n="49"/>contrariatur nisi habitui speciali virtutis,
+                intempe<lb ed="#D" n="50" break="no"/>rantia temperantiae, sed habitui synderesis, vel
+                in<lb ed="#D" n="51" break="no"/>clinationi naturali voluntatis ad bonum non
+                dici<lb ed="#D" n="52" break="no"/>tur contrariari per se, &amp; immediate, sed solum
+                <lb ed="#D" n="53"/>quia contrariatur, &amp; destruit temperantiam, quae
+                <lb ed="#D" n="54"/>est effectus conformis synderesi, &amp; inclinationi
+                <lb ed="#D" n="55"/>naturali voluntatis. Et ad hoc explicandum est
+                op<lb ed="#D" n="56" break="no"/>timum exemplum huius articuli, quod sicut
+                minui<lb ed="#D" n="57" break="no"/>tur habilitas acris ad lucem recipiendam a sole per
+                <lb ed="#D" n="58"/>multa impedimenta, tamen nunquam
+                corrumpe<lb ed="#D" n="59" break="no"/>tur, quia non est minutio respectu subiecti, manet
+                <lb ed="#D" n="60"/>enim diaphaneitas aequaliter, sed respectu actualis
+                <lb ed="#D" n="61"/>lucis, quae est conformis diaphano. Vide Sanctum Thomam.
+                <lb ed="#D" n="62"/>qu2. de malo. art. 11. &amp; 12.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3byj6-Dd1e1707">
+          <head xml:id="dbzsth-a3byj6-Hd1e1709">Articulus 5</head>
+          <head xml:id="dbzsth-a3byj6-Hd1e1711" type="question-title">Utrum malum sufficienter dividatur per poenam et culpam</head>
+          <p xml:id="dbzsth-a3byj6-d1e1714">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="63"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="64"/>Vtrum malum sufficienter diuidatur per poenam,
+            <lb ed="#D" n="65"/>&amp; culpam?
+          </p>
+          <div xml:id="dbzsth-a3byj6-Dd1e1725">
+            <head xml:id="dbzsth-a3byj6-Hd1e1727">Summa textus</head>
+            <p xml:id="dbzsth-a3byj6-d1e1729">
+              <lb ed="#D" n="66"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e1734">
+              <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Ratio est. Quia actus est
+              <lb ed="#D" n="68"/>duplex, primus qui est forma &amp; integritas rei, &amp;
+              <lb ed="#D" n="69"/>secundus qui est operatio. Malum ergo quod priuat
+              <lb ed="#D" n="70"/>formam &amp; integritate rei, dicitur malum poenae: quod vero
+              pri<lb ed="#D" n="71" break="no"/>uat debita operatione in rebus voluntarijs, dicitur malum
+              <lb ed="#D" n="72"/>culpa, ergo &amp;c.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3byj6-Dd1e1752">
+            <head xml:id="dbzsth-a3byj6-Hd1e1754">Commentarium</head>
+            <p xml:id="dbzsth-a3byj6-d1e1756">
+              <lb ed="#D" n="73"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e1761">
+              <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="initial"/> Notandum est in hoc artic. quod haec diuisio
+              <lb ed="#D" n="75"/>mali in culpam &amp; paenam non est diuisio
+              <lb ed="#D" n="76"/>communis mali, sed limitata ad malum morale, vt
+              <lb ed="#D" n="77"/>constat ex corpore artic.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e1773">
+              <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Et aduerte quod cum auctore August. lib. 1.
+              re<lb ed="#D" n="79" break="no"/>tract. c. 9. poena non possit esse, nisi respectu culpae,
+              <lb ed="#D" n="80"/>ex necessitate dicendum est, quod sicut culpa non
+              <lb ed="#D" n="81"/>reperitur, nisi in creaturis rationalibus, ita similiter
+              <lb ed="#D" n="82"/>neque paena: vnde mala naturalia, quae contingunt
+              <lb ed="#D" n="83"/>creaturis irrationalibus, nequeunt appellari mala
+              <lb ed="#D" n="84"/>poenae.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e1792">
+              <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Sed arguitur contra istam diuisionem,
+              secun<lb ed="#D" n="86" break="no"/>dum quod a s. Thom. explicatur. Priuatio
+              pecu<lb ed="#D" n="87" break="no"/>niarum, &amp; famae, &amp; honoris est malum, &amp; tamen
+              <lb ed="#D" n="88"/>non est culpae, neque poenae, ergo. Probatur
+              mi<lb ed="#D" n="89" break="no"/>nor. Quia non est priuatio operationis rectae &amp;
+              vo<lb ed="#D" n="90" break="no"/>luntarie, neque alicuius formae, quae pertineat ad
+              <lb ed="#D" n="91"/>integritatem rei, ergo.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e1812">
+              <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur ad hoc argumentum quod S. Th.
+              <lb ed="#D" n="93"/>per subtractionem formae &amp; integritatis rei, non
+              <lb ed="#D" n="94"/>solum intelligit formam physicam, &amp; partes
+              inte<lb ed="#D" n="95" break="no"/>grales, seu potentias naturales, sed etiam nomine
+              <lb ed="#D" n="96"/>formae &amp; integritatis includit omnia quae
+              quomo<lb ed="#D" n="97" break="no"/>dolibet sunt debita inesse vel possideri a creatura
+              <lb ed="#D" n="98"/>rationali.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e1831">
+              <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Aduertendum secundo quod vt proprie sit
+              ali<lb ed="#D" n="100" break="no"/>quid malum poenae, duo requiruntur. Primum est,
+              <lb ed="#D" n="101"/>Necessarium esse quod malum poenae
+              correspon<lb ed="#D" n="102" break="no"/>deat culpae vel actuali vel originali. Sic Aug. li. 2.
+              <lb ed="#D" n="103"/>retract c. 26. &amp; lib. contra Fortunatum Manichaeum
+              <lb ed="#D" n="104"/>disputatione ¡. Et ita D. Greg. in praefatione lib.
+              <lb ed="#D" n="105"/>morali. c. 9. optime explicat, quo pacto omnia
+              ma<lb ed="#D" n="106" break="no"/>la, quae in hominibus reperiuntur, sunt poenae
+              ori<lb ed="#D" n="107" break="no"/>ginalis culpae. Caeterum non est necesse, vt illud
+              <lb ed="#D" n="108"/>subiectum in quo reperitur malum poenae fuerit
+              <lb ed="#D" n="109"/>aliquando subditum culpae vel actuali, vel originali,
+              <lb ed="#D" n="110"/>sed satis fuerit quod vel esset obnoxium quantum
+              <lb ed="#D" n="111"/>erat ex sua natura originali peccato contrahendo,
+              <lb ed="#D" n="112"/>vt dici potest de B. Virgine, fi dicamus illam fuisse
+              <lb ed="#D" n="113"/>praeseruatam ob originali, vel quod suscipiat ad
+              <lb ed="#D" n="114"/>seipsum originale peccatum, non quidem quantum
+              <lb ed="#D" n="115"/>ad infectione culpae, sed vt pro illo satisfaciat &amp; ira
+              <lb ed="#D" n="116"/>est dicendum de Christo domino, quod fuerunt in
+              <lb ed="#D" n="117"/>illo poenalitates correspondentes originali culpae
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e1876">
+              <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> Secundum quod requiritur vt proprie aliquid
+              <lb ed="#D" n="119"/>sit malum poenae, est quod sit inuoluntarium. Sic
+              <lb ed="#D" n="120"/>docet S. Thoum 2. d. 36. q. 1. art. 4. &amp; D. Ans lib. de
+              <lb ed="#D" n="121"/>conceptu virginali cap. 41.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e1888">
+              <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Sed contia hoc arguitur. Christus dominus
+              <lb ed="#D" n="123"/>maximas poenas pertulit, &amp; tamen voluntarie &amp;
+              <lb ed="#D" n="124"/>sine culpa, &amp; martyres etiam voluntarie &amp;
+              gauden<lb ed="#D" n="125" break="no"/>tes passi sunt multa mala, ergo.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e1900">
+              <pb ed="#D" n="451"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur quod inuoluntarie dupliciter
+              su<lb ed="#D" n="2" break="no"/>mitur. Vno modo simpliciter, quod nullo modo
+              <lb ed="#D" n="3"/>est volitum, alio modo secundum quid, quod
+              ab<lb ed="#D" n="4" break="no"/>solute quidem consideratum sine circunstantia
+              ex<lb ed="#D" n="5" break="no"/>trinseca non esset volitum, at ex circunstantia
+              es<lb ed="#D" n="6" break="no"/>volitum, Vt qui proijcit merces in mare ne pereat
+              <lb ed="#D" n="7"/>ipse. Et hoc inuoluntarium sufficit ad rationem
+              <lb ed="#D" n="8"/>poenae, &amp; hoc habuit Christus &amp; martyres,
+              dilige<lb ed="#D" n="9" break="no"/>bant enim propriam vitam &amp; corpora. Caeterum
+              <lb ed="#D" n="10"/>non opus est, vtpoena respiciat propriam culpam,
+              <lb ed="#D" n="11"/>sed potest quis pro alio satisfacere. Et denique
+              om<lb ed="#D" n="12" break="no"/>nes poenalitates vitae praesentis sunt poena saltem
+              <lb ed="#D" n="13"/>peccati originalis.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e1936">
+              <lb ed="#D" n="14"/><milestone ed="#D" unit="p" rend="indent"/> Vltimo notandum quod haec distinctio mali
+              <lb ed="#D" n="15"/>in culpam &amp; poenam est accipienda formaliter. Vt
+              <lb ed="#D" n="16"/>enim disputatur. 1. 2. q 87. art. 2. aliquando possunt
+              <lb ed="#D" n="17"/>coincidere secundum rem malum culpae, &amp; malum
+              <lb ed="#D" n="18"/>poenae, etenim aliquando peccatum posterius, poena
+              <lb ed="#D" n="19"/>est prioris peccati.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e1954">
+              <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Contra id quod D. Thom. dicit in corpore art.
+              <lb ed="#D" n="21"/>quod malum poenae consistit in priuatione formae
+              <lb ed="#D" n="22"/>aut partis integtantis naturam, malum vero poenae
+              <lb ed="#D" n="23"/>consistit in priuatione actualis operationis
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e1966">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo. Peccatum originale non
+              con<lb ed="#D" n="25" break="no"/>sistit in priuatione actualis operationis, similiter
+              <lb ed="#D" n="26"/>peccatum manens in voluntate per modum
+              habi<lb ed="#D" n="27" break="no"/>tus, transacto actu peccati, non est priuatio
+              actua<lb ed="#D" n="28" break="no"/>lis operationis, sed habitualis rectitudinis, ergo
+              <lb ed="#D" n="29"/>haec doctrina non est vniuersaliter vera.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e1983">
+              <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Nam ex hac doctrina
+              sequi<lb ed="#D" n="31" break="no"/>tur, quod poena est maius malum, quam culpa,
+              <lb ed="#D" n="32"/>quod est falsum, ergo. Probatur sequela. Nam
+              <lb ed="#D" n="33"/>forma constituens perfectionem subiecti est maius
+              <lb ed="#D" n="34"/>bonum, quam actualis operatio, ergo poena quae
+              <lb ed="#D" n="35"/>est priuatio formae maius malum est, quam culpa
+              <lb ed="#D" n="36"/>quae est priuatio operationis.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e2002">
+              <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum respondetur quod tam originale
+              <lb ed="#D" n="38"/>peccatum quam habituale, transacto actu peccati,
+              <lb ed="#D" n="39"/>habet quod sit culpa per ordinem ad priuationem
+              <lb ed="#D" n="40"/>quae fuit in actuali operatione, quam priuationem
+              <lb ed="#D" n="41"/>retinet virtualiter imbibitam ipsum habituale seu
+              <lb ed="#D" n="42"/>originale peccatum. Alias enim non esset vere
+              pec<lb ed="#D" n="43" break="no"/>catum.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e2021">
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur quod operatio licet
+              <lb ed="#D" n="45"/>entitatiue considerata non sit tantum bonum,
+              <lb ed="#D" n="46"/>quantum est forma naturalis, quae dat esse rei,
+              ta<lb ed="#D" n="47" break="no"/>men quatenus est coniunctio ad vltimum finem,
+              <lb ed="#D" n="48"/>&amp; ad summum bonum, est maius bonum, quam
+              <lb ed="#D" n="49"/>forma, quoniam includit in se illud bonum, cui
+              <lb ed="#D" n="50"/>coniungitur. Imo apud philosophos morales finis,
+              <lb ed="#D" n="51"/>&amp; consequutio finis, &amp; coniunctio ad ipsum non
+              <lb ed="#D" n="52"/>reputantur duo bona, sed vnicum bonum tantum.
+              <lb ed="#D" n="53"/>Et quoniam culpa est priuatio operationis
+              secun<lb ed="#D" n="54" break="no"/>dum posteriorem rationem idcirco simpliciter est
+              <lb ed="#D" n="55"/>maius malum, quam poena.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a3byj6-Dd1e2053">
+          <head xml:id="dbzsth-a3byj6-Hd1e2055">Articulus 6</head>
+          <head xml:id="dbzsth-a3byj6-Hd1e2057" type="question-title">Utrum habeat plus de ratione mali poena quam culpa</head>
+          <p xml:id="dbzsth-a3byj6-d1e2060">
+            <lb ed="#D" n="56"/>ARTICVLVS SEXTVS.
+            <lb ed="#D" n="57"/>Vtrum habeat plus de ratione mali poena
+            <lb ed="#D" n="58"/>quam culpa?
+          </p>
+          <div xml:id="dbzsth-a3byj6-Dd1e2069">
+            <head xml:id="dbzsth-a3byj6-Hd1e2071">Summa textus</head>
+            <p xml:id="dbzsth-a3byj6-d1e2073">
+              <lb ed="#D" n="59"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e2078">
+              <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est Culpa habet plus de ratione mali, quam
+              <lb ed="#D" n="61"/>vniuersa poena. Ratio prima pro hac conclusione est.
+              <lb ed="#D" n="62"/>Quia ex malo culpae fit aliquis malus, non autem
+              <lb ed="#D" n="63"/>ex malo poenae, ergo. Secunda quia Deus est autor
+              malipoe<lb ed="#D" n="64" break="no"/>nae, non tamen culpae, ergo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a3byj6-Dd1e2093">
+            <head xml:id="dbzsth-a3byj6-Hd1e2095">Commentarium</head>
+            <p xml:id="dbzsth-a3byj6-d1e2097">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="65"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a3byj6-d1e2104">
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Ar o explicatione primae rationis vide Sanctum Thomam.
+              <lb ed="#D" n="67"/>supra q. 5. art. 1. ad primum vbi docet, quod
+              <lb ed="#D" n="68"/>quamuis ens &amp; bonum conuertantur, tamen non
+              <lb ed="#D" n="69"/>conuertuntur ens simpliciter &amp; bonum simpliciter.
+              <lb ed="#D" n="70"/>Nam ens simpliciter dicitur ex primo actu
+              substan<lb ed="#D" n="71" break="no"/>tiali, bonum autem simpliciter ex vltimo, quia
+              <lb ed="#D" n="72"/>ratio boni est ratio vltimi finis. Vnde in homine
+              <lb ed="#D" n="73"/>maius bonum est recta operatio voluntatis, quam
+              <lb ed="#D" n="74"/>recta compositio naturae, &amp; ex consequenti maius
+              <lb ed="#D" n="75"/>malum ent quod priuat rectitudine rationis.
+            </p>
+            <div xml:id="dbzsth-a3byj6-Dd1e2129">
+              <head xml:id="dbzsth-a3byj6-Hd1e2131">Dubium 1</head>
+              <head xml:id="dbzsth-a3byj6-Hd1e2133" type="question-title">Utrum privatio divinae visionis, quae est maxima poena, sit maius malum quam culpa</head>
+              <p xml:id="dbzsth-a3byj6-d1e2136">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo est dubium. Vtrum priuatio
+                <lb ed="#D" n="77"/>diuinae visionis, quae est maxima poena, sit maius
+                <lb ed="#D" n="78"/>malum quam culpa.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e2146">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur primo pro parte affirmatiua. Carentia
+                <lb ed="#D" n="80"/>diuinae visionis est priuatio summi boni, ergo est
+                <lb ed="#D" n="81"/>summum malum. Confirmatur. Peccatum priuat
+                <lb ed="#D" n="82"/>nos rectitudine, &amp; conformitate ad summum
+                bo<lb ed="#D" n="83" break="no"/>num, &amp; haec poena priuat nos summo bono ergo.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e2160">
+                <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Maius malum est priuari
+                <lb ed="#D" n="85"/>merito quam praemio, sed priuatio &amp; carentia
+                vi<lb ed="#D" n="86" break="no"/>sionis diuinae est priuatio meriti, ergo.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e2171">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Nam culpa venialis non est
+                <lb ed="#D" n="88"/>priuatio rectitudinis, &amp; conformitatis ad
+                sum<lb ed="#D" n="89" break="no"/>mum bonum, nam alias destrueret charitatem,
+                er<lb ed="#D" n="90" break="no"/>go saltem culpa venialis non est tantum malum
+                at<lb ed="#D" n="91" break="no"/>que priuatio diuinae visionis.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e2185">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Pro expositione nota, quod dupliciter tendit
+                <lb ed="#D" n="93"/>creatura rationalis per amorem in Deum. Vno
+                <lb ed="#D" n="94"/>modo amore amicitiae, quatenus per charitatem
+                <lb ed="#D" n="95"/>vult bonum Deo, propter ipsum Deum, &amp;
+                quan<lb ed="#D" n="96" break="no"/>tum est ex tali amore, ca bona quae Deus habet,
+                <lb ed="#D" n="97"/>conferret illi si posset, &amp; augeret. Altero modo
+                <lb ed="#D" n="98"/>per amorem concupiscentiae, quia homo vult
+                <lb ed="#D" n="99"/>ipsum Deum tanquam bonum proprium suiipsius,
+                <lb ed="#D" n="100"/>scilicet pro sua vtilitate, pro sua beatitudine. Prior
+                <lb ed="#D" n="101"/>amor melior est, quia Deus ipse secundum quod
+                <lb ed="#D" n="102"/>in se est, maius bonum est vtpote infinitum, quam
+                <lb ed="#D" n="103"/>secundum quod a creatura participatur per
+                gra<lb ed="#D" n="104" break="no"/>tiam &amp; gloriam tanquam bonum creaturae. Hinc
+                <lb ed="#D" n="105"/>est, quod maius malum est peccatum, quia est
+                pri<lb ed="#D" n="106" break="no"/>uatio maioris boni, scilicet charitatis vt tendentis
+                <lb ed="#D" n="107"/>in Deum, secundum quod in se est, quam poenae
+                <lb ed="#D" n="108"/>summum, scilicet quod priuat visione Dei, &amp;
+                ha<lb ed="#D" n="109" break="no"/>bitibus gratiae, &amp; virtutum, quatenus haec sunt
+                <lb ed="#D" n="110"/>bona creaturae vtilia &amp; delectabilia. Et sic
+                intellige<lb ed="#D" n="111" break="no"/>tur solutio ad tertium. Vide Sanctum Thomam q. 1. de
+                ma<lb ed="#D" n="112" break="no"/>lo art. 3. ad 3. &amp; quartum.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e2234">
+                <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in oppositum respondendum est.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e2240">
+                <lb ed="#D" n="114"/>Ad primum respondetur, quod carentia diuinae
+                <lb ed="#D" n="115"/>visionis est quidem priuatio summi boni, non
+                qui<lb ed="#D" n="116" break="no"/>dem prout est in se summum bonum, sed prout est
+                <lb ed="#D" n="117"/>summum bonum nostrum, (vt iam dictum est)
+                <lb ed="#D" n="118"/>quatenus est obiectum spei. Peccatum vero
+                mor<lb ed="#D" n="119" break="no"/>tale est priuatio eiusdem summi boni, quatenus
+                <lb ed="#D" n="120"/>est in se summum bonum, &amp; prout est obiectum
+                <lb ed="#D" n="121"/>charitatis. Etenim peccatum mortale qua ratione
+                <lb ed="#D" n="122"/>includit odium Dei participatiue, aduersatur
+                diui<lb ed="#D" n="123" break="no"/>no bono in semetipso. Etenim si attendamus ad
+                <lb ed="#D" n="124"/>effectum peccati mortalis, culpa est destructiua
+                to<lb ed="#D" n="125" break="no"/>tius diuini boni. At diuinum bonum secundum se
+                <lb ed="#D" n="126"/>consideratum excellit semetipsum, quatenus est
+                <lb ed="#D" n="127"/>bonum nostrum perficiens. &amp; eleuans naturam
+                no<lb ed="#D" n="128" break="no"/>stram. Et ita culpa est longe maius malum quam
+                ca<lb ed="#D" n="129" break="no"/>rentia diuinae visionis.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e2277">
+                <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem respondetur, quod
+                pecca<lb ed="#D" n="131" break="no"/>tum non habet suam malitiam potissimum,
+                quate<lb ed="#D" n="132" break="no"/>nus tollit rectitudinem nostrae voluntatis, prout
+                <pb ed="#D" n="452"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>ipsa rectitudo est bonum nostrae voluntatis, sed
+                <lb ed="#D" n="2"/>quatenus tollendo rectitudinem voluntatis tollit
+                <lb ed="#D" n="3"/>ipsum diuinum bonum secundum seipsum,
+                quan<lb ed="#D" n="4" break="no"/>tum est ex affectu peccantis.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e2300">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur, quod
+                <lb ed="#D" n="6"/>ratio moralis culpae non consistit essentialiter iin
+                <lb ed="#D" n="7"/>priuatione meriti nam haec priuatio potius
+                conco<lb ed="#D" n="8" break="no"/>mitatur essentiam peccati, quam sit ipsum
+                pecca<lb ed="#D" n="9" break="no"/>tum, sed consistit essentialiter in priuatione
+                sum<lb ed="#D" n="10" break="no"/>mi boni.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e2318">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod culpa venialis
+                <lb ed="#D" n="12"/>maius malum est, quam priuatio diuinae visionis,
+                <lb ed="#D" n="13"/>quia licet non tollat rectitudinem substantialem
+                <lb ed="#D" n="14"/>voluntatis ad Deum vltimum finem, disponit
+                ta<lb ed="#D" n="15" break="no"/>men ad priuationem huius rectitudinis, imo est
+                ali<lb ed="#D" n="16" break="no"/>qualis priuatio rectitudinis, non quae aduersatur
+                <lb ed="#D" n="17"/>habitui charitatis, sed actui quantum ad feruorem
+                <lb ed="#D" n="18"/>eius.
+              </p>
+              <p xml:id="dbzsth-a3byj6-d1e2339">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Ex his sequitur, quod diuisio mali in culpam, &amp;
+                <lb ed="#D" n="20"/>poenam est diuisio analogica, sicuti diuisio boni in
+                <lb ed="#D" n="21"/>bonum honestum, &amp; delectabile &amp; vtile, quia
+                ma<lb ed="#D" n="22" break="no"/>lum culpae est simpliciter, &amp; omnibus modis
+                ma<lb ed="#D" n="23" break="no"/>lum, at poena est malum imperfectum, &amp; quasi
+                se<lb ed="#D" n="24" break="no"/>cundum quid respectu culpae.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 114</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 114</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="546"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b32y7i"><!-- p1q114 -->
+        <head xml:id="dbzsth-b32y7i-Hd1e101">Quaestio 114</head>
+        <head xml:id="dbzsth-b32y7i-Hd1e103" type="question-title">De daemonum impugnatione</head>
+        <p xml:id="dbzsth-b32y7i-d1e106">
+          <lb ed="#D" n="29"/>QVAESTIO CXIIII.
+          <lb ed="#D" n="30"/>De daemonum impugnatione.
+        </p>
+        <p xml:id="dbzsth-b32y7i-d1e113">
+          <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est de impugnatione
+          <lb ed="#D" n="32"/>daemonum.
+        </p>
+        <div xml:id="dbzsth-b32y7i-Dd1e121">
+          <head xml:id="dbzsth-b32y7i-Hd1e123">Articulus 1</head>
+          <head xml:id="dbzsth-b32y7i-Hd1e125" type="question-title">Utrum homines impugnentur a daemonibus</head>
+          <p xml:id="dbzsth-b32y7i-d1e128">
+            <lb ed="#D" n="33"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="34"/>Vtrum homines impugnentur a demonibus?
+          </p>
+          <div xml:id="dbzsth-b32y7i-Dd1e135">
+            <head xml:id="dbzsth-b32y7i-Hd1e137">Summa textus</head>
+            <p xml:id="dbzsth-b32y7i-d1e139">
+              <lb ed="#D" n="35"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e144">
+              <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b32y7i-Dd1e151">
+            <head xml:id="dbzsth-b32y7i-Hd1e153">Commentarium</head>
+            <p xml:id="dbzsth-b32y7i-d1e155">
+              <lb ed="#D" n="37"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e160">
+              <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio huius art. certa est secundum fidem,
+              <lb ed="#D" n="39"/>vt patet ex testimonio ad Ephes. 6. adducto a
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e168">
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> D. Th. Et praeterea Genes. 3. constat, quod diabolus
+              <lb ed="#D" n="41"/>impugnauit &amp;expugnauit procoparentes. Et 1. Pet. 5.
+              <lb ed="#D" n="42"/>dicitur; Aduersarius vester diabolus tanquam leo
+              <lb ed="#D" n="43"/>rugiens circuit quaerens quem deuoret. Et ob hanc
+              <lb ed="#D" n="44"/>causam D. Thom. supponens conclusionem esse de
+              <lb ed="#D" n="45"/>fide, explicat in articulo rationem &amp; causam: quare
+              <lb ed="#D" n="46"/>daemones impugnent homines. Circa solutionem
+              <lb ed="#D" n="47"/>ad secundum argumentum, vide Chrysost. homil. 1.
+              <lb ed="#D" n="48"/>ad populum, vbi explicat illud 2. Corint. 12. Virtus
+              <lb ed="#D" n="49"/>in infirmitate perficitur, id est, tunc mea virtus &amp;
+              <lb ed="#D" n="50"/>potentia demonstratur, quando per vos qui
+              vide<lb ed="#D" n="51" break="no"/>mini esse debiles, praedicationis verbum augetur:
+              <lb ed="#D" n="52"/>cui consonat illud 2. ad Corint. 4. Habemus autem
+              <lb ed="#D" n="53"/>thesaurum istum in vasis fictilibus vt fublimitas sit
+              <lb ed="#D" n="54"/>virtutis Dei &amp; non ex nobis.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b32y7i-Dd1e207">
+          <head xml:id="dbzsth-b32y7i-Hd1e209">Articulus 2</head>
+          <head xml:id="dbzsth-b32y7i-Hd1e211" type="question-title">Utrum tentare sit proprium diaboli</head>
+          <p xml:id="dbzsth-b32y7i-d1e214">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="55"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="56"/>Etrum tentane sit proprium diaboli?
+          </p>
+          <div xml:id="dbzsth-b32y7i-Dd1e223">
+            <head xml:id="dbzsth-b32y7i-Hd1e225">Summa textus</head>
+            <p xml:id="dbzsth-b32y7i-d1e227">
+              <lb ed="#D" n="57"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e232">
+              <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Homo aliquando tentat, ut sciat tan
+              <lb ed="#D" n="59"/>rum. Et hoc modo tentare Deum est peccatum,
+              qui<lb ed="#D" n="60" break="no"/>hoc procedit ex ignorantia, &amp; incertitudine
+              diuin<lb ed="#D" n="61" break="no"/>naiestatis &amp; potentite.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e244">
+              <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Aliquando tentat tomo,
+              Nein<lb ed="#D" n="63" break="no"/>tet, sicut medicus tentat infirmum, aliquando vero ve
+              <lb ed="#D" n="64"/>toctat.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e254">
+              <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Diabolus semper tentat ve noceat, &amp;
+              <lb ed="#D" n="66"/>ad peccatam inducat.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e263">
+              <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio. Deus tentat ut scire nos faciat, quid
+              <lb ed="#D" n="68"/>nos possimus, &amp; vt iuuet in infirmitate nostra.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e271">
+              <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Quinta conclusio. Caro &amp; mundus dicuntur tentare
+              <lb ed="#D" n="70"/>nos materialiter &amp; instrumentaliter, quatenus sunt occasio,
+              <lb ed="#D" n="71"/>&amp; materia tentationis, &amp; instrumenta diaboli.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b32y7i-Dd1e282">
+            <head xml:id="dbzsth-b32y7i-Hd1e284">Commentarium</head>
+            <p xml:id="dbzsth-b32y7i-d1e286">
+              <lb ed="#D" n="72"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e291">
+              <lb ed="#D" n="73"/><milestone ed="#D" unit="p" rend="indent"/> Pro prima conclusione facit illud quod dicitur
+              <lb ed="#D" n="74"/>Psal. 94. Sicut in irritatione secundum diem
+              <lb ed="#D" n="75"/>tentationis in deserto, vbi tentauerunt me Patres
+              <lb ed="#D" n="76"/>vestri.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e303">
+              <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Circa tertiam conclusionem nota, quod est
+              <lb ed="#D" n="78"/>quasi proprium nomen diaboli quod sit tentator,
+              <lb ed="#D" n="79"/>iuxtaillud Matth, 4. Accedens tentator. Et I. ad
+              <lb ed="#D" n="80"/>Thessal. 3. Ne forte tentet vos, qui tentat. Caeterum
+              <lb ed="#D" n="81"/>potest etiam homo esse tentator ad malum: &amp; tunc
+              <lb ed="#D" n="82"/>est quasi minister Satanae.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e320">
+              <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Pro quarta conclusione facit illud Iacobi. 1.
+              <lb ed="#D" n="84"/>Nemo cum tentatur dicat quoniam a Deo
+              tenta<lb ed="#D" n="85" break="no"/>tur: Deus enim intentator malorum est (hoc est,
+              <lb ed="#D" n="86"/>non tentator) ipse autem neminem tentat. De quo
+              <lb ed="#D" n="87"/>testimonio vide Augustinum lib. 2. de consensu euang.
+              <lb ed="#D" n="88"/>cap. 30. tomo. 4. &amp; lib. 2. de Genesi ad literam, c. 1.
+              <lb ed="#D" n="89"/>tom. 3.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e340">
+              <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Pro quinta conclusione, facit illud Iacobi. I.
+              <lb ed="#D" n="91"/>Vnusquisque autem tentatur a propria
+              concupis<lb ed="#D" n="92" break="no"/>centia abstractus &amp; illectus.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b32y7i-Dd1e352">
+          <head xml:id="dbzsth-b32y7i-Hd1e354">Articulus 3</head>
+          <head xml:id="dbzsth-b32y7i-Hd1e356" type="question-title">Utrum omnia peccata procedant ex tentatione diaboli</head>
+          <p xml:id="dbzsth-b32y7i-d1e359">
+            <lb ed="#D" n="93"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="94"/>Ftrum omnia peccata procedant ex
+            <lb ed="#D" n="95"/>tentatione diaboli.
+          </p>
+          <div xml:id="dbzsth-b32y7i-Dd1e368">
+            <head xml:id="dbzsth-b32y7i-Hd1e370">Summa textus</head>
+            <p xml:id="dbzsth-b32y7i-d1e372">
+              <lb ed="#D" n="96"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e377">
+              <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Omnia peccata hominum causantur a
+              <lb ed="#D" n="98"/>daemone indirecte. Ratio est. Quis damon
+              incitauit<lb ed="#D" n="99" break="no"/>pretoparentes ad peccatum, per quod iustitia originalli
+              <lb ed="#D" n="100"/>amissa est.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e389">
+              <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Non omnia pecrata hominum
+              cau<lb ed="#D" n="102" break="no"/>santur a daemone directe. Ratio est, quia in homine est
+              sussi<lb ed="#D" n="103" break="no"/>ciens causa ad peccandum, appetitus, &amp; liberam arbitrium.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b32y7i-Dd1e400">
+            <head xml:id="dbzsth-b32y7i-Hd1e402">Commentarium</head>
+            <p xml:id="dbzsth-b32y7i-d1e404">
+              <lb ed="#D" n="104"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e409">
+              <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="initial"/> Duo obseruanda videntur in hoc articulo.
+              <lb ed="#D" n="106"/>Alterum est, suod aliquorum peccatorum
+              <lb ed="#D" n="107"/>daemon dicitur causa moralis, quia consulit &amp;
+              in<lb ed="#D" n="108" break="no"/>stigat ad malum, non autem quia efficaciter
+              mo<lb ed="#D" n="109" break="no"/>ueat voluntatem ad actionem peccati, sicut Deus
+              <lb ed="#D" n="110"/>mouet ad actionem virtutis. Alterum est, quod D.
+              <pb ed="#D" n="547"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>ETho dieic in solutione ad tertium, ad omnia nostra,
+              <lb ed="#D" n="2"/>bona angelos cooperari Hoc enim videtur habere
+              <lb ed="#D" n="3"/>difficultatem. Quia multae inspirationes fiunt in
+              <lb ed="#D" n="4"/>nobis immediate a Spiritu sancto absque
+              angelo<lb ed="#D" n="5" break="no"/>rum ministerio. Respondetur tamen quod D. Tho.
+              <lb ed="#D" n="6"/>non intendit asserere illam vniuersalem, quod ad
+              <lb ed="#D" n="7"/>omnes actiones nostras concurrat angelorum
+              mi<lb ed="#D" n="8" break="no"/>nisterium, sed intendit negare consequentiam
+              ar<lb ed="#D" n="9" break="no"/>gumenti, &amp; ostendere, quod non est eadem ratio
+              <lb ed="#D" n="10"/>de concursu daemonis ad omnia peccata, &amp; de
+              con<lb ed="#D" n="11" break="no"/>cursu angelico ad omnia bona opera. Respondetur
+              <lb ed="#D" n="12"/>secundo, quod potest considerari quidam
+              concur<lb ed="#D" n="13" break="no"/>sus angeli vniuersalis ad omnia opera nostra etiam
+              <lb ed="#D" n="14"/>interiora, scilicet, moralis concursus desiderij &amp;
+              <lb ed="#D" n="15"/>orationis: Desiderat enim angelus custos, &amp; petit
+              <lb ed="#D" n="16"/>omnia quae ad profectum salutis animae conducunt.
+              <lb ed="#D" n="17"/>Caeterum in particulari plurimi instinctus sunt in
+              <lb ed="#D" n="18"/>nobis a S piriru sancto, absque angelico ministerio.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b32y7i-Dd1e471">
+          <head xml:id="dbzsth-b32y7i-Hd1e473">Articulus 4</head>
+          <head xml:id="dbzsth-b32y7i-Hd1e475" type="question-title">Utrum daemones possint vera miracula facere ad seducendum</head>
+          <p xml:id="dbzsth-b32y7i-d1e478">
+            <lb ed="#D" n="19"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="20"/>Frrum daemones possint vera miracula
+            <lb ed="#D" n="21"/>facere ad seducendum?
+          </p>
+          <div xml:id="dbzsth-b32y7i-Dd1e487">
+            <head xml:id="dbzsth-b32y7i-Hd1e489">Summa textus</head>
+            <p xml:id="dbzsth-b32y7i-d1e491">
+              <lb ed="#D" n="22"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e496">
+              <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="initial"/> Condusio est. Veris miraculis non possunt damones
+              <lb ed="#D" n="24"/>homines seducere, bene tamen apparentibus
+              mira<lb ed="#D" n="25" break="no"/>culis possant seducere homines.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b32y7i-Dd1e507">
+            <head xml:id="dbzsth-b32y7i-Hd1e509">Commentarium</head>
+            <p xml:id="dbzsth-b32y7i-d1e511">
+              <lb ed="#D" n="26"/>COM MENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b32y7i-d1e516">
+              <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="initial"/> Quaeri potest in hoc articulo. An per miracula
+              <lb ed="#D" n="28"/>daemonis arte facta poffint excusari homines
+              <lb ed="#D" n="29"/>recedentes a Romanae ecclesiae authoritate, vel
+              e<lb ed="#D" n="30" break="no"/>tiam a virtute. Ad hoc breuiter respondetur, quod
+              <lb ed="#D" n="31"/>vt dicitur 1. ad Corin. 10 Fidelis Deus qui non
+              pa<lb ed="#D" n="32" break="no"/>tietur vos tentari supra id quod potestis. Vnde
+              nun<lb ed="#D" n="33" break="no"/>quam propter huiusmodi miracula
+              excusabuntur<lb ed="#D" n="34" break="no"/>discedentes a virtute vel veritate. Remedia vero
+              <lb ed="#D" n="35"/>aduersus huiusmodi miracula ea sunt: Primo
+              qui<lb ed="#D" n="36" break="no"/>dem quod maiora signa facta sunt in
+              confirmatio<lb ed="#D" n="37" break="no"/>nem cuangelicae veritatis. Deinde quoniam iam
+              <lb ed="#D" n="38"/>Christus nos admonuit vt attenderemus a falsis
+              <lb ed="#D" n="39"/>prophetis. Et Marci 13. Nos cautos esse voluit cum
+              <lb ed="#D" n="40"/>dixit: exurgent pseudochristi &amp; pseudoprophetae,
+              <lb ed="#D" n="41"/>&amp; dabunt signa &amp; portenta ad seducedas si fieri
+              <lb ed="#D" n="42"/>potest etiam electos. Item D. August. lib 18. de.
+              Ci<lb ed="#D" n="43" break="no"/>uit. cap. 18. ponit remedium contra huiusmodi
+              fe<lb ed="#D" n="44" break="no"/>ductores qui arte daemonum miracula faciunt, &amp;
+              in<lb ed="#D" n="45" break="no"/>quit. Quod tunc maxime fugiendum est a vitijs &amp;
+              <lb ed="#D" n="46"/>insistendum fidei quae per charitatem operatur.
+              Id<lb ed="#D" n="47" break="no"/>que confirtuatur ex Apostolo 1. ad Timot. 1. dicente,
+              <lb ed="#D" n="48"/>Hoc praeceptum commendo tibi Timothee
+              secun<lb ed="#D" n="49" break="no"/>dum praecedentes in te prophetias, vt milites in illis
+              <lb ed="#D" n="50"/>bonam militiam, habens fidem &amp; bonam
+              coscien<lb ed="#D" n="51" break="no"/>ciam, quam quidam repellentes circa fidem
+              naufra<lb ed="#D" n="52" break="no"/>gauerunt.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

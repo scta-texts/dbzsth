@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 24</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 24</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="311"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2kusi"><!-- p1q24 -->
+        <head xml:id="dbzsth-a2kusi-Hd1e101">Quaestio 24</head>
+        <head xml:id="dbzsth-a2kusi-Hd1e103" type="question-title">De libro vitae</head>
+        <p xml:id="dbzsth-a2kusi-d1e106">
+          <lb ed="#D" n="101"/>QVAESTIO XXIV.
+          <lb ed="#D" n="102"/>De libro vitae
+        </p>
+        <div xml:id="dbzsth-a2kusi-Dd1e113">
+          <head xml:id="dbzsth-a2kusi-Hd1e115">Commentarium</head>
+          <p xml:id="dbzsth-a2kusi-d1e117">
+            <lb ed="#D" n="103"/>COMMENTARIVM.
+          </p>
+          <p xml:id="dbzsth-a2kusi-d1e122">
+            <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="initial"/> Circa totam istam quaestionem
+            no<lb ed="#D" n="105" break="no"/>tandum est, quod in sacris litteris
+            <lb ed="#D" n="106"/>multiplici significatione liber vitae
+            <lb ed="#D" n="107"/>accipitur. Aliquando vt designet
+            <lb ed="#D" n="108"/>propriam conscientiam in qua
+            om<lb ed="#D" n="109" break="no"/>nia hominis gesta siue bona siue
+            ma<lb ed="#D" n="110" break="no"/>la, sunt veluti signata &amp; apparebunt in vltimo die,
+            <lb ed="#D" n="111"/>sic vt vnusquisque aperte intueatur in conscientia
+            <lb ed="#D" n="112"/>alterius, vt in hbro quodam, quidquid gestum est
+            <lb ed="#D" n="113"/>ab illo- Sic intelligitur illud Danielis cap. 7.
+            iudi<lb ed="#D" n="114" break="no"/>cium sedit, aperti sunt libri &amp; Apocalyp. 20. libri
+            <lb ed="#D" n="115"/>aperti sunt.
+          </p>
+          <p xml:id="dbzsth-a2kusi-d1e152">
+            <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Secundo accipitur pro diuina notitia, qua Deus
+            <lb ed="#D" n="117"/>omnia opera hominum cognoscit, &amp; dicitur liber
+            <lb ed="#D" n="118"/>per metaphoram. Nam sicut in libro materiali cum
+            <lb ed="#D" n="119"/>quadam firmitate res scribuntur, ita omnia gesta
+            <lb ed="#D" n="120"/>a nobis quasi in libro tenentur in diuina notitia.
+            <lb ed="#D" n="121"/>Ad hanc acceptionem reducitur illa quam ponit
+            <lb ed="#D" n="122"/>D. Tho. articulo primo ad secundum scilicet quod
+            <lb ed="#D" n="123"/>liber dicatur vis quaedam diuina per quam
+            mani<lb ed="#D" n="124" break="no"/>festabuntur omnia in die iudicij, iuxta illud. 1.
+            Co<lb ed="#D" n="125" break="no"/>rint. 4. illuminabit abscondita tenebrarum. Et
+            il<lb ed="#D" n="126" break="no"/>lud psalm. 138. in libro tuo omnes scribentur. Alius
+            <lb ed="#D" n="127"/>liber est in quo scribuntur peculiariter ea, quae
+            de<pb ed="#D" n="312"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>seruiunt nobis ad vitam aeternam comparandam,
+            <lb ed="#D" n="2"/>&amp; hic est sacra scriptura, de quo Ecclesiastici. 24.
+            <lb ed="#D" n="3"/>haec omnia liber vitae &amp; testamentum altissimi. Et
+            <lb ed="#D" n="4"/>Baruc. 4. hic liber mandatorum Dei &amp;c.
+          </p>
+          <p xml:id="dbzsth-a2kusi-d1e192">
+            <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Alius, est liber, qui dicitur clausus fuisse in
+            sa<lb ed="#D" n="6" break="no"/>cra scriptura, de quo Apoca. 5. &amp; hic lib er nihil est
+            <lb ed="#D" n="7"/>aliud quam arcanum mysterium incarnationis.
+          </p>
+          <p xml:id="dbzsth-a2kusi-d1e203">
+            <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> Denique est alius liber, qui in sacra scriptura
+            <lb ed="#D" n="9"/>appellatur liber vitae. Et hic est in quo sunt scripti
+            <lb ed="#D" n="10"/>praedestinati ad vitam. Et haec est notitia Dei
+            firmis<lb ed="#D" n="11" break="no"/>sima in qua continentur omnes, qui paedestinati
+            <lb ed="#D" n="12"/>sunt ad foelicissimam gloriam. De hoc libro fit
+            <lb ed="#D" n="13"/>mentio frequentissime in sacris litteris, vt in psal.
+            <lb ed="#D" n="14"/>39. in capite libri scriptum est de me. Qui locus ad
+            <lb ed="#D" n="15"/>litteram intelligitur de Christo domino, vt Paulus
+            <lb ed="#D" n="16"/>ad Haebreos 9. qui dicitur scriptus in capite libri,
+            <lb ed="#D" n="17"/>eo quod fuit caput omnium praedestinatorum. Et
+            <lb ed="#D" n="18"/>Danielis. 12. &amp; Apocal. 10. &amp; 21. &amp; Lucae. 10. cum
+            <lb ed="#D" n="19"/>dicitur, Nomina vestra scripta sunt in coelis. Et ad
+            <lb ed="#D" n="20"/>Philippenses. 4. quorum nomina scripta sunt in
+            <lb ed="#D" n="21"/>libro vitae.
+          </p>
+          <p xml:id="dbzsth-a2kusi-d1e237">
+            <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est, quod in libro vitae, id
+            <lb ed="#D" n="23"/>est, praedestinatorum semper &amp; absolute soli
+            prae<lb ed="#D" n="24" break="no"/>destinati scripti sunt, &amp; illi nunquam delebuntur
+            <lb ed="#D" n="25"/>de hoc libro simpliciter loquendo. Dixi
+            simplici<lb ed="#D" n="26" break="no"/>ter, quia secundum quid dicuntur deleri de libro
+            <lb ed="#D" n="27"/>hoc, quando peccant mortaliter, sed tamen manent
+            <lb ed="#D" n="28"/>scripti simpliciter etiam quando peccant. Quia
+            <lb ed="#D" n="29"/>iuxta Dei praeordinationem tandem consequentur
+            <lb ed="#D" n="30"/>vitam aeternam. Reprobi autem simpliciter
+            lo<lb ed="#D" n="31" break="no"/>quendo non scribuntur in libro hoc, sed secundum
+            <lb ed="#D" n="32"/>quid quando sunt in gratia, quia secundum illam
+            <lb ed="#D" n="33"/>praesentem iustitiam pro tunc habent ius ad
+            glo<lb ed="#D" n="34" break="no"/>riam, &amp; quando peccant mortaliter, dicuntur
+            de<lb ed="#D" n="35" break="no"/>leri de libro vitae, sed non simpliciter sed secundum
+            <lb ed="#D" n="36"/>quid quemadmodum non simpliciter scribuntur.
+            <lb ed="#D" n="37"/>Vide D. Tho. in solutione ad 5. art. 1. &amp; ar. 3.
+          </p>
+          <p xml:id="dbzsth-a2kusi-d1e275">
+            <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Sed est argumentum quo probatur quod
+            prae<lb ed="#D" n="39" break="no"/>destinati deleantur de libro vitae simpliciter. Dixit
+            <lb ed="#D" n="40"/>Moyses Exodi. 32. Aut dimitte eis hanc noxam, aut
+            <lb ed="#D" n="41"/>si non facis, dele me de libro tuo.
+          </p>
+          <p xml:id="dbzsth-a2kusi-d1e287">
+            <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Ex quo sic arguitur Moyses petiuit a Domino
+            <lb ed="#D" n="43"/>vt deleretur, ergo intellexit, quod poterat deleri.
+            <lb ed="#D" n="44"/>Respondetur primo quod sermo prophetae fuit
+            <lb ed="#D" n="45"/>hyperbolicus, &amp; sic nihil mirum quod peteret
+            im<lb ed="#D" n="46" break="no"/>possibile. Secundo respondetur quod sermo ille
+            <lb ed="#D" n="47"/>fuit conditionalis, cuius erat sensus si non deles
+            <lb ed="#D" n="48"/>me de libro vitae, dimitte populo noxam hanc.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

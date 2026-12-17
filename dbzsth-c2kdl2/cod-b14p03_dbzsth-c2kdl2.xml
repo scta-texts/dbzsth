@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 45</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 45</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="565"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c2kdl2"><!-- p2p2q45 -->
+        <head xml:id="dbzsth-c2kdl2-Hd1e101">Quaestio 45</head>
+        <head xml:id="dbzsth-c2kdl2-Hd1e103" type="question-title">De dono sapientiae</head>
+        <p xml:id="dbzsth-c2kdl2-d1e106">
+          <lb ed="#D" n="41"/>QUAESTIO XLU.
+          <lb ed="#D" n="42"/>De dono sapientiae.
+        </p>
+        <p xml:id="dbzsth-c2kdl2-d1e113">
+          <lb ed="#D" n="43"/>Deinde considerandum est de dono sapientiae,
+          <lb ed="#D" n="44"/>quod respondet charitati. Et primo de ipsa
+          <lb ed="#D" n="45"/>sapientia, secundo de vitio opposito.
+        </p>
+        <div xml:id="dbzsth-c2kdl2-Dd1e122">
+          <head xml:id="dbzsth-c2kdl2-Hd1e124">Articulus 1</head>
+          <head xml:id="dbzsth-c2kdl2-Hd1e126" type="question-title">Utrum sapientia debeat inter dona Spiritus Sancti computari</head>
+          <p xml:id="dbzsth-c2kdl2-d1e129">
+            <lb ed="#D" n="46"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="47"/>Ftrum sapientia debeat inter dona
+            Spiri<lb ed="#D" n="48" break="no"/>tus sancti computari?
+          </p>
+          <div xml:id="dbzsth-c2kdl2-Dd1e138">
+            <head xml:id="dbzsth-c2kdl2-Hd1e140">Summa textus</head>
+            <p xml:id="dbzsth-c2kdl2-d1e142">
+              <lb ed="#D" n="49"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2kdl2-d1e147">
+              <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua, &amp; ratio satis aperta in
+              <lb ed="#D" n="51"/>articulo.
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio notetur in solutione ad
+              secun<lb ed="#D" n="53" break="no"/>dum. Donum sapientiae praesupponit fidem.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c2kdl2-Dd1e161">
+            <head xml:id="dbzsth-c2kdl2-Hd1e163">Commentarium</head>
+            <p xml:id="dbzsth-c2kdl2-d1e165">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="54"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c2kdl2-d1e172">
+              <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo nihil aliud adnotandum
+              occur<lb ed="#D" n="56" break="no"/>rit, quam quod de differentia donorum &amp;
+              virtu<lb ed="#D" n="57" break="no"/>tum videndus est Diuus Thomas 1 2. quaest. 68.
+            </p>
+            <p xml:id="dbzsth-c2kdl2-d1e182">
+              <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Notandum tamen specialiter est in hoc
+              articu<lb ed="#D" n="59" break="no"/>lo, quod Caietanus aduertit. Dubitat enim circa
+              so<lb ed="#D" n="60" break="no"/>lutionem ad secundum argumentum, an vera sit
+              <lb ed="#D" n="61"/>differentia ibidem assignata inter fidem &amp;
+              sapien<lb ed="#D" n="62" break="no"/>tiam, quod fides assentit veritati diuinae secundum
+              <lb ed="#D" n="63"/>seipsam, sed iudicium, quod est secundum
+              veri<lb ed="#D" n="64" break="no"/>tatem diuinam, pertinet ad donum sapientiae. Et
+              <lb ed="#D" n="65"/>ratio dubitandi est: Quoniam vel differentia ista
+              <lb ed="#D" n="66"/>consistit inter actum assensus &amp; iudicij, aut inter
+              <lb ed="#D" n="67"/>rem &amp; rem, de qua est assensus, &amp; de qua
+              iudica<lb ed="#D" n="68" break="no"/>tur; aut certe consistit in differenti ratione assensus
+              <lb ed="#D" n="69"/>&amp; iudicij: non in hoc vltimo, quoniam in vtroque
+              <lb ed="#D" n="70"/>extremo dicitur in litera (secundum veritatem
+              dini<lb ed="#D" n="71" break="no"/>nam) neque in secundo, quia tam fides quam
+              sa<lb ed="#D" n="72" break="no"/>pientia est principaliter Dei, &amp; secundario aliorum:
+              <lb ed="#D" n="73"/>nec denique in primo, quoniam in ratione assensus
+              <lb ed="#D" n="74"/>importatur iudicium, &amp; in ratione iudicij
+              importa<lb ed="#D" n="75" break="no"/>tur assensus.
+            </p>
+            <p xml:id="dbzsth-c2kdl2-d1e225">
+              <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondet Caietanus, quod differentia
+              <lb ed="#D" n="77"/>ista consistit in primo, in differentia, scilicet, inter
+              <lb ed="#D" n="78"/>assensum &amp; iudicium. Assensus namque est
+              deter<lb ed="#D" n="79" break="no"/>minatio sui ad alteram partem contradictionis.
+              <lb ed="#D" n="80"/>Quicunque enim assentit alicui affirmationi vel
+              ne<lb ed="#D" n="81" break="no"/>gationi siue ex euidentia rei, siue ex autoritate
+              di<lb ed="#D" n="82" break="no"/>centis, siue ex signis, ex hoc dicitur assentire, quod
+              <lb ed="#D" n="83"/>seipsum secundum intellectiuam partem determinat
+              <lb ed="#D" n="84"/>de talem parte m. Iudicium autem est determinatio
+              <lb ed="#D" n="85"/>rei, vt est, vel esse debet. Ex hoc enim aliquis
+              dici<lb ed="#D" n="86" break="no"/>tur iudicare aliquid, quod determinat illud sic esse,
+              <lb ed="#D" n="87"/>vel sic debere esse. Et quamuis vtrumque alterum
+              <lb ed="#D" n="88"/>inferat, quia determinans seipsum ad alteram partem,
+              <lb ed="#D" n="89"/>determinat illam esse: &amp; e contra determinans aliquid
+              <lb ed="#D" n="90"/>sic esse, determinat se ad illam partem, formaliter
+              ta<lb ed="#D" n="91" break="no"/>men differunt, vt dictum est. Et assensus prior
+              vide<lb ed="#D" n="92" break="no"/>tur iudicio secundum naturam. Et differentiae
+              qui<lb ed="#D" n="93" break="no"/>dem signum est, quod videmus, quod nescientes
+              <lb ed="#D" n="94"/>determinare, quae contradictionis pars vera sit in
+              <lb ed="#D" n="95"/>aliqua materia, puta conceptionis Beatae Virginis,
+              <lb ed="#D" n="96"/>abstinent a iudicio: &amp; cum hoc determinantes se ad
+              <lb ed="#D" n="97"/>vnam partem, credunt illam, tanquam aliud sit
+              iudi<lb ed="#D" n="98" break="no"/>care, aliud assentire. Et dum audimus bellorum aut
+              <lb ed="#D" n="99"/>quorumcunque gestorum historias, credere nos
+              fa<lb ed="#D" n="100" break="no"/>temur, non iudicare, tanquam nos determinemus
+              <lb ed="#D" n="101"/>ad narrata non narrata causa. Ordinis vero signum
+              <lb ed="#D" n="102"/>est, quod qualiter vnusquisque affectus est, taliter
+              <lb ed="#D" n="103"/>iudicat de re, vt patet in gustu febricitantis. Hoc
+              <lb ed="#D" n="104"/>enim insinuat, quod prius natura est determinatio
+              <lb ed="#D" n="105"/>sui ad aliquid, quam iudicium de illo. Et propterea
+              <lb ed="#D" n="106"/>sapientia in litera ponitur differens a fide secundum
+              <lb ed="#D" n="107"/>differentiam iudicij ab assensu, &amp; ponitur posterior
+              <lb ed="#D" n="108"/>fide. Inter fidem ergo &amp; sapientiam haec est
+              diffe<lb ed="#D" n="109" break="no"/>rentia, quod fidei primo est assensus, sapientiae
+              ve<lb ed="#D" n="110" break="no"/>ro primo est iudicium.
+            </p>
+            <p xml:id="dbzsth-c2kdl2-d1e305">Dico autem primo, tum
+              <lb ed="#D" n="111"/>quia vnum infert reliquum, tum quia non
+              intelli<lb ed="#D" n="112" break="no"/>go, dona Spiritus sancti sic distingui a virtutibus
+              <lb ed="#D" n="113"/>Theologicis, vt perficiant ad actus disparatos: sed
+              <lb ed="#D" n="114"/>vt perficiant inchoationem bonitatis, quam actus,
+              <lb ed="#D" n="115"/>qui non primo sed secundarib sunt
+              Theologica<lb ed="#D" n="116" break="no"/>rum virtutum, ab illis sortiuntur. Verbi gratia fidei
+              <lb ed="#D" n="117"/>actus primo est assentire, &amp; eiusdem est etiam
+              per<lb ed="#D" n="118" break="no"/>cipere, &amp; iudicare &amp; secundum Deum &amp;
+              secun<lb ed="#D" n="119" break="no"/>dum causas creatas, &amp; applicare ad singularia, vt
+              <lb ed="#D" n="120"/>patet in homine existente in peccato mortali,
+              ca<lb ed="#D" n="121" break="no"/>tuente tamen se ab idololatria, homicidio, furto,
+              <pb ed="#D" n="566"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>eunte ad praedicationes &amp; missas. Talis enim
+              abf<lb ed="#D" n="2" break="no"/>que donis Spiritus sancti, quae non possunt esse
+              in<lb ed="#D" n="3" break="no"/>formia, per fidem percipit diuina, iudicat
+              cauen<lb ed="#D" n="4" break="no"/>dum ab idololatria secundum altissimam causam,
+              <lb ed="#D" n="5"/>&amp; ab homicidio etiam secundum causam creatam,
+              <lb ed="#D" n="6"/>quia non est nocendum proximo, &amp; applicat se ad
+              <lb ed="#D" n="7"/>particulares executiones obsequij fidei in missis
+              <lb ed="#D" n="8"/>&amp;c. qui tamen actus spectant ad dona intellectus,
+              <lb ed="#D" n="9"/>sapientiae, scientiae, &amp; consilij. Sed hi actus non
+              <lb ed="#D" n="10"/>perfecti sunt ita a fide, quin egeant donorum
+              per<lb ed="#D" n="11" break="no"/>fectione, a quibus cum eliciuntur, non alij sed alio
+              <lb ed="#D" n="12"/>modo, vt scilicet oriuntur ex instinctu Spiritus
+              san<lb ed="#D" n="13" break="no"/>cti, eliciuntur, vt de dono sapientiae in proposito
+              <lb ed="#D" n="14"/>dicitur,, quod a sapientia elicitur iudicium
+              secun<lb ed="#D" n="15" break="no"/>dum quandam connaturalitatem ad diuina.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c2kdl2-Dd1e371">
+          <head xml:id="dbzsth-c2kdl2-Hd1e373">Articulus 2</head>
+          <head xml:id="dbzsth-c2kdl2-Hd1e375" type="question-title">Utrum sapientia sit in intellectu sicut in subiecto</head>
+          <p xml:id="dbzsth-c2kdl2-d1e378">
+            <lb ed="#D" n="16"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="17"/>Vtrum sapientia sit in intellectu sicut
+            <lb ed="#D" n="18"/>in subiecto?
+          </p>
+          <div xml:id="dbzsth-c2kdl2-Dd1e387">
+            <head xml:id="dbzsth-c2kdl2-Hd1e389">Summa textus</head>
+            <p xml:id="dbzsth-c2kdl2-d1e391">
+              <lb ed="#D" n="19"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2kdl2-d1e396">
+              <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Sapientia', quae est donum causam
+              ha<lb ed="#D" n="21" break="no"/>bet in voluntate, scilicet, charitatem; sed essentiam
+              <lb ed="#D" n="22"/>babet in intellectu.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c2kdl2-Dd1e407">
+            <head xml:id="dbzsth-c2kdl2-Hd1e409">Commentarium</head>
+            <p xml:id="dbzsth-c2kdl2-d1e411">
+              <lb ed="#D" n="23"/>COMMENTARIVM:
+            </p>
+            <p xml:id="dbzsth-c2kdl2-d1e416">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo dubitat breuissime Caietanus,
+              <lb ed="#D" n="25"/>quaenam sit causa, quare non sufficiat fides cum
+              <lb ed="#D" n="26"/>charitate ad iudicandum per connaturalitatem ad
+              <lb ed="#D" n="27"/>causam diuinam. Caius solutionem remittit ad ea,
+              <lb ed="#D" n="28"/>quae dicuntur in 1. 2. quaestione 68 de necessitate
+              <lb ed="#D" n="29"/>donorum supra virtutes Quoniam scilicet oportet,
+              <lb ed="#D" n="30"/>animam habere talem dispositionem, qua mobilis
+              <lb ed="#D" n="31"/>sit a Spiritu sancto per instinctum ad iudicandum
+              <lb ed="#D" n="32"/>secundum causam altissimam; &amp; haec dispositio est
+              <lb ed="#D" n="33"/>donum sapientiae,
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c2kdl2-Dd1e443">
+          <head xml:id="dbzsth-c2kdl2-Hd1e445">Articulus 3</head>
+          <head xml:id="dbzsth-c2kdl2-Hd1e447" type="question-title">Utrum sapientia sit speculativa tantum, an etiam practica</head>
+          <p xml:id="dbzsth-c2kdl2-d1e450">
+            <lb ed="#D" n="34"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="35"/>Vtrum sapientia fit speculatiua tantum,
+            <lb ed="#D" n="36"/>an etiam practica?
+          </p>
+          <div xml:id="dbzsth-c2kdl2-Dd1e459">
+            <head xml:id="dbzsth-c2kdl2-Hd1e461">Summa textus</head>
+            <p xml:id="dbzsth-c2kdl2-d1e463">
+              <lb ed="#D" n="37"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2kdl2-d1e468">
+              <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Sapientia secundum quod est donum,
+              <lb ed="#D" n="39"/>non solum est speculatiua, sed etiam practica.
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Circa huncarticulum, vide quae diximus in 1.
+              <lb ed="#D" n="41"/>parte quaestione 1. articulo. 9.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c2kdl2-Dd1e483">
+          <head xml:id="dbzsth-c2kdl2-Hd1e485">Articulus 4</head>
+          <head xml:id="dbzsth-c2kdl2-Hd1e487" type="question-title">Utrum sapientia possit esse sine gratia et cum peccato mortali</head>
+          <p xml:id="dbzsth-c2kdl2-d1e490">
+            <lb ed="#D" n="42"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="43"/>Vtrum sapientia possit esse sine gratia, &amp;
+            <lb ed="#D" n="44"/>cum peccato mortali?
+          </p>
+          <div xml:id="dbzsth-c2kdl2-Dd1e499">
+            <head xml:id="dbzsth-c2kdl2-Hd1e501">Summa textus</head>
+            <p xml:id="dbzsth-c2kdl2-d1e503">
+              <lb ed="#D" n="45"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2kdl2-d1e508">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="initial"/> Apientia quae est donum spiritus sancti, quia
+              pre<lb ed="#D" n="47" break="no"/>supponit charitatem, cum peccato mortali esse non
+              <lb ed="#D" n="48"/>potest.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c2kdl2-Dd1e520">
+          <head xml:id="dbzsth-c2kdl2-Hd1e522">Articulus 5</head>
+          <head xml:id="dbzsth-c2kdl2-Hd1e524" type="question-title">Utrum sapientia sit in omnibus habentibus gratiam</head>
+          <p xml:id="dbzsth-c2kdl2-d1e527">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="49"/>ARTICVLVS QVINTVS
+            <lb ed="#D" n="50"/>Vtrum sapientia sit in omnibus
+            ha<lb ed="#D" n="51" break="no"/>bentibus gratiam?
+          </p>
+          <div xml:id="dbzsth-c2kdl2-Dd1e538">
+            <head xml:id="dbzsth-c2kdl2-Hd1e540">Summa textus</head>
+            <p xml:id="dbzsth-c2kdl2-d1e542">
+              <lb ed="#D" n="52"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2kdl2-d1e547">
+              <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Sapientiae donum, quantum
+              atti<lb ed="#D" n="54" break="no"/>net ab rectum iudicium in contemplatione
+              diuino<lb ed="#D" n="55" break="no"/>rum, &amp; ordinatione rerum humanarum, prout
+              ne<lb ed="#D" n="56" break="no"/>cesse est vnicuique ad salutem, inuenitur in omnibus
+              exi<lb ed="#D" n="57" break="no"/>stentibus in gratia.
+            </p>
+            <p xml:id="dbzsth-c2kdl2-d1e561">
+              <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Sapientiae donum quantum ad
+              <lb ed="#D" n="59"/>contemplationem diuinorum secundum altiora quaedam
+              <lb ed="#D" n="60"/>mysteria, quae quidam cognoscunt, &amp; alijs manifestare
+              pos<lb ed="#D" n="61" break="no"/>sunt, &amp; similiter quantum ad directionem humanarum
+              <lb ed="#D" n="62"/>rerum secundum quod aliqui poffunt alios ordinare, non est
+              <lb ed="#D" n="63"/>in omnibus habentibus gratiam, sed magis pertinet ad
+              gra<lb ed="#D" n="64" break="no"/>tias gratis datas.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c2kdl2-Dd1e581">
+            <head xml:id="dbzsth-c2kdl2-Hd1e583">Commentarium</head>
+            <p xml:id="dbzsth-c2kdl2-d1e585">
+              <lb ed="#D" n="65"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-c2kdl2-Dd1e590">
+              <head xml:id="dbzsth-c2kdl2-Hd1e592">Dubium 1</head>
+              <head xml:id="dbzsth-c2kdl2-Hd1e594" type="question-title">An donum sapientiae secundum altiorem gradum pertineat ad gratias gratis datas</head>
+              <p xml:id="dbzsth-c2kdl2-d1e597">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="initial"/> Dubitat Caietanus super hunc articulum, an
+                <lb ed="#D" n="67"/>sapientiae donum secundum illum altiorem
+                <lb ed="#D" n="68"/>gradum, quem ponit in secunda conclusione,
+                per<lb ed="#D" n="69" break="no"/>tineat ad gratias gratis datas.
+              </p>
+              <p xml:id="dbzsth-c2kdl2-d1e609">
+                <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Et arguit pro parte negatiua. Quia sapientiae
+                <lb ed="#D" n="71"/>donum secundum totam latitudinem suae
+                perfe<lb ed="#D" n="72" break="no"/>ctionis non potest esse sine gratia gratum faciente,
+                <lb ed="#D" n="73"/>vel cum peccato mortali, vt articulo praecedenti
+                <lb ed="#D" n="74"/>dictum est, ergo non pertinet ad gratias gratis
+                da<lb ed="#D" n="75" break="no"/>ras. Probatur consequentia. Quia gratia gratis
+                <lb ed="#D" n="76"/>data differt a gratia gratum faciente per hoc, quod
+                <lb ed="#D" n="77"/>gratia gratis data non facit hominem gratum Deo,
+                <lb ed="#D" n="78"/>neque necessario est eum gratia gratum faciente,
+                <lb ed="#D" n="79"/>vt docet Diu. Thom. in 1. 2. quaest. 111. artic. 1.
+                <lb ed="#D" n="80"/>ad vltimum.
+              </p>
+              <p xml:id="dbzsth-c2kdl2-d1e636">
+                <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Pro solutione huius difficultatis notat
+                Caieta<lb ed="#D" n="82" break="no"/>nus, quod sapientia sicut &amp; scientia dupliciter
+                po<lb ed="#D" n="83" break="no"/>test augeri scilicet, intensiue &amp; extensiue, ex parte
+                <lb ed="#D" n="84"/>scilicet subiecti, vel obiecti, vt superius declaratum
+                <lb ed="#D" n="85"/>fuit. Et licet vtrumque perficiat habentem,
+                diuer<lb ed="#D" n="86" break="no"/>simode tamen: quia augmentum intensiuum per se
+                <lb ed="#D" n="87"/>primo ordinatur ad perfectionem habentis in
+                seip<lb ed="#D" n="88" break="no"/>so. Per hoc enim quod aliquis magis cognoscit, &amp;
+                <lb ed="#D" n="89"/>magis ex ipso scit regulariter seipsum, magis Deo
+                v<lb ed="#D" n="90" break="no"/>nitur. Augmentum vero extensiuum ad sui &amp;
+                alio<lb ed="#D" n="91" break="no"/>rum, vtilitate ordinatur. Per hoc enim quod aliquis
+                <lb ed="#D" n="92"/>plura cognoscit de Deo, &amp; de directione actuum
+                se<lb ed="#D" n="93" break="no"/>cundum Deum, quam sue salutis necessitas postulet,
+                <lb ed="#D" n="94"/>&amp; ipse redditur melius dispositus in se ipso, &amp; ad
+                a<lb ed="#D" n="95" break="no"/>lios in Deum reducedos ordinatur. Cum autem
+                gra<lb ed="#D" n="96" break="no"/>tia gratum faciens ordinetur ad vnionem habentis
+                <lb ed="#D" n="97"/>eam cum Deo, gratia autem gratis data ad
+                vtilita<lb ed="#D" n="98" break="no"/>tem aliorum; consequens est, vt sapientiae
+                augmen<lb ed="#D" n="99" break="no"/>tum extensiuum connumeretur inter gratias gratis
+                <lb ed="#D" n="100"/>datas ex ea parte, qua ad aliorum vtilitatem
+                ordi<lb ed="#D" n="101" break="no"/>natur. Ex ea vero parte, qua bonitatem habentis
+                <lb ed="#D" n="102"/>perficit, spectat ad benc esse gratiae gratum
+                facien<lb ed="#D" n="103" break="no"/>tis. Et per hoc patet solutio ad argumentum. Nam
+                <lb ed="#D" n="104"/>augmentum intensiuum sapientiae spectat ad
+                gra<lb ed="#D" n="105" break="no"/>tiam gratum facientem. Sed abundantia extensiua
+                <lb ed="#D" n="106"/>sapientiae vt sic non facit gratum, sed forte
+                gratio<lb ed="#D" n="107" break="no"/>rem. Est enim formaliter intelligendum, cum
+                di<lb ed="#D" n="108" break="no"/>citur, quod gratia gratis data non gratum facit.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c2kdl2-Dd1e703">
+          <head xml:id="dbzsth-c2kdl2-Hd1e705">Articulus 6</head>
+          <head xml:id="dbzsth-c2kdl2-Hd1e707" type="question-title">Utrum septima beatitudo respondeat dono sapientiae</head>
+          <p xml:id="dbzsth-c2kdl2-d1e710">
+            <pb ed="#D" n="567"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS SEXTVS.
+            <lb ed="#D" n="2"/>Vtrum septima beatitudo respondeat:
+            <lb ed="#D" n="3"/>dono sapientiae?
+          </p>
+          <div xml:id="dbzsth-c2kdl2-Dd1e723">
+            <head xml:id="dbzsth-c2kdl2-Hd1e725">Summa textus</head>
+            <p xml:id="dbzsth-c2kdl2-d1e727">
+              <lb ed="#D" n="4"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c2kdl2-d1e732">
+              <lb ed="#D" n="5"/>Optima beatitudo, qua in Euangelio pacifici beati
+              <lb ed="#D" n="6"/>pronuntiantur, sapientiae dono quantum ad meritum)
+              <lb ed="#D" n="7"/>&amp; quantum ad praemium respondet.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

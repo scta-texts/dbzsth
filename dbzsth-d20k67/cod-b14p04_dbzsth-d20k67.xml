@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 72</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 72</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p04">Douai, 1615, Vol. 4</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="257"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-d20k67"><!-- p2p2q72 -->
+        <head xml:id="dbzsth-d20k67-Hd1e101">Quaestio 72</head>
+        <head xml:id="dbzsth-d20k67-Hd1e103" type="question-title">De contumelia</head>
+        <p xml:id="dbzsth-d20k67-d1e106">
+          <lb ed="#D" n="37"/>QUAESTIO LXXII.
+          <lb ed="#D" n="38"/>De Contumelia.
+        </p>
+        <p xml:id="dbzsth-d20k67-d1e113">
+          <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est de iniurijs
+          verbo<lb ed="#D" n="40" break="no"/>rumm, quae inferuntur extra indicium. Et
+          pri<lb ed="#D" n="41" break="no"/>mo, de contumelia, secundo, de detractione, tertio,
+          <lb ed="#D" n="42"/>de susurratione: quarto, de maledictione. Circa
+          <lb ed="#D" n="43"/>primum quaeruntur quatuor.
+        </p>
+        <div xml:id="dbzsth-d20k67-Dd1e127">
+          <head xml:id="dbzsth-d20k67-Hd1e129">Articulus 1</head>
+          <head xml:id="dbzsth-d20k67-Hd1e131" type="question-title">Utrum contumelia consistat in verbis</head>
+          <p xml:id="dbzsth-d20k67-d1e134">
+            <lb ed="#D" n="44"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="45"/>Vgum contumelia consistat in
+            <lb ed="#D" n="46"/>verbis?
+          </p>
+          <div xml:id="dbzsth-d20k67-Dd1e143">
+            <head xml:id="dbzsth-d20k67-Hd1e145">Summa textus</head>
+            <p xml:id="dbzsth-d20k67-d1e147">
+              <lb ed="#D" n="47"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d20k67-d1e152">
+              <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d20k67-Dd1e159">
+            <head xml:id="dbzsth-d20k67-Hd1e161">Commentarium</head>
+            <p xml:id="dbzsth-d20k67-d1e163">
+              <lb ed="#D" n="49"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d20k67-d1e168">
+              <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> In hoc artic, est primo aduertendum, quod D.
+              <lb ed="#D" n="51"/>Tho. a q72. vsque ad 77. agit de quinque
+              spe<lb ed="#D" n="52" break="no"/>ciebus iniuriarum quae consistunt in verbis extra
+              iu<lb ed="#D" n="53" break="no"/>dicium, quae sunt contumelia, detractio, irrisio,
+              su<lb ed="#D" n="54" break="no"/>surratio, &amp; maledictio, de quibus agunt Summistae
+              <lb ed="#D" n="55"/>in eisdem verbis. Soto lib. s, de iustitia a q. 9. vsque in
+              <lb ed="#D" n="56"/>finem. Secundo est notandum, quod contumelia
+              pro<lb ed="#D" n="57" break="no"/>prie loquendo consistit in verbis. Nam contumelia
+              <lb ed="#D" n="58"/>est deducere peccatum alterius in notitiam eius, &amp;
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="59"/>aliorum. Hoc autem proprie loquendo fit sigpis, 8
+              <lb ed="#D" n="60"/>verbis, quae habent rationem significandi, &amp;
+              expli<lb ed="#D" n="61" break="no"/>candi, consistit vero in factis, non quatenus facta
+              <lb ed="#D" n="62"/>sunt: sed quatenus induunt rationem verbi, &amp; signi:
+              <lb ed="#D" n="63"/>qua ratione, facta etiam in diuinis literis,
+              aliquan<lb ed="#D" n="64" break="no"/>do verba appellantur. V. quod. effregit quis domum
+              <lb ed="#D" n="65"/>non vt inferret contumeliam, sed vt furaretut, son
+              <lb ed="#D" n="66"/>est non contumeliosus.
+            </p>
+            <p xml:id="dbzsth-d20k67-d1e211">
+              Verum si id effecisset in
+              vi<lb ed="#D" n="67" break="no"/>lipendtum alterius, illud factum induit rationem
+              <lb ed="#D" n="68"/>verbi, &amp; significat se alterum visipendere, &amp; sub
+              <lb ed="#D" n="69"/>hac consideratione induit rationem contumeliae.
+            </p>
+            <p xml:id="dbzsth-d20k67-d1e220">
+              <lb ed="#D" n="70"/>Item si quis alterum percutiat fuste, non vt
+              vilipen<lb ed="#D" n="71" break="no"/>dat, percussor est, non contumeliosus: si vero id
+              fa<lb ed="#D" n="72" break="no"/>ciat in contemptum alterius, principalius, &amp;
+              for<lb ed="#D" n="73" break="no"/>malius habet rationem contumeliae.
+            </p>
+            <p xml:id="dbzsth-d20k67-d1e232">
+              Verum est,
+              <lb ed="#D" n="74"/>quod possunt reperiri in eode facto duae malitiae, &amp;
+              <lb ed="#D" n="75"/>duae rationes sormalcs, quod eleganter aduertit
+              <lb ed="#D" n="76"/>Caiet, in hoc arti. Vna tamen se habet veluti
+              mate<lb ed="#D" n="77" break="no"/>rialiter respectu alterius. Tertio est aduertendum,
+              <lb ed="#D" n="78"/>cum D, Tho. in solut. ad 3. quod conuitium differt
+              <lb ed="#D" n="79"/>a contumelia:: nam contumelia est, quando
+              obijci<lb ed="#D" n="80" break="no"/>tur aliquod crimen, seu peccatum, vt si quis dicat
+              <lb ed="#D" n="81"/>alteri quod est fur: copuitium vero est, quandom
+              ob<lb ed="#D" n="82" break="no"/>ijcitur alteri quicunque defectus, siue culpae sine
+              <lb ed="#D" n="83"/>paenae. Vltimo est aduertendum, quae d contumelia
+              <lb ed="#D" n="84"/>differt a detractione quantum ad obiectum.
+              Con<lb ed="#D" n="85" break="no"/>tumelia n. versatur circa honorem, est n. per se
+              lo<lb ed="#D" n="86" break="no"/>quendo ablatio honoris: detractio vero versatur
+              <lb ed="#D" n="87"/>circa famam, &amp; per se loquendo est denigrat io
+              fa<lb ed="#D" n="88" break="no"/>mae: honor vero est reuerentia, quae exhibetur
+              ali<lb ed="#D" n="89" break="no"/>cui propter aliquam excellentiam, fama autem vt
+              <lb ed="#D" n="90"/>definiunt Theologi ex Ambrosio, est clara cum
+              lau<lb ed="#D" n="91" break="no"/>de notitia, vel illustris dignitatis status, moribus, &amp;
+              <lb ed="#D" n="92"/>vita comprobatus, vt definiuit gl. in ca. super vestra
+              <lb ed="#D" n="93"/>de cohabi. cleric. &amp; mulierum. Ex quo sequitur, quod
+              <lb ed="#D" n="94"/>aliquando potest esse honor sine fama, vt patet in co,
+              <lb ed="#D" n="95"/>qui habet aliquam excellentiam, &amp; dignitatem
+              ra<lb ed="#D" n="96" break="no"/>tione cuius ei exhibetur honor, sinistra tamen de
+              il<lb ed="#D" n="97" break="no"/>lo habetur aestimatio. Potest etiam esse aliquando
+              <lb ed="#D" n="98"/>fama sine honore, vt patet in aliquibus viris, qui
+              ha<lb ed="#D" n="99" break="no"/>bent optimam aestimationem in populo, qui tamen
+              <lb ed="#D" n="100"/>nullam habent dignitatem neque excellentiam. Ex
+              <lb ed="#D" n="101"/>quo concluditur definitio contumeliae.
+              Contume<lb ed="#D" n="102" break="no"/>lia est iniuria, qua obijcitur peccatum aliquod,
+              co<lb ed="#D" n="103" break="no"/>ram &amp; in praesentia eius, cui irrogatur iniuria, vt
+              <lb ed="#D" n="104"/>cum dicitur alicui, fur.
+            </p>
+            <div xml:id="dbzsth-d20k67-Dd1e302">
+              <head xml:id="dbzsth-d20k67-Hd1e304">Dubium 1</head>
+              <head xml:id="dbzsth-d20k67-Hd1e306" type="question-title">An contumelia sit gravius peccatum quam detractio</head>
+              <p xml:id="dbzsth-d20k67-d1e309">
+                <lb ed="#D" n="105"/><milestone ed="#D" unit="p" rend="indent"/> Dubium est circa istam diffinitionem an
+                contu<lb ed="#D" n="106" break="no"/>melia sit grauius peccatum, quam detractio. Soto l.
+                <lb ed="#D" n="107"/>5. de Iustit. q. 10 art. 2. dicit contumeliam per se
+                lo<lb ed="#D" n="108" break="no"/>quedo esse grauius peccatum detractione, quae
+                sen<lb ed="#D" n="109" break="no"/>tentia probatur his argumentis. Primo autoritate D.
+                <lb ed="#D" n="110"/>Th. inf. quaest. 7 2. art. 2. ad secundum. Vbi expresse
+                <lb ed="#D" n="111"/>dicit contumeliam esse grauius peccatum
+                detractio<lb ed="#D" n="112" break="no"/>ne, sicut rapina est grauius peccatum, quam furtum:
+                <lb ed="#D" n="113"/>ergo contumelia simpliciter, &amp; secundum se, est
+                <lb ed="#D" n="114"/>grauius peccatum detractione. Secundo arguitur.
+                <lb ed="#D" n="115"/>Sicut se habet rapina ad furtum, sic se habet
+                contu<lb ed="#D" n="116" break="no"/>melia ad detractionem, sicuti enim raptor per vim
+                <lb ed="#D" n="117"/>aufert bona alterius, fur vero per fraudem: ita
+                con<lb ed="#D" n="118" break="no"/>tumeliosus per vim aufert honorem: detractor vero
+                <lb ed="#D" n="119"/>per fraudem aufert famam: sed rapina maius, &amp;
+                gra<lb ed="#D" n="120" break="no"/>uius peccatum est, quam furtum: ergo similiter
+                con<lb ed="#D" n="121" break="no"/>tumelia. Minor argumenti asseritur aD. Thom.
+                su<lb ed="#D" n="122" break="no"/>pra, quaest. 66. art. 4
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e352">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Honor, &amp; fama sunt obiecta
+                <lb ed="#D" n="124"/>materialia contumeliae &amp; detractionis, obiecta vero
+                <lb ed="#D" n="125"/>formalia fant rationes inuoluntarij vnde sumitur
+                <lb ed="#D" n="126"/>iniustitia: sed maior ratio inuoluat arij est in
+                contu<lb ed="#D" n="127" break="no"/>melia, quam in detractione: ergo grauior iniuria.
+                <lb ed="#D" n="128"/>Minor probatur. Nam in contumelia est violentia,
+                <pb ed="#D" n="258"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>in detractione vero fraus, &amp; dolus. Et confirmatur
+                <lb ed="#D" n="2"/>In eadem re materiali, scilicet in acceptione eiusdem
+                <lb ed="#D" n="3"/>rei potest esse diuersa ratio formalis, vt patet in
+                fur<lb ed="#D" n="4" break="no"/>to &amp; rapina, quae quidem non oritur nisi ex
+                diuer<lb ed="#D" n="5" break="no"/>sa ratione inuoluntarij: ergo ratio inuoluntarij est
+                <lb ed="#D" n="6"/>ratio formalis iniustitiae. In huius rei
+                expofitio<lb ed="#D" n="7" break="no"/>ne, sit
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e388">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="centred"/> CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e395">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Contumelia &amp; detractio secundum se habent
+                <lb ed="#D" n="10"/>se sicut excedens, &amp; excessum. Quantum ad
+                mo<lb ed="#D" n="11" break="no"/>dum excedit contumelia, &amp; exceditur detractio:
+                <lb ed="#D" n="12"/>quantum ad obiectum excedit secundum se
+                detra<lb ed="#D" n="13" break="no"/>ctio simpliciter tamen &amp; absolute loquendo,
+                gra<lb ed="#D" n="14" break="no"/>uius peccatum est detractio, quam contumelia.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e412">
+                <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Explicatur conclusio. In quolibet habitu
+                possu<lb ed="#D" n="16" break="no"/>mus duo considerare, &amp; rem ipsam in quam tendit
+                <lb ed="#D" n="17"/>habitus, &amp; modum. Dicimus ergo, quod si
+                conside<lb ed="#D" n="18" break="no"/>retur res in quam tendit detractio &amp; contumelia,
+                <lb ed="#D" n="19"/>detractio grauius peccatum est, quam contumelia,
+                <lb ed="#D" n="20"/>destruit enim famam, quae excellentius bonum est,
+                <lb ed="#D" n="21"/>quam honor, &amp; reuerentia, quae destruitur per
+                con<lb ed="#D" n="22" break="no"/>tumeliam. Et hoc patet etiam exemplis in scientijs
+                <lb ed="#D" n="23"/>naturalibus, v. g. Logica perfectior scientia est
+                quan<lb ed="#D" n="24" break="no"/>tum ad modum, quam Theologia pro isto statu:
+                <lb ed="#D" n="25"/>Theologia vero perfectior scientia est ex parte
+                ob<lb ed="#D" n="26" break="no"/>iecti, &amp; simpliciter, &amp; absolute. Haec conclusio
+                ha<lb ed="#D" n="27" break="no"/>bet tres partes. Prima pars probatur. Contumelia
+                <lb ed="#D" n="28"/>est laesio honoris, detractio vero est laesio famae: sed
+                <lb ed="#D" n="29"/>laesio honoris per se fit per apertam violentiam,
+                lae<lb ed="#D" n="30" break="no"/>sio vero famae fit per se occulte, &amp; secrete: ergo
+                pe<lb ed="#D" n="31" break="no"/>iorem modum habet contumelia, quam detractio.
+                Pa<lb ed="#D" n="32" break="no"/>tet consequentia. Nam in iniurijs inferendis grauior
+                <lb ed="#D" n="33"/>modus est violentia, quam fraus, &amp; dolus. Et
+                con<lb ed="#D" n="34" break="no"/>firmatur. Nam Diu. Thom. 1. 2. q 6. dicit, quod
+                <lb ed="#D" n="35"/>magis repugnat principio voluntario violentia,
+                <lb ed="#D" n="36"/>quam fraus, &amp; dolus: quoniam magis repugnat
+                <lb ed="#D" n="37"/>principio voluntarij, scilicet voluntati: sed in
+                con<lb ed="#D" n="38" break="no"/>tumelia est manifesta violentia, in detractione
+                ve<lb ed="#D" n="39" break="no"/>ro est fraus, &amp; dolus: ergo quantum ad modum
+                ex<lb ed="#D" n="40" break="no"/>cedit contumelia. Secundo. Maior contemptus est
+                <lb ed="#D" n="41"/>in contumelia, quam in detractione: ergo
+                contu<lb ed="#D" n="42" break="no"/>melia excedit detractionem quantum ad modum.
+                <lb ed="#D" n="43"/>Secunda pars conclusionis probatur. Nam
+                detra<lb ed="#D" n="44" break="no"/>ctio versatur circa nobilius, &amp; principalius
+                obie<lb ed="#D" n="45" break="no"/>ctum, versatur enim circa famam, contumelia vero
+                <lb ed="#D" n="46"/>circa honorem: ergo detractio excedit contumeliam
+                <lb ed="#D" n="47"/>ex parte obiecti: quod vero fama melius bonum sit,
+                <lb ed="#D" n="48"/>quam honor non indiget probatione. Tertia pars
+                <lb ed="#D" n="49"/>probatur. Illud peccatum contra proximum est
+                gra<lb ed="#D" n="50" break="no"/>uius, quod aufert maius bonum, &amp; infert maius
+                dan<lb ed="#D" n="51" break="no"/>num: sed detractio aufert maius bonum, &amp; infert
+                <lb ed="#D" n="52"/>maius damnum, quam contumelia: est ergo grauius
+                <lb ed="#D" n="53"/>peccatum. Minor patet, ex eo quod fama, quae per
+                <lb ed="#D" n="54"/>detractionem aufertur, maius bonum est, quam
+                ho<lb ed="#D" n="55" break="no"/>nor, qui per contumeliam aufertur.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e504">
+                <lb ed="#D" n="56"/><milestone ed="#D" unit="p" rend="indent"/> Secundo D. Thom. infra qu: 74. art. 2.
+                pro<lb ed="#D" n="57" break="no"/>bat susurrationem esse grauius peccatum, quam
+                <lb ed="#D" n="58"/>detractionem, &amp; contumeliam: quoniam aufert
+                <lb ed="#D" n="59"/>amicitiam, quae maius bonum est, quam fama, &amp;
+                <lb ed="#D" n="60"/>honor, quae auferuntur per detractionem, &amp;
+                con<lb ed="#D" n="61" break="no"/>tumeliam: licet contumelia per se habeat adiunctam
+                <lb ed="#D" n="62"/>violentiam.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e523">
+                <lb ed="#D" n="63"/><milestone ed="#D" unit="p" rend="indent"/> Vltimo. Homicidium est grauius peccatum
+                quan<lb ed="#D" n="64" break="no"/>tumuis fiat occulte, &amp; per fraudem, quam
+                contume<lb ed="#D" n="65" break="no"/>lia: quoniam aufert vitam, quae maius bonum est
+                <lb ed="#D" n="66"/>quam honor, licet contumelia habeat adiunctum
+                <lb ed="#D" n="67"/>peiorem modum, &amp; maiorem contemptum, &amp;
+                vio<lb ed="#D" n="68" break="no"/>lentiam: ergo, &amp;c.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e540">
+                Ad argumenta in contrarium.
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>Ad primum respondetur, quod D. Tho. est
+                intelli<lb ed="#D" n="70" break="no"/>gendus, quod contumelia est grauius peccatum
+                <lb ed="#D" n="71"/>quantum ad modum. Haec vero intelligentia
+                colli<lb ed="#D" n="72" break="no"/>gitur manifeste ex eius verbis, subdit enim statim
+                <lb ed="#D" n="73"/>in quantum fit cum maiori contemptu. Hinc fit
+                <lb ed="#D" n="74"/>quod si idem peccatum obijciatur in praesentia, &amp;
+                <lb ed="#D" n="75"/>proferatur in absentia, caeteris paribus, grauius
+                pec<lb ed="#D" n="76" break="no"/>catum est obijcere illi peccatum in praesentia,
+                quo<lb ed="#D" n="77" break="no"/>niam idem est detrimentum, &amp; in praesentia fit cum
+                <lb ed="#D" n="78"/>maiori contemptu, &amp; violentia.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e566">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur,
+                argumentumcon<lb ed="#D" n="80" break="no"/>uincere, quod contumelia excedit detractionem,
+                <lb ed="#D" n="81"/>quantum ad modum, non tamen simpliciter, &amp;
+                <lb ed="#D" n="82"/>absolute.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e579">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Secundo respondetur nego consequentiam &amp;
+                <lb ed="#D" n="84"/>differentia est quoniam in rapina, &amp; furto idem
+                <lb ed="#D" n="85"/>damnum est, neque est aliquis excessus specificus ex
+                <lb ed="#D" n="86"/>parte damni, qui possit maiorem grauitatem
+                speci<lb ed="#D" n="87" break="no"/>ficam tribuere, sed solum est excessus ex parte
+                mo<lb ed="#D" n="88" break="no"/>di: at in contumelia, &amp; in detractione, excessus
+                spe<lb ed="#D" n="89" break="no"/>cificus est ex parte damni, damnificat enim in
+                maio<lb ed="#D" n="90" break="no"/>ri, &amp; nobiliori bono detractor quam
+                contumelio<lb ed="#D" n="91" break="no"/>sus, quia iste in honore, ille vero in fama, quae maius
+                <lb ed="#D" n="92"/>bonum est, damnificat.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e604">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod iniustitia
+                specifi<lb ed="#D" n="94" break="no"/>catur tanquam a ratione formali ab iniusto, quod est
+                <lb ed="#D" n="95"/>obiectum formale iniustitie, sicuti iustitia
+                specifica<lb ed="#D" n="96" break="no"/>tur a iusto, non tamen a voluntario. Vnde vbi fuerit
+                <lb ed="#D" n="97"/>maior ratio iniusti, maior iniustitia erit, non
+                ve<lb ed="#D" n="98" break="no"/>ro vbi fuerit maior ratio inuoluntarij. Secundo
+                re<lb ed="#D" n="99" break="no"/>spondetur, quod in virtutibus, &amp; habitibus non
+                <lb ed="#D" n="100"/>solum debemus attendere ad rationem formalem,
+                <lb ed="#D" n="101"/>verum etiam ad rationem materialem, quoniam
+                <lb ed="#D" n="102"/>ex his duabus rationibus conflatur veluti
+                vni<lb ed="#D" n="103" break="no"/>ca integra ratio obiecti, a qua sumitur perfectio
+                ha<lb ed="#D" n="104" break="no"/>bitus. Verbi gratia, Logica, vel metaphysica habent
+                <lb ed="#D" n="105"/>eandem rationem formalem sub qua, scilicet
+                ean<lb ed="#D" n="106" break="no"/>dem abstractionem: differunt tamen in rationibus,
+                <lb ed="#D" n="107"/>quae sunt veluti materiales respectu alterius
+                ratio<lb ed="#D" n="108" break="no"/>nis. Nihilominus perfectior est simpliciter, &amp;
+                ab<lb ed="#D" n="109" break="no"/>solute metaphysica, &amp; physica, quam logica:
+                quo<lb ed="#D" n="110" break="no"/>niam ratio integra obiecti, perfectior est. ita
+                dicen<lb ed="#D" n="111" break="no"/>dum est in praesenti, quod licet contumelia
+                excede<lb ed="#D" n="112" break="no"/>ret quantum ad rationem formalem detractionem.
+                <lb ed="#D" n="113"/>Detractio tamen excedit contumeliam quantum
+                <lb ed="#D" n="114"/>ad rationem integram, &amp; perfectam, quae conflatur
+                <lb ed="#D" n="115"/>ex ratione inuoluntarij, cum detrimento in fama: in
+                <lb ed="#D" n="116"/>contumelia vero conflatur ex ratione inuoluntarij
+                <lb ed="#D" n="117"/>cum damno in honore.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e662">
+                Ad confirmationem
+                respon<lb ed="#D" n="118" break="no"/>detur, quod ratio iniustitiae in contumelia, &amp;
+                detra<lb ed="#D" n="119" break="no"/>ctione desumitur ex ratione formali iniusti, sicuti
+                <lb ed="#D" n="120"/>iam diximus.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d20k67-Dd1e672">
+              <head xml:id="dbzsth-d20k67-Hd1e674">Dubium 2</head>
+              <head xml:id="dbzsth-d20k67-Hd1e676" type="question-title">An de ratione contumeliae sit quod fiat coram et in praesentia</head>
+              <p xml:id="dbzsth-d20k67-d1e679">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Aliud dubium est, an de ratione contumeliae
+                <lb ed="#D" n="122"/>sit, quod fiat coram, &amp; in praesentia? Et videtur,
+                <lb ed="#D" n="123"/>quod sic. Primo. Nam de ratione contumeliae est.
+                <lb ed="#D" n="124"/>quod sit aperta, &amp; manifesta iniuria: non potest
+                <lb ed="#D" n="125"/>autein esse aperta, &amp; manifesta iniuria, nisi fiat
+                co<lb ed="#D" n="126" break="no"/>ram, &amp; in praesentia, ergo. Secundo, hoc differt
+                <lb ed="#D" n="127"/>inter contumeliam &amp; detractionem, quod
+                contu<lb ed="#D" n="128" break="no"/>melia fit per manifestam violentiam, detractio
+                ve<lb ed="#D" n="129" break="no"/>ro per fraudem. Item detractio fit secrete &amp; in
+                oc<lb ed="#D" n="130" break="no"/>culto: contumelia vero manifeste &amp; in praesentia:
+                <lb ed="#D" n="131"/>ergo contumelia in sua ratione formali
+                impor<lb ed="#D" n="132" break="no"/>tat, quod fiat coram, &amp; in praesentia. In
+                con<lb ed="#D" n="133" break="no"/>trarium est, quod multi contumelias faciunt in
+                <lb ed="#D" n="134"/>absentia.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e713">
+                <lb ed="#D" n="135"/><milestone ed="#D" unit="p" rend="indent"/> Iu huius rei expositione notandum est primo,
+                <lb ed="#D" n="136"/>quod bonitas vel malitia in actibus moralibus
+                con<lb ed="#D" n="137" break="no"/>sideranda est ex intentione, quae est radix bonitatis,
+                <lb ed="#D" n="138"/>vel malitiae quae est in ipsis actibus, vt docet D. Tho.
+                <pb ed="#D" n="259"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>in 2. 2. q. 1e. att. 4. Secundo est notandum, quod
+                <lb ed="#D" n="2"/>contumelia directe machinatur contra honorem
+                <lb ed="#D" n="3"/>alterius, vnde illa sola iniuria meretur nomen
+                con<lb ed="#D" n="4" break="no"/>tumeliae, quae per se, &amp; directe tendit contra
+                hono<lb ed="#D" n="5" break="no"/>rem alterius.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e740">
+                <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> His positis ad quaestionem respondetur hac
+                <lb ed="#D" n="7"/>conclusione. Contumelia per se &amp; ex intentione fit
+                <lb ed="#D" n="8"/>in praesentia. Probatur, nam qui ex intentione, &amp; per
+                <lb ed="#D" n="9"/>se profert peccatum in absentia, non audens
+                pro<lb ed="#D" n="10" break="no"/>ferre in presentia, reueretur personam illius, &amp; non
+                <lb ed="#D" n="11"/>tendit directe contra eius honorem: qui vero
+                pro<lb ed="#D" n="12" break="no"/>fert peccatum per se ex intentione in praesentia,
+                <lb ed="#D" n="13"/>non reueretur personam illius, &amp; directe rendir
+                <lb ed="#D" n="14"/>contra honorem: ergo iste talis solum est
+                contume<lb ed="#D" n="15" break="no"/>liosus. Vnde D. Thom. in artic. dicit, contumeliam
+                <lb ed="#D" n="16"/>esse, deducere peccatum alicuius in notitiam sui
+                <lb ed="#D" n="17"/>&amp; aliorum. Notandum tamen est, quod deducere
+                <lb ed="#D" n="18"/>peccatum alicuius in praesentia, contingit
+                triplici<lb ed="#D" n="19" break="no"/>ter. Primo personaliter videntes, vel audientes
+                con<lb ed="#D" n="20" break="no"/>tumeliam. Secundo modo literis, vel libello,
+                de<lb ed="#D" n="21" break="no"/>ducendo in eius notitiam. Tertio modo signis, vel
+                <lb ed="#D" n="22"/>verbis, in absentia quidem per accidens: ex
+                inten<lb ed="#D" n="23" break="no"/>tione tamen, &amp; per se in praesentia.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e784">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Secundo est notandum cum Caietano hic, quod
+                <lb ed="#D" n="25"/>cum contumeliosus importet manifestum
+                conui<lb ed="#D" n="26" break="no"/>tiatorem, hinc est, quod cum contumelia fit coram,
+                <lb ed="#D" n="27"/>&amp; in praesentia personaliter, tunc habet veram, &amp;
+                <lb ed="#D" n="28"/>perfectam rationem contumeliae: cum vero fit in
+                <lb ed="#D" n="29"/>absentia per accidens, habet veram rationem
+                con<lb ed="#D" n="30" break="no"/>tumelie non tamen ita perfectam. Ex hoc infertur,
+                <lb ed="#D" n="31"/>quod autor libelli infamatorij non solam peccat
+                <lb ed="#D" n="32"/>peccatum iniustitiae contra famam: verum
+                saepenu<lb ed="#D" n="33" break="no"/>mero peccatum contumeliae contra honorem.
+                <lb ed="#D" n="34"/>Nam deducit peccatum in notitiam sui &amp; aliorum.
+                <lb ed="#D" n="35"/>Quomodo vero sit facienda restitutio. Vide supra.
+                <lb ed="#D" n="36"/>quaestion. 62. articul. 2. circa solutionem ad
+                secun<lb ed="#D" n="37" break="no"/>dum, &amp; tertium. Ex his patet ad argumenta in
+                <lb ed="#D" n="38"/>contrarium.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d20k67-Dd1e824">
+          <head xml:id="dbzsth-d20k67-Hd1e826">Articulus 2</head>
+          <head xml:id="dbzsth-d20k67-Hd1e828" type="question-title">Utrum contumelia, seu convitium, sit peccatum mortale</head>
+          <p xml:id="dbzsth-d20k67-d1e831">
+            <lb ed="#D" n="39"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="40"/>Ftrum contumelia, seu conuitium, fit
+            <lb ed="#D" n="41"/>peccatum mortale?
+          </p>
+          <div xml:id="dbzsth-d20k67-Dd1e840">
+            <head xml:id="dbzsth-d20k67-Hd1e842">Summa textus</head>
+            <p xml:id="dbzsth-d20k67-d1e844">
+              <lb ed="#D" n="42"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d20k67-d1e849">
+              <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Contumelia est peccatum mortale ex
+              ge<lb ed="#D" n="44" break="no"/>nere suo: quoniam ladit in bono honoris.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d20k67-Dd1e858">
+            <head xml:id="dbzsth-d20k67-Hd1e860">Commentarium</head>
+            <p xml:id="dbzsth-d20k67-d1e862">
+              <lb ed="#D" n="45"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-d20k67-d1e867">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="initial"/> Notandum est primo: quod licet contumelia
+              <lb ed="#D" n="47"/>ex genere suo sit peccatum mortale: potest
+              <lb ed="#D" n="48"/>tamen esse veniale, vel ex imperfectione actus, &amp;
+              <lb ed="#D" n="49"/>libertatis, vel ex leuitate materiae, eo quod est in
+              <lb ed="#D" n="50"/>minimo, vel quia est contumelia materialiter.
+              Con<lb ed="#D" n="51" break="no"/>tumelia materialis vocatur, quando dicitur non
+              de<lb ed="#D" n="52" break="no"/>honestandi gratia, nisi sit crassa ignorantia, vel
+              ne<lb ed="#D" n="53" break="no"/>gligentia, vel notabiliter laedat proximum. Tunc
+              <lb ed="#D" n="54"/>enim erit peccatum mortale.
+            </p>
+            <p xml:id="dbzsth-d20k67-d1e890">
+              <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est, quod contumeliae
+              iu<lb ed="#D" n="56" break="no"/>dicandae sunt ex intentione, sicut omnia alia
+              pecca<lb ed="#D" n="57" break="no"/>ta, quae consistunt in verbis, verba enim non
+              ha<lb ed="#D" n="58" break="no"/>bent rationem contumeliae quatenus soni quidam:
+              <lb ed="#D" n="59"/>sed quatenus exprimunt conceptum. Habent autem
+              <lb ed="#D" n="60"/>virtutem significandi ex intentione: ergo ex
+              inten<lb ed="#D" n="61" break="no"/>tione iudicandae sunt.
+            </p>
+            <p xml:id="dbzsth-d20k67-d1e909">
+              <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Tertio notandum est, quod omnes
+              contume<lb ed="#D" n="63" break="no"/>liae sunt eiusdem speciei: quoniam honores sunt
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="64"/>eiusdem speciei: explicare tamen oportet in
+              con<lb ed="#D" n="65" break="no"/>fessione contumeliam in particulari. Nam vt
+              con<lb ed="#D" n="66" break="no"/>stat ex materia de poenitentia, non solum sunt
+              <lb ed="#D" n="67"/>confitendae circunstantiae variantes speciem: sed
+              <lb ed="#D" n="68"/>etiam aggrauantes notabiliter intra eandem
+              spe<lb ed="#D" n="69" break="no"/>ciem.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d20k67-Dd1e934">
+          <head xml:id="dbzsth-d20k67-Hd1e936">Articulus 3</head>
+          <head xml:id="dbzsth-d20k67-Hd1e938" type="question-title">Utrum aliquis debeat contumelias sibi illatas sustinere</head>
+          <p xml:id="dbzsth-d20k67-d1e941">
+            <lb ed="#D" n="70"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="71"/>Vtrum aliquis debeat contumelias sibi
+            <lb ed="#D" n="72"/>illatas sustinere?
+          </p>
+          <div xml:id="dbzsth-d20k67-Dd1e950">
+            <head xml:id="dbzsth-d20k67-Hd1e952">Summa textus</head>
+            <p xml:id="dbzsth-d20k67-d1e954">
+              <lb ed="#D" n="73"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d20k67-d1e959">
+              <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Vnusquisque debet habere animum
+              <lb ed="#D" n="75"/>paratum ad contumelias sustinendas, quando
+              fue<lb ed="#D" n="76" break="no"/>rit expediens.
+            </p>
+          </div>
+          <div xml:id="dbzsth-d20k67-Dd1e970">
+            <head xml:id="dbzsth-d20k67-Hd1e972">Commentarium</head>
+            <p xml:id="dbzsth-d20k67-d1e974">
+              <lb ed="#D" n="77"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-d20k67-Dd1e979">
+              <head xml:id="dbzsth-d20k67-Hd1e981">Dubium 1</head>
+              <head xml:id="dbzsth-d20k67-Hd1e983" type="question-title">An liceat offenso aliam contumeliam obicere contumelianti ad repellendam priorem</head>
+              <p xml:id="dbzsth-d20k67-d1e986">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est in articulo. An liceat offenso aliam
+                <lb ed="#D" n="79"/>contumeliam obijcere contumelianti ad
+                re<lb ed="#D" n="80" break="no"/>pellendam priorem contumeliam? Supponendum
+                <lb ed="#D" n="81"/>est in primis, quod obijcere contumeliam ei, qui
+                <lb ed="#D" n="82"/>prius intulit, animo impatienti, &amp; vindictae gratia,
+                <lb ed="#D" n="83"/>non est licitum, sicuti non est licitum percutere
+                <lb ed="#D" n="84"/>eum, qui prius percussit. Ratio est. Nam illud est
+                <lb ed="#D" n="85"/>vindicta, nulli autem est licitum vindicare propria
+                <lb ed="#D" n="86"/>auctoritate.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e1009">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> In hac parte est certa conclusio. Licitum est
+                ver<lb ed="#D" n="88" break="no"/>bis defendere proprium honorem, siue crimen,
+                <lb ed="#D" n="89"/>quod obijcitur sit verum, siue falsum, etiamsi
+                cri<lb ed="#D" n="90" break="no"/>men, quod ego obijcio, occultum sit. Probatur
+                <lb ed="#D" n="91"/>conclusio. Licet factis defendere propriam vitam,
+                <lb ed="#D" n="92"/>famam, honorem, imo censum, etiamsi inde
+                se<lb ed="#D" n="93" break="no"/>quatur mors aggressoris, vt dictum est supra quaest.
+                <lb ed="#D" n="94"/>04. articul. 7. ergo licet verbis defendere proprium
+                <lb ed="#D" n="95"/>honorem, etiamsi inde sequatur dehonoratio
+                al<lb ed="#D" n="96" break="no"/>terius. Item probatur omnibus argumentis,
+                qui<lb ed="#D" n="97" break="no"/>bus supra quaestio. 70. articul. 3. probatum est,
+                es<lb ed="#D" n="98" break="no"/>se licitum obijcere verum crimen licet occultum
+                <lb ed="#D" n="99"/>testi testificanti falsum, vel verum contra
+                ordi<lb ed="#D" n="100" break="no"/>nem iuris.
+              </p>
+            </div>
+            <div xml:id="dbzsth-d20k67-Dd1e1044">
+              <head xml:id="dbzsth-d20k67-Hd1e1046">Dubium 2</head>
+              <head xml:id="dbzsth-d20k67-Hd1e1048" type="question-title">An obicere falsum crimen ad infirmandam fidem illius qui me dehonestavit sit peccatum mortale</head>
+              <p xml:id="dbzsth-d20k67-d1e1051">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Difficilius tamen dubitatur, An obijcere
+                fal<lb ed="#D" n="102" break="no"/>sum crimen ad infirmandam fidem illius, qui me
+                <lb ed="#D" n="103"/>dehonestauit, sit peccatum mortale ex genere suo
+                <lb ed="#D" n="104"/>contra iustitiam, an vero tantum veniale
+                menda<lb ed="#D" n="105" break="no"/>cij? Soto libro 5. de iustitia, quaest. 9. art. 3. expresse
+                <lb ed="#D" n="106"/>tenet esse peccatum mortale ex genere suo contra
+                <lb ed="#D" n="107"/>iustitiam, &amp; esse mendacium perniciosum.
+                Proba<lb ed="#D" n="108" break="no"/>tur haec sententia his argumentis. Primo.
+                Menda<lb ed="#D" n="109" break="no"/>cium perniciosum est peccatum mortale ex
+                gene<lb ed="#D" n="110" break="no"/>re suo contra iustitiam, &amp; in materia graui est
+                pec<lb ed="#D" n="111" break="no"/>catum mortale actu: sed obijcere falsum crimen est
+                <lb ed="#D" n="112"/>mendacium perniciosum, laedit enim famam
+                pro<lb ed="#D" n="113" break="no"/>ximi, ergo. Secundo. Qui obijcit falsum crimen
+                <lb ed="#D" n="114"/>non se defendit cum moderamine inculpatae
+                tute<lb ed="#D" n="115" break="no"/>lae, ergo peccat mortaliter contra iustitiam.
+                Antece<lb ed="#D" n="116" break="no"/>dens probatur. Nam mendacium cum intrinsece
+                <lb ed="#D" n="117"/>sit malum, non potest esse medium
+                proportio<lb ed="#D" n="118" break="no"/>natum ad defensionem proprij honoris. Item haec
+                <lb ed="#D" n="119"/>sententia probatur omnibus argumentis, quibus
+                su<lb ed="#D" n="120" break="no"/>pra probatum est esse peccatum contra iustitiam,
+                <lb ed="#D" n="121"/>obijcere falsum crimen testi testificanti falsum, vel
+                <lb ed="#D" n="122"/>contra ordinem iuris. Pro explicatione est
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e1102">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e1108">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Probabile est, &amp; verosimile, quod ohijcere
+                fal<pb ed="#D" n="260"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>sum crimen in tali casu sit mendacium perniciosum,
+                <lb ed="#D" n="2"/>&amp; peccatum mortale contra iustitiam ex genere
+                <lb ed="#D" n="3"/>suo. Haec conclusio probatur, tum argumentis
+                fa<lb ed="#D" n="4" break="no"/>ctum, tum etiam auctoritate Magistri Soto.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e1126">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="initial"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="6"/>Probabilius, &amp; verosimilis est, quod obijcere
+                <lb ed="#D" n="7"/>falsum crimen in tali casu est peccatum veniale mendaci
+                <lb ed="#D" n="8"/>non tamen est peccatum mortale contra iustitiam, neque
+                <lb ed="#D" n="9"/>est mendacium perniciosum. Prima pars est clara, &amp;
+                <lb ed="#D" n="10"/>manifesta: mendacium enim habet intrinsecam malitiam,
+                <lb ed="#D" n="11"/>a qua neque per diuinam potentiam separati potest,
+                <lb ed="#D" n="12"/>neque aliqua causa honestari. Secunda pars probatur
+                <lb ed="#D" n="13"/>omnibus argumentis, quibus supra in quaest. 70. ar.
+                <lb ed="#D" n="14"/>3. probatum est tanquam probabilius, &amp;
+                verosimi<lb ed="#D" n="15" break="no"/>lius, quod obijcere falsum crimen ad repellendam
+                <lb ed="#D" n="16"/>iniuriam testis testificantis falsum, vel contra
+                ordi<lb ed="#D" n="17" break="no"/>nem iuris, tantum est peccatum mendacij, neque
+                a<lb ed="#D" n="18" break="no"/>liquam continet iniuriam, &amp; est tantum
+                menda<lb ed="#D" n="19" break="no"/>cium officiosum. Ex illis enim argumentis
+                manife<lb ed="#D" n="20" break="no"/>ste sequitur nostra conclusio. Nam ille testis, qui
+                <lb ed="#D" n="21"/>obijcit contumeliam, vel obijcit falsum crimen, vel
+                <lb ed="#D" n="22"/>verum contra ordinem iuris, facit iniuriam reo:
+                ne<lb ed="#D" n="23" break="no"/>mo enim habet ius ad inferendam contumeliam
+                al<lb ed="#D" n="24" break="no"/>teri: ergo tunc reus defendendo se illo modo non
+                <lb ed="#D" n="25"/>peccat mortaliter. Item omnes doctores conueniunt
+                <lb ed="#D" n="26"/>in hoc, quod interrogatus contra ordinem iuris, non
+                <lb ed="#D" n="27"/>peccat contra iustitiam, si neget veritatem, sed
+                so<lb ed="#D" n="28" break="no"/>lum contra veracitatem, &amp; est mendacium
+                officio<lb ed="#D" n="29" break="no"/>sum non perniciosum, etiamsi inde sequatur
+                ali<lb ed="#D" n="30" break="no"/>quando infamia accusatoris: ergo idem omnino
+                <lb ed="#D" n="31"/>erit in nostro casu.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e1188">
+                <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta in contrarium. Ad primum
+                <lb ed="#D" n="33"/>respondetur, tale mendacium non esse
+                pernicio<lb ed="#D" n="34" break="no"/>sam, sed tantum officiosum, quod declaratum est
+                <lb ed="#D" n="35"/>supra loco allegato, &amp; patet manifeste: quoniam per
+                <lb ed="#D" n="36"/>tale mendacium ego non laedo famam alterius, sed
+                <lb ed="#D" n="37"/>tantum defendo proprium honorem.
+              </p>
+              <p xml:id="dbzsth-d20k67-d1e1205">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, quod hic tantum
+                <lb ed="#D" n="39"/>asserimus, quod iste talis non peccat contra
+                iusti<lb ed="#D" n="40" break="no"/>tiam, &amp; in ordine ad iustitiam nullam malitiam
+                <lb ed="#D" n="41"/>continet: continet tamen malitiam mendacij, quae
+                <lb ed="#D" n="42"/>veluti per accidens se habet respectu iustitiae.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-d20k67-Dd1e1222">
+          <head xml:id="dbzsth-d20k67-Hd1e1224">Articulus 4</head>
+          <head xml:id="dbzsth-d20k67-Hd1e1226" type="question-title">Utrum contumelia oriatur ex ira</head>
+          <p xml:id="dbzsth-d20k67-d1e1229">
+            <lb ed="#D" n="43"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="44"/>Vtrum contumelia oriatur ex ira?
+          </p>
+          <div xml:id="dbzsth-d20k67-Dd1e1236">
+            <head xml:id="dbzsth-d20k67-Hd1e1238">Summa textus</head>
+            <p xml:id="dbzsth-d20k67-d1e1240">
+              <lb ed="#D" n="45"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-d20k67-d1e1245">
+              <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 91</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 91</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="445"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2isjy"><!-- p1q91 -->
+        <head xml:id="dbzsth-b2isjy-Hd1e101">Quaestio 91</head>
+        <head xml:id="dbzsth-b2isjy-Hd1e103" type="question-title">De productione corporis primi hominis</head>
+        <p xml:id="dbzsth-b2isjy-d1e106">
+          <lb ed="#D" n="87"/>QVAESTIO XCI.
+          <lb ed="#D" n="88"/>De productione corporis
+          <lb ed="#D" n="89"/>primi hominis.
+        </p>
+        <p xml:id="dbzsth-b2isjy-d1e115">
+          <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est de productione
+          <lb ed="#D" n="91"/>corporis primi hominis.
+        </p>
+        <div xml:id="dbzsth-b2isjy-Dd1e123">
+          <head xml:id="dbzsth-b2isjy-Hd1e125">Articulus 1</head>
+          <head xml:id="dbzsth-b2isjy-Hd1e127" type="question-title">Utrum corpus primi hominis sit de limo terrae</head>
+          <p xml:id="dbzsth-b2isjy-d1e130">
+            <lb ed="#D" n="92"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="93"/>Vtrum corpus primi hominis sit de limo terrae?
+          </p>
+          <div xml:id="dbzsth-b2isjy-Dd1e137">
+            <head xml:id="dbzsth-b2isjy-Hd1e139">Summa textus</head>
+            <p xml:id="dbzsth-b2isjy-d1e141">
+              <lb ed="#D" n="94"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e146">
+              <lb ed="#D" n="95"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2isjy-Dd1e153">
+            <head xml:id="dbzsth-b2isjy-Hd1e155">Commentarium</head>
+            <p xml:id="dbzsth-b2isjy-d1e157">
+              <lb ed="#D" n="96"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e162">
+              <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="initial"/> Notandum est primo conclusionem huius
+              ar<lb ed="#D" n="98" break="no"/>ticuli esse certam secundum fidem, vt constat
+              <lb ed="#D" n="99"/>ex Genc. 2. &amp; ex illo Sap. 10. Eduxit illum e limo
+              <lb ed="#D" n="100"/>terrae. Et Ecclesiastici. 7. Deus creauit de terra
+              ho<lb ed="#D" n="101" break="no"/>minem. Quae veritas confirmatur ex communi
+              con<lb ed="#D" n="102" break="no"/>sensu Ecclesiae &amp; Sanctorumi
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e179">
+              <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Secundo nota, quod in illo Genes a. lectio 70.
+              <lb ed="#D" n="104"/>Interpretum habet: Formauit Deus hominem de
+              <lb ed="#D" n="105"/>puluere terrae. Et ita legit D. Ambr. super Psalm.
+              <lb ed="#D" n="106"/>118. Sermone io. in illa verba. Manus tuae
+              fece<lb ed="#D" n="107" break="no"/>runt me &amp; plasmauerunt me, &amp;c. &amp; D. August. 12
+              <lb ed="#D" n="108"/>de ciuitate Dei cap. 23 &amp; congruit ista lectio cum
+              <lb ed="#D" n="109"/>eo, quod sequitur ibidem. Quia puluis es, &amp; in
+              <lb ed="#D" n="110"/>puluerem reuerteris. Et Eccle. 12. Donec
+              reuerta<lb ed="#D" n="111" break="no"/>tur puluis ad terram, vnde erat. Sed Di. Augustin.
+              <lb ed="#D" n="112"/>13. de ciuitat. cap. 24 assignat rationem, propter
+              <lb ed="#D" n="113"/>quam ita vertit interpres latinus, videlicet,
+              quo<lb ed="#D" n="114" break="no"/>niam ante praemiserat; Fons ascendebat de terra
+              ir<lb ed="#D" n="115" break="no"/>rigans vniuersam faciem terrae. Vnde ad
+              insinuan<lb ed="#D" n="116" break="no"/>dum, quod Deus accepit puluerem aqua
+              permix<lb ed="#D" n="117" break="no"/>tum, de quo formauit corpus primi hominis;
+              pro<lb ed="#D" n="118" break="no"/>pterea vertit, de limo terra. Et fortassis inde
+              ha<lb ed="#D" n="119" break="no"/>buit originem, quod primus homo vocaretur Adam,
+              <lb ed="#D" n="120"/>quod nomen idem significat, ac si dicamus, terra
+              <lb ed="#D" n="121"/>rubra; Sicut docet Iosephus lib. 1. antiqu. cap. 2. &amp;
+              <lb ed="#D" n="122"/>D. Gregor. lib. 19. moral, cap. 30. Vide D.
+              Augu<lb ed="#D" n="123" break="no"/>stin. lib. 2. de gen. cont. Manicha. capit. 7. vbi bene
+              <lb ed="#D" n="124"/>explicat hunc locum Genesi. 2.
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e230">
+              <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="indent"/> Tertio est notandum cum Caietano quod
+              <lb ed="#D" n="126"/>quando D. Thom. dicit in probatione
+              conclusio<lb ed="#D" n="127" break="no"/>nis quod inferiora elementa abundant in
+              homi<lb ed="#D" n="128" break="no"/>ne secundum substantiam; non intelligit, quod
+              <pb ed="#D" n="446"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>inferiora elementa sint in homine secundum
+              sub<lb ed="#D" n="2" break="no"/>stantiam. Iam enim supra quaestio 76. art. 4. ad
+              quar<lb ed="#D" n="3" break="no"/>tum, &amp; in multis alijs suorum operum locis
+              diffinie<lb ed="#D" n="4" break="no"/>rat S. Thom. quod elementa non possunt manere
+              <lb ed="#D" n="5"/>in mixto secundum suas substantias; sed tantum
+              se<lb ed="#D" n="6" break="no"/>cundum qualitates &amp; virtutes suas. Sensus ergo D.
+              <lb ed="#D" n="7"/>Thom. est, quod illa elementa dicuntur manere in
+              <lb ed="#D" n="8"/>homine secundum substantiam, de quorum
+              mate<lb ed="#D" n="9" break="no"/>ria disposita amplius saluatur, videlicet, quod in
+              <lb ed="#D" n="10"/>homine amplius saluatur de materia disposita
+              dis<lb ed="#D" n="11" break="no"/>positionibus aquae &amp; terrae, quae dispositiones sunt
+              <lb ed="#D" n="12"/>grauitas, siccitas, humiditas, &amp;c. De qua re satis
+              <lb ed="#D" n="13"/>superque multa diximus in commentarijs nostris
+              <lb ed="#D" n="14"/>super primum lib. de gener. capit. nI. agentes de
+              <lb ed="#D" n="15"/>mixtione.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2isjy-Dd1e282">
+          <head xml:id="dbzsth-b2isjy-Hd1e284">Articulus 2</head>
+          <head xml:id="dbzsth-b2isjy-Hd1e286" type="question-title">Utrum corpus humanum sit immediate a Deo productum</head>
+          <p xml:id="dbzsth-b2isjy-d1e289">
+            <lb ed="#D" n="16"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="17"/>Verum corpus humanum sit immediate
+            <lb ed="#D" n="18"/>a Deo productum.
+          </p>
+          <div xml:id="dbzsth-b2isjy-Dd1e298">
+            <head xml:id="dbzsth-b2isjy-Hd1e300">Summa textus</head>
+            <p xml:id="dbzsth-b2isjy-d1e302">
+              <lb ed="#D" n="19"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e307">
+              <lb ed="#D" n="20"/>Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2isjy-Dd1e313">
+            <head xml:id="dbzsth-b2isjy-Hd1e315">Commentarium</head>
+            <p xml:id="dbzsth-b2isjy-d1e317">
+              <lb ed="#D" n="21"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e322">
+              <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="initial"/> Ad intelligentiam pleniorem huius articuli
+              <lb ed="#D" n="23"/>videnda funt quae diximus q. 90. art. 3.
+              con<lb ed="#D" n="24" break="no"/>tra Philonem Alexandrinum. Vide etiam
+              Lactan<lb ed="#D" n="25" break="no"/>tium Firmianum libr. 2. diuin. instit. cap. 12. vbi
+              re<lb ed="#D" n="26" break="no"/>fert, &amp; optime confutat deliramenta quaedam
+              Phi<lb ed="#D" n="27" break="no"/>losophorum de ortu hominis &amp; aliorum
+              anima<lb ed="#D" n="28" break="no"/>lium. Vide etiam Castro aduersus haereses verbo,
+              <lb ed="#D" n="29"/>Caro. D. Aug. lib. 21. contra Faustum cap. 8. &amp; 9. &amp;
+              <lb ed="#D" n="30"/>infra.
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e345">
+              <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad 2. D. Thom. disputanda
+              <lb ed="#D" n="32"/>esset illa quaestio, an animalia, quae per
+              putrefactio<lb ed="#D" n="33" break="no"/>nem producuntur, sint eiusdem speciei cum illis,
+              <lb ed="#D" n="34"/>quae producuntur per generationem seminalem.
+              <lb ed="#D" n="35"/>Quae quidem quaestio, quia Metaphysica est non
+              <lb ed="#D" n="36"/>est a nobis hic decidenda, videndi sunt de illa
+              Son<lb ed="#D" n="37" break="no"/>zin. 7. Metaphy, quaestio. 21 &amp; Ferr. 3. cont. gent.
+              <lb ed="#D" n="38"/>cap. 69. &amp; Chrysostom. Iauellus in eodem lib. 7. q.
+              <lb ed="#D" n="39"/>10. 11. &amp; 12. vide etiam Diu. Thom. supra q. 71. ad
+              <lb ed="#D" n="40"/>primum, &amp; infra q. 105. art. 1. ad primum, nos etiam
+              <lb ed="#D" n="41"/>de ea diximus quaedam supra q. 78. ar. 2.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2isjy-Dd1e374">
+          <head xml:id="dbzsth-b2isjy-Hd1e376">Articulus 3</head>
+          <head xml:id="dbzsth-b2isjy-Hd1e378" type="question-title">Utrum corpus hominis habuerit convenientem dispositionem</head>
+          <p xml:id="dbzsth-b2isjy-d1e381">
+            <lb ed="#D" n="42"/>ARTICVLVS TERTIVS,
+            <lb ed="#D" n="43"/>Etrum corpus hominis habuerit
+            con<lb ed="#D" n="44" break="no"/>uenientem dispositionem?
+          </p>
+          <div xml:id="dbzsth-b2isjy-Dd1e390">
+            <head xml:id="dbzsth-b2isjy-Hd1e392">Summa textus</head>
+            <p xml:id="dbzsth-b2isjy-d1e394">
+              <lb ed="#D" n="45"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e399">
+              <lb ed="#D" n="46"/>Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2isjy-Dd1e405">
+            <head xml:id="dbzsth-b2isjy-Hd1e407">Commentarium</head>
+            <p xml:id="dbzsth-b2isjy-d1e409">
+              <lb ed="#D" n="47"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e414">
+              <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="initial"/> Hic articulus est elegantissimus, pro cuius
+              in<lb ed="#D" n="49" break="no"/>telligentia legendus est Arist in libro de
+              hi<lb ed="#D" n="50" break="no"/>storia Animal. &amp; Albertus Magnus, praecipue vero
+              <lb ed="#D" n="51"/>lege Lactantium Firmianum in libro de opificio,
+              <lb ed="#D" n="52"/>vbi multa scitu digna &amp; ad explicationem huius
+              <lb ed="#D" n="53"/>articuli maxime conducentia elegantissime affert,
+              <lb ed="#D" n="54"/>praecipue circa solutionem ad secundum cap. 2.
+              <lb ed="#D" n="55"/>&amp;3. vide eum, &amp; Plinium libro 7. natural. histor.
+              <lb ed="#D" n="56"/>cap. 2. &amp; 3.
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e437">
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> In solutione ad tertium D. Tho. adhibet
+              qua<lb ed="#D" n="58" break="no"/>tuor rationes egregias, propter quas conueniebat
+              <lb ed="#D" n="59"/>hominem produci, ita vt haberet staturam rectam;
+              <lb ed="#D" n="60"/>sed praeter illas est etiam alia ratio satis communis
+              <lb ed="#D" n="61"/>apud Sanctos patres, quam etiam habet Aristot.
+              <lb ed="#D" n="62"/>in 2. lib. de part. animal. cap. 10. &amp; lib. 4. cap. 10.
+              <lb ed="#D" n="63"/>videlicet ad significandum, quod inter omnia
+              ani<lb ed="#D" n="64" break="no"/>mantia, solus homo est particeps diuinitatis, cuius
+              <lb ed="#D" n="65"/>proprium est intelligere &amp; sapere. Quam rationem
+              <lb ed="#D" n="66"/>pluribus verbis prosequitur Cicero lib. 1. de
+              legi<lb ed="#D" n="67" break="no"/>bus, &amp; lib. 2. de natura Deorum, sed inter omnes
+              <lb ed="#D" n="68"/>Di. Augustin. in lib. 1. de Genes. contra Manichae.
+              <lb ed="#D" n="69"/>capit. 17. &amp; libro o. super Genesi. ad literam
+              ca<lb ed="#D" n="70" break="no"/>pit. n2. &amp; quibusdam alijs locis, vbi docet id factum
+              <lb ed="#D" n="71"/>esse ad significandum, quod sicut corpus erigitur
+              <lb ed="#D" n="72"/>lad intuenda illa, quae in corpore mundi superna
+              <lb ed="#D" n="73"/>sunt, ita anima rationalis debet erigi in illa, quae
+              <lb ed="#D" n="74"/>in spiritualibus sunt excellentia, vt quae sursum
+              <lb ed="#D" n="75"/>sunt, sapiant, non quae super terram, vt dicitur ad
+              <lb ed="#D" n="76"/>Colossen. 2. Quam rationem prosequitur etiam
+              <lb ed="#D" n="77"/>optime D. Basili. homil. 11. Exameron. Cuius etiam
+              <lb ed="#D" n="78"/>meminit Lactant. in illo libro de Opific. Dei capit.
+              <lb ed="#D" n="79"/>8. &amp; eam elegantissime amplificat in lib. 2. diuin.
+              <lb ed="#D" n="80"/>instit. cap. 2.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2isjy-Dd1e497">
+          <head xml:id="dbzsth-b2isjy-Hd1e499">Articulus 4</head>
+          <head xml:id="dbzsth-b2isjy-Hd1e501" type="question-title">Utrum convenienter corporis humani productio in Scriptura describatur</head>
+          <p xml:id="dbzsth-b2isjy-d1e504">
+            <lb ed="#D" n="81"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="82"/>Vtrum conuenienter corporis humani productio in
+            <lb ed="#D" n="83"/>Scriptura defcribatur?
+          </p>
+          <div xml:id="dbzsth-b2isjy-Dd1e513">
+            <head xml:id="dbzsth-b2isjy-Hd1e515">Summa textus</head>
+            <p xml:id="dbzsth-b2isjy-d1e517">
+              <lb ed="#D" n="84"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e522">
+              <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2isjy-Dd1e529">
+            <head xml:id="dbzsth-b2isjy-Hd1e531">Commentarium</head>
+            <p xml:id="dbzsth-b2isjy-d1e533">
+              <lb ed="#D" n="86"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e538">
+              <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="initial"/> Ad huius articuli expositionem notandum est
+              <lb ed="#D" n="88"/>primo circa solutionem ad primum, quod D.
+              <lb ed="#D" n="89"/>Thom. animaduertit causam, propter quam
+              Genes<lb ed="#D" n="90" break="no"/>I. dictum est, Faciamus hominem, &amp;c non autem
+              <lb ed="#D" n="91"/>dictum est. Fiat homo, sicut de caeteris creaturis.
+              <lb ed="#D" n="92"/>Et ratio Diu. Thom. est ad significandum, quod
+              <lb ed="#D" n="93"/>alia omnia propter hominem facta sunt a Deo, illa
+              <lb ed="#D" n="94"/>vero, quae principaliter intendimus, cum maiori
+              <lb ed="#D" n="95"/>deliberatione &amp; consilio consueuimus facere. Diu.
+              <lb ed="#D" n="96"/>autem Gregor. lib. 9. moral. cap. 36. adhibet
+              alte<lb ed="#D" n="97" break="no"/>ram rationem, videlicet, vt ex ipsa rerum
+              creatio<lb ed="#D" n="98" break="no"/>ne ostenderetur, quantum homo caeteris creaturis
+              <lb ed="#D" n="99"/>praeesset, &amp; quanta esset eius dignitas super omnia
+              <lb ed="#D" n="100"/>alia opera Dei: &amp; hanc rationem communiter
+              assi<lb ed="#D" n="101" break="no"/>gnant alij Sancti patres. Sunt tamen nonnulli, qui
+              <lb ed="#D" n="102"/>magis ad mores explicant, scilicet, ad ostendendum,
+              <lb ed="#D" n="103"/>quanta deliberatione, &amp; quanta prouidentia sit
+              <lb ed="#D" n="104"/>opus nobis in rebus arduis. Si enim Deus, qui
+              <lb ed="#D" n="105"/>tanto consilio produxit hominem, postea Genel. 6.
+              <lb ed="#D" n="106"/>dixit: Poenitet me fecisse hominem: quid illis
+              eue<lb ed="#D" n="107" break="no"/>niet, qui sine magno consilio aggrediuntur res
+              ar<lb ed="#D" n="108" break="no"/>duas &amp; magnas.
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e589">
+              <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est secundo circa solutionem ad
+              <lb ed="#D" n="110"/>secundum, doctrinam illius solutionis esse
+              expres<lb ed="#D" n="111" break="no"/>sam D. August. in multis locis, &amp; praecipue lib. de
+              <lb ed="#D" n="112"/>quaestionibus veteris &amp; noui testamenti quaestio.
+              <lb ed="#D" n="113"/>45. vbi docet, quod illa verba Genes. 1. Faciamus
+              ho<lb ed="#D" n="114" break="no"/>minem &amp;c. nullo pacto possunt sic intelligi, quasi
+              <lb ed="#D" n="115"/>fuerit loquutio Dei ad angelos. Cuius ratio est;
+              <lb ed="#D" n="116"/>quoniam impossibile est eandem esse imaginem Dei
+              <lb ed="#D" n="117"/>&amp; angelorum. Sed sic intelligenda sunt, vt illis
+              ver<lb ed="#D" n="118" break="no"/>bis explicetur Trinitas personarum cum vnitate
+              es<lb ed="#D" n="119" break="no"/>sentiae. Quam doctrinam diffusius habet D. Chry.
+              <pb ed="#D" n="447"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>homil. 3. super Genes. &amp; D. Basil. homil. 10.
+              Exa<lb ed="#D" n="2" break="no"/>meron, &amp; inquit sententiam illorum, qui asserunt
+              <lb ed="#D" n="3"/>illa verba dicta esse ad angelos esse errorem
+              Iudai<lb ed="#D" n="4" break="no"/>cum. Iudaei enim credebant vnum Deum,
+              nega<lb ed="#D" n="5" break="no"/>bant tamen trinitatem personarum. Vide quae
+              no<lb ed="#D" n="6" break="no"/>tauimus quaestione praecedenti art. 3.
+            </p>
+            <p xml:id="dbzsth-b2isjy-d1e634">
+              <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est tertio circa solutionem ad
+              ter<lb ed="#D" n="8" break="no"/>tium, quod illa prima sententia, quam D. Thom.
+              <lb ed="#D" n="9"/>reprobat, quod corpus primi hominis prius
+              tem<lb ed="#D" n="10" break="no"/>pore fuerit productum, quam fuerit illi infusa
+              ani<lb ed="#D" n="11" break="no"/>ma rationalis, videtur sententia D. Chrys. homil.
+              <lb ed="#D" n="12"/>11. super Gen. &amp; Sixtus Senenfis lib. 5. annot. 28.
+              <lb ed="#D" n="13"/>notat eiusdem sententiae D. August. lib. 1. retract.
+              <lb ed="#D" n="14"/>cape Io. Sed quod haec sententia sit falsa, satis
+              con<lb ed="#D" n="15" break="no"/>uincitur ratione D. Thom. in eadem solutione ad
+              <lb ed="#D" n="16"/>tertium. Secunda vero sententia, quae asserit, quod
+              <lb ed="#D" n="17"/>nomine illius spiraculi non intelligitur anima
+              ra<lb ed="#D" n="18" break="no"/>tionalis, sed ipse Spiritus sanctus, quem Deus
+              in<lb ed="#D" n="19" break="no"/>fundit primo homini, fuit sententia D. Athanasij lib.
+              <lb ed="#D" n="20"/>I. de fide Trinitatis, vbi docet, quod cum dicitur;
+              <lb ed="#D" n="21"/>Formauit Deus hominem de limo terrae;
+              referen<lb ed="#D" n="22" break="no"/>dum est ad vitam animalem. Cum vero dicitur:
+              <lb ed="#D" n="23"/>Et inspirauit in faciem eius spiraculum; referendum
+              <lb ed="#D" n="24"/>est ad vitam gratiae. Illud n. spiraculum erat
+              Spi<lb ed="#D" n="25" break="no"/>ritus sanctus, de quo dicitur lo. 6. &amp; 2. ad Cor. 2.
+              <lb ed="#D" n="26"/>quod spiritus est, qui viuificat. Hanc sententiam
+              do<lb ed="#D" n="27" break="no"/>cet multo apertius D. Cyrillus lib. 9. super Io. c. 47.
+              <lb ed="#D" n="28"/>&amp; li. 13 thesauri ca. 3. In cuius confirmationem
+              ad<lb ed="#D" n="29" break="no"/>ducit illud, quod habetur Eccles. 4. Sapientia filijs
+              <lb ed="#D" n="30"/>suis vitam inspirat. Et Iob 32. Spiritus est in
+              homi<lb ed="#D" n="31" break="no"/>nibus, &amp; inspiratio omnipotentis dat intelligentiam.
+              <lb ed="#D" n="32"/>Et D. Tho, quodlibus 1. art. o. ad primum, refert in
+              <lb ed="#D" n="33"/>eandem sententiam D. Basilium, quamuis non
+              refe<lb ed="#D" n="34" break="no"/>rat locum, in quo eam tenet. Videtur autem eam
+              <lb ed="#D" n="35"/>insinuare lib. 5. contra Eunomium prope finem.
+              <lb ed="#D" n="36"/>Sed D. Aug. li. 13. de Ciui. c. 23. &amp;24. ex professo
+              con<lb ed="#D" n="37" break="no"/>futat hanc sententiam ex ipso contextu. Nam statim
+              <lb ed="#D" n="38"/>sequitur. Et factus est homo in animam viu
+              en<lb ed="#D" n="39" break="no"/>tem. Et videtur manifeste comprobari haec
+              exposi<lb ed="#D" n="40" break="no"/>tio ex illo Sap. 15. Ignorauit eum, qui se finxit, &amp;
+              <lb ed="#D" n="41"/>qui inspirauit illi animam, &amp; insufflauit ei spiritum
+              <lb ed="#D" n="42"/>vitalem. Denique D. Ghry. homil. 12. &amp; 13. super
+              <lb ed="#D" n="43"/>Gen. &amp; communiter vniuersi sancti Patres
+              inter<lb ed="#D" n="44" break="no"/>pretantur hunc locum in sensu literali de
+              produ<lb ed="#D" n="45" break="no"/>ctione animae rationalis, &amp; non de infusione
+              Spi<lb ed="#D" n="46" break="no"/>ritus sancti. Ex quo sequitur, quam grauiter
+              erra<lb ed="#D" n="47" break="no"/>uerit Phylaster in lib. de haeres. c. 99. qui recensuit
+              <lb ed="#D" n="48"/>inter haereses interpretari hunc locum de
+              produ<lb ed="#D" n="49" break="no"/>ctione animae rationalis; aduersus quem agit de
+              <lb ed="#D" n="50"/>Cast. lib. 2. contra haeres. tit. anima, haeres. 2. &amp;
+              <lb ed="#D" n="51"/>Sixtus Senenss lib. 5. Biblioth. sanctae,
+              annotatio<lb ed="#D" n="52" break="no"/>ne 27. &amp;29.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

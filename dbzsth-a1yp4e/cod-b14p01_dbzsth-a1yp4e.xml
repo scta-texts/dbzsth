@@ -1,0 +1,744 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Prologus</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Prologus</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="1"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a1yp4e"><!-- p1prol -->
+        <head xml:id="dbzsth-a1yp4e-Hd1e99">Prologus</head>
+        <p xml:id="dbzsth-a1yp4e-d1e101">
+          <pb ed="#D" n="1"/>
+          <lb ed="#D" n="1"/>SCHOLASTICA
+          <lb ed="#D" n="2"/>COMMENTARIA IN PRIMAM PARTEM
+          <lb ed="#D" n="3"/>SVMMAE THEOLOGICAE S. THOMAE AQVINATIS
+          <lb ed="#D" n="4"/>DOCTORIS ANGELICI,
+          <lb ed="#D" n="5"/>ATYCTORE FRATRE DOMINICO BANNES,
+          <lb ed="#D" n="6"/>SAALMAANTICAE SACR THEOLOGIAE PRIMARIO PROFESSORE.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e119">
+          <lb ed="#D" n="7"/>PROOEMIVM S. THOMAE,
+          <lb ed="#D" n="8"/>IN SVAM SVMMAM THEOLOGICAM.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e126">
+          <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="initial"/> QVIA Catholicae veritatis Doctor non solum prouectos
+          <lb ed="#D" n="10"/>&amp; debet instruere: sed ad eum pertinet etiam
+          incipientes<lb ed="#D" n="11" break="no"/>erudire secundum illud Apostoli r. ad Corint. 3. Tanquam
+          <lb ed="#D" n="12"/>paruulis in Christo lac vobis potum dedi non escam:
+          pro<lb ed="#D" n="13" break="no"/>positum nostrae intentionis in hoc opere est ea, quae ad
+          Chri<lb ed="#D" n="14" break="no"/>2 stianam religionem pertinent, eo modo tradere, secundum
+          <lb ed="#D" n="15"/>quod congruit ad eruditionem incipientium.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e145">
+          Consideraui<lb ed="#D" n="16" break="no"/>mus namque huius doctrinae nouitios, in his quae a diuersis
+          <lb ed="#D" n="17"/>conscripta sunt, plurimum impediri. Partim quidem, propter multiplicationem
+          <lb ed="#D" n="18"/>inutilium quaestionum, articulorum, &amp; argumentorum: partim etiam, quia ca
+          <lb ed="#D" n="19"/>quae sunt necessaria talibus ad sciendum non traduntur secundum ordinem
+          dis<lb ed="#D" n="20" break="no"/>ciplinae, sed secundum quod requirebat librorum expositio, vel secundum quod
+          <lb ed="#D" n="21"/>se praebebat occasio disputandi: partim quidem, quia eorum frequens repetitio &amp;
+          <lb ed="#D" n="22"/>fastidium, &amp; confusionem generabat in animis auditorum. Haec igitur, &amp; alia
+          <lb ed="#D" n="23"/>huiusmodi euitare studentes, tentabimus cum confidentia diuini auxilij, ca, quae
+          <lb ed="#D" n="24"/>ad sacram doctrinam pertinent, breuiter ac lucide prosequi, secundum quod
+          <lb ed="#D" n="25"/>materia patietur. Et vt intentio nostra sub aliquibus certis limitibus
+          comprehen<lb ed="#D" n="26" break="no"/>datur, necessarium est primo inuestigare de ipsa sacra doctrina, qualis sit, &amp; ad
+          <lb ed="#D" n="27"/>quae se extendat.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e175">
+          <pb ed="#D" n="2"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>FRATRIS
+          <lb ed="#D" n="2"/>DOMINICI BANNES
+          <lb ed="#D" n="3"/>IN D. THOMAE PROOEMIVM
+          <lb ed="#D" n="4"/>MEDITATIO.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e191">
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="initial"/> Hvivs Angelici doctoris
+          eruditio<lb ed="#D" n="6" break="no"/>nem, doctrinamque per multos
+          an<lb ed="#D" n="7" break="no"/>nos continua fere lectione versans
+          <lb ed="#D" n="8"/>nunc mihi incipere videor, eiusque
+          <lb ed="#D" n="9"/>denuo discipulus fieri vehementius
+          <lb ed="#D" n="10"/>desidero. Dum enim huius operis prooemialem
+          in<lb ed="#D" n="11" break="no"/>gressum attentius contemplor, diuinum cius
+          in<lb ed="#D" n="12" break="no"/>genium satis admirari nequeo. Non me verborum
+          <lb ed="#D" n="13"/>scaturientium luxuries, non rhetorum orationis
+          <lb ed="#D" n="14"/>flosculi delectant, vel terrent, sed illud est, quod
+          <lb ed="#D" n="15"/>meum animum summa admiratione merito afficit,
+          <lb ed="#D" n="16"/>quanta videlicet grauitate, quanta orationis
+          suaui<lb ed="#D" n="17" break="no"/>tate, quanta modestia, profundaque humilitate,
+          <lb ed="#D" n="18"/>catholicae veritatis se doctorem offerat, atque
+          pro<lb ed="#D" n="19" break="no"/>mittat. An vero hoc effecerit, nemo qui in hac
+          sa<lb ed="#D" n="20" break="no"/>crae theologiae mirabili summa, candido animo
+          ver<lb ed="#D" n="21" break="no"/>satus fuerit, ignorare potest.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e234">
+          Verum enimuero
+          <lb ed="#D" n="22"/>quoniam multis, qui theologorum nomine
+          gloria<lb ed="#D" n="23" break="no"/>ri appetunt, non placent aquae Siloe quae vadunt
+          <lb ed="#D" n="24"/>cum silentio (nimirum, huius doctoris sancti in
+          <lb ed="#D" n="25"/>docendo tranquillitas, atque suauitas
+          profundissi<lb ed="#D" n="26" break="no"/>ma eruditione abundans, &amp; instar magni, &amp; clari,
+          <lb ed="#D" n="27"/>suauiterque currentis fluminis procedens) conuersi
+          <lb ed="#D" n="28"/>sunt ad aliorum scholasticorum scripta: in quibus
+          <lb ed="#D" n="29"/>plurimam inutilium argumentorum multitudinem
+          <lb ed="#D" n="30"/>instar turbidi torrentis strepitus personantium
+          in<lb ed="#D" n="31" break="no"/>ueniunt: eisque suam gloriam aucupantes non
+          me<lb ed="#D" n="32" break="no"/>diocriter delectantur? &amp; D. Thomae
+          sectatoribus<lb ed="#D" n="33" break="no"/>insultant, atque illos reprehendunt, quod
+          superfi<lb ed="#D" n="34" break="no"/>cialem doctrinae methodum sequantur, quodque
+          <lb ed="#D" n="35"/>theologicas difficultates minus profunde
+          attin<lb ed="#D" n="36" break="no"/>gant, &amp; doceant. Visum est etiam &amp; mihi inter
+          <lb ed="#D" n="37"/>omnes mei ordinis nouissimo, primariae cathedrae
+          <lb ed="#D" n="38"/>in hac Salmanticensi vniuersitate insigni, iuuante
+          <lb ed="#D" n="39"/>domino professori, magistrorum meorum vestigia
+          <lb ed="#D" n="40"/>insequenti, illorumque documenta diligenter
+          as<lb ed="#D" n="41" break="no"/>sequuto, in communem theologorum nostri
+          tem<lb ed="#D" n="42" break="no"/>poris vtilitatem scholastica commentaria, quae in
+          <lb ed="#D" n="43"/>hanc primam D. Thomae partem desiderabantur,
+          <lb ed="#D" n="44"/>edere. Diuinis ergo fretus auxiliis, ac D. Thomae
+          <lb ed="#D" n="45"/>patrocinium deprecans incipiam. Et admonitum
+          <lb ed="#D" n="46"/>esse volo ante omnia candidum lectorem, vt quae
+          <lb ed="#D" n="47"/>Caietanus D. Thomae prooemium explicans de
+          se<lb ed="#D" n="48" break="no"/>metipso testatur, eadem quasi a me dicta fuerint
+          <lb ed="#D" n="49"/>censeantur.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e297">
+          <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Prooemium hoc D. Thomae breui compendio
+          <lb ed="#D" n="51"/>multam eruditionis supellectilem promittit. Ex
+          <lb ed="#D" n="52"/>quo tria mihi documenta colligo.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e307">
+          <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Primum est, ad catholicae veritatis doctor em
+          <lb ed="#D" n="54"/>perfectum, duo pertinere, videlicet, prouectos
+          in<lb ed="#D" n="55" break="no"/>struere, &amp; incipientes erudire.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e317">
+          <cb ed="#D" n="c"/>
+          <lb ed="#D" n="56"/>Secundum documentum est, qualis esse
+          de<lb ed="#D" n="57" break="no"/>beat scholastici doctoris intentio, dum D. Thomae
+          <lb ed="#D" n="58"/>theologicam summam interpretari parat, atque
+          <lb ed="#D" n="59"/>instituit, videlicet, vt ea, quae ad Christianam
+          re<lb ed="#D" n="60" break="no"/>ligionem pertinent, dilucidare pro viribus
+          con<lb ed="#D" n="61" break="no"/>tendat
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e336">
+          <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Tertium documentum est, quae methodus in
+          <lb ed="#D" n="63"/>scholasticis quaestionibus seruanda sit videlicet, vt
+          <lb ed="#D" n="64"/>inutilia argumenta, eorumque sophistica
+          multipli<lb ed="#D" n="65" break="no"/>catio omnino vitetur: deinde vt verae disciplinae
+          or<lb ed="#D" n="66" break="no"/>do seruetur, vt omnis theologica difficultas
+          pro<lb ed="#D" n="67" break="no"/>prio loco examinetur, &amp; definiatur: &amp; tandem
+          <lb ed="#D" n="68"/>breuiter ac dilucide (quae res difficillima est)
+          vni<lb ed="#D" n="69" break="no"/>uersa prosequatur, quantum possibile fuerit, pro
+          <lb ed="#D" n="70"/>ipsius materiae, de qua agitur, dignitate. Quae
+          om<lb ed="#D" n="71" break="no"/>nia humilitate, &amp; diuini auxilij cofidentia,
+          assiduis<lb ed="#D" n="72" break="no"/>que orationibus certius, vel saltem fructuosius
+          <lb ed="#D" n="73"/>theologus assequetur.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e366">
+          <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="centred"/> De primo dorumento meditatio.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e372">
+          <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="initial"/> DIVVS Augustinus lib. 5. super Gen. cap. 3.
+          In<lb ed="#D" n="76" break="no"/>quit, Scriptura sacra sic loquitur, vt
+          altitudi<lb ed="#D" n="77" break="no"/>ne superbos irrideat, profunditate attentos terreat,
+          <lb ed="#D" n="78"/>veritate magnos pascat, affabilitate paruulos
+          nu<lb ed="#D" n="79" break="no"/>triat. Dum autem sacrae litterae spiritu sancto
+          di<lb ed="#D" n="80" break="no"/>ctante conscriptae, praedictam locutionis formam
+          <lb ed="#D" n="81"/>seruantes, tam varios, tamque mirabiles pro
+          di<lb ed="#D" n="82" break="no"/>uersitate auditorum effectus operentur: non erit a
+          <lb ed="#D" n="83"/>catholicae veritatis doctore alienum, vt pro
+          inci<lb ed="#D" n="84" break="no"/>pientium capacitate doctrinam suam adaptet,
+          at<lb ed="#D" n="85" break="no"/>que disponat, iuxta Apostoli testimonium aD.
+          <lb ed="#D" n="86"/>Thoma citatum 1. ad Corint. 3. Tanquam paruulis
+          <lb ed="#D" n="87"/>in Christo, lac vobis potum dedi, non escam.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e404">
+          Por<lb ed="#D" n="88" break="no"/>ro non propterea reprehensione dignus erit
+          dili<lb ed="#D" n="89" break="no"/>gens ac sollicitus Sacrae Theologiae institutor, si
+          <lb ed="#D" n="90"/>prouectioribus tum in virtute, tum in disciplina
+          <lb ed="#D" n="91"/>consulens subtiliores, profundioresque quaestiones
+          <lb ed="#D" n="92"/>diligenter, ac profunde disputet, Apostolicum
+          pre<lb ed="#D" n="93" break="no"/>ceptum seruans, qui ad Roman. 1. dixerat. Graecis
+          <lb ed="#D" n="94"/>ac Barbaris, sapientibus &amp; insipientibus debitor
+          <lb ed="#D" n="95"/>sum. Et iterum: Sapientiam autem loquimur inter
+          <lb ed="#D" n="96"/>perfectos, 1. ad Corinth. 2. vnde &amp; merito
+          pru<lb ed="#D" n="97" break="no"/>dentissimus Caietanus obseruandum
+          animaduer<lb ed="#D" n="98" break="no"/>tit, hoc Theologicae summae diuinum opus ab
+          An<lb ed="#D" n="99" break="no"/>gelico doctore editum nouitiis adaptari, non
+          ra<lb ed="#D" n="100" break="no"/>tione facilitatis, aut superficialis, introductoriique
+          <lb ed="#D" n="101"/>tractatus: sed quia in rebus profundissimis,
+          abditis<lb ed="#D" n="102" break="no"/>simisque mysteriis exacte pertractandis ille modus
+          <lb ed="#D" n="103"/>dispositionis doctrinae, breuitatisque verborum
+          <lb ed="#D" n="104"/>seruetur, qualem discipulorum, qui ab Aristotelis
+          <pb ed="#D" n="3"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>disciplina ad sacrae theologiae studium accedunt,
+          <lb ed="#D" n="2"/>infans ingenium postulat.
+          <lb ed="#D" n="3"/>De secundo documento meditatio, totius summae
+          theo<lb ed="#D" n="4" break="no"/>logicae diuisionem continens.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e456">
+          <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> In Isaia cap. 48. legimus: Ego Dominus
+          do<lb ed="#D" n="6" break="no"/>cens te vtilia. Vbi autem huiusmodi nobis
+          vti<lb ed="#D" n="7" break="no"/>lia salutem aeternam inquirentibus contineantur,
+          <lb ed="#D" n="8"/>eodem spiritu loquens Apostolus 2. ad Timoth. 3.
+          <lb ed="#D" n="9"/>cap. discipulum charissimum ad Euangelicum
+          mi<lb ed="#D" n="10" break="no"/>nisterium instituens ait; Ab infantia sacras literas
+          <lb ed="#D" n="11"/>nosti, quae te possunt instruere ad salutem, per fidem,
+          <lb ed="#D" n="12"/>quae est in Christo Iesu. In quibus verbis obiter
+          ad<lb ed="#D" n="13" break="no"/>uerte, fidem, quae est in Christo Iesu,
+          fundamen<lb ed="#D" n="14" break="no"/>tum esse ad sacrarum litterarum instructionem,
+          at<lb ed="#D" n="15" break="no"/>que intelligentiam. Deinceps inquit: Omnis
+          scri<lb ed="#D" n="16" break="no"/>ptura diuinitus inspirata vtilis est ad docendum, ad
+          <lb ed="#D" n="17"/>arguendum, ad corripiendum, ad erudiendum in
+          iu<lb ed="#D" n="18" break="no"/>stitia, vt perfectus sit homo Dei ad omne opus
+          bo<lb ed="#D" n="19" break="no"/>num instructus. Ex huius sacri testimonij
+          explica<lb ed="#D" n="20" break="no"/>tione, quam ab eodem D. Thoma lect. 3. in
+          cun<lb ed="#D" n="21" break="no"/>dem locum Apostoli accepi, visum est mihi
+          secun<lb ed="#D" n="22" break="no"/>di documenti talem intelligentiam proferre, vt
+          to<lb ed="#D" n="23" break="no"/>tius sacrae Theologiae secundum ordinem,
+          discipli<lb ed="#D" n="24" break="no"/>nae debitum, per singulas partes dilucida diuisio a
+          <lb ed="#D" n="25"/>nouitiis Theologis ante oculos haberi possit.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e505">
+          <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> Alij alijs modis sibi placitis sacrae Theologiae
+          or<lb ed="#D" n="27" break="no"/>dinem aD. Thoma seruatum distribuunt. Mihi
+          <lb ed="#D" n="28"/>vero hic maxime placuit. Ait itaque D. Thomas:
+          <lb ed="#D" n="29"/>doctoris intentionem eam esse debere, vt ea, quae
+          <lb ed="#D" n="30"/>ad Christianam religionem pertinent, dilucidare
+          <lb ed="#D" n="31"/>pro viribus contendat. Sunt igitur Christianae
+          reli<lb ed="#D" n="32" break="no"/>gionis prima fundamenta quatuordecim fidei
+          ca<lb ed="#D" n="33" break="no"/>tholicae articuli, qui toti populo credendi
+          propo<lb ed="#D" n="34" break="no"/>nuntur. Septem quidem ad diuinitatem pertinere
+          <lb ed="#D" n="35"/>dicimus, videlicet, quod Deus est vnus, quod est
+          <lb ed="#D" n="36"/>Pater, quod est Filius, quod est Spiritus sanctus.
+          Ec<lb ed="#D" n="37" break="no"/>ce quatuor articulos. Quintus est, quod est creator:
+          <lb ed="#D" n="38"/>sextus, quod est saluator: septimus, quod est
+          glorifi<lb ed="#D" n="39" break="no"/>cator. Deinde alios septem ad humanitatem
+          Chri<lb ed="#D" n="40" break="no"/>sti pertinentes distinguit Ecclesia catholica. Primus,
+          <lb ed="#D" n="41"/>quod filius Dei patris, &amp; verus Deus incarnatus est
+          <lb ed="#D" n="42"/>virtute Spiritus sancti. Secundus est, quod ipsemet
+          <lb ed="#D" n="43"/>filius factus homo, natus est ex Maria semper
+          vir<lb ed="#D" n="44" break="no"/>gine. Tertius, quod sub Pontio Pilato passus,
+          &amp;cru<lb ed="#D" n="45" break="no"/>cifixus, &amp; mortuus, &amp; sepultus est. Quartus, quod
+          <lb ed="#D" n="46"/>descendit ad inferos. Quintus, quod resurrexit a
+          <lb ed="#D" n="47"/>mortuis tertia die. Sextus, quod ascendit in caelum,
+          <lb ed="#D" n="48"/>sedetque ad dexteram patris. Septimus quod inde
+          <lb ed="#D" n="49"/>venturus est iudicare viuos &amp; mortuos, vt tribuat
+          <lb ed="#D" n="50"/>vnicuique secundum merita sua.
+          <lb ed="#D" n="51"/>Fortassis non deerit, qui me irrideat, atque
+          repre<lb ed="#D" n="52" break="no"/>hendat, quod ea, quae infantibus prima literarum
+          <lb ed="#D" n="53"/>elementa discentibus proponuntur, nunc demum
+          <lb ed="#D" n="54"/>Theologis tam exacte distinguam atque
+          commen<lb ed="#D" n="55" break="no"/>dem. Si quis est, qui haec mihi obijciat, tale
+          respoh<lb ed="#D" n="56" break="no"/>sum accipiat. Ego quidem in Apostolo legi 1. ad
+          <lb ed="#D" n="57"/>Corinth. 13. Cum essem paruulus, loquebar vt
+          par<lb ed="#D" n="58" break="no"/>uulus, sapiebam vt paruulus, cogitabam vt
+          paruu<lb ed="#D" n="59" break="no"/>lus. Quando autem fastus sum vir, euacuaui, quae
+          <lb ed="#D" n="60"/>erant paruuli. Videmus nunc per speculum in
+          aeni<lb ed="#D" n="61" break="no"/>gmate, tunc autem facie ad faciem. Ex quo
+          testi<lb ed="#D" n="62" break="no"/>monio plane intelligimus, omnes, quotquot adhuc
+          <lb ed="#D" n="63"/>per fidem ambulant, paruulos esse, eos autem qui
+          <lb ed="#D" n="64"/>facie ad faciem gloriae lumine perfusi Deum
+          intuen<lb ed="#D" n="65" break="no"/>tur, viros appellari. Id quod abunde satis
+          Aposto<lb ed="#D" n="66" break="no"/>lus nos admonet, dum propositam metaphoram
+          <lb ed="#D" n="67"/>paruuli, &amp; viri secundum conditionem corporis, sic
+          <lb ed="#D" n="68"/>eam adaptauit inquiens: Videmus nunc per
+          specu<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>lum in aenigmate, tunc autem facie ad faciem.
+          Ne<lb ed="#D" n="70" break="no"/>mo itaque existimet, quantumlibet sublimi ingenio
+          <lb ed="#D" n="71"/>praeditus, diuinae disciplinae particeps effectus
+          fue<lb ed="#D" n="72" break="no"/>rit, se non iam inter paruulos connumerandum.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e613">
+          <lb ed="#D" n="73"/>Imo vero si vere sapit, tunc magis agnoscit, quam
+          <lb ed="#D" n="74"/>sit paruulus. Cum enim consummauerit homo
+          <lb ed="#D" n="75"/>tunc incipiet. Hanc equidem differentiam inter
+          <lb ed="#D" n="76"/>summos Theologos, &amp; vulgares homines
+          Chri<lb ed="#D" n="77" break="no"/>stiani populi inuenio, nimirum, quod quanto
+          quis<lb ed="#D" n="78" break="no"/>que Theologus sapientior est; tanto magis suam
+          <lb ed="#D" n="79"/>ignorantiam, propriamque infirmitatem agnoscit
+          <lb ed="#D" n="80"/>atque in oculis suis paruulus sibi apparet. Alij vero,
+          <lb ed="#D" n="81"/>qui minorem diuinae scientiae cognitionem habent,
+          <lb ed="#D" n="82"/>nesciunt, quantum sibi desit, propriamque
+          igno<lb ed="#D" n="83" break="no"/>rantiam ignorant.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e639">
+          <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Vt igitur vnde digressi sumus reuertamur,
+          atten<lb ed="#D" n="85" break="no"/>damus quod inquit Apostolus. Videmus nunc
+          <lb ed="#D" n="86"/>per speculum in aenigmate, animaduertamusque,
+          <lb ed="#D" n="87"/>Sacrae Theologiae fundamenta diuina aenigmata
+          <lb ed="#D" n="88"/>esse, a quibus tamen ne ad horam quidem mentis
+          <lb ed="#D" n="89"/>aciem auertere licet, dum Sacrae Theologiae per
+          <lb ed="#D" n="90"/>scientificum discursum operam damus. Sed ne te
+          <lb ed="#D" n="91"/>diutius morer, iam accipe totius nostrae Theologiae
+          <lb ed="#D" n="92"/>pulchram, ac placidam partium diuisionem: quae
+          <lb ed="#D" n="93"/>tunc optima erit, si ad praedicta fundamenta,
+          tan<lb ed="#D" n="94" break="no"/>quam ad propria principia multigenam diuinae
+          hu<lb ed="#D" n="95" break="no"/>ius sapientiae materiam reduxero.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e669">
+          <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="centred"/> Totius Theologiae diuisio.
+          <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Diuus erco Thomas mirabili ordine hanc summemm
+          <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="centred"/> Theologicam partitus est.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e681">
+          <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="initial"/> Distinxit ergo illam in tres partes. In
+          <lb ed="#D" n="100"/>hac prima parte disputauit, explicuit,
+          defi<lb ed="#D" n="101" break="no"/>niuit vniuersa, quae circa quinque fidei
+          no<lb ed="#D" n="102" break="no"/>strae ad diuinitatem pertinentes articulos, merito
+          <lb ed="#D" n="103"/>disputanda, explicanda, ac definienda videbantur.
+          <lb ed="#D" n="104"/>Nam per viginti sex quaestiones vniuersa
+          contem<lb ed="#D" n="105" break="no"/>platur, quae ad ipsum Deum, prout vnus in seipso
+          <lb ed="#D" n="106"/>est, attinent Deinceps vero a quaestione vigesima
+          <lb ed="#D" n="107"/>septima, vsque ad quadragesimam tertiam circa
+          <lb ed="#D" n="108"/>tres articulos Trinitatis mysterium concernentes
+          <lb ed="#D" n="109"/>versatur. Et tandem a quaestione
+          quadragesima<lb ed="#D" n="110" break="no"/>quarta vsque in finem, de ipso rerum omnium
+          <lb ed="#D" n="111"/>creatore, &amp; ab eo procedentibus creaturis plurima
+          <lb ed="#D" n="112"/>disserit, ne creaturarum ignorantia in creatoris
+          in<lb ed="#D" n="113" break="no"/>iuriam conuertatur.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e717">
+          <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Iam vero, quod Theologi difficillimum
+          nego<lb ed="#D" n="115" break="no"/>tium est, sed ad intentum finem pernecessarium,
+          <lb ed="#D" n="116"/>in secunda parte exactissime angelicus doctor
+          per<lb ed="#D" n="117" break="no"/>tractauit. Etenim sextus diuinitatis articulus is est,
+          <lb ed="#D" n="118"/>quod Deus est saluator, scilicet peccatorum
+          iustifi<lb ed="#D" n="119" break="no"/>cator. Cum autem Deus omnipotentiam suam
+          <lb ed="#D" n="120"/>parcendo maxime, ac miserendo manifestauerit,
+          <lb ed="#D" n="121"/>cumque fidei nostrae, ac sacrarum literarum finis
+          <lb ed="#D" n="122"/>ille sit, vt salutem miseri consequamur, necesse est,
+          <lb ed="#D" n="123"/>doctorem Theologum, quasi coelestem animatam
+          <lb ed="#D" n="124"/>medicum in ijs plurimum intendere, quae ad
+          ani<lb ed="#D" n="125" break="no"/>marum salutem conferunt.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e747">
+          Quocirca D. Thom.
+          <lb ed="#D" n="126"/>secundae partis volumen, vbi de saluatore, atque
+          <lb ed="#D" n="127"/>hominum acquirenda salute agitur, ita magnum
+          <lb ed="#D" n="128"/>composuit vt necesse fuerit, ab illius discipulis in
+          <lb ed="#D" n="129"/>duas rursus partes diuidi. Quarum priorem
+          pri<lb ed="#D" n="130" break="no"/>mam secundae, alteram vero secundam secundae
+          <lb ed="#D" n="131"/>appellauerunt. Nunc ergo; vt materiarum, de
+          qui<lb ed="#D" n="132" break="no"/>bus in vtraque agitur, ordinem conuenientissimum
+          <lb ed="#D" n="133"/>tyrones intelligant, ego sane ita meditatus sum.
+          <lb ed="#D" n="134"/>Contemplor enim hominem ex protoparentis
+          ori<pb ed="#D" n="4"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>ginali peccato miserrimum, vulneratum, &amp;
+          semi<lb ed="#D" n="2" break="no"/>uiuum esse relictum. Cui curando praeter Physicas
+          <lb ed="#D" n="3"/>disciplinas necesse est, aliam salutis scientiam
+          ad<lb ed="#D" n="4" break="no"/>hiberi. Theologus ergo, qui vice Dei saluatoris
+          <lb ed="#D" n="5"/>illius scientiae, quae in remissionem peccatorum a
+          <lb ed="#D" n="6"/>Domino data est, doctorem idoncum semetipsum
+          <lb ed="#D" n="7"/>exhibere parat: necesse est ante omnia, vt
+          corpo<lb ed="#D" n="8" break="no"/>rum medici consueuerunt facere, qui infirmi curandi
+          <lb ed="#D" n="9"/>arteriae pulsum tenet, vt inde agnoscat aegritudinis
+          <lb ed="#D" n="10"/>magnitudinem, &amp; opportuno tempore
+          medicina<lb ed="#D" n="11" break="no"/>e remedium cogitet, atque praecipiat. In huius
+          er<lb ed="#D" n="12" break="no"/>go similitudinis metaphora insistens, en tibi
+          Theo<lb ed="#D" n="13" break="no"/>loge profero iuxta debitum ordinem vniuersa, quae
+          <lb ed="#D" n="14"/>D. Tho. contemplatur, ac dissesit in sequentibus
+          <lb ed="#D" n="15"/>post primam partem. Etenim in 1. 2. dum statim in
+          <lb ed="#D" n="16"/>principio inquirit, vtrum homini conueniat agere
+          <lb ed="#D" n="17"/>propter finem, &amp; vtrum omnia in vltimum finem
+          <lb ed="#D" n="18"/>ordinet, &amp; reliqua, quae ad hunc vltimum finem
+          <lb ed="#D" n="19"/>quomodolibet spectare possunt, inuestigat, quid
+          <lb ed="#D" n="20"/>aliud agit, quam rationalis naturae infirmae
+          pulsifi<lb ed="#D" n="21" break="no"/>cam virtutem, motumque vitalem tentare? Idque
+          <lb ed="#D" n="22"/>prosequitur per quaestiones non minus quam octo
+          <lb ed="#D" n="23"/>supra quadraginta, quas si attente legeris, videbis
+          <lb ed="#D" n="24"/>non solum pulsum hominis diligenter tentatum,
+          <lb ed="#D" n="25"/>verum etiam vniuersas animi motiones, &amp; partes,
+          <lb ed="#D" n="26"/>ac passiones distincte cognitas, omniumque
+          illa<lb ed="#D" n="27" break="no"/>rum quasi anatomiam exactissime factam.
+          Dein<lb ed="#D" n="28" break="no"/>ceps vero a quaestione quadragesima nona: de
+          ha<lb ed="#D" n="29" break="no"/>bitibus bonis, &amp; malis, deque ipsa humanae
+          natu<lb ed="#D" n="30" break="no"/>rae infirmitate quae ex originali peccato deriuata
+          <lb ed="#D" n="31"/>est, vsque ad quaestionem octogesimam nonam con.
+          <lb ed="#D" n="32"/>siderationem suam locupletissime protendit. Iam
+          <lb ed="#D" n="33"/>vero a quaestione nonagesima legis regulam ac
+          nor<lb ed="#D" n="34" break="no"/>mam diuinam, &amp; humanam, quam rationalis
+          na<lb ed="#D" n="35" break="no"/>tura obseruare debeat, ante oculos ponit infirmo,
+          <lb ed="#D" n="36"/>vt clamare incipiat, Quis me liberabit de corpore
+          <lb ed="#D" n="37"/>mortis huius? propriamque infirmitatem agnoscens
+          <lb ed="#D" n="38"/>audiat, quod in Apostolo sequitur, Gratia Dei per
+          <lb ed="#D" n="39"/>Iesum Christum. ad Roma. 7. Vnde D. Thomas
+          <lb ed="#D" n="40"/>consequenter a quaestione centesima-nona vsque
+          <lb ed="#D" n="41"/>ad finem primae secundae partis in hoc solum
+          versa<lb ed="#D" n="42" break="no"/>tur, vt gratiae necessitatem exponat, atque
+          com<lb ed="#D" n="43" break="no"/>mendet.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e865">
+          Caeterum in secunda secundae,
+          conse<lb ed="#D" n="44" break="no"/>quenter prosequitur, iustificationis impij
+          forma<lb ed="#D" n="45" break="no"/>les causas specialiori modo, exactioreque
+          metho<lb ed="#D" n="46" break="no"/>do distribuere, locupletissimeque singula, quae ad
+          <lb ed="#D" n="47"/>perfectam salutem desiderari possunt, ostendere
+          <lb ed="#D" n="48"/>Nimirum de tribus Theologicis virtutibus, Fide,
+          <lb ed="#D" n="49"/>Spe, &amp; Charitate, de quatuor Cardinalibus, ad quas
+          <lb ed="#D" n="50"/>reliquarum virtutum innumerabilis multitudo
+          <lb ed="#D" n="51"/>reducitur, nihil est, quod non ad vnguem
+          exami<lb ed="#D" n="52" break="no"/>nauerit.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e887">
+          <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Sed quia gratiam, vniuersasque virtutes nemo
+          <lb ed="#D" n="54"/>a Deo recipit, nisi per Iesum Christum saluatorem
+          <lb ed="#D" n="55"/>nostrum, tertiam partem huius diuinae summae
+          <lb ed="#D" n="56"/>Theologicae composuit, vt in ea quicquid ad
+          se<lb ed="#D" n="57" break="no"/>ptem humanitatis articulos explicandos,
+          defen<lb ed="#D" n="58" break="no"/>dendosque pertineret, aperte doceret, distincteque
+          <lb ed="#D" n="59"/>ante oculos poneret. Id quod per quaestiones
+          qua<lb ed="#D" n="60" break="no"/>draginta nouem compleuit.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e908">
+          Porro quoniam
+          capi<lb ed="#D" n="61" break="no"/>tis nostri diuina virtus per septem Ecclesiae
+          sacra<lb ed="#D" n="62" break="no"/>menta, quasi per instrumentales causas, dum
+          Chri<lb ed="#D" n="63" break="no"/>stus ad dexteram Dei sedet, applicatur: tandem a
+          <lb ed="#D" n="64"/>quaestione sexagesima tertiae partis de septem
+          Ec<lb ed="#D" n="65" break="no"/>clesie sacramentis a Christo Domino institutis
+          dis<lb ed="#D" n="66" break="no"/>sere coepit. At immatura morte praeuentus
+          ange<lb ed="#D" n="67" break="no"/>licus doctor non perfecit, sed solum de
+          sacramen<lb ed="#D" n="68" break="no"/>tis baptismi, confirmationis, &amp; Eucharistiae
+          dispu<lb ed="#D" n="69" break="no"/>tationem compleuit; poenitentiae vero tractatum
+          <lb ed="#D" n="70"/>imperfectum reliquit. Reliqua vero, quae
+          deside<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>rantur ex eiusdem scriptis super quartum librum
+          <lb ed="#D" n="72"/>sententiarum desumenda sunt. Vbi etiam de
+          vlti<lb ed="#D" n="73" break="no"/>mo diuinitatis articulo, quod Deus sit glorificator,
+          <lb ed="#D" n="74"/>ac remunerator, &amp; de secundo aduentu Christi
+          <lb ed="#D" n="75"/>Domini glorioso, qui est septimus humanitatis
+          ar<lb ed="#D" n="76" break="no"/>ticulus ita D. Thom. pertractauit, vt reliquos
+          scho<lb ed="#D" n="77" break="no"/>lasticos excesserit: sed ad semetipsum qualem in
+          <lb ed="#D" n="78"/>Theologica summa contemplamur, non accessit,
+          <lb ed="#D" n="79"/>neque quisquam adhuc accedere potuit.
+          <lb ed="#D" n="80"/>Ecce iam nouitie Tneologe, quo pacto ex
+          prae<lb ed="#D" n="81" break="no"/>dictis possis capere Apostolici testimonij
+          intelli<lb ed="#D" n="82" break="no"/>gentiam, quod nostrae meditationis initium fuit.
+          <lb ed="#D" n="83"/>Ait ergo Apostolus 2. ad Timoth. 3. Omnis
+          scri<lb ed="#D" n="84" break="no"/>ptura diuinitus inspirata vtilis est ad docendum, &amp;
+          <lb ed="#D" n="85"/>arguendum, ad corripiendum, &amp; erudiendum in
+          <lb ed="#D" n="86"/>iustitia. Est enim sacra scriptura fundamentum, vt
+          <lb ed="#D" n="87"/>qui habuerit fidem, quae est in Christo Iesu, possit
+          <lb ed="#D" n="88"/>ex eo studio, &amp; meditatione exercitatus vtilitatem
+          <lb ed="#D" n="89"/>capere ad docendum veritatem, &amp; ad
+          defenden<lb ed="#D" n="90" break="no"/>dum illam ab eis, qui contradicunt, vt ad Tit. I.
+          <lb ed="#D" n="91"/>inquit Apo. Vt sit potens exhortari in doctrina
+          <lb ed="#D" n="92"/>sana, &amp; eos, qui contradicunt, arguere. Deinde ex
+          <lb ed="#D" n="93"/>eadem sacra scriptura colliguntur documenta
+          ne<lb ed="#D" n="94" break="no"/>cessaria ad corripiendum homines a vitijs, &amp; ad
+          <lb ed="#D" n="95"/>erudiendum illos in iustitia. Quo fit, vt doctrina
+          <lb ed="#D" n="96"/>sacra vtilitatem praestet catholico doctori, vt
+          eru<lb ed="#D" n="97" break="no"/>diatur, &amp; alios erudire possit, non solum in
+          specu<lb ed="#D" n="98" break="no"/>latiuis veritatibus, sed etiam in practicis. Sic ergo
+          <lb ed="#D" n="99"/>quadruplex est affectus sacrae scripturae, vt ait D.
+          <lb ed="#D" n="100"/>Thom super eundem locum: scilicet docere
+          veri<lb ed="#D" n="101" break="no"/>tatem, &amp; arguere falsitatem, quantum ad partem
+          <lb ed="#D" n="102"/>speculatiuam attinet; quantum vero ad practicam,
+          <lb ed="#D" n="103"/>corripere a malo, &amp; inducere ad bonum.
+          Huius<lb ed="#D" n="104" break="no"/>modi ergo eruditione perfectus erit homo Dei ad
+          <lb ed="#D" n="105"/>omne opus bonum instructus. Appellat autem
+          A<lb ed="#D" n="106" break="no"/>postolus hominem Dei speciali ratione ministrum
+          <lb ed="#D" n="107"/>euangelicum, &amp; doctorem veritatis. Iuxta illud 2.
+          <lb ed="#D" n="108"/>Petri l. c. Spiritu sancto inspirati, locuti sunt
+          san<lb ed="#D" n="109" break="no"/>cti Dei homines. Sic enim &amp; olim appellabantur
+          <lb ed="#D" n="110"/>prophetae homines Dei, vt patet 4. Reg. I. cap. &amp;
+          <lb ed="#D" n="111"/>alibi saepius.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e1022">
+          <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="indent"/> Iam ergo, Theologe, si perfectus homo Dei
+          <lb ed="#D" n="113"/>esse cupis, hoc est, catholicae veritatis doctor,
+          atten<lb ed="#D" n="114" break="no"/>de tibi, &amp; doctrinae, &amp; D. Thomam inter
+          schola<lb ed="#D" n="115" break="no"/>sticos doctores excellentissimum, &amp; inter omnes
+          <lb ed="#D" n="116"/>diligentissimum, &amp; in arte docendi maxime
+          prin<lb ed="#D" n="117" break="no"/>cipem emulari contende. Is enim vniuersa, quae ad
+          <lb ed="#D" n="118"/>speculatiuam partem attinebant, mirifice distinxit,
+          <lb ed="#D" n="119"/>atque ordinauit. Quae vero ad practicam
+          specta<lb ed="#D" n="120" break="no"/>bant, non minori diligentia, at quae eruditione
+          per<lb ed="#D" n="121" break="no"/>tractauit.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e1047">
+          <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Ex quibus omnibus praedictis palam constat,
+          <lb ed="#D" n="123"/>scholasticum theologum, qui in doctrina D. Tho.
+          <lb ed="#D" n="124"/>versatus fuerit, idoneum esse sacrae scripturae
+          do<lb ed="#D" n="125" break="no"/>ctorem: in eis praesertim dogmatibus, quae
+          praeci<lb ed="#D" n="126" break="no"/>pua sunt, &amp; ad salutem hominum, Ecclesiaeque
+          <lb ed="#D" n="127"/>aedificationem maxime vtilia. Vt verbi gratia quae
+          <lb ed="#D" n="128"/>pertinent ad articulos fidei, ad rationem spei, &amp;
+          <lb ed="#D" n="129"/>charitatis, reliquarumque virtutum, quae etiam ad
+          <lb ed="#D" n="130"/>ad praeceptorum Dei obligationem, ad
+          praedesti<lb ed="#D" n="131" break="no"/>nationem, &amp; iustificationem, ad sacramentorum
+          <lb ed="#D" n="132"/>ministerium spectant, nemo ita assequetur, sicut
+          <lb ed="#D" n="133"/>ille, qui in huius Angelici magistri doctrina fuerit
+          <lb ed="#D" n="134"/>versatus. Reliqua vero, quae praeter haec in sacris
+          <lb ed="#D" n="135"/>litteris inueniuntur, faciliora sunt, &amp; simplici
+          dili<lb ed="#D" n="136" break="no"/>gentia poterit Theologus, si voluerit, assequi.
+          Vn<lb ed="#D" n="137" break="no"/>de immerito quidam diligentes grammatici, qui
+          <lb ed="#D" n="138"/>Theologorum nomine gloriantur, scholasticos
+          ir<lb ed="#D" n="139" break="no"/>rident, quasi sacrarum litterarum ignorantes: cum
+          <lb ed="#D" n="140"/>tamen ipsi multo sint ignorantiores, non
+          intelli<pb ed="#D" n="5"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>gentes sacrae scripturae maiorem vtilitatem positam
+          <lb ed="#D" n="2"/>esse in dogmatum intelligentia. In quibus error
+          <lb ed="#D" n="3"/>multo perniciosior erit, quam in temporum, &amp;
+          <lb ed="#D" n="4"/>numerorum morosa computatione, &amp; sacrae
+          scri<lb ed="#D" n="5" break="no"/>pturae phrasibus obseruandis, in quibus omnibus
+          <lb ed="#D" n="6"/>pij grammatici diligentia magis quam ingenio
+          in<lb ed="#D" n="7" break="no"/>terdum scholasticos Theologos superant, tametsi
+          <lb ed="#D" n="8"/>non desint ex nostris, qui in hac etiam parte pluri
+          <lb ed="#D" n="9"/>mumvaleant. Hactenus de meditatione circa
+          se<lb ed="#D" n="10" break="no"/>cundum D. Thomae documentum, &amp; Sacrae
+          Theo<lb ed="#D" n="11" break="no"/>logiae diuisionem dicta sufficiant.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e1118">
+          <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Circa tertium D. Thomae documentum eiusdem
+          <lb ed="#D" n="13"/>auctoris meditatio, de optimo stylo, &amp;
+          <lb ed="#D" n="14"/>ordine procedendi in scholastica
+          <lb ed="#D" n="15"/>disciplina.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e1131">
+          <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Pax vero de tertio documento reliquum est
+          <lb ed="#D" n="17"/>dicere. Ait namque D. Thomas, propositum
+          <lb ed="#D" n="18"/>intentionis suae illud esse, vt ea quae ad christianam
+          <lb ed="#D" n="19"/>religionem pertinent, eo modo tradat, sicut
+          expe<lb ed="#D" n="20" break="no"/>dit ad eruditionem incipientium. Modus autem,
+          <lb ed="#D" n="21"/>qui maxime congruit ad incipientium eruditionem
+          <lb ed="#D" n="22"/>in hoc maxime consistit, vt quae ad sacram
+          doctri<lb ed="#D" n="23" break="no"/>nam pertinent, breuiter ac lucide magister Sacrae
+          <lb ed="#D" n="24"/>Theologiae prosequatur, secundum quod materia
+          <lb ed="#D" n="25"/>patietur, vt inquit ipse D. Thomas.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e1156">Tria igitur
+          <lb ed="#D" n="26"/>sunt, quae confusionem pariunt, &amp; addiscentis
+          in<lb ed="#D" n="27" break="no"/>genium obruunt. Primum est, multiplicatio
+          inu<lb ed="#D" n="28" break="no"/>tilium quaestionum, articulorum, &amp;
+          argumento<lb ed="#D" n="29" break="no"/>rum. Secundum est, quod ea, quae sunt necessaria,
+          <lb ed="#D" n="30"/>non traduntur secundum ordinem disciplinae.
+          Ter<lb ed="#D" n="31" break="no"/>tium est, earundem rerum frequens repetitio, quae
+          <lb ed="#D" n="32"/>omnino fastidiosa est. Haec sane impedimenta
+          fu<lb ed="#D" n="33" break="no"/>giet qui breuiter, &amp; dilucide prosequetur, quae
+          <lb ed="#D" n="34"/>necessaria sunt ad sciendum. Etenim breuitati
+          stu<lb ed="#D" n="35" break="no"/>dens, ab inutilium quaestionum multiplicatione,
+          <lb ed="#D" n="36"/>&amp; a frequenti earundem rerum repetitione, facile
+          <lb ed="#D" n="37"/>abstinet. Dum autem distincte ac lucide procedere
+          <lb ed="#D" n="38"/>nititur, necesse est, vt debitum disciplinae ordinem
+          <lb ed="#D" n="39"/>amplectatur. Hic iam ego non sine admiratione
+          di<lb ed="#D" n="40" break="no"/>xerim. Quis est hic, &amp; laudabimus eum? Dum
+          <lb ed="#D" n="41"/>breuis esse laboro obscurus fio, dixerat Horatius,
+          <lb ed="#D" n="42"/>non mediocrem esse difficultatem intelligens,
+          per<lb ed="#D" n="43" break="no"/>spicuitatem verborum, &amp; rerum cum
+          breuitate<lb ed="#D" n="44" break="no"/>coniungere. Sancti quidem patres Hieronymus,
+          <lb ed="#D" n="45"/>Augustinus, Ambrosius, Gregorius, &amp; alij
+          farae<lb ed="#D" n="46" break="no"/>corum plurimi doctissimi abunde satis
+          scriptura<lb ed="#D" n="47" break="no"/>rum sacrarum intelligentiam, multaque
+          doctrina<lb ed="#D" n="48" break="no"/>rum semina tradiderunt. Veruntamen disciplinae
+          <lb ed="#D" n="49"/>ordinem seruare soliciti non fuerunt, vel quoniam
+          <lb ed="#D" n="50"/>illorum grauitatem non decebat tam morose
+          sin<lb ed="#D" n="51" break="no"/>gela persequi, vel quia illorum temporum mores,
+          <lb ed="#D" n="52"/>&amp; hominum ingenia tam exactam disputandi,
+          at<lb ed="#D" n="53" break="no"/>que docendi rationem non exigebant: quin
+          po<lb ed="#D" n="54" break="no"/>tius libros, ac tractatus Theologicos, vt sese
+          offe<lb ed="#D" n="55" break="no"/>rebat aduersus haereticos disputandi occasio,
+          locu<lb ed="#D" n="56" break="no"/>pletissime componebant.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e1226">Sed postquam
+          sancto<lb ed="#D" n="57" break="no"/>rum patrum tam plurima, tamque varia doctrinae
+          <lb ed="#D" n="58"/>sanctae scripta obtinuit Ecclesia, ac postquam
+          hae<lb ed="#D" n="59" break="no"/>retici mille subtilitatibus, ac decipiendi artibus
+          <lb ed="#D" n="60"/>diabolicis instructi, &amp; sacram scripturam, &amp;
+          san<lb ed="#D" n="61" break="no"/>ctorum patrum doctrinam perperam intelligere,
+          <lb ed="#D" n="62"/>ac pestifere prae dicare coeperunt, valde necessarium
+          <lb ed="#D" n="63"/>fuit &amp; diuina dispositum prouidentia, vt catholicae
+          <lb ed="#D" n="64"/>Ecclesiae doctores vniuersa sanctorum patrum
+          do<lb ed="#D" n="65" break="no"/>gmata in ordinem disciplinae redigerent. Neque
+          <lb ed="#D" n="66"/>vero hoc solum effecerunt, verum etiam
+          Philoso<lb ed="#D" n="67" break="no"/>phorum documenta, quibus doctrina sacra
+          impu<lb ed="#D" n="68" break="no"/>gnari solebat, ita in artem reduxerunt, vt iam
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="69"/>Theologiae veluti fideles ancillae deseruiant. Quo
+          <lb ed="#D" n="70"/>factum est, vt mirabili compendio, breuique
+          tem<lb ed="#D" n="71" break="no"/>pore Sacrae Theologiae discipuli ad omnem
+          con<lb ed="#D" n="72" break="no"/>tra haereticos disputationem idonei doctores
+          eua<lb ed="#D" n="73" break="no"/>dant. Inter hos igitur omnes, qui scholasticae
+          sa<lb ed="#D" n="74" break="no"/>pientiae operam dederunt, ita angelicus doctor
+          ex<lb ed="#D" n="75" break="no"/>celluit, vt merito non iam hominis, sed angelicum
+          <lb ed="#D" n="76"/>ingenium habuisse videatur. Hic sane breuiter ac
+          <lb ed="#D" n="77"/>lucide omnia prosequitur, quantum pro materiae
+          <lb ed="#D" n="78"/>dignitate, ac profunditate possibile est. Quem qui
+          <lb ed="#D" n="79"/>imitatus fuerit, non longe ab scopo in docendi
+          <lb ed="#D" n="80"/>methodo aberrauerit.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e1283">
+          <lb ed="#D" n="81"/><milestone ed="#D" unit="p" rend="indent"/> Porro, vt quae theorice dicimus, practice com.
+          <lb ed="#D" n="82"/>pleamus: circa praedictum documentum quaedam
+          <lb ed="#D" n="83"/>breuiter tam pro discipulis, quam
+          praeceptoribus<lb ed="#D" n="84" break="no"/>aduertam.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e1295">
+          <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Notandum itaque primum, quod ad breuit
+          a<lb ed="#D" n="86" break="no"/>tem scholastice doctrine non dissonat quaestionum
+          <lb ed="#D" n="87"/>multitudo, sed inutilium questionum. Nam &amp; ipse
+          <lb ed="#D" n="88"/>D. Thomas in hac Theologica summa, quam
+          <lb ed="#D" n="89"/>morte preuentus non omnibus suis numeris
+          abso<lb ed="#D" n="90" break="no"/>lutam dedit, tame non minus quam duodecim
+          su<lb ed="#D" n="91" break="no"/>pra quingentas quaestiones disputauit Articulorum
+          <lb ed="#D" n="92"/>vero, &amp; argumentorum vix possumus numerum
+          <lb ed="#D" n="93"/>complecti. Sed ea breuitas in scholastica disciplinam
+          <lb ed="#D" n="94"/>requirenda est, quae inutiles quaestiones,
+          super<lb ed="#D" n="95" break="no"/>fluamque earundem repetitionem omnino fugiat.
+          <lb ed="#D" n="96"/>Id quod diligens praeceptor assequetur, si de
+          vna<lb ed="#D" n="97" break="no"/>quaque re, proprio ac legitimo loco disseruerit.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e1327">
+          <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Nota secundo, quod plurime quaestiones
+          vi<lb ed="#D" n="99" break="no"/>dentur inutiles in Sacra Theologia parum
+          exerci<lb ed="#D" n="100" break="no"/>tatis. At vero si quis introspexerit, plurimum
+          vti<lb ed="#D" n="101" break="no"/>litatis ad grauiores materias pertractandas
+          inue<lb ed="#D" n="102" break="no"/>niet. Huius rei saepe exemplum habebis in his
+          <lb ed="#D" n="103"/>commentariis primae partis, sed praesertim a
+          quae<lb ed="#D" n="104" break="no"/>stio. 53. vsque ad 58. vbi de motu, &amp; cognitione
+          <lb ed="#D" n="105"/>angelorum plurimae quaestiones disputantur, quae
+          <lb ed="#D" n="106"/>prima fronte curiosae magis, quam proficux
+          for<lb ed="#D" n="107" break="no"/>tassis apparebunt. Quae tamen ad intelligentiam
+          <lb ed="#D" n="108"/>mysterij Trinitatis, &amp; diuinae cognitionis, &amp; in
+          re<lb ed="#D" n="109" break="no"/>bus existentiae, atque operationis Dei plurimum
+          <lb ed="#D" n="110"/>conferunt. Fateor tamen, quod interdum in
+          vi<lb ed="#D" n="111" break="no"/>tium vitio coarctamur alieno, dum plurimarum
+          <lb ed="#D" n="112"/>opinionum doctrine D. Thomae aduersantium
+          ar<lb ed="#D" n="113" break="no"/>gumenta referimus, vt veritas magis elucescat. Sed
+          <lb ed="#D" n="114"/>in his omnibus modus est seruandus tam in ipsis
+          <lb ed="#D" n="115"/>rebus quam in verbis, ne prolixitate doctrinae in
+          <lb ed="#D" n="116"/>animis auditorum fastidium generetur.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e1373">
+          <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Nota tertio, non omnem repetitionem
+          vitio<lb ed="#D" n="118" break="no"/>sam esse. Nam &amp; D. Thomas in hac summa
+          Theo<lb ed="#D" n="119" break="no"/>logica eadem aliquando repetit, quae alibi
+          pertra<lb ed="#D" n="120" break="no"/>ctata fuerant, quando materiarum ordo vix aliter
+          <lb ed="#D" n="121"/>seruari potest. Sit exemplum. In secunda secundae,
+          <lb ed="#D" n="122"/>quaestion. 10. artic. 12. quaerit, vtrum pueri
+          Iudaeo<lb ed="#D" n="123" break="no"/>rum, &amp; aliorum infidelium sint inuitis parentibus
+          <lb ed="#D" n="124"/>baptizandi. Quem titulum iterum in Tertia part.
+          <lb ed="#D" n="125"/>q. 68. arti. 10. repetit, sed alia ratione. Etenim in
+          <lb ed="#D" n="126"/>secunda secunde cum ageret de suscipientibus
+          fi<lb ed="#D" n="127" break="no"/>dem, &amp; quaereret, an infideles possent compelli ad
+          <lb ed="#D" n="128"/>suscipiendam fidem: pueri autem non aliter fidem
+          <lb ed="#D" n="129"/>recipiant, quam per baptismum, necessarium fuit
+          <lb ed="#D" n="130"/>consequenter definire, an inuitis parentibus
+          sacra<lb ed="#D" n="131" break="no"/>mentum fidei posset illis conferri. Rursus in tertiam
+          <lb ed="#D" n="132"/>parte, ordo disputationis exigebat vt de omnibus,
+          <lb ed="#D" n="133"/>qui baptismi capaces erant sermo fieret, ac
+          proin<lb ed="#D" n="134" break="no"/>de disputare oportebat, vtrum parentum voluntas
+          <lb ed="#D" n="135"/>esset necessaria, an vero illis inuitis possent
+          bapti<lb ed="#D" n="136" break="no"/>zari. Verum si attente consideres, multo breuius
+          <lb ed="#D" n="137"/>egit in tertia parte, &amp; aliquid noui adijciens, quam
+          <lb ed="#D" n="138"/>lin secunda secundae disseruerat.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e1424">
+          <pb ed="#D" n="6"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Nota quarto, quam sit necessarium preceptori
+          <lb ed="#D" n="2"/>Theologo praesertim in schola dictanti, ab
+          eloquen<lb ed="#D" n="3" break="no"/>ti, ornataque oratione abstinere, quoniam id sine
+          <lb ed="#D" n="4"/>dispendio multi temporis fieri nequit, &amp;
+          schola<lb ed="#D" n="5" break="no"/>sticorum argumentorum vim, dictionis
+          mollicies<lb ed="#D" n="6" break="no"/>eneruat. Curet igitur praeceptor industrius,
+          ver<lb ed="#D" n="7" break="no"/>borum proprietate res grauissimas breuiter
+          diluci<lb ed="#D" n="8" break="no"/>dare, &amp; quod vno verbo dici potest, duobus vri
+          <lb ed="#D" n="9"/>superfluum est. Frater Melchior Cano nostri
+          or<lb ed="#D" n="10" break="no"/>dinis magister sapientissimus praeceptorque meus,
+          <lb ed="#D" n="11"/>dum in Sacrae Theologiae primaria cathedra
+          Sal<lb ed="#D" n="12" break="no"/>manticae dictabat, mirum erat, quanto verborum
+          <lb ed="#D" n="13"/>compendio, &amp; orationis breuitate multa distincte
+          <lb ed="#D" n="14"/>complectebatur.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e1462">
+          Verum cum postea librum de
+          <lb ed="#D" n="15"/>locis Theologicis composuisset, &amp; antequam prae-l
+          <lb ed="#D" n="16"/>lo mandaret, mihi legendum tradidisset, vt
+          magi<lb ed="#D" n="17" break="no"/>ster (quae sua erat modestia) discipuli iudicium
+          <lb ed="#D" n="18"/>quaereret, memini, me, postquam librum legi,
+          <lb ed="#D" n="19"/>praeceptori respondisse, doctrinae quidem
+          grauita<lb ed="#D" n="20" break="no"/>tem, profunditatemque plurimum mihi placuisse:
+          <lb ed="#D" n="21"/>tamen orationis continuam, affectatamque suam.
+          <lb ed="#D" n="22"/>tatem displicuisse. Ille vero libenter meam
+          obie<lb ed="#D" n="23" break="no"/>ctionem audiens ita rem se habere confessus est.
+          <lb ed="#D" n="24"/>Sed eam excusationem adiecit, quod librum
+          po<lb ed="#D" n="25" break="no"/>tius exteris nationibus scripserit, quae plurimum
+          <cb ed="#D" n="b"/>
+          <lb ed="#D" n="26"/>Jeloquentia delectantur, vt dictionis dulcedine
+          al<lb ed="#D" n="27" break="no"/>lecti catholicam doctrinam imbiberent. Id quod
+          <lb ed="#D" n="28"/>rei probauit euentus. Nam apud Hispanos liber
+          il<lb ed="#D" n="29" break="no"/>le non ranti aestimatur, quantum doctrinae dignitas
+          <lb ed="#D" n="30"/>meretur.
+        </p>
+        <p xml:id="dbzsth-a1yp4e-d1e1501">
+          At vero reliquae nationes illum, &amp;
+          pro<lb ed="#D" n="31" break="no"/>pter doctrinae vtilitatem, &amp; orationis suauitatem
+          <lb ed="#D" n="32"/>maximopere venerantur. Ego vero, iuuante
+          Do<lb ed="#D" n="33" break="no"/>mino, toris viribus conabor, vtilitati legentium
+          <lb ed="#D" n="34"/>hoc opus ita componere, vt dicendi stylus,
+          proce<lb ed="#D" n="35" break="no"/>dendique methodus quaestionum grauitati
+          conso<lb ed="#D" n="36" break="no"/>net. Nec certe valde solicitus ero grammaticorum
+          <lb ed="#D" n="37"/>auribus deseruire, dummodo veritas distinctius
+          in<lb ed="#D" n="38" break="no"/>telligatur. Semper enim memor sum eius, quod
+          <lb ed="#D" n="39"/>Augustinus 4. de Doct. Christ. cap. 11.
+          Ecclesiasti<lb ed="#D" n="40" break="no"/>cum doctorem docens, inquit; Quid prodest clauis
+          <lb ed="#D" n="41"/>aurea, si non aperit? aut quid obest lignea, si
+          ape<lb ed="#D" n="42" break="no"/>rit. Cogitaueram ego in huius primae partis
+          exor<lb ed="#D" n="43" break="no"/>dio scholasticae Theologiae methodum
+          praescribe<lb ed="#D" n="44" break="no"/>re. Sed quoniam huius argumenti gratia
+          elucidan<lb ed="#D" n="45" break="no"/>di plurima meditatus sum, quae integrum librum
+          <lb ed="#D" n="46"/>requirebant, idcirco seorsum in aliud tempus
+          <lb ed="#D" n="47"/>huiusmodi tractatum in publicum edere constitui.
+          <lb ed="#D" n="48"/>Sed en Rhodus, en saltus. Iam quod instat,
+          iuuan<lb ed="#D" n="49" break="no"/>te Domino, exordiamur.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

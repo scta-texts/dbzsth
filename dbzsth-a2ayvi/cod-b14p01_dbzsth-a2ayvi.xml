@@ -1,0 +1,1558 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 15</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 15</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="219"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2ayvi"><!-- p1q15 -->
+        <head xml:id="dbzsth-a2ayvi-Hd1e101">Quaestio 15</head>
+        <head xml:id="dbzsth-a2ayvi-Hd1e103" type="question-title">De ideis</head>
+        <p xml:id="dbzsth-a2ayvi-d1e106">
+          <lb ed="#D" n="28"/>QVAESTIO XV.
+          <lb ed="#D" n="29"/>De Ideis.
+        </p>
+        <div xml:id="dbzsth-a2ayvi-Dd1e113">
+          <head xml:id="dbzsth-a2ayvi-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a2ayvi-Hd1e117" type="question-title">Utrum sint ideae</head>
+          <p xml:id="dbzsth-a2ayvi-d1e120">
+            <lb ed="#D" n="30"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="31"/>Vtrum sint Ideae?
+          </p>
+          <div xml:id="dbzsth-a2ayvi-Dd1e127">
+            <head xml:id="dbzsth-a2ayvi-Hd1e129">Summa textus</head>
+            <p xml:id="dbzsth-a2ayvi-d1e131">
+              <lb ed="#D" n="32"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e136">
+              <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio. Necessum est ponere Ideas in mente
+              di<lb ed="#D" n="34" break="no"/>uina. Ratio est. Quia Deus est agens per
+              intelle<lb ed="#D" n="35" break="no"/>ctum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2ayvi-Dd1e147">
+            <head xml:id="dbzsth-a2ayvi-Hd1e149">Commentarium</head>
+            <p xml:id="dbzsth-a2ayvi-d1e151">
+              <lb ed="#D" n="36"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e156">
+              <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="initial"/> De materia huius q. disputant Scholastici 1.
+              <lb ed="#D" n="38"/>sen- d. 36.
+              <lb ed="#D" n="39"/>In hoc artic. tria sunt a nobis exponenda.
+              Pri<lb ed="#D" n="40" break="no"/>mum est, quid sit idea, &amp; simul explicabitur quid
+              <lb ed="#D" n="41"/>nominis, &amp; quid rei. Secundum, An in Deo
+              po<lb ed="#D" n="42" break="no"/>nendae sint ideae, &amp; quanta cum certitudine.
+              Ter<lb ed="#D" n="43" break="no"/>tium, An ideae sint idem cum diuina essentia.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e175">
+              <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="initial"/> Circa primum nota ex D. Thom. hic ex Augustino.
+              <lb ed="#D" n="45"/>lib. 83. quaestionum, q 46. quod ideae nomen
+              <lb ed="#D" n="46"/>est Graecum, &amp; idem pollet, quod forma &amp;
+              spe<lb ed="#D" n="47" break="no"/>cies, appellatur autem quam saepius a latinis ratio,
+              <lb ed="#D" n="48"/>quae appellatio, auctore Aug. vbi supra, non est
+              <lb ed="#D" n="49"/>secundum proprietatem interpretationis illius,
+              vo<lb ed="#D" n="50" break="no"/>cis ideae. Est tamen secundum proprietatem rei, eo
+              <lb ed="#D" n="51"/>quod idea est forma ad solum intellectum pertinens.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e196">
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Ludouicus Viues exponens Aug. lib. 7. de ciui.
+              <lb ed="#D" n="53"/>c. 28. asserit ideam dici ab spectando: nam qui
+              ali<lb ed="#D" n="54" break="no"/>quid est acturus ideam inspicit, ad quam suam
+              a<lb ed="#D" n="55" break="no"/>ctionem aptet. Quae sane interpretatio verissima
+              <lb ed="#D" n="56"/>est, conuincens ideam proprie a nobis appellari
+              <lb ed="#D" n="57"/>rationem etiam circa vocis interpretationem, quia
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="58"/>lest ratio inspectandi. Sed quocunque nomine idea
+              <lb ed="#D" n="59"/>appelletur a nobis, ita diffinitur definitione quid
+              <lb ed="#D" n="60"/>rei, scilicet idea est forma obiecta intellectui intra
+              <lb ed="#D" n="61"/>ipsum existens, ad quam artifex aspiciens operatur
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e224">
+              <lb ed="#D" n="62"/><milestone ed="#D" unit="p" rend="indent"/> Sed priusquam definitionem istam per
+              singula<lb ed="#D" n="63" break="no"/>res particulas explicemus, duo sunt a nobis
+              expo<lb ed="#D" n="64" break="no"/>nenda. Alterum est quisnam fuerit idearum
+              in<lb ed="#D" n="65" break="no"/>uentor, siue assertor. Alterum est in quo sensu
+              ve<lb ed="#D" n="66" break="no"/>teres philosophi Platonici vsurpauerint hanc
+              vo<lb ed="#D" n="67" break="no"/>cem ideam.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e241">
+              <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> De primo Eusebius lib. n1. de praeparatione
+              e<lb ed="#D" n="69" break="no"/>uangelica, c. 1. dicit Socratem fuisse primum qui
+              <lb ed="#D" n="70"/>de ideis disputauit. Caeterum Atist. lib. 1. Metaph.
+              <lb ed="#D" n="71"/>tex. 5. docet aperte Platonem fuisse primum
+              idea<lb ed="#D" n="72" break="no"/>rum inuentorem, Socratem autem nihil de
+              natu<lb ed="#D" n="73" break="no"/>rali materia disputasse, sed totum se ad moralem
+              <lb ed="#D" n="74"/>disputationem conuertisse. Hanc sententiam Aristotelis.
+              <lb ed="#D" n="75"/>quae videtur contraria Eusebio secuti sunt
+              commu<lb ed="#D" n="76" break="no"/>niter grauissimi auctores, Cic. lib. 1. de quaest.
+              Tus<lb ed="#D" n="77" break="no"/>cul. dicit mentem diuinam posse a nobis propriam
+              <lb ed="#D" n="78"/>speciem appellari, quam alij philosophi appellarunt
+              <lb ed="#D" n="79"/>ideam, &amp; hanc appellationem a Platone fuisse
+              in<lb ed="#D" n="80" break="no"/>uentam. Seneca epist. 66. Iustinus martyr in
+              ad<lb ed="#D" n="81" break="no"/>monitorio aduersus gentes, dicit Platonem fuisse
+              <lb ed="#D" n="82"/>idearum inuentorem occasione sumpta ex illo
+              <lb ed="#D" n="83"/>Exod. 26. vide vt facias omnia secundum
+              exem<lb ed="#D" n="84" break="no"/>plar, quod tibi ostensum est in monte. D. August.
+              <lb ed="#D" n="85"/>loco citato dicit, quod si loquamur de ideis
+              atten<lb ed="#D" n="86" break="no"/>dentes ad rem ipsam, non fuit Plato primus auctor
+              <lb ed="#D" n="87"/>idearum, non enim credibile est ideas latuisse illos
+              <lb ed="#D" n="88"/>sapientes qui antecesserunt Platonem. Si autem
+              <lb ed="#D" n="89"/>sit questio de hac voce idea, primus auctor fuit
+              Pla<lb ed="#D" n="90" break="no"/>to: ita censet August. Ego in hac parte ita
+              cense<lb ed="#D" n="91" break="no"/>rem, quod primus qui de ideis disputauit, fuit
+              So<lb ed="#D" n="92" break="no"/>crates Platonis Magister, cui fuit persuasa opinio
+              <lb ed="#D" n="93"/>Heracliti, &amp; Gratyli asserentium res omnes
+              natu<lb ed="#D" n="94" break="no"/>rales positas esse in continuo fluxu, ita quod de illis
+              <lb ed="#D" n="95"/>non aliter scientia esse poterat, nisi confugeremus
+              <lb ed="#D" n="96"/>ad ideas, quae sunt formae separatae, &amp; stabiles rerum
+              <lb ed="#D" n="97"/>naturalium: sed tamen quia non placuit Socrati
+              <lb ed="#D" n="98"/>ideas huiusmodi statuere, animum separauit a
+              sci<lb ed="#D" n="99" break="no"/>entijs naturalibus, quod Arist. insinuat loco
+              cita<lb ed="#D" n="100" break="no"/>to. At Plato eius discipulus, cui non displicuit
+              o<lb ed="#D" n="101" break="no"/>pinio Cratyli, &amp; Heracliti, vt statueret scientiam
+              <lb ed="#D" n="102"/>naturalem ad ideas confugit, de quibus vt ipse
+              do<lb ed="#D" n="103" break="no"/>cet in Crat. haberettit scientia naturalis.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e323">
+              <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Quocirca primus idearum assertor fuit Plato,
+              <lb ed="#D" n="105"/>quamuis non primus disputator.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e331">
+              <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Circa secundum, Aristo. vbi supra &amp; 7 Metaph.
+              <lb ed="#D" n="107"/>tex. 228. &amp; alias non semel docet Platonem finxisse
+              <lb ed="#D" n="108"/>separatas quasdam formas incorruptibiles &amp;
+              im<lb ed="#D" n="109" break="no"/>mortales rerum corruptibilium, quae in
+              singulari<lb ed="#D" n="110" break="no"/>bus participantur per modum cuiusdam
+              impres<lb ed="#D" n="111" break="no"/>sionis. Multi ex Peripateticis sequuntur Aristo. in
+              <lb ed="#D" n="112"/>hac intelligentia. Caeterum alijs auctoribus
+              grauis<lb ed="#D" n="113" break="no"/>simis placuit eximere Platonem ab isto errore, &amp;
+              <lb ed="#D" n="114"/>dicunt eius mentem fuisse omnium rerum
+              creata<lb ed="#D" n="115" break="no"/>rum praeexistere in diuino intellectu intelligibiles
+              <lb ed="#D" n="116"/>formas quas ipse ideas appellauitrita docet Cicero,
+              <lb ed="#D" n="117"/>Seneca, Augustinus locis citatis. Praeterea ipse
+              <lb ed="#D" n="118"/>Aug. lib. 12. de ciuimnte. c. 26. quibus auctoribus
+              <lb ed="#D" n="119"/>nos consentimus libentissime, quamuis crediderim
+              <lb ed="#D" n="120"/>aliquot Platonicos confinxisse illas ideas, quas
+              A<lb ed="#D" n="121" break="no"/>risto. imposuit Platoni, a qua sententia vix possum
+              <lb ed="#D" n="122"/>excipere Phylonem Iudaeum, lib. quod deterius
+              <lb ed="#D" n="123"/>potiori insidietur. Vide Soto. q. 1. vmuer salium, &amp;
+              <lb ed="#D" n="124"/>Sonz. 7. Metaph. q. 25t vbi explicat rationes
+              qui<lb ed="#D" n="125" break="no"/>bus Arist. confutat opinionem Flatonis in primo
+              <lb ed="#D" n="126"/>sensu acceptam. Illa crgu idearum acceptio
+              peni<lb ed="#D" n="127" break="no"/>tus est remouenda a nostra disputatione.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e382">
+              <pb ed="#D" n="220"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Reuertamur ergo ad definitionem idearum, in!
+              <lb ed="#D" n="2"/>qua ponitur forma vice generis, reliqua vero
+              ha<lb ed="#D" n="3" break="no"/>bent rationem differentiae. Dicitur obiecta
+              intelle<lb ed="#D" n="4" break="no"/>ctui ad excludendum habitus &amp; actus intellectus,
+              <lb ed="#D" n="5"/>qui nullo modo habent rationem obiecti, at idea
+              <lb ed="#D" n="6"/>est exemplar, quod intellectus contemplatur, vt
+              <lb ed="#D" n="7"/>docet Seneca vbi supra, atque adeo est obiectum
+              <lb ed="#D" n="8"/>intellectus. Eadem ratione species intelligibilis
+              ex<lb ed="#D" n="9" break="no"/>cluditur a ratione ideae, quoniam species est
+              qui<lb ed="#D" n="10" break="no"/>dem principium intellectionis &amp; non
+              obie<lb ed="#D" n="11" break="no"/>ctum.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e414">
+              <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Sed obijciunt nobis quidam putantes species
+              <lb ed="#D" n="13"/>appellari ideas, quod D. Thom. hic docet ideam
+              <lb ed="#D" n="14"/>esse principium cognoscendi, ergo iuxta eius
+              men<lb ed="#D" n="15" break="no"/>tem species habet rationem ideae. Respondetur
+              <lb ed="#D" n="16"/>cum Caiet. hic D. Tho. asserere ideam esse
+              princi<lb ed="#D" n="17" break="no"/>pium intellectionis, sed non effectiuum,
+              cuiusmo<lb ed="#D" n="18" break="no"/>di est species impressa, sed formale cuiusmodi est
+              <lb ed="#D" n="19"/>verbum? Respondetur secundo, quod species
+              quam<lb ed="#D" n="20" break="no"/>uis non sit principium effectiuum ex propria
+              ratio<lb ed="#D" n="21" break="no"/>ne: tamen adhuc non est idea, quia est forma veluti
+              <lb ed="#D" n="22"/>in semine, &amp; implicite repraesentat obiectum. At
+              <lb ed="#D" n="23"/>vero ad rationem ideae requiritur, quod sit forma,
+              <lb ed="#D" n="24"/>quae explicite repraesentet obiectum.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e447">
+              <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="indent"/> Ex hoc sequitur primo, quod ars residens in
+              <lb ed="#D" n="26"/>mente artificis non est idea, quia non habet
+              ra<lb ed="#D" n="27" break="no"/>tionem obiecti, sed principij effectiui duntaxat.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e457">
+              <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Sequitur secundo, quod ex omnibus quae in
+              <lb ed="#D" n="29"/>intellectu reperiuntur, solum verbum, quod est
+              ex<lb ed="#D" n="30" break="no"/>pressa rei simihtudo potest cum proprietate
+              appel<lb ed="#D" n="31" break="no"/>lari id ea. Probatur. Nam solum verbum inter
+              om<lb ed="#D" n="32" break="no"/>nia, quae intra intellectum reperiuntur, habet
+              ra<lb ed="#D" n="33" break="no"/>tionem obiecti intellectus.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e474">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Dicitur praeterea in definitione, quod existit
+              in<lb ed="#D" n="35" break="no"/>tra intellectum ad excludendum externum
+              exem<lb ed="#D" n="36" break="no"/>plar, ad quod artifex respicit in sua operatione:
+              <lb ed="#D" n="37"/>idea vero non est exemplar qualecunque, sed
+              for<lb ed="#D" n="38" break="no"/>male &amp; intrinsecum in intellectu.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e488">
+              <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Alia particula est, ad quam artifex aspiciens
+              o<lb ed="#D" n="40" break="no"/>peratur, &amp; ponitur haec particula ad excludendas
+              <lb ed="#D" n="41"/>formas rerum naturalium. Etenim licet agens
+              na<lb ed="#D" n="42" break="no"/>turale producat effectum similem suae formae
+              na<lb ed="#D" n="43" break="no"/>turali, sicut ignis producit ignem, attamen ipsa
+              <lb ed="#D" n="44"/>forma naturalis non habet rationem ideae, eo
+              <lb ed="#D" n="45"/>quod agens naturale non operatur respiciendo ad
+              <lb ed="#D" n="46"/>illam.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e509">
+              <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> Ex hoc sequitur primo, quod in nullo agente
+              <lb ed="#D" n="48"/>naturali, quod operatur ex inclinatione naturae,
+              re<lb ed="#D" n="49" break="no"/>peritur idea
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e519">
+              <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Secundo sequitur, quod effectus pure
+              natura<lb ed="#D" n="51" break="no"/>les non habent ideam sui in causa proxima, sed
+              <lb ed="#D" n="52"/>duntaxat in causa prima, propter quod solet dici,
+              <lb ed="#D" n="53"/>quod opus naturae est opus intelligentiae, quoniam
+              <lb ed="#D" n="54"/>effectus naturales imitantur ideas quas prima
+              cau<lb ed="#D" n="55" break="no"/>sa, quae est intelligens, in eorum productione
+              con<lb ed="#D" n="56" break="no"/>templatur.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e539">
+              <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Sequitur tertio, quod effectus pure casuales,
+              <lb ed="#D" n="58"/>prout casuales sunt, nullum habent ideam:
+              quo<lb ed="#D" n="59" break="no"/>niam eiusmodi effectus fortuito contingunt, &amp;
+              <lb ed="#D" n="60"/>non procedunt ex contemplatione peculiari
+              ali<lb ed="#D" n="61" break="no"/>cuius exemplaris, vel ideae. Quod dixi de fortuitis
+              <lb ed="#D" n="62"/>effectibus, idipsum censendum est de quocunque
+              <lb ed="#D" n="63"/>effectu proueniente ex imperfectione naturae
+              par<lb ed="#D" n="64" break="no"/>ticularis, quoniam eiusmodi effectus potius defi.
+              <lb ed="#D" n="65"/>ciunt ab idea, quam illam imitentur. Hactenus de
+              <lb ed="#D" n="66"/>primo puncto.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e564">
+              <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="indent"/> In secundo puncto, quaeritur vtrum ideae sint
+              po<lb ed="#D" n="68" break="no"/>nende in Deo, &amp; quanta sit huius rei certitudo?
+              <lb ed="#D" n="69"/>Ad hoc respondetur vnica conclusione. Si fiat
+              <lb ed="#D" n="70"/>sermo de ideis quantum ad rem significatam,
+              cer<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>jtum est &amp; secundum fidem, &amp; secundum
+              natura<lb ed="#D" n="72" break="no"/>lem rationem, ponendas esse ideas in mente
+              diui<lb ed="#D" n="73" break="no"/>na: si vero fiat sermo de voce, idest an debeant
+              ap<lb ed="#D" n="74" break="no"/>pellari ideae, non est tam certum ponendas esse
+              <lb ed="#D" n="75"/>ideas in Deo. Prima pars conclusionis, quod
+              atti<lb ed="#D" n="76" break="no"/>net ad fidei certitudinem, probatur primo ex D.
+              <lb ed="#D" n="77"/>Aug lib. 83 quaestionum, q. 46. vbi dicit non esse
+              <lb ed="#D" n="78"/>negandum aliquo modo, quod in Deo sint formae
+              <lb ed="#D" n="79"/>&amp; rationes omnium rerum producibilium: at idea
+              <lb ed="#D" n="80"/>si ad rem significatam attendamus, non est aliud
+              <lb ed="#D" n="81"/>quam forma &amp; ratio rei producendae. Praeterea D.
+              <lb ed="#D" n="82"/>Th qu. de veri. ar. 1-in 1. arg.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e603">
+              Sed contra. refert Aug.
+              <lb ed="#D" n="83"/>ita dicentem. Infidelis est qui negat ideas esse in
+              <lb ed="#D" n="84"/>mente diuina Insuper omnes sancti praesertim Au.
+              <lb ed="#D" n="85"/>interpretantes illud Ioan. 1. Omnia per ipsum facta
+              <lb ed="#D" n="86"/>sunt, &amp; quod factum est, in ipso vita erat, docent
+              <lb ed="#D" n="87"/>hoc loco significari rationes omnium rerum
+              prae<lb ed="#D" n="88" break="no"/>existere in diuina mente, &amp; Aug. versans hunc
+              lo<lb ed="#D" n="89" break="no"/>cum inquit quod sicut in mente artificis est forma,
+              <lb ed="#D" n="90"/>&amp; ratio rei artificiatae producendae, ita res omnes a
+              <lb ed="#D" n="91"/>Deo producibiles habent suas rationes &amp; formas
+              <lb ed="#D" n="92"/>in intellectu Dei supremi artificis. Denique
+              proba<lb ed="#D" n="93" break="no"/>tur ex illo ad Heb. n1. fide credimus aptata esse
+              se<lb ed="#D" n="94" break="no"/>cula verbo Dei. vt ex inuisibilibus visibilia fierent,
+              <lb ed="#D" n="95"/>idest, vt ex inuisibilibus rationibus in diuina mente
+              <lb ed="#D" n="96"/>inuisibiliter praeexistentibus haec visibilia ad extra
+              <lb ed="#D" n="97"/>fierent, &amp; haec interpretatio est communiter
+              rece<lb ed="#D" n="98" break="no"/>pta a sanctis patribus.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e640">
+              <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Praeterea probatur hoc esse certum secundum
+              <lb ed="#D" n="100"/>euidentem rationem, &amp; simul secundum fidem.
+              <lb ed="#D" n="101"/>Deus secundum fidem, &amp; secundum rationem
+              e<lb ed="#D" n="102" break="no"/>uidentem producit omnem creatufam per
+              volun<lb ed="#D" n="103" break="no"/>tatem &amp; intellectum ad modum cuiusdam supremi
+              <lb ed="#D" n="104"/>artificis, at omnis qui operatur aliquid per
+              intelle<lb ed="#D" n="105" break="no"/>cum ad modum artificis necessum est habeat ideae
+              <lb ed="#D" n="106"/>rei faciendae ad quam respiciens operetur, &amp; huius
+              <lb ed="#D" n="107"/>oppositum non est intelligibile, nam qui operatur
+              <lb ed="#D" n="108"/>per intellectum, operatur per formam
+              apprehen<lb ed="#D" n="109" break="no"/>sam, &amp; effectus productus imitatur ipsatn
+              appre<lb ed="#D" n="110" break="no"/>hensam formam. Alias rationes vide de verit. q.
+              <lb ed="#D" n="111"/>;. art. 1. apud D. Thom. Vltimo, confirmatur ex
+              <lb ed="#D" n="112"/>eo quod Phylon Iudaeus, referente Eusebio lib.
+              <lb ed="#D" n="113"/>11 de praeparatione euangelica, c. 12. dicit,
+              manife<lb ed="#D" n="114" break="no"/>ste colligi ideas esse ponendas in diuina mente ex
+              <lb ed="#D" n="115"/>eo, quod Genes. 2. dicitur, Faciamus hominem ad
+              <lb ed="#D" n="116"/>imaginem &amp; similitudinem nostram.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e683">
+              <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Sed interrogat quispiam. An si esset vera illa
+              <lb ed="#D" n="118"/>philosophorum sententia. quae asserebat Deum esse
+              <lb ed="#D" n="119"/>causam naturalem omnium rerum, idest
+              operan<lb ed="#D" n="120" break="no"/>tem ex necessitate naturae, ponendae essent ideae in
+              <lb ed="#D" n="121"/>diuino intellectu?
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e697">
+              <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc respondetur, quod in duplici sensu
+              in<lb ed="#D" n="123" break="no"/>telligi poterat Deum produxisse mundum ex
+              ne<lb ed="#D" n="124" break="no"/>cessitate naturae Primo, quod creaturae emanarent
+              <lb ed="#D" n="125"/>a Deo &amp; ab eius essentia veluti per quandam
+              sim<lb ed="#D" n="126" break="no"/>plicem resultantiam, sicut radius solis emanat ab
+              <lb ed="#D" n="127"/>essentia &amp; claritate solis. Secundo quod
+              procede<lb ed="#D" n="128" break="no"/>rent a Deo per intellectum &amp; voluntatem, &amp; per
+              <lb ed="#D" n="129"/>propriam operationem intellectus &amp; voluntatis
+              <lb ed="#D" n="130"/>diuinae: ita tamen quod diuina voluntas naturaliter
+              <lb ed="#D" n="131"/>esset determinata ad huiusmodi productione
+              crea<lb ed="#D" n="132" break="no"/>turarum, sicut est determinata ad amorem ipsius
+              <lb ed="#D" n="133"/>Dei. Tunc dico, quod si sententia illa procederet
+              <lb ed="#D" n="134"/>primo modo non essent necessario ponendae ideae
+              <lb ed="#D" n="135"/>in diuino intellectu, quia tunc Deus non operare.
+              <lb ed="#D" n="136"/>tur ad modum artificis per intellectum. Si vero
+              <lb ed="#D" n="137"/>procederet secundo modo, necessario essent ideae in
+              <lb ed="#D" n="138"/>diuina mente, quoniam licet Deus necessario
+              operare<lb ed="#D" n="139" break="no"/>tur: operaretur tamen sicut artifex per intellectum &amp;
+              <lb ed="#D" n="140"/>voluntatem. Secunda pars conclusionis probatur.
+              <pb ed="#D" n="221"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>quoniam nec certum est secundum fidem, neque
+              <lb ed="#D" n="2"/>potest constare naturali ratione, quod rationes &amp;
+              <lb ed="#D" n="3"/>formae rerum producibilium existentes in diuina
+              <lb ed="#D" n="4"/>mente debeant appellari hac voce, ideae. Verum est
+              <lb ed="#D" n="5"/>tamen, quod qui negarer hanc vocem proprie
+              con<lb ed="#D" n="6" break="no"/>uenire rationibus illis aeternis non absque
+              teme<lb ed="#D" n="7" break="no"/>ritate aliqua loqueretur, eo quod vox ista non
+              so<lb ed="#D" n="8" break="no"/>lum a grauissimis philosophis, sed &amp; a sanctis
+              pa<lb ed="#D" n="9" break="no"/>tribus, &amp; fere ab omnibus catholicis auctoribus
+              <lb ed="#D" n="10"/>iam olim vsurpata est. Haec de secundo puncto.
+            </p>
+            <div xml:id="dbzsth-a2ayvi-Dd1e769">
+              <head xml:id="dbzsth-a2ayvi-Hd1e771">Dubium 1</head>
+              <head xml:id="dbzsth-a2ayvi-Hd1e773" type="question-title">An ideae sint idem realiter quod divina essentia</head>
+              <p xml:id="dbzsth-a2ayvi-d1e776">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Iam vero circa tertium punctum dubitatur, An
+                <lb ed="#D" n="12"/>ideae, quas esse diffiniuimus in diuina mente, sint
+                <lb ed="#D" n="13"/>idem realiter, quod diuina essentia? Et hoc dubium
+                <lb ed="#D" n="14"/>mouetur circa solutionem ad 3. huius art. in qua
+                <lb ed="#D" n="15"/>doctor sanctus partem affirmatiuam definit.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e790">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Scoti sententia est in 1. d. 30. q. 1. qui docet
+                i<lb ed="#D" n="17" break="no"/>deas non esse idem realiter, quod diuina essentia,
+                <lb ed="#D" n="18"/>sed esse ipfasmet creaturas, secundum quoddam esse
+                <lb ed="#D" n="19"/>intelligibile ab aeterno productum a Deo, quod est
+                <lb ed="#D" n="20"/>medium inter esse reale &amp; esse rationis. Haec
+                senten<lb ed="#D" n="21" break="no"/>tia Scoti est merum figmentum parum
+                consenta<lb ed="#D" n="22" break="no"/>neum fidei catholicae, vt patuit supra q. 14. ar 6 Haec
+                <lb ed="#D" n="23"/>sententia Scoti videtur esse eadem cum illa, quam
+                <lb ed="#D" n="24"/>refert Vualdensis lib. de antiquitate fidei, cap 8. ex
+                <lb ed="#D" n="25"/>witelef, lib. de ideis, vbi asserebat ideas mhil esse
+                <lb ed="#D" n="26"/>aliud quam creaturas secundum esse reale, quod
+                <lb ed="#D" n="27"/>habent ab aeterno, esse inquam non simpliciter sed
+                <lb ed="#D" n="28"/>secundum quid, quam sententiam confutat
+                Vual<lb ed="#D" n="29" break="no"/>densis ibidem.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e824">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Altera sententia est Dur. 1. sen d. 36 q. j. ar. 3. qui
+                <lb ed="#D" n="31"/>pro solu. huius dubij supponit duo. Primum est,
+                <lb ed="#D" n="32"/>omnes rerum perfectiones esse positas in triplici
+                <lb ed="#D" n="33"/>differentia, quaedam sunt communes Deo, &amp;
+                crea<lb ed="#D" n="34" break="no"/>turis, quae tam in Deo, quam in creaturis,
+                forma<lb ed="#D" n="35" break="no"/>Iiter reperiuntur. Eiusmodi sunt viuere, esse,
+                intel<lb ed="#D" n="36" break="no"/>ligere. quaedam vero soli Deo propriae, quae
+                crea<lb ed="#D" n="37" break="no"/>euris repugnant, &amp; opposita eorum intrinsece
+                con<lb ed="#D" n="38" break="no"/>queniunt ipsis creaturis. v. g esse increatum, esse
+                in<lb ed="#D" n="39" break="no"/>finitum, omnipotentem, &amp;c. Aliae denique sunt,
+                <lb ed="#D" n="40"/>quae proprie conueniunt creaturis, in Deo autem
+                <lb ed="#D" n="41"/>non reperiuntur formaliter, (ed metaphorice, imo,
+                <lb ed="#D" n="42"/>vt inquit Durandus, non est aliquid formaliter in
+                <lb ed="#D" n="43"/>Deo, quod illis respondeat secundum
+                similitudi<lb ed="#D" n="44" break="no"/>nem, eiusmodi sunt quidditates creaturarum, vt
+                a<lb ed="#D" n="45" break="no"/>nimal rationale, &amp; omnes illae perfectiones, quae
+                <lb ed="#D" n="46"/>supra quaest. 3. appellatae sunt perfectiones
+                secun<lb ed="#D" n="47" break="no"/>dum quid.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e868">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="indent"/> Supponit secundo, Vt aliqua duo se habeant,
+                <lb ed="#D" n="49"/>sicut idea &amp; ideatum, necessum est, quod in
+                vtro<lb ed="#D" n="50" break="no"/>que reperiatur aliquid formaliter, secundum quod
+                <lb ed="#D" n="51"/>in vtroque attenditur aliqua similitudo, &amp;
+                imita<lb ed="#D" n="52" break="no"/>tio vnius ad alterum. Et ratio huius est, quia
+                idea<lb ed="#D" n="53" break="no"/>tum imitatur ideam, illique assimilatur: sed videtur
+                <lb ed="#D" n="54"/>impossibile, quod imitetur illam eique assimiletur,
+                <lb ed="#D" n="55"/>nisi in illa ratione, quae formaliter vtrique
+                com<lb ed="#D" n="56" break="no"/>petit, ergo.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e891">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> His suppositis dicit primo Duran Secundum
+                <lb ed="#D" n="58"/>illas perfectiones, quae soli Deo sunt propriae, &amp;
+                <lb ed="#D" n="59"/>creaturis repugnant, diuina essentia non potest
+                <lb ed="#D" n="60"/>habere rationem ideae creaturarum. Probatur,
+                <lb ed="#D" n="61"/>quoniam in eiusmodi perfectionibus creaturae non
+                <lb ed="#D" n="62"/>imitantur diuinam essentiam, quin potius totaliter
+                <lb ed="#D" n="63"/>dissimilantur illi.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e910">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Dicit secundo. Secundum perfectiones illas,
+                <lb ed="#D" n="65"/>quae in solis creaturis formaliter reperiuntur,
+                cu<lb ed="#D" n="66" break="no"/>iusmodi sunt quidditates creaturarum, diuina
+                es<lb ed="#D" n="67" break="no"/>sentia non est idea ipsarum creaturarum. Probat ex
+                <lb ed="#D" n="68"/>fundamento secundo.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e924">
+                <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Dicit tertio. Secundum illas perfectiones quae
+                <lb ed="#D" n="70"/>stant communes Deo, &amp; creaturis, vt viuere, esse,
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>&amp;c. diuina essentia habet quidem rationem ideae
+                <lb ed="#D" n="72"/>creaturarum: sed non perfecte, neque admodum
+                <lb ed="#D" n="73"/>proprie. Probatur prima pars, quia in eiusmodi
+                <lb ed="#D" n="74"/>perfectionibus creatura imitatur diuinam
+                essen<lb ed="#D" n="75" break="no"/>tiam, eique assimilatur, eo quod perfectiones istae
+                <lb ed="#D" n="76"/>formalner competunt, &amp; Deo &amp; creaturae. Secunda
+                <lb ed="#D" n="77"/>pars probatur, quoniam istae perfectiones
+                imperfe<lb ed="#D" n="78" break="no"/>cte reperiuntur in creaturis: imo neque sunt eiusdem
+                <lb ed="#D" n="79"/>rationis in Deo &amp; creaturis: nam esse &amp; viuere
+                se<lb ed="#D" n="80" break="no"/>cundum analogiam tantum habent vnitatem in
+                <lb ed="#D" n="81"/>Deo &amp; creaturis, ergo creaturae neque perfecte
+                <lb ed="#D" n="82"/>neque admodum proprie, secundum has
+                perfectio<lb ed="#D" n="83" break="no"/>nes diuinam imitantur essentiam, tanquam ideam:
+                <lb ed="#D" n="84"/>sed deficienter, &amp; cum quadam improprietate.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e964">
+                <lb ed="#D" n="85"/><milestone ed="#D" unit="p" rend="indent"/> Ex his colligit Durandus quod diuina essentia,
+                <lb ed="#D" n="86"/>simpliciter loquendo non est appellanda idea
+                crea<lb ed="#D" n="87" break="no"/>turarum: sed cum distinctione &amp; limitatione
+                fa<lb ed="#D" n="88" break="no"/>cta.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e976">
+                <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="indent"/> Dicit quarto ideae quas Theologi, &amp; sancti
+                <lb ed="#D" n="90"/>constituunt in diuina mente, sunt ipsaemet
+                crea<lb ed="#D" n="91" break="no"/>turae secundum esse obiectiuum, quod habent ab
+                <lb ed="#D" n="92"/>aeterno in diuino intellectu.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e989">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Haec sent entia Duran in eo distinguitur a
+                sen<lb ed="#D" n="94" break="no"/>tentia Scoti impugnata, quod Scotus istud esse
+                ob<lb ed="#D" n="95" break="no"/>iectiuum creaturarum fingebat quoddam ens
+                me<lb ed="#D" n="96" break="no"/>dium inter ens reale, &amp; rationis. Durand. vero non
+                <lb ed="#D" n="97"/>extrahit illud ab ente rationis.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1003">
+                <lb ed="#D" n="98"/><milestone ed="#D" unit="p" rend="indent"/> Durando consentiunt Ocham d. 35. q. 5. Gabr.
+                <lb ed="#D" n="99"/>ead. d. q. 5. Gerson. 3 pa. lib- de vita spirit. lect 1.
+                <lb ed="#D" n="100"/>corol. 2. &amp; probatur haec sententia primo. Idea
+                ni<lb ed="#D" n="101" break="no"/>hil est aliud quam ratio &amp; forma, quam imitatur
+                <lb ed="#D" n="102"/>ideatum: sed creatura producta ad extra imitatur
+                <lb ed="#D" n="103"/>semetipsam secundum esse obie ctiuum, quod
+                ha<lb ed="#D" n="104" break="no"/>bet in diuino intellectu, ergo creatura secundum
+                <lb ed="#D" n="105"/>istud esse obiectiuum est idea sui ipsius producendo
+                <lb ed="#D" n="106"/>ad extra. Minor probatur. Nam totum esse quod
+                <lb ed="#D" n="107"/>habet creatura ad extra producta correspondet illi
+                <lb ed="#D" n="108"/>esse, quod habet obiectiuum in diuino intellectu.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1030">
+                <lb ed="#D" n="109"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probatur. Idea quae est in mente
+                artifi<lb ed="#D" n="110" break="no"/>cis domus fabricandae est ipsamet domus ab
+                artifi<lb ed="#D" n="111" break="no"/>ce concepta, ergo idea quae est in supremo artifice
+                <lb ed="#D" n="112"/>respectu creaturae producendae est ipsamet
+                creatu<lb ed="#D" n="113" break="no"/>ra secundum esse conceptum &amp; obiectiuum.
+                Pro<lb ed="#D" n="114" break="no"/>batur antecedens. Artifex in fabricanda domo non
+                <lb ed="#D" n="115"/>aspicit ad aliud, quam ad domum conceptam, &amp;
+                <lb ed="#D" n="116"/>conformiter ad illam operatur ad extra, ergo.
+                Con<lb ed="#D" n="117" break="no"/>firmatur ex Aristotele 7. Metaph rex. 20. vbi inquit,
+                <lb ed="#D" n="118"/>quod causa proxima effectus est vniuoca ipsi
+                effe<lb ed="#D" n="119" break="no"/>ctui, ergo idea artificis cum sit causa proxima
+                do<lb ed="#D" n="120" break="no"/>mus fabricandae est vniuoca illi, idest eiusdem
+                ra<lb ed="#D" n="121" break="no"/>tionis cum ipsas sed conceptus artificis formalis
+                <lb ed="#D" n="122"/>non est eiusdem rationis cum domo exteriori, ar
+                <lb ed="#D" n="123"/>domus concepta est prorsus rationis eiusdem cum
+                <lb ed="#D" n="124"/>domo fabricata, ergo conceptus formalis artificis
+                <lb ed="#D" n="125"/>non est idea, sed ipsa domus concepta.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1070">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Tertio probatur, ideae non sunt ipsa diuina
+                es<lb ed="#D" n="127" break="no"/>sentia, ergo nihil aliud sunt quam creaturae,
+                se<lb ed="#D" n="128" break="no"/>cundum esse obiectiuum, quod habent in diuino
+                <lb ed="#D" n="129"/>intellectu. Antecedens probatur. Diuina essentia
+                <lb ed="#D" n="130"/>non est idea creaturarum secundum suum esse
+                <lb ed="#D" n="131"/>quidditatiuum &amp; naturale ipsius essentiae: quia vt
+                <lb ed="#D" n="132"/>iam diximus, idea est forma concepta ab
+                intelle<lb ed="#D" n="133" break="no"/>ctu ipsique obiecta. Nec est idea secundum esse
+                <lb ed="#D" n="134"/>obiectiuum, quod habet respectu diuini
+                intelle<lb ed="#D" n="135" break="no"/>ctus. Probatur hoc, quia idea est forma realis
+                <lb ed="#D" n="136"/>sed illud esse obiectiuum, quod habet diuina
+                es<lb ed="#D" n="137" break="no"/>sentia respectu diuini intellectus, est quid
+                ratio<lb ed="#D" n="138" break="no"/>nis, ergo. Confirmatur primo. Si essentia diuina
+                <lb ed="#D" n="139"/>est idea creaturarum, prout est forma concepta a
+                <lb ed="#D" n="140"/>diuino intellectu ipsique obiecta, sequitur, quod
+                <pb ed="#D" n="222"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>ratio ideae non sit communis tribus personis
+                diui<lb ed="#D" n="2" break="no"/>nis, sed soli verbo diuino competat, hoc autem est
+                <lb ed="#D" n="3"/>falsum. Quoniam idea non pertinet ad
+                proprieta<lb ed="#D" n="4" break="no"/>tus personales, sed essentiales. Conseque probatur.
+                <lb ed="#D" n="5"/>Quoniam sola persona verbi est forma concepta,
+                <lb ed="#D" n="6"/>&amp; obiecta diuino intellectui. Confirmatur
+                secun<lb ed="#D" n="7" break="no"/>do. Idea formaliter consistit in relatione ad
+                idea<lb ed="#D" n="8" break="no"/>tum: est enim formaliter loquendo similitudo &amp;
+                <lb ed="#D" n="9"/>imago: sed diuina essentia secundum rem non
+                im<lb ed="#D" n="10" break="no"/>portat relationem ad creaturam, sed tantum
+                respe<lb ed="#D" n="11" break="no"/>ctum rationis, ergo diuina essentia realiter non est
+                <lb ed="#D" n="12"/>idea creaturarum.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1136">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Ex hac sententia Durandi colligitur ideas non
+                <lb ed="#D" n="14"/>esse subiectiue in diuino intellectu, sed tantum
+                ob<lb ed="#D" n="15" break="no"/>iectiue, quod fatentur ipse &amp; alij citati auctores.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1146">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> Caeterum alij Theologi aliter procedunt.
+                Qui<lb ed="#D" n="17" break="no"/>dam Cameracensis citatus a Gabriele vbi supra
+                di<lb ed="#D" n="18" break="no"/>cit, quamplurimas ideas non esse idem cum diuina
+                <lb ed="#D" n="19"/>essentia, sed tantum esse obiectiue in intellectu
+                <lb ed="#D" n="20"/>Dei, &amp; eiusmodi sunt omnes ideae creaturarum. In
+                <lb ed="#D" n="21"/>quo consentit Durando. Sed alique ideae sunt idem
+                <lb ed="#D" n="22"/>cum diuina essentia, &amp; iste sunt Filius, &amp; Spiritus
+                <lb ed="#D" n="23"/>sanctus: itaque Filius, prout est obiectum
+                intelle<lb ed="#D" n="24" break="no"/>ctus paterni, est idea sui ipsius, prout habet esse
+                <lb ed="#D" n="25"/>reale a Patre, per aeternam generationem &amp;
+                Spiri<lb ed="#D" n="26" break="no"/>tus sanctus, prout est obiectum Patris &amp; Filij est
+                <lb ed="#D" n="27"/>idea suiipsius, prout realiter ab vtroque procedit.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1177">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="indent"/> Alij Theologi sapientius docent ideas in Deo
+                <lb ed="#D" n="29"/>identificari cum diuina essentia: sed non omnes in
+                <lb ed="#D" n="30"/>eodem sensu procedunt. Quidam inter quos est
+                <lb ed="#D" n="31"/>Marsil- q. 1. prologi, dicunt ideas esse diuinam
+                es<lb ed="#D" n="32" break="no"/>sentiam, quatenus essentia est cognitio suiipsius,
+                <lb ed="#D" n="33"/>prout est imitabilis a creaturis.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1194">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Alij dicunt quod est diuina essentia, prout est
+                <lb ed="#D" n="35"/>scientia, &amp; ats factiua creaturarum.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1202">
+                <lb ed="#D" n="36"/><milestone ed="#D" unit="p" rend="indent"/> At D. Thomas aliter procedit. Pro cuius
+                sen<lb ed="#D" n="37" break="no"/>tentiae expositione sit prima conclusio.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1210">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Ideae in Deo non sunt
+                crea<lb ed="#D" n="39" break="no"/>turae secundum esse obiectiuum, vt dicebat
+                Du<lb ed="#D" n="40" break="no"/>rand. Probatur primo. Idea est forma realis in Deo:
+                <lb ed="#D" n="41"/>sed creatura secundum illud esse obicctiuum non
+                <lb ed="#D" n="42"/>est quid reale, sed rationis, quod Durand. non
+                ne<lb ed="#D" n="43" break="no"/>gat, ergo. Secundo probatur. Idea est realis causa
+                <lb ed="#D" n="44"/>ideati: sed creatura secundum esse obiectiuum
+                con<lb ed="#D" n="45" break="no"/>siderata non potest esse realis causa ipsius productae
+                <lb ed="#D" n="46"/>ad extra, ergo. Maior patet: quia idea est exemplar
+                <lb ed="#D" n="47"/>ideati, exemplar autem causa realis est exemplati, ita
+                <lb ed="#D" n="48"/>Arist. quam saepius inter causas reales commemorat
+                <lb ed="#D" n="49"/>exemplar. Minor probatur. Tum quia creatura
+                se<lb ed="#D" n="50" break="no"/>cundum esse obiectiuum est quid rationis, &amp; ex
+                <lb ed="#D" n="51"/>consequenti nequit esse realis causa, tum quia
+                im<lb ed="#D" n="52" break="no"/>plicatio est manifesta rem aliquam esse realem
+                cau<lb ed="#D" n="53" break="no"/>sam suiipsius. Confirmatur ex Diouy. c. s. in lib. de
+                <lb ed="#D" n="54"/>diuin. nominibus asserente ideas esse rationes
+                effectri<lb ed="#D" n="55" break="no"/>ces omnium rerum: at nequit intelligi quod eadem
+                <lb ed="#D" n="56"/>res sit effectrix causa sui ipsius.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1255">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Tertio probatur. Sequitur ex opposita
+                senten<lb ed="#D" n="58" break="no"/>tia quod Deus per se &amp; necessario pendeat a
+                crea<lb ed="#D" n="59" break="no"/>tura in suis operationibus tanquam a
+                comprinci<lb ed="#D" n="60" break="no"/>pio, at consequens sacrilegum reputatur, ab Augustino.
+                <lb ed="#D" n="61"/>lib. 8. quaestionum, q. 46. Sequela probatur.
+                Ar<lb ed="#D" n="62" break="no"/>tifex quicunque per se, &amp; necessario penderet in
+                <lb ed="#D" n="63"/>sua operatione ab idea rei artificiatae, quia esset
+                <lb ed="#D" n="64"/>creatura in esse obiectiuo, ergo supremus artifex
+                <lb ed="#D" n="65"/>diuinus pendet per se in suis operationibus ab ideis
+                <lb ed="#D" n="66"/>creaturarume: vlterius, ergo si ideae creaturarum
+                <lb ed="#D" n="67"/>sunt ipsaemet creaturae, per se &amp; necessario pendent
+                <lb ed="#D" n="68"/>a creaturis in suis operationibus. Haec ratio
+                con<lb ed="#D" n="69" break="no"/>uincit manifestae falsitatis, imo &amp; periculi in fide
+                <lb ed="#D" n="70"/>Durandi sententiam.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1289">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Ideae creaturarum in Deo
+                <lb ed="#D" n="72"/>funt idem realiter cum diuina essentia. Haec
+                con<lb ed="#D" n="73" break="no"/>clusio adeo certa est, vt oppositum sit temerarium
+                <lb ed="#D" n="74"/>Prob. primo. Quia colligitur manifeste ex
+                praece<lb ed="#D" n="75" break="no"/>denti conclusione, quia si creaturae in esse
+                obiecti<lb ed="#D" n="76" break="no"/>uo non sunt ideae in mente diuina, nequit explicari
+                <lb ed="#D" n="77"/>quid aliud sint ideae in mente diuina, nisi ipsamet
+                di<lb ed="#D" n="78" break="no"/>uina essentia, quoniam ab aeterno Deo nihil aliud
+                <lb ed="#D" n="79"/>est nisi ipsa essentia diuina, &amp; creaturae in esse
+                obie<lb ed="#D" n="80" break="no"/>ctiuo.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1317">
+                Secundo probatur. quoniam sancti patres
+                <lb ed="#D" n="81"/>manifestissime diuinam essentiam appellant ideam
+                <lb ed="#D" n="82"/>creaturarum, praesertim Aug. locis supra citatis in
+                <lb ed="#D" n="83"/>quibus tribuit eas conditiones ideae, quae soli
+                di<lb ed="#D" n="84" break="no"/>uinae essentiae possunt competere. Dicit enim
+                <lb ed="#D" n="85"/>ideam esse formam &amp; rationem incommutabilem,
+                <lb ed="#D" n="86"/>immortalem, &amp; aeternam: Diony. loco citato ideas
+                <lb ed="#D" n="87"/>dicit esse rationes effectrices rerum. At nulla alia
+                <lb ed="#D" n="88"/>ratio effectrix omnium rerum est praeter diuinam
+                <lb ed="#D" n="89"/>essentiam, Clemens Alexan. lib. 4. &amp; 5. stromatum,
+                <lb ed="#D" n="90"/>quam saepius dicit essentiam diuinam, esse ideam
+                <lb ed="#D" n="91"/>omnium rerum, &amp; Boetius lib. 3. de consolatione,
+                <lb ed="#D" n="92"/>ideam vocat exemplum supernum, quae appellatio
+                <lb ed="#D" n="93"/>soli diuine essentiae competit. Philosophi etiam
+                an<lb ed="#D" n="94" break="no"/>tiqui Cicero. Seneca, &amp; alij manifeste nomine
+                i<lb ed="#D" n="95" break="no"/>dearum intelligunt rationes aeternas, quae sunt idem
+                <lb ed="#D" n="96"/>cum mente diuina, vt ex verbis Cicer. supra citatis
+                <lb ed="#D" n="97"/>constat.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1356">
+                Praeterea probatur conclusio ratione.
+                Di<lb ed="#D" n="98" break="no"/>uina essentia est expressissima rerum omnium
+                simi<lb ed="#D" n="99" break="no"/>litudo, &amp; viuum exemplar, quod imitantur omnes
+                <lb ed="#D" n="100"/>creaturae: omnes enim participant suum esse, &amp;
+                <lb ed="#D" n="101"/>suam quidditatem a diuina essentia, ergo nulla est
+                <lb ed="#D" n="102"/>ratio propter quam diuina essentia non habet
+                ra<lb ed="#D" n="103" break="no"/>tionem ideae creaturarum.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1372">
+                Confirmatur. Diuina
+                <lb ed="#D" n="104"/>essentia est principium formale cognoscendi
+                crea<lb ed="#D" n="105" break="no"/>turas intellectui diuino, est etiam principium
+                ope<lb ed="#D" n="106" break="no"/>randi creaturas per modum exemplaris, ergo est
+                i<lb ed="#D" n="107" break="no"/>dea creaturarum.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1383">
+                <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Diuina essentia non est idea
+                <lb ed="#D" n="109"/>creaturarum prout est species intelligibilis, neque
+                <lb ed="#D" n="110"/>prout est cognitio creaturarum, neque prout est
+                <lb ed="#D" n="111"/>scientia neque prout est ars sed prout est forma
+                <lb ed="#D" n="112"/>obiecta diuino intellectui, &amp; cognita ab ipso vt
+                <lb ed="#D" n="113"/>imitabilis a creaturis. Haec conclusio quoad
+                om<lb ed="#D" n="114" break="no"/>nes fere partes probata relinquitur ex his quae
+                su<lb ed="#D" n="115" break="no"/>pra diximus explicantes diffinitionem ideae.
+                Vlti<lb ed="#D" n="116" break="no"/>ma vero particula conclusionis explicanda est in
+                <lb ed="#D" n="117"/>art. seq. vbi cum D. Tho. ostendemus, quod in
+                <lb ed="#D" n="118"/>ratione intrinseca ideae, includitur respectus
+                qui<lb ed="#D" n="119" break="no"/>dam ad creaturas, quatenus idea est ab ipsis
+                imita<lb ed="#D" n="120" break="no"/>bilis.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1415">
+                <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio. Diuina essentia est idea
+                crea<lb ed="#D" n="122" break="no"/>turarum non solum quantum ad actiones illas,
+                <lb ed="#D" n="123"/>quae formaliter reperiuntur in Deo &amp; creaturis, vt
+                <lb ed="#D" n="124"/>viuere, &amp; esse, &amp;c. sed etiam quoad illas, quae in
+                <lb ed="#D" n="125"/>solis creaturis reperiuntur formaliter, cuiusmodi
+                <lb ed="#D" n="126"/>sunt quidditates creaturarum. Haec est contra
+                <lb ed="#D" n="127"/>Duran. Et probatur. Diuina essentia est similitudo
+                <lb ed="#D" n="128"/>expressissima harum omnium perfectionum, &amp;
+                <lb ed="#D" n="129"/>creaturae quantum ad omnes has perfectiones
+                ip<lb ed="#D" n="130" break="no"/>sam imitantur, quia omnis perfectio creaturae est
+                <lb ed="#D" n="131"/>participatio quaedam diuinae essentiae, ergo.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1442">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="indent"/> Sed nota ad dissoluendam rationem Dur quod
+                <lb ed="#D" n="133"/>non est necesse ad rationem ideae, vt formaliter in
+                <lb ed="#D" n="134"/>se habeat eam perfectionem secundum quam
+                idea<lb ed="#D" n="135" break="no"/>tum ipsam imitatur, in quo fuit deceptus Dur.
+                <lb ed="#D" n="136"/>sed sat fuerit quod reperiatur eminenter, &amp;
+                tan<lb ed="#D" n="137" break="no"/>quam in similitudine sui expressa. Er hoc modo
+                <lb ed="#D" n="138"/>quidditates creaturarum reperiuntur in diuina
+                <lb ed="#D" n="139"/>essentia,
+              </p>
+            </div>
+            <div xml:id="dbzsth-a2ayvi-Dd1e1464">
+              <head xml:id="dbzsth-a2ayvi-Hd1e1466">Dubium 2</head>
+              <head xml:id="dbzsth-a2ayvi-Hd1e1468" type="question-title">An divina essentia sit idea creaturarum quantum ad eas perfectiones quae soli Deo competunt</head>
+              <p xml:id="dbzsth-a2ayvi-d1e1471">
+                <lb ed="#D" n="140"/><milestone ed="#D" unit="p" rend="indent"/> Sed dubitatio est, an diuina essentia sit idea
+                <pb ed="#D" n="223"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>creaturarum quantum ad cas perfectiones, quae soli
+                <lb ed="#D" n="2"/>Deo competunt, vt esse increatum, infinitum, &amp;c.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1485">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dicitur, quod citra dubium diuina
+                <lb ed="#D" n="4"/>essentia quantum ad has perfectiones non potell
+                <lb ed="#D" n="5"/>dici creaturarum idea, quia creaturae non imitan.
+                <lb ed="#D" n="6"/>tur ipsam in his perfectionibus. Caeterum respectu
+                <lb ed="#D" n="7"/>illarum conditionum, quae reperiuntur in
+                crea<lb ed="#D" n="8" break="no"/>turis, &amp; sunt oppositae istis perfectionibus diuinis
+                <lb ed="#D" n="9"/>vt esse creatum, esse finitum, &amp;c. an diuina essentia
+                <lb ed="#D" n="10"/>debeat appellari idea, explicabitur art. 8. seq.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1506">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Quinta conclusio. Diuina essentia non est id ea
+                <lb ed="#D" n="12"/>Filii, aut Spiritus sancti, itaque Filius non habeu
+                <lb ed="#D" n="13"/>ideam in Patris aeterni intellectu, neque Spiritus
+                <lb ed="#D" n="14"/>sanctus in intellectu Patris &amp; filij, &amp; oppositum est
+                <lb ed="#D" n="15"/>valde temerarium, ne dicam erroneum. Probatur
+                <lb ed="#D" n="16"/>primo. quia opposita sententia est contra
+                commu<lb ed="#D" n="17" break="no"/>nem modum loquendi sanctorum &amp;
+                Theologo<lb ed="#D" n="18" break="no"/>rum. Secundo, quoniam idea habet rationem
+                cau<lb ed="#D" n="19" break="no"/>sae exemplaris respectu ideati, sed diuina essentia
+                <lb ed="#D" n="20"/>non est causa exemplaris Filij, aut Spiritus sancti,
+                <lb ed="#D" n="21"/>&amp; oppositum asserere est error in fide, ergo.
+                Con<lb ed="#D" n="22" break="no"/>firmatur. Idea est forma, ad quam artifex aspiciens
+                <lb ed="#D" n="23"/>operatur, sed Pater non est artifex in generatione
+                <lb ed="#D" n="24"/>Filij, neque habet modum artificis, quia non est
+                <lb ed="#D" n="25"/>causa eius, sed principium, vt docet fides, ergo
+                es<lb ed="#D" n="26" break="no"/>sentia diuina, vt est in intellectu Patris non est idea
+                <lb ed="#D" n="27"/>Filij. Idem argumentum fit de Spiritu sancto.
+                Vlti<lb ed="#D" n="28" break="no"/>mo probatur. Idea, vt docet D. Tho. in hoc art. est
+                <lb ed="#D" n="29"/>forma realiter separata ab ide ato, sed diuina
+                essen<lb ed="#D" n="30" break="no"/>tia non separatur realiter a Filio, &amp; Spiritu sancto
+                <lb ed="#D" n="31"/>vt docet fides, ergo non est idea Filij, &amp; Spiritus
+                <lb ed="#D" n="32"/>sancti.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1558">
+                <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta Durandi respondetur.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1564">
+                <lb ed="#D" n="34"/>Ad primum nego minorem, &amp; ad
+                probatio<lb ed="#D" n="35" break="no"/>nem dico, quod res ad extra producta respectu sun
+                <lb ed="#D" n="36"/>secundum esse obiectiuum considerata, habet
+                qui<lb ed="#D" n="37" break="no"/>dem idem esse, non tamen per modum imitatio.
+                <lb ed="#D" n="38"/>nis, ita quod imitetur ipsam, sed per modum
+                iden<lb ed="#D" n="39" break="no"/>titatis, sicut dici solet, quod res possibilis, &amp; res ad
+                <lb ed="#D" n="40"/>extra producta est eadem omnino v. g.
+                Antichri<lb ed="#D" n="41" break="no"/>stus, qui modo est possibilis, &amp; qui postea erit.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1584">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum negatur antecedens. Ad
+                proba<lb ed="#D" n="43" break="no"/>tionem respondetur, quod artifex respicit domum,
+                <lb ed="#D" n="44"/>non tanquam exemplar imitandum, sed tanquam
+                <lb ed="#D" n="45"/>rem producendam.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1596">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem dicitur, quod Arist. eo
+                lo<lb ed="#D" n="47" break="no"/>co fauet nobis, quoniam non dicit causam
+                proxi<lb ed="#D" n="48" break="no"/>mam in artificialibus esse simpliciter vniuocam,
+                <lb ed="#D" n="49"/>quod tamen erat dicendum si proxima causa
+                nem<lb ed="#D" n="50" break="no"/>pe idea esset ipsamet res artificialis in esse
+                obiecti<lb ed="#D" n="51" break="no"/>uo, sed ait Aristoteles quod est partim vniuoca, idest
+                v<lb ed="#D" n="52" break="no"/>niuoca ratione similitudinis.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1615">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium negatur antecedens. Ad
+                probatio<lb ed="#D" n="54" break="no"/>nem dicitur, quod essentia diuina est idea
+                creatura<lb ed="#D" n="55" break="no"/>rum non secundum suum esse naturale, sed
+                secun<lb ed="#D" n="56" break="no"/>dum esse obiectiuum, quod habent in intellectu
+                <lb ed="#D" n="57"/>diuino. Ad impugnationem huius respondet Caiet.
+                <lb ed="#D" n="58"/>quod esse obiectiuum respectu intellectus creati
+                <lb ed="#D" n="59"/>est quid rationis. Caeterum quia essentia diuina
+                <lb ed="#D" n="60"/>continet in se eminentissimo quodam modo
+                om<lb ed="#D" n="61" break="no"/>nem rationem entitatis, idcirco esse obiectiuum in
+                <lb ed="#D" n="62"/>essentia diuina est ratio realis, &amp; infinita perfectio.
+                <lb ed="#D" n="63"/>Haec solutio est satis verosimilis, sed videtur esse
+                <lb ed="#D" n="64"/>particularis. Nam ex ea colligitur, quod idem
+                crea<lb ed="#D" n="65" break="no"/>ta, quae reperitur in mente artificis, sit formaliter
+                <lb ed="#D" n="66"/>ens rationis. Vnde vt solutio generalis sit ad
+                om<lb ed="#D" n="67" break="no"/>nem ideam etiam creatam, respondetur, quod esse
+                <lb ed="#D" n="68"/>obiectiuum in re extra intellectum cognita, est
+                re<lb ed="#D" n="69" break="no"/>spectus rationis, siue sit cognita ab intellectu
+                crea<lb ed="#D" n="70" break="no"/>to, siue increato. v. g. esse obiectiuum, quod habet
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>lapis, tam respectu intellectus diuini, quam nostri,
+                <lb ed="#D" n="72"/>est relatio rationis in lapide. Caeterum esse
+                obie<lb ed="#D" n="73" break="no"/>ctiuum in obiecto formali, &amp; intrinseco intelle.
+                <lb ed="#D" n="74"/>ctus etiam creati est relatio realis. Nam verbum
+                <lb ed="#D" n="75"/>mentis realiter &amp; ex natura sua est intrinsecus
+                ter<lb ed="#D" n="76" break="no"/>minus &amp; formale obiectum intellectionis: idea
+                au<lb ed="#D" n="77" break="no"/>tem est obiectum formale &amp; intrinsecum
+                intelle<lb ed="#D" n="78" break="no"/>ctus.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1677">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem respondetur, quod idea
+                <lb ed="#D" n="80"/>per se primo non conuenit verbo diuino, sed
+                di<lb ed="#D" n="81" break="no"/>uinae essentiae. Et ratio est duplex. Prima, quoniam
+                <lb ed="#D" n="82"/>idea habet rationem causae exemplaris. At quod
+                <lb ed="#D" n="83"/>Deus sit causa creaturarum, siue efficiens, siue
+                ex<lb ed="#D" n="84" break="no"/>emplaris, siue formalis competit Deo quatenus est
+                <lb ed="#D" n="85"/>vnus ratione diuinae essentiae, &amp; non competit per
+                <lb ed="#D" n="86"/>se primo alicui diuinae personae, vt explicatur q. 41.
+                <lb ed="#D" n="87"/>art. e. Secunda est, quoniam idea per se primo
+                res<lb ed="#D" n="88" break="no"/>picit intellectum diuinum, vt intellectus diuinus
+                <lb ed="#D" n="89"/>est, at verbum non est forma obrecta intellectui
+                di<lb ed="#D" n="90" break="no"/>uino absolute, sed prout est intellectus partis.
+                Vn<lb ed="#D" n="91" break="no"/>de ad argumentum respondetur, quod essentia
+                di<lb ed="#D" n="92" break="no"/>uina est forma obiecta intellectui diuino absolute,
+                <lb ed="#D" n="93"/>est enim primarium, &amp; formale obiectum diuini
+                <lb ed="#D" n="94"/>intellectus, &amp; ita per se primo illi competit ratio
+                <lb ed="#D" n="95"/>ideae.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1718">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est tamen, quod sicut per quandam
+                <lb ed="#D" n="97"/>accommodationem attribuimus patri
+                omnipoten<lb ed="#D" n="98" break="no"/>tiam, &amp; Spiritui sancto bonitatem, ita &amp; verbo
+                at<lb ed="#D" n="99" break="no"/>tribuimus sapientiam, &amp; rationem ideae.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1730">
+                <lb ed="#D" n="100"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundam confirmationem respondetur,
+                <lb ed="#D" n="101"/>quod idea simpliciter, &amp; formaliter est forma
+                ab<lb ed="#D" n="102" break="no"/>soluta, nempe diuina essentia, intrinsece tamen
+                <lb ed="#D" n="103"/>claudit respectum rationis ad creaturam, tanquam
+                <lb ed="#D" n="104"/>intrinsecum complementum sui. De qua re in
+                ar<lb ed="#D" n="105" break="no"/>ticulo sequenti.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2ayvi-Dd1e1750">
+          <head xml:id="dbzsth-a2ayvi-Hd1e1752">Articulus 2</head>
+          <head xml:id="dbzsth-a2ayvi-Hd1e1754" type="question-title">Utrum sint plures ideae</head>
+          <p xml:id="dbzsth-a2ayvi-d1e1757">
+            <lb ed="#D" n="106"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="107"/>Vtrum sint plures ideae?
+          </p>
+          <div xml:id="dbzsth-a2ayvi-Dd1e1764">
+            <head xml:id="dbzsth-a2ayvi-Hd1e1766">Summa textus</head>
+            <p xml:id="dbzsth-a2ayvi-d1e1768">
+              <lb ed="#D" n="108"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e1773">
+              <lb ed="#D" n="109"/>Conclusio prima. Necessum est ponere plures ideas in
+              <lb ed="#D" n="110"/>diuina mente. Ratio est. Quia in Deo est idea
+              ordi<lb ed="#D" n="111" break="no"/>nis vniuersi, ergo habet rationes eorum ex quibus
+              <lb ed="#D" n="112"/>totum constituitur.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e1784">
+              <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Pluralitas idearum non repugnat
+              <lb ed="#D" n="114"/>diuinae simplicitati. Ratio est Quia idea operati est in mente
+              <lb ed="#D" n="115"/>operantis, sicut quod intelligitur, non est autem contra
+              sim<lb ed="#D" n="116" break="no"/>plicitatem diuini intellectuis, quod multa intelligat.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2ayvi-Dd1e1797">
+            <head xml:id="dbzsth-a2ayvi-Hd1e1799">Commentarium</head>
+            <p xml:id="dbzsth-a2ayvi-d1e1801">
+              <lb ed="#D" n="117"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a2ayvi-Dd1e1806">
+              <head xml:id="dbzsth-a2ayvi-Hd1e1808">Dubium 1</head>
+              <head xml:id="dbzsth-a2ayvi-Hd1e1810" type="question-title">Utrum in Deo ponendae sint plures ideae et an sint distinguendae per diversos respectus ad creaturas</head>
+              <p xml:id="dbzsth-a2ayvi-d1e1813">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> In hoc ar. dubium est: Vtrum in Deo ponendae
+                <lb ed="#D" n="119"/>sint plures ideae, &amp; simul dubitatur de ratione
+                <lb ed="#D" n="120"/>D. Tho. an sint distinguendo ideae per diuersos
+                res<lb ed="#D" n="121" break="no"/>pectus ad creaturas, quatenus Deus comparat suam
+                <lb ed="#D" n="122"/>essentiam ad diuersas creaturas, vt diuersimode
+                <lb ed="#D" n="123"/>imitabilem ab eis.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1830">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Probatur primo non esse ponendum plures
+                i<lb ed="#D" n="125" break="no"/>deas. Diuina essentia secundum suam entitatem,
+                <lb ed="#D" n="126"/>priusquam nostro modo intelligendi sit obiecta
+                di<lb ed="#D" n="127" break="no"/>uino intellectui, est similitudo expressissima
+                crea<lb ed="#D" n="128" break="no"/>turarum imitabilis ab ipsis creaturis secundum se,
+                <lb ed="#D" n="129"/>ergo priusquam sit obiecta diuino intellectui, &amp;
+                <lb ed="#D" n="130"/>comparata ad diuersas creaturas habet rationem
+                <lb ed="#D" n="131"/>ideae creaturarum, &amp; ex consequenti est vnica
+                sim<lb ed="#D" n="132" break="no"/>plicissima idea. Probatur antecedens. quoniam
+                di<lb ed="#D" n="133" break="no"/>uina essentia non habet, quod sit similitudo
+                crea<pb ed="#D" n="224"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>urarum, vt imitabilis ab eis ex eo quod est cognita!
+                <lb ed="#D" n="2"/>a diuino intellectu, sed habet a sua propria
+                entita<lb ed="#D" n="3" break="no"/>te infinita, ergo.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1864">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Dices, quod ratio ideae intrinsece expostulat,
+                <lb ed="#D" n="5"/>quod diuina essentia sit obiecta intellectui.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1873">
+                <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="indent"/> Tunc est secundum argumentum. Diuina
+                es<lb ed="#D" n="7" break="no"/>sentia cognita ab intellectu diuino, prius quam
+                no<lb ed="#D" n="8" break="no"/>stro modo intelligendi comparetur ad diuersas
+                <lb ed="#D" n="9"/>creaturas, est similitudo cognita creaturarum
+                imi<lb ed="#D" n="10" break="no"/>tabilis ab eis, ergo prius quam comparetur ad
+                di<lb ed="#D" n="11" break="no"/>uersas creaturas habet perfectam rationem ideae,
+                <lb ed="#D" n="12"/>&amp; ex consequenti per comparationem ad diuersas
+                <lb ed="#D" n="13"/>creaturas non constituuntur diuersae ideae in Deo.
+                <lb ed="#D" n="14"/>Probatur antecedens. Quoniam diuina essentia
+                <lb ed="#D" n="15"/>non habet; quod sit similitudo creaturarum ex eo
+                <lb ed="#D" n="16"/>quod comparatur ad ipsas creaturas, sed hoc habet
+                <lb ed="#D" n="17"/>ex sua infinita perfectione. Confirmatur. Nam si
+                <lb ed="#D" n="18"/>diuina essentia in ratione ideae pendet a
+                compara<lb ed="#D" n="19" break="no"/>tione ad diuersas creaturas, sequitur, quod
+                constitu<lb ed="#D" n="20" break="no"/>tiuum ideae diuinae sit respectus rationis ad
+                creatu<lb ed="#D" n="21" break="no"/>ras, hoc autem non est dicendum, quia idea diuina
+                <lb ed="#D" n="22"/>est forma realis &amp; infinitae perfectionis, ergo.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1913">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Tertio arguitur. Si in Deo constituimus plures
+                <lb ed="#D" n="24"/>ideas propter diuersos respectus ad creaturas,
+                se<lb ed="#D" n="25" break="no"/>quitur, quod similiter est concedendum, quod in
+                <lb ed="#D" n="26"/>Deo sunt plura dominia, &amp; quod sunt plures
+                crea<lb ed="#D" n="27" break="no"/>tiones. Consequens est falsum, ergo. Probatur
+                se<lb ed="#D" n="28" break="no"/>quela. Nam sicut diuina essentia habet plures
+                res<lb ed="#D" n="29" break="no"/>pectus ad diuersas creaturas quatenus imitantur
+                <lb ed="#D" n="30"/>ipsam, ita dicendum videtur, quod habet plures
+                <lb ed="#D" n="31"/>respectus dominij ad creaturas diuersas: quae
+                ser<lb ed="#D" n="32" break="no"/>uiunt illi, vt ad hominem &amp; angelum, &amp;c. &amp;
+                si<lb ed="#D" n="33" break="no"/>militer videntur ponendi diuersi respectus
+                creatio<lb ed="#D" n="34" break="no"/>nis ad diuersas naturas, quae producuntur.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1943">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Quae to arguitur. Si in Deo sunt plures ideae,
+                <lb ed="#D" n="36"/>sequitur quod vnaquaeque idea sit diuinum
+                attri<lb ed="#D" n="37" break="no"/>butum, &amp; quod plures ideae sint plura Dei
+                attribu<lb ed="#D" n="38" break="no"/>ta: ita quod aliud attributum sit idea hominis, &amp;
+                <lb ed="#D" n="39"/>aliud idea leonis: sed non videtur admittenda
+                hae<lb ed="#D" n="40" break="no"/>multiplicatio attributorum in Deo, ergo.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1960">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Quinto arguitur. Si ideae distinguuntur in Deo
+                <lb ed="#D" n="42"/>per diuersos respectus rationis, sequitur, quod
+                con<lb ed="#D" n="43" break="no"/>cedendo sunt iste propositiones, idea hominis est idea
+                <lb ed="#D" n="44"/>leonis, &amp; idea leonis est idea an eli hoc autem
+                vide<lb ed="#D" n="45" break="no"/>tur falsum &amp; contra D. Th. hic, ergo. Sequela
+                pro<lb ed="#D" n="46" break="no"/>batur. Sola distinctio rationis non sufficit falsificare
+                <lb ed="#D" n="47"/>aliquam propositionem, vt habet commune
+                diale<lb ed="#D" n="48" break="no"/>cticorum proloquium, ergo si idea hominis, &amp;
+                i<lb ed="#D" n="49" break="no"/>dea leonis in Deo tantum distinguuntur per
+                diuer<lb ed="#D" n="50" break="no"/>sos respectus rationis, concedenda erit haec
+                propo<lb ed="#D" n="51" break="no"/>sitio, idea hominis est idea leonis.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e1987">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Vltimo arguitur contra id, quod dicit D.
+                Tho<lb ed="#D" n="53" break="no"/>in littera, quod diuina essentia ex eo potest esse
+                <lb ed="#D" n="54"/>plures ideae, quia idea denotat obiectum diuinae
+                <lb ed="#D" n="55"/>cognitionis, &amp; non inconuenit, quod vna
+                simpli<lb ed="#D" n="56" break="no"/>cissima Dei cognitio feratur ad diuersa obiecta, at
+                <lb ed="#D" n="57"/>si idea importaret principium cognitionis non
+                <lb ed="#D" n="58"/>possemus distinguere plures ideas salua
+                simplicita<lb ed="#D" n="59" break="no"/>te diuinae essentiae, &amp; diuinae cognitionis. Contra
+                <lb ed="#D" n="60"/>hoc sic argumentor. Sicut diuina cognitio
+                expos<lb ed="#D" n="61" break="no"/>cit vnum principiam simplicissimum, hoc est,
+                diui<lb ed="#D" n="62" break="no"/>nam essentiam, prout habet rationem speciei, ita
+                <lb ed="#D" n="63"/>similiter exposcit vnum obiectum formale
+                prima<lb ed="#D" n="64" break="no"/>rium simplicissimum scilicet ipsam essentiam diuinam,
+                <lb ed="#D" n="65"/>quamuis obiecta materialia, &amp; secundaria possint
+                <lb ed="#D" n="66"/>esse multiplicia, nempe diuersae creaturae, sed idea
+                <lb ed="#D" n="67"/>diuina non habet rationem obiecti materialis
+                se<lb ed="#D" n="68" break="no"/>cundarij, sed formalis &amp; primarij diuini intellectus
+                <lb ed="#D" n="69"/>ergo. Confir. Nam vel D. Thom. loquitur de
+                di<lb ed="#D" n="70" break="no"/>stinctione sola rationis, vel distinctione reali: si de
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>reali falsum est, quod sint in Deo plures ideae
+                reali<lb ed="#D" n="72" break="no"/>ter distinctae: si de sola distinctione rationis, falsum
+                <lb ed="#D" n="73"/>est, quod diuina essentia, prout est principium
+                in<lb ed="#D" n="74" break="no"/>tellectionis diuinae non habet aliquam
+                distinctio<lb ed="#D" n="75" break="no"/>nem, quoniam diuina essentia, prout est
+                princi<lb ed="#D" n="76" break="no"/>pium cognoscendi angelum differt ratione a
+                se<lb ed="#D" n="77" break="no"/>metipsa, prout est principium cognoscendi
+                homi<lb ed="#D" n="78" break="no"/>nem, ergo sine causa D. Thom. assignauit
+                discri<lb ed="#D" n="79" break="no"/>men inter diuinam essentiam, prout est principium
+                <lb ed="#D" n="80"/>cognitionis, &amp; ipsammet, prout est obiectum
+                eius<lb ed="#D" n="81" break="no"/>dem cognitionis diuinae.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2058">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Propter haec argumenta Aurcol. citatus a
+                Ca<lb ed="#D" n="83" break="no"/>pre. in 1. d. 36. q. 1. ar. 1. docet essentiam diuinam
+                <lb ed="#D" n="84"/>esse vnicam simplicissimam ideam creaturarum
+                <lb ed="#D" n="85"/>omnium.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2071">
+                <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Sed tamen statuitur conclusio certissima. In
+                <lb ed="#D" n="87"/>mente diuina sunt multae creaturarum ideae. Hanc
+                <lb ed="#D" n="88"/>ex necessitate tenemur admittere potissimum
+                pro<lb ed="#D" n="89" break="no"/>pter communem modum loquendi sanctorum
+                pa<lb ed="#D" n="90" break="no"/>trum &amp; grauissimorum auctorum, qui non semel
+                <lb ed="#D" n="91"/>asserunt in diuina mente esse innumeras rationes
+                <lb ed="#D" n="92"/>&amp; ideas creaturarum. Vide testimonia citata arti.
+                <lb ed="#D" n="93"/>praeced. &amp; Aug. lib. 83. quaestionum q. 46. Vt ista
+                <lb ed="#D" n="94"/>conclusio probetur &amp; explicetur a nobis, oportet
+                <lb ed="#D" n="95"/>dissoluamus proposita argumenta, ex quorum
+                so<lb ed="#D" n="96" break="no"/>lutione restabit explicata &amp; confirmata.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2098">
+                <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum bene responsum est
+                <lb ed="#D" n="98"/>ibi. Dico enim, quod idea est forma imitabilis non
+                <lb ed="#D" n="99"/>vtcunque, sed tanquam exemplar formale rei
+                idea<lb ed="#D" n="100" break="no"/>tae: eiusmodi autem forma non debet considerari
+                <lb ed="#D" n="101"/>secundum esse naturale, sed secundum esse
+                obie<lb ed="#D" n="102" break="no"/>ctiuum, quod habet intra intellectum. Vnde
+                diui<lb ed="#D" n="103" break="no"/>na essentia non habet rationem ideae secundum
+                <lb ed="#D" n="104"/>quod est similitudo imitabilis in sua natura
+                entita<lb ed="#D" n="105" break="no"/>tiua. sed quatenus est obiecta diuino intellectui, vt
+                <lb ed="#D" n="106"/>exemplar formale creaturarum.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2123">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum respondetur. Pro
+                <lb ed="#D" n="108"/>cuius solutione nota, quod quemadmodum
+                dupli<lb ed="#D" n="109" break="no"/>citer noster intellectus cognoscere potest suum
+                <lb ed="#D" n="110"/>conceptum, prout est similitudo rei ad extra:
+                pri<lb ed="#D" n="111" break="no"/>mo modo cognitione directa, &amp; primaria quae
+                fer<lb ed="#D" n="112" break="no"/>tur in conceptum prout est similitudo rei non in
+                <lb ed="#D" n="113"/>actu signato, sed in actu exercito, referendo ipsum
+                <lb ed="#D" n="114"/>conceptum &amp; comparando ad rem ad extra, &amp; haec
+                <lb ed="#D" n="115"/>cognitio conceptus habetur quotiescunque
+                intel<lb ed="#D" n="116" break="no"/>lectus in ipso conceptu rem ad extra cognoscit.
+                Se<lb ed="#D" n="117" break="no"/>cundo modo cognoscitur conceptus, vt est imago
+                <lb ed="#D" n="118"/>rei in actu signato cognitione quasi reflexiua, qua
+                <lb ed="#D" n="119"/>intellectus distincte &amp; expresse cognoscit
+                conce<lb ed="#D" n="120" break="no"/>ptum prout est similitudo rei ad extra, &amp; ita
+                cogni<lb ed="#D" n="121" break="no"/>tum comparat ad rem ipsam. Ita similiter
+                com<lb ed="#D" n="122" break="no"/>mentari oportet, quod diuinus intellectus
+                cognos<lb ed="#D" n="123" break="no"/>cit suam essentiam, prout est similitudo
+                creatura<lb ed="#D" n="124" break="no"/>rum dupliciter. Primo modo in actu exercito
+                v<lb ed="#D" n="125" break="no"/>tendo illa modo nostro loquendi, tanquam medio
+                <lb ed="#D" n="126"/>formali ad cognoscendas creaturas comparando
+                <lb ed="#D" n="127"/>ipsam ad creaturas quasi directa &amp; primaria
+                cogni<lb ed="#D" n="128" break="no"/>tione. Secundo modo in actu signato, &amp; quasi
+                qua<lb ed="#D" n="129" break="no"/>dam reflexione cognoscendo diuinam essentiam
+                <lb ed="#D" n="130"/>expresse &amp; formaliter, prout est similitudo
+                creatu<lb ed="#D" n="131" break="no"/>rarum comparando ipsam sic cognitam ad creaturas.
+                <lb ed="#D" n="132"/>Aduertendum est tamen, quod in Deo secundum
+                <lb ed="#D" n="133"/>rem non est duplex cognitio, neque est aliqua
+                re<lb ed="#D" n="134" break="no"/>flexio sed in vnica simplici cognitione propter sui
+                <lb ed="#D" n="135"/>infinitatem haec omnia reperiuntur.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2189">
+                <lb ed="#D" n="136"/><milestone ed="#D" unit="p" rend="indent"/> Hoc supposito, quidam Theologi a quorum
+                <lb ed="#D" n="137"/>sententia non videtur recedere Capreolus vbi
+                su<lb ed="#D" n="138" break="no"/>pra, dicunt, quod diuina essentia, prout est obiecta
+                <lb ed="#D" n="139"/>primae cognitioni, &amp;cognita, vt est similitudo
+                crea<lb ed="#D" n="140" break="no"/>'turarum in actu exercito, habet rationem ideae
+                sim<pb ed="#D" n="225"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>plicissime communis &amp; inadaequatae omnium
+                crea<lb ed="#D" n="2" break="no"/>turarum. Considerata vero, prout est obiecta
+                se<lb ed="#D" n="3" break="no"/>cundae cognitioni reflexe, &amp; cognita in actu
+                signa<lb ed="#D" n="4" break="no"/>to, prout est similitudo creaturarum habet
+                ratio<lb ed="#D" n="5" break="no"/>nem multarum idearum, quatenus diuinus
+                intelle<lb ed="#D" n="6" break="no"/>ctus comparat illam ad diuersas creaturas, vt
+                diuer<lb ed="#D" n="7" break="no"/>simode imitabilem ab ipsis.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2221">
+                <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="indent"/> Caeterum haec sententia, neque vera est, nec ad
+                <lb ed="#D" n="9"/>mentem D. Thom. hic. Sed verissima sententia est,
+                <lb ed="#D" n="10"/>quod diuina essentia, prout est obiectum primariae
+                <lb ed="#D" n="11"/>cognitionis diuine, qua diuinus intellectus
+                cognos<lb ed="#D" n="12" break="no"/>cit illam in actu exercito, vt est similitudo
+                creatura<lb ed="#D" n="13" break="no"/>rum, &amp; in illa cognoscit creaturas omnes quantum
+                <lb ed="#D" n="14"/>ad omnia, in quibus &amp; conueniunt &amp; differunt
+                in<lb ed="#D" n="15" break="no"/>ter se, habet rationem multarum idearum.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2242">
+                Proba<lb ed="#D" n="16" break="no"/>tur primo. Quoniam D. Tho. hic inde probat
+                mul<lb ed="#D" n="17" break="no"/>tiplicandas esse ideas in diuino intellectu, quoniam
+                <lb ed="#D" n="18"/>necesse est Deum cognoscere in sua essentia omnes
+                <lb ed="#D" n="19"/>creaturas, secundum quod inter se sunt diuersae, &amp;
+                <lb ed="#D" n="20"/>ex consequenti necessum est, quod sint in diuino
+                <lb ed="#D" n="21"/>intellectu omnes rationes creaturarum, quae sunt
+                <lb ed="#D" n="22"/>distinctae ideae. Ecce D. Thom. non reducit
+                multi<lb ed="#D" n="23" break="no"/>plicitatem idearum ad aliquam cognitionem
+                refle<lb ed="#D" n="24" break="no"/>xam, sed ad primariam &amp; directam cognitionem,
+                <lb ed="#D" n="25"/>qua Deus cognoscit res prout sunt diuersae inter
+                <lb ed="#D" n="26"/>sese Secundo probatur. Diuersarum rerum, prout
+                <lb ed="#D" n="27"/>diuersae sunt non potest assignari vnica
+                simplicissi<lb ed="#D" n="28" break="no"/>ma ratio, sed necessario sunt ponendae diuersae
+                ra<lb ed="#D" n="29" break="no"/>tiones formaliter loquendo, quoniam ratio
+                cuius<lb ed="#D" n="30" break="no"/>libet rei habet adaequationem formaliter loquendo
+                <lb ed="#D" n="31"/>cum reipsa cuius est ratio: sed Deus primaria &amp;
+                di<lb ed="#D" n="32" break="no"/>recta cognitione cognoscit suam essentiam, prout
+                <lb ed="#D" n="33"/>est ratio diuersarum rerum quatenus diuersae sunt,
+                <lb ed="#D" n="34"/>ergo diuina essentia, vt sic cognita est multiplex
+                ra<lb ed="#D" n="35" break="no"/>tio creaturarum formaliter loquendo &amp; ex
+                conse<lb ed="#D" n="36" break="no"/>quenti est plures ideae, quia id ea est ratio. Et confir.
+                <lb ed="#D" n="37"/>Vnica simplicissima similitudo non refertur
+                for<lb ed="#D" n="38" break="no"/>maliter loquendo ad plura, vt plura sunt per
+                vni<lb ed="#D" n="39" break="no"/>cum respectum, sed per diuersos, ergo diuina
+                es<lb ed="#D" n="40" break="no"/>sentia, prout est cognita, cognitione directa, vt
+                si<lb ed="#D" n="41" break="no"/>militudo diuersarum creaturarum, diuersis
+                respe<lb ed="#D" n="42" break="no"/>ctibus refertur ad ipsas res diuersas. Sed, vt statim
+                <lb ed="#D" n="43"/>dicemus, diuersitas idearum in essentia diuina
+                <lb ed="#D" n="44"/>attenditur penes diuersos respectus ad creaturas,
+                <lb ed="#D" n="45"/>ergo.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2311">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="indent"/> Sed quo pacto explicabimus id, quod
+                Theolo<lb ed="#D" n="47" break="no"/>gi solent communiter dicere, diuinam essentiam
+                <lb ed="#D" n="48"/>esse ideam communem, &amp; inadaequatam
+                creatu<lb ed="#D" n="49" break="no"/>rarum?
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2323">
+                <lb ed="#D" n="50"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur, quod hoc potest intelligi primo
+                <lb ed="#D" n="51"/>comparando diuinam essentiam ad creaturas non
+                <lb ed="#D" n="52"/>prout funt diuersae inter se, sed quatenus
+                conue<lb ed="#D" n="53" break="no"/>niunt in vna ratione communi &amp; inadaequata entis
+                <lb ed="#D" n="54"/>creabilis, secundum quam rationem
+                correspon<lb ed="#D" n="55" break="no"/>dent immediate, &amp; formaliter potentiae
+                fimplicissi<lb ed="#D" n="56" break="no"/>mae Dei, vt adaequatus effectus illius. Secundo
+                di<lb ed="#D" n="57" break="no"/>citur, quod potest appellari idea inadaequata,
+                qua<lb ed="#D" n="58" break="no"/>tenus ipsa essentia, vt praecedit nostra
+                considera<lb ed="#D" n="59" break="no"/>tione omnes respectus ad creaturas, est quasi
+                simi<lb ed="#D" n="60" break="no"/>litudo communis omnium creaturarum secundum
+                <lb ed="#D" n="61"/>suam propriam entitatem in qua quodam modo
+                <lb ed="#D" n="62"/>fundantur diuersi respectus ideales ad creaturas.
+                <lb ed="#D" n="63"/>Sed tamen impossibile est, quod diuina essentia
+                <lb ed="#D" n="64"/>comparata ad diuersas creaturas, vt diuersae sunt
+                v<lb ed="#D" n="65" break="no"/>nico respectu ideali ad ipsas referatur.
+                Quem<lb ed="#D" n="66" break="no"/>admodum centrum, quamuis secundum se
+                com<lb ed="#D" n="67" break="no"/>mune sit ad totam circumferentiam circuli, non
+                <lb ed="#D" n="68"/>tamen ex illo potest aliqua vna linea educi
+                re<lb ed="#D" n="69" break="no"/>cta, quae attingat per diuersas partes circuli, sed ad
+                <lb ed="#D" n="70"/>quamlibet partem deducenda est distincta linea ex
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>vno indiuisibili centro. Essentia diuma a phylof.
+                <lb ed="#D" n="72"/>merito comparatur centro: creaturae vero diuerse
+                <lb ed="#D" n="73"/>habent quasi rationem vnius circunferentiae; ex
+                <lb ed="#D" n="74"/>hoc autem centro indiuisibili non potest
+                procede<lb ed="#D" n="75" break="no"/>re vnus respectus, qui terminetur ad partes
+                diuer<lb ed="#D" n="76" break="no"/>sas huius circunferentiae scilicet ad creaturas
+                diuer<lb ed="#D" n="77" break="no"/>sas prout diuersae sunt.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2389">
+                <lb ed="#D" n="78"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum ergo argumentum respondetur
+                <lb ed="#D" n="79"/>ex his, nego antecedens nam essentiam diuinam
+                <lb ed="#D" n="80"/>comparari ad diuersas creaturas non est aliud quam
+                <lb ed="#D" n="81"/>ipsa cognitio diuinae essentiae comprehensiua, qua
+                <lb ed="#D" n="82"/>Deus cognoscit creaturas omnes in essentia
+                tan<lb ed="#D" n="83" break="no"/>quam in formali &amp; primario obiecto: haec enim
+                <lb ed="#D" n="84"/>cognitio est comparatio in actu exercito diuinae
+                es<lb ed="#D" n="85" break="no"/>sentiae ad creaturas. Quocirca essentia non prius
+                <lb ed="#D" n="86"/>est cognita quam comparata ad creaturas.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2412">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Ex hoc sequitur quod illa cognitio reflexa, qua
+                <lb ed="#D" n="88"/>Deus cognoscit suam essentiam vt similitudinem
+                <lb ed="#D" n="89"/>creaturarum in actu signato, &amp; formaliter &amp;
+                ex<lb ed="#D" n="90" break="no"/>presse illam comparat ad creaturas vt
+                similitudi<lb ed="#D" n="91" break="no"/>nem ipsarum, non constituit rationem ideae, sed
+                <lb ed="#D" n="92"/>praesupponit constitutam per cognitionem
+                dire<lb ed="#D" n="93" break="no"/>ctam: cognoscitur autem ratio ideae constitute per
+                <lb ed="#D" n="94"/>hanc cognitionem reflexam. Haec doctrina
+                colli<lb ed="#D" n="95" break="no"/>gitur ex solutione secundi argumenti huius
+                articu<lb ed="#D" n="96" break="no"/>li. Sed est exemplum. ouemadmodum artifex tunc
+                <lb ed="#D" n="97"/>constituit in sua mente ideam domus faciendo,
+                <lb ed="#D" n="98"/>quando format conceptum domus, &amp; illum in
+                a<lb ed="#D" n="99" break="no"/>ctu exercito refert ad domum, contemplans
+                do<lb ed="#D" n="100" break="no"/>mum directa cognitione in illo conceptu, postea
+                <lb ed="#D" n="101"/>vero reflectitur supra ideam factam cognoscens
+                il<lb ed="#D" n="102" break="no"/>lam in ratione ideae in actu signato.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2450">
+                <lb ed="#D" n="103"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem respondetur quod Capreo.
+                <lb ed="#D" n="104"/>tus videtur sentire, quod respectus rationis non
+                <lb ed="#D" n="105"/>pertinet intrinsece ad constitutionem ideae,
+                quam<lb ed="#D" n="106" break="no"/>uis idea non possit a nobis intelligi nisi per
+                respe<lb ed="#D" n="107" break="no"/>ctum ad creaturas. Sed haec sententia nec est ad
+                <lb ed="#D" n="108"/>mentem D. Tho. hic, nec est vera. quoniam
+                secun<lb ed="#D" n="109" break="no"/>dum D. Tho. &amp; veritatem absolute concedendum
+                <lb ed="#D" n="110"/>est in Deo esse plures ideas: at iuxta sententiam
+                Ca<lb ed="#D" n="111" break="no"/>preoli concedi quidem posset, nos intelligere in
+                <lb ed="#D" n="112"/>Deo plures ideas, non tamen esse plures ideas,
+                quo<lb ed="#D" n="113" break="no"/>niam tota distinctio idearum sumenda est ex
+                diuer<lb ed="#D" n="114" break="no"/>sis respectibus ad creaturas. Quocirca doctius
+                do<lb ed="#D" n="115" break="no"/>cet Caietanus hic, respectus rationis pertinere
+                in<lb ed="#D" n="116" break="no"/>trinsece ad constitutionem idearum, non quidem
+                <lb ed="#D" n="117"/>sicut differentia constitutiua speciei, nec sicut
+                for<lb ed="#D" n="118" break="no"/>malis ratio, quae formaliter constituat ideam, sed
+                <lb ed="#D" n="119"/>respectus rationis habet se ad ideam tanquam
+                mo<lb ed="#D" n="120" break="no"/>dus quidam intrinsecus: sicut veritas intrinsece
+                <lb ed="#D" n="121"/>claudit respectum rationis ad intellectum tanquam
+                <lb ed="#D" n="122"/>modum quendam intrinsecum pertinentem ad
+                ratio<lb ed="#D" n="123" break="no"/>nem veritatis. Neque ex hoc licet inferre, ideam esse
+                <lb ed="#D" n="124"/>formaliter ens rationis, sicut nec licet inferre, quod
+                <lb ed="#D" n="125"/>veritas est ens rationis. Quoniam nihil inconuenit,
+                <lb ed="#D" n="126"/>quod aliqua ratio, quae simpliciter &amp; formaliter est
+                <lb ed="#D" n="127"/>entitas realis, includat intrinsece modum
+                quen<lb ed="#D" n="128" break="no"/>dam rationis, qui intrinsece pertinet ad eius
+                con<lb ed="#D" n="129" break="no"/>ceptum vt actus fidei simpliciter est aliquid reale,
+                <lb ed="#D" n="130"/>quamuis intrinsece claudat priuationem claritatis,
+                <lb ed="#D" n="131"/>quae est entitas rationis, intrinsece enim actus fidei
+                <lb ed="#D" n="132"/>est assensus obscurus.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2519">
+                <lb ed="#D" n="133"/><milestone ed="#D" unit="p" rend="indent"/> Sed arguet quispiam. Sequitur quod diuina
+                co<lb ed="#D" n="134" break="no"/>gnitio per se pendeat a respectu rationis.
+                Conse<lb ed="#D" n="135" break="no"/>quens est falsum, ergo. Sequela pro. Cognitio, qua
+                <lb ed="#D" n="136"/>Deus cognoscit creaturas pendet ab idea: est enim
+                <lb ed="#D" n="137"/>idea principium cognoscendi rem ideatam, ergo
+                <lb ed="#D" n="138"/>si idea claudit intrinsece respectum rationis,
+                se<lb ed="#D" n="139" break="no"/>quitur quod diuina cognitio pendeat ab hoc
+                res<lb ed="#D" n="140" break="no"/>pectu.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2541">
+                <pb ed="#D" n="226"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc argumentum respondetur nego
+                seque<lb ed="#D" n="2" break="no"/>lam. Quoniam respectus rationis idealis non
+                prae<lb ed="#D" n="3" break="no"/>supponitur, neque praerequiritur ad cognitionem
+                <lb ed="#D" n="4"/>diuinam, sed potius consequitur ad cognitionem,
+                <lb ed="#D" n="5"/>qua Deus cognoscit creaturas per suam essentiam.
+                <lb ed="#D" n="6"/>scilicet vt proprius loquar cum Caiet in hoc art.
+                <lb ed="#D" n="7"/>efficitur quodammodo respectus iste per diumam
+                <lb ed="#D" n="8"/>cognitionem quatenus est comparatio essentiae
+                di<lb ed="#D" n="9" break="no"/>uinae ad creaturas. Itaque diuina cognitio
+                neces<lb ed="#D" n="10" break="no"/>sario quidem producit istum respectum eo modo,
+                <lb ed="#D" n="11"/>quo ens rationis potest dici produci, non tamen ab
+                <lb ed="#D" n="12"/>illo pendet. Vnde ad argumentum dico, quod
+                di<lb ed="#D" n="13" break="no"/>uina cognitio pendet ab idea quantum ad esse
+                abso<lb ed="#D" n="14" break="no"/>lutum ideae non autem quantum ad esse respectiuum,
+                <lb ed="#D" n="15"/>neque idea principium est cognoscendi aut
+                ope<lb ed="#D" n="16" break="no"/>randi secundum esse respectiuum, sed pouius
+                se<lb ed="#D" n="17" break="no"/>cundum esse absolutum.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2586">
+                <lb ed="#D" n="18"/><milestone ed="#D" unit="p" rend="indent"/> Ad 3. arg. nego seq. ad prob. dicitur, quod
+                re<lb ed="#D" n="19" break="no"/>latio dominij in Deo ad homines &amp; angelos est
+                <lb ed="#D" n="20"/>vnica &amp; simplicissima, quoniam conuenit Deo
+                <lb ed="#D" n="21"/>propter vnicam potentiam coercitiuam &amp;
+                termina<lb ed="#D" n="22" break="no"/>tur ad homines &amp; angelos, non quatenus sunt
+                in<lb ed="#D" n="23" break="no"/>ter se diuersi, sed quatenus conueniunt in vha
+                ratio<lb ed="#D" n="24" break="no"/>ne seruitutis &amp; subiectionis Eodem enim titulo
+                <lb ed="#D" n="25"/>formaliter loquendo, homo &amp; angelus
+                subijciun<lb ed="#D" n="26" break="no"/>tur Deo, quatenus sunt creaturae ipsius Dei
+                Simili<lb ed="#D" n="27" break="no"/>ter relatio creationis est vnica in Deo, quia
+                funda<lb ed="#D" n="28" break="no"/>tur in vnica potentia creatiua, &amp; terminatur ad
+                <lb ed="#D" n="29"/>creaturas, non quatenus diuersae sunt, sed
+                quate<lb ed="#D" n="30" break="no"/>nus conueniunt in ratione entis creabilis, quae est
+                <lb ed="#D" n="31"/>formale obiectum potentiae creatiuae. Ceterum
+                re<lb ed="#D" n="32" break="no"/>spectus ideales sunt diuersi in Deo, quia
+                termi<lb ed="#D" n="33" break="no"/>nantur ad creaturas: prout diuersae sunt, &amp;
+                diuer<lb ed="#D" n="34" break="no"/>simode imitantur diuinam essentiam &amp; fundantur
+                <lb ed="#D" n="35"/>in diuina essentia, quatenus est diuersimode
+                imi<lb ed="#D" n="36" break="no"/>tabilis a creaturis.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2631">
+                <lb ed="#D" n="37"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum nego sequelam &amp; dico, quod haec
+                <lb ed="#D" n="38"/>propositio est concedenda, idea est attributum
+                di<lb ed="#D" n="39" break="no"/>uinum, haec autem est neganda, plures ideae sunt
+                <lb ed="#D" n="40"/>plura Dei attributa. Quoniam idea habet, quod sit
+                <lb ed="#D" n="41"/>attributum Dei non ex respectu rationis, sed ex
+                <lb ed="#D" n="42"/>perfectione absoluta, quam importat. Diuersitas
+                <lb ed="#D" n="43"/>autem idearum non desumitur ex absoluto, quod
+                <lb ed="#D" n="44"/>importat idea, sed ex diuersis respectibus ad
+                crea<lb ed="#D" n="45" break="no"/>turas. Vnde ista consequentia, idea in quantum
+                <lb ed="#D" n="46"/>idea, est attributum, sed sunt plures ideae, ergo
+                <lb ed="#D" n="47"/>sunt plura attributa, eundem habet defectum
+                <lb ed="#D" n="48"/>quem habet illa, persona inquantum persona, est
+                <lb ed="#D" n="49"/>essentia diuina, sed sunt plures personae, ergo sunt
+                <lb ed="#D" n="50"/>plures essentiae: variatur enim appellatio,
+                quo<lb ed="#D" n="51" break="no"/>niam pluralitas in minori fertur supra relatiuum &amp;
+                <lb ed="#D" n="52"/>in conclusione supra absolutum.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2669">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="indent"/> Sed dices, quod essentia diuina sit idea
+                homi<lb ed="#D" n="54" break="no"/>nis consistit in hoc, quod sit adaequata hominis
+                si<lb ed="#D" n="55" break="no"/>militudo, &amp; quod fit idea angeli, consistit in hoc,
+                <lb ed="#D" n="56"/>quod sit adaequata similitudo angeli: sed diumam
+                <lb ed="#D" n="57"/>essentiam esse adaequatam similitudinem hominis
+                <lb ed="#D" n="58"/>&amp; angeli est perfectio diuina, ergo ideae secundum
+                <lb ed="#D" n="59"/>quod plures sunt important plures diuinas
+                perfe<lb ed="#D" n="60" break="no"/>ctiones, &amp; ex consequenti sunt plura attributa
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2690">
+                <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur ad hoc quod diuinum attribu
+                <lb ed="#D" n="62"/>rum est perfectio quae conuenit Deo secundum
+                <lb ed="#D" n="63"/>suam entitatem, at quod essentia diuina sit simili
+                <lb ed="#D" n="64"/>rudo adaequata hominis &amp; angeli non conuenit
+                <lb ed="#D" n="65"/>Deo secundum suam entitatem, sed quatenus
+                con<lb ed="#D" n="66" break="no"/>-ipitur per ordinem ad hominem vel angelum.
+                <lb ed="#D" n="67"/>Respondetur secundo &amp; explicatur haec solutio,
+                <lb ed="#D" n="68"/>uod diuinam essentiam esse similitudinem
+                homi<lb ed="#D" n="69" break="no"/>nis est quidem magna perfectio Dei, quod vero sit
+                <lb ed="#D" n="70"/>daequata, non dicit &amp; ponit perfectionem in
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>Deo, sed particularem respectum rationis ad
+                natu<lb ed="#D" n="72" break="no"/>ram hominis: pluralitas autem idearum pensatur
+                <lb ed="#D" n="73"/>ex hoc, quod diuina essentia sit similitudo
+                adaequa<lb ed="#D" n="74" break="no"/>ta hominis &amp; angeli, ita quod ista adaequatio
+                con<lb ed="#D" n="75" break="no"/>stituit pluralitatem idearum.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2728">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum nego sequelam, &amp; ad
+                probatio<lb ed="#D" n="77" break="no"/>nem respondetur, quod sola distinctio rationis
+                ex<lb ed="#D" n="78" break="no"/>tremorum non sufficit falsificare propositionem,
+                <lb ed="#D" n="79"/>nisi quando illa distinctio rationis importatur in
+                ip<lb ed="#D" n="80" break="no"/>sis extremis tanquam concepta, y. quod. quamuis
+                veri<lb ed="#D" n="81" break="no"/>tas &amp; bonitas ratione distinguantur, nihilominus
+                <lb ed="#D" n="82"/>haec propositio, veritas est bonitas, verissima est:
+                <lb ed="#D" n="83"/>haec tamen, ratio veritatis est ratio bonitatis, est
+                <lb ed="#D" n="84"/>falsissima; eo quod in hac secunda propositione
+                <lb ed="#D" n="85"/>ratio rationis, in qua differunt entitas &amp; veritas,
+                <lb ed="#D" n="86"/>importatur vt concepta: at idea, vt constat ex
+                di<lb ed="#D" n="87" break="no"/>ctis, est forma concepta, &amp; ex consequenti in hac
+                <lb ed="#D" n="88"/>propositione, idea hominis est idea equi, ratio
+                ra<lb ed="#D" n="89" break="no"/>tionis in qua differunt iste ideae, significatur vt
+                <lb ed="#D" n="90"/>concepta, atque adeo absolute est falsa haec
+                pro<lb ed="#D" n="91" break="no"/>positio.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2767">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="indent"/> Sed arguet quis. Si essentia diuina prout est
+                <lb ed="#D" n="93"/>idea hominis, non est idea equi, sequitur, quod
+                <lb ed="#D" n="94"/>prout est idea hominis, non est Deus. Sequela
+                pro<lb ed="#D" n="95" break="no"/>batur Prout est idea hominis est similitudo
+                limi<lb ed="#D" n="96" break="no"/>tata &amp; finita, quia est similitudo adequata hominis,
+                <lb ed="#D" n="97"/>taliter quod non est similitudo equi aut leonis,
+                er<lb ed="#D" n="98" break="no"/>go non est Deus.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2786">
+                <lb ed="#D" n="99"/><milestone ed="#D" unit="p" rend="indent"/> Respondetur nego sequelam, &amp; ad
+                probatio<lb ed="#D" n="100" break="no"/>nem dico, quod essentia, vt est idea hominis, est
+                <lb ed="#D" n="101"/>I similitudo infinita omnium terum quantum ad
+                il<lb ed="#D" n="102" break="no"/>lud absolutum, quod importat, similitudo diuina,
+                <lb ed="#D" n="103"/>in quo consistit ratio diuinae infinitatis: non est
+                au<lb ed="#D" n="104" break="no"/>tem similitudo omnium rerum si attendamus ad
+                <lb ed="#D" n="105"/>esse respectiuum, quod habet prout est concepta
+                <lb ed="#D" n="106"/>in ordine ad creaturas Simile argumentum posset
+                <lb ed="#D" n="107"/>fieri ad probandum, quod Pater in quantum Pater
+                <lb ed="#D" n="108"/>non est Deus, hoc modo Pater non est filius, sed
+                fi<lb ed="#D" n="109" break="no"/>lius est Deus, ergo Pater non est Deus.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2813">
+                <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum argumentum respondetur quod
+                <lb ed="#D" n="111"/>diuina essentia prout est obiectum immediatum
+                <lb ed="#D" n="112"/>diuini intellectus nullam in se habet distinctionem
+                <lb ed="#D" n="113"/>etiam rationis, neque debet appellari plura
+                obie<lb ed="#D" n="114" break="no"/>cta, quoniam ratio obiecti consideratur per
+                habi<lb ed="#D" n="115" break="no"/>tudinem ad ipsum intellectum, quae habitudo est
+                <lb ed="#D" n="116"/>vnica &amp; simplicissima. Caeterum si consideretur
+                <lb ed="#D" n="117"/>hoc obiectum immediatum diuini intellectus per
+                <lb ed="#D" n="118"/>ordinem ad obiecta secundaria &amp; materialia, nihil
+                <lb ed="#D" n="119"/>linconuenit, quod in ipso reperiatur multiplex
+                di<lb ed="#D" n="120" break="no"/>stinctio rationis: ratio autem ideae pensatur penes
+                <lb ed="#D" n="121"/>ordinem ad obiecta materialia diuini intellectus.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2843">
+                <lb ed="#D" n="122"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem dicitur D. Thom, non
+                do<lb ed="#D" n="123" break="no"/>cere in hoc artic. quod in illo, quod se habet vt
+                <lb ed="#D" n="124"/>principium cognitionis in intellectu diuino non
+                <lb ed="#D" n="125"/>reperiatur aliqua distinctio rationis, sed hic tantum
+                <lb ed="#D" n="126"/>docet, quod non reperitur talis distinctio, quae
+                <lb ed="#D" n="127"/>sufficiat ad multiplicandum simpliciter tale
+                princi<lb ed="#D" n="128" break="no"/>pium, ita vt possimus dicere, in Deo esse plures
+                <lb ed="#D" n="129"/>scientias, plures artes, &amp; plures species, sic
+                conce<lb ed="#D" n="130" break="no"/>dimus esse plures ideas. Et ratio discriminis est
+                <lb ed="#D" n="131"/>quoniam respectus rationis, a quo sumitur
+                distin<lb ed="#D" n="132" break="no"/>ctio in idea, &amp; in quocunque termina
+                cognitio<lb ed="#D" n="133" break="no"/>nis, importatur vt concepta, &amp; ita absolute
+                consti<lb ed="#D" n="134" break="no"/>tuit pluralitatem &amp; distinctionem: in principio
+                au<lb ed="#D" n="135" break="no"/>tem cognitionis eiusmodi relatio rationis, a qua
+                <lb ed="#D" n="136"/>sumitur distinctio, non importatur vt concepta, &amp;
+                <lb ed="#D" n="137"/>consequenter non causat absolute loquendo
+                plu<lb ed="#D" n="138" break="no"/>ralitatem.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e2883">
+                <lb ed="#D" n="139"/><milestone ed="#D" unit="p" rend="indent"/> Ex his sequitur, quod pluralitas idearum non
+                <lb ed="#D" n="140"/>'est accipienda in eo sensu, in quo dicimus, in Deo
+                <pb ed="#D" n="227"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>reperiri diuersa attributa, quoniam attributa
+                di<lb ed="#D" n="2" break="no"/>uina in abstracto praedicantur de seipsis.
+                Concedi<lb ed="#D" n="3" break="no"/>mus enim diuinam misericordiam esse iustitiam,
+                <lb ed="#D" n="4"/>sapientiam &amp;c. non autem concedimus, ideam
+                <lb ed="#D" n="5"/>hominis esse ideam leonis. Et eadem ratione
+                osten<lb ed="#D" n="6" break="no"/>ditur quod ideae, non plurificantur ad sensum, quo
+                <lb ed="#D" n="7"/>dicimus, in Deo esse plures misericordias,
+                quate<lb ed="#D" n="8" break="no"/>nus subuenit diuersis miserijs humanis. Etenim
+                <lb ed="#D" n="9"/>distinctio misericordiarum sumitur ex obiecto
+                <lb ed="#D" n="10"/>materiali, scilicet ex diuersitate miseriarum. Et ita
+                <lb ed="#D" n="11"/>absolute concedendum est &amp; formaliter esse
+                vni<lb ed="#D" n="12" break="no"/>cam simplicissimam misericordiam, negandum
+                au<lb ed="#D" n="13" break="no"/>tem est esse vnicam ideam tantum in Deo, quia
+                <lb ed="#D" n="14"/>idearum distinctio sumitur ex diuersis respectibus,
+                <lb ed="#D" n="15"/>quia formaliter pertinent ad rationem idearum
+                <lb ed="#D" n="16"/>modo superius exposito.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2ayvi-Dd1e2934">
+          <head xml:id="dbzsth-a2ayvi-Hd1e2936">Articulus 3</head>
+          <head xml:id="dbzsth-a2ayvi-Hd1e2938" type="question-title">Utrum omnium quae cognoscit Deus sit idea</head>
+          <p xml:id="dbzsth-a2ayvi-d1e2941">
+            <lb ed="#D" n="17"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="18"/>Vtrum omnium, quae cognoscit Deus, sit idea?
+          </p>
+          <div xml:id="dbzsth-a2ayvi-Dd1e2948">
+            <head xml:id="dbzsth-a2ayvi-Hd1e2950">Summa textus</head>
+            <p xml:id="dbzsth-a2ayvi-d1e2952">
+              <lb ed="#D" n="19"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e2957">
+              <lb ed="#D" n="20"/>Prima conclusio. Si sumatur idea prout est principium
+              <lb ed="#D" n="21"/>operandi, sunt ideae in Deo, omnium quae
+              pro<lb ed="#D" n="22" break="no"/>ducta sunt vel aliquando producentur.
+            </p>
+            <p xml:id="dbzsth-a2ayvi-d1e2966">
+              <lb ed="#D" n="23"/>Secunda conclusio. Si sumatur idea prout est principium
+              <lb ed="#D" n="24"/>cognoscendi, sunt ideae in Deo creaturarum omnium
+              possi<lb ed="#D" n="25" break="no"/>bilium. Hae conclusiones patent ex articulo primo &amp;
+              se<lb ed="#D" n="26" break="no"/>cundo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2ayvi-Dd1e2978">
+            <head xml:id="dbzsth-a2ayvi-Hd1e2980">Commentarium</head>
+            <p xml:id="dbzsth-a2ayvi-d1e2982">
+              <lb ed="#D" n="27"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a2ayvi-Dd1e2987">
+              <head xml:id="dbzsth-a2ayvi-Hd1e2989">Dubium 1</head>
+              <head xml:id="dbzsth-a2ayvi-Hd1e2991" type="question-title">Utrum idea rei possibilis quae nunquam erit sit practica</head>
+              <p xml:id="dbzsth-a2ayvi-d1e2994">
+                <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est. Vtrum idea rei possibilis, quae
+                <lb ed="#D" n="29"/>nunquam erit sit practica? Et videtur quod
+                <lb ed="#D" n="30"/>non. Quoniam D. Thom. in corpore articuli
+                in<lb ed="#D" n="31" break="no"/>quit, quod illarum rerum quae nunquam futurae
+                <lb ed="#D" n="32"/>sunt, ponimus ideas in Deo secundum quod idea
+                <lb ed="#D" n="33"/>est principium cognoscendi, non autem secundum
+                <lb ed="#D" n="34"/>quod est principium operandi. Et in solutione ad
+                <lb ed="#D" n="35"/>secundum inquit, quod rerum quae non sunt
+                fu<lb ed="#D" n="36" break="no"/>turae Deus non habet ideam, prout idea est
+                exem<lb ed="#D" n="37" break="no"/>plar imitabile, &amp; secundum D. Thom. idea
+                re<lb ed="#D" n="38" break="no"/>rum possibilium non est practica sed speculatiua.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e3021">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Ad hoc dubium sit prima conclusio.
+                Simplici<lb ed="#D" n="40" break="no"/>ter loquendo concedendum est, huiusmodi ideam
+                <lb ed="#D" n="41"/>esse practicam: Probatur primo ex D. Thom. q. 3.
+                <lb ed="#D" n="42"/>de veri. art 3. in solu. ad1. &amp; 2. Probatur secundo.
+                <lb ed="#D" n="43"/>Deus per huiusmodi ideam cognoscit creaturam
+                <lb ed="#D" n="44"/>quatenus operabilis est, &amp; cognoscit eam modo
+                <lb ed="#D" n="45"/>operabili: itaque si vellet producere rem non
+                indi<lb ed="#D" n="46" break="no"/>geret alia idea, sed per istam ideam quam modo
+                <lb ed="#D" n="47"/>habet, rem ipsam produceret, ergo est idea
+                practi<lb ed="#D" n="48" break="no"/>ca. Confirmatur. Ad rationem scientiae practicae &amp;
+                <lb ed="#D" n="49"/>ideae practicae, non est respiciendum ad finem
+                ope<lb ed="#D" n="50" break="no"/>rantis, sed ad modum intrinsecum ipsius scientiae
+                <lb ed="#D" n="51"/>&amp; ideae, ergo ex eo quod Deus non velit
+                produce<lb ed="#D" n="52" break="no"/>re rem aliquam ad extra, non licet colligere, quod
+                <lb ed="#D" n="53"/>non habeat ideam practicam illius rei, si tamen
+                ip<lb ed="#D" n="54" break="no"/>sa idea ex natura sua possit esse principium
+                produ<lb ed="#D" n="55" break="no"/>cendi rem illam, Confirmatur secundo D. Thom.
+                <lb ed="#D" n="56"/>in solutione ad secundum huius articuli eodem
+                <lb ed="#D" n="57"/>modo loquitur de idea rerum possibilium, &amp; de
+                di<lb ed="#D" n="58" break="no"/>uina scientia earundem rerum, sed scientia rerum
+                <lb ed="#D" n="59"/>possibilium est simpliciter practica, ergo. Minor
+                <lb ed="#D" n="60"/>colligitur ex D. Thom. arti. vlt. q. praecedentis,
+                <lb ed="#D" n="61"/>vbi inquit, quod scientia diuina rerum possibilium
+                <lb ed="#D" n="62"/>non est practica, prout practicum dicitur a fine, vbi
+                <lb ed="#D" n="63"/>insinuat, quod est simpliciter practica, &amp; secundum
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="64"/>quid speculatiua, vt ratio speculatiui &amp; practici
+                su<lb ed="#D" n="65" break="no"/>mitur a fine, forma autem exemplaris importat
+                ra<lb ed="#D" n="66" break="no"/>tionem causae, ergo idea essentialiter importat
+                ra<lb ed="#D" n="67" break="no"/>tionem causae, &amp; ex consequenti est simpliciter
+                <lb ed="#D" n="68"/>practica.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e3092">
+                <lb ed="#D" n="69"/><milestone ed="#D" unit="p" rend="indent"/> Ex hoc sequitur, quod verbum mentale, &amp;idea
+                <lb ed="#D" n="70"/>differunt, &amp; differentia stat in hoc, quod verbum
+                <lb ed="#D" n="71"/>est ratio cognoscendi duntaxat, idea vero est ratio
+                <lb ed="#D" n="72"/>non solum cognoscendi, sed etiam operandi.
+                Quo<lb ed="#D" n="73" break="no"/>circa verbum est ratio speculatiua simpliciter
+                lo<lb ed="#D" n="74" break="no"/>quendo, idea vero est ratio practica.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e3110">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio- Idea rerum possibilium,
+                <lb ed="#D" n="76"/>quae nunquam sunt producte aliquo modo, &amp;
+                se<lb ed="#D" n="77" break="no"/>cundum quid, non est practica. Probatur.
+                Quo<lb ed="#D" n="78" break="no"/>niam omne principium practicum, quod est in
+                in<lb ed="#D" n="79" break="no"/>tellectu, siue sit habitus, siue idea, consummatur &amp;
+                <lb ed="#D" n="80"/>completur in ratione principij operatiui, &amp;
+                practi<lb ed="#D" n="81" break="no"/>ci per determinationem ad opus, quam
+                determi<lb ed="#D" n="82" break="no"/>nationem sumit a voluntate, sed idea harum
+                <lb ed="#D" n="83"/>rerum non habet determinationem a voluntate
+                <lb ed="#D" n="84"/>ad opus: imo diuina voluntas determinata est ad
+                <lb ed="#D" n="85"/>non operandum per huiusmodi ideam, ergo haec
+                <lb ed="#D" n="86"/>idea non habet omne complementum ratione
+                <lb ed="#D" n="87"/>principij practici, &amp; ex consequenti aliquo modo
+                <lb ed="#D" n="88"/>non est practica. Hoc assertum secundum intendit
+                <lb ed="#D" n="89"/>D. Thom. docere in verbis, quae retulimus pro
+                <lb ed="#D" n="90"/>parte negatiua huius dubij. Notandae sunt solut.
+                <lb ed="#D" n="91"/>argu. huius art. vt sciamus quarum rerum Deus
+                <lb ed="#D" n="92"/>habet ideas: &amp; legendus est D. Thom. q. 3 de veri.
+                <lb ed="#D" n="93"/>vbi ista sigillatim explicantur.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e3155">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Circa solutionem ad primum notandum est,
+                <lb ed="#D" n="95"/>quod imperfectiones quae reperiuntur in creaturis
+                <lb ed="#D" n="96"/>sunt in duplici differentia: quaedam sunt defectus
+                <lb ed="#D" n="97"/>naturae, &amp; sunt priuationes alicuius perfectionis
+                <lb ed="#D" n="98"/>debitae inesse, vt caecitas: quaedam vero sunt
+                condi<lb ed="#D" n="99" break="no"/>tiones naturales rerum, quae non important
+                pri<lb ed="#D" n="100" break="no"/>uationem alicuius perfectionis debitae, sed
+                nega<lb ed="#D" n="101" break="no"/>tionem altioris perfectionis non debitae, vt esse
+                <lb ed="#D" n="102"/>potentiale &amp; materiale, esse finitum, &amp; esse
+                parti<lb ed="#D" n="103" break="no"/>cipatum.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e3180">
+                <lb ed="#D" n="104"/><milestone ed="#D" unit="p" rend="indent"/> Tunc sit prima conclusio. In Deo non est idea
+                <lb ed="#D" n="105"/>imperfectionis primi generis, siue sumatur in
+                ab<lb ed="#D" n="106" break="no"/>stracto, siue in concreto. Itaque Deus non habet
+                <lb ed="#D" n="107"/>ideam caecitatis, neque caeci formaliter loquendo.
+                <lb ed="#D" n="108"/>Probatur. Quoniam Deus non habet in se
+                princi<lb ed="#D" n="109" break="no"/>pium effectiuum caecitatis, aut caeci, quia istae
+                im<lb ed="#D" n="110" break="no"/>perfectiones non proueniunt ex virtute Dei actiua,
+                <lb ed="#D" n="111"/>sed ex defectu naturae particularis.
+                ergo<lb ed="#D" n="112" break="no"/>Secunda conclusio. Imperfectionis secundi
+                ge<lb ed="#D" n="113" break="no"/>neris Deus non habet ideam, si istae
+                imperfectio<lb ed="#D" n="114" break="no"/>nes considerentur formaliter in ratione
+                imperfe<lb ed="#D" n="115" break="no"/>ctionis. i. quatenus sunt negationes maioris
+                perfe<lb ed="#D" n="116" break="no"/>ctionis. Probatur hoc, quoniam negatio, vt sic
+                <lb ed="#D" n="117"/>non habet aliquod principium, ergo haec ideam.
+              </p>
+              <p xml:id="dbzsth-a2ayvi-d1e3214">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> Sit tertia conclusio. Deus habet ideam harum
+                <lb ed="#D" n="119"/>imperfectionum secundi generis, si sumantur in
+                <lb ed="#D" n="120"/>concreto, idest, habet ideam rerum, quae includunt
+                <lb ed="#D" n="121"/>intrinsece has imperfectiones. v. g. habet ideam
+                <lb ed="#D" n="122"/>materiae, quae est pura potentia. Probatur.
+                Quo<lb ed="#D" n="123" break="no"/>niam istae imperfectiones sumptae materialiter &amp;
+                <lb ed="#D" n="124"/>in concreto, sunt quaedam entitates positiuae:
+                po<lb ed="#D" n="125" break="no"/>tentialitas enim materiae, secundum rem est
+                ipsa<lb ed="#D" n="126" break="no"/>met entitas substantialis materiae, ergo vt sic
+                ha<lb ed="#D" n="127" break="no"/>bent ideam, nam cuiuscunque entitatis
+                producibi<lb ed="#D" n="128" break="no"/>lis habet Deus ideam,
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

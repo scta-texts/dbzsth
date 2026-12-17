@@ -1,0 +1,1480 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 93</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 93</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="455"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b2jsz9"><!-- p1q93 -->
+        <head xml:id="dbzsth-b2jsz9-Hd1e101">Quaestio 93</head>
+        <head xml:id="dbzsth-b2jsz9-Hd1e103" type="question-title">De fine, sive termino productionis hominis</head>
+        <p xml:id="dbzsth-b2jsz9-d1e106">
+          <pb ed="#D" n="455"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>QVAESTIO XCIII.
+          <lb ed="#D" n="2"/>De fine, siue termino productionis
+          <lb ed="#D" n="3"/>hominis.
+        </p>
+        <p xml:id="dbzsth-b2jsz9-d1e119">
+          <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> Deinde considerandum est de fine, siue
+          ter<lb ed="#D" n="5" break="no"/>mino produdtionis hominis, prout dicitur
+          <lb ed="#D" n="6"/>factus ad imaginem &amp; similitudinem Dei.
+        </p>
+        <div xml:id="dbzsth-b2jsz9-Dd1e129">
+          <head xml:id="dbzsth-b2jsz9-Hd1e131">Articulus 1</head>
+          <head xml:id="dbzsth-b2jsz9-Hd1e133" type="question-title">Utrum imago Dei sit in homine</head>
+          <p xml:id="dbzsth-b2jsz9-d1e136">
+            <lb ed="#D" n="7"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="8"/>Ftrum imago Dei sit in homine?
+          </p>
+          <div xml:id="dbzsth-b2jsz9-Dd1e143">
+            <head xml:id="dbzsth-b2jsz9-Hd1e145">Summa textus</head>
+            <p xml:id="dbzsth-b2jsz9-d1e147">
+              <lb ed="#D" n="9"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e152">
+              <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio. In homine est imago Dei imperfecta.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2jsz9-Dd1e159">
+            <head xml:id="dbzsth-b2jsz9-Hd1e161">Commentarium</head>
+            <p xml:id="dbzsth-b2jsz9-d1e163">
+              <lb ed="#D" n="11"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e168">
+              <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Pro expositione totius quaestionis &amp; articuli
+              <lb ed="#D" n="13"/>notandum est primo cum D. August. sermone
+              <lb ed="#D" n="14"/>quodam de imagine, quod homo habuit duas
+              di<lb ed="#D" n="15" break="no"/>gnitates. Prima est, quod non fuit creatus vt aliae
+              <lb ed="#D" n="16"/>creaturae. Nam de alijs solum dicitur, fiat lux, &amp;
+              <lb ed="#D" n="17"/>facta est lux, Sc. De homine vero dicitur veluti
+              <lb ed="#D" n="18"/>quodam consilio factum, secundum illud quod
+              re<lb ed="#D" n="19" break="no"/>fertur Genes. 2. Deum dixisse in productione
+              ho<lb ed="#D" n="20" break="no"/>minis: Faciamus hominem ad imaginem &amp;c.
+              Se<lb ed="#D" n="21" break="no"/>cunda dignitas est, quod fuerit productus ad
+              ima<lb ed="#D" n="22" break="no"/>ginem &amp; similitudinem Dei. Et hanc dignitatem
+              <lb ed="#D" n="23"/>appellat D. Thom. in quaestione, finem seu
+              termi<lb ed="#D" n="24" break="no"/>num productionis. Et ideo sancti extollunt miris
+              <lb ed="#D" n="25"/>laudibus istam dignitatem secundam, ac proinde
+              <lb ed="#D" n="26"/>D. Thom. fecit istam quaestionem satis longam &amp;
+              <lb ed="#D" n="27"/>elegantem. De qua agunt doctores in 2. d. 3. &amp; in
+              <lb ed="#D" n="28"/>2. dist. 16. &amp; aliqui Thomistae super, quaestio. 35. vide
+              <lb ed="#D" n="29"/>etiam Marsi, in 1. q. 7. Videndus est etiam D.
+              Au<lb ed="#D" n="30" break="no"/>gust. lib. 11. de Trin. per multa capita, &amp; 15. de
+              <lb ed="#D" n="31"/>Trinit. c. 19. &amp; sancti omnes in illud Genes. 2.
+              Fa<lb ed="#D" n="32" break="no"/>ciamus hominem ad imaginem, &amp; similitudinem,
+              <lb ed="#D" n="33"/>&amp;c. praecipue D. Ambros. &amp; D. Bernardus
+              ser<lb ed="#D" n="34" break="no"/>mone So. super cantica vsque ad sermonem 84.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e221">
+              <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Aduertendum est secundo, quod vt colligitur
+              <lb ed="#D" n="36"/>ex D. Tho. supra q. 35. arti. 1. &amp; hic articu. 1. &amp; 2.
+              <lb ed="#D" n="37"/>ad rationem imaginis tria requiruntur. Primo,
+              <lb ed="#D" n="38"/>quod sit similis. Secundo, quod sit expressa &amp;
+              effi<lb ed="#D" n="39" break="no"/>giata ad imitationem alterius. Tertio, quod illa
+              si<lb ed="#D" n="40" break="no"/>militudo sit in natura specifica aut saltem
+              secun<lb ed="#D" n="41" break="no"/>dum. proprietatem propriam &amp; nobilissimam. Et
+              <lb ed="#D" n="42"/>intelligo primam &amp; secundam conditionem ex vi
+              <lb ed="#D" n="43"/>ipsius productionis. Nam alias sequeretur, quod
+              <lb ed="#D" n="44"/>Spiritus sanctus esset imago Patris, quod est falsum,
+              <lb ed="#D" n="45"/>vt supra patuit, q. 35. Nam quamuis Spiritus sanctus
+              <lb ed="#D" n="46"/>est similis Patri in natura, &amp; ab illo procedens, quia
+              <lb ed="#D" n="47"/>tamen non procedit vt similis, ex vi productionis,
+              <lb ed="#D" n="48"/>quia per voluntatem, ideo non dicitur imago
+              Pa<lb ed="#D" n="49" break="no"/>tris. Filius autem procedit vt similis, quia procedit
+              <lb ed="#D" n="50"/>perintellectum, &amp; ideo dicitur imago Patris. De
+              <lb ed="#D" n="51"/>qua intelligentia vide Caiet. super. quaest. 35. ar. r.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e261">
+              <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est tertio, conclusionem huius
+              ar<lb ed="#D" n="53" break="no"/>ticuli esse certam secundum fidem non solum
+              pro<lb ed="#D" n="54" break="no"/>pter testimonium Genes. 2. Faciamus hominem ad
+              <lb ed="#D" n="55"/>imaginem, &amp;cae. quod ab omnibus sanctis in hoc
+              <lb ed="#D" n="56"/>sensu explicatur, sed etiam propter alia testimonia
+              <lb ed="#D" n="57"/>Sacrae scripturae. Sapi. 2. Deus creauit hominem
+              <lb ed="#D" n="58"/>inexterminabilem, &amp; ad imaginem similitudinis
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="59"/>suae fecit eum. Et 1. ad Cor. 1i. Vir non debet
+              ye<lb ed="#D" n="60" break="no"/>lare caput, quoniam imago Dei est. Vnde in
+              de<lb ed="#D" n="61" break="no"/>creto 24. quaest. 3. pe. inter haereses computatur
+              di<lb ed="#D" n="62" break="no"/>cere animam nostram non esse ad imaginem Dei.
+              <lb ed="#D" n="63"/>Videnda sunt loca Sanctorum, quae de hac re
+              ad<lb ed="#D" n="64" break="no"/>ducit Ioan. Arboraeus lib. 1. Theos. C. 11. circa
+              <lb ed="#D" n="65"/>princip.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e298">
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Notandum est vltimo cum Caiet. in hoc iart.
+              <lb ed="#D" n="67"/>quod ratio D. Tho. ad probandam conclusionem
+              <lb ed="#D" n="68"/>solum conuincit de imagine communiter sumpta
+              <lb ed="#D" n="69"/>&amp; largo modo, ita vt etiam possit conuenire alijs
+              <lb ed="#D" n="70"/>creaturis inferioribus. Hoc autem ideo fecit D.
+              <lb ed="#D" n="71"/>Tho vt eius doctrina inciperet a communioribus
+              <lb ed="#D" n="72"/>iuxta praeceptum Aristotel. &amp; vt ar. 2. reseruaret
+              <lb ed="#D" n="73"/>explicandum, quae sit differentia inter imaginem
+              <lb ed="#D" n="74"/>Dei, quae reperitur in homine, &amp; in alijs creaturis
+              <lb ed="#D" n="75"/>inferioribus.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2jsz9-Dd1e326">
+          <head xml:id="dbzsth-b2jsz9-Hd1e328">Articulus 2</head>
+          <head xml:id="dbzsth-b2jsz9-Hd1e330" type="question-title">Utrum imago Dei inveniatur in irrationalibus creaturis</head>
+          <p xml:id="dbzsth-b2jsz9-d1e333">
+            <lb ed="#D" n="76"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="77"/>Ytrum imago Dei inueniatur in irrationalibus
+            <lb ed="#D" n="78"/>creaturis?
+          </p>
+          <div xml:id="dbzsth-b2jsz9-Dd1e342">
+            <head xml:id="dbzsth-b2jsz9-Hd1e344">Summa textus</head>
+            <p xml:id="dbzsth-b2jsz9-d1e346">
+              <lb ed="#D" n="79"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e351">
+              <lb ed="#D" n="80"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Sola creatura intellectualis, proprie
+              lo<lb ed="#D" n="81" break="no"/>quendo, est ad imaginem Dei.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2jsz9-Dd1e360">
+            <head xml:id="dbzsth-b2jsz9-Hd1e362">Commentarium</head>
+            <p xml:id="dbzsth-b2jsz9-d1e364">
+              <lb ed="#D" n="82"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e369">
+              <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="initial"/> Circa istam conclusionem animaduertendum
+              <lb ed="#D" n="84"/>est primo, quod iam super. D. Thom. quaestio.
+              <lb ed="#D" n="85"/>45. art. 7. explicuerat, qua ratione in sola
+              intelle<lb ed="#D" n="86" break="no"/>ctuali creatura reperitur repraesentatio Trinitatis
+              <lb ed="#D" n="87"/>per modum imaginis, in alijs vero creaturis
+              inferio<lb ed="#D" n="88" break="no"/>ribus per modum vestigij. Ex quam doctrina,
+              colli<lb ed="#D" n="89" break="no"/>genda est intelligentia huius conclusionis. Nam
+              <lb ed="#D" n="90"/>quod in illo loco appellat vestigium, in hoc
+              articu<lb ed="#D" n="91" break="no"/>lo secundo appellat imaginem improprie &amp; largo
+              <lb ed="#D" n="92"/>modo.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e394">
+              <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est, quod inter Theologos
+              <lb ed="#D" n="94"/>solus Gabr. in 1. sent. d 3. quaest. 5. &amp; 10. docet, quod
+              <lb ed="#D" n="95"/>in homine non est proprie imago Dei. Et ratio il
+              <lb ed="#D" n="96"/>lins est. Quoniam homo non est eiusdem speciei
+              <lb ed="#D" n="97"/>cum ipso Deo, ergo proprie non est imago illius.
+              <lb ed="#D" n="98"/>Sed haec ratio solum probat, quod in homine non
+              <lb ed="#D" n="99"/>est imago perfecta &amp; secundum aequalitatem, sicut
+              <lb ed="#D" n="100"/>reperitur in diuinis in filio respectu patris, sicut
+              <lb ed="#D" n="101"/>explicatum est quae a5. At vero non probat, quod in
+              <lb ed="#D" n="102"/>homine non sit proprie imago Dei, quamuis
+              im<lb ed="#D" n="103" break="no"/>perfecta; sicut imago regis proprie reperitur in
+              nu<lb ed="#D" n="104" break="no"/>mismare, vel in tabula: quod explicuit optime D.
+              <lb ed="#D" n="105"/>Tho. ar. 1. ad 2. &amp; consentiunt cum illo Duran. in
+              <lb ed="#D" n="106"/>illa d. 3. par. 2. q. 1. &amp; Mars. in 1. q. 7. arti. 1. &amp; 2.
+              <lb ed="#D" n="107"/>&amp; D. Bonau. in 2. dist. 16. ar. 1. quaest. 1. &amp; 3 &amp;
+              <lb ed="#D" n="108"/>communiter Durandus.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2jsz9-Dd1e434">
+          <head xml:id="dbzsth-b2jsz9-Hd1e436">Articulus 3</head>
+          <head xml:id="dbzsth-b2jsz9-Hd1e438" type="question-title">Utrum angelus sit magis ad imaginem Dei, quam homo</head>
+          <p xml:id="dbzsth-b2jsz9-d1e441">
+            <lb ed="#D" n="109"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="110"/>Vtrum angelus sit magis ad imaginem Dei,
+            <lb ed="#D" n="111"/>quam homo?
+          </p>
+          <div xml:id="dbzsth-b2jsz9-Dd1e450">
+            <head xml:id="dbzsth-b2jsz9-Hd1e452">Summa textus</head>
+            <p xml:id="dbzsth-b2jsz9-d1e454">
+              <lb ed="#D" n="112"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e459">
+              <lb ed="#D" n="113"/>Conclusio est. Simpliciter loquendo angelus est magis
+              <lb ed="#D" n="114"/>ad similitudinem Dei quam homo, quamuis
+              secun<lb ed="#D" n="115" break="no"/>dum quid homo sit magis ad similitudinem Dei,
+              <lb ed="#D" n="116"/>quam angelus. Ratio primae partis est. Intellectualis natura
+              <pb ed="#D" n="456"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>est multo perfectior simpliciter loquendo in angelo, quam
+              <lb ed="#D" n="2"/>in homine, vt patet ex quaestio. 75 articu. 7. Sed ratio
+              ima<lb ed="#D" n="3" break="no"/>ginis primo, &amp; principaliter consideratur in ipsa natura
+              <lb ed="#D" n="4"/>intellectuali, ergo. Ratio secuntae partis est. In homine
+              re<lb ed="#D" n="5" break="no"/>peritur quaedam imitatio Dei inquantum homo est de
+              ho<lb ed="#D" n="6" break="no"/>mine per generationem &amp; anima illius est tota in toto, &amp;
+              <lb ed="#D" n="7"/>tota in qualibet parte, sicut Deus est in vniuerso, sed in his
+              <lb ed="#D" n="8"/>attenditur ratio imaginis secundario &amp; minus
+              principa<lb ed="#D" n="9" break="no"/>liter, ergo.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2jsz9-Dd1e495">
+            <head xml:id="dbzsth-b2jsz9-Hd1e497">Commentarium</head>
+            <p xml:id="dbzsth-b2jsz9-d1e499">
+              <lb ed="#D" n="10"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2jsz9-Dd1e504">
+              <head xml:id="dbzsth-b2jsz9-Hd1e506">Dubium 1</head>
+              <head xml:id="dbzsth-b2jsz9-Hd1e508" type="question-title">An conclusio D. Thomae sit vera</head>
+              <p xml:id="dbzsth-b2jsz9-d1e511">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo est dubium de conclusione Diui
+                <lb ed="#D" n="12"/>Thomae. Nam videtur, quod homo simpliciter
+                <lb ed="#D" n="13"/>&amp; absolute sit magis ad maginem Dei, quam
+                an<lb ed="#D" n="14" break="no"/>gelus. Primo: Nam Diu. August. in sermone 63.
+                <lb ed="#D" n="15"/>de verbis Domini, &amp; sermone 27. de verbis
+                Apo<lb ed="#D" n="16" break="no"/>stoli dicit, quod Deus nulli alij creaturae dedit,
+                <lb ed="#D" n="17"/>quod sit ad imaginem suam, nisi homini &amp; D.
+                Da<lb ed="#D" n="18" break="no"/>masce. in libello de duabus Christi voluntatibus
+                <lb ed="#D" n="19"/>dicit, quod magis ad Dei simulacrum effectus est
+                <lb ed="#D" n="20"/>homo, quam angelus, ergo.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e536">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Illud habet expressiorem rationem
+                <lb ed="#D" n="22"/>imaginis Dei, quod repraesentat ipsum non solum
+                <lb ed="#D" n="23"/>quantum ad substantiae vnitatem, sed etiam
+                quan<lb ed="#D" n="24" break="no"/>tum ad distinctionem personarum; sed homo
+                ex<lb ed="#D" n="25" break="no"/>pressius repraesentat distinctionem personarum,
+                <lb ed="#D" n="26"/>quam angelus, ergo. Minor probatur. Nam in
+                ho<lb ed="#D" n="27" break="no"/>mine est principalis discretio per originem, in
+                an<lb ed="#D" n="28" break="no"/>gelis autem non.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e557">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Euidentius imitatur alterum quod
+                i<lb ed="#D" n="30" break="no"/>mitatur quantum ad substantiam &amp; modum
+                exi<lb ed="#D" n="31" break="no"/>stendi, &amp; secundum quod est principium &amp;
+                exem<lb ed="#D" n="32" break="no"/>plar aliorum, quam quod imitatur solum quantum
+                <lb ed="#D" n="33"/>ad alterum, sed anima in hoc excellit angelum,
+                er<lb ed="#D" n="34" break="no"/>g0. Probatur minor. Nam sicut Deus est in toto
+                <lb ed="#D" n="35"/>mundo, ita anima est tota in toto corpore &amp; tota
+                <lb ed="#D" n="36"/>in qualibet parte, &amp; sicut ex vno Deo principium
+                <lb ed="#D" n="37"/>omnium rerum, ita ex vno homine omne genus
+                <lb ed="#D" n="38"/>hominum. Et praeterea. Homo repraesentat Deum
+                <lb ed="#D" n="39"/>secundum quod est exemplar corporalium, &amp;
+                spi<lb ed="#D" n="40" break="no"/>ritualium, angelus autem tantum repraesentat
+                <lb ed="#D" n="41"/>Deum secundum substantiam ergo.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e590">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Quanto exemplum magis vnitur
+                ex<lb ed="#D" n="43" break="no"/>emplari, tanto magis conformatur ei, &amp; quanto
+                <lb ed="#D" n="44"/>magis natum est vniri, tanto magis natum est
+                con<lb ed="#D" n="45" break="no"/>formari, sed natura humana vnitur diuinae in
+                vni<lb ed="#D" n="46" break="no"/>tate personae, quod quidem non facit angelica,
+                er<lb ed="#D" n="47" break="no"/>go. Confirmatur primo. Si optimum in vno
+                gene<lb ed="#D" n="48" break="no"/>re est melius optimo in alio genere, est simpliciter
+                <lb ed="#D" n="49"/>hoc illo melius, sed Christus, qui est optimus inter
+                <lb ed="#D" n="50"/>homines, excellentiori modo est insignitus imagine
+                <lb ed="#D" n="51"/>Dei, quam optimus angelus. Vnde dicit gl. Auguf.
+                <lb ed="#D" n="52"/>super illud ad Heb. 2. Ei qui modicum minoratus
+                <lb ed="#D" n="53"/>est, quod natura mentis humanae qualem Christus
+                <lb ed="#D" n="54"/>sine peccato assumpsit, nihil est maius quam sola
+                <lb ed="#D" n="55"/>Trinitas, ergo. Confirmatur secundo. Nam
+                beatis<lb ed="#D" n="56" break="no"/>sima virgo Maria exaltata est super choros
+                angelo<lb ed="#D" n="57" break="no"/>rum, sed hoc non posset esse nisi ipsa esset magis ad
+                <lb ed="#D" n="58"/>imaginem Dei, quam angeli. Vnde pie creditur &amp;
+                <lb ed="#D" n="59"/>communiter sentitur, quod ipsa inter omnes pure
+                <lb ed="#D" n="60"/>creaturas, magis ad Deum accedit, ergo.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e635">
+                <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="initial"/> Ropter haec argumenta, solus D. Bonauent. in
+                <lb ed="#D" n="62"/>2. distin. 16 art. 2. quaestione 1. cum prius
+                retu<lb ed="#D" n="63" break="no"/>lisset sententiam D. Thomae, illam improbat, &amp;
+                di<lb ed="#D" n="64" break="no"/>cit non modicam pati calumniam. Nihilominus
+                <lb ed="#D" n="65"/>tamen conclusio D. Thomae, vt iacet, est fere
+                com<lb ed="#D" n="66" break="no"/>munis omnium Theologorum, eam tenet Altisiod.
+                <lb ed="#D" n="67"/>lib. 2. trac. 10. cap. 1 quaest. 1. Richard. in 2. d. 16. art.
+                <lb ed="#D" n="68"/>1. quaest. 4 &amp; AEgid. cadem dist. par. 2 quaest. 1. &amp;
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>¡Carthus in r. dist. 3. quaest. 7. Et D. Thom.
+                perpe<lb ed="#D" n="70" break="no"/>tuo eam docet vbicunque de hac re loquitur.
+                Ar<lb ed="#D" n="71" break="no"/>gumenta autem D. Bonauentu. facillime
+                soluun<lb ed="#D" n="72" break="no"/>tur, si prae oculis habeatur distinctio D. Thom. in
+                <lb ed="#D" n="73"/>hoc artic.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e669">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum respondetur, &amp; ad autoritatem
+                <lb ed="#D" n="75"/>D. Augustini dicitur, quod per illa verba
+                <lb ed="#D" n="76"/>non intendit excludere angelos, sed solum
+                creatu<lb ed="#D" n="77" break="no"/>ras irrationales D. autem Damasc. debet explicari
+                <lb ed="#D" n="78"/>de perfectiori similitudine secundum quid,
+                quan<lb ed="#D" n="79" break="no"/>tum ad hoc, quod ipsi homini subiectum est
+                cor<lb ed="#D" n="80" break="no"/>pus proprium, &amp; etiam appetitus, &amp; aliae creaturae
+                <lb ed="#D" n="81"/>irrationales.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e690">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum &amp; tertium similiter respondetur,
+                <lb ed="#D" n="83"/>quod tantum probant de imagine secundum quid,
+                <lb ed="#D" n="84"/>non simpliciter &amp; absolute. Etenim ratio imaginis
+                <lb ed="#D" n="85"/>non attenditur in his nisi praesupposita essentiali
+                <lb ed="#D" n="86"/>ratione imaginis, quae consistit in hoc, quod imago
+                <lb ed="#D" n="87"/>sit similis imaginato in aliquo sibi proprio &amp;
+                speci<lb ed="#D" n="88" break="no"/>fico, in quo cum angelus superet hominem,
+                abso<lb ed="#D" n="89" break="no"/>lute angelus est magis ad imaginem Dei, licet
+                ho<lb ed="#D" n="90" break="no"/>mo secundum quid, &amp; secundum alias
+                similitudi<lb ed="#D" n="91" break="no"/>nes non specificas, magis assimiletur Deo. Vide D.
+                <lb ed="#D" n="92"/>Tho. in 2. dist. 16. art. 3.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e717">
+                <lb ed="#D" n="93"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod natura
+                huma<lb ed="#D" n="94" break="no"/>na, quam Christus assumpsit, est multo nobilior,
+                <lb ed="#D" n="95"/>quam quaelibet alia creatura. Sed hoc habet ex
+                v<lb ed="#D" n="96" break="no"/>nione diuinitatis, &amp; non ex principijs essentialibus.
+                <lb ed="#D" n="97"/>Pro cuius maiori explicatione vide D. Thom.
+                su<lb ed="#D" n="98" break="no"/>per locum in argumento citatum ex epistola ad
+                <lb ed="#D" n="99"/>Hebr. capi. 2. ex quo patet ad confirmationem
+                pri<lb ed="#D" n="100" break="no"/>mam. Ad secundam respondetur, quod exaltatio
+                <lb ed="#D" n="101"/>beatae Virginis super choros angelorum non fuit
+                <lb ed="#D" n="102"/>naturae, sed gratiae, &amp; ideo argumentum nihil
+                pro<lb ed="#D" n="103" break="no"/>bat. Etenim si consideremus naturam angelicam
+                <lb ed="#D" n="104"/>&amp; humanam in ordine ad beatitudinem
+                obtinen<lb ed="#D" n="105" break="no"/>dam, quia hoc est gratiae &amp; non naturae, sic sunt
+                ae<lb ed="#D" n="106" break="no"/>quales secundum illud Lucae 10. Erunt sicut angeli
+                <lb ed="#D" n="107"/>in coelo. Quod etiam concedit D. Thom. in loco
+                <lb ed="#D" n="108"/>dudum citato.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2jsz9-Dd1e758">
+          <head xml:id="dbzsth-b2jsz9-Hd1e760">Articulus 4</head>
+          <head xml:id="dbzsth-b2jsz9-Hd1e762" type="question-title">Utrum imago Dei inveniatur in quolibet homine</head>
+          <p xml:id="dbzsth-b2jsz9-d1e765">
+            <lb ed="#D" n="109"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="110"/>Vtrum imago Dei inueniatur in quolibet homine?
+          </p>
+          <div xml:id="dbzsth-b2jsz9-Dd1e772">
+            <head xml:id="dbzsth-b2jsz9-Hd1e774">Summa textus</head>
+            <p xml:id="dbzsth-b2jsz9-d1e776">
+              <lb ed="#D" n="111"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e781">
+              <lb ed="#D" n="112"/><milestone ed="#D" unit="p" rend="initial"/> Anima condlusio. In quolibet homine est imago Dei,
+              <lb ed="#D" n="113"/>&amp; solet dici imago creationis. Probatur ex illo Psal,
+              <lb ed="#D" n="114"/>38. Veruntamen in imagine pertransit homo. Ratio
+              <lb ed="#D" n="115"/>autem est. Homo est ad imaginem Dei secundum quod est
+              <lb ed="#D" n="116"/>naturae intellectualis, &amp; habet naturalem aptitudinem ad
+              <lb ed="#D" n="117"/>intelligendum &amp; amandum Deum, sed lac natura &amp;
+              <lb ed="#D" n="118"/>aptitudo reperiturin quolibet homine, ergo
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e800">
+              <lb ed="#D" n="119"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Imago creationis solum est in
+              ho<lb ed="#D" n="120" break="no"/>minibus iustis. Ratio. Nam' imago creationis est secun.
+              <lb ed="#D" n="121"/>dum quod homo actu vel habitu Deum cognoscit &amp; amat,
+              <lb ed="#D" n="122"/>sed tamen imperfecte, quod fit in hac vita per
+              conformita<lb ed="#D" n="123" break="no"/>tem gratiae, gratia autem non potest esse nisi in hominibus
+              <lb ed="#D" n="124"/>iustis, ergo.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e817">
+              <lb ed="#D" n="125"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Imago similitudinis solum est in
+              bea<lb ed="#D" n="126" break="no"/>tis. Ratio. Imago similitudinis est secundum quod homo
+              <lb ed="#D" n="127"/>Deam actu rognoscis, &amp; amas perfecte, quod tantum fit in
+              <lb ed="#D" n="128"/>alia vita per similitudinem gloriae, quae non reperitur nisi
+              <lb ed="#D" n="129"/>in hominibus beatis, ergo.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e832">
+              <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio ad primum. Quantum ad aliquid
+              se<lb ed="#D" n="131" break="no"/>cundarium, imago Dei reperitur in viro secundum quo
+              <lb ed="#D" n="132"/>non reperitur in muliere. Ratio est. Quoniam vir est
+              prin<lb ed="#D" n="133" break="no"/>cipium &amp; finis ipsius mulieris, quemadmodum est prin
+              <pb ed="#D" n="457"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>cipi um &amp; finis totius creaturae, vnde Apostolus I. Corin.
+              <lb ed="#D" n="2"/>11. dicit. Vir est imago Dei, mulier autem est imago viri,
+              <lb ed="#D" n="3"/>&amp; subdit causam. Non enim vir ex muliere, sed mulier
+              <lb ed="#D" n="4"/>ex viro. Etenim non est creatus vir propter mulierem, sed
+              <lb ed="#D" n="5"/>mulier propter virum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2jsz9-Dd1e860">
+            <head xml:id="dbzsth-b2jsz9-Hd1e862">Commentarium</head>
+            <p xml:id="dbzsth-b2jsz9-d1e864">
+              <lb ed="#D" n="6"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b2jsz9-Dd1e869">
+              <head xml:id="dbzsth-b2jsz9-Hd1e871">Dubium 1</head>
+              <head xml:id="dbzsth-b2jsz9-Hd1e873" type="question-title">Utrum imago Dei maneat in peccatoribus, an vero deleatur per peccatum</head>
+              <p xml:id="dbzsth-b2jsz9-d1e876">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Circa primam &amp; secundam conclusionem
+                du<lb ed="#D" n="8" break="no"/>bitatur. Vtrum imago Dei maneat in
+                pecca<lb ed="#D" n="9" break="no"/>toribus; an vero deleatur per peccatum?
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e886">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Et videtur quod deleatur. Primo ex illo Psal.
+                <lb ed="#D" n="11"/>48. Homo cum in honore esset, non intellexit,
+                com<lb ed="#D" n="12" break="no"/>paratus est iumentis infipientibus, &amp; similis factus
+                <lb ed="#D" n="13"/>est illis, &amp; Psalm. 105. Mutauerunt gloriam suam
+                <lb ed="#D" n="14"/>in similitudinem vituli comedentis foenum, &amp;
+                <lb ed="#D" n="15"/>Psalm. 49. aperte dictum est in persona Dei ad
+                <lb ed="#D" n="16"/>peccatorem. Existimasti inique, quod ero tui
+                simi<lb ed="#D" n="17" break="no"/>lis &amp;c. ergo in homine peccatore deperditur imago
+                <lb ed="#D" n="18"/>Dei.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e909">
+                <lb ed="#D" n="19"/><milestone ed="#D" unit="p" rend="indent"/> Secundo ex illo Psal. 31. Nolite fieri sicut equus
+                <lb ed="#D" n="20"/>&amp; mulus, in quibus non est intellectus, ergo
+                pec<lb ed="#D" n="21" break="no"/>cando amissa imagine Dei similes efficiuntur
+                pec<lb ed="#D" n="22" break="no"/>catores animalibus irrationalibus, in quibus
+                nul<lb ed="#D" n="23" break="no"/>la est imago Dei. Et hac ratione etiam angeli mali
+                <lb ed="#D" n="24"/>in Sacra scriptura appellantur nominibus
+                anima<lb ed="#D" n="25" break="no"/>lium irrationalium, quia sicut homo per peccatum
+                <lb ed="#D" n="26"/>decidit a ratione dignitatis, &amp; contra rationem
+                a<lb ed="#D" n="27" break="no"/>gens, irrationabilibus comparatur; ita etiam
+                dia<lb ed="#D" n="28" break="no"/>bolus per peccatum auertens se a supremis, &amp;
+                in<lb ed="#D" n="29" break="no"/>telligibilibus bonis, dum principatum super
+                infe<lb ed="#D" n="30" break="no"/>riora &amp; terrena appetijt, animalibus brutis
+                compa<lb ed="#D" n="31" break="no"/>ratur, in quorum etiam effigie daemones
+                frequen<lb ed="#D" n="32" break="no"/>ter apparent hominibus, vt patet in visionibus B.
+                <lb ed="#D" n="33"/>Antonij, Deo sic permittente &amp; prouidente, vt
+                ta<lb ed="#D" n="34" break="no"/>les corporum figuras sumant, per quas earum
+                con<lb ed="#D" n="35" break="no"/>ditio designetur. Quod explicat optime D. Thom.
+                <lb ed="#D" n="36"/>super illud Iob a2. Ecce Behemot, quem feci
+                te<lb ed="#D" n="37" break="no"/>cum &amp;c lectio. 2.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e955">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio ex illo Hiere. 5. Equi
+                amato<lb ed="#D" n="39" break="no"/>res in foeminas, &amp; emissarij facti sunt, vnusquisque
+                <lb ed="#D" n="40"/>ad vxorem proximi sui hinniebat, &amp; Hiere. 8. etiam
+                <lb ed="#D" n="41"/>dicitur. Omnes conuersi sunt ad cursum suum,
+                qua<lb ed="#D" n="42" break="no"/>si equus impetu vadens ad praelium, ergo
+                peccato<lb ed="#D" n="43" break="no"/>res amissa imagine Dei brutis assimilantur.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e972">
+                <lb ed="#D" n="44"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Ex illa parabola Luc. 15. Vbi
+                <lb ed="#D" n="45"/>illa euangelica mulier lucernam accendit, id est,
+                <lb ed="#D" n="46"/>Sapientia in carne apparuit, euertit domum,
+                vi<lb ed="#D" n="47" break="no"/>delicet vitiorum; vt dracmam suam, quam
+                per<lb ed="#D" n="48" break="no"/>diderat, hoc est, imaginem suam, quain homo per
+                <lb ed="#D" n="49"/>peccatum amiserat, inueniret. Hoc idem
+                insinua<lb ed="#D" n="50" break="no"/>tur in alia parabola de homine descendente de
+                <lb ed="#D" n="51"/>Hierusalem in Hierico, qui cum incidisset in
+                la<lb ed="#D" n="52" break="no"/>trones, hoc est in peccata, omnibus eum
+                despoli<lb ed="#D" n="53" break="no"/>antes semiuiuum eum reliquerunt. Lucae 10. ergo
+                <lb ed="#D" n="54"/>per peccatum amittitur.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e999">
+                <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quinto ex illo t. Corint. 15. Sicut
+                por<lb ed="#D" n="56" break="no"/>tauimus imaginem terreni, portemus &amp; imaginem
+                <lb ed="#D" n="57"/>caelestis, ergo cum peccamus amittimus imaginem
+                <lb ed="#D" n="58"/>Dei, &amp; portamus imaginem Adam peccatoris.
+                Vn<lb ed="#D" n="59" break="no"/>de ad Roman. n1. dicit Apostolus. Nolite
+                confor<lb ed="#D" n="60" break="no"/>mari huic saeculo, sed reformamini in nouitate
+                sen<lb ed="#D" n="61" break="no"/>sus. Quasi dicat. Nolite amittere similitudinem
+                <lb ed="#D" n="62"/>Dei, &amp; assumere imaginem huius saeculi, sed
+                reno<lb ed="#D" n="63" break="no"/>uamini sensu, id est, iterato formam, &amp; decorem,
+                <lb ed="#D" n="64"/>quem per peccatum amisistis, assumite, &amp;
+                imagi<lb ed="#D" n="65" break="no"/>nem Dei in vobis reformate. Confirmatur ex illo
+                <lb ed="#D" n="66"/>ad Coloff. j. Expoliantes vos veterem, hominem
+                <lb ed="#D" n="67"/>cum actibus suis, &amp; induentes nouum eum qui
+                re<lb ed="#D" n="68" break="no"/>nouatur in agnitione Dei secundum imaginem
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="69"/>eius, qui creauit eum &amp;c. vbi haec differentia
+                assi<lb ed="#D" n="70" break="no"/>gnatur aD. Paul inter veterem &amp; nouum
+                homi<lb ed="#D" n="71" break="no"/>nem, vt vetus homo, qui ad peccatum pertinet non
+                <lb ed="#D" n="72"/>habeat imaginem Dei, quia scilicet bonitate caret: nouus
+                <lb ed="#D" n="73"/>autem qui ad gratiam per Christum recuperatam
+                <lb ed="#D" n="74"/>pertinet, gerat Dei imaginem. Alia plura loca
+                po<lb ed="#D" n="75" break="no"/>terant adduci ex Sacra scriptura ad hoc
+                proposi<lb ed="#D" n="76" break="no"/>tum, sed haec sufficiant.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1052">
+                <lb ed="#D" n="77"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur sexto ratione. Nam imago Dei in
+                <lb ed="#D" n="78"/>homine quid finitum &amp; limitatum est,
+                quemad<lb ed="#D" n="79" break="no"/>modum animae rationalis essentia in qua est ista
+                ima<lb ed="#D" n="80" break="no"/>go; sed per peccatum saltem diminuitur ista imago,
+                <lb ed="#D" n="81"/>ergo tot possunt superaddi peccata, vt prorsus
+                tol<lb ed="#D" n="82" break="no"/>latur &amp; funditus pereat. Omne enim finitum, vt art
+                <lb ed="#D" n="83"/>Arist. 1. Physic. text. 37, per ablationem finiti
+                tan<lb ed="#D" n="84" break="no"/>dem consumitur. Probatur minor. Nam bonum
+                <lb ed="#D" n="85"/>naturae diminuitur per peccatum, vt probat D.
+                <lb ed="#D" n="86"/>Thom. 1. 2. q. 85. art. 1. sed imago Dei in homine
+                <lb ed="#D" n="87"/>est bonum naturae, ergo. Confirmatur. Nam omnes
+                <lb ed="#D" n="88"/>sancti, vno ore confitentur per peccatum obscurati
+                <lb ed="#D" n="89"/>imaginem Dei in homine, ergo tot possunt
+                com<lb ed="#D" n="90" break="no"/>mitti peccata, vt tandem deleatur.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1086">
+                <lb ed="#D" n="91"/><milestone ed="#D" unit="p" rend="initial"/> Circa hanc difficultatem aduertem dum est, quod
+                <lb ed="#D" n="92"/>Epiphanius in epistola ad Ioan. Hicrofoly.
+                <lb ed="#D" n="93"/>quae inter epistolas D. Hieronymi circunfertur, &amp;
+                <lb ed="#D" n="94"/>est episto. 60, recenset inter errores Origenis
+                A<lb ed="#D" n="95" break="no"/>damamississe per peccatum imaginem Dei
+                Alphon<lb ed="#D" n="96" break="no"/>sus de Castro lib. 2. contra haereses titulo Adam.
+                <lb ed="#D" n="97"/>haeresi. 2. &amp; post eum Sixtus Senens. lib. 5. annota.
+                <lb ed="#D" n="98"/>49. conantur liberare Origenem ab hoc errore
+                di<lb ed="#D" n="99" break="no"/>centes, quod fortassis Origenes non loquebatur de
+                <lb ed="#D" n="100"/>imagine, quae est in homine per naturam &amp; ex vi
+                <lb ed="#D" n="101"/>creationis, sed de imagine, quae est in homine
+                <lb ed="#D" n="102"/>per gratiam, &amp; vocatur imago recreationis. Haec
+                <lb ed="#D" n="103"/>enim sine dubio amittitur per peccatum mortale,
+                <lb ed="#D" n="104"/>&amp; quod ista fuerit mens Origenis colligunt ex
+                ip<lb ed="#D" n="105" break="no"/>so lib, 3, de princ. c. o. vbi dicit, quod homo
+                ima<lb ed="#D" n="106" break="no"/>ginis dignitatem in prima conditione percepit,
+                si<lb ed="#D" n="107" break="no"/>militudinis vero perfectio in consummatione
+                re<lb ed="#D" n="108" break="no"/>seruata est &amp;c. Sed ego post istos autores reperi
+                <lb ed="#D" n="109"/>expressum testimonium Origenis, ex quo
+                colligi<lb ed="#D" n="110" break="no"/>tur illum non fuisse istius erroris, sed docuisse
+                ve<lb ed="#D" n="111" break="no"/>ram sententiam.. Nam in homi. 15. super Genes.
+                <lb ed="#D" n="112"/>tractans illum locum Genes. 1. Faciamus hominem
+                <lb ed="#D" n="113"/>ad imaginem &amp;c. dicit. Illius Dei est pictor huius
+                <lb ed="#D" n="114"/>imaginis, &amp; quia talis ac tantus est pictor,
+                ima<lb ed="#D" n="115" break="no"/>go cius obscurari per incuriam potest, sed deleri
+                <lb ed="#D" n="116"/>per malitiam non potest. Manet enim semper
+                ima<lb ed="#D" n="117" break="no"/>go Dei in te, quamuis tu ipse superinducas
+                imagi<lb ed="#D" n="118" break="no"/>nem terreni. Ex quibus constat Origenem vera
+                <lb ed="#D" n="119"/>sensisse, &amp; sicubi aliter videatur docere, per haec
+                <lb ed="#D" n="120"/>explicandum esse. D. etiam Augustinus lib. 83. quaestion.
+                <lb ed="#D" n="121"/>quaest. 67. &amp; lib. 6. super Genes ad liter. cap. 27. &amp;
+                <lb ed="#D" n="122"/>28. &amp; tom. 4. in dialogo ad Orosium, videtur
+                do<lb ed="#D" n="123" break="no"/>cere eundem errorem, &amp; asserere Adam perdidisse
+                <lb ed="#D" n="124"/>imaginem, secundum quam creatus est. Sed postea
+                <lb ed="#D" n="125"/>lib. 1. retract. cap. 26. &amp; lib. 2. cap. 24. corrigit, &amp;
+                <lb ed="#D" n="126"/>explicat suam sententiam, &amp; docet non sic esse
+                in<lb ed="#D" n="127" break="no"/>telligendam, quod nulla remanserit imago pei in
+                <lb ed="#D" n="128"/>homine, sed quod remanserit ita deformis, vt
+                refor<lb ed="#D" n="129" break="no"/>matione opus habuerit. Pro decisione sit
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1174">
+                <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+                <lb ed="#D" n="131"/><milestone ed="#D" unit="p" rend="indent"/> Imago recreationis amittitur per peccatum.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1184">
+                <lb ed="#D" n="132"/><milestone ed="#D" unit="p" rend="initial"/> Haec conclusio adeo est certa, vt oppositum sit
+                <lb ed="#D" n="133"/>omnino contra fidem, &amp; patet modo breuiter.
+                <lb ed="#D" n="134"/>Nam imago ista creationis consistit in
+                similitudi<lb ed="#D" n="135" break="no"/>ne Dei, quae fit per gratiam, per quam diuinae
+                <lb ed="#D" n="136"/>constituimur consortes naturae, vt colligitur ex
+                <pb ed="#D" n="458"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>D. Tho. in articu. sed de fide est, quod aliquis non
+                <lb ed="#D" n="2"/>potest esse in peccato mortali, &amp; permanere in
+                <lb ed="#D" n="3"/>gratia, ergo.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1209">
+                <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="indent"/> SECVNDA CONCLVSIO.
+                <lb ed="#D" n="5"/>Imago creationis, in qua homo ad
+                similitudi<lb ed="#D" n="6" break="no"/>nem Dei creatus est, manet in quolibet homine
+                e<lb ed="#D" n="7" break="no"/>tiam peccatore, &amp; nunquam deletur totaliter,
+                <lb ed="#D" n="8"/>Haec conclusio adeo est certa, vt oppositum eius sit
+                <lb ed="#D" n="9"/>error in fide. Et probatur primo testimonijs
+                Sa<lb ed="#D" n="10" break="no"/>crae scripturae, quae adducit Epiphanius vbi supra
+                <lb ed="#D" n="11"/>contra Origenem. Primus locus est ex Genes.
+                ca<lb ed="#D" n="12" break="no"/>pit. 5. Vixit Adam centum &amp; triginta annis, &amp;
+                <lb ed="#D" n="13"/>genuit filium ad imaginem &amp; similitudinem suam,
+                <lb ed="#D" n="14"/>sed ipse Adam est creatus ad imaginem &amp;
+                simili<lb ed="#D" n="15" break="no"/>tudinem Dei, ergo. Sed certe iste locus nihil
+                con<lb ed="#D" n="16" break="no"/>uincit. Non enim dicit, quod genuit filium ad
+                si<lb ed="#D" n="17" break="no"/>militudinem Dei, sed ad suam similitudinem.
+                Se<lb ed="#D" n="18" break="no"/>cundus est ex illo eiusdem Genes. 9. vbi dicitur.
+                <lb ed="#D" n="19"/>Quicunque effuderit humanum sanguinem
+                inter<lb ed="#D" n="20" break="no"/>ra, fundesur sanguis illius; Ad imaginem quippe
+                <lb ed="#D" n="21"/>Dei factus est homo. Tertius locus ex illo Sapi. 2.
+                <lb ed="#D" n="22"/>Quoniam Deus creauit hominem
+                inexterminabi<lb ed="#D" n="23" break="no"/>lem, &amp; ad imaginem similitudinis suae fecit illum.
+                <lb ed="#D" n="24"/>Quartus locus est ex epistola. 1. ad Corint. cap. II.
+                <lb ed="#D" n="25"/>Vir quidem non debet velare caput suum,
+                quo<lb ed="#D" n="26" break="no"/>niam imago &amp; gloria Dei est. Quintus locus est
+                <lb ed="#D" n="27"/>ex illo Iacobi 3. In ipsa, id est, lingua maledicimus
+                <lb ed="#D" n="28"/>hominem, qui ad imaginem, &amp; similitudinem
+                <lb ed="#D" n="29"/>Dei factus est. Sextus locus est ex illo Psalm. 38.
+                <lb ed="#D" n="30"/>Veruntamen in imagine pertransit homo, quem
+                <lb ed="#D" n="31"/>etiam locum adducit D. Thom. in articulo isto.
+                <lb ed="#D" n="32"/>Circa quae loca aduertendum est, quod vt notauit
+                <lb ed="#D" n="33"/>Castro vbi supra, non potest probari ex ipsis certo
+                <lb ed="#D" n="34"/>sententiam contrariam nostrae conclusioni esse
+                er<lb ed="#D" n="35" break="no"/>rorem contra fidem, quamuis reuera sit error.
+                Ete<lb ed="#D" n="36" break="no"/>nim ad ea responderi posset, quod ex ipsis tantum
+                <lb ed="#D" n="37"/>probatur primum hominem creatum fuisse ad
+                i<lb ed="#D" n="38" break="no"/>maginem &amp; similitudinem Dei, non tamen
+                pro<lb ed="#D" n="39" break="no"/>batur, quod ista imago &amp; similitudo non
+                amitta<lb ed="#D" n="40" break="no"/>tur per peccatum. Nihilominus tamen vis
+                ipso<lb ed="#D" n="41" break="no"/>rum secundum Epiphanium haec est, quod
+                post<lb ed="#D" n="42" break="no"/>quam Genes. 1. de primo homine dictum est, quod
+                <lb ed="#D" n="43"/>creatus est ad imaginem &amp; similitudinem Dei,
+                id<lb ed="#D" n="44" break="no"/>ipsum assertum est Genes. 9. post mille ducentos
+                <lb ed="#D" n="45"/>&amp; sexaginta duos annos, &amp; in Psalm. 38. post 2117.
+                <lb ed="#D" n="46"/>&amp; ab Apostolis adhuc post 500. annos supra
+                di<lb ed="#D" n="47" break="no"/>ctos 2117. Quae quidem verificari non poterant, si
+                <lb ed="#D" n="48"/>imaginem Dei Adam &amp; reliqui homines per
+                pec<lb ed="#D" n="49" break="no"/>catum perdidissent.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1312">
+                Confirmatur. Nam locus
+                Ge<lb ed="#D" n="50" break="no"/>nes. 9. &amp; 1. Cor. 11. &amp; Iacobi 3. non solum
+                intel<lb ed="#D" n="51" break="no"/>ligitur de Adam, sed de omnibus hominibus, vt
+                pa<lb ed="#D" n="52" break="no"/>tet legenti illa loca, ergo adhuc post peccatum
+                re<lb ed="#D" n="53" break="no"/>manet illa imago Dei in alijs hominibus.
+                Aduer<lb ed="#D" n="54" break="no"/>tendum est secundo, quod etiam illud testimonium
+                <lb ed="#D" n="55"/>ex Psal. 38. non conuincit expresse conclusionem
+                <lb ed="#D" n="56"/>nostram esse de fide. Nam optime potest explicari
+                <lb ed="#D" n="57"/>etiam ad literam de imagine alicuius vanitatis,
+                <lb ed="#D" n="58"/>quam homo sibi assumit per peccatum, imo vero
+                <lb ed="#D" n="59"/>ita exponit illum locum D. Hierony. lib. 3. comm.
+                <lb ed="#D" n="60"/>Isuper Ezech. c. 9. &amp; lib. 4. c. 16. &amp; subdit,
+                expli<lb ed="#D" n="61" break="no"/>candum esse illum locum de cadem imagine, de
+                <lb ed="#D" n="62"/>qua explicatur illud Psalm. 72. In ciuitate tua
+                i<lb ed="#D" n="63" break="no"/>maginem ipsorum ad nihilum rediges. Et alij
+                <lb ed="#D" n="64"/>sancti explicant in alio sensu. Vide Chrysost. super
+                <lb ed="#D" n="65"/>hunc Psalmum. Nihilominus intelligentia haec,
+                <lb ed="#D" n="66"/>scilicet, quod loquatur de imagine Dei, in qua
+                <lb ed="#D" n="67"/>creatus est homo, est praecipua inter communes,
+                <lb ed="#D" n="68"/>&amp; est expositio D. Augu. super Psal. 38. &amp; in
+                ser<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>mone, 50. de tempore, &amp; D. Gregor. lib. 19,
+                mo<lb ed="#D" n="70" break="no"/>ral. ca. 14. D. Bernardi in sermone I. de annuntia
+                <lb ed="#D" n="71"/>tione Dominica, &amp; in sermone 82: super Cantica.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1363">
+                <lb ed="#D" n="72"/>Secundo probatur conclusio ex doctrina
+                Sancto<lb ed="#D" n="73" break="no"/>rum, qui in locis citatis super hunc Psal. 38. &amp; in
+                <lb ed="#D" n="74"/>alijs multis supponunt nostram conclusionem
+                tan<lb ed="#D" n="75" break="no"/>quam certam, praecipue videndus est D. Bernardus
+                <lb ed="#D" n="76"/>qui in illo sermone 1. de annuntiatione Dominica in
+                <lb ed="#D" n="77"/>tantum affirmat istam imaginem Dei non deleri
+                <lb ed="#D" n="78"/>per peccatum in homine, vt etiam dicat, quod in
+                <lb ed="#D" n="79"/>damnatis exuri potest, &amp; ardere potest, sed deleri
+                <lb ed="#D" n="80"/>non potest.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1385">
+                Tertio probatur ratione ipsius
+                Epipha<lb ed="#D" n="81" break="no"/>nij. Nam si homo per peccatum amisisset imaginem
+                <lb ed="#D" n="82"/>pei, nunquam omnia, quae in mundo funt,
+                serui<lb ed="#D" n="83" break="no"/>rent semini Adam, id est, vniuerso generi
+                homi<lb ed="#D" n="84" break="no"/>num, quod est contra illud lacobiz. Omnis natura
+                <lb ed="#D" n="85"/>bestiarum, &amp; volucrum &amp; serpentium, &amp;
+                caetero<lb ed="#D" n="86" break="no"/>rum domantur, &amp; domita sunt a natura
+                huma<lb ed="#D" n="87" break="no"/>na. Nunquam enim vniuersa essent subiecta
+                ho<lb ed="#D" n="88" break="no"/>minibus, si non haberent homines iuxta id quod
+                v<lb ed="#D" n="89" break="no"/>niuersis imperarent imaginem Dei.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1407">
+                Confirmatur.
+                <lb ed="#D" n="90"/>Nam Genes. I. assignatur pro ratione dominij in
+                <lb ed="#D" n="91"/>homine, quod est productus ad imaginem &amp;
+                simi<lb ed="#D" n="92" break="no"/>litudinem Dei, vt patet ex illis verbis. Faciamus
+                <lb ed="#D" n="93"/>hominem ad imaginem &amp; similitudinem nostram,
+                <lb ed="#D" n="94"/>&amp; praesit piscibus maris, &amp;c. Ecce ad praesidentiam,
+                <lb ed="#D" n="95"/>quae includit dominium, praemissa est productio
+                <lb ed="#D" n="96"/>hominis ad imaginem &amp; similitudinem Dei,
+                quafr<lb ed="#D" n="97" break="no"/>assignando rationem dominij, &amp; hanc
+                expositio<lb ed="#D" n="98" break="no"/>nem insinuat Chrysostom. homilia septima, ad
+                po<lb ed="#D" n="99" break="no"/>pulum Antiochenum, &amp; D. Aug. tomo 4. lib. de
+                <lb ed="#D" n="100"/>q. veteris, &amp; noui testamenti quaest. 45. &amp; refertur
+                <lb ed="#D" n="101"/>in Decretis;3. quaest. 5. c. Haec imago. Vbi
+                di<lb ed="#D" n="102" break="no"/>citur, quod haec imago Dei est in homine vt vnus
+                <lb ed="#D" n="103"/>factus sit homo, ex quo caeteri oriantur, habens
+                <lb ed="#D" n="104"/>imperium Dei quasi vicarius eius.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1443">
+                At vero homo
+                <lb ed="#D" n="105"/>non amittit dominium rerum per peccatum, vt
+                <lb ed="#D" n="106"/>contra Wicleffistas solet ostendi in materia de
+                do<lb ed="#D" n="107" break="no"/>minio, quod est de fide, ergo neque amittit
+                ima<lb ed="#D" n="108" break="no"/>ginem Dei. Amisso enim titulo dominij
+                amitti<lb ed="#D" n="109" break="no"/>tur dominium, imago autem est titulus. Quarto &amp;
+                <lb ed="#D" n="110"/>vltimo probatur. Nam hominem esse ad imaginem
+                <lb ed="#D" n="111"/>Dei, est illi naturale, siquidem conuenit illi
+                secun<lb ed="#D" n="112" break="no"/>dum quod creatus est cum intellectu &amp; voluntate,
+                <lb ed="#D" n="113"/>quae sunt homini naturalia, at vero naturalia
+                ma<lb ed="#D" n="114" break="no"/>nent integra post peccatum, tam in angelis, quam
+                <lb ed="#D" n="115"/>in hominibus, vt patet in 1. 2. vbi supra, ergo.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1469">
+                <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1475">
+                <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Ista imago Dei in homine deturpatur maxime,
+                <lb ed="#D" n="118"/>&amp; obseuratur per peccatum. Haec conclusio
+                com<lb ed="#D" n="119" break="no"/>munis est omnibus sanctis, &amp; praecipue eam habet
+                <lb ed="#D" n="120"/>Diu. Bernardus in locis citatis, &amp; probat ex
+                mul<lb ed="#D" n="121" break="no"/>tis locis Sacrae scripturae. Primo ex illo. Psal. 38.
+                <lb ed="#D" n="122"/>Veruntamen in imagine pertransit homo, sed &amp;
+                <lb ed="#D" n="123"/>frustra conturbatur, &amp; hac ratione in Psal. 17.
+                pec<lb ed="#D" n="124" break="no"/>catores vocantur filij alieni, dum dicitur. Filij
+                alie<lb ed="#D" n="125" break="no"/>ni mentiti sunt mihi, filij alieni inueterati sunt,
+                <lb ed="#D" n="126"/>&amp; claudicauerunt a semitis suis. Filij quidem
+                pro<lb ed="#D" n="127" break="no"/>pter retentam imaginem Dei, alieni propter
+                amis<lb ed="#D" n="128" break="no"/>sam rectitudinem. Nec dixisset, claudicauerunt,
+                <lb ed="#D" n="129"/>sed corruerunt, aut quippiam simile, si ex toto
+                ima<lb ed="#D" n="130" break="no"/>ginem pei, isti filij alieni eruissent. Secundo
+                pro<lb ed="#D" n="131" break="no"/>bat ex illo ad Roman. 1. Obscuratum est insipiens
+                <lb ed="#D" n="132"/>cor illorum. Et Tren. 4. Quomodo obseuratum est
+                <lb ed="#D" n="133"/>aurum, mutatus est color optimus. Ex quibus
+                lo<lb ed="#D" n="134" break="no"/>cis patet, quod similitudo Dei non sit deleta in
+                ho<lb ed="#D" n="135" break="no"/>mine per peccatum, sed obseurata. Obfcuratum
+                <lb ed="#D" n="136"/>enim aurum plangit Propheta, aurum tamen
+                <pb ed="#D" n="459"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>mutatum colorem optimum, sed non fundamentum
+                <lb ed="#D" n="2"/>coloris euulsum. Vide D. Bernardum vbi supra,
+                pre<lb ed="#D" n="3" break="no"/>cipue sermone 72. in Cantica, &amp; D. Augu. super
+                <lb ed="#D" n="4"/>illud Psal. 66. Illuminet vultum suum super nos &amp;
+                <lb ed="#D" n="5"/>misereatur nostri.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1537">
+                <lb ed="#D" n="6"/><milestone ed="#D" unit="p" rend="initial"/> Adargumenta in principio. Ad primum
+                lo<lb ed="#D" n="7" break="no"/>cum in argumento primo adductum ex
+                <lb ed="#D" n="8"/>Psal. 48, respondetur, quod ex illo loco non
+                colli<lb ed="#D" n="9" break="no"/>gitur hominem perdere imaginem Dei per
+                pecca<lb ed="#D" n="10" break="no"/>tum, sed illam obscurare &amp; denigrare, &amp; dum
+                be<lb ed="#D" n="11" break="no"/>stialiter viuit oblitus suae dignitatis bestijs
+                simili<lb ed="#D" n="12" break="no"/>mum fieri. Veluti si filius regis immemor regiae
+                <lb ed="#D" n="13"/>maiestatis cum infimae fortis hominibus semper
+                <lb ed="#D" n="14"/>conuersaretur, non desineret esse filius regis, licet
+                <lb ed="#D" n="15"/>maxime ab auita nobilitate degeneraret, &amp; ab
+                om<lb ed="#D" n="16" break="no"/>nibus tanquam vnus ex illis, cum quibus degit,
+                <lb ed="#D" n="17"/>computaretur: ita similiter homo peccator licet per
+                <lb ed="#D" n="18"/>degenerem conuersationem &amp; peccata non amittat
+                <lb ed="#D" n="19"/>imaginem Dei, tamen similis bestijs efficitur, ad
+                <lb ed="#D" n="20"/>quorum imitationem se &amp; mores suos fingit atque
+                <lb ed="#D" n="21"/>componit.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1575">
+                Ad secundum locum eodem modo
+                re<lb ed="#D" n="22" break="no"/>spondetur. Etenim homo dicitur commutare
+                glo<lb ed="#D" n="23" break="no"/>riam suam in similitudinem vituli comedentis
+                foe<lb ed="#D" n="24" break="no"/>num quando peccat, non quia desinat in natura esse
+                <lb ed="#D" n="25"/>similis Deo, sed quia deturpans imaginem Dei
+                mo<lb ed="#D" n="26" break="no"/>ribus vitulum comedentem foenum imitatur, dum
+                <lb ed="#D" n="27"/>res futiles &amp; caducas foenoque fragiliores amat. Ad
+                <lb ed="#D" n="28"/>tertium locum respouderur, quod ibi non dicitur.
+                <lb ed="#D" n="29"/>Existimasti o anima, vel existimasti homo, quod ero
+                <lb ed="#D" n="30"/>similis tui, sed existimasti inique. Quod quidem non
+                <lb ed="#D" n="31"/>est contra nostram conclusionem. Iniquus enim &amp;
+                <lb ed="#D" n="32"/>peccator inquantum peccator &amp; dissimilis Deo, &amp;
+                <lb ed="#D" n="33"/>dissimilis sibi est. Ex quibus omnibus patet, ad
+                se<lb ed="#D" n="34" break="no"/>cundum &amp; tertium argumentum. In omnibus
+                e<lb ed="#D" n="35" break="no"/>nim locis ibi adductis peccatores assimilantur
+                ani<lb ed="#D" n="36" break="no"/>malibus irrationalibus non quia amiserunt
+                ima<lb ed="#D" n="37" break="no"/>ginem Dei, sed propter rationes dictas.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1612">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod Christus
+                Do<lb ed="#D" n="39" break="no"/>minus non venit in mundum, vt restitueret homini
+                <lb ed="#D" n="40"/>imaginem DEI, quam perdiderat sed vt illam, quae
+                <lb ed="#D" n="41"/>foeda &amp; deformis iacob at natiuo spoliata decore, &amp;
+                <lb ed="#D" n="42"/>in puluere sub pelle peccati sordens latitabat,
+                in<lb ed="#D" n="43" break="no"/>uentam tergeret, &amp; tolleret de regione
+                dissimilitu<lb ed="#D" n="44" break="no"/>dinis, pristinamque in speciem reformaret. Quod
+                <lb ed="#D" n="45"/>etiam insinuatur in illa parabola de homine
+                des<lb ed="#D" n="46" break="no"/>cendente ab Hierusalem in Hierico, quem latrones
+                <lb ed="#D" n="47"/>non mortuum, sed, semiuiuum reliquerunt, quia
+                <lb ed="#D" n="48"/>dona naturalia homini collata, inter quae
+                computa<lb ed="#D" n="49" break="no"/>tur imago Dei, in ipso manserunt, licet maxima ex
+                <lb ed="#D" n="50"/>parte foedata &amp; turpia, &amp; ideo non dicitur
+                mor<lb ed="#D" n="51" break="no"/>tuus, sed semiuiuus.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1647">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum argumentum cum sua
+                confirma<lb ed="#D" n="53" break="no"/>tione respondetur, quod in illis locis loquitur Diuus
+                <lb ed="#D" n="54"/>Paulus de similitudine &amp; imagine gratiae, fiue
+                re<lb ed="#D" n="55" break="no"/>creationis, non de imagine naturali, siue
+                creatio<lb ed="#D" n="56" break="no"/>nis. Iam autem diximus in prima conclusione, quod
+                <lb ed="#D" n="57"/>imago gratiae absque dubio perditur in homine per
+                <lb ed="#D" n="58"/>peccatum. Ita exponit illa loca D. Thomas, &amp;
+                <lb ed="#D" n="59"/>Diuus Ambrosius super illud 1 Corinthiorum 15.
+                <lb ed="#D" n="60"/>vide Castr. vbi supra, qui etiam ita exponit,
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1670">
+                <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum respondetur, quod ista imago non
+                <lb ed="#D" n="62"/>diminuitur per ablationem alicuius, sed dicitur
+                di<lb ed="#D" n="63" break="no"/>minui per peccatum, quia deturpatur &amp;
+                obscura<lb ed="#D" n="64" break="no"/>tur. Non est autem praesentis loci explicare,
+                quo<lb ed="#D" n="65" break="no"/>modo bonum naturae diminuatur per peccatum.
+                <lb ed="#D" n="66"/>Vide in 1. 2 in loco ibi citato. Ex quo patet ad
+                con<lb ed="#D" n="67" break="no"/>firmationem.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b2jsz9-Dd1e1690">
+              <head xml:id="dbzsth-b2jsz9-Hd1e1692">Dubium 2</head>
+              <head xml:id="dbzsth-b2jsz9-Hd1e1694" type="question-title">Utrum imago Dei reperiatur perfectius et expressius in viro quam in muliere</head>
+              <p xml:id="dbzsth-b2jsz9-d1e1697">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="initial"/> Circa quartam conclusionem dubitatur
+                secun<lb ed="#D" n="69" break="no"/>do. Vtrum imago Dei reperiatur perfectius,
+                <lb ed="#D" n="70"/>&amp; expressius in viro, quam in muliere?
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>Et videtur, quod perfectius vel saltem aeque
+                <lb ed="#D" n="72"/>perfecte reperiatur in muliere quam in viro.
+                Pri<lb ed="#D" n="73" break="no"/>mo. Nam imago Dei in homine non attenditur
+                pe<lb ed="#D" n="74" break="no"/>nes corpus, sed tantum penes mentem; sed nulla est
+                <lb ed="#D" n="75"/>inter vitam &amp; mulierem distinctio secundum
+                men<lb ed="#D" n="76" break="no"/>tem sedi tantum secundum fexum, qui corpus
+                se<lb ed="#D" n="77" break="no"/>quitur, ergo ita expresse reperitur imago Dei in
+                <lb ed="#D" n="78"/>vno quam alio. Consequentia videtur bona &amp;
+                mi<lb ed="#D" n="79" break="no"/>nor nota, maior autem patebit infra art. 6. &amp;
+                pro<lb ed="#D" n="80" break="no"/>batur a Diuo Augustino lib. 12. de Trinitate capite
+                <lb ed="#D" n="81"/>7. ex illo ad Ephes. 4. Renouamini spiritu mentis
+                <lb ed="#D" n="82"/>vestrae, &amp; induite nouum hominem, qui secundum
+                <lb ed="#D" n="83"/>Deum creatus est, &amp; Coloss. 3. Exuite vos veterem
+                <lb ed="#D" n="84"/>hominem cum actibus eius, &amp; induite nouum, qui
+                <lb ed="#D" n="85"/>renouatur in agnitione Dei secundum imaginem
+                <lb ed="#D" n="86"/>eius, qui creauit eum. Si ergo spiritu mentis nostrae
+                <lb ed="#D" n="87"/>renouamur, &amp; ipse est nouus homo, qui renouatur
+                <lb ed="#D" n="88"/>in agnitione Dei secundum imaginem eius, qui
+                <lb ed="#D" n="89"/>creauit eum, nulli dubium est, non secundom
+                cor<lb ed="#D" n="90" break="no"/>pus, neque secundum quamlibet animi partem,
+                <lb ed="#D" n="91"/>sed secundum rationalem mentem, vbi potest esse
+                <lb ed="#D" n="92"/>agnitio Dei, hominem factum ad imaginem eius,
+                <lb ed="#D" n="93"/>qui creauit eum.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1759">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur secundo. Homo est ad imaginem Dei
+                <lb ed="#D" n="95"/>secundum quod est capax ipsius Dei, &amp; gratiae &amp;
+                <lb ed="#D" n="96"/>gloriae, sed in hac ratione vir &amp; foemina
+                aequiparan<lb ed="#D" n="97" break="no"/>tur, ergo &amp; in ratione imaginis. Maior
+                commu<lb ed="#D" n="98" break="no"/>niter, conceditur a sanctis, &amp; cam habet Di.
+                Ber<lb ed="#D" n="99" break="no"/>nardus expresse in sermone 80. super Cantica in
+                <lb ed="#D" n="100"/>principio, vbi fic dicit comparans imaginem Dei,
+                <lb ed="#D" n="101"/>quae est in homine, cum imagine quae est in verbo
+                <lb ed="#D" n="102"/>aeterno, Verbum est veritas, est sapientia, est
+                iusti<lb ed="#D" n="103" break="no"/>tia, &amp; haec est imago. Cuius? Iustitiae, sapientiae, &amp;
+                <lb ed="#D" n="104"/>veritatis. Est enim imago haec iustitia de iustitia,
+                sa<lb ed="#D" n="105" break="no"/>pientia de sapientia, veritas de veritate, quasi de
+                lu<lb ed="#D" n="106" break="no"/>mine lumen, de Deo Deus. Harum rerum nihil est
+                <lb ed="#D" n="107"/>anima, quoniam non est imago, est tamen
+                earun<lb ed="#D" n="108" break="no"/>dem capax appetensque, &amp; inde fortassis ad
+                ima<lb ed="#D" n="109" break="no"/>ginem. Celsa creatura in capacitate quidem
+                ma<lb ed="#D" n="110" break="no"/>iestatis. Minor autem probatur ex illo ad Galat. 3.
+                <lb ed="#D" n="111"/>Quicunque in Christo baptizati estis, Christum
+                in<lb ed="#D" n="112" break="no"/>duistis. Non est Iudaeus neque Graecus, non est
+                <lb ed="#D" n="113"/>seruus neque liber, non est masculus neque
+                foe<lb ed="#D" n="114" break="no"/>mina. Omnes enim vos vnum estis in Christo Iesu
+                <lb ed="#D" n="115"/>Confirmatur primo. Nam potest esse, quod
+                ali<lb ed="#D" n="116" break="no"/>qua mulier habeat maiorem gratiam in praesenti
+                <lb ed="#D" n="117"/>vita &amp; gloriam in futura, quam alij multi homines,
+                <lb ed="#D" n="118"/>ergo illa magis erit ad imaginem &amp; similitudinem
+                <lb ed="#D" n="119"/>Dei. Antecedens patet in beatissima Virgine
+                <lb ed="#D" n="120"/>Maria, quae absque dubio in charitate &amp;
+                gra<lb ed="#D" n="121" break="no"/>tia, dum in hac vita fait, &amp; modo in alia omnes
+                <lb ed="#D" n="122"/>puras creaturas longo interuallo in gloria vincix
+                <lb ed="#D" n="123"/>Confirmatur secundo. Glossa super illud Psal.
+                a<lb ed="#D" n="124" break="no"/>Signatum est super nos tamen vultus tui, inquit.
+                <lb ed="#D" n="125"/>Imago creationis est, in qua natus est homo,
+                scili<lb ed="#D" n="126" break="no"/>cet ratio, imago recreationis est per quam
+                reforma<lb ed="#D" n="127" break="no"/>tur scilicet, gratia Dei, quae menti reparande
+                in<lb ed="#D" n="128" break="no"/>funditur; sed in imagine recreationis, quae est per
+                <lb ed="#D" n="129"/>gratiam, vir &amp; mulier parificantur, ergo a simili
+                <lb ed="#D" n="130"/>in imagine creationis.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1843">
+                <lb ed="#D" n="131"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur tertio. Imago Dei in bomine
+                conse<lb ed="#D" n="132" break="no"/>quitur speciem naturae humanae sicut propria passio
+                <lb ed="#D" n="133"/>essentiam, sed ea quae sic conueniunt alicur
+                natu<lb ed="#D" n="134" break="no"/>rae, aequaliter conueniunt omnibus indiuiduis talis
+                <lb ed="#D" n="135"/>naturae, sicut dicit Porphyrius capite de
+                commu<lb ed="#D" n="136" break="no"/>nibus vniuersalium, ergo cum vir &amp; mulier sing
+                <lb ed="#D" n="137"/>eiusdem speciei &amp; tantum differant numero
+                iux<lb ed="#D" n="138" break="no"/>ta sententiam Aristotelis 10. Metaphysic. textu 24.
+                <lb ed="#D" n="139"/>vbi ait, quod masculinum &amp; foeminum non
+                va<lb ed="#D" n="140" break="no"/>riant speciem, ergo proprietates specificae quae
+                <pb ed="#D" n="460"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>conueniunt viro aequaliter conuenient &amp; mulieri.
+                <lb ed="#D" n="2"/>Inter has autem proprietates connumeratur
+                ima<lb ed="#D" n="3" break="no"/>go Dei, vt patet ex dubio praecedenti, ergo
+                aequa<lb ed="#D" n="4" break="no"/>liter conueniet viro &amp; mulieri.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1882">
+                <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quarto. Ratio imaginis Dei in
+                homi<lb ed="#D" n="6" break="no"/>ne attenditur penes intellectum &amp; voluntatem &amp;
+                <lb ed="#D" n="7"/>memoriam, vt patebit in articulis sequentibus, sed
+                <lb ed="#D" n="8"/>aliquae mulieres habent istas potentias multo
+                per<lb ed="#D" n="9" break="no"/>fectiores quam alij homines, ergo &amp; habebunt
+                per<lb ed="#D" n="10" break="no"/>fectiorem &amp; expressiorem rationem imaginis Dei.
+                <lb ed="#D" n="11"/>Minor patet experientia ipsa, &amp; saltem constat in
+                <lb ed="#D" n="12"/>beatissima Maria Virgine, quae absque dubio sicut
+                <lb ed="#D" n="13"/>omnes puras creaturas vicit in gratia, ita
+                etiamom<lb ed="#D" n="14" break="no"/>nes homines acumine intellectus &amp; praestantia
+                vo<lb ed="#D" n="15" break="no"/>luntatis longo interuallo superauit. Consequentia
+                <lb ed="#D" n="16"/>autem probatur. Nam hac ratione articulo
+                praece<lb ed="#D" n="17" break="no"/>denti diximus in angelo plus relucere imaginem
+                <lb ed="#D" n="18"/>Dei, quantum ad essentialia imaginis, quam in
+                ho<lb ed="#D" n="19" break="no"/>mine; quia angelus est perfectioris naturae, &amp;
+                ha<lb ed="#D" n="20" break="no"/>bet perfectiores potentias intellectiuas, quam
+                ho<lb ed="#D" n="21" break="no"/>mo, ergo mulieres, quae habent praestantiores
+                po<lb ed="#D" n="22" break="no"/>tentias, intellectum scilicet, memoriam &amp;
+                volun<lb ed="#D" n="23" break="no"/>tatem, habebunt perfectiorem &amp; expressiorem
+                ra<lb ed="#D" n="24" break="no"/>tionem imaginis Dei, etiam inquantum ad
+                essentia<lb ed="#D" n="25" break="no"/>Ha imaginis.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1931">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur quinto. Nam in Sacra scriptura
+                ae<lb ed="#D" n="27" break="no"/>qualiter dicitur de ytroque, quod Deus fecerit ad
+                <lb ed="#D" n="28"/>imaginem suam. Nam Genes. 1. dicitur. Faciamus
+                <lb ed="#D" n="29"/>hominem ad imaginem &amp; similitudinem nostram,
+                <lb ed="#D" n="30"/>&amp;c. &amp; creauit Deus hominem ad imaginem suam,
+                <lb ed="#D" n="31"/>ad imaginem Dei creauit illum, masculum &amp;
+                foe<lb ed="#D" n="32" break="no"/>minam creauit eos, vbi &amp; expresse nominatur
+                <lb ed="#D" n="33"/>foemina creata ad imaginem Dei, &amp; quando non
+                <lb ed="#D" n="34"/>fuisset nominata, satis aperte hoc insinuabatur in
+                <lb ed="#D" n="35"/>verbo, Fecit hominem; vbi per illam vocem:
+                ho<lb ed="#D" n="36" break="no"/>minem, non vir sed natura intelligitur humana,
+                <lb ed="#D" n="37"/>sub qua foemina continetur. Quem locum ita
+                <lb ed="#D" n="38"/>exponit Diu. Gregorius Nissenus lib. de creatione
+                <lb ed="#D" n="39"/>hominis c. 17.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1965">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="initial"/> Sed contra est primo illud 1. Corinthiorum II.
+                <lb ed="#D" n="41"/>vbi dicit Apostolus, Vir quidem non debet
+                ve<lb ed="#D" n="42" break="no"/>lare caput suum, quoniam imago &amp; gloria Dei est,
+                <lb ed="#D" n="43"/>mulier autem gloria viri est. In quibus verbis
+                in<lb ed="#D" n="44" break="no"/>sinuare videtur Diuus Paulus, quod vir est imago
+                <lb ed="#D" n="45"/>Dei, mulier autem non Dei sed viri. Confirmatur
+                <lb ed="#D" n="46"/>ex glossa super ista verba, quae est desumpta ex
+                <lb ed="#D" n="47"/>Diuo Ambrosio &amp; refertur i3. quaestione j. capit.
+                <lb ed="#D" n="48"/>Haec imago quae ait: Vir ad imaginem Dei factus
+                <lb ed="#D" n="49"/>est, non mulier, ergo foemina non solum habet
+                ex<lb ed="#D" n="50" break="no"/>pressiorem imaginem Dei, sed neque illam habet.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e1992">
+                <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Vir magis assimilatur Deo quam
+                foe<lb ed="#D" n="52" break="no"/>mina, ergo habet expressiorem imaginem Dei
+                <lb ed="#D" n="53"/>quam illa. Consequentia patet. Nam ratio
+                imagi<lb ed="#D" n="54" break="no"/>nis desumitur ex similitudine ad exemplar.
+                Antece<lb ed="#D" n="55" break="no"/>dens autem probatur. Nam sicut ex Deo omnia,
+                <lb ed="#D" n="56"/>ita ex viro omnia, etiam ipsa mulier: &amp; vir est
+                prin<lb ed="#D" n="57" break="no"/>cipium &amp; finis mulieris, sicut Deus est principium
+                <lb ed="#D" n="58"/>&amp; finis totius creaturae: vnde Apostolus post verba
+                <lb ed="#D" n="59"/>in argumento praecedenti citata statim subdit.
+                <lb ed="#D" n="60"/>Non enim vir ex muliere est sed mulier ex viro.
+                <lb ed="#D" n="61"/>Etenim non est creatus vir propter mulierem, sed
+                <lb ed="#D" n="62"/>mulier propter virum. Praeterea. Sicut Deus
+                ha<lb ed="#D" n="63" break="no"/>bet dominium &amp; principatum super omnia, ita
+                <lb ed="#D" n="64"/>ctiam vir habet dominium, &amp; principatum super
+                <lb ed="#D" n="65"/>omnia etiam supra mulierem, ipsa autem non
+                ha<lb ed="#D" n="66" break="no"/>bet dominium super virum. Vnde idem Apostolus
+                <lb ed="#D" n="67"/>ad Ephes. cap. 5. dicit. Mulieres viris suis subditae
+                <lb ed="#D" n="68"/>sint sicut domino, quoniam vir caput est mulieris,
+                <lb ed="#D" n="69"/>sicut Christus caput est Ecclesiae, ipse Saluator
+                cor<lb ed="#D" n="70" break="no"/>poris eius. Sed sicut Ecclesia subiecta est Christo,
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>ita &amp; mulieres viris suis in omnibus, &amp; Genes 3.
+                <lb ed="#D" n="72"/>dicitur: Sub viri potestate eris, &amp; ipse
+                dominabi<lb ed="#D" n="73" break="no"/>tur tui. Et F. Petr. 3. idem habetur. Praeterea.
+                Si<lb ed="#D" n="74" break="no"/>cut Deus est caput omnis creaturae &amp; Ecclesiae, ita
+                <lb ed="#D" n="75"/>vir est caput mulieris, vnde D. Paulus 11. dicit.
+                <lb ed="#D" n="76"/>Caput autem mulieris vir: quod &amp; alibi saepe re
+                <lb ed="#D" n="77"/>petit, ergo vir magis assimilatur Deo quam
+                foe<lb ed="#D" n="78" break="no"/>mina.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e2058">
+                <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Vir est perfectior quam mulier non
+                <lb ed="#D" n="80"/>solum quantum ad corpus, quia vt dicit
+                Philoso<lb ed="#D" n="81" break="no"/>phus in libro de generatione animalium. Foemina
+                <lb ed="#D" n="82"/>est masculus occasionatus, sed etiam quantum ad
+                <lb ed="#D" n="83"/>animae vigorem, &amp; omnes potentias intellectiuas,
+                <lb ed="#D" n="84"/>secundum illud Ecclesiast. 7. Virum ex mille
+                re<lb ed="#D" n="85" break="no"/>peri vnum, mulierem ex omnibus non inueni,
+                <lb ed="#D" n="86"/>&amp; Prouerbior. 31. dicitur. Mulierem fortem quis
+                <lb ed="#D" n="87"/>inueniet? Vnde hac ratione Aristoteles circa finem
+                <lb ed="#D" n="88"/>1. Politi. vult, quod vir dominetur mulieri,
+                pro<lb ed="#D" n="89" break="no"/>pter perfectiorem rationem, quae in viro magis
+                <lb ed="#D" n="90"/>viget quam in muliere, quia mulier habet
+                con<lb ed="#D" n="91" break="no"/>silium inualidum, ergo etiam imago Dei,
+                perfe<lb ed="#D" n="92" break="no"/>ctior est in viro, quam in foemina. Patet
+                conse<lb ed="#D" n="93" break="no"/>quentia. Quia hac ratione, diximus supra
+                ange<lb ed="#D" n="94" break="no"/>lum habere expressiorem imaginem Dei quam
+                ha<lb ed="#D" n="95" break="no"/>bet homo.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e2098">
+                <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Imago dicitur quasi imitago, ex co
+                <lb ed="#D" n="97"/>quod agitur ad imitationem alterius, vt D. Th. in
+                <lb ed="#D" n="98"/>primo articulo, vnde imago idem est, quod
+                imita<lb ed="#D" n="99" break="no"/>go vel similitudo ad imitationem facta, sed Genes.
+                <lb ed="#D" n="100"/>2 vir dicitur factus ad imaginem Dei, mulier
+                au<lb ed="#D" n="101" break="no"/>tem ad imaginem viri. Nam cum non inueniretur
+                <lb ed="#D" n="102"/>Adae adiutorium simile fibi, dixit Deus: Non est
+                <lb ed="#D" n="103"/>bonum hominem esse solum, faciamus ei
+                adiuto<lb ed="#D" n="104" break="no"/>rium simile sibi. Et infra. Adae vero non
+                inuenieba<lb ed="#D" n="105" break="no"/>tur adiutor similis eius, ergo.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e2124">
+                <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="initial"/> De hac quaestione videndi sunt D. August.
+                to<lb ed="#D" n="107" break="no"/>mo. 2. lib. 12 de Trinitate ca. 7 &amp; tomo 4.
+                <lb ed="#D" n="108"/>libro de quaestionibus veteris &amp; noui testamenti,
+                <lb ed="#D" n="109"/>quaestione 21. &amp; quaestione 24. &amp; lib. 65.
+                quaestio<lb ed="#D" n="110" break="no"/>num, ad Orofium quaest. 18. D. Ambrosius super I.
+                <lb ed="#D" n="111"/>Corint. 11. D. Gregorius Nyssenus de opificio
+                ho<lb ed="#D" n="112" break="no"/>minis c. 17.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e2143">
+                <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="indent"/> Pro decisione notandum ex D. Tho. in ar. 3.
+                <lb ed="#D" n="114"/>quod de imagine possumus loqui dupliciter. Vno
+                <lb ed="#D" n="115"/>modo quantum ad id, in quo primo consideratur
+                <lb ed="#D" n="116"/>ratio imaginis, quod est intellectualis natura.
+                Se<lb ed="#D" n="117" break="no"/>cundo potest considerari imago Dei in homine
+                <lb ed="#D" n="118"/>quantum ad id, in quo secundario consideratur
+                <lb ed="#D" n="119"/>prout, scilicet, in homine inuenitur quaedam
+                imita<lb ed="#D" n="120" break="no"/>tio Dei, quod sicut Deus ponit res in esse naturali,
+                <lb ed="#D" n="121"/>ita homo ponit eas in esse intelligibili, &amp; sicut Deus
+                <lb ed="#D" n="122"/>est de Deo, ita homo est de homine, &amp; sicut Deus
+                <lb ed="#D" n="123"/>est totus in toto vniuerso, &amp; totus in qualibet
+                par<lb ed="#D" n="124" break="no"/>te, sic anima hominis est tota in toto corpore eius,
+                <lb ed="#D" n="125"/>&amp; iterum tota in qualibet parte eius. Hoc posito est
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e2175">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> PRIMA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e2181">
+                <lb ed="#D" n="127"/><milestone ed="#D" unit="p" rend="indent"/> Si imago Dei consideretur quantum ad
+                essen<lb ed="#D" n="128" break="no"/>tialia, scilicet, quantum ad naturam intellectualem,
+                <lb ed="#D" n="129"/>&amp; vires naturales ipsius, quae sunt, intellectus,
+                me<lb ed="#D" n="130" break="no"/>moria &amp; voluntas, quibus homo est capax Dei,
+                <lb ed="#D" n="131"/>non est vir magis ad imaginem Dei, quam foemina,
+                <lb ed="#D" n="132"/>sed in hac ratione imaginis parificantur. Hanc
+                con<lb ed="#D" n="133" break="no"/>clusionem probant argumenta primo loco facta. Et
+                <lb ed="#D" n="134"/>patet etiam. Nam vir &amp; foemina sunt indiuidua
+                e<lb ed="#D" n="135" break="no"/>iusdem speciei, ergo proprietates conuenientes
+                <lb ed="#D" n="136"/>vni debent eodem modo conuenire alteri.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e2206">
+                <pb ed="#D" n="461"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>SECVNDA CONCLVSIO.
+                <lb ed="#D" n="2"/>Si vero consideretur imago quantum ad
+                acci<lb ed="#D" n="3" break="no"/>dentalia, sic imago Dei, potius est in homine, &amp;
+                <lb ed="#D" n="4"/>perfectiori modo quam in muliere. Itaque sicut
+                <lb ed="#D" n="5"/>D. Tho. dixit art. 3. quod quantum ad accidentalia
+                <lb ed="#D" n="6"/>imaginis, reperitur imago Dei magis in homine,
+                <lb ed="#D" n="7"/>quam angelo, ita modo dicimus, quod hoc idem
+                <lb ed="#D" n="8"/>contingit respectu mulieris in viro. Hanc
+                conclu<lb ed="#D" n="9" break="no"/>sionem probant argumenta facta secundo loco,
+                <lb ed="#D" n="10"/>praecipue vero secundum argumentum, &amp; hoc
+                tan<lb ed="#D" n="11" break="no"/>tumintendit Diuus Paulus in illo loco 1. Cor. II.
+                <lb ed="#D" n="12"/>Haec autem similitudo maior (secundum D. Tho.
+                <lb ed="#D" n="13"/>super hunc locum 1. Cor. 11.) consistit in hoc, quod
+                <lb ed="#D" n="14"/>vir est principium totius sui generis, sicut Deus est
+                <lb ed="#D" n="15"/>principium totius vniuersi, &amp; quia de latere Christi
+                <lb ed="#D" n="16"/>dormientis in cruce fluxerunt sacramenta sanguinis
+                <lb ed="#D" n="17"/>&amp; aquae, a quibus fabricata est Ecclesia. Vide de
+                <lb ed="#D" n="18"/>hac conclusione D. Aug. in quaestio. citatis 21. &amp;
+                <lb ed="#D" n="19"/>24. &amp; Diuum Ambrosium qui expresse tenent hanc
+                <lb ed="#D" n="20"/>conclusionem secundam, &amp; explicant copiosius in
+                <lb ed="#D" n="21"/>quibus vir magis est ad similitudinem Dei quam
+                <lb ed="#D" n="22"/>foemina. Has duas conclusiones tenet expresse
+                Di<lb ed="#D" n="23" break="no"/>uus Thomas in hoc articulo ad primum, cuius
+                do<lb ed="#D" n="24" break="no"/>ctrinam in hac parte sequuntur Ricar. in 2. d. 16.
+                <lb ed="#D" n="25"/>art. 1. q. 6. &amp; AEgid. parte 2. quaest. 2. &amp;
+                Carthusia<lb ed="#D" n="26" break="no"/>nus super illum locum i. Corinth. 11. &amp; Cardinalis
+                <lb ed="#D" n="27"/>Turre crema super Decretum3. qu. 5. super ca.
+                <lb ed="#D" n="28"/>Haec imago q. 3. Sit
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e2274">
+                <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="indent"/> TERTIA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e2281">
+                <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Etiam quantum ad essentialia imaginis, potest
+                <lb ed="#D" n="31"/>dici, quod regulariter loquendo homo est magis
+                <lb ed="#D" n="32"/>ad imaginem Dei quam mulier. Haec conclusio
+                sa<lb ed="#D" n="33" break="no"/>tis probatur argumento tertio facto in secundo
+                <lb ed="#D" n="34"/>loco, &amp; cam expresse tenet D. Tho. super illum
+                <lb ed="#D" n="35"/>locumi Cor. 11. vbi dicit. Potest etiam quantum
+                <lb ed="#D" n="36"/>ad interiora dici, quod vir specialius dicitur imago
+                <lb ed="#D" n="37"/>Dei secundum mentem inquantum in eo ratio
+                ma<lb ed="#D" n="38" break="no"/>gis viget. Quod tamen intelligendum est si illa vox
+                <lb ed="#D" n="39"/>(magis) non cadat supra rationem specificam
+                ima<lb ed="#D" n="40" break="no"/>ginis. Haec enim (sicut natura humana ad quam
+                <lb ed="#D" n="41"/>consequitur) in indiuisibili consistit, species enim
+                <lb ed="#D" n="42"/>rerum funt sicut numeri: sed intelligendum est, si
+                <lb ed="#D" n="43"/>cadat supra rationem indiuidualem, in qua ratione
+                <lb ed="#D" n="44"/>sicut vna anima est perfectior altera, &amp; perfectioris
+                <lb ed="#D" n="45"/>animae perfectiores sunt potentiae: ita etiam
+                ima<lb ed="#D" n="46" break="no"/>go, quae consequitur perfectiorem animam
+                indi<lb ed="#D" n="47" break="no"/>uidualiter, erit etiam ipsa perfectior
+                indiuiduali<lb ed="#D" n="48" break="no"/>ter alia imagine, quae consequitur ad
+                imperfectio<lb ed="#D" n="49" break="no"/>rem animam. Dixi autem in conclusione
+                regulari<lb ed="#D" n="50" break="no"/>ter loquendo, quia bene potest contingere, vt
+                pro<lb ed="#D" n="51" break="no"/>bare contendebat argumentum quartum factum
+                <lb ed="#D" n="52"/>primo loco, vt aliqua mulier, sicut credo de
+                beatis<lb ed="#D" n="53" break="no"/>sima Virgine Maria, habeat animam perfectiorem
+                <lb ed="#D" n="54"/>indiuidualiter, &amp; perfectiores potentias intellect
+                i<lb ed="#D" n="55" break="no"/>uas quam multi viri.. Et tunc quidem imago talis
+                <lb ed="#D" n="56"/>foeminae perfectior erit indiuidualiter, quam
+                ima<lb ed="#D" n="57" break="no"/>go aliorum virorum. Hanc autem conclusionem
+                <lb ed="#D" n="58"/>intelligo, si teneamus vnam animam perfectiorem
+                <lb ed="#D" n="59"/>esse alia essentialiter indiuidualiter, nam si
+                oppo<lb ed="#D" n="60" break="no"/>situm teneamus cum M. Soto in praedicamento
+                <lb ed="#D" n="61"/>substantiae, de quo in superioribus diximus,
+                con<lb ed="#D" n="62" break="no"/>clusio nostra habet verum, sed omnino aequaliter
+                <lb ed="#D" n="63"/>imago Dei quantum ad essentialia reperietur in
+                <lb ed="#D" n="64"/>viro &amp; muliere.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e2360">
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="65"/><milestone ed="#D" unit="p" rend="indent"/> QVARTA CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b2jsz9-d1e2368">
+                <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Imago recreationis siue imago gratiae non
+                ma<lb ed="#D" n="67" break="no"/>gis est in viro quam in muliere, sed aliquando
+                con<lb ed="#D" n="68" break="no"/>tingit, vt aliquis vir sit magis ad imaginem Dei,
+                <lb ed="#D" n="69"/>quam aliae mulieres, &amp; e conuerso, quod aliqua
+                <lb ed="#D" n="70"/>mulier sit magis ad imaginem Dei, quam alij viri.
+                <lb ed="#D" n="71"/>Haecoconclusio satis patet ex secundo argumento
+                <lb ed="#D" n="72"/>facto in primo loco cum suis confirmationibus, &amp;
+                <lb ed="#D" n="73"/>patet etiam. Nam haec imago recreationis tantum
+                <lb ed="#D" n="74"/>consistit in hoc, quod homo sit in gratia D ei, sed
+                po<lb ed="#D" n="75" break="no"/>test esse imo de facto ita contingit saepe, vt vir
+                ha<lb ed="#D" n="76" break="no"/>beat maiorem gratiam quam mulier, &amp;e conuerso,
+                <lb ed="#D" n="77"/>ergo. Quod diximus de imagine creationis siue
+                <lb ed="#D" n="78"/>gratiae, proportionabiliter dicendum est de imagine
+                <lb ed="#D" n="79"/>similitudinis, quae est in gloria, quae quidem
+                homi<lb ed="#D" n="80" break="no"/>nibus post hanc vitam datur iuxta mensuram gratiae,
+                <lb ed="#D" n="81"/>quam in hac vita habuerunt. Per dicta patet quid sit
+                <lb ed="#D" n="82"/>dicendum ad argumenta facta pro vtraque parte.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2jsz9-Dd1e2411">
+          <head xml:id="dbzsth-b2jsz9-Hd1e2413">Articulus 5</head>
+          <head xml:id="dbzsth-b2jsz9-Hd1e2415" type="question-title">Utrum in homine sit imago Dei quantum ad Trinitatem personarum</head>
+          <p xml:id="dbzsth-b2jsz9-d1e2418">
+            <lb ed="#D" n="83"/>ARTICVLVS QVINTVS.
+            <lb ed="#D" n="84"/>Vtrum in homine sit imago Dei quantum ad
+            <lb ed="#D" n="85"/>Tinitatem personarum?
+          </p>
+          <div xml:id="dbzsth-b2jsz9-Dd1e2427">
+            <head xml:id="dbzsth-b2jsz9-Hd1e2429">Summa textus</head>
+            <p xml:id="dbzsth-b2jsz9-d1e2431">
+              <lb ed="#D" n="86"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2436">
+              <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2jsz9-Dd1e2443">
+            <head xml:id="dbzsth-b2jsz9-Hd1e2445">Commentarium</head>
+            <p xml:id="dbzsth-b2jsz9-d1e2447">
+              <lb ed="#D" n="88"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2452">
+              <lb ed="#D" n="89"/><milestone ed="#D" unit="p" rend="initial"/> Ad intelligentiam conclusionis D. Thom,
+              no<lb ed="#D" n="90" break="no"/>tandum est primo hanc conclusionem colligi
+              <lb ed="#D" n="91"/>ex illis verbis Genes. 1. Faciamus hominem ad
+              ima<lb ed="#D" n="92" break="no"/>ginem &amp; similitudinem nostram, &amp; inf. Ad
+              imagi<lb ed="#D" n="93" break="no"/>nem Dei fecit illum. Quibus verbis significatur, &amp;
+              <lb ed="#D" n="94"/>quod sit imago Trinitatis personarum &amp; ipsius
+              na<lb ed="#D" n="95" break="no"/>turae diuinae, &amp; sic etiam adnotauit optime D. Aug.
+              <lb ed="#D" n="96"/>lib. 12. de Trini. cap. 6. vbi est aduertendum cum
+              <lb ed="#D" n="97"/>Di. Thom. hic ad quartum, &amp; supra q. 35. art. 1. ad
+              <lb ed="#D" n="98"/>primum, quod imago in diuinis secundum quod
+              <lb ed="#D" n="99"/>tribuitur diuinae naturae, accipitur improprie &amp;
+              <lb ed="#D" n="100"/>largo modo; vel, vt sit idem quod exemplar, vel,
+              <lb ed="#D" n="101"/>quoniam secundum diuinam naturam vna persona
+              <lb ed="#D" n="102"/>aliam imitatur, &amp; iuxta hunc sensum explicandi
+              <lb ed="#D" n="103"/>sunt Sancti, quando dicunt, quod diuina natura est
+              <lb ed="#D" n="104"/>imago, ad quam factus est homo: Inter quos ita
+              lo<lb ed="#D" n="105" break="no"/>quitur D. August. lib. de fide ad Petrum C. 1.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2492">
+              <lb ed="#D" n="106"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est cum Caietan, circa
+              ra<lb ed="#D" n="107" break="no"/>tionem Di. Thom, quod quemadmodum habetur
+              <lb ed="#D" n="108"/>per scientiam, quod diuina natura sit vna, vt patet
+              <lb ed="#D" n="109"/>ex supradictis qu n. arti. 3, &amp; a. habetur autem per
+              <lb ed="#D" n="110"/>fidem, quod in ea sit Trinitas personarum, vt
+              pa<lb ed="#D" n="111" break="no"/>ter ex quaest. 36, artic, r. ira, etiam quod homo sit
+              <lb ed="#D" n="112"/>imago Dei est propositio, quae habetur per
+              scien<lb ed="#D" n="113" break="no"/>tiam, quod vero sit imago Trinitatis personarum,
+              <lb ed="#D" n="114"/>habetur per fidem, atque ex consequenti, in illa
+              <lb ed="#D" n="115"/>ratione D. Thom. ex vna propositione scita non
+              in<lb ed="#D" n="116" break="no"/>fertur alia credita.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2519">
+              <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Tertio notandum est, quod, vr refert D.
+              Au<lb ed="#D" n="118" break="no"/>gust. lib. 121 de Trini. cap. 5. aliqui arbitrati sunt
+              <lb ed="#D" n="119"/>Trinitatem imaginis Dei in tribus personis, quod
+              <lb ed="#D" n="120"/>attinet ad humanam naturam posse reperiri, vt in
+              <lb ed="#D" n="121"/>coniugio masculi &amp; foeminae atque in eorum prole
+              <lb ed="#D" n="122"/>compleatur. Quod quasi vir ipse patris personam
+              <lb ed="#D" n="123"/>intimet, filij vero, quod de illo ita processit vt
+              nas<lb ed="#D" n="124" break="no"/>ceretur, atque ita tertiam personam, velut spiritus,
+              <lb ed="#D" n="125"/>dicunt esse mulierem, quae ita de viro processit,
+              <pb ed="#D" n="462"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>vt non ipsa esset filius aut filia quamuis ca
+              conci<lb ed="#D" n="2" break="no"/>piente proles nasceretur. Caeterum hanc
+              senten<lb ed="#D" n="3" break="no"/>tiam merito ibi reprobat D. August. qui videndus
+              <lb ed="#D" n="4"/>est, quem etiam citat Di. Thom. articul. sequenti
+              <lb ed="#D" n="5"/>lad 2.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2jsz9-Dd1e2559">
+          <head xml:id="dbzsth-b2jsz9-Hd1e2561">Articulus 6</head>
+          <head xml:id="dbzsth-b2jsz9-Hd1e2563" type="question-title">Utrum imago Dei sit in homine solum secundum mentem</head>
+          <p xml:id="dbzsth-b2jsz9-d1e2566">
+            <lb ed="#D" n="6"/>ARTICVLVS SEXTVS.
+            <lb ed="#D" n="7"/>Fnum imago Dei sit in bomine solum
+            secun<lb ed="#D" n="8" break="no"/>dam mentem?
+          </p>
+          <div xml:id="dbzsth-b2jsz9-Dd1e2575">
+            <head xml:id="dbzsth-b2jsz9-Hd1e2577">Summa textus</head>
+            <p xml:id="dbzsth-b2jsz9-d1e2579">
+              <lb ed="#D" n="9"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2584">
+              <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio. In homine inuenitur Dei similitudo pez
+              <lb ed="#D" n="11"/>modum imaginis secundum mentem tantum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2jsz9-Dd1e2593">
+            <head xml:id="dbzsth-b2jsz9-Hd1e2595">Commentarium</head>
+            <p xml:id="dbzsth-b2jsz9-d1e2597">
+              <lb ed="#D" n="12"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2602">
+              <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="initial"/> Circa conclusionem huius articuli notandum
+              <lb ed="#D" n="14"/>est, quod fieut refert D. Aug. lib. de haeres.
+              <lb ed="#D" n="15"/>cap. 76. &amp; Castro lib. 3. contra haeres. verbo.
+              Ima<lb ed="#D" n="16" break="no"/>go, haeres. 2. quidam haeretici asserebant hanc
+              ima<lb ed="#D" n="17" break="no"/>ginem Dei esse in homine non secundum mentem,
+              <lb ed="#D" n="18"/>sed secundum corpus. Ex quo in aliam haeresim
+              <lb ed="#D" n="19"/>prolapsi funt asserentes Deum esse corpus &amp;
+              habe<lb ed="#D" n="20" break="no"/>re membra corporea, &amp; Ioannes Caflianus
+              colla<lb ed="#D" n="21" break="no"/>tione io. cap. 3. &amp; 5. narrat Abbatem quendam
+              <lb ed="#D" n="22"/>Serapianem virum mirae abstinentiae, aliunde
+              ta<lb ed="#D" n="23" break="no"/>men, sine literis &amp; imperitum, in eandem haeresim
+              <lb ed="#D" n="24"/>incidisse pertinaciter ex praua intelligentia
+              illo<lb ed="#D" n="25" break="no"/>rum verborum Genc. 1. Faciamus hominem ad
+              i<lb ed="#D" n="26" break="no"/>maginem &amp;c. Nihilominus tamen Sacra scriptura
+              <lb ed="#D" n="27"/>&amp; concilia &amp; sancti patres apertissime docent,
+              <lb ed="#D" n="28"/>Deum esse spiritum simplicissimum &amp; alienum
+              <lb ed="#D" n="29"/>prorsus a corpore. De qua re satis in superioribus
+              <lb ed="#D" n="30"/>dictum est quaest. 3. art. 1. &amp; 2. atque ex
+              consequen<lb ed="#D" n="31" break="no"/>ti similiter constat in homine esse imaginem Dei
+              <lb ed="#D" n="32"/>non secundum corpus, sed secundum mentem. Quae
+              <lb ed="#D" n="33"/>sententia est etiam communis omnium
+              Sancto<lb ed="#D" n="34" break="no"/>rum, vide praecipue D. Aug. lib. 12. de Trini. C. 7.
+              <lb ed="#D" n="35"/>vnde sumpsit D. Tho. loca, quae adducit in
+              argu<lb ed="#D" n="36" break="no"/>mento, sed contra. Vide etiam D. Greg. lib. 32.
+              <lb ed="#D" n="37"/>mora. in illud Iob. 40. Si habes brachium sicut
+              <lb ed="#D" n="38"/>Deus, &amp; voce simili tonas, &amp;c.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2662">
+              <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Contra rationem D. Tho. insurgit Sco. in 1. d.
+              <lb ed="#D" n="40"/>5 q. 5. artic. 1. hoc argumento. Nulla creatura
+              po<lb ed="#D" n="41" break="no"/>test repraesentare Deum secundum conceptum
+              spe<lb ed="#D" n="42" break="no"/>ciei specialissimae, sed tantum secundum conceptus
+              <lb ed="#D" n="43"/>communes, ergo non recte assignatur differentia
+              <lb ed="#D" n="44"/>inter rationem imaginis &amp; vestigij, &amp; ex
+              conse<lb ed="#D" n="45" break="no"/>quenti ratio D. Tho. est inefficax. Antecedens est
+              <lb ed="#D" n="46"/>notum ex infinita distantia inter Deum &amp;
+              creatu<lb ed="#D" n="47" break="no"/>ram. Et consequentia patet ex ipsa litera D. Tho.
+              <lb ed="#D" n="48"/>Simili fere argumento Gab. eadem distin. 3. q. 10.
+              <lb ed="#D" n="49"/>colligebat in homine non esse proprie imaginem
+              <lb ed="#D" n="50"/>Dei, fieut diximus in art. 2.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2692">
+              Ad hoc argumentum
+              <lb ed="#D" n="51"/>facile respondetur cum Caiet. hic quod D. Tho. in
+              <lb ed="#D" n="52"/>sua probatione non accipit speciem proprie &amp; in
+              <lb ed="#D" n="53"/>rigore. Iam enim super. q.;. art. 5. reliquit
+              defini<lb ed="#D" n="54" break="no"/>tum, quod Deus non potest contineri in aliqua
+              spe<lb ed="#D" n="55" break="no"/>cie aut in aliquo genere, cum sit infinitae perfectio.
+              <lb ed="#D" n="56"/>nis, sed accipit speciem &amp; differentiam vltimam,
+              <lb ed="#D" n="57"/>pro illo gradu vltimo, qui a nobis potest inueniri
+              <lb ed="#D" n="58"/>in illa dtuina natura. Iste autem gradus secundum
+              <lb ed="#D" n="59"/>quod D. Tho docuit in art. 2. ex D. August. lib. 85.
+              <lb ed="#D" n="60"/>q. quaest. 51. est gradus intellectiuus. Quapropter
+              <lb ed="#D" n="61"/>recte constituta est differentia inter imaginem Dei
+              <lb ed="#D" n="62"/>&amp; vestigium, quod imago imitatur Deum etiam
+              se<lb ed="#D" n="63" break="no"/>cundum quod intelligit, vestigium vero imitatur
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="64"/>Deum, secundum quod est &amp; viuit, non tamen
+              at<lb ed="#D" n="65" break="no"/>tingit ad imitationem eius secundum quod
+              intelli<lb ed="#D" n="66" break="no"/>git. Et quod ista solutio sit maxime ad mentem D.
+              <lb ed="#D" n="67"/>Thom. potest confirmari ex art. 1. ad 3. vbi dicit,
+              <lb ed="#D" n="68"/>quod ad hoc quod in homine sit imago Dei, satis
+              <lb ed="#D" n="69"/>est conuenientia analogica inter Deum &amp;
+              homi<lb ed="#D" n="70" break="no"/>nem, licet non conueniant in aliqua specie, aut in
+              <lb ed="#D" n="71"/>aliquo genere. Istam solutionem insinuat etiam
+              <lb ed="#D" n="72"/>Capr. in 1. d. 3. q. 2. art. 1. ad 3.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2jsz9-Dd1e2746">
+          <head xml:id="dbzsth-b2jsz9-Hd1e2748">Articulus 7</head>
+          <head xml:id="dbzsth-b2jsz9-Hd1e2750" type="question-title">Utrum imago Dei inveniatur in anima secundum actum</head>
+          <p xml:id="dbzsth-b2jsz9-d1e2753">
+            <lb ed="#D" n="73"/>ARTICVLVS SEPTIMVS.
+            <lb ed="#D" n="74"/>Vtruim imago Dei inueniatur in anima
+            se<lb ed="#D" n="75" break="no"/>cundum actum?
+          </p>
+          <div xml:id="dbzsth-b2jsz9-Dd1e2762">
+            <head xml:id="dbzsth-b2jsz9-Hd1e2764">Summa textus</head>
+            <p xml:id="dbzsth-b2jsz9-d1e2766">
+              <lb ed="#D" n="76"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2771">
+              <lb ed="#D" n="77"/>Conclusio. Imago Trinitatis in mente attenditur
+              <lb ed="#D" n="78"/>primo &amp; principaliter secundum actus notitiae &amp;
+              <lb ed="#D" n="79"/>amoris, secundario autem &amp; quasi ex consequenti
+              <lb ed="#D" n="80"/>attenditur secundam hibitus &amp; potentias.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2jsz9-Dd1e2783">
+            <head xml:id="dbzsth-b2jsz9-Hd1e2785">Commentarium</head>
+            <p xml:id="dbzsth-b2jsz9-d1e2787">
+              <lb ed="#D" n="81"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2792">
+              <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="initial"/> Diuus Tho. tan in probationibus huius
+              con<lb ed="#D" n="83" break="no"/>clusionis quam in folutionibus
+              argumento<lb ed="#D" n="84" break="no"/>rum, desumpsit multa ex D. August. in lib. 14. de
+              <lb ed="#D" n="85"/>Trin. c. A. vsque ad 7. vbi de hac re egregie disserit.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2804">
+              <lb ed="#D" n="86"/><milestone ed="#D" unit="p" rend="indent"/> Ad cuius explicationem notandum est primo,
+              <lb ed="#D" n="87"/>quod quamuis secundum probabiliorem
+              senten<lb ed="#D" n="88" break="no"/>tiam Theologorum, quam docuit D. Thom. supra
+              <lb ed="#D" n="89"/>quaest. 27. art. 1. potentiae animae distinguantur
+              rea<lb ed="#D" n="90" break="no"/>liter ab ipsa anima, tamen, quod attinet ad
+              ratio<lb ed="#D" n="91" break="no"/>nem imaginis, satis esset distinctio secundum
+              ratio<lb ed="#D" n="92" break="no"/>nem formalem per ordinem ad diuersos actus,
+              si<lb ed="#D" n="93" break="no"/>cuti multi Theologi opinantur, qui negant has
+              po<lb ed="#D" n="94" break="no"/>tentias realiter distingui ab animam. Et quod ista
+              di<lb ed="#D" n="95" break="no"/>stinctio formalis sufficeret, potest confirmari ex eo
+              <lb ed="#D" n="96"/>quod secundum doctrinam D. Thom. quaest. 79.
+              <lb ed="#D" n="97"/>art. 7. memoria &amp; intellectus non distinguuntur
+              <lb ed="#D" n="98"/>realiter, sed sola ratione formali per ordinem ad
+              <lb ed="#D" n="99"/>ad diuersos actus, &amp; tamen ratio imaginis
+              colligi<lb ed="#D" n="100" break="no"/>tur aD. Thom. penes memoriam &amp; itellectum,
+              <lb ed="#D" n="101"/>imo vero Durandus iny dist. 3 q. 4. aufus est
+              af<lb ed="#D" n="102" break="no"/>firmare, quod multo expressius assignatur ratio
+              <lb ed="#D" n="103"/>imaginis secundum illam opinionem, quae non
+              di<lb ed="#D" n="104" break="no"/>stinguit potentias realiter ab anima, sicut &amp; ipsae
+              <lb ed="#D" n="105"/>personae diuinae non distinguuntur realiter ab ipsa
+              <lb ed="#D" n="106"/>essentia.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2853">
+              <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est, hanc conclusionem D.
+              <lb ed="#D" n="108"/>Tho. esse communem multis doctoribus in 1. d. 3.
+              <lb ed="#D" n="109"/>par. 2. Richar. ar. 1. quaest. 1. AEgid. q. 23. &amp; plures
+              <lb ed="#D" n="110"/>alij, inter quos Gabr. q 10. art. 2. candem
+              senten<lb ed="#D" n="111" break="no"/>tiam tenet, &amp; subdit eam esse contra D. Tho. qui
+              <lb ed="#D" n="112"/>tenet imaginem Dei consistere in potentijs animae
+              <lb ed="#D" n="113"/>&amp; non in actibus. Hoc autem quam falsum sit
+              con<lb ed="#D" n="114" break="no"/>stat ex litera D. Tho. Ex hoc tamen non est
+              negan<lb ed="#D" n="115" break="no"/>dum, quod in anima fit imago Dei, etiam quando
+              <lb ed="#D" n="116"/>actu non operatur, v. tg. in paruulis, vel in
+              dor<lb ed="#D" n="117" break="no"/>mientibus in quibus non sunt actus illarum,
+              po<lb ed="#D" n="118" break="no"/>tentiarum vel habituum. Et ratio huius est;
+              quo<lb ed="#D" n="119" break="no"/>niam sicut Di. Tho. dicit hic ad quartum, satis est,
+              <lb ed="#D" n="120"/>quod illi actus sint virtualiter in ipsis potentijs &amp;
+              <lb ed="#D" n="121"/>habitibus. Et sic intelligit D. Aug. lib. 14. de Trin.
+              <lb ed="#D" n="122"/>c. a quando dicit. Anima si secundum hoc facta
+              <lb ed="#D" n="123"/>est ad imaginem Dei, quod potest vti intellectu &amp;
+              <lb ed="#D" n="124"/>ratione ad conspiciendum, &amp; intelligendum Deum;
+              <lb ed="#D" n="125"/>ab initio quo esse coepit, facta est ad imaginem Dei.
+              <lb ed="#D" n="126"/>(Subdit tamen D. Tho. in quaest o. de verit. af. 3.
+              <pb ed="#D" n="463"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>ad primum, &amp; secundum secundo loco, quod tunc
+              <lb ed="#D" n="2"/>anima quando actu non operatur est imago Dei
+              <lb ed="#D" n="3"/>non secundum perfectam &amp; completam Trinitatis
+              <lb ed="#D" n="4"/>imitationem, sed imperfecte &amp; incomplete.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2jsz9-Dd1e2916">
+          <head xml:id="dbzsth-b2jsz9-Hd1e2918">Articulus 8</head>
+          <head xml:id="dbzsth-b2jsz9-Hd1e2920" type="question-title">Utrum imago divinae Trinitatis sit in anima solum per comparationem ad obiectum, quod est Deus</head>
+          <p xml:id="dbzsth-b2jsz9-d1e2923">
+            <lb ed="#D" n="5"/>ARTICVLVS OCTAVVS.
+            <lb ed="#D" n="6"/>Vtrum imago diuinae Trinitatis sit in anima solum
+            <lb ed="#D" n="7"/>per comparationem ad obiectum, quod est Deus?
+          </p>
+          <div xml:id="dbzsth-b2jsz9-Dd1e2932">
+            <head xml:id="dbzsth-b2jsz9-Hd1e2934">Summa textus</head>
+            <p xml:id="dbzsth-b2jsz9-d1e2936">
+              <lb ed="#D" n="8"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2941">
+              <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio. Imago Dei in anima potissimum
+              atten<lb ed="#D" n="10" break="no"/>ditur secundum quod fertur, vel nata est ferri in
+              <lb ed="#D" n="11"/>ipsum Deum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b2jsz9-Dd1e2952">
+            <head xml:id="dbzsth-b2jsz9-Hd1e2954">Commentarium</head>
+            <p xml:id="dbzsth-b2jsz9-d1e2956">
+              <lb ed="#D" n="12"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e2961">
+              <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="initial"/> Hanc conclusionem D. Tho. communiter
+              te<lb ed="#D" n="14" break="no"/>nent Theologi in r. d. 3. D. Bonauen. art. 2. q.
+              <lb ed="#D" n="15"/>2. Richar. par. 2. art. 1, q. 2. AEgid q. 15. qui omnes
+              <lb ed="#D" n="16"/>fatentur, quod perfecte &amp; completemon
+              attendi<lb ed="#D" n="17" break="no"/>tur ratio imaginis in anima nisi per ordinem ad
+              <lb ed="#D" n="18"/>Deum, quamuis imperfecte &amp; incomplete
+              attenda<lb ed="#D" n="19" break="no"/>tur etiam in ordine ad cognitionem suiipsius, quod
+              <lb ed="#D" n="20"/>etiam insinuat D. Tho. in fine huius articuli.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b2jsz9-Dd1e2984">
+          <head xml:id="dbzsth-b2jsz9-Hd1e2986">Articulus 9</head>
+          <head xml:id="dbzsth-b2jsz9-Hd1e2988" type="question-title">Utrum similitudo ab imagine convenienter distinguatur</head>
+          <p xml:id="dbzsth-b2jsz9-d1e2991">
+            <lb ed="#D" n="21"/>ARTICVLVS NONVS.
+            <lb ed="#D" n="22"/>Etrum similitudo ab imagine conuenienter distinguatur?
+          </p>
+          <div xml:id="dbzsth-b2jsz9-Dd1e2998">
+            <head xml:id="dbzsth-b2jsz9-Hd1e3000">Summa textus</head>
+            <p xml:id="dbzsth-b2jsz9-d1e3002">
+              <lb ed="#D" n="23"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b2jsz9-d1e3007">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Vide literam Di. Tho. &amp;
+              <lb ed="#D" n="25"/>in 2 distinc. 16, artic 4. Castro etiam libro 2.
+              con<lb ed="#D" n="26" break="no"/>tra hares. titulo Adam, hare. 2. multa docet de
+              <lb ed="#D" n="27"/>differentia inter imaginem &amp; similitudinem. Vide etiam
+              <lb ed="#D" n="28"/>Origenem libro;. de princi. capi. G. &amp; Diuum Basilium
+              <lb ed="#D" n="29"/>hamil. 10. Hexamer. &amp; D. Damas. lib. 2. de fide
+              ortho<lb ed="#D" n="30" break="no"/>doxa cap. 12. Nos etiam supra quaestio. 3. art. 1. in fine,
+              hu<lb ed="#D" n="31" break="no"/>ius distinctionis meminimus.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

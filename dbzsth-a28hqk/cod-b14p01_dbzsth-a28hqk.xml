@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 11</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 11</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="152"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a28hqk"><!-- p1q11 -->
+        <head xml:id="dbzsth-a28hqk-Hd1e101">Quaestio 11</head>
+        <head xml:id="dbzsth-a28hqk-Hd1e103" type="question-title">De unitate Dei</head>
+        <p xml:id="dbzsth-a28hqk-d1e106">
+          <lb ed="#D" n="24"/>QVAESTIO XI.
+          <lb ed="#D" n="25"/>De vnitate Dei.
+        </p>
+        <div xml:id="dbzsth-a28hqk-Dd1e113">
+          <head xml:id="dbzsth-a28hqk-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a28hqk-Hd1e117" type="question-title">Utrum unum addat aliquid supra ens</head>
+          <p xml:id="dbzsth-a28hqk-d1e120">
+            <lb ed="#D" n="26"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="27"/>Vtrum vnum addat aliquid supra ens?
+          </p>
+          <div xml:id="dbzsth-a28hqk-Dd1e127">
+            <head xml:id="dbzsth-a28hqk-Hd1e129">Summa textus</head>
+            <p xml:id="dbzsth-a28hqk-d1e131">
+              <lb ed="#D" n="28"/>SVMMA TEXTVS
+            </p>
+            <p xml:id="dbzsth-a28hqk-d1e136">
+              <lb ed="#D" n="29"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Ens &amp; vnum sunt idem
+              <lb ed="#D" n="30"/>realiter.
+            </p>
+            <p xml:id="dbzsth-a28hqk-d1e144">
+              <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Vnum addit
+              su<lb ed="#D" n="32" break="no"/>pra ens indiuisionem. Ex his infert D.
+              Tho<lb ed="#D" n="33" break="no"/>corollarium, quod omne ens est vnum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a28hqk-Dd1e155">
+            <head xml:id="dbzsth-a28hqk-Hd1e157">Commentarium</head>
+            <p xml:id="dbzsth-a28hqk-d1e159">
+              <lb ed="#D" n="34"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-a28hqk-Dd1e164">
+              <head xml:id="dbzsth-a28hqk-Hd1e166">Dubium 1</head>
+              <head xml:id="dbzsth-a28hqk-Hd1e168" type="question-title">An unum dicat de formali entitatem et perfectionem, an vero indivisionem et privationem</head>
+              <p xml:id="dbzsth-a28hqk-d1e171">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="initial"/> Dubium est circa istum ar. An vnum dicat de
+                <lb ed="#D" n="36"/>formali entitatem &amp; perfectionem, an vero
+                <lb ed="#D" n="37"/>indiuisionem &amp; priuationem? Caietanus hic docet,
+                <lb ed="#D" n="38"/>quod dicit de formali indiuisionem: &amp; probat hanc
+                <lb ed="#D" n="39"/>sententiam primo ex D. Tho. supra q. 6. art. 3. ad
+                <lb ed="#D" n="40"/>primum. Vbi expresse dicit, quod vnum non dicit
+                <lb ed="#D" n="41"/>perfectionem, sed indiuisionem, ergo.
+              </p>
+              <p xml:id="dbzsth-a28hqk-d1e190">
+                <lb ed="#D" n="42"/><milestone ed="#D" unit="p" rend="indent"/> Secundo probatur ex ratione D. Thom. hic.
+                <lb ed="#D" n="43"/>Vnum nihil aliud est quam ens indiuisum, ergo
+                <lb ed="#D" n="44"/>dicit de formali indiuisionem, &amp; de materiali ens.
+              </p>
+              <p xml:id="dbzsth-a28hqk-d1e200">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Vnum addit aliquod formale supra ens:
+                <lb ed="#D" n="46"/>nam distinguitur saltem ratione ab ente, &amp; non
+                <lb ed="#D" n="47"/>potest intelligi quid aliud addat, nisi indiuisionem,
+                <lb ed="#D" n="48"/>nam per hanc distinguitur ab ente, ergo.
+              </p>
+              <p xml:id="dbzsth-a28hqk-d1e213">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Scotus 4. Metap. q. 2. existimat quod vnum
+                di<lb ed="#D" n="50" break="no"/>cit de formali entitatem &amp; perfectionem, ita vt
+                v<lb ed="#D" n="51" break="no"/>num vt sic, sit ens &amp; perfectio. Eandem sententiam
+                <lb ed="#D" n="52"/>videtur habere D. Thom. 10. Metaph. lectione. 4.
+                <lb ed="#D" n="53"/>Probatur haec sententia primo. Vnum est realis
+                pas<lb ed="#D" n="54" break="no"/>sio entis, ergo non dicit de formali indiuisionem,
+                <lb ed="#D" n="55"/>sed perfectionem. Patet consequentia. Nam ens
+                <lb ed="#D" n="56"/>rationis non potest esse passio entis realis.
+                Confir<lb ed="#D" n="57" break="no"/>matur. Ista passio probatur a Metaphy. per
+                princi<lb ed="#D" n="58" break="no"/>pia entis realis, ergo non est ens rationis de
+                forma<lb ed="#D" n="59" break="no"/>li. Patet consequentia. Nam ens rationis non oritur
+                <lb ed="#D" n="60"/>ex principijs intrinsecis entis realis. Vltimo. Deus
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="61"/>dest simpliciter vnus, ergo vnum dicit perfectionem.
+                <lb ed="#D" n="62"/>Patet consequentia. Nam quae dicuntur de Deo
+                <lb ed="#D" n="63"/>simpliciter dicunt perfectionem.
+              </p>
+              <p xml:id="dbzsth-a28hqk-d1e251">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio. Vnum addit aliquid supra
+                <lb ed="#D" n="65"/>ens, non solum secundum explicationem, sed vera
+                <lb ed="#D" n="66"/>&amp; propria additione. Prima pars probatur. Haec
+                ad<lb ed="#D" n="67" break="no"/>ditio, ens vnum, non est negatiua, ergo.
+                Conse<lb ed="#D" n="68" break="no"/>quentia &amp; antecedens patet. Secunda pars
+                proba<lb ed="#D" n="69" break="no"/>tur Metaphysicus vere demonstrat vnum de ente,
+                <lb ed="#D" n="70"/>ergo vnum vere &amp; proprie addit aliquid supra ens:
+                <lb ed="#D" n="71"/>nam idem non demonstratur de seipso. Nota
+                ta<lb ed="#D" n="72" break="no"/>men quod vnum supra ens addit priuationem &amp;
+                <lb ed="#D" n="73"/>indiuisionem: nam verum &amp; bonum dicunt &amp;
+                <lb ed="#D" n="74"/>addunt respectum rationis, vnum vero
+                priuatio<lb ed="#D" n="75" break="no"/>nem.
+              </p>
+              <p xml:id="dbzsth-a28hqk-d1e281">
+                <lb ed="#D" n="76"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Vnum non dicit
+                indiuisio<lb ed="#D" n="77" break="no"/>nem formaliter in recto, sed indiuisio est modus
+                <lb ed="#D" n="78"/>intrinsecus &amp; necessarius vnitatis. Hanc
+                conclusio<lb ed="#D" n="79" break="no"/>nem tenet D. Tho. in loco immediate citato. Et
+                <lb ed="#D" n="80"/>probatur. nam alias passio entis formaliter esset ens
+                <lb ed="#D" n="81"/>rationis. Vide ea quae diximus supra quae s. art. 1.
+              </p>
+              <p xml:id="dbzsth-a28hqk-d1e298">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Vnum non dicit de formali
+                <lb ed="#D" n="83"/>entitatem, sed vnitatem, quae nihil aliud est, quam
+                <lb ed="#D" n="84"/>entitas determinata per modum intrinsecum, &amp;
+                ra<lb ed="#D" n="85" break="no"/>tione illius modi intrinseci vnum significat aliquid
+                <lb ed="#D" n="86"/>diuersum ab ente. Pro cuius rei expositione, nota
+                <lb ed="#D" n="87"/>quod modus intrinsecus diuersus sufficit facere
+                di<lb ed="#D" n="88" break="no"/>stinctum obiectum, &amp; significatum formale, &amp; sicut
+                <lb ed="#D" n="89"/>Caiet. dicit in art. 1. primae partis, modus
+                diuer<lb ed="#D" n="90" break="no"/>sus procedendi in habitibus causat distinctionem
+                <lb ed="#D" n="91"/>formalem in obiectis: ita vt impossibile sit quod
+                <lb ed="#D" n="92"/>habitus qui differunt ex modo procedendi, non
+                <lb ed="#D" n="93"/>habeant distinctionem formalem in obiecto: ita
+                di<lb ed="#D" n="94" break="no"/>co quod isti modi intrinseci diuersi causant
+                distin<lb ed="#D" n="95" break="no"/>dionem formalem in obiecto &amp; in significato.
+                <lb ed="#D" n="96"/>Haec conclusio sic explicata probatur. Ens &amp; vnum
+                <lb ed="#D" n="97"/>sunt distincta signa, ergo sunt distincta signata
+                for<lb ed="#D" n="98" break="no"/>maliter. Confirmatur, iste terminus, vnum, non
+                <lb ed="#D" n="99"/>dicit de formali indiuisionem: nam hoc significatur
+                <lb ed="#D" n="100"/>per istum terminum indiuisio, vel indiuisus ergo
+                <lb ed="#D" n="101"/>de formali importat aliquid aliud, ac subinde, non
+                <lb ed="#D" n="102"/>significat priuationem: idem dicendum est de
+                om<lb ed="#D" n="103" break="no"/>nibus passionibus entis. Ex his conclusionibus
+                se<lb ed="#D" n="104" break="no"/>quitur, quod vnum de formali significat entitatem
+                <lb ed="#D" n="105"/>realem &amp; perfectionem. Et ex dictis patet ad
+                ar<lb ed="#D" n="106" break="no"/>gumenta pro vtraque parte.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a28hqk-Dd1e359">
+          <head xml:id="dbzsth-a28hqk-Hd1e361">Articulus 2</head>
+          <head xml:id="dbzsth-a28hqk-Hd1e363" type="question-title">Utrum unum et multa opponantur</head>
+          <p xml:id="dbzsth-a28hqk-d1e366">
+            <lb ed="#D" n="107"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="108"/>Ftrum vnum &amp; multa opponantur.
+          </p>
+          <div xml:id="dbzsth-a28hqk-Dd1e373">
+            <head xml:id="dbzsth-a28hqk-Hd1e375">Summa textus</head>
+            <p xml:id="dbzsth-a28hqk-d1e377">
+              <lb ed="#D" n="109"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a28hqk-d1e382">
+              <lb ed="#D" n="110"/><milestone ed="#D" unit="p" rend="indent"/> Prima conclusio est affimmatina.
+              <lb ed="#D" n="111"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Vnum &amp; multa opponuntur
+              <lb ed="#D" n="112"/>priuatiue.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a28hqk-Dd1e396">
+          <head xml:id="dbzsth-a28hqk-Hd1e398">Articulus 3</head>
+          <head xml:id="dbzsth-a28hqk-Hd1e400" type="question-title">Utrum Deus sit unus</head>
+          <p xml:id="dbzsth-a28hqk-d1e403">
+            <lb ed="#D" n="113"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="114"/>Vtrum Deus sit vnus.
+          </p>
+          <div xml:id="dbzsth-a28hqk-Dd1e410">
+            <head xml:id="dbzsth-a28hqk-Hd1e412">Summa textus</head>
+            <p xml:id="dbzsth-a28hqk-d1e414">
+              <lb ed="#D" n="115"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a28hqk-d1e419">
+              <lb ed="#D" n="116"/><milestone ed="#D" unit="p" rend="indent"/> Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a28hqk-Dd1e426">
+            <head xml:id="dbzsth-a28hqk-Hd1e428">Commentarium</head>
+            <p xml:id="dbzsth-a28hqk-d1e430">
+              <pb ed="#D" n="153"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a28hqk-d1e439">
+              <lb ed="#D" n="2"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio haec D. Tho. est certa secundum
+              fi<lb ed="#D" n="3" break="no"/>dem, vt patet 1. Cor. 8. Nobis autem vnus est
+              <lb ed="#D" n="4"/>Deus. Et ad Galat. 5. ad Ephes. 4. idem habetur &amp;
+              <lb ed="#D" n="5"/>Exod. 20. Deut. 6. &amp; in alijs multis locis. Idem
+              de<lb ed="#D" n="6" break="no"/>finitur in ca. firmiter de summa trin. &amp; in symbolo
+              <lb ed="#D" n="7"/>Nyceno, &amp; in omnibus concilijs in confessione
+              fi<lb ed="#D" n="8" break="no"/>dei. Haec etiam veritas constat ratione naturali, &amp;
+              <lb ed="#D" n="9"/>demonstratur aD. Tho. hic, &amp; 1. contra gen. c. 42. &amp;
+              <lb ed="#D" n="10"/>ab Aristotele 12. Metaph.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a28hqk-Dd1e464">
+          <head xml:id="dbzsth-a28hqk-Hd1e466">Articulus 4</head>
+          <head xml:id="dbzsth-a28hqk-Hd1e468" type="question-title">Utrum Deus sit maxime unus</head>
+          <p xml:id="dbzsth-a28hqk-d1e471">
+            <lb ed="#D" n="11"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="12"/>Vtrum Deus sit maxime vnus?
+          </p>
+          <div xml:id="dbzsth-a28hqk-Dd1e478">
+            <head xml:id="dbzsth-a28hqk-Hd1e480">Summa textus</head>
+            <p xml:id="dbzsth-a28hqk-d1e482">
+              <lb ed="#D" n="13"/>SVMMA TEXTV. S.
+            </p>
+            <p xml:id="dbzsth-a28hqk-d1e487">
+              <lb ed="#D" n="14"/>Conclusio est affirmatiua.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a28hqk-Dd1e493">
+            <head xml:id="dbzsth-a28hqk-Hd1e495">Commentarium</head>
+            <p xml:id="dbzsth-a28hqk-d1e497">
+              <lb ed="#D" n="15"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a28hqk-d1e502">
+              <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo est maxime aduertendum, quod
+              <lb ed="#D" n="17"/>Petrus de Alyaco ini. sen. dist. 5. in solutione
+              <lb ed="#D" n="18"/>ad 1. contra tertiam conclusionem tenet, quod
+              per<lb ed="#D" n="19" break="no"/>sona diuina est magis vna quam natura diuina:
+              quo<lb ed="#D" n="20" break="no"/>niam natura diuina est communicabilis multis, &amp;
+              <lb ed="#D" n="21"/>aliquo modo diuisibilis: nam conuenit Patri, &amp;
+              Fi<lb ed="#D" n="22" break="no"/>lio, &amp; Spiritui sancto. Persona vero diuina est
+              in<lb ed="#D" n="23" break="no"/>communicabilis &amp; indiuisibilis, ergo magis vna est
+              <lb ed="#D" n="24"/>persona quam natura. Haec tamen sententia falsa
+              <lb ed="#D" n="25"/>est, nam quamuis natura diuina sit communicabilis
+              <lb ed="#D" n="26"/>tribus personis: est tamen maxime indiuisibilis &amp;
+              <lb ed="#D" n="27"/>simplicissima: &amp; id per quod distinguitur Pater a
+              <lb ed="#D" n="28"/>Filio, &amp; Filius a Patre, intrinsece includit eandem
+              <lb ed="#D" n="29"/>numero simplicissimam deitatem. Nec diuiditur
+              <lb ed="#D" n="30"/>natura diuina in Patrem, &amp; Filium, &amp; Spiritum
+              <lb ed="#D" n="31"/>sanctum. Nam hic Deus idem omnino est in tribus
+              <lb ed="#D" n="32"/>personis: quod si aliquid concludit argumentum,
+              <lb ed="#D" n="33"/>est quod persona diuina pluribus titulis est vna,
+              <lb ed="#D" n="34"/>quam natura diuina, non tamen est magis vna.
+            </p>
+            <p xml:id="dbzsth-a28hqk-d1e547">
+              <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Notanda est solutio ad primum, in qua dicit D.
+              <lb ed="#D" n="36"/>Tho quod priuatio ratione fundamenti potest
+              sus<lb ed="#D" n="37" break="no"/>cipere magis, &amp; minus. De quo vide D. Tho. 1. 2.
+              <lb ed="#D" n="38"/>q. 73. art. 2. &amp; haec de hac quaest. 11. dicta sufficiant.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

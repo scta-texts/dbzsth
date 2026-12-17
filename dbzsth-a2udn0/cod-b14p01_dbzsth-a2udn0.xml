@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 34</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 34</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="374"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2udn0"><!-- p1q34 -->
+        <head xml:id="dbzsth-a2udn0-Hd1e101">Quaestio 34</head>
+        <head xml:id="dbzsth-a2udn0-Hd1e103" type="question-title">De persona Filii</head>
+        <p xml:id="dbzsth-a2udn0-d1e106">
+          <lb ed="#D" n="19"/>QVAESTIO XXXIV.
+          <lb ed="#D" n="20"/>De persona Filij.
+        </p>
+        <div xml:id="dbzsth-a2udn0-Dd1e113">
+          <head xml:id="dbzsth-a2udn0-Hd1e115">Articulus 1</head>
+          <head xml:id="dbzsth-a2udn0-Hd1e117" type="question-title">Utrum verbum in divinis sit nomen personale</head>
+          <p xml:id="dbzsth-a2udn0-d1e120">
+            <lb ed="#D" n="21"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="22"/>Vtrum verbum in diuinis sit nomen
+            <lb ed="#D" n="23"/>personale?
+          </p>
+          <div xml:id="dbzsth-a2udn0-Dd1e129">
+            <head xml:id="dbzsth-a2udn0-Hd1e131">Summa textus</head>
+            <p xml:id="dbzsth-a2udn0-d1e133">
+              <lb ed="#D" n="24"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e138">
+              <lb ed="#D" n="25"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est. Nomen verbi in diuinis, si proprie
+              <lb ed="#D" n="26"/>sumatur, est nomen personale, &amp; nullo modo
+              es<lb ed="#D" n="27" break="no"/>sentiale. Ratio est Quia verbum secundum quod
+              <lb ed="#D" n="28"/>proprie dicuur in diuinis, significat aliquid ab
+              <lb ed="#D" n="29"/>alio procedens, scilicet conceptum cordis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2udn0-Dd1e153">
+            <head xml:id="dbzsth-a2udn0-Hd1e155">Commentarium</head>
+            <p xml:id="dbzsth-a2udn0-d1e157">
+              <lb ed="#D" n="30"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e162">
+              <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="initial"/> Diuus Thomas in hocarticulo docet, quo
+              pa<lb ed="#D" n="32" break="no"/>dto sint intelligenda quaedam sanctorum
+              te<lb ed="#D" n="33" break="no"/>stimonia, in quibus videntur asserere, quod
+              ver<lb ed="#D" n="34" break="no"/>bum vel etiam dicere pertineant, aut significent
+              ess<lb ed="#D" n="35" break="no"/>sentiam, vel aliquid commune tribus personis. Est
+              <lb ed="#D" n="36"/>autem conclusio articuli ita certa, vt oppositum
+              <lb ed="#D" n="37"/>sit plusquam temerarium. Est enim conclusio,
+              <lb ed="#D" n="38"/>communis sententia Theologorum cum magistro
+              <lb ed="#D" n="39"/>in 1. distinct. 27. Vide D. Bona. quaest. 1. Eandem
+              <lb ed="#D" n="40"/>docet D. August. lib. 5. de Trinit. capite 13. vbi
+              <lb ed="#D" n="41"/>ait. Sicut Filius dicitur relatiue, sic &amp; verbum.
+              I<lb ed="#D" n="42" break="no"/>dem docet libr. 6. de Trinit. capite 1. &amp; libr. 7.
+              <lb ed="#D" n="43"/>capit. 1. &amp; 2. &amp; lib. 15. cap. 19. Sed probatur
+              con<lb ed="#D" n="44" break="no"/>clusio, ex illo Ioan. 1. In principio erat verbum,
+              <lb ed="#D" n="45"/>&amp; verbum erat apud Deum, &amp;c. &amp; verbum caro
+              <lb ed="#D" n="46"/>factum est. Qui locus secundum communem
+              in<lb ed="#D" n="47" break="no"/>telligentiam sanctorum explicat vnionem
+              huma<lb ed="#D" n="48" break="no"/>nitatis factam fuisse in persona Filij Dei. Item
+              pro<lb ed="#D" n="49" break="no"/>batur ratione. Nam de ratione verbi proprie
+              di<lb ed="#D" n="50" break="no"/>cti, est, quod sit conceptus procedens a mente
+              <lb ed="#D" n="51"/>tanquam imago expressa, vt docet D. Basilius in
+              <lb ed="#D" n="52"/>sermone circa illud, In principio erat verbum, sed
+              <lb ed="#D" n="53"/>soli filio competit, quod sit conceptus procedens a
+              <lb ed="#D" n="54"/>mente diuina, ergo soli competit esse verbum.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e218">
+              <lb ed="#D" n="55"/><milestone ed="#D" unit="p" rend="indent"/> Ex dictis sequitur non recte dixisse Durandum
+              <lb ed="#D" n="56"/>in primo d. 27 q. 2. quod verbum secundum
+              pro<lb ed="#D" n="57" break="no"/>priam suam significationem in diuinis dicitur
+              es<lb ed="#D" n="58" break="no"/>sentialiter, &amp; non personaliter, sed secundum
+              quan<lb ed="#D" n="59" break="no"/>dam appropriationem dici personaliter de Filio.
+              <lb ed="#D" n="60"/>Potissima argumenta Durandi sunt secundum &amp;
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="61"/>teruum, quae D. Th. soluit in hoc art. Et quamuis
+              <lb ed="#D" n="62"/>Durandus velit tribuere suam sententiam D.
+              An<lb ed="#D" n="63" break="no"/>selmo, tamen fallitur. Nam D. Anselmus expresse
+              <lb ed="#D" n="64"/>tenet oppositam sententiam in suo monologio.
+              <lb ed="#D" n="65"/>Sed arguit Durand. Amor in diuinis dicitur
+              pro<lb ed="#D" n="66" break="no"/>prie essentialiter, &amp; per quandam appropriationem
+              <lb ed="#D" n="67"/>dicitur personaliter, ergo &amp; verbum proprie
+              dici<lb ed="#D" n="68" break="no"/>tur essentialiter, per appropriationem autem
+              dice<lb ed="#D" n="69" break="no"/>tur personaliter de persona, quae procedit per
+              in<lb ed="#D" n="70" break="no"/>tellectionem. Probatur consequentia. Quia cadem
+              <lb ed="#D" n="71"/>videtur esse vtriusque ratio.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e261">
+              <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Sed respondetur negando consequentiam, &amp;
+              <lb ed="#D" n="73"/>ratio differentiae est. Quia non suppetit nobis
+              y<lb ed="#D" n="74" break="no"/>num nomen proprium ad significandum quod
+              pro<lb ed="#D" n="75" break="no"/>cedit per voluntatem, &amp; aliud nomen quo
+              signi<lb ed="#D" n="76" break="no"/>ficemus actum, quin potius hoc nomen, amor,
+              <lb ed="#D" n="77"/>commune est ad significandum terminum actionis
+              <lb ed="#D" n="78"/>amandi &amp; ipiam actionem. At vero suppetunt
+              no<lb ed="#D" n="79" break="no"/>bis nomina, quibus distincte significemus
+              termi<lb ed="#D" n="80" break="no"/>num productum per intellectionem, qualia funt
+              <lb ed="#D" n="81"/>conceptus, imago, &amp; verbum, quae nomina non
+              si<lb ed="#D" n="82" break="no"/>gnificant ipsam actionem, vt docet D. Tho. ad
+              se<lb ed="#D" n="83" break="no"/>cundum. Et idcirco verbum dicitur proprie
+              perso<lb ed="#D" n="84" break="no"/>naliter, &amp; non essentialiter, amor autem
+              indifferen<lb ed="#D" n="85" break="no"/>ter. Vide D. Th. in 1. d. 27. q. 2. art enimad secundum.
+              <lb ed="#D" n="86"/>Vide etiam Caietanum super hunc articulum, vbi
+              <lb ed="#D" n="87"/>constituit regulas ad iudicandum, quid prius
+              si<lb ed="#D" n="88" break="no"/>gnificetur per nomen, quod habet multiplicem
+              <lb ed="#D" n="89"/>significationem.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e305">
+              <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Nota praeterea circa solutionem ad secundum,
+              <lb ed="#D" n="91"/>quod quamuis intelligere in nobis procedat ab
+              <lb ed="#D" n="92"/>intellectu tanquam realit et distinctum ab illo,
+              si<lb ed="#D" n="93" break="no"/>cut &amp; verbum, tamen magna est differentia.
+              Quo<lb ed="#D" n="94" break="no"/>niam intelligere procedit vt distinctum ab
+              intel<lb ed="#D" n="95" break="no"/>lectu etiam secundum quod intellectus est in actu
+              <lb ed="#D" n="96"/>primo per speciem intelligibilem, non tamen est
+              <lb ed="#D" n="97"/>distinctum ab intellectu, prout est in actu
+              secun<lb ed="#D" n="98" break="no"/>do, videlicet, quatenus est intelligens. Sic enim
+              in<lb ed="#D" n="99" break="no"/>telligere intrinsece pertinet ad rationem
+              intelligen<lb ed="#D" n="100" break="no"/>tis. Verbum autem realiter distinguitur ab
+              intelle<lb ed="#D" n="101" break="no"/>ctu nostro, siue intellectus consideretur in actu
+              <lb ed="#D" n="102"/>primo, siue in actu secundo, eo quod est terminus
+              <lb ed="#D" n="103"/>productus per ipsam intellectionem. Et
+              propte<lb ed="#D" n="104" break="no"/>rea dicit D. Thomas, quod ex omnibus quae sunt
+              <lb ed="#D" n="105"/>in intellectu solum verbum dicitur procedere ab
+              <lb ed="#D" n="106"/>co, &amp; quod de ratione verbi est, quod procedat ab
+              <lb ed="#D" n="107"/>intellectu.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e348">
+              <lb ed="#D" n="108"/><milestone ed="#D" unit="p" rend="indent"/> Nota tandem circa solutionem ad tertium,
+              <lb ed="#D" n="109"/>quod illi effectus, quibus Deus semetipsum
+              mani<lb ed="#D" n="110" break="no"/>festat, siue sint voces, siue aliae res, dicuntur verba
+              <lb ed="#D" n="111"/>Dei improprie tamen, &amp; respectu horum
+              verbo<lb ed="#D" n="112" break="no"/>rum, ipsum dicere est commune Patri, &amp; Filio, &amp;
+              <lb ed="#D" n="113"/>Spiritui sancto, quia opera Trinitatis ad extra sunt
+              <lb ed="#D" n="114"/>indiuisa.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2udn0-Dd1e369">
+          <head xml:id="dbzsth-a2udn0-Hd1e371">Articulus 2</head>
+          <head xml:id="dbzsth-a2udn0-Hd1e373" type="question-title">Utrum verbum sit proprie nomen Filii</head>
+          <p xml:id="dbzsth-a2udn0-d1e376">
+            <lb ed="#D" n="115"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="116"/>Vtrum verbum sit proprie nomen Filij?
+          </p>
+          <div xml:id="dbzsth-a2udn0-Dd1e383">
+            <head xml:id="dbzsth-a2udn0-Hd1e385">Summa textus</head>
+            <p xml:id="dbzsth-a2udn0-d1e387">
+              <lb ed="#D" n="117"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e392">
+              <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua, &amp; ratio est. Quia
+              ver<lb ed="#D" n="119" break="no"/>bum significat quandam emanationem intellectus,
+              <lb ed="#D" n="120"/>persona' autem, quae procedit in diuinis secundum
+              <lb ed="#D" n="121"/>emanationem intellectus, dicitur Filius.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2udn0-Dd1e405">
+            <head xml:id="dbzsth-a2udn0-Hd1e407">Commentarium</head>
+            <p xml:id="dbzsth-a2udn0-d1e409">
+              <pb ed="#D" n="375"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e418">
+              <lb ed="#D" n="2"/>Hic articulus manifestus est, &amp; explicatiuus
+              <lb ed="#D" n="3"/>eorum, quae dicta sunt supra q. 27. art. 2.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2udn0-Dd1e428">
+          <head xml:id="dbzsth-a2udn0-Hd1e430">Articulus 3</head>
+          <head xml:id="dbzsth-a2udn0-Hd1e432" type="question-title">Utrum nomine verbi importetur respectus ad creaturam</head>
+          <p xml:id="dbzsth-a2udn0-d1e435">
+            <lb ed="#D" n="4"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="5"/>Vtrum nomine verbi importetur respectus
+            <lb ed="#D" n="6"/>ad creaturam.
+          </p>
+          <div xml:id="dbzsth-a2udn0-Dd1e444">
+            <head xml:id="dbzsth-a2udn0-Hd1e446">Summa textus</head>
+            <p xml:id="dbzsth-a2udn0-d1e448">
+              <lb ed="#D" n="7"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e453">
+              <lb ed="#D" n="8"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est affirmatiua. Ratio est. Quia
+              ver<lb ed="#D" n="9" break="no"/>bum est repraesentatiuum omnis eius, quod actu
+              in<lb ed="#D" n="10" break="no"/>telligitur, sed Deus cognoscendo se cognoscit omnem
+              <lb ed="#D" n="11"/>greaturam, ergo.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e465">
+              <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Fnicum verbum Dei est expressiaum,
+              <lb ed="#D" n="13"/>non solum Patris, sed etiam creaturarum. Ratio est. Quia
+              <lb ed="#D" n="14"/>Deus vnicom actu se &amp; omnia intelligit.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e475">
+              <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Tertia conclusio. Vnicum verbum Dei eius quod
+              <lb ed="#D" n="16"/>in Patre est, est expressiuum tantum; creaturarum
+              ve<lb ed="#D" n="17" break="no"/>ro est expressiuum &amp; operatiuum. Ratio est. Quia
+              scien<lb ed="#D" n="18" break="no"/>tia Dei est ipsius cognoscitiua tantum, creaturarum vero
+              <lb ed="#D" n="19"/>factiua.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e490">
+              <lb ed="#D" n="20"/><milestone ed="#D" unit="p" rend="indent"/> Quarta conclusio ad primum. Relatio ad creaturam
+              <lb ed="#D" n="21"/>importatur nomine verbi, quatenus verbum includit
+              es<lb ed="#D" n="22" break="no"/>sentiam.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2udn0-Dd1e501">
+            <head xml:id="dbzsth-a2udn0-Hd1e503">Commentarium</head>
+            <p xml:id="dbzsth-a2udn0-d1e505">
+              <lb ed="#D" n="23"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e510">
+              <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> In hoc articulo est celebris quaestio aduersus
+              <lb ed="#D" n="25"/>Scotum, qui tenet in 1. distin. 32. quaest. 1. &amp; in 2.
+              <lb ed="#D" n="26"/>d. 1 quaest. 1. ar. 2. &amp; in quodhbe. 14. art. 2 quod
+              ver<lb ed="#D" n="27" break="no"/>bum diuinum non producitur ex cognitione
+              crea<lb ed="#D" n="28" break="no"/>turarum, neque ex cognitione Spiritus sancti, sed
+              <lb ed="#D" n="29"/>ex cognitione solius diuinae essentiae.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e527">
+              <lb ed="#D" n="30"/><milestone ed="#D" unit="p" rend="indent"/> Probat primo. Nam si verbum producitur ex
+              <lb ed="#D" n="31"/>cognitione omnis intelligibilis, vt fatetur D. Tho.
+              <lb ed="#D" n="32"/>sequitur quod verbum diuinum procedat a seipso,
+              <lb ed="#D" n="33"/>a Spiritu sancto, &amp; a creaturis, quod consequens fal.
+              <lb ed="#D" n="34"/>sissimum est. Probatur sequela. quia verbum, eo quod
+              <lb ed="#D" n="35"/>procedit a cognitione Patris, dicitur procedere a
+              <lb ed="#D" n="36"/>Patre, ergo si verbum procedit a cognitione omnis
+              <lb ed="#D" n="37"/>intelligibilis, etiam procedit ab omni intelligibili.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e548">
+              <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Nam si verbum procedit a cognitione
+              <lb ed="#D" n="39"/>creaturarum, ergo prius saltem in esse cognito sunt
+              <lb ed="#D" n="40"/>creaturae quam verbum, quod tamen
+              absurdissi<lb ed="#D" n="41" break="no"/>mum est. Nam tunc secundum aliquam
+              considera<lb ed="#D" n="42" break="no"/>tionem creaturae non essent praeductae a verbo,
+              sci<lb ed="#D" n="43" break="no"/>licet, in esse cognito, dicente Diuo Ioanne in
+              op<lb ed="#D" n="44" break="no"/>positum. Omnia per ipsum facta sunt.
+              Confirma<lb ed="#D" n="45" break="no"/>tur. Nam si ex praecognitis creaturis producitur
+              <lb ed="#D" n="46"/>verbum, ergo inter verbum &amp; creaturas est relatio
+              <lb ed="#D" n="47"/>realis, quam relationem realem inter Deum &amp;
+              crea<lb ed="#D" n="48" break="no"/>turas nullus hucusque ausus est concedere.
+              Proba<lb ed="#D" n="49" break="no"/>tur autem sequela. Nam inter procedens, &amp; id a
+              <lb ed="#D" n="50"/>quo procedit semper est relatio realis.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e581">
+              <lb ed="#D" n="51"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Sicut Filius producitur per actum
+              intel<lb ed="#D" n="52" break="no"/>lectus, ita Spiritus sanctus per actum voluntatis, sed
+              <lb ed="#D" n="53"/>Spiritus sanctus non procedit ex amore
+              creatura<lb ed="#D" n="54" break="no"/>ru, ergo neque Filius procedit ex cognitione
+              crea<lb ed="#D" n="55" break="no"/>turarum. Probatur minor. Quia Spiritus sanctus
+              li<lb ed="#D" n="56" break="no"/>bere amat creaturas, sed Spiritus sanctus non
+              pro<lb ed="#D" n="57" break="no"/>cedit ex amore libero, sed ex amore necessario, ergo.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e600">
+              <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Nam si Deus intelligeret diuinam
+              es<lb ed="#D" n="59" break="no"/>sentiam tantum, reuera produceretur verbum, ergo
+              <lb ed="#D" n="60"/>verbum non producitur ex cognitione creaturarum.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e610">
+              <lb ed="#D" n="61"/><milestone ed="#D" unit="p" rend="indent"/> Vltimo. Actus intellectus diuini prius terminatur
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="62"/>ad verbum diuinum, quam cognoscat creaturas, ergo
+              <lb ed="#D" n="63"/>non producitur ex cognitione creaturarum.
+              Conse<lb ed="#D" n="64" break="no"/>quentia habet magnam apparentiam, &amp; probatur
+              <lb ed="#D" n="65"/>antecedens. Nam nostra cognitio prius natura
+              ter<lb ed="#D" n="66" break="no"/>minatur ad verbum, quam ad res cognitas. Ad hoc
+              <lb ed="#D" n="67"/>enim ponitur verbum, vt in ipso contemplemur
+              <lb ed="#D" n="68"/>res, &amp; certe si prius cognosceremus res, quam
+              ver<lb ed="#D" n="69" break="no"/>bum produceretur, superfluum esset verbum, ergo
+              <lb ed="#D" n="70"/>similiter actus intellectus se habet.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e637">
+              <lb ed="#D" n="71"/><milestone ed="#D" unit="p" rend="indent"/> Pro explicatione sententiae Scoti notandum est,
+              <lb ed="#D" n="72"/>quod Scotus in pluribus locis praecipue in primo
+              <lb ed="#D" n="73"/>distinct. 25. quaestione vltima. vnum instans
+              natu<lb ed="#D" n="74" break="no"/>rae diuidit in tria instantia, vel in tria signa. Et dicit,
+              <lb ed="#D" n="75"/>quod in primo signo Deus contemplatur suam
+              es<lb ed="#D" n="76" break="no"/>sentiam, ex qua cognitione producitur verbum, in
+              <lb ed="#D" n="77"/>secundo signo, cognoscit Pater reliquas personas
+              <lb ed="#D" n="78"/>Trinitatis, in tertio signo cognoscit omnes
+              crea<lb ed="#D" n="79" break="no"/>turas, quas ab aeterno producit in esse cognito. Sed
+              <lb ed="#D" n="80"/>de refutatione huius imaginationis vide ea quae
+              di<lb ed="#D" n="81" break="no"/>ximus supra q. 14. art. 6.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e664">
+              <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="centred"/> CONCLVSIO.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e670">
+              <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Pater producit Filium ex cognitione omnis
+              in<lb ed="#D" n="84" break="no"/>telligibilis. Haec conclusio est expresse D. Aug. lib.
+              <lb ed="#D" n="85"/>85. quaest. 63. &amp; lib. 15. de Trin. c. 14. &amp; D. Thomae
+              <lb ed="#D" n="86"/>hic, expressiusque in ar. primo huius quaestionis,
+              <lb ed="#D" n="87"/>in solutione ad tertium. Et probatur ratione. Nam
+              <lb ed="#D" n="88"/>cum verbum diuinum sit perfectissimum, &amp;
+              infi<lb ed="#D" n="89" break="no"/>nitum, necessario debet procedere a cognitione
+              <lb ed="#D" n="90"/>perfectissima &amp; infinita, at haec cognitio est
+              cogni<lb ed="#D" n="91" break="no"/>tio comprehensiua diuinitatis, qua non solum
+              co<lb ed="#D" n="92" break="no"/>gnoscuntur ea, quae sunt in Deo formaliter, sed
+              <lb ed="#D" n="93"/>etiam quae eminenter, ergo. Ex quo sequitur, quod
+              <lb ed="#D" n="94"/>verbum diuinum procedat ex coghitione omnis
+              <lb ed="#D" n="95"/>intelligibilis. Et confirmatur. Nam si cognitio, ex
+              <lb ed="#D" n="96"/>qua procedit verbum, non est cognitio
+              creatura<lb ed="#D" n="97" break="no"/>rum, profecto cognitio illa non esset infinite
+              perfe<lb ed="#D" n="98" break="no"/>cta, cum possit dari alia perfectior, videlicet
+              co<lb ed="#D" n="99" break="no"/>gnitio, qua cognoscitur diuinitas, &amp; simul
+              creatu<lb ed="#D" n="100" break="no"/>rae. Cum hoc tamen stat, quod primario &amp;
+              princi<lb ed="#D" n="101" break="no"/>paliter repraesentet diuinam essentiam, secundario
+              <lb ed="#D" n="102"/>autem &amp; minus principaliter creaturas. Nam sicut
+              <lb ed="#D" n="103"/>scientia Dei primario &amp; principaliter reprae
+              sen<lb ed="#D" n="104" break="no"/>tat diuinam essentiam, secundario autem
+              creatu<lb ed="#D" n="105" break="no"/>ras, quae relucent in diuina essentia, sic &amp; verbum
+              <lb ed="#D" n="106"/>diuinum.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e727">
+              <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Aduertendum tamen est, quod quando dicimus,
+              <lb ed="#D" n="108"/>verbum diuinum repraesentare secundario
+              creatu<lb ed="#D" n="109" break="no"/>ras, non intelligimus posterius repraesentare
+              creatu<lb ed="#D" n="110" break="no"/>ras, sed insinuamus distinctionem huius, quod est
+              <lb ed="#D" n="111"/>videri in se &amp; in alio.
+              <lb ed="#D" n="112"/>Ex hac conclusione sequitur esse concedendum,
+              <lb ed="#D" n="113"/>verbum procedere a cognitione verbi, a
+              cognitio<lb ed="#D" n="114" break="no"/>ne Spiritus sancti a cognitione omnium
+              creatura<lb ed="#D" n="115" break="no"/>rum. Non tamen est concedendum, verbum
+              pro<lb ed="#D" n="116" break="no"/>cedere a verbo, neque a Spiritu sancto, vel
+              crea<lb ed="#D" n="117" break="no"/>turis. A creaturis quidem non procedit. imo neque
+              <lb ed="#D" n="118"/>cognitio seu scientia Dei accepta est a creaturis.
+              Ne<lb ed="#D" n="119" break="no"/>que etiam procedit a verbo alias procederet a
+              seip<lb ed="#D" n="120" break="no"/>so, neque a Spiritu sancto sed potius e contra.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e761">
+              <lb ed="#D" n="121"/><milestone ed="#D" unit="p" rend="indent"/> Ad argumenta Scoti respondetur.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e767">
+              <lb ed="#D" n="122"/>Ad primum respondetur negando sequelam.
+              <lb ed="#D" n="123"/>Ad probationem negando antecedens. Etenim
+              ver<lb ed="#D" n="124" break="no"/>bum non procedit a Patre quia procedit ex
+              cognitio<lb ed="#D" n="125" break="no"/>ne Patris, sed quia est a Patre dicente, &amp; generante,
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e778">
+              <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum respondetur, nullo modo
+              creatu<lb ed="#D" n="127" break="no"/>ras praecedere verbum, licet verbum procedat ex
+              <lb ed="#D" n="128"/>cognitione creaturarum, vt amplius explicabitur in
+              <lb ed="#D" n="129"/>(solutione ad vltimum.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e790">
+              Ad confirmationem
+              responde<pb ed="#D" n="376"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>sur, quod non est relatio realis inter procedens, &amp;
+              <lb ed="#D" n="2"/>inter ea a quorum cognitione aliquid procedit, sed
+              <lb ed="#D" n="3"/>inter procedens, &amp; id a quo aliquid procedit
+              tan<lb ed="#D" n="4" break="no"/>quam a generante, seu dicente.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e803">
+              <lb ed="#D" n="5"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur negando
+              consequen<lb ed="#D" n="6" break="no"/>tiam. Non enim est par ratio de cognitione
+              crea<lb ed="#D" n="7" break="no"/>turarum, &amp; de amore earundem. Nam cognitio
+              <lb ed="#D" n="8"/>creaturarum est connaturalis, &amp; necessaria Deo, &amp;
+              <lb ed="#D" n="9"/>nequit fieri, quod perfecte cognoscatur diuina
+              es<lb ed="#D" n="10" break="no"/>sentia, &amp; quod non cognoscantur creaturae omnes
+              <lb ed="#D" n="11"/>in illa relucentes. At vero amor creaturarum est
+              li<lb ed="#D" n="12" break="no"/>ber in Deo, Creaturas enim, quas Deus dilexit,
+              po<lb ed="#D" n="13" break="no"/>tuit non diligere. Ex quo consequitur, quod
+              ver<lb ed="#D" n="14" break="no"/>bum diuinum non procedit ex cognitione
+              creatu<lb ed="#D" n="15" break="no"/>rarum, quae dicitur scientia visionis. Nam vt dicunt
+              <lb ed="#D" n="16"/>omnes Theologi, haec scientia visionis dicit
+              relatio<lb ed="#D" n="17" break="no"/>nem ad res productas, &amp; producendas, qua
+              scien<lb ed="#D" n="18" break="no"/>tia mediante Deus statuit aliquas creaturas
+              produ<lb ed="#D" n="19" break="no"/>cere. Et certe potuisset statuere oppositum, vnde
+              <lb ed="#D" n="20"/>haec scientia visionis libera est in Deo. At vero
+              ver<lb ed="#D" n="21" break="no"/>bum producitur ex cognitione creaturarum, quae
+              di<lb ed="#D" n="22" break="no"/>citur simplicis intelligentiae, quae necessaria est in peo.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e847">
+              <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Aliter respondet Caietanus dicens, quod
+              Spiri<lb ed="#D" n="24" break="no"/>tus sanctus etiam procedit ex amore creaturarum,
+              <lb ed="#D" n="25"/>non prout in seipsis sunt, sed prout in Deo, quo
+              <lb ed="#D" n="26"/>pacto amor creturarum necessarius est. Sed
+              aliqui<lb ed="#D" n="27" break="no"/>bus non placet haec solutio nam certe Deum
+              dili<lb ed="#D" n="28" break="no"/>gere creaturas, est impartiri illis bonum, &amp; Deus
+              <lb ed="#D" n="29"/>potest velle bonum creaturis, &amp; non velle, vnde
+              <lb ed="#D" n="30"/>amor creaturarum in Deo liber est.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e868">
+              <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod verbum non
+              <lb ed="#D" n="32"/>produceretur ex cognitione solius diuinae essentiae,
+              <lb ed="#D" n="33"/>quia illa cognitio non esset omnium perfectissima,
+              <lb ed="#D" n="34"/>cum per illam non cognoscerentur creaturae
+              relu<lb ed="#D" n="35" break="no"/>centes in diuina essentia, verbum autem diuinum
+              <lb ed="#D" n="36"/>debet procedere ex cognitione perfectissima
+              om<lb ed="#D" n="37" break="no"/>nium.
+            </p>
+            <p xml:id="dbzsth-a2udn0-d1e887">
+              <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="indent"/> Ad vltimum respondetur, quod si aliquid
+              pro<lb ed="#D" n="39" break="no"/>baret, etiam probaret, quod verbum non procedit
+              <lb ed="#D" n="40"/>ex cognitione diuinae essentiae, quod tamen non
+              <lb ed="#D" n="41"/>admittet Scotus. Vel secundo respondetur cum
+              <lb ed="#D" n="42"/>Ferrari, quarto contra gentes, cap. 13. concedendo,
+              <lb ed="#D" n="43"/>quod nostro modo intelligendi prius natura
+              termi<lb ed="#D" n="44" break="no"/>natur actus intellectus diuini ad verbum, quam
+              <lb ed="#D" n="45"/>quod creaturae cognoscantur. Et quando Diuus
+              <lb ed="#D" n="46"/>Thomas inquit, quod verbum procedit ex
+              cogni<lb ed="#D" n="47" break="no"/>tione creaturarum. Sic est interpretandus, id est,
+              eo<lb ed="#D" n="48" break="no"/>dem actu, quo se &amp; omnia alia intelligit, producit
+              <lb ed="#D" n="49"/>verbum, in quo omnia contemplatur. Vnde
+              colli<lb ed="#D" n="50" break="no"/>git, quod dicere est prius, quam intelligere.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

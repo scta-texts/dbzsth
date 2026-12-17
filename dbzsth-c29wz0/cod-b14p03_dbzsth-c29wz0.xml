@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 2, Pars 2, Quaestio 36</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 2, Pars 2, Quaestio 36</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p03">Douai, 1615, Vol. 3</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="515"/>
+        <cb ed="#D" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-c29wz0"><!-- p2p2q36 -->
+        <head xml:id="dbzsth-c29wz0-Hd1e101">Quaestio 36</head>
+        <head xml:id="dbzsth-c29wz0-Hd1e103" type="question-title">De invidia</head>
+        <p xml:id="dbzsth-c29wz0-d1e106">
+          <lb ed="#D" n="86"/>QUAESTIO XXXUI.
+          <lb ed="#D" n="87"/>De inuidia.
+        </p>
+        <p xml:id="dbzsth-c29wz0-d1e113">
+          <lb ed="#D" n="88"/>Deinde considerandum est de inuidia.
+        </p>
+        <div xml:id="dbzsth-c29wz0-Dd1e118">
+          <head xml:id="dbzsth-c29wz0-Hd1e120">Articulus 1</head>
+          <head xml:id="dbzsth-c29wz0-Hd1e122" type="question-title">Utrum invidia sit tristitia</head>
+          <p xml:id="dbzsth-c29wz0-d1e125">
+            <lb ed="#D" n="89"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="90"/>Vtrum inuidia sit trissitia?
+          </p>
+          <div xml:id="dbzsth-c29wz0-Dd1e132">
+            <head xml:id="dbzsth-c29wz0-Hd1e134">Summa textus</head>
+            <p xml:id="dbzsth-c29wz0-d1e136">
+              <lb ed="#D" n="91"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c29wz0-d1e141">
+              <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio vnica est. Inuidia est tristitia de bono
+              <lb ed="#D" n="93"/>alterius, inquantum aestimatur diminutiuum
+              <lb ed="#D" n="94"/>propriae gloriae vel excellentiae. Totus hinc
+              arti<lb ed="#D" n="95" break="no"/>culus atrente legendus est.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c29wz0-Dd1e154">
+            <head xml:id="dbzsth-c29wz0-Hd1e156">Commentarium</head>
+            <p xml:id="dbzsth-c29wz0-d1e158">
+              <lb ed="#D" n="96"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-c29wz0-d1e163">
+              <lb ed="#D" n="97"/><milestone ed="#D" unit="p" rend="initial"/> Circa istum articulum imo &amp; circa totam
+              quae<lb ed="#D" n="98" break="no"/>stionem notandum est, quod tristitiae de bono
+              <lb ed="#D" n="99"/>alterius quadruplex est ratio. Prima quia timet
+              ho<lb ed="#D" n="100" break="no"/>mo, quod alter per illud bonum fit potens nocere
+              <lb ed="#D" n="101"/>sibi, &amp; haec tristitia reducitur ad timorem; &amp;
+              ali<lb ed="#D" n="102" break="no"/>quando est peccatum, aliquando vero non. De
+              <lb ed="#D" n="103"/>qua re vide Caietanum in summa in verbo timor.
+              <lb ed="#D" n="104"/>Altera ratio est tristitiae de bono alterius, non quia
+              <lb ed="#D" n="105"/>ille habeat bonum, sed quia ego non habeo, &amp; haec
+              <lb ed="#D" n="106"/>tristitia appellatur zelus siue aemulatio. Et haec si
+              <lb ed="#D" n="107"/>fuerit in bonis spiritualibus, bona est iuxta illud
+              <lb ed="#D" n="108"/>Pauli. 1. ad Corint. 14. AEmulamini spiritualia. Si
+              au<lb ed="#D" n="109" break="no"/>tem est in bonis temporalibus, aliquando poterit esse
+              <lb ed="#D" n="110"/>peccatum, aliquando vero non. De qua re videatur
+              <lb ed="#D" n="111"/>Caictanus in summa in verbo aemulatio. Tertia
+              <pb ed="#D" n="516"/>
+              <cb ed="#D" n="a"/>
+              <lb ed="#D" n="1"/>ratio tristitiae est, quando aliquis tristatur de
+              pro<lb ed="#D" n="2" break="no"/>speritate indigni, quia indignus est, quae tristitia
+              <lb ed="#D" n="3"/>ab Aristotel. appellatur nemesis sine indignatio. Et
+              <lb ed="#D" n="4"/>ita docet Diuus Thomas, quod secundum
+              Aristo<lb ed="#D" n="5" break="no"/>tel. pectinet ad virtutem. Sed Diuus Thomas in
+              <lb ed="#D" n="6"/>articulo 2. reprehendit illum, quod ita fuerit
+              lo<lb ed="#D" n="7" break="no"/>quutus, quia multum aestimabat bona temporalia.
+              <lb ed="#D" n="8"/>Quarta ratio tristitiae est, quando quis tristatur ex
+              <lb ed="#D" n="9"/>prosperitate alterius, quia inde consequitur sibi
+              <lb ed="#D" n="10"/>minus gloriae &amp; honoris. Et hoc modo tristatur
+              <lb ed="#D" n="11"/>quis de bono aequalis vel similis. Et haec tristitia
+              <lb ed="#D" n="12"/>proprie est inuidia Atque ita bene docet
+              Caieta<lb ed="#D" n="13" break="no"/>nus circa istum articulum ex D. Thom. &amp;
+              Aristo<lb ed="#D" n="14" break="no"/>tele, quod obiectum inuidiae est prosperitas nolita
+              <lb ed="#D" n="15"/>aequalis vel similis, inquantum minuit propriam
+              <lb ed="#D" n="16"/>excellentiam. Et consistit huiusmodi tristitia in
+              <lb ed="#D" n="17"/>hoc, quod cum antea esset relatio aequalitatis vel
+              si<lb ed="#D" n="18" break="no"/>militudinis inter duos, iam propter alterius
+              pro<lb ed="#D" n="19" break="no"/>speritatem consurgit relatio inaequalitatis,
+              superio<lb ed="#D" n="20" break="no"/>ris, &amp; inferioris; vnde prouenit tristitia inferioris.
+              <lb ed="#D" n="21"/>Dicitur autem, quod inuidia est inter aequales, quia
+              <lb ed="#D" n="22"/>inter multum distantes non est inuidia. Non enim
+              <lb ed="#D" n="23"/>ciuis inuidet principi. Ex praedicta doctrina
+              soluun<lb ed="#D" n="24" break="no"/>tur duo argumenta Martini de magistris. Arguebat
+              <lb ed="#D" n="25"/>enim ille ex Philosopho 2. Rhetoricorum
+              dicen<lb ed="#D" n="26" break="no"/>te, quod inuidia est de bono alterius propter ipsum
+              <lb ed="#D" n="27"/>proximum Vnde intulit Martinus, quod obiectum
+              <lb ed="#D" n="28"/>inuidiae est bonum proximi, &amp; inuidus vult illi
+              ma<lb ed="#D" n="29" break="no"/>lum, quatenus malum illius est. Sed respondetur,
+              <lb ed="#D" n="30"/>quod artinus non intellexit significationem illius
+              <lb ed="#D" n="31"/>vocis (proximum) Non enim accepit Aristoteles
+              <lb ed="#D" n="32"/>in ca significatione qua accipitur communiter pro
+              <lb ed="#D" n="33"/>quolibet homine, quem tenemur diligere ex illo
+              <lb ed="#D" n="34"/>praecepto; diliges proximum tuum: sed accepit
+              vo<lb ed="#D" n="35" break="no"/>cem illam, prout significat hominem propinquum
+              <lb ed="#D" n="36"/>secundum conditionem status aequalem aut fere
+              ae<lb ed="#D" n="37" break="no"/>qualem. Caeterum velle malum proximi, prout est
+              <lb ed="#D" n="38"/>malum proximi in priore significatione, non est
+              in<lb ed="#D" n="39" break="no"/>uidia sed odium.
+            </p>
+            <p xml:id="dbzsth-c29wz0-d1e288">
+              <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Arguit secundo idem Martinus. Sequitur ex
+              <lb ed="#D" n="41"/>doctrina Diui Thomae, quod inuidia pertinet ad
+              <lb ed="#D" n="42"/>timorem. Nam timor est quando tristamur de
+              pro<lb ed="#D" n="43" break="no"/>speritate alterius, inquantum potest nobis nocere:
+              <lb ed="#D" n="44"/>sed secundum D. Thomam inuidus est, qui
+              trista<lb ed="#D" n="45" break="no"/>tur de prosperitate alterius, inquantum est
+              diminu<lb ed="#D" n="46" break="no"/>tiua proprij honoris, ergo inquantum nocet, nam
+              <lb ed="#D" n="47"/>diminuere honorem nocere est. Respondetur,
+              ma<lb ed="#D" n="48" break="no"/>ximam esse differentiam. Nam timor est de malo
+              <lb ed="#D" n="49"/>futuro, inuidia vero de bono praesenti, quod
+              aesti<lb ed="#D" n="50" break="no"/>matur vt malum nostrum. Deinde inuidus tristatur
+              <lb ed="#D" n="51"/>de suo malo praesenti, hoc est, de diminutione
+              ho<lb ed="#D" n="52" break="no"/>noris, quae non fit tanquam a causa efficiente a
+              <lb ed="#D" n="53"/>prosperitate alterius Timor autem respicit alterius
+              <lb ed="#D" n="54"/>prosperitatem, quatenus ille fit potens nocere mihi.
+              <lb ed="#D" n="55"/>Et ideo huiusmodi tristitia non semper est mala.
+              Si<lb ed="#D" n="56" break="no"/>cut non est malum, quod ego velim seruare me
+              in<lb ed="#D" n="57" break="no"/>demnem At vero inuidia semper est mala, quia
+              <lb ed="#D" n="58"/>semper est de materia indebita. Quoniam inuidus
+              <lb ed="#D" n="59"/>tristatur de bono alterius, non quia alter re vera
+              <lb ed="#D" n="60"/>noceat, sed quia inuidus aestimat, quod in opinione
+              <lb ed="#D" n="61"/>hominum comparatione ad alterum minus
+              hono<lb ed="#D" n="62" break="no"/>retur, cum tamen re vera alter non sit causa
+              effi<lb ed="#D" n="63" break="no"/>ciens huiusmodi diminutionis honoris.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c29wz0-Dd1e347">
+          <head xml:id="dbzsth-c29wz0-Hd1e349">Articulus 2</head>
+          <head xml:id="dbzsth-c29wz0-Hd1e351" type="question-title">Utrum invidia sit peccatum</head>
+          <p xml:id="dbzsth-c29wz0-d1e354">
+            <cb ed="#D" n="b"/>
+            <lb ed="#D" n="64"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="65"/>Vtrum inuidia sit peccatum?
+          </p>
+          <div xml:id="dbzsth-c29wz0-Dd1e363">
+            <head xml:id="dbzsth-c29wz0-Hd1e365">Summa textus</head>
+            <p xml:id="dbzsth-c29wz0-d1e367">
+              <lb ed="#D" n="66"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c29wz0-d1e372">
+              <lb ed="#D" n="67"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio est affirmatiua. Et ratio manifesta, quia
+              in<lb ed="#D" n="68" break="no"/>undus dolet, de quo est gaudendum.
+            </p>
+          </div>
+          <div xml:id="dbzsth-c29wz0-Dd1e381">
+            <head xml:id="dbzsth-c29wz0-Hd1e383">Commentarium</head>
+            <p xml:id="dbzsth-c29wz0-d1e385">
+              <lb ed="#D" n="69"/>COMMENTARIYM.
+            </p>
+            <p xml:id="dbzsth-c29wz0-d1e390">
+              <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="initial"/> Die articulus ex dictis iam videtur manifestus.
+              <lb ed="#D" n="71"/>Sed breuis difficultas se offert circa assertum
+              <lb ed="#D" n="72"/>aD. Thoma de nemesi, quae est tristitia de
+              prospe<lb ed="#D" n="73" break="no"/>ritate indigni. De qua D. Thom. videtur sentire,
+              <lb ed="#D" n="74"/>quod sit prohibita in sacra Scriptura iuxta illud
+              <lb ed="#D" n="75"/>Psal. 26. Noli aemulari in malignantibus. Videtur
+              <lb ed="#D" n="76"/>enim hoc esse falsum. Nam frequentissimum est
+              in<lb ed="#D" n="77" break="no"/>ter viros bonos &amp; prudentes, vt tristentur de
+              pro<lb ed="#D" n="78" break="no"/>speritate indigni. Praeterea quia D. Thomas q. 30.
+              <lb ed="#D" n="79"/>artic. 3. ad secundum &amp; quartum ponit nemesim
+              <lb ed="#D" n="80"/>actum studiosum. Item quia licitum est mihi
+              impe<lb ed="#D" n="81" break="no"/>dire indignum, ne prosperetur, ergo licitum est
+              <lb ed="#D" n="82"/>tristari, quando prosperatur.
+            </p>
+            <p xml:id="dbzsth-c29wz0-d1e422">
+              <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Hanc difficultatem soluit hic Caietanus &amp; in
+              <lb ed="#D" n="84"/>summa verbo nemesis. Solutio consistit in hoc. quod
+              <lb ed="#D" n="85"/>ista tristitia potest capi dupliciter. Primo absolute,
+              <lb ed="#D" n="86"/>&amp; sic est in homine: &amp; sicut tristatur, quando
+              nas<lb ed="#D" n="87" break="no"/>citur monstrum, ita est monstrum, quod indignus
+              <lb ed="#D" n="88"/>prosperetur. Hoc malum non habet rationem
+              cul<lb ed="#D" n="89" break="no"/>pae aut poenae, quoniam aliquando indignus
+              pro<lb ed="#D" n="90" break="no"/>speratur absque culpa sua, vt prosperatur in vita &amp;
+              <lb ed="#D" n="91"/>in pulchritudine. Alio modo sumitur cum
+              omni<lb ed="#D" n="92" break="no"/>bus circunstantijs considerando causas, quibus iste
+              <lb ed="#D" n="93"/>indignus prosperatur, bonus vero deprimitur.
+              Di<lb ed="#D" n="94" break="no"/>co ergo, quod tristari primo modo, non est
+              pecca<lb ed="#D" n="95" break="no"/>tum, secundo vero modo est peccatum. Quia
+              repre<lb ed="#D" n="96" break="no"/>hendit diuinam prouidentiam, &amp; insinuat, quod
+              <lb ed="#D" n="97"/>Deus vel non habet prouidentiam rerum
+              humana<lb ed="#D" n="98" break="no"/>rum, vel si habet, quod iniuste distribuit.
+            </p>
+            <p xml:id="dbzsth-c29wz0-d1e460">
+              Item etiam
+              <lb ed="#D" n="99"/>insinuat, quod reputat bonum temporale maius
+              <lb ed="#D" n="100"/>bonum quam sit. Item habet aliud malum, quod ex
+              <lb ed="#D" n="101"/>ista tristitia aliquando inclinantur homines ad
+              se<lb ed="#D" n="102" break="no"/>quendos pessimos homines, vt inde prosperentur.
+              <lb ed="#D" n="103"/>Et hoc est, quod Psalmista reprehendit; Noli
+              aemu<lb ed="#D" n="104" break="no"/>lari in malignantibus. Et Malach. 2. dicitur,
+              Labo<lb ed="#D" n="105" break="no"/>rare fecisti dominum &amp;c &amp; cap. 3. Inualu erunt
+              <lb ed="#D" n="106"/>super me verba vestra. Hinc sequitur, quod ista
+              <lb ed="#D" n="107"/>tristitia est, quae reprehenditur a Deo.
+            </p>
+            <p xml:id="dbzsth-c29wz0-d1e483">
+              At vero
+              <lb ed="#D" n="108"/>quod aliquis tristetur, quod ista officia
+              communi<lb ed="#D" n="109" break="no"/>ter distribuantur per homines, qui iniuste
+              distri<lb ed="#D" n="110" break="no"/>buunt, non est peccatum salua diuina prouidentia.
+              <lb ed="#D" n="111"/>Aristoteles autem quia vt ait Caietanus, negauit
+              <lb ed="#D" n="112"/>prouidentiam diuinam circa particularia, vt patet.
+              <lb ed="#D" n="113"/>12. Metaph. tex. 51. sic loquutus est. Vel dicatur,
+              <lb ed="#D" n="114"/>quod Aristoteles locutus est communiter sicut
+              ho<lb ed="#D" n="115" break="no"/>mo secundum communem tristitiam, quae est inter
+              <lb ed="#D" n="116"/>homines pios. At tristari in temporalibus licitum
+              <lb ed="#D" n="117"/>est, tamen est in perfectorum, sicut velle vultum,
+              <lb ed="#D" n="118"/>velle bona temporalia.)
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c29wz0-Dd1e511">
+          <head xml:id="dbzsth-c29wz0-Hd1e513">Articulus 3</head>
+          <head xml:id="dbzsth-c29wz0-Hd1e515" type="question-title">Utrum invidia sit peccatum mortale</head>
+          <p xml:id="dbzsth-c29wz0-d1e518">
+            <pb ed="#D" n="517"/>
+            <cb ed="#D" n="a"/>
+            <lb ed="#D" n="1"/>ARTICVLVS TERTIVS.
+            <lb ed="#D" n="2"/>Ftrum inuidia sit peccatum mortale?
+          </p>
+          <div xml:id="dbzsth-c29wz0-Dd1e529">
+            <head xml:id="dbzsth-c29wz0-Hd1e531">Summa textus</head>
+            <p xml:id="dbzsth-c29wz0-d1e533">
+              <lb ed="#D" n="3"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c29wz0-d1e538">
+              <lb ed="#D" n="4"/><milestone ed="#D" unit="p" rend="initial"/> Rima cenclafio. Inuidia ex genere suo est peccatum
+              <lb ed="#D" n="5"/>mortale. Ratio est. Quia ex propria ratione obiecti
+              <lb ed="#D" n="6"/>contrariatur charitati.
+              <lb ed="#D" n="7"/>Secunda conclusio. Inuidia potest esse peccatum veniale
+              <lb ed="#D" n="8"/>ex imperfectione deliberationis.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-c29wz0-Dd1e554">
+          <head xml:id="dbzsth-c29wz0-Hd1e556">Articulus 4</head>
+          <head xml:id="dbzsth-c29wz0-Hd1e558" type="question-title">Utrum invidia sit vitium capitale</head>
+          <p xml:id="dbzsth-c29wz0-d1e561">
+            <lb ed="#D" n="9"/>ARTICVLVS QVARTVS.
+            <lb ed="#D" n="10"/>Vtrum inuidia sit vitium capitale a
+          </p>
+          <div xml:id="dbzsth-c29wz0-Dd1e568">
+            <head xml:id="dbzsth-c29wz0-Hd1e570">Summa textus</head>
+            <p xml:id="dbzsth-c29wz0-d1e572">
+              <lb ed="#D" n="11"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-c29wz0-d1e577">
+              <lb ed="#D" n="12"/><milestone ed="#D" unit="p" rend="initial"/> Onrlusio est affirmatiua. Et ratio est. Quia ex
+              in<lb ed="#D" n="13" break="no"/>uidia alia vitia sequuntur. Solutiones
+              argumento<lb ed="#D" n="14" break="no"/>rum sunt valde notanda.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

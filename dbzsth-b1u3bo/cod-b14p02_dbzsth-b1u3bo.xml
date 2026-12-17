@@ -1,0 +1,1791 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 69</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 69</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p02">Douai, 1614, Vol. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="60"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-b1u3bo"><!-- p1q69 -->
+        <head xml:id="dbzsth-b1u3bo-Hd1e101">Quaestio 69</head>
+        <head xml:id="dbzsth-b1u3bo-Hd1e103" type="question-title">De opere tertiae diei</head>
+        <p xml:id="dbzsth-b1u3bo-d1e106">
+          <lb ed="#D" n="26"/>QVAESTIO LXIX.
+          <lb ed="#D" n="27"/>De opere tertiae diei.
+        </p>
+        <p xml:id="dbzsth-b1u3bo-d1e113">
+          <lb ed="#D" n="28"/><milestone ed="#D" unit="p" rend="initial"/> Deinde considerandum est de opere tertiae
+          <lb ed="#D" n="29"/>diei
+        </p>
+        <div xml:id="dbzsth-b1u3bo-Dd1e121">
+          <head xml:id="dbzsth-b1u3bo-Hd1e123">Articulus 1</head>
+          <head xml:id="dbzsth-b1u3bo-Hd1e125" type="question-title">Utrum aquarum congregatio convenienter dicatur facta tertia die</head>
+          <p xml:id="dbzsth-b1u3bo-d1e128">
+            <lb ed="#D" n="30"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="31"/>Vtrum aquarum congregatio conuenienter
+            <lb ed="#D" n="32"/>dicatur facta tertia die.
+          </p>
+          <div xml:id="dbzsth-b1u3bo-Dd1e137">
+            <head xml:id="dbzsth-b1u3bo-Hd1e139">Summa textus</head>
+            <p xml:id="dbzsth-b1u3bo-d1e141">
+              <lb ed="#D" n="33"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b1u3bo-d1e146">
+              <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="initial"/> Conclusio affirmatiua. Probatur, nam si sustineater
+              <lb ed="#D" n="35"/>opinio D. A'ugust. quod omnia simul tempore facta
+              <lb ed="#D" n="36"/>sunt, per congregationem aquarum, &amp;
+              apparitio<lb ed="#D" n="37" break="no"/>nem aridae significatur impressio formarum aquae &amp; terra
+              <lb ed="#D" n="38"/>in materiam corporalem: sed post formationem primae
+              na<lb ed="#D" n="39" break="no"/>turae spiritualis, quae significatur per hoc quod dicitur: Fiat
+              <lb ed="#D" n="40"/>lux, &amp; corporum superiorum, quae exprimitur per hoc quod
+              <lb ed="#D" n="41"/>dicitur: Fiat firmamentume: statim sequitur formatio aquae
+              <lb ed="#D" n="42"/>&amp; terrae, ergo recte per illa verba significatur formatio
+              ter<lb ed="#D" n="43" break="no"/>tio die, vt formatio tertij corporis tertio diei correspondeat.
+              <lb ed="#D" n="44"/>Si autem sustineatur opinio aliorum Sanctorum dicentium
+              <lb ed="#D" n="45"/>ordinem durationis in his operibus reperiri, etiam recte
+              di<lb ed="#D" n="46" break="no"/>citur fieri tertio die congregationem aquarum. Nam primo
+              <lb ed="#D" n="47"/>die formatum est primum corpus scilicet coelum per hoc quod
+              di<lb ed="#D" n="48" break="no"/>citur: Fiat lux, secundo die formatum est medium corpus scilicet
+              <lb ed="#D" n="49"/>aqua &amp; aer per hoc quod dicitur: Fiat firmamentum ergo
+              <lb ed="#D" n="50"/>tertio die debuit formari vltimum corpus, scilicet, terra per
+              <lb ed="#D" n="51"/>hoc quod est discooperta aquis.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b1u3bo-Dd1e190">
+            <head xml:id="dbzsth-b1u3bo-Hd1e192">Commentarium</head>
+            <p xml:id="dbzsth-b1u3bo-d1e194">
+              <lb ed="#D" n="52"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b1u3bo-Dd1e199">
+              <head xml:id="dbzsth-b1u3bo-Hd1e201">Dubium 1</head>
+              <head xml:id="dbzsth-b1u3bo-Hd1e203" type="question-title">An conclusio sit vera</head>
+              <p xml:id="dbzsth-b1u3bo-d1e206">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur circa conclusionem huius articuli.
+                <lb ed="#D" n="54"/>Arguitur primo contra illam. Nam sequitur
+                <lb ed="#D" n="55"/>aquas, vel modo contra suam naturam detineri in
+                <lb ed="#D" n="56"/>loco vno, vel a principio temporis non habuisse
+                na<lb ed="#D" n="57" break="no"/>turalem locum, quorum vtrumque est
+                inconue<lb ed="#D" n="58" break="no"/>niens. Hoc quidem, quia a principio solum fecit
+                <lb ed="#D" n="59"/>Deus, quod rei natura poscebat sine aliqua
+                mira<cb ed="#D" n="b"/><lb ed="#D" n="60" break="no"/>culorum perpetratione. Illud autem, quia
+                elemen<lb ed="#D" n="61" break="no"/>tum violenter continetur extra suum locum
+                natu<lb ed="#D" n="62" break="no"/>ralem: sed naturalis eius locus fuit cooperire, &amp;
+                <lb ed="#D" n="63"/>continere terram, sicut ignis continet aerem, eroo.
+                <lb ed="#D" n="64"/>Sequela probatur, nam cum dispositio, quam
+                mo<lb ed="#D" n="65" break="no"/>do habet aqua, sit diuersa ab ea, quam habuit a
+                <lb ed="#D" n="66"/>principio, non potest vtraque ei esse naturalis.
+                Con<lb ed="#D" n="67" break="no"/>firmatur. Quoniam si verum est, quod hic docet D.
+                <lb ed="#D" n="68"/>Tho. adae. quod aquae congregatae sunt per
+                con<lb ed="#D" n="69" break="no"/>densationem, sequitur, vel eas a principio extitisse.
+                <lb ed="#D" n="70"/>vel nunc existere extra suam naturalem
+                dispositio<lb ed="#D" n="71" break="no"/>nem, quorum vtrumque est inconueniens. Patet
+                se<lb ed="#D" n="72" break="no"/>quela, nam si illa raritas erat naturalis, ergo haec
+                <lb ed="#D" n="73"/>densitas non est naturalis, &amp; si haec densitas est
+                na<lb ed="#D" n="74" break="no"/>turalis, illa raritas naturalis non erat.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e258">
+                <lb ed="#D" n="75"/><milestone ed="#D" unit="p" rend="indent"/> Secundo, Distinctionem coelorum &amp; aeris
+                <lb ed="#D" n="76"/>fecit Deus in duobus diebus; primo scilicet &amp;
+                se<lb ed="#D" n="77" break="no"/>cundo, ergo similiter distinctioni aquae, &amp; terrae
+                <lb ed="#D" n="78"/>debent duo dies correspondere. Patet
+                conse<lb ed="#D" n="79" break="no"/>quentia ista, quia etiam sunt distincta corpora sicut
+                <lb ed="#D" n="80"/>illa, &amp; quia aquae &amp; terrae correspondent diuersi
+                <lb ed="#D" n="81"/>dies in opere ornatus, ergo &amp; in opere
+                distinctio<lb ed="#D" n="82" break="no"/>nis.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e279">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="indent"/> Tertio, Locum in quo congregantur aquae
+                appel<lb ed="#D" n="84" break="no"/>lauit Deus, maria, ergo vel non congregauit ea in
+                <lb ed="#D" n="85"/>vnum locum, alias non essent plura maria, vel non
+                <lb ed="#D" n="86"/>debuit ea appellare maria, sed mare; quia tantum
+                <lb ed="#D" n="87"/>erat vnus locus. Alias multas difficultates, quas
+                <lb ed="#D" n="88"/>mouent Sancti Doctores, vt Ambrosius, Iunilius,
+                <lb ed="#D" n="89"/>Hugo de Sancto Victore lib. 1. de Sacramentis
+                ca<lb ed="#D" n="90" break="no"/>pit. 21. breuiter tangit D. Thom. in solutionibus
+                <lb ed="#D" n="91"/>argumentorum, &amp; ideo supersedendum est ab eis.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e303">
+                <lb ed="#D" n="92"/><milestone ed="#D" unit="p" rend="initial"/> In hoc dubio certum est aquas fuisse
+                congrega<lb ed="#D" n="93" break="no"/>tas in locum vnum. Quantus autem fuerit ille
+                <lb ed="#D" n="94"/>locus respectu totius terrae non apparet. Verum est,
+                <lb ed="#D" n="95"/>quod in apocryphis Esd. lib. 4. C. 6. dicitur, quod
+                <lb ed="#D" n="96"/>erat septima pars terrae. Sed hoc omisso circa
+                mo<lb ed="#D" n="97" break="no"/>dum, quo congregatae sunt, variant doctores. Nam
+                <lb ed="#D" n="98"/>vt omittamus modos dicendi, quos D. Tho. refert,
+                <lb ed="#D" n="99"/>Aug. Eugub. lib.. suae Cosmopeiae in Genesim
+                se<lb ed="#D" n="100" break="no"/>quitur alium modum dicendi, quem etiam tangit
+                <lb ed="#D" n="101"/>D. Thom. in solutione ad a. ex sententia
+                Philoso<lb ed="#D" n="102" break="no"/>phorum. Putat enim tantam fuisse actionem Solis,
+                <lb ed="#D" n="103"/>tantumque eius aestum illis primis diebus, quando
+                <lb ed="#D" n="104"/>medium omnino purum erat, vt eius actiuitas non
+                <lb ed="#D" n="105"/>impedita ad aquas ita peruenerit, vt eius
+                ardentissi<lb ed="#D" n="106" break="no"/>ma flamma concoxerit &amp; diminuerit aquas, ex
+                qui<lb ed="#D" n="107" break="no"/>bus immensam vim aeris creauit Deus. Sed Burgen.
+                <lb ed="#D" n="108"/>additione ad 1: cap. Genesis ait. Hanc sententiam
+                <lb ed="#D" n="109"/>erroneam esse. Nam apparere aridam, &amp;
+                discoope<lb ed="#D" n="110" break="no"/>riri terram ab aquis; nulli potest tribui nisi virtuti
+                <lb ed="#D" n="111"/>diuinae, vt Scriptura multis in locis testatur, vt Plal.
+                <lb ed="#D" n="112"/>32. dicitur: Verbo Domini caeli firmati sunt, &amp;
+                spr<lb ed="#D" n="113" break="no"/>ritu oris eius omnis virtus eorum, congregans sicut
+                <lb ed="#D" n="114"/>in vtre aquas maris. Vbi patet diuino imperio, &amp;
+                <lb ed="#D" n="115"/>praecepto tribui hanc congregationem aquarum.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e359">
+                <lb ed="#D" n="116"/>Item Hierem. 5. Me non timebitis, &amp;c. qui
+                posul<lb ed="#D" n="117" break="no"/>arenam terminum maris, &amp;c. &amp; Psal. 113
+                Termi<lb ed="#D" n="118" break="no"/>num posuisti, quem non transgredientur neque
+                <lb ed="#D" n="119"/>conuertentur operire terram. Et Prou. 8. dicitur,
+                <lb ed="#D" n="120"/>quod certa lege &amp; gyro vallabat abyssos. Et in libe
+                <lb ed="#D" n="121"/>Iob dicitur: Quis conclusit ostiis mare &amp;c. Quae
+                <lb ed="#D" n="122"/>omnia videntur sonare diuinam omnipotentiam,
+                <lb ed="#D" n="123"/>quasi hoc opus discooperiendi terram sit virtutis
+                il<lb ed="#D" n="124" break="no"/>lius tantum. Quod expresse dicitur Iob26. In
+                for<lb ed="#D" n="125" break="no"/>titudine illius repente maria congregata sunt. Vbi
+                <lb ed="#D" n="126"/>ista congregatio tribuitur soli fortitudini Dei, &amp;
+                <lb ed="#D" n="127"/>non alteri causae. Et similiter dicitur fieri repente.
+                <lb ed="#D" n="128"/>quod de tanta mole aquae Sol repente perficere
+                <lb ed="#D" n="129"/>non poterat. Nam non est verum fundamentum
+                <pb ed="#D" n="61"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>eius, etiam secundum sententiam suam quam iam
+                <lb ed="#D" n="2"/>retulimus. Etenim secundo die factum est
+                firma<lb ed="#D" n="3" break="no"/>mentum; quod continet aquas pluuiales, &amp; alia
+                me<lb ed="#D" n="4" break="no"/>theora, ergo tunc medium non erat ita purum, vt
+                <lb ed="#D" n="5"/>flamma &amp; ardor Solis in vno die tantum aquae potuerit
+                <lb ed="#D" n="6"/>exsiccare; sed hoc morose deberet fieri &amp; tamen in
+                <lb ed="#D" n="7"/>principio Genesis statim refertur factum. Ratio est
+                <lb ed="#D" n="8"/>Caietani Psalm. 103.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e414">
+                Imo vero si hoc ita contigit,
+                <lb ed="#D" n="9"/>cum prius sit exsiccatio aquae, quam eleuatio
+                vapo<lb ed="#D" n="10" break="no"/>rum; sequitur clare, quod prius debuit contingere
+                <lb ed="#D" n="11"/>haec exsiccatio aquarum, discoopertioque terrae,
+                <lb ed="#D" n="12"/>quam illa positio aquarum super firmamentum, &amp;
+                <lb ed="#D" n="13"/>quam diuisio aquarum superiorum, &amp; inferiorum,
+                <lb ed="#D" n="14"/>siquidem haec causantur ex illa desiccatione, imo
+                ve<lb ed="#D" n="15" break="no"/>ro cum Sol secundo die haberet totam suam
+                virtu<lb ed="#D" n="16" break="no"/>tem non impeditam, secundo die debuit aquam
+                ex<lb ed="#D" n="17" break="no"/>siccare, &amp; non tertio.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e436">
+                Item, quia secundum
+                Iuni<lb ed="#D" n="18" break="no"/>lium, Glossam, &amp; Bedam in opere quartae Diei Sol
+                <lb ed="#D" n="19"/>primis tribus diebus nullum calorem habuit; quia
+                <lb ed="#D" n="20"/>ille calor habet quandam specialem virtutem cum
+                <lb ed="#D" n="21"/>non sit virtus elementalis, nec pertineat ad
+                distin<lb ed="#D" n="22" break="no"/>ctionem vniuersi, ergo prima die non potuit per
+                <lb ed="#D" n="23"/>calorem desiccare aquas quae tegebant terram. Vide
+                <lb ed="#D" n="24"/>ctiam Ambros. lib. 3. Examer. cap. 4. expresse
+                im<lb ed="#D" n="25" break="no"/>pugnantem hanc sententiam. Falsum etiam est,
+                <lb ed="#D" n="26"/>quod elementum acris ex aqua produxerit Deus.
+                <lb ed="#D" n="27"/>Demonstrauimus enim supra, quod omnia corpora
+                <lb ed="#D" n="28"/>simplicia simul creata sunt a principio temporis.
+                <lb ed="#D" n="29"/>Tandem, quia Psalm. 115. dicitur; Abyssus sicut
+                ve<lb ed="#D" n="30" break="no"/>stimentum amictus eius super montes stabunt
+                <lb ed="#D" n="31"/>aquae, ab increpatione tua fugient. Vbi diuinum
+                <lb ed="#D" n="32"/>imperium significatur faciens hanc
+                congrega<lb ed="#D" n="33" break="no"/>tionem.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e473">
+                <lb ed="#D" n="34"/><milestone ed="#D" unit="p" rend="indent"/> Ex his potest reprobari alia sententia, quam
+                ha<lb ed="#D" n="35" break="no"/>bet Abulens. c. 1. Gen. putat enim mediante quodam
+                <lb ed="#D" n="36"/>vento vrente, qualis contigit in exsiccatione
+                ma<lb ed="#D" n="37" break="no"/>ris rubri Deum desiccasle terram, congregasseque
+                <lb ed="#D" n="38"/>aquas, &amp; propterea putat statim a principio Genesis
+                <lb ed="#D" n="39"/>per anticipationem dictum esse. Et spiritus
+                Domi<lb ed="#D" n="40" break="no"/>ni, id est, ventus insufflabat super aquas, quasi ille
+                <lb ed="#D" n="41"/>ventus flaret, vt aqua congregaretur, &amp; terra
+                desic<lb ed="#D" n="42" break="no"/>caretur. Sed haec eodem modo reprobantur.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e496">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Burgensis vero alia via procedit. Putat enim,
+                <lb ed="#D" n="44"/>quod elementum aquae a principio cooperiebat
+                <lb ed="#D" n="45"/>totam terram, eratque sphaericum sicut terra, &amp;
+                <lb ed="#D" n="46"/>quod centrum eius erat idem quod centrum terrae:
+                <lb ed="#D" n="47"/>sicut idem centrum habent duo circuli, quorum
+                <lb ed="#D" n="48"/>vnus in altero inclusus est, postea vero tertia die
+                (in<lb ed="#D" n="49" break="no"/>quit) vt terra maneret discooperta diuina sapientia
+                <lb ed="#D" n="50"/>sic disposuit, vt elementum aque seruando suam
+                ro<lb ed="#D" n="51" break="no"/>tunditatem naturalem haberet diuersum centrum a
+                <lb ed="#D" n="52"/>centro terrae. Sicut secundum Astrologos centrum
+                <lb ed="#D" n="53"/>aliquorum orbium planetarum est separatum a
+                <lb ed="#D" n="54"/>centro vniuersi, vnde tales orbes dicuntur
+                eccentri<lb ed="#D" n="55" break="no"/>ci, vt patet in 4. Almegisti. Hoc supposito explicat
+                <lb ed="#D" n="56"/>opus tertiae dici, dicens quod congregatio aquarum
+                <lb ed="#D" n="57"/>omnium in locum vnum nihil aliud est, quam
+                incli<lb ed="#D" n="58" break="no"/>hatio carum ad centrum ipsius aquae, sicut omnes
+                <lb ed="#D" n="59"/>partes terrae vbicunque sint inclinantur in centrum
+                <lb ed="#D" n="60"/>ipsius terrae, &amp; quod apparitio ipsius aridae non
+                <lb ed="#D" n="61"/>aliunde prouenit, nisi quia Deus toti elemento
+                <lb ed="#D" n="62"/>aquae alium locum deputauit, quam antea haberet.
+                <lb ed="#D" n="63"/>Probat hoc reprobando aliorum sententias,
+                maxi<lb ed="#D" n="64" break="no"/>me cas quas refert Diuus Thom. &amp; primo
+                qui<lb ed="#D" n="65" break="no"/>dem illam, quod terra praebuit aliquas partes
+                con<lb ed="#D" n="66" break="no"/>cauas, vbi aquae reciperentur. Nam elementum
+                <lb ed="#D" n="67"/>aquae est in decuplo maius quam elementum terrae,
+                <lb ed="#D" n="68"/>vt patet ex philosophia, ergo terra non habuit
+                ca<lb ed="#D" n="69" break="no"/>pacitatem recipiendi in concauitatibus suis tantam
+                <lb ed="#D" n="70"/>quantitatem aquae, quanta erat in superficie terrae,
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>quae erat fere quarta pars totius orbis secundum
+                <lb ed="#D" n="72"/>astronomos. Secundo reprobat illam sententiam de
+                <lb ed="#D" n="73"/>condensatione aquarum, quia aqua quantumuis
+                <lb ed="#D" n="74"/>condensata, qualis modo habetur excedit in
+                decu<lb ed="#D" n="75" break="no"/>plo quantitatem terrae, vrpatet ex Philosophia, vbi
+                <lb ed="#D" n="76"/>talem excessum tribuit Philisophus elemento
+                supe<lb ed="#D" n="77" break="no"/>riori respectu inferioris: &amp; sic sequitur idem
+                incon<lb ed="#D" n="78" break="no"/>ueniens, quod sequitur ex prima expositione.
+                Tan<lb ed="#D" n="79" break="no"/>dem relicit tertiam sententiam, quod aquae sint in
+                <lb ed="#D" n="80"/>maiorem altitudinem eleuatae, quia (inquit) in
+                Scri<lb ed="#D" n="81" break="no"/>ptura euntes ad mare dicuntur descendere, vt patet
+                <lb ed="#D" n="82"/>Psalm. 106: Tum quia aqua de sui naturam est fluida,
+                <lb ed="#D" n="83"/>ergo non potest habere in se partes alijs altiores.
+                <lb ed="#D" n="84"/>Tertio, quia nauigantes tempore tranquillitatis
+                <lb ed="#D" n="85"/>semper vident partes maris planas, vnde propter
+                <lb ed="#D" n="86"/>aequalitatem vocatur aequor. Potest autem haec
+                sen<lb ed="#D" n="87" break="no"/>tentia Burgensis probari ex eo, quod elementum
+                <lb ed="#D" n="88"/>aquae non est tam graue sicut elementum terrae,
+                er<lb ed="#D" n="89" break="no"/>go non debet habere idem centrum, sicut
+                ha<lb ed="#D" n="90" break="no"/>bet eandem grauitatem. Nam &amp; in elementis
+                <lb ed="#D" n="91"/>leuibus non est eadem sphaera vtriusque propter
+                <lb ed="#D" n="92"/>maiorem, vel minorem leuitatem, ergo idem erit
+                <lb ed="#D" n="93"/>hic.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e613">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Nihilominus neque haec sententia Burgen.
+                <lb ed="#D" n="95"/>vera est, eamque reprobat replica ad illam
+                additio<lb ed="#D" n="96" break="no"/>nem tribus argumentis, quae vide ibi. Et praeterea
+                <lb ed="#D" n="97"/>argumentor. Nam sequitur quod si aqua modo
+                <lb ed="#D" n="98"/>non habet idem centrum cum terra, sed efficit duas
+                <lb ed="#D" n="99"/>sphaeras, quod in Eclypsi lunae, quae causatur per
+                <lb ed="#D" n="100"/>interpositionem terrae &amp; aquae inter Solem &amp;
+                Lu<lb ed="#D" n="101" break="no"/>nam, appareret aliquando distinctio illa sphaerarum
+                <lb ed="#D" n="102"/>aquae &amp; solis. Vmbra enim &amp; corpus interiectum
+                <lb ed="#D" n="103"/>a quo causatur, eiusdem figurae sunt consequens
+                au<lb ed="#D" n="104" break="no"/>tem est contra experientiam. Nunquam enim in
+                <lb ed="#D" n="105"/>Eclypsi lunae conspicitur diuisio sphaerarum, sed
+                <lb ed="#D" n="106"/>solum conspiciuntur partes quaedam eleuatiores,
+                <lb ed="#D" n="107"/>nimirum vmbrae montium: ergo aqua non habet
+                <lb ed="#D" n="108"/>distinctum centrum a terra, nec cum illa efficit duas
+                <lb ed="#D" n="109"/>sphaeras. Probatur consequentia, nam in medio
+                ma<lb ed="#D" n="110" break="no"/>ri intra ipsam sphaeram aquarum reperiuntur
+                va<lb ed="#D" n="111" break="no"/>stissimae insulae quae sunt partes terrae, ergo ipsa
+                <lb ed="#D" n="112"/>aqua &amp; terra non efficiunt diuersas spheras: alias
+                <lb ed="#D" n="113"/>aliqua pars terrae maneret extra propriam sphaeram
+                <lb ed="#D" n="114"/>terrae.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e662">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Caietanus aliter procedit Putat n. quod terra
+                <lb ed="#D" n="116"/>nunquam realiter fuit aquis cooperta, sed tantum
+                <lb ed="#D" n="117"/>prius natura, ita quod ad congregationem aquarum
+                <lb ed="#D" n="118"/>non praecessit aliquis motus localis aut
+                condensatio<lb ed="#D" n="119" break="no"/>nis; sed quod Deus effecit effectum horum motuum,
+                <lb ed="#D" n="120"/>scilicet, ipsam congregationem sine ipsis motibus.
+                <lb ed="#D" n="121"/>Et quod dicitur, istos motus causare
+                congregatio<lb ed="#D" n="122" break="no"/>nem aquarum, eo modo quo dicimus
+                immutabilita<lb ed="#D" n="123" break="no"/>tem Dei esse rationem aeternitatis, quia si haec
+                cau<lb ed="#D" n="124" break="no"/>saretur, causaretur ab illa. Ita dicimus istos motus
+                <lb ed="#D" n="125"/>causasse congregationem aquarum: quia si ipsa
+                con<lb ed="#D" n="126" break="no"/>gregatio non fuisset facta a principio, fieret per istos
+                <lb ed="#D" n="127"/>motus. Et haec sententia potest probari, Nam terra
+                <lb ed="#D" n="128"/>postea debuit discooperiri aquis, ni hilque proderat
+                <lb ed="#D" n="129"/>eam antea aquis tegere, ergo.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e698">
+                <lb ed="#D" n="130"/><milestone ed="#D" unit="p" rend="indent"/> Sed contra hoc est quod D. Augustin. in
+                quae<lb ed="#D" n="131" break="no"/>stionibus noui &amp; veteris testamenti quaestio. 106.
+                <lb ed="#D" n="132"/>&amp; Basil. homilia 2. 3. &amp; quarta. Exam. &amp; D. Thom.
+                <lb ed="#D" n="133"/>de potentia. q. 4 artic. 11. ad 17. Rupertus, Strabus,
+                <lb ed="#D" n="134"/>Iunilius, Chrysostomus, Hugo de Sancto Victore
+                <lb ed="#D" n="135"/>contrarium expresse docent, quod scilicet, vere &amp;
+                <lb ed="#D" n="136"/>realiter aquis fuerit prius cooperta tota terra: nam
+                <lb ed="#D" n="137"/>propterea prius dicebatur quod terra erat
+                inuisi<lb ed="#D" n="138" break="no"/>bilis &amp; incomposita. Secundo, nam vt infra
+                dice<lb ed="#D" n="139" break="no"/>tur, verius putatur ista opera prima, creationis, &amp;
+                di<lb ed="#D" n="140" break="no"/>stinctionis, &amp; ornatus facta fuisse successiue in septem
+                <pb ed="#D" n="62"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>primis diebus. Tertio, quia hac ratione diciturt
+                <lb ed="#D" n="2"/>Iob 26. In fortitudine manus eius repente maria
+                <lb ed="#D" n="3"/>congregata sunt. Fortitudo autem Dei
+                manifesta<lb ed="#D" n="4" break="no"/>tur nobis per veras operationes: ergo fuit vera
+                con<lb ed="#D" n="5" break="no"/>gregatio aquarum. Quarto, quoniam Psal. 103.
+                di<lb ed="#D" n="6" break="no"/>citur: Abyssus sicut vestimentum amictus eius,
+                su<lb ed="#D" n="7" break="no"/>per montes stabunt aquae, ab increpatione tua
+                fu<lb ed="#D" n="8" break="no"/>gient. Vbi Caiet. ipse videtur retractare quod
+                <lb ed="#D" n="9"/>Genes. 1. dixerat: Nam quod dicitur abyssum esse
+                <lb ed="#D" n="10"/>vestimentum, significatur quod terra aliquando
+                <lb ed="#D" n="11"/>induta est aqua, aliquandoque illa expolianda ad
+                <lb ed="#D" n="12"/>instar vestium, quae non perpetuo tenentur.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e756">
+                Item
+                <lb ed="#D" n="13"/>in hoc quod dicitur: Ab increpatione tua fugient
+                <lb ed="#D" n="14"/>&amp;c. significatur hanc congregationem factam
+                fuis<lb ed="#D" n="15" break="no"/>se diuino imperio per motum aquarum: at
+                secun<lb ed="#D" n="16" break="no"/>dum sententiam Caietani nullus fuit motus aquae,
+                <lb ed="#D" n="17"/>nullum diuinum praeceptum illis hoc praecipiens
+                <lb ed="#D" n="18"/>&amp;c. ergo.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e772">
+                Confirmatur idem, nam Ecclesiastici39.
+                <lb ed="#D" n="19"/>de hac congregatione dicitur: In verbo eius stetit
+                <lb ed="#D" n="20"/>aqua sicut congeries: vbi hanc cogeriem fieri, Deo
+                <lb ed="#D" n="21"/>dicenti tribuitur non actioni solis, ergo. Vide Di.
+                <lb ed="#D" n="22"/>Thom. hic ad quartum.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e783">
+                <lb ed="#D" n="23"/><milestone ed="#D" unit="p" rend="indent"/> Alij dixerunt, quod in principio aliqua pars
+                <lb ed="#D" n="24"/>terrae erat quae non esset aquis cooperta, &amp; quod
+                <lb ed="#D" n="25"/>in hanc congregata est aqua, quae terram
+                habitabi<lb ed="#D" n="26" break="no"/>lem occupabat. Sed horum sententiam reprobat
+                <lb ed="#D" n="27"/>Augustinus lib. 1. de Genes. ad literam capit. 12. quia
+                <lb ed="#D" n="28"/>alias si aliquid terrae nudum maneret, vbi
+                congre<lb ed="#D" n="29" break="no"/>garentur aquae, iam prius arida apparebat, quod
+                <lb ed="#D" n="30"/>lest contra textum Genesis, vbi per congregationem
+                <lb ed="#D" n="31"/>aquarum dicitur apparituram aridam.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e807">
+                <lb ed="#D" n="32"/><milestone ed="#D" unit="p" rend="initial"/> Restat ergo vt sequamur aliquem ex modis
+                <lb ed="#D" n="33"/>dicendi, quos habet D. Tho. ad 2 Ex istis
+                ve<lb ed="#D" n="34" break="no"/>ro secundus modus dicendi, quod aqua erat velut
+                <lb ed="#D" n="35"/>nebula rarior &amp; postea congregatione densata: quae
+                <lb ed="#D" n="36"/>est expositio Hugonis de sancto Victore lib. de
+                Sa<lb ed="#D" n="37" break="no"/>cram. cap. 21. &amp; Magistri in 2. distinct. Lyrae,
+                Iu<lb ed="#D" n="38" break="no"/>nilij, Bedae, &amp; glo. ordin. &amp; Aug. I. de Genes. ad
+                <lb ed="#D" n="39"/>litteram c. 12. &amp; aliorum, non placet D. Tho. de
+                <lb ed="#D" n="40"/>potentia vbi supra. Primo, quia tunc non esset
+                ve<lb ed="#D" n="41" break="no"/>ra aqua, si formam vaporis assumpserat. Secundo,
+                <lb ed="#D" n="42"/>quia tunc occupasset locum aeris, &amp; sic idem
+                argu<lb ed="#D" n="43" break="no"/>mentum &amp; difficultas relinqueretur de aere, quod
+                <lb ed="#D" n="44"/>prius fuisset condensatus, &amp; postea rarefactus. Item
+                <lb ed="#D" n="45"/>currit argumentum factum ex Burgensi. Tertius
+                <lb ed="#D" n="46"/>vero modus dicendi, scilicet, quod terta potuit
+                ali<lb ed="#D" n="47" break="no"/>quas partes praebere concauas, quibus confluentes
+                <lb ed="#D" n="48"/>aquae reciperentur, approbatur ab Ambr. 3.
+                Exa<lb ed="#D" n="49" break="no"/>mer. cap. 3. &amp; a Seueriano, Lyra, Abulenti,
+                Iuni<lb ed="#D" n="50" break="no"/>lio, &amp; Augustino. I. de Genes. ad litteram c. 12. Beda,
+                <lb ed="#D" n="51"/>&amp; glo. ordin. super istum locum Genes. 1.
+                Congre<lb ed="#D" n="52" break="no"/>gentur aquae. Sed non placet D. Th. vbi supra. Quia
+                <lb ed="#D" n="53"/>per accidens videtur, quod terrae pars aliqua
+                lon<lb ed="#D" n="54" break="no"/>gius distet a centro, quam alia. In illa autem rerum
+                <lb ed="#D" n="55"/>formatione natura suum modum accepit, vt Augustinus.
+                <lb ed="#D" n="56"/>docet 6. de Genes. ad litteram c. 6. Et hoc etiam
+                <lb ed="#D" n="57"/>idem argumentum currit contra secundum
+                mo<lb ed="#D" n="58" break="no"/>dum dicendi: militat etiam contra istam
+                expositio<lb ed="#D" n="59" break="no"/>nem argumentum factum ex Burgensi.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e871">
+                <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="initial"/> Dicendum ergo ex D. Thom. hic &amp; Basilio, &amp;
+                <lb ed="#D" n="61"/>alijs, quod aquae maris in maiorem
+                altitudi<lb ed="#D" n="62" break="no"/>nem sunt eleuatae in loco, vbi sunt congregatae; &amp;
+                <lb ed="#D" n="63"/>sic reliquerunt terram discoopertam, aeremque
+                <lb ed="#D" n="64"/>quem ex illo loco expulerunt in locum vbi antea
+                <lb ed="#D" n="65"/>erant occupantes terram. Et sic modo aer circundat
+                <lb ed="#D" n="66"/>terram pro ea parte, quae antea aquis tegebatur.
+                <lb ed="#D" n="67"/>Eundem modum dicendi sequuntur Catherinus
+                <lb ed="#D" n="68"/>hic &amp; alij, de quo latius dubio sequenti, vbi
+                soluen<lb ed="#D" n="69" break="no"/>tur argumenta Burgensis.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e896">
+                <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Dico secundo, quod aqua isto tertio die accepit
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>grauitatem, &amp; labilitatem in suum locum, &amp; quam
+                <lb ed="#D" n="72"/>dam fluibilitatem, &amp; similiter proprietas aquae,
+                sci<lb ed="#D" n="73" break="no"/>licet, frigiditas, vel humiditas ei data est: terrae
+                ve<lb ed="#D" n="74" break="no"/>ro data est etiam sua firmitas &amp; siccitas. Probatur
+                <lb ed="#D" n="75"/>quoniam in opere distinctionis datae sunt corpori.
+                <lb ed="#D" n="76"/>bus simplicibus quaedam generales virtutes ad
+                vni<lb ed="#D" n="77" break="no"/>uersales effectus producendos, pra dicte autem
+                vir<lb ed="#D" n="78" break="no"/>tutes computantur istae, ergo. Doctrina est D. Th.
+                <lb ed="#D" n="79"/>in 2. dist. 14. vbi supra, Basilij, Ambrosij, &amp; D.
+                Au<lb ed="#D" n="80" break="no"/>gustin. 2. in Genes. cap. 7. &amp; lib. 3. capit. 20. De
+                <lb ed="#D" n="81"/>quo rursus infra iterum sermonem faciemus
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e928">
+                <lb ed="#D" n="82"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta ergo a principio facta
+                res<lb ed="#D" n="83" break="no"/>pondetur.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e936">
+                Ad primum respondet D. Thom.
+                <lb ed="#D" n="84"/>in 2. distinct. articul.. ad 2. quod cum in opere
+                <lb ed="#D" n="85"/>creationis non recepissent elementa proprietates
+                <lb ed="#D" n="86"/>aut pondera, quibus tenderent in aliqua loca
+                pro<lb ed="#D" n="87" break="no"/>pria, sed haec acceperint in opere distinctionis, &amp;
+                <lb ed="#D" n="88"/>propter haec pondera &amp; inclinationes dicantur esse
+                <lb ed="#D" n="89"/>intra vel extra proprium locum naturalem: ideo in
+                <lb ed="#D" n="90"/>principio temporis, quando a qua hanc grauitatem
+                <lb ed="#D" n="91"/>non habebat, non illi debebatur locus proprius.
+                <lb ed="#D" n="92"/>vnde licet fuerit super terram, non tamen ille
+                lo<lb ed="#D" n="93" break="no"/>cus erat illi naturalis, quia non habebat inclinatio.
+                <lb ed="#D" n="94"/>nem, per quam ad illum tenderet. Dicitur secundo,
+                <lb ed="#D" n="95"/>quod licet ille locus, quem habuit aqua a
+                princi<lb ed="#D" n="96" break="no"/>pio, fuisset illi naturalis secundum naturam
+                parti<lb ed="#D" n="97" break="no"/>cularem, quia tamen propter bonum vniuersi &amp;
+                <lb ed="#D" n="98"/>mixtorum, ad quem ordinantur elementa,
+                opor<lb ed="#D" n="99" break="no"/>tuit aquam secedere, ideo modo etiam manet sine
+                <lb ed="#D" n="100"/>violentia in loco sibi connaturali, vt est pars
+                vni<lb ed="#D" n="101" break="no"/>uersi; nam partes non inclinantur violenter ad
+                bo<lb ed="#D" n="102" break="no"/>num totius, etiam si talis inclinatio sit contra
+                par<lb ed="#D" n="103" break="no"/>ticularem naturam eius.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e982">
+                Ad confirmationem patet
+                <lb ed="#D" n="104"/>per supra dicta. Nam vel non sunt condensatae, vel
+                <lb ed="#D" n="105"/>illa conden satio est illi naturalis, vt est pars
+                vniuer<lb ed="#D" n="106" break="no"/>si, &amp; ordinatur ad bonum totius.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e992">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum negatur consequentia, quia
+                di<lb ed="#D" n="108" break="no"/>stinctio caeli non infert distinctionem aeris,
+                <lb ed="#D" n="109"/>quia fit secundum diuersas virtutes &amp; qualitates,
+                <lb ed="#D" n="110"/>neque ornatus aquae infert ornatum terrae eadem
+                <lb ed="#D" n="111"/>ratione: at vero distinctio aquae penes locum infert
+                <lb ed="#D" n="112"/>distinctionem terrae. Ex hoc enim quod aqua
+                ma<lb ed="#D" n="113" break="no"/>neat separata, manet etiam terra separata, quia
+                <lb ed="#D" n="114"/>hoc quod est separari, dicit relationem ad alterum,
+                <lb ed="#D" n="115"/>ita quod vnum non potest separari, nisi alterum
+                se<lb ed="#D" n="116" break="no"/>paretur, &amp; ideo oportuit simul vtrumque distingui.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1017">
+                <lb ed="#D" n="117"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondet Iunilius, Augustinus &amp;
+                <lb ed="#D" n="118"/>glos, ordina. quod appellantur maria &amp;
+                congrega<lb ed="#D" n="119" break="no"/>tiones aquarum in numero plurali propter
+                multi<lb ed="#D" n="120" break="no"/>modos sinus, qui secundum diuersas regiones
+                va<lb ed="#D" n="121" break="no"/>ria nomina sortiuntur. Dicitur vero locus vnus,
+                <lb ed="#D" n="122"/>quia in terris omnia haec maria &amp; aquarum
+                venz<lb ed="#D" n="123" break="no"/>continuantur per locos subrerraneos. Quot autem
+                <lb ed="#D" n="124"/>commoda &amp; venustates vniuersi ex his sequantur,
+                <lb ed="#D" n="125"/>enumerat elegantissime Ambr. hom. 3. Examer. c5.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b1u3bo-Dd1e1041">
+              <head xml:id="dbzsth-b1u3bo-Hd1e1043">Dubium 2</head>
+              <head xml:id="dbzsth-b1u3bo-Hd1e1045" type="question-title">An aqua sit elevatior terra, an vero terra sit altior aquis et mari</head>
+              <p xml:id="dbzsth-b1u3bo-d1e1048">
+                <lb ed="#D" n="126"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo, circa solutionem ad
+                secun<lb ed="#D" n="127" break="no"/>dum; an aqua sit eleuatior terra, an vero
+                ter<lb ed="#D" n="128" break="no"/>ra sit altior aquis &amp; mari?
+                <lb ed="#D" n="129"/>Videtur hoc secundum. Primo, quia in
+                Scriptu<lb ed="#D" n="130" break="no"/>ris euntes in mare dicuntur descendere, vnde Plal.
+                <lb ed="#D" n="131"/>106. dicitur. Qui descendunt mare in nauibus &amp;c.
+                <lb ed="#D" n="132"/>Et de Iona eunte in mare dicitur, quod descendit
+                <lb ed="#D" n="133"/>Ioppem, ad mare scilicet. Item psal. 23. dicitur:
+                <lb ed="#D" n="134"/>Domini est terra &amp; plenitudo eius, orbis terrarum
+                <lb ed="#D" n="135"/>&amp;c. Quia ipse super maria fundauit eum &amp;c. &amp;
+                <lb ed="#D" n="136"/>psal. 135. Qui fundauit terram super aquas. Et
+                prae<lb ed="#D" n="137" break="no"/>terea quia ostia, termini, &amp; vectes, quibus Deus
+                <lb ed="#D" n="138"/>circundedit mare, vt dicitur Iob 38. &amp; Hyerem. 5. vi.
+                <lb ed="#D" n="139"/>dentur esse in terra eleuatiores ipso mari, quae non
+                <lb ed="#D" n="140"/>sinunt illud transire fines suos, ergo.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1084">
+                <pb ed="#D" n="63"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Probatur secundo ratione Caietani desumptas
+                <lb ed="#D" n="2"/>ex Psal. 23. &amp; 15. &amp; Genes. 1. Alias flumina &amp;
+                ma<lb ed="#D" n="3" break="no"/>ria fluerunt super terram, &amp; mouerentur operire
+                <lb ed="#D" n="4"/>eam: quia naturalis motus aquae est in decliuiorem
+                <lb ed="#D" n="5"/>locum, ergo si terra non est altior, aquae maris
+                con<lb ed="#D" n="6" break="no"/>uerterentur operire terram.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1105">
+                <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> Tertio, quoniam alias motus &amp; fluxus
+                fluuio<lb ed="#D" n="8" break="no"/>rum a terra in mare esset violentus; nam aquae non
+                <lb ed="#D" n="9"/>est proprium ascendere sed descendere, constat
+                ve<lb ed="#D" n="10" break="no"/>ro quod a terra ascendunt ad mare ergo.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1118">
+                <lb ed="#D" n="11"/><milestone ed="#D" unit="p" rend="indent"/> Quarto, quoniam insulae quae sunt in medio
+                ma<lb ed="#D" n="12" break="no"/>ri sunt eleuatiores ipsis aquis, alias non appareret
+                <lb ed="#D" n="13"/>terta in medio mari, nam quo mare plus distaret a
+                <lb ed="#D" n="14"/>continente, esset eleuntius, &amp; sic magis operiret
+                <lb ed="#D" n="15"/>terram.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1132">
+                <lb ed="#D" n="16"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio variae sunt sententiae Doctorum.
+                <lb ed="#D" n="17"/>Aliqui enim putant terram esse multo
+                eleuatio<lb ed="#D" n="18" break="no"/>rem quam mare. Ita Chrysosto. homilia 9. ad
+                po<lb ed="#D" n="19" break="no"/>pulum &amp; alibi saepe. Caieta. Genes. 1. Psal. 23 &amp; 103
+                <lb ed="#D" n="20"/>Augustin. Eugubin. in sua Cosmopcia in illud cap.
+                <lb ed="#D" n="21"/>1. Genes. Congregentur aquae. Idem sentiunt
+                <lb ed="#D" n="22"/>omnes illi, quos supra referebamus asserere
+                con<lb ed="#D" n="23" break="no"/>gregationem istam aquarum fieri per hoc quod
+                ter<lb ed="#D" n="24" break="no"/>ra eleuata praebuit quasdam concauitates, vbi aqua
+                <lb ed="#D" n="25"/>reciperetur.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1157">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="indent"/> Alij vero non asserunt absolute terram esse
+                ele<lb ed="#D" n="27" break="no"/>uatiprem aqua, sed dicunt quod aqua &amp; terra
+                fa<lb ed="#D" n="28" break="no"/>ciunt duas soheras quoad aliquam partem se
+                inter<lb ed="#D" n="29" break="no"/>secantes, &amp; tunc dicunt, quod illa pars terrae quae
+                <lb ed="#D" n="30"/>proxima est spherae aquae est eleuatior, quam ipsa
+                <lb ed="#D" n="31"/>ripa maris, at vero ipsum mare quia seruat suam
+                <lb ed="#D" n="32"/>rotunditatem &amp; figuram sphericam, ideo
+                (in<lb ed="#D" n="33" break="no"/>quiunt) quod quo plus a terra distat plus in altum
+                <lb ed="#D" n="34"/>eleuatur, &amp; sic remanet altius terra; &amp; propter hoc
+                <lb ed="#D" n="35"/>(inquiunt) non conuertitur operire terram, quia
+                <lb ed="#D" n="36"/>partes terrae proximae mari sunt prominentiores
+                <lb ed="#D" n="37"/>ipso mari. Ira tenet Burgen. in additio. ad 1.
+                ca<lb ed="#D" n="38" break="no"/>pitu. Genes. Alij absolute asserunt aquas maris esse
+                <lb ed="#D" n="39"/>eleuatiores terra discooperta, non descendere
+                ve<lb ed="#D" n="40" break="no"/>ro ad operiendam terram, quia naturale est aquae
+                <lb ed="#D" n="41"/>conficere figuram circularem, vt patet in guttis
+                <lb ed="#D" n="42"/>herbarum. Vnde sicut in herbis pars superior
+                <lb ed="#D" n="43"/>aquae, vt conseruet figuram circularem, non
+                des<lb ed="#D" n="44" break="no"/>cendit licet sit grauis: ita mare vt conseruet figuram
+                <lb ed="#D" n="45"/>circularem non descendit. Secundo (inquiunt) hoc
+                <lb ed="#D" n="46"/>prouenire ex eo quod in aqua est duplex appetitus,
+                <lb ed="#D" n="47"/>alter particularis ad sui conseruationem, &amp; hic est
+                <lb ed="#D" n="48"/>descendere: alter ad bonum vniuersi, cuius ratione
+                <lb ed="#D" n="49"/>aqua maris non descendit, ne destruat ea quae
+                gi<lb ed="#D" n="50" break="no"/>gnuntur super terram, quemadmodum ctiam asia
+                <lb ed="#D" n="51"/>elementa feruntur motibus contra suam
+                particula<lb ed="#D" n="52" break="no"/>rem naturam, ne detur vacuum
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1219">
+                <lb ed="#D" n="53"/><milestone ed="#D" unit="p" rend="initial"/> Nihilominus sit conclusio. Simpliciter
+                loquen<lb ed="#D" n="54" break="no"/>do est verum, quod elementum aquae est
+                su<lb ed="#D" n="55" break="no"/>perius &amp; eleuatius, quam terra discooperta. Haec
+                <lb ed="#D" n="56"/>conclusio est D. Thom. hic ad secundum, &amp; Psal.
+                <lb ed="#D" n="57"/>32. in illud. Congregans sicut in vtre aquas maris.
+                <lb ed="#D" n="58"/>Eandem conclusionem expresse docet D. August.
+                <lb ed="#D" n="59"/>2. de Genes. ad literam cap. 1. &amp; Basil. homilia 4
+                <lb ed="#D" n="60"/>Examer. Cacherinus Genes. 1. &amp; alij plurimi. Et
+                <lb ed="#D" n="61"/>probatur primo ex illo Psal. 103 Fundasti terram
+                <lb ed="#D" n="62"/>super stabilitatem suam, abyssus sicut vestimentum
+                <lb ed="#D" n="63"/>amictus eius, super montes stabunt aquae idest,
+                <lb ed="#D" n="64"/>erunt eleuatiores montibus. Et statim subditur:
+                <lb ed="#D" n="65"/>Terminum posuisti, quem non transgredientur,
+                <lb ed="#D" n="66"/>neque conuertentur operire terram. Cui consonat
+                <lb ed="#D" n="67"/>Hierem. C. 5. Posui arenam terminum maris
+                praece<lb ed="#D" n="68" break="no"/>ptum sempiternum quod non praeteribit, &amp;
+                com<lb ed="#D" n="69" break="no"/>mouebuntur &amp; non poterunt, intumescent fluctus
+                <lb ed="#D" n="70"/>cius, &amp; non transibunt illud: Et illud Iob38. Posui
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>vectem &amp; ostra, &amp; dixi, Hucusque peruenies. &amp;
+                <lb ed="#D" n="72"/>hic confringes tumentes fluctus. Quibus locis
+                in<lb ed="#D" n="73" break="no"/>nuitur mare eleuatius terra, &amp; ordinatione diuina
+                <lb ed="#D" n="74"/>fieri supra id quod natura rei postulat, vt non
+                <lb ed="#D" n="75"/>transgrediatur terminos suos &amp; operiat terram.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1275">
+                <lb ed="#D" n="76"/>Item Psal 33. dicitur: Congregans sicut in vtre aquas
+                <lb ed="#D" n="77"/>maris. A qua in vtre habet tumorem &amp; eleuationem,
+                <lb ed="#D" n="78"/>non tamen defluit, quia detinetur- a pelle veris: bic
+                <lb ed="#D" n="79"/>aqua in mari habet eleuationem, &amp; tamen non
+                de<lb ed="#D" n="80" break="no"/>fluit, quia virtute diuina continetur. Psal. etiam 68.
+                <lb ed="#D" n="81"/>dicitur: Veni in altitudinem maris; quo significatur
+                <lb ed="#D" n="82"/>mare esse eleuatius.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1293">
+                Item Ecclesiastici 59. dicitur: In
+                <lb ed="#D" n="83"/>verbo enim eius stetit aqua quasi congeries. Quem
+                <lb ed="#D" n="84"/>locum glos. ordina. intelligit de hac congregatione
+                <lb ed="#D" n="85"/>aquarum a principio facta, quae dicitur stare sicut.
+                <lb ed="#D" n="86"/>congeries, quia eleuatior est sicut quidam cumulus.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1305">
+                <lb ed="#D" n="87"/>Secundo probatur rationibus. Ecclesiastici 1. dicitur:
+                <lb ed="#D" n="88"/>Omnia flumina intrant in mare, &amp; mare non
+                re<lb ed="#D" n="89" break="no"/>dundat, ad locum vnde exeunt flumina
+                reuerten<lb ed="#D" n="90" break="no"/>tur vt iterum fluant. Sed nisi aqua maris esset
+                eleua<lb ed="#D" n="91" break="no"/>tior terra discooperta, non posset peruenire ad
+                lo<lb ed="#D" n="92" break="no"/>cum terrae discoopertae, quia tunc ascenderet aqua
+                <lb ed="#D" n="93"/>ad locum superiorem eo, a quo primo deriuatur,
+                <lb ed="#D" n="94"/>quod est impossibile; tantum enim ascendit aqua
+                <lb ed="#D" n="95"/>per meatus &amp; venas quantum prius descendit, &amp;
+                <lb ed="#D" n="96"/>non plus, vt testatur experientia, ergo aqua matis
+                <lb ed="#D" n="97"/>eleuatior est terra discooperta. Secundo,
+                Elemen<lb ed="#D" n="98" break="no"/>tum aquae est hobilius quam terra, habetque
+                mino<lb ed="#D" n="99" break="no"/>rem grauitatem, ergo debetur ei locus altior &amp;
+                e<lb ed="#D" n="100" break="no"/>minentior: Vidimus enim in libris de generatione,
+                <lb ed="#D" n="101"/>elementis sua loca assignari superiora vel inferiora
+                <lb ed="#D" n="102"/>secundum suam dignitatem &amp; grauitatem vel
+                leui<lb ed="#D" n="103" break="no"/>tatem, Tertio, Nam (vt patet) ex eisdem libris
+                <lb ed="#D" n="104"/>de generatione elementum aquae multo maius est,
+                <lb ed="#D" n="105"/>quam elementum terrae, ita vt in duplo illius
+                quan<lb ed="#D" n="106" break="no"/>titas excedat istius dimensionem: si autem aqua
+                <lb ed="#D" n="107"/>maris non esset eleuatior contineretur in cauernis
+                <lb ed="#D" n="108"/>terrae, &amp; subinde esset minoris extensionis.
+                Quar<lb ed="#D" n="109" break="no"/>to, quia alias terra &amp; aqua essent violenter in suis
+                <lb ed="#D" n="110"/>locis: terra enim vt grauior niteretur descendere,
+                <lb ed="#D" n="111"/>&amp; aqua, vtpote minus grauis, &amp; quae suapte natura
+                <lb ed="#D" n="112"/>postulat esse supra terram, niteretur ascendere, &amp;
+                <lb ed="#D" n="113"/>sic haec duo violenta essent perpetua. Dixi
+                simplici<lb ed="#D" n="114" break="no"/>ter loquendo, nam de aliquibus partibus terrae,
+                vt<lb ed="#D" n="115" break="no"/>pote montibus, qui saepe circundant oram maris,
+                <lb ed="#D" n="116"/>nullum erit inconueniens asserere, quod sint
+                eleua<lb ed="#D" n="117" break="no"/>tiora ipsa ripa maris.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1375">
+                <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="initial"/> Ex hoc patet ad primum a principio factum,
+                <lb ed="#D" n="119"/>nam respectu horum montium &amp; ipsius ripae
+                <lb ed="#D" n="120"/>maris euntes in mare dicuntur descendere, &amp;
+                dici<lb ed="#D" n="121" break="no"/>tur etiam quod terra fundata est super aquas, quia
+                <lb ed="#D" n="122"/>secundum aliquas partes montuosas, proximas
+                ma<lb ed="#D" n="123" break="no"/>ris, supereminet aquis, quae sunt in littore maris,
+                <lb ed="#D" n="124"/>vel Super, idem significat quod iuxta, co modo
+                <lb ed="#D" n="125"/>quo dicitur quod Normania est super marc
+                Occa<lb ed="#D" n="126" break="no"/>num, &amp; Parisius super Sequanam, &amp; Hispalis
+                su<lb ed="#D" n="127" break="no"/>per Betim, id est iuxta. Per primam etiam
+                explica<lb ed="#D" n="128" break="no"/>tionem patet, quomodo mari ponantur montes
+                <lb ed="#D" n="129"/>tanquam terminus &amp; vectes: nam sunt superiores
+                <lb ed="#D" n="130"/>aquis litteris non altitudine maris. Licet illud alio
+                <lb ed="#D" n="131"/>modo possit intelligi, quod scilicet, diuina id
+                fa<lb ed="#D" n="132" break="no"/>ctum sit prouidentia distribuente vnicuique
+                pro<lb ed="#D" n="133" break="no"/>priam inclinationem, &amp; pondus, vt contineatur in
+                <lb ed="#D" n="134"/>suo proprio loco, &amp; non transgrediatur illum.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1415">
+                <lb ed="#D" n="135"/><milestone ed="#D" unit="p" rend="indent"/> Per hoc etiam patet ad tertium. Nam licet sit
+                <lb ed="#D" n="136"/>proprium aque fluere in locum decliuiorem, id
+                in<lb ed="#D" n="137" break="no"/>telligitur de loco sibi connaturali, terra vero non
+                <lb ed="#D" n="138"/>est locus connaturalis &amp; proprius aquae, &amp; ideo
+                <lb ed="#D" n="139"/>non mouetur ad illum: eo vel maxime quod
+                pro<lb ed="#D" n="140" break="no"/>pter bonum vniuersi continetur intra proprios
+                <pb ed="#D" n="64"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>limites ne mixta omnia confundat. Vide de hoc
+                <lb ed="#D" n="2"/>D. Thom. hic ad quartum.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1440">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod vt aqua
+                na<lb ed="#D" n="4" break="no"/>turaliter ascendat satis est, quod descenderit e loco
+                <lb ed="#D" n="5"/>tam sublimi, &amp; eleuato sicut ille ad quem ascendit,
+                <lb ed="#D" n="6"/>&amp; quia omnia flumina per loca subrerranea
+                egre<lb ed="#D" n="7" break="no"/>diuntur, &amp; descendunt e mari, quod est altius, ideo
+                <lb ed="#D" n="8"/>naturaliter illuc etiam ascendunt.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1457">
+                <lb ed="#D" n="9"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum respondetur, quod illa pars licet
+                <lb ed="#D" n="10"/>sit altior littore cireundante ipsam insulam, &amp;
+                pro<lb ed="#D" n="11" break="no"/>pter hoc possit conspici, est tamen decliuior &amp;
+                hu<lb ed="#D" n="12" break="no"/>milior altitudine ipsa medij pelagi.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1469">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="initial"/> Circa solutionem ad quintum nota, quod per
+                <lb ed="#D" n="14"/>regulam illam scripturae de anticipatione, qua
+                <lb ed="#D" n="15"/>multa quae postmodum contingunt, dicuntur vel
+                <lb ed="#D" n="16"/>narrantur ante facta, potest explicari illud de terra.
+                <lb ed="#D" n="17"/>Nam vocata est a Moyse sub nomine isto terra,
+                an<lb ed="#D" n="18" break="no"/>tequam a Deo illi tale nomen imponeretur, quia
+                <lb ed="#D" n="19"/>sciebat Moyses tempore quo scripsit sic vocari, licet
+                <lb ed="#D" n="20"/>tale nomen fuerit inditum post creationem eius,
+                <lb ed="#D" n="21"/>quam tunc referebat: sicut in alijs multis rebus
+                <lb ed="#D" n="22"/>videmus contigisse. Vocantur enim nomine
+                <lb ed="#D" n="23"/>quod postea illis imponitur, quia tempore, quo
+                <lb ed="#D" n="24"/>liber sacer scribebatur, iam illud nomen erat
+                com<lb ed="#D" n="25" break="no"/>mune verbi gratia tepore Noe aliqua animalia
+                vo<lb ed="#D" n="26" break="no"/>cantur munda aliqua immunda, non quia tunc
+                ta<lb ed="#D" n="27" break="no"/>lia erant, sed quia tempore Moysi sic appellata sunt.
+                <lb ed="#D" n="28"/>Item nam Genes. 31. imponitur nomen Galaad. Item
+                <lb ed="#D" n="29"/>Genes. 21. Puteo cuidam imponitur nomen
+                Bersa<lb ed="#D" n="30" break="no"/>bec. Sed antequam imponatur illi hoc nomen
+                <lb ed="#D" n="31"/>eodem nomine compellatur. Item Gene. 26.
+                ciui<lb ed="#D" n="32" break="no"/>tati Luza imponitur nomen Bethel. Tandem Iosue
+                <lb ed="#D" n="33"/>scilicet imponitur cuidam loco nomen Galgala: Et
+                ta<lb ed="#D" n="34" break="no"/>men capitu. 4, videmus eodem nomine vocatum
+                <lb ed="#D" n="35"/>esse locum illum. Et Genes. 14. fit mentio oppidi
+                <lb ed="#D" n="36"/>Segor, cum tamen cap. 19. Illi primum sit
+                imposi<lb ed="#D" n="37" break="no"/>tum tale nomen.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1528">
+                <lb ed="#D" n="38"/><milestone ed="#D" unit="p" rend="initial"/> Circa illud quod habet D. Thom. in eadem
+                <lb ed="#D" n="39"/>solutione, quod vocatur terra a principali
+                <lb ed="#D" n="40"/>proprietate, scilicet, ariditate &amp; siccitate.
+                Notan<lb ed="#D" n="41" break="no"/>dum, quod licet nos lib. 2. de generatione cap. 3.
+                <lb ed="#D" n="42"/>q. 2. conclusione 5. dixerimus terram vindicasse sibi
+                <lb ed="#D" n="43"/>in summo frigiditatem non siccitatem; id tamen ita
+                <lb ed="#D" n="44"/>sentimus esse verum, vt &amp; oppositum censeamus
+                <lb ed="#D" n="45"/>non carere aliqua probabilitate, quod scilicet,
+                ter<lb ed="#D" n="46" break="no"/>ra sit in summo sicca, Hoc autem ideo hic aduerto,
+                <lb ed="#D" n="47"/>quia ita docent Ambro. Basilius, Rupertus super
+                <lb ed="#D" n="48"/>istum locum, quod eius propria qualitas est summa
+                <lb ed="#D" n="49"/>ariditas, sicut homini propria est risibilitas, &amp; quod
+                <lb ed="#D" n="50"/>ab ilia qualitate sibi maxime propria vocata est
+                a<lb ed="#D" n="51" break="no"/>rida.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div xml:id="dbzsth-b1u3bo-Dd1e1566">
+          <head xml:id="dbzsth-b1u3bo-Hd1e1568">Articulus 2</head>
+          <head xml:id="dbzsth-b1u3bo-Hd1e1570" type="question-title">Utrum plantarum productio convenienter tertia die facta legatur</head>
+          <p xml:id="dbzsth-b1u3bo-d1e1573">
+            <lb ed="#D" n="52"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="53"/>Vtrum plantarum productio
+            con<lb ed="#D" n="54" break="no"/>uenienter tertia die facta
+            <lb ed="#D" n="55"/>legatur?
+          </p>
+          <div xml:id="dbzsth-b1u3bo-Dd1e1584">
+            <head xml:id="dbzsth-b1u3bo-Hd1e1586">Summa textus</head>
+            <p xml:id="dbzsth-b1u3bo-d1e1588">
+              <lb ed="#D" n="56"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-b1u3bo-d1e1593">
+              <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio est affirmatiua. Probatur, nam tertia
+              <lb ed="#D" n="58"/>die debet formari terra: sed in terra erat duplex
+              in<lb ed="#D" n="59" break="no"/>formitas: altera, quia erat inuisibilis, vtpote aquis
+              cooper<lb ed="#D" n="60" break="no"/>ta, altera quod erat vacua, &amp; non habens decorem
+              debi<cb ed="#D" n="b"/><lb ed="#D" n="61" break="no"/>tum prouenientem sibi ex plantis cam vestientibus? erg
+              <lb ed="#D" n="62"/>sicut tentia die remota est prima informitas, per hoc quod
+              <lb ed="#D" n="63"/>aquis in vnum locum congregatis apparuit arida, ita
+              de<lb ed="#D" n="64" break="no"/>buit remoueri secunda informitas per hoc quod protulit
+              ter<lb ed="#D" n="65" break="no"/>ra herbam virentem.
+            </p>
+            <p xml:id="dbzsth-b1u3bo-d1e1617">
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Probabile est, quod planta tantum
+              <lb ed="#D" n="67"/>sunt producta tertia die causaliter, &amp; probabile est quod
+              <lb ed="#D" n="68"/>sunt productae actu. Primum probat autoritate August. 5.
+              <lb ed="#D" n="69"/>de Genes. ad literam cap. 5. &amp; lib. 8. cap. 3. ita asserentis,
+              <lb ed="#D" n="70"/>quia dicitur Genes. 2. Istae sunt generationes cali &amp; terre
+              <lb ed="#D" n="71"/>&amp;c. omnema herbam regionis priusquam germinaret,
+              er<lb ed="#D" n="72" break="no"/>go herba facta est causaliter in terra, alias non esset facta
+              an<lb ed="#D" n="73" break="no"/>tequam germinaret. Secundo, quia in primis diebus
+              condi<lb ed="#D" n="74" break="no"/>dit Deus res causaliter, ergo non produxit illas actu &amp;x
+              ter<lb ed="#D" n="75" break="no"/>ra, quia hoc pertinet ad opus propagationis, quod nonest
+              fa<lb ed="#D" n="76" break="no"/>ctum illis diebus. Secunda vero pars probatur, nam
+              produ<lb ed="#D" n="77" break="no"/>ctio specierum pertinet ad primum opus dici, licet
+              propagi<lb ed="#D" n="78" break="no"/>tio earum pertineat ad rerum administrationem, ergo tunc
+              <lb ed="#D" n="79"/>primo factae sunt plantae actu. Illud autem:
+              Antequamge<lb ed="#D" n="80" break="no"/>minaret: intelligitur, id est, antequam ex similibus
+              simlu<lb ed="#D" n="81" break="no"/>producerentur.
+            </p>
+          </div>
+          <div xml:id="dbzsth-b1u3bo-Dd1e1656">
+            <head xml:id="dbzsth-b1u3bo-Hd1e1658">Commentarium</head>
+            <p xml:id="dbzsth-b1u3bo-d1e1660">
+              <lb ed="#D" n="82"/>COMMENTARIVM.
+            </p>
+            <div xml:id="dbzsth-b1u3bo-Dd1e1665">
+              <head xml:id="dbzsth-b1u3bo-Hd1e1667">Dubium 1</head>
+              <head xml:id="dbzsth-b1u3bo-Hd1e1669" type="question-title">Utrum prima conclusio sit vera</head>
+              <p xml:id="dbzsth-b1u3bo-d1e1672">
+                <lb ed="#D" n="83"/><milestone ed="#D" unit="p" rend="initial"/> Circa primam conclusionem. Dubitatur,
+                <lb ed="#D" n="84"/>ytrum illa sit vera? Pro parte negatiua
+                argui<lb ed="#D" n="85" break="no"/>tur primo. Nam Genes. 2. dicitur eadem die
+                produ<lb ed="#D" n="86" break="no"/>ctum esse caelum &amp; terram &amp; omnem herbam
+                re<lb ed="#D" n="87" break="no"/>gionis, omneque virgultum agri; sed caelum &amp;
+                ter<lb ed="#D" n="88" break="no"/>ram non creauit Deus tertia die, sed ante omnem
+                <lb ed="#D" n="89"/>diem, ergo &amp; plantas. Confirmatur. Paradisus
+                plan<lb ed="#D" n="90" break="no"/>tatus est ab initio mundi, vt habetur Genes. 2. &amp;
+                ta<lb ed="#D" n="91" break="no"/>men eius productio pertinet ad productionem
+                her<lb ed="#D" n="92" break="no"/>barum &amp;c. ergo illa productio non fuit facta
+                <lb ed="#D" n="93"/>tertia die.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1699">
+                <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. In prima rerum conditione (iuxta
+                sen<lb ed="#D" n="95" break="no"/>tentiam Augustini saepe allatam supra) non
+                debe<lb ed="#D" n="96" break="no"/>mus attendere, quid valeat Dei omnipotentia, sed
+                <lb ed="#D" n="97"/>quid rerum natura poscat; postulat autem ordo
+                na<lb ed="#D" n="98" break="no"/>turalis, vt Sol prius quam herbae producatur: (etenim
+                <lb ed="#D" n="99"/>ille est causa omnium arborum fructuum &amp;
+                herba<lb ed="#D" n="100" break="no"/>rum, vt probat Arist. 2. de gener.) ergo.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1718">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Tertio, Ad opus ornatus pertinet producere in
+                <lb ed="#D" n="102"/>rebus virtutes, ad particulares quosdam effectus;
+                <lb ed="#D" n="103"/>vnde licet Sol &amp; stellae communem virtutem
+                illu<lb ed="#D" n="104" break="no"/>minandi acceperint primo die, dicuntur tamen
+                <lb ed="#D" n="105"/>quarto die produci, licet sint fixae immobiliter, vel
+                <lb ed="#D" n="106"/>partes ipsius caeli, quia datae sunt eis quaedam
+                <lb ed="#D" n="107"/>virtutes speciales ad aliquos particulares effectus.
+                <lb ed="#D" n="108"/>Doctrina est quam super. citauimus ex D. Thom.
+                er<lb ed="#D" n="109" break="no"/>go similiter virtus producendi lignum pomiferum
+                <lb ed="#D" n="110"/>faciens semen &amp; fructum iuxta genus suum (cum
+                <lb ed="#D" n="111"/>hoc arguat virtutem ad particulares &amp; distinctos
+                <lb ed="#D" n="112"/>effectus) pertinebit ad opus ornatus, &amp; non ad
+                <lb ed="#D" n="113"/>tertiam diem neque ad opus distinctionis.
+                Confir<lb ed="#D" n="114" break="no"/>matur. Nam Genes. 3. dicitur: Igitur perfecti sunt
+                <lb ed="#D" n="115"/>caeli &amp; terra &amp; omnis ornatus eorum; per quem
+                or<lb ed="#D" n="116" break="no"/>natum terrae communiter Doctores intelligunt
+                ar<lb ed="#D" n="117" break="no"/>bores &amp; plantas. Ira Caietanus Aloysius, &amp;
+                Am<lb ed="#D" n="118" break="no"/>brosius 3. Examer. cap. 8. &amp; Chrysost. homilia 5.
+                <lb ed="#D" n="119"/>&amp; 6. in Genes. &amp; Rupertus lib. 1. in Genes. cap. 37.
+                <lb ed="#D" n="120"/>circa principium. &amp; lib. 2. cap. 25. docent
+                germina<lb ed="#D" n="121" break="no"/>tionem herbarum esse ornatum terrae. Idem docet
+                <lb ed="#D" n="122"/>Seuerianus. Confirmatur secundo. Quoniam per
+                <lb ed="#D" n="123"/>opus distinctionis distinguitur vnum corpus
+                sim<lb ed="#D" n="124" break="no"/>plex ab aliis, vt patet per lucem, per
+                firmamen<lb ed="#D" n="125" break="no"/>tum, per diuisionem aquarum, &amp;c. at per
+                productio<lb ed="#D" n="126" break="no"/>nem arborum non apparet quomodo distinguatur
+                <pb ed="#D" n="65"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>vnum simplex corpus ab alio, ergo illa productio
+                <lb ed="#D" n="2"/>non pertinet ad opus distinctionis.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1788">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="indent"/> Quarto, Quia Scriptura dicit, Terra germinet
+                <lb ed="#D" n="4"/>herbam virentem &amp; facientem semen &amp; lignum
+                <lb ed="#D" n="5"/>pomiferum faciens fructum iuxta genus suum: &amp;
+                <lb ed="#D" n="6"/>postea subditur: Protulitque terra herbam
+                viren<lb ed="#D" n="7" break="no"/>tem &amp;c. Constat autem primo, quod terra non
+                <lb ed="#D" n="8"/>potest ista actiue producere, quia hoc Gen. 2.
+                attri<lb ed="#D" n="9" break="no"/>buitur soli Deo, sicut &amp; productio caeli, nam
+                dici<lb ed="#D" n="10" break="no"/>tur: In die qua produxit Deus caelum &amp; terram &amp;
+                <lb ed="#D" n="11"/>omne virgultum agri &amp;c. Et rursus: Plantauerat
+                <lb ed="#D" n="12"/>autem Dominus paradisum voluptatis,
+                produxit<lb ed="#D" n="13" break="no"/>que Dominus Deus de humo omne lignum
+                pul<lb ed="#D" n="14" break="no"/>chrum visu, &amp; ad vescendum suaue, quod
+                secun<lb ed="#D" n="15" break="no"/>dum veriorem explicationem dicitur per
+                recapitu<lb ed="#D" n="16" break="no"/>lationem, vt repetatur productio omnium
+                arbo<lb ed="#D" n="17" break="no"/>rum tertia die facta. At propter similem modum
+                <lb ed="#D" n="18"/>loquendi diximus supra, Deum sine causa media
+                <lb ed="#D" n="19"/>discooperuisse terram, &amp; per se solum congregasse
+                <lb ed="#D" n="20"/>maria: ergo idem dicendum est hic. Et sic non
+                po<lb ed="#D" n="21" break="no"/>test dici, vt ait D. Tho. quod terra protulit haec,
+                <lb ed="#D" n="22"/>velut mater, in quest. 4. de potentia. arti. 2. ad 28.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1835">
+                <lb ed="#D" n="23"/>Item, quia terra vtpote inanimis &amp; non viuens
+                <lb ed="#D" n="24"/>non potest actiue producere herbas virentes.
+                Con<lb ed="#D" n="25" break="no"/>stat secundo, quod non omnia virentia habent
+                se<lb ed="#D" n="26" break="no"/>men vt patet in salice, gramine, menta, croco, allio,
+                <lb ed="#D" n="27"/>arundine, vlmis, populis, &amp; c. ergo male dicitur,
+                <lb ed="#D" n="28"/>quod illa debent producere semen. Constat tertio,
+                <lb ed="#D" n="29"/>quod licet aliqua virentia producant semen, non
+                <lb ed="#D" n="30"/>tamen semen iuxta genus suum, nam ex tritico
+                sae<lb ed="#D" n="31" break="no"/>pe frumentum atrum colligimus &amp; lolium, &amp; alia
+                <lb ed="#D" n="32"/>adulterina semina alterius generis &amp; rationis, vnde
+                <lb ed="#D" n="33"/>in eis non posset confici Sacramentum Eucharistiae,
+                <lb ed="#D" n="34"/>ergo.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1864">
+                <lb ed="#D" n="35"/><milestone ed="#D" unit="p" rend="indent"/> Quinto, Aliqua animalia vt Conchilia, Ostre
+                <lb ed="#D" n="36"/>&amp;c. immobiliter adhaerent terrae: &amp; tamen earum
+                <lb ed="#D" n="37"/>productio pertinet ad quartum diem ad opus
+                or<lb ed="#D" n="38" break="no"/>natus, ergo licet plantae immobiliter adhaereant
+                <lb ed="#D" n="39"/>terrae, non ideo debet earum productio pertinere
+                <lb ed="#D" n="40"/>ad opus ornatus, vt dicitur hic ad primum.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1881">
+                <lb ed="#D" n="41"/><milestone ed="#D" unit="p" rend="indent"/> Arguitur sexto, argumento secundo D. Tho.
+                <lb ed="#D" n="42"/>in articulo.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1889">
+                <lb ed="#D" n="43"/><milestone ed="#D" unit="p" rend="indent"/> Et denique arguitur duabus illis
+                confirmatio<lb ed="#D" n="44" break="no"/>nibus septimi argumenti, quod fecimus supra q
+                <lb ed="#D" n="45"/>65. art. 2. contra rationem primae conclusionis.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1899">
+                <lb ed="#D" n="46"/><milestone ed="#D" unit="p" rend="initial"/> Pro explicatione tamen literae notandum est ex
+                <lb ed="#D" n="47"/>Rupert lib. 1. in Genes. capit. 56, quod omnis
+                <lb ed="#D" n="48"/>herba &amp; omne lignum bifariam diuiditur, est enim
+                <lb ed="#D" n="49"/>herba solum virens; Et est herba semen suum
+                affe<lb ed="#D" n="50" break="no"/>rens, vt triticum.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e1914">
+                Item sunt ligna afferentia
+                fru<lb ed="#D" n="51" break="no"/>ctum vt pyrus, malus; sunt alia solum afferentia
+                se<lb ed="#D" n="52" break="no"/>men, vt Sagus, llex, Vorus. &amp;c. Omnia ergo haec
+                <lb ed="#D" n="53"/>complectitur scriptura dicens. Germinet terra
+                her<lb ed="#D" n="54" break="no"/>bam virentem, De prima differentia, herbae: &amp;
+                as<lb ed="#D" n="55" break="no"/>ferentem semen de secunda; &amp; lignum pomiferum
+                <lb ed="#D" n="56"/>de prima differentia ligni; cuius semen &amp;c. de
+                se<lb ed="#D" n="57" break="no"/>cunda. Dicit autem Scriptura prius, quod:
+                Germi<lb ed="#D" n="58" break="no"/>net terra herbam virentem &amp; facientem semen; &amp;
+                <lb ed="#D" n="59"/>postea, &amp; lignum pomiferum, duplici ratione,
+                pri<lb ed="#D" n="60" break="no"/>mo quia herbae in pabulum animalium
+                producun<lb ed="#D" n="61" break="no"/>tur, inter animantia vero prius producuntur
+                irra<lb ed="#D" n="62" break="no"/>tionalia, quae vescuntur herbis, quam homines qui
+                <lb ed="#D" n="63"/>pomis vitam enutriunt, prius ergo herbae, quam
+                <lb ed="#D" n="64"/>ligna pomifera debuerunt describi. Ratio est
+                Au<lb ed="#D" n="65" break="no"/>gustini Eugubini &amp; communis Doctorum. Hoc
+                au<lb ed="#D" n="66" break="no"/>tem factum est, vt docet Ambrosius 3. Examer. cap.
+                <lb ed="#D" n="67"/>7. vt sciamus, quod pater noster caelestis, nec
+                mini<lb ed="#D" n="68" break="no"/>ma animantia negligit, sed pascit carentem.
+                Secun<lb ed="#D" n="69" break="no"/>do. Nam herbae sunt teneriores &amp; ad
+                nascendum<lb ed="#D" n="70" break="no"/>faciliores, &amp; ideo veluti seruans ordinem naturae a
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>prioribus prius incepit, vnde Theophrastus probat
+                <lb ed="#D" n="72"/>dijs non sanguine &amp; animalium adipe esse
+                liban<lb ed="#D" n="73" break="no"/>dum, sed potius frugibus terrae &amp; floribus, atque
+                <lb ed="#D" n="74"/>herbis suaucolentibus, quod haec ipsa priora quam
+                <lb ed="#D" n="75"/>animalia terra enixa sit, ex his autem quae terra
+                <lb ed="#D" n="76"/>genuerit prius herbas quam plantas genuit. Vel
+                <lb ed="#D" n="77"/>dicatur ex Basilio quod quia etiam plantae &amp;
+                arbo<lb ed="#D" n="78" break="no"/>res prius incipiunt germinare ad modum
+                herba<lb ed="#D" n="79" break="no"/>rum, ideo prius positum est id quod communius
+                <lb ed="#D" n="80"/>est, vnde dictio Hebraica (Prima) non proprie
+                signi<lb ed="#D" n="81" break="no"/>ficat herbam, vt distinguitur contra arbores, sed
+                vni<lb ed="#D" n="82" break="no"/>uersa vegetabilia viridia. Vel rursus dicatur, quod
+                <lb ed="#D" n="83"/>ibi herba non solum significat foenum, quod est
+                pa<lb ed="#D" n="84" break="no"/>bulum iumentorum, sed etiam herbas &amp; olera, quae
+                <lb ed="#D" n="85"/>sunt cibus hominum. Ita explicat Origen. in illud
+                <lb ed="#D" n="86"/>Genes. 1. Ecce dedi vobis omnem herbam &amp;c. qui
+                <lb ed="#D" n="87"/>locus etiam indicat, quod herba datur in cibos
+                ho<lb ed="#D" n="88" break="no"/>minum secundum multorum Doctorum
+                expositio<lb ed="#D" n="89" break="no"/>nem, de quo vide Catherinum ibi.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2003">
+                <lb ed="#D" n="90"/><milestone ed="#D" unit="p" rend="indent"/> Hoc supposito ad argumenta respondetur. Ad
+                <lb ed="#D" n="91"/>primum Rabanus &amp; Greg. lib. 30. moral. c. 10.
+                di<lb ed="#D" n="92" break="no"/>cunt, quod omnia creata sunt in eodem die quoad
+                <lb ed="#D" n="93"/>substantiam &amp; materiam, nam &amp; arbores
+                desu<lb ed="#D" n="94" break="no"/>muntur e terra, quae primo die creata est; ex hoc
+                <lb ed="#D" n="95"/>vero non sequitur arbores esse conditas primo die
+                <lb ed="#D" n="96"/>secundum suas species. Secundo respondetur ex
+                <lb ed="#D" n="97"/>codem Rabano, quod dies ibi accipitur pro
+                tempo<lb ed="#D" n="98" break="no"/>re indefinito siue sit vnus dies siue multiplex.
+                Con<lb ed="#D" n="99" break="no"/>sueuit enim Scriptura multum etiam tempus diem
+                <lb ed="#D" n="100"/>appellare, vt ibi; Secundum diem tentationis in
+                <lb ed="#D" n="101"/>deserto; Et illud; Abraham exultauit, vt videret
+                <lb ed="#D" n="102"/>diem meum. Et rursus; In hac die, quae ad pacem
+                <lb ed="#D" n="103"/>tibi. Et iterum; dies festus Secnophegiae, pro toto
+                <lb ed="#D" n="104"/>illo tempore accipitur, vnde subditur; Iam autem
+                <lb ed="#D" n="105"/>die festo mediante. Sunt &amp; alia multa exempla, vt
+                <lb ed="#D" n="106"/>illud; Sicut in die Madian, In die bonorum fruere
+                <lb ed="#D" n="107"/>bonis, Et, In die iuuentutis memento creatoris tui.
+                <lb ed="#D" n="108"/>Et, Nox praecessit, dies autem appropinquauit; Et,
+                <lb ed="#D" n="109"/>Ecce nunc dies salutis. Et, Me oportet operari, dum
+                <lb ed="#D" n="110"/>dies est. Tertio respondet Rupertus, quod dies ille
+                <lb ed="#D" n="111"/>significat diem increatum &amp; benedictum, scilicet
+                <lb ed="#D" n="112"/>filium. de istis expositionibus vide iterum infra qu.
+                <lb ed="#D" n="113"/>74 arti. 2 ad primum.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2059">
+                <lb ed="#D" n="114"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem, omisso errore, quem refert
+                <lb ed="#D" n="115"/>Hieronymus in quaestionibus Hebraeis, quod
+                para<lb ed="#D" n="116" break="no"/>disus fuit condita ante orbem conditum,
+                responde<lb ed="#D" n="117" break="no"/>tur, quod paradisus non potuit esse condita ante
+                <lb ed="#D" n="118"/>tertium diem, nam tunc totum spacium terrae erat
+                <lb ed="#D" n="119"/>aquis coopertum, ergo fuit producta tertio die; vt
+                <lb ed="#D" n="120"/>exponunt Hugo de sancto Victore in
+                annotationi<lb ed="#D" n="121" break="no"/>bus in Gene. Rupertus, Beda, glossa ordinaria,
+                Eu<lb ed="#D" n="122" break="no"/>cherius, &amp; alij. Theophilus vero Emissenus
+                episco<lb ed="#D" n="123" break="no"/>pus refert multos dicentes paradisum plantatum
+                <lb ed="#D" n="124"/>post caetera condita, quod confirmant. Nam vbi
+                <lb ed="#D" n="125"/>nos dicimus, Produxitque Dominus Deus de humo
+                <lb ed="#D" n="126"/>omne lignum, &amp;c. Alia litera, quam sequitur
+                Au<lb ed="#D" n="127" break="no"/>gustin. &amp; Chrysostomus habet; Eduxit praeterea
+                <lb ed="#D" n="128"/>Deus &amp;c. quasi praeter &amp; post caetera opera. Quod
+                <lb ed="#D" n="129"/>autem dicitur a principio, intelligitur non a
+                prin<lb ed="#D" n="130" break="no"/>cipio temporis, sed a principio conditionis
+                caetera<lb ed="#D" n="131" break="no"/>rum arborum, scilicet, tertio die, sicut intelligitur
+                <lb ed="#D" n="132"/>illud; Ab initio diabolus peccat. Et illud; ille
+                homi<lb ed="#D" n="133" break="no"/>cida erat ab initio, scilicet, a sexto die: Et illud quod
+                <lb ed="#D" n="134"/>dicit Dominus; Ab initio masculum &amp; foeminam
+                <lb ed="#D" n="135"/>fecit cos Matth. 19. Vbi, Ab initio; significat sexto
+                <lb ed="#D" n="136"/>die. Ex quo sequitur errasse etiam Catherinum
+                di<lb ed="#D" n="137" break="no"/>centem, illam plantatam fuisse prin o die.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2115">
+                <lb ed="#D" n="138"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum Basilius hom. 5. &amp; 6. Examer. &amp;
+                <lb ed="#D" n="139"/>Chrysosto. homi scilicet in Genes &amp; Augustinus quaest.
+                <lb ed="#D" n="140"/>tioo. ex vtroque testamento mixtim, &amp; Ambros. lib.
+                <pb ed="#D" n="66"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Examer. capit. 5. &amp; lib. 3. cap. 1. Hugo de sancto)
+                <lb ed="#D" n="2"/>Victore. lib. 1. de Sacramentis cap. 24. &amp; alij
+                do<lb ed="#D" n="3" break="no"/>cent, ideo ante solem, &amp;c. fuisse productas plantas,
+                <lb ed="#D" n="4"/>ne id tribuatur Soli, &amp; ob id exurgeret occasio
+                ido<lb ed="#D" n="5" break="no"/>lolatriae. Et iuxta hoc potest dici, quod licet ordo
+                <lb ed="#D" n="6"/>naturalis postulet, vt propagatio arborum fiat
+                me<lb ed="#D" n="7" break="no"/>diante virtute Solis, non tamen id postulat prima
+                <lb ed="#D" n="8"/>plantarum productio; sicut licet mediante sole
+                ho<lb ed="#D" n="9" break="no"/>mo generet hominem, primum tamen hominem
+                <lb ed="#D" n="10"/>solus Deus produxit. Et ratio huius est, quia sol
+                <lb ed="#D" n="11"/>producit arbores vt determinatur per virtutes
+                se<lb ed="#D" n="12" break="no"/>minis corundem; at tunc non erat tale semen. Non
+                <lb ed="#D" n="13"/>ergo habebat quomodo posset ad effectum
+                deter<lb ed="#D" n="14" break="no"/>minatum concurrere. D. Tho. de potentia quaest.
+                <lb ed="#D" n="15"/>4 artic ad tertium aliter respondet, ait enim, quod
+                <lb ed="#D" n="16"/>ea quae pertinent ad perfectionem intrinsecam
+                par<lb ed="#D" n="17" break="no"/>tium vniuersi, sunt priora, quam ea quae pertinent
+                <lb ed="#D" n="18"/>ad ornatum caeli, &amp; quia arbores vtpote quae non
+                <lb ed="#D" n="19"/>mouentur, pertinent veluti ad perfectionem
+                intrin<lb ed="#D" n="20" break="no"/>secam terrae quatenus non reputantur velut pars
+                <lb ed="#D" n="21"/>distincta a terra ipsa, propter hoc (inquit) ordine
+                <lb ed="#D" n="22"/>naturae debuerunt praecedere productionem
+                lumi<lb ed="#D" n="23" break="no"/>narium. Aliter soluit Caietanus Genes. 1. Ait enim,
+                <lb ed="#D" n="24"/>quod licet sol &amp; astra producta fuerint post plantas
+                <lb ed="#D" n="25"/>quoad munia, quae ibi significantur, vt diuiderent
+                <lb ed="#D" n="26"/>inter noctem &amp; diem, &amp; essent in signa &amp;c. tamen
+                <lb ed="#D" n="27"/>non praecesserunt productionem astrorum &amp; solis
+                <lb ed="#D" n="28"/>quoad virtutem generalem luminis, quam
+                habe<lb ed="#D" n="29" break="no"/>bant, quia (inquit) distinctio lucis in astra absolute
+                <lb ed="#D" n="30"/>prior naturae ordine est condensatione aquarum &amp;
+                <lb ed="#D" n="31"/>cunctis vegetabilibus, quoniam distinctio per se
+                <lb ed="#D" n="32"/>incorruptibilium partium vniuersi quales sunt
+                a<lb ed="#D" n="33" break="no"/>stra, prior est naturaliter omni alteratione. Huic
+                <lb ed="#D" n="34"/>posset accedere, quod supra dicebamus, solem
+                pri<lb ed="#D" n="35" break="no"/>mo die esse creatum, &amp; sic plantarum
+                productio<lb ed="#D" n="36" break="no"/>nem fuisse post solis creationem. Sed haec non sic
+                <lb ed="#D" n="37"/>intelligantur quasi sol ad earum germinationem
+                a<lb ed="#D" n="38" break="no"/>liquid fuerit cooperatus.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2212">
+                <lb ed="#D" n="39"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium posset aliquis dicere, quod plantae
+                <lb ed="#D" n="40"/>&amp; herbae non acceperunt illas virtutes medicatiuas
+                <lb ed="#D" n="41"/>&amp; nutritiuas vsque ad sextum diem, quando dicitur
+                <lb ed="#D" n="42"/>animalibus; Ecce dedi vobis omnem herbam ad
+                ve<lb ed="#D" n="43" break="no"/>scendum, sub qua proprietate includuntur caeterae.
+                <lb ed="#D" n="44"/>Et hoc potest habere fundamentum, nam alias
+                de<lb ed="#D" n="45" break="no"/>beret etiam tertio die referri finis earum, sicut
+                re<lb ed="#D" n="46" break="no"/>fertur finis luminarium, quod tamen cum non fiat,
+                <lb ed="#D" n="47"/>signum est vsque ad sextum diem talem virtutem
+                <lb ed="#D" n="48"/>non accepisse.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2237">
+                Confirmatur. Nam ibidem postquam
+                <lb ed="#D" n="49"/>dictum est, Ecce dedi omnem herbam, &amp;c. vt
+                ha<lb ed="#D" n="50" break="no"/>beant ad vescendum, subditur; Et factum est ita;
+                <lb ed="#D" n="51"/>quasi ante non essent aptae ad vescendum. Nec hoc
+                <lb ed="#D" n="52"/>magis mirum videri debet, quam videtur mirum
+                <lb ed="#D" n="53"/>peculiares virtutes solis non competere ei vsque ad
+                <lb ed="#D" n="54"/>quartum diem, licet videantur ei tam intime inesse
+                <lb ed="#D" n="55"/>sicut herbis istae proprietates, nam esse gustabiles
+                <lb ed="#D" n="56"/>&amp;c. solum conuenit eis in tertio modo perseitatis,
+                <lb ed="#D" n="57"/>sicut Soli conueniunt suae passiones. Sed haec solutio
+                <lb ed="#D" n="58"/>probari potest quantum ad id quod docet, quod
+                es<lb ed="#D" n="59" break="no"/>se gustabiles acceperunt herbae tertio die. Nam ista
+                <lb ed="#D" n="60"/>proprietas conuenit eis ex virtute qualitatum
+                ele<lb ed="#D" n="61" break="no"/>mentalium, scilicet, calidi &amp; frigidi, humidi &amp;
+                sic<lb ed="#D" n="62" break="no"/>ci, quae autem pertinent ad has virtutes
+                vniuersa<lb ed="#D" n="63" break="no"/>les facta sunt in opere distinctionis, vt docet D. Th.
+                <lb ed="#D" n="64"/>in 2. dist. 14. art. 5. d. 15. art. 1. vnde &amp; elementa tunc
+                <lb ed="#D" n="65"/>acceperunt suas virtutes, ergo &amp; potuerunt cas
+                <lb ed="#D" n="66"/>communicare plantis &amp; arboribus. Virtutes vero
+                <lb ed="#D" n="67"/>medicatiuae, &amp; aliae particulares quas habent herbae
+                <lb ed="#D" n="68"/>&amp; plantae, mineralia &amp; aliqui fontes, bene potest
+                <lb ed="#D" n="69"/>sustineri quod non sunt eis collatae tertio die, quia
+                <lb ed="#D" n="70"/>istae virtutes peculiares, quae excludunt virtutes
+                ele<cb ed="#D" n="b"/><lb ed="#D" n="71" break="no"/>mentales pertinent ad opus ornatus, vt patet ex D
+                <lb ed="#D" n="72"/>Tho. vbi supra. Nec argumenta in contrarium
+                ali<lb ed="#D" n="73" break="no"/>quid valent, nam quod hic referatur eorum finis
+                <lb ed="#D" n="74"/>sicut refertur finis luminarium, inde prouenit quod
+                <lb ed="#D" n="75"/>vsus illius virtutis nutriendi, non potuit
+                exercer<lb ed="#D" n="76" break="no"/>vsque dum essent animalia, at vero luminaria statim
+                <lb ed="#D" n="77"/>potuerunt sua munia exercere, scilicet, diuidere
+                <lb ed="#D" n="78"/>diem &amp; noctem. Quod vero postea subditur; Et
+                <lb ed="#D" n="79"/>factum est ita; non significat; quod tunc plantae
+                ac<lb ed="#D" n="80" break="no"/>ciperent virtutem nutritiuam, sed vt exponit
+                Augue<lb ed="#D" n="81" break="no"/>stinus, quod tunc cognouit homo eas datas sibi in
+                <lb ed="#D" n="82"/>escas, vel vt (inquit Iunilius) factum est ita, vt homo
+                <lb ed="#D" n="83"/>acciperet potestatem dominandi cunctis, quae in
+                <lb ed="#D" n="84"/>terra, &amp; aqua creata sunt, vel vescendi eis. Vel (vt
+                <lb ed="#D" n="85"/>inquit glossa) hoc totum: Factum est ita, refertur
+                <lb ed="#D" n="86"/>ad omnia opera sex dierum.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2324">
+                <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium ergo argumentum respondetur
+                a<lb ed="#D" n="88" break="no"/>liter, quod virtus he rbarum inquantum sunt
+                nutri<lb ed="#D" n="89" break="no"/>tiuae non requirit virtutem particularem, sed
+                qua<lb ed="#D" n="90" break="no"/>litates elementales, &amp; idco pertinent ad Opus tertiae
+                <lb ed="#D" n="91"/>diei, Doctrina est D. Thom. in 2. dist. 15. artic. 1.
+                <lb ed="#D" n="92"/>ad primum. Secundum alias vero virtutes bene
+                <lb ed="#D" n="93"/>possunt pertinere ad opus ornatus, sicut pertinent
+                <lb ed="#D" n="94"/>stellae quae habent virtutes particulares supra
+                na<lb ed="#D" n="95" break="no"/>turam &amp; virtutem elementalem. Quod vero
+                <lb ed="#D" n="96"/>Hugo de sancto Victore in annotatio. super
+                Ge<lb ed="#D" n="97" break="no"/>nes. capit. 7. ait, quod illas acceperunt herbae in
+                <lb ed="#D" n="98"/>sua creatione, sumit opus creationis, vt est opus
+                <lb ed="#D" n="99"/>perfectum, &amp; includit opus distinctionis &amp;
+                orna<lb ed="#D" n="100" break="no"/>tus.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2358">
+                <lb ed="#D" n="101"/><milestone ed="#D" unit="p" rend="indent"/> Ad confirmationem primam respondetur, quod
+                <lb ed="#D" n="102"/>Doctores nomine ornatus non intelligunt
+                orna<lb ed="#D" n="103" break="no"/>tum vt distinguitur ab opere distinctionis, nam &amp;
+                <lb ed="#D" n="104"/>Eucherius loco citato sub nomine ornatus
+                com<lb ed="#D" n="105" break="no"/>praehendit, &amp; quae pertinent ad opus creationis, &amp;
+                <lb ed="#D" n="106"/>opus distinctionis. Ait enim, quod ornatus
+                spiritua<lb ed="#D" n="107" break="no"/>lis caeli, scilicet, empyreit sunt Angeli, huius autem
+                <lb ed="#D" n="108"/>corporei caeli ornatus sunt, sydera, sol, &amp; lunai
+                Or<lb ed="#D" n="109" break="no"/>natus vero terrae, maria, erecta montium, subiecta
+                <lb ed="#D" n="110"/>Vallium, densa camporum, lapsus omnium,
+                fontium<lb ed="#D" n="111" break="no"/>gurgites, pratorum gemmae, frugum varietates,
+                vm<lb ed="#D" n="112" break="no"/>brae arborum, genera seminum diuersitas
+                anima<lb ed="#D" n="113" break="no"/>lium specie atque genere differentium. Haec ille.
+                <lb ed="#D" n="114"/>Vbi patet sub nomine ornatus opera omnium
+                die<lb ed="#D" n="115" break="no"/>rum comprehendi. Productio autem plantarum
+                <lb ed="#D" n="116"/>magis pertinet ad opus ornatus. Quia enim est
+                vl<lb ed="#D" n="117" break="no"/>timum opus distinctionis, maxime accedens ad
+                o<lb ed="#D" n="118" break="no"/>pus ornatus: nihil mirum, quod ex coniunctione
+                <lb ed="#D" n="119"/>aliquid etiam illi coniungatur de conditione
+                omna<lb ed="#D" n="120" break="no"/>tus. Vel ornatus vocatur ordo caelestium &amp; terrestrium
+                <lb ed="#D" n="121"/>a primo caelo vsque ad hominem, omnia haec enim
+                <lb ed="#D" n="122"/>sunt ornate, &amp; ordinate disposita, sicut exercitus est
+                <lb ed="#D" n="123"/>ordinate dispositus. Vnde vt hoc significarent
+                se<lb ed="#D" n="124" break="no"/>ptuaginta interpretes &amp; Chaldaica editio, vbi nos
+                <lb ed="#D" n="125"/>dicimus; Et omnis ornatus eorum; transferunt; Et
+                <lb ed="#D" n="126"/>omnis exercitus eorum, vt ostenderet omnia quae
+                <lb ed="#D" n="127"/>creata sunt, &amp; in caelo &amp; in terra esse ordinata velut
+                <lb ed="#D" n="128"/>exercitum. Ad secundam confirmationem
+                respon<lb ed="#D" n="129" break="no"/>detur, quod in tribus primis diebus etiam producta
+                <lb ed="#D" n="130"/>sunt aliqua mixta, &amp; non solum facta est distinctio
+                <lb ed="#D" n="131"/>corporum simplicium; vnde diximus supra
+                secun<lb ed="#D" n="132" break="no"/>do die producta fuisse omnia metheora,
+                grandi<lb ed="#D" n="133" break="no"/>nem, niuem, nubes, &amp;c. Nihil ergo mirum si tertio
+                <lb ed="#D" n="134"/>die producat terra herbam virenrem: eo vel
+                maxi<lb ed="#D" n="135" break="no"/>me quod etiam per talem virtutem productiuam
+                <lb ed="#D" n="136"/>facta est distinctio terrae a caeteris elementis quae
+                ca<lb ed="#D" n="137" break="no"/>rent tali vi germinatiua. Nam &amp; hoc modo
+                distin<lb ed="#D" n="138" break="no"/>guitur caelum ab alijs per lucem, quia in sole est
+                vir<lb ed="#D" n="139" break="no"/>tus illuminatiua, quae non est in alijs corporibus
+                in<lb ed="#D" n="140" break="no"/>ferioribus.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2448">
+                <pb ed="#D" n="67"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum quod attinet, ad primam partem
+                <lb ed="#D" n="2"/>Caietanus &amp; Burgensis, sequuti Augusti. dicentem
+                <lb ed="#D" n="3"/>terram causaliter haec protulisse, docent terram
+                ac<lb ed="#D" n="4" break="no"/>cepisse virtutem diuinam, vt actiue in genere causae
+                <lb ed="#D" n="5"/>efficientis concurreret ad productionem
+                planta<lb ed="#D" n="6" break="no"/>rum. Sed haec sententia non videtur vera propter
+                <lb ed="#D" n="7"/>rationes in argumento factas, &amp; propter aliam
+                ra<lb ed="#D" n="8" break="no"/>tionem, quam adducemus dubio sequenti. Et quia
+                <lb ed="#D" n="9"/>si fuit inconueniens concurrere Solem ad primam
+                <lb ed="#D" n="10"/>earum productionem; maius inconueniens videtur
+                <lb ed="#D" n="11"/>terram actiue concurrere: quia prima actiua
+                pro<lb ed="#D" n="12" break="no"/>ductio rerum ad solum autorem naturae videtur
+                <lb ed="#D" n="13"/>pertinere.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2484">
+                Item, quia in prima rerum conditione
+                <lb ed="#D" n="14"/>non debemus attendere nisi tantum quod natura
+                <lb ed="#D" n="15"/>rerum poscit; sed non est de natura terrae vt sine
+                se<lb ed="#D" n="16" break="no"/>mine producat actiue vegetabilia: ergo hanc
+                virtu<lb ed="#D" n="17" break="no"/>tem non contulit illi Deus.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2495">
+                Item, nam alias &amp;
+                mo<lb ed="#D" n="18" break="no"/>do duraret talis virtus producendi actiue has
+                plan<lb ed="#D" n="19" break="no"/>tas sine semine, quod tamen falsum videmus esse.
+                <lb ed="#D" n="20"/>Cum ergo modo solum materialiter concurrat
+                ter<lb ed="#D" n="21" break="no"/>ra, dicendum est eodem modo tunc concurrisse. Eo
+                <lb ed="#D" n="22"/>vel maxime quod D. Thom. supra quaest. 65. art. 3.
+                <lb ed="#D" n="23"/>etiam Angelos negat concurrisse actiue ad primam
+                <lb ed="#D" n="24"/>productionem specierum, ergo multo minas terra.
+                <lb ed="#D" n="25"/>Quod iterum confirmatur; Nam sine miraculo terra
+                <lb ed="#D" n="26"/>non poterat per suam virtutem in instanti
+                produce<lb ed="#D" n="27" break="no"/>re plantas; at vt docet Caietanus, &amp; nos dicemus
+                <lb ed="#D" n="28"/>infra, instantanee fuerunt productae, ergo.
+                Argui<lb ed="#D" n="29" break="no"/>tur tandem, quoniam D. Thom. de potentia q. 4.
+                <lb ed="#D" n="30"/>articul. 2. ad 23. docet terram tantum concurrisse vt
+                <lb ed="#D" n="31"/>matrem; mater autem ad generationem filij
+                mate<lb ed="#D" n="32" break="no"/>rialiter &amp; passiue concurrit subministrando
+                mate<lb ed="#D" n="33" break="no"/>riam, vt patet alias ex doctrina D. Thom. ergo &amp;
+                <lb ed="#D" n="34"/>terra. Augustinus ergo docens terram causaliter
+                <lb ed="#D" n="35"/>protulisse plantas est intelligendus in genere causae
+                <lb ed="#D" n="36"/>materialis. Ita explicat replica ad additionem
+                Bur<lb ed="#D" n="37" break="no"/>gen. Genes. i. &amp; Lyra, &amp; Abulensis ibidem, qui
+                <lb ed="#D" n="38"/>etiam sequuntur nostram sententiam, &amp; ita debet
+                <lb ed="#D" n="39"/>explicari illud Genesis; Protulit terra &amp;c. Et quod
+                <lb ed="#D" n="40"/>infra habetur; Producat terra animam viuentem,
+                <lb ed="#D" n="41"/>&amp;c. Et; Educat aqua &amp;c. quod scilicet,
+                intelli<lb ed="#D" n="42" break="no"/>gantur materialiter concurrere, vel vt explicat
+                <lb ed="#D" n="43"/>Caietanus in opere sexti diei, quod nomine
+                <lb ed="#D" n="44"/>terrae &amp; aquae intelligantur virtutes seminales
+                <lb ed="#D" n="45"/>terrestrium &amp; aquatilium, quas Deus priori
+                <lb ed="#D" n="46"/>vice suppleuit producendo per seipsum prima
+                in<lb ed="#D" n="47" break="no"/>diuidua. Ad secundam partem eiusdem
+                argu<lb ed="#D" n="48" break="no"/>menti Basilius homilia Examer. docet, quod illa
+                <lb ed="#D" n="49"/>quae non videntur habere semina, habent aliud
+                lo<lb ed="#D" n="50" break="no"/>co seminis, scilicet, in ipsis radicibus vim quandam
+                <lb ed="#D" n="51"/>propagatiuam vt patet in arundine &amp; alijs rebus, &amp;
+                <lb ed="#D" n="52"/>ideo quando dicitur, Facientem semen, intelligitur
+                <lb ed="#D" n="53"/>vel aliud loco seminis.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2576">
+                Secundo respondet Basilius,
+                <lb ed="#D" n="54"/>quod Scriptura eorum tantum facit mentionem,
+                <lb ed="#D" n="55"/>quae natura sunt praestabiliora, caetera sub
+                praestan<lb ed="#D" n="56" break="no"/>tioribus includens. Et quia plantae &amp; herbae, quae
+                <lb ed="#D" n="57"/>habent semen sunt perfectiores, illarum solum
+                me<lb ed="#D" n="58" break="no"/>minit, alijs subintellectis. Quod autem hoc sit
+                fre<lb ed="#D" n="59" break="no"/>quens in Scriptura patet ex Ruth capitu. 4. Vbi ex
+                <lb ed="#D" n="60"/>Rachel &amp; Lya dicuntur duodecim tribus
+                descen<lb ed="#D" n="61" break="no"/>disse, &amp; tamen omittuntur ancillae Bala, &amp; Zelpha,
+                <lb ed="#D" n="62"/>a quibus etiam aliquae Tribus ducunt originem.
+                Si<lb ed="#D" n="63" break="no"/>militer Genes. 8. dicitur, Recordatus est Dominus
+                <lb ed="#D" n="64"/>Noe &amp; cunctorum animantium, sub nomine Noe
+                <lb ed="#D" n="65"/>intelliguntur aliae octo animae. Et cap. 14. Abraham
+                <lb ed="#D" n="66"/>dicit ad regem Sodomorum; Non accipiam ex
+                om<lb ed="#D" n="67" break="no"/>nibus, quae tua sunt, exceptis his quae comederunt
+                iu<lb ed="#D" n="68" break="no"/>uenes &amp; partibus virorum, qui venerunt meum, Aner,
+                <lb ed="#D" n="69"/>Eschol &amp; Mambre, isti accipient partes suas. Sub
+                <lb ed="#D" n="70"/>istis vt principalioribus intelliguntur etin alij, &amp; sub
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>nomine regis Sodomorum vt principaliori
+                intelli<lb ed="#D" n="72" break="no"/>guntur etiam alij quatuor reges Pentapolitae. Et
+                <lb ed="#D" n="73"/>Genes. 27. Curre ad oues, &amp; accipe duos haedos;
+                <lb ed="#D" n="74"/>sub ouibus vt praestantioribus intelliguntur etiam
+                <lb ed="#D" n="75"/>haedi, qui simul pascebant, Per hanc regulam
+                ex<lb ed="#D" n="76" break="no"/>plicatur etiam, quomodo productae sint tunc
+                <lb ed="#D" n="77"/>arbores infructifetae, cum tamen solum
+                dica<lb ed="#D" n="78" break="no"/>tur; Et lignum pomiferum, ideo, scilicet, quia sub
+                <lb ed="#D" n="79"/>potioribus includuntur caetera. Alio modo dicit
+                <lb ed="#D" n="80"/>Rupertus, quod, scilicet, dicatur; Producat terra
+                <lb ed="#D" n="81"/>lignum pomiferum &amp; afferens semen; ita quod illa
+                <lb ed="#D" n="82"/>vOX: Et, sumatur diuisiue, vt sit sensus; Producat
+                <lb ed="#D" n="83"/>terra lignum pomiferum, &amp; etiam lignum afferens
+                <lb ed="#D" n="84"/>semen. Sed prior locus Scripturae non videtur hoc
+                <lb ed="#D" n="85"/>addmittere. Nam sic legitur; Lignum pomiferum
+                <lb ed="#D" n="86"/>afferens fructum cuius semen &amp;c. vbi illa dictio;
+                <lb ed="#D" n="87"/>Cuius refert restricte pro arbore pomifera. Vel
+                di<lb ed="#D" n="88" break="no"/>catur cum glossa ordinaria hic desumpta ex
+                Augu<lb ed="#D" n="89" break="no"/>stino, quod fructus nomine vtilitas designatur, &amp;
+                <lb ed="#D" n="90"/>quod omnium, quae terra alit, aliquae sunt vtilitates
+                <lb ed="#D" n="91"/>manifestae vel occultae. Ad tertiam partem eiusdem
+                <lb ed="#D" n="92"/>argumenti respondet Basilius, quod illud non est
+                <lb ed="#D" n="93"/>mutatio generis, sed morbus, viciumque seminis,
+                <lb ed="#D" n="94"/>non enim (inquit frumenti naturam amisit, sed in
+                <lb ed="#D" n="95"/>atrum est ob adustiorem calorem versum, vt ex
+                ap<lb ed="#D" n="96" break="no"/>pellatione quoque credere licet. Nam algoris
+                exu<lb ed="#D" n="97" break="no"/>stum exuperatione in alium colorem in
+                aliumque<lb ed="#D" n="98" break="no"/>saporem mutatum est.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2679">
+                Itaque si in humum bene
+                <lb ed="#D" n="99"/>cultam idoneamque fuerit iactum. caelumque
+                cle<lb ed="#D" n="100" break="no"/>mens ac benignum fuerit nactum, in suam
+                pristi<lb ed="#D" n="101" break="no"/>nam formam qualitatemque redire ferunt. Haec
+                il<lb ed="#D" n="102" break="no"/>le. Vnde D. Thom in, par. constituit pro regula
+                <lb ed="#D" n="103"/>certissima, quodcunque frumentum, quod ex
+                semi<lb ed="#D" n="104" break="no"/>ne tritici nascitur, non obstante aliqua
+                acciden<lb ed="#D" n="105" break="no"/>tium dissimilitudine esse legitimam Eucharistiae
+                <lb ed="#D" n="106"/>materiam,
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2699">
+                <lb ed="#D" n="107"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum respondetur, quod illa ratio D.
+                <lb ed="#D" n="108"/>Thom. bona est, &amp; desumpta ex Augustino de
+                Ge<lb ed="#D" n="109" break="no"/>nes. ad literam. c. 12. Ad illud vero de illis
+                animali<lb ed="#D" n="110" break="no"/>bus respondetur, quod eorum vita per motus
+                con<lb ed="#D" n="111" break="no"/>strictionis &amp; dilatationis multo magis manifestat,
+                <lb ed="#D" n="112"/>quam vita plantarum, &amp; propterea iuxta rationem
+                <lb ed="#D" n="113"/>D. Tho. non pertinet eorum productio ad opus
+                <lb ed="#D" n="114"/>distinctionis.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2720">
+                <lb ed="#D" n="115"/><milestone ed="#D" unit="p" rend="indent"/> Ad sextum Rupertus putat, quod sicut
+                muli<lb ed="#D" n="116" break="no"/>erum conceptus sunt multiplicati propter peccata,
+                <lb ed="#D" n="117"/>ita propter peccatum terra protulit multas herbas
+                <lb ed="#D" n="118"/>&amp; plantas nociuas. Ide docet iunilius super illud
+                <lb ed="#D" n="119"/>Gen. 1. Ecce dedi vobis omnem herbam afferrentem
+                se<lb ed="#D" n="120" break="no"/>men, vt sint vobis in escam. Nam si tunc esset
+                vene<lb ed="#D" n="121" break="no"/>nosa herba, non omnis data esset ad vescendum.
+                <lb ed="#D" n="122"/>Similiter idem tenet gloss. ordina. Beda, &amp;
+                Ra<lb ed="#D" n="123" break="no"/>banus super illud Genes. 3. Spinas &amp; tribulos
+                ger<lb ed="#D" n="124" break="no"/>minabit tibi. Quae sententia ex illo etiam loco
+                vi<lb ed="#D" n="125" break="no"/>detur comprobari, nam in poenam datur
+                germina<lb ed="#D" n="126" break="no"/>tio spinarum &amp; tributorum.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2750">
+                Caeterum haec
+                senten<lb ed="#D" n="127" break="no"/>tia nec Basilio nec Theodoreto placuit. Ille enim
+                <lb ed="#D" n="128"/>sic ait: Exortae sunt vna cum ijs quae aiunt &amp; ipsae
+                <lb ed="#D" n="129"/>exitiales herbae venenosaeque. Iste vero sic subdit:
+                <lb ed="#D" n="130"/>Praescius Deus hominum genus ob peccatum
+                di<lb ed="#D" n="131" break="no"/>uersis herbis tentandum iri, medicas herbas
+                ter<lb ed="#D" n="132" break="no"/>ram omnibus locis proferre iussit: ergo ante
+                pecca<lb ed="#D" n="133" break="no"/>tum terra prorulerat venenosas herbas, quae non
+                <lb ed="#D" n="134"/>erant in escam, vt mandragoram, quae somnum
+                <lb ed="#D" n="135"/>conciliet, &amp; caet.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2772">
+                Item glo. ordina. hic desumpta
+                <lb ed="#D" n="136"/>tex Augustino ait, quod spinae quidem ante
+                pecca<lb ed="#D" n="137" break="no"/>fum erant, sed post peccatum homini ad laborem
+                <lb ed="#D" n="138"/>uerunt, sicut &amp; serpentes ante peccatum erant
+                in<lb ed="#D" n="139" break="no"/>noxij, postea vero venenosi &amp; nociui. Probatur
+                <lb ed="#D" n="140"/>etiam haec sententia ratione. Nam alias ordo per se
+                <pb ed="#D" n="68"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>qui reperitur in speciebus naturalibus, esset a casu
+                <lb ed="#D" n="2"/>&amp; per accidens, supposito, scilicet; peccato. Nec
+                <lb ed="#D" n="3"/>vero rationes in contrarium adductae quidquam
+                <lb ed="#D" n="4"/>probant, nam distributio illa; Omnem herbam; est
+                <lb ed="#D" n="5"/>distributio accommoda, vt significet omnem
+                her<lb ed="#D" n="6" break="no"/>bam comestibilem, vel accomodanda sunt singula
+                <lb ed="#D" n="7"/>singulis iuxta conditionem naturae cuiusque,
+                vtpo<lb ed="#D" n="8" break="no"/>te fructus arborum hominibus vt dicitur Genc. 2.
+                <lb ed="#D" n="9"/>Ex omni ligno paradisi comedetis; herbae autem
+                <lb ed="#D" n="10"/>etiam venenosae animalibus, nam his etiam
+                vtun<lb ed="#D" n="11" break="no"/>tur animalia. Vnde &amp; Basilius sic docet;
+                Sturni<lb ed="#D" n="12" break="no"/>vescuntur cicuta, nec tamen veneno occupantur:
+                <lb ed="#D" n="13"/>quia in cor tendentes tenues meatus obtinent, &amp;
+                <lb ed="#D" n="14"/>ideo ante deuoratam cicutam concoquunt, quam
+                <lb ed="#D" n="15"/>inde laethale gelu proueniens ad praecordia
+                per<lb ed="#D" n="16" break="no"/>uenerit locunque cordis attigerit. Veratrum autem
+                <lb ed="#D" n="17"/>conturnicibus est gratissimus cibus, nec ab eo
+                pecu<lb ed="#D" n="18" break="no"/>liari quadam temperatione detrimenti quidquam
+                <lb ed="#D" n="19"/>percipiunt. Haec ille. Illud autem; Spinas &amp; tribulos
+                <lb ed="#D" n="20"/>germinabit tibi, facile explicatur, quod ante etiam
+                <lb ed="#D" n="21"/>germinabat spinas, sed non in laborem &amp;
+                afflictio<lb ed="#D" n="22" break="no"/>nem hominum, sicut postea vt optime explicat D.
+                <lb ed="#D" n="23"/>Tho. hic.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2840">
+                <lb ed="#D" n="24"/><milestone ed="#D" unit="p" rend="indent"/> Ad aliud, dictum est q. ej. Quare vero non
+                be<lb ed="#D" n="25" break="no"/>nedicantur plantae, dicetur q. 74.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b1u3bo-Dd1e2849">
+              <head xml:id="dbzsth-b1u3bo-Hd1e2851">Dubium 2</head>
+              <head xml:id="dbzsth-b1u3bo-Hd1e2853" type="question-title">Utrum plantae fuerint productae tertia die actu, an tantum virtute</head>
+              <p xml:id="dbzsth-b1u3bo-d1e2856">
+                <lb ed="#D" n="26"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur secundo circa secundam
+                conclusio<lb ed="#D" n="27" break="no"/>nem. Vtrum plantae fuerint productae
+                ter<lb ed="#D" n="28" break="no"/>tia die actu, an tantum virtute; quia, scilicet, Deus
+                <lb ed="#D" n="29"/>dedit virtutem terrae germinandi plantas, non
+                ta<lb ed="#D" n="30" break="no"/>men quod ipse produxerit tunc perfectas.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2870">
+                <lb ed="#D" n="31"/><milestone ed="#D" unit="p" rend="indent"/> Videtur haec secunda pars esse vera, primo ex
+                <lb ed="#D" n="32"/>illo Gencca. Istae sunt generationes caeli &amp; terrae,
+                <lb ed="#D" n="33"/>quando creatae sunt in die quo Deus fecit caelum
+                <lb ed="#D" n="34"/>&amp; terram &amp; omne virgultum agri, antequam
+                ori<lb ed="#D" n="35" break="no"/>retur interra, omnemque herbam regionis
+                prius<lb ed="#D" n="36" break="no"/>quam germinaret; sed non potuit produci
+                ante<lb ed="#D" n="37" break="no"/>quam germinaret &amp; oriretur nisi causaliter, &amp; non
+                <lb ed="#D" n="38"/>est producta alias nisi tertia die: ergor tunc
+                produ<lb ed="#D" n="39" break="no"/>cta fuit causaliter.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2893">
+                <lb ed="#D" n="40"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Quoniam supra q. 98. art. 2. dictum
+                <lb ed="#D" n="41"/>est, secunda die firmamentum diuisisse metheora
+                <lb ed="#D" n="42"/>omnia, grandines, niues, nubes &amp; pluuiem ab aquis
+                <lb ed="#D" n="43"/>inferioribus, Non fuit autem necessarium, vt statim
+                <lb ed="#D" n="44"/>essent pluuiae aut venti, nam Gen. 2. post 7. diem
+                di<lb ed="#D" n="45" break="no"/>citur; Non enim pluerat Deus super terram; sed satis
+                <lb ed="#D" n="46"/>fuerit, quod tunc esset virtus in caelo generandi haec
+                <lb ed="#D" n="47"/>omnia: ergo similiter poterimus dicere de terra.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2915">
+                <lb ed="#D" n="48"/><milestone ed="#D" unit="p" rend="initial"/> In hoc dubio Augustinus, vbi supra citatus est,
+                <lb ed="#D" n="49"/>&amp; gloss. interl. Gen. 1. docent, quod tertia die
+                <lb ed="#D" n="50"/>tantum causaliter productae sunt plantae, quae postea
+                <lb ed="#D" n="51"/>successu temporis actualiter germinarunt, vnde
+                <lb ed="#D" n="52"/>glossa in illud; Germinet terra; explicat, idest,
+                po<lb ed="#D" n="53" break="no"/>tens fit germinare. Et rursus ibi; Et factum est ita,
+                <lb ed="#D" n="54"/>explicat, i. causaliter. Hanc sententiam Augustini
+                vide<lb ed="#D" n="55" break="no"/>tur sequi D. Tho. de potentia. q. 5. art. 2. ad 28.
+                <lb ed="#D" n="56"/>&amp;30. Nihilominus sit
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2938">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="centred"/> CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2944">
+                <lb ed="#D" n="58"/><milestone ed="#D" unit="p" rend="indent"/> Terra tertio die actu produxit herbas, &amp;
+                plan<lb ed="#D" n="59" break="no"/>tas perfectas cum fructibus suis. Haec conclusio est
+                <lb ed="#D" n="60"/>communis sanctorum doctorum, tenent eam
+                san<lb ed="#D" n="61" break="no"/>cti, quos citauimus dubio praecedenti ad
+                secun<lb ed="#D" n="62" break="no"/>dum, &amp; rursus Ambrosius 3. Exam. ca. 8. Iunilius
+                <lb ed="#D" n="63"/>super illud Genes. 1. Protulit terra herbam
+                viren<lb ed="#D" n="64" break="no"/>tem, &amp;c. &amp; ibi glossa ordi. desumpta ex Beda, &amp;
+                <lb ed="#D" n="65"/>alij doctores communiter. Et probatur primo ex
+                <lb ed="#D" n="66"/>illo Genes. 2. Istae sunt generationes caeli &amp; terrae,
+                <lb ed="#D" n="67"/>&amp;c. Et omne virgultum agri antequam oriretur
+                in<lb ed="#D" n="68" break="no"/>terra, omnemque herbam regionis antequam
+                ger<cb ed="#D" n="b"/><lb ed="#D" n="69" break="no"/>minaret, non enim pluerat Deus super terram, &amp;
+                <lb ed="#D" n="70"/>homo non erat qui operaretur in ea. Alia litera, vbi
+                <lb ed="#D" n="71"/>nos dicimus, Antequam oriretur; Legit, Ante erit
+                <lb ed="#D" n="72"/>eius, &amp; sic habetur in Hebraeo, quo significatur
+                <lb ed="#D" n="73"/>quod produxit illa, antequam essent causae, pro
+                <lb ed="#D" n="74"/>quibus potuisset naturaliter vere dici, quod erit, &amp;
+                <lb ed="#D" n="75"/>sic produxit illa. i. omnem herbam, antequam
+                cau<lb ed="#D" n="76" break="no"/>sae essent coaptate ad eius productionem.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e2990">
+                Item illud
+                <lb ed="#D" n="77"/>quod subditur; Non enim pluerat Dominus, &amp;c.
+                <lb ed="#D" n="78"/>idem ostendit vt deducit Hugo de sancto Victore,
+                <lb ed="#D" n="79"/>Nam vt opere naturae producerentur arbores,
+                re<lb ed="#D" n="80" break="no"/>quiritur &amp; influxus pluuiaque caelestis, &amp; operatio
+                <lb ed="#D" n="81"/>agriculturaque hominum. Excludens autem
+                Scri<lb ed="#D" n="82" break="no"/>ptura vtrumque dicens, Non enim pluerat
+                Domi<lb ed="#D" n="83" break="no"/>nus super terram, &amp; homo non erat qui operaretur
+                <lb ed="#D" n="84"/>terram, significatur non ex naturali virtute terrae
+                <lb ed="#D" n="85"/>haec produci, sed ex Dei omnipotentia.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3012">
+                Item
+                prae<lb ed="#D" n="86" break="no"/>terea, Illud quod dicit, In die quo fecit Deus caelum
+                <lb ed="#D" n="87"/>&amp; terram, &amp; omne virgultum agri; hoc idem
+                de<lb ed="#D" n="88" break="no"/>monstrat. Nam in hoc quod dicit; Fecit Deus svt
+                <lb ed="#D" n="89"/>optime deducit ibi Caietanus) excluduntur omnes
+                <lb ed="#D" n="90"/>causae actiuae mediae: ergo Deus tunc actiue illa
+                pro<lb ed="#D" n="91" break="no"/>duxit in suo esse, alias si tantum dedisset hanc
+                virtu<lb ed="#D" n="92" break="no"/>tem terrae, produxisset illa mediante illa causa.
+                Pro<lb ed="#D" n="93" break="no"/>batur in apocriphis Esdrae libr. 4. capit. 6. dicitur:
+                <lb ed="#D" n="94"/>Die tertia imperasti aquis &amp;c. processit enim subito
+                <lb ed="#D" n="95"/>fructus multitudinis immensus &amp; concupiscentiae
+                <lb ed="#D" n="96"/>gustus multiformis, &amp; flores colore immutabili, &amp;
+                <lb ed="#D" n="97"/>odores odoramenti inuestigabiles, &amp; die tertia haec
+                <lb ed="#D" n="98"/>facta sunt: hucusque Esdras; ergo non tantum in
+                <lb ed="#D" n="99"/>virtute sed actu producta fuere.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3045">
+                Secundo probatur
+                <lb ed="#D" n="100"/>hoc, nam terra non potest naturaliter producere
+                <lb ed="#D" n="101"/>plantas sine semine, nam non habet vim actiuam ad
+                <lb ed="#D" n="102"/>illarum productionem, vt dictum est, sed tunc ante
+                <lb ed="#D" n="103"/>productionem plantarum non fuit semen, ergo nec
+                <lb ed="#D" n="104"/>virtus producendi illas nisi per miraculum. Tertio.
+                <lb ed="#D" n="105"/>Animalia terrestria &amp; volatilia &amp; pisces sunt
+                pro<lb ed="#D" n="106" break="no"/>ducti in esse perfecto; ergo &amp; plantae. Patet
+                conse<lb ed="#D" n="107" break="no"/>quentia, quia eodem modo dicitur; Germinet
+                ter<lb ed="#D" n="108" break="no"/>ra, &amp; producat terra. Antecedens probatur, nam
+                <lb ed="#D" n="109"/>dicitur de die. 5. Creauit Deus caete grandia &amp;
+                om<lb ed="#D" n="110" break="no"/>nem animam, quam produxerant aquae, &amp;c. At
+                ve<lb ed="#D" n="111" break="no"/>ro si tantum virtute fuissent producta, non dixisset;
+                <lb ed="#D" n="112"/>Quam produxerant; nam tunc actu non
+                produxe<lb ed="#D" n="113" break="no"/>rant, siquidem de piscibus, auibus &amp; bestijs dicit,
+                <lb ed="#D" n="114"/>Crescite &amp; multiplicamini &amp;c. Sed ista
+                multiplica<lb ed="#D" n="115" break="no"/>tio est opus perfectorum animalium: ergo
+                cumca<lb ed="#D" n="116" break="no"/>dem die quam conduntur, iubeantur multiplicare,
+                si<lb ed="#D" n="117" break="no"/>gnum est illa fuisse perfecta. Probatur. Vnde
+                ante<lb ed="#D" n="118" break="no"/>quam Eua produceretur, quae fuit statim post Adam
+                <lb ed="#D" n="119"/>Deus adduxit omnia animalia ad Adam, vt cis
+                no<lb ed="#D" n="120" break="no"/>mina imponeret: ergo iam erant actu creata.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3094">
+                Praete<lb ed="#D" n="121" break="no"/>rea. Nam luna fuit facta plena, ergo similiter
+                dicen<lb ed="#D" n="122" break="no"/>dum est de arboribus, quod in sua perfectione
+                fa<lb ed="#D" n="123" break="no"/>ctae sunt. Licet enim naturali processu ab imperfecto
+                <lb ed="#D" n="124"/>ad perfectum deueniatur, simpliciter tamen
+                perfe<lb ed="#D" n="125" break="no"/>ctum prius est imperfecto. Quod autem luna fuerit
+                <lb ed="#D" n="126"/>facta plena, asserit Augustinus in quaestionibus ex
+                <lb ed="#D" n="127"/>vtroque testamento mixtim quaest. 106. Quia vt
+                di<lb ed="#D" n="128" break="no"/>ctum est, tertio die plantauit Deus paradisum; ergo
+                <lb ed="#D" n="129"/>tunc vere produxit arbores in statu perfecto, nam
+                <lb ed="#D" n="130"/>paradisus non potest vocari terra sine arboribus per
+                <lb ed="#D" n="131"/>hoc tantum, quod habeat virtutem germinatiuam.
+                <lb ed="#D" n="132"/>Quinto. Quoniam naturalis modus, quo per
+                natu<lb ed="#D" n="133" break="no"/>ram producuntur arbores ex terra, est vt successiue
+                <lb ed="#D" n="134"/>germinent &amp; paulatim; sed sexta die iam erant
+                po<lb ed="#D" n="135" break="no"/>ma producta. Vnde dicitur; Ecce dedi vobis omne
+                <lb ed="#D" n="136"/>herbam &amp;c. &amp; statim peccauit homo comedendo
+                <lb ed="#D" n="137"/>de ligno vetito, ergo non tantum dedit Deus
+                vir<lb ed="#D" n="138" break="no"/>tutem terrae, vt haec germiuaret, sed etiam ipse
+                pro<pb ed="#D" n="69"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>duxit ca perfecta, alias non tam cito peruenissento
+                <lb ed="#D" n="2"/>ad suam perfectionem.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3142">
+                <lb ed="#D" n="3"/><milestone ed="#D" unit="p" rend="initial"/> Ad argumenta vero in contrarium
+                responde<lb ed="#D" n="4" break="no"/>tur. Ad locum ex Genesi, quod iam
+                explica<lb ed="#D" n="5" break="no"/>tus est, quod omne virgultum antequam
+                germina<lb ed="#D" n="6" break="no"/>ret &amp; oriretur, creatum est, in prima rerum
+                condi<lb ed="#D" n="7" break="no"/>tione quoad substantiam &amp; ratione materiae, quae in
+                <lb ed="#D" n="8"/>principio facta est. Ita explicat Grego. 32 mor. c.
+                <lb ed="#D" n="9"/>10.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3161">
+                <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum negatur consequentia, disparitas
+                <lb ed="#D" n="11"/>est, quod illa tantum requiruntur ad foecundam
+                ter<lb ed="#D" n="12" break="no"/>tam, &amp; ideo quando non fuit necessarium terram
+                <lb ed="#D" n="13"/>foecundari, quia mon debebat propria virtute
+                pro<lb ed="#D" n="14" break="no"/>ducere plantas, non oportuit ipsa produci
+                secun<lb ed="#D" n="15" break="no"/>dum se: arbores vero requiruntur &amp; propter suam
+                <lb ed="#D" n="16"/>perfectionem &amp; speciem &amp; in cibum animalium
+                <lb ed="#D" n="17"/>statim producendorum; &amp; ideo nisi a Deo fuissent
+                <lb ed="#D" n="18"/>productae iam perfectae &amp; plenae fructibus;
+                tam<lb ed="#D" n="19" break="no"/>breui tempore non possent fructificare secundum
+                <lb ed="#D" n="20"/>virtutem naturalem terrae.
+              </p>
+            </div>
+            <div xml:id="dbzsth-b1u3bo-Dd1e3189">
+              <head xml:id="dbzsth-b1u3bo-Hd1e3191">Dubium 3</head>
+              <head xml:id="dbzsth-b1u3bo-Hd1e3193" type="question-title">Quo tempore anni sit conditus mundus</head>
+              <p xml:id="dbzsth-b1u3bo-d1e3196">
+                <lb ed="#D" n="21"/><milestone ed="#D" unit="p" rend="initial"/> Dubitatur tertio quo tempore anni sit
+                condi<lb ed="#D" n="22" break="no"/>tus mundus? Quoniam ex supradictis videtur
+                <lb ed="#D" n="23"/>sequi, quod in mense Septembri vel Octobri, quia
+                <lb ed="#D" n="24"/>tunc arbores abundant fructibus, nos autem
+                dixi<lb ed="#D" n="25" break="no"/>mus in mundi creatione factas esse arbores cum
+                <lb ed="#D" n="26"/>suis fructibus, ergo.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3213">
+                <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Secundo. Nam mensis September vel Octob.
+                <lb ed="#D" n="28"/>saepe vocatur primus in Scripturis. Vnde Hieron.
+                <lb ed="#D" n="29"/>Eze. 1. ait, quod quando dicitur mense. 4. intelligitur
+                <lb ed="#D" n="30"/>Ianuarius, qui est quartus ab Oct. qui
+                vocaturpri<lb ed="#D" n="31" break="no"/>mus. Item Amb. li. de Noe &amp; araea. c. 17. sic ait; A
+                <lb ed="#D" n="32"/>Septembri mense videtur annus incipere, sicut
+                in<lb ed="#D" n="33" break="no"/>dictionum praesentium vsus ostendit, tunc enim fit
+                <lb ed="#D" n="34"/>seminum iactus. Item Exod. 23. dicitur,
+                Solennita<lb ed="#D" n="35" break="no"/>tem quoque in exitu anni, &amp;c. quando
+                congre<lb ed="#D" n="36" break="no"/>gaueris omnes fruges terrae, &amp;c. Hoc festunr
+                se<lb ed="#D" n="37" break="no"/>cundum communem expositionem est festum
+                ta<lb ed="#D" n="38" break="no"/>bernaculorum, quod fit mense Septembri. Si
+                er<lb ed="#D" n="39" break="no"/>go tunc est exitus anni; ergo &amp; in eodem mense
+                <lb ed="#D" n="40"/>incipit: nam in annis vbi est finis vnius est
+                prin<lb ed="#D" n="41" break="no"/>cipium alterius. Idem reperitur Exo. 34. vbi
+                di<lb ed="#D" n="42" break="no"/>citur, Et solennitatem, quando redeunte anni
+                <lb ed="#D" n="43"/>tempore, cuncta conduntur. Vbi glossa interl. ait.
+                <lb ed="#D" n="44"/>Solennitatem tabernaculorum, quae &amp;
+                Scaenophe<lb ed="#D" n="45" break="no"/>giae, ergo &amp;c. Tertio. Consonum videtur vt
+                mor<lb ed="#D" n="46" break="no"/>talitatem &amp; corruptionem, quam statim post
+                pec<lb ed="#D" n="47" break="no"/>catum homo in seipso expertus fuit, experiretur in
+                <lb ed="#D" n="48"/>caeteris etiam creaturis, quae propter ipsum sunt
+                <lb ed="#D" n="49"/>conditae; talis autem incipit in arboribus apparere
+                <lb ed="#D" n="50"/>mense Septembri &amp; Octobri plantarum folijs
+                deci<lb ed="#D" n="51" break="no"/>dentibus, ergo.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3271">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Quia nisi sic ponamus, dicendum est,
+                <lb ed="#D" n="53"/>quod tunc annus &amp; dimidius transiret a prima
+                fru<lb ed="#D" n="54" break="no"/>ctuum maturitate vsque ad aliam maturitatem: sed
+                <lb ed="#D" n="55"/>hoc est contra naturae consuetudinem, &amp; videtur
+                <lb ed="#D" n="56"/>esse a natura deficienti, quod non videtur congruum
+                <lb ed="#D" n="57"/>primordijs rerum, quando natura magis vigebat,
+                <lb ed="#D" n="58"/>ergo &amp;c. Sequela patet, nam communiter fructus
+                <lb ed="#D" n="59"/>perueniunt ad maturitatem mense Septembri: si
+                <lb ed="#D" n="60"/>ergo in Martio productae fuerunt a Deo plantae
+                <lb ed="#D" n="61"/>cum fructibus per totum orbem vel rursus
+                produ<lb ed="#D" n="62" break="no"/>xerunt alios fructus sequenti Septembri, vel sine
+                <lb ed="#D" n="63"/>illis durarunt vsque ad sequentem Septembrem.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3302">
+                <lb ed="#D" n="64"/><milestone ed="#D" unit="p" rend="indent"/> Quinto. Exod. 12. dicitur de mense Martio,
+                <lb ed="#D" n="65"/>Mensis iste erit vobis primus in mensibus anni;
+                er<lb ed="#D" n="66" break="no"/>go ante non erat primus: quia si fuisset non
+                oppor<lb ed="#D" n="67" break="no"/>tuisset illud specialiter tunc mandasse Iudaeis.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3314">
+                <lb ed="#D" n="68"/><milestone ed="#D" unit="p" rend="indent"/> In hoc dubio Abulens. Genesi. 1. &amp; 7. &amp; Exod.
+                <lb ed="#D" n="69"/>12. &amp; Lyra Genc. 1. &amp; 7. &amp; Exod. 12. &amp; Aggaei.
+                <lb ed="#D" n="70"/>2. sequuti Rabbi Heliezer dicunt, quod mundus
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>Iincoepit mense Septembri.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3328">
+                At vero alij ve Rabbi
+                <lb ed="#D" n="72"/>Iosue, &amp; alij Fudaei, &amp; ex nostris multi putant in
+                <lb ed="#D" n="73"/>mense Martio conditum esse Mundum. Pro
+                expli<lb ed="#D" n="74" break="no"/>catione huius dubij; supponendum est ex Burgen.
+                <lb ed="#D" n="75"/>additione. 1. ad 12. caput exodi, quod nunquam
+                pa<lb ed="#D" n="76" break="no"/>tet in Scriptura clare quo mense creatus sit
+                mun<lb ed="#D" n="77" break="no"/>dus; et ideo vtrumque potest sine periculo fidei
+                su<lb ed="#D" n="78" break="no"/>stineri. Nec enim ex hoc quod aliquando in
+                Scri<lb ed="#D" n="79" break="no"/>ptura dicatur aliquis mensis primus putandum est
+                <lb ed="#D" n="80"/>illum fuisse simpliciter primum quo mundus
+                incoe<lb ed="#D" n="81" break="no"/>pit. Burgen. aduertit, quod ex Scriptura duo esse
+                <lb ed="#D" n="82"/>principia anni diuersa, comprobatur. Primum est
+                <lb ed="#D" n="83"/>mensis Martij siue Aprilis, qui apud eos vocabatur
+                <lb ed="#D" n="84"/>Nisan, qui secundum Lyra Aggaei. 2. gloss.
+                Eccle<lb ed="#D" n="85" break="no"/>siastici. 43. ex eo quod correspondebat
+                lunationi<lb ed="#D" n="86" break="no"/>incipienti in Martio, &amp; ista saepe extenditur ad
+                A<lb ed="#D" n="87" break="no"/>prilem, ideo etiam ille mensis aliquando
+                corres<lb ed="#D" n="88" break="no"/>pondebat Aprili, &amp; ab isto mense
+                computabantur<lb ed="#D" n="89" break="no"/>solennitates: quia in mense tertio ab isto primo
+                fie<lb ed="#D" n="90" break="no"/>bat festum hebdomadarum, &amp; in mense septimo
+                <lb ed="#D" n="91"/>festum tubarum, vt patet Exod. 23. &amp; 34. Similiter
+                <lb ed="#D" n="92"/>ieiunium quarti &amp; quinti mensis computatur ab
+                <lb ed="#D" n="93"/>eadem lunatione; vt patet ex Hieronymo in Zachar.
+                <lb ed="#D" n="94"/>ca. 8. Ab codem ctiam principio computabantur
+                <lb ed="#D" n="95"/>magna facta. Vt Gene. 7. vbi dicitur anno ooo. vitae
+                <lb ed="#D" n="96"/>Noe mense secundo. Addit Glossa interlin, qui a
+                <lb ed="#D" n="97"/>latinis Maius dicitur. Et 3. Reg. 6. dicitur. Factum
+                <lb ed="#D" n="98"/>est igitur 480. anno egressionis filiorum Israel de
+                <lb ed="#D" n="99"/>terra AEgypti mense Zio, ipse est mensis secundus;
+                <lb ed="#D" n="100"/>computando scilicet hunc mensem ab illo primo
+                <lb ed="#D" n="101"/>de quo dicebamus. Secundum principium est in
+                <lb ed="#D" n="102"/>mense Septembri, &amp; ab isto principio
+                computa<lb ed="#D" n="103" break="no"/>bantur negotia &amp; anni qui pertinebant ad Sabbata
+                <lb ed="#D" n="104"/>terrae: vt patet Leuit. 25. Cum hac eadem doctrina
+                <lb ed="#D" n="105"/>concordat Ambros, lib. de Noe capitu. 17. &amp; Lyra.
+                <lb ed="#D" n="106"/>Aug. 1. in fine. Abulen, vero Genes. 7. absolute
+                af<lb ed="#D" n="107" break="no"/>firmat Septembrem esse primum mensem;
+                Mar<lb ed="#D" n="108" break="no"/>tium vero dici primum, quia ex tunc coeperunt
+                lu<lb ed="#D" n="109" break="no"/>daeimumerare suos menses &amp; annos propter illum
+                <lb ed="#D" n="110"/>euentum notabilem, qui illis contigit propter
+                libe<lb ed="#D" n="111" break="no"/>rationem ex AEgypto. Sic etiam Graeci annos suos
+                <lb ed="#D" n="112"/>coeperunt numerare ex factis Alexandri vt patet I.
+                <lb ed="#D" n="113"/>Mach, Et possumus adducere aliud exemplum.
+                <lb ed="#D" n="114"/>Nam Ezech. 1. dicitur, Et factum est in tricesimo
+                <lb ed="#D" n="115"/>anno. Ille autem annus computabatur tricesimus
+                <lb ed="#D" n="116"/>secundum Hieronymum a duodevigesimo anno Iosiae
+                re<lb ed="#D" n="117" break="no"/>gis Iuda quando inuentus est liber Deuteronomij
+                <lb ed="#D" n="118"/>in templo, vsque ad quintum annum captiuitatis
+                <lb ed="#D" n="119"/>Iechoniae. Ex his patet quomodo ex nulla
+                compu<lb ed="#D" n="120" break="no"/>tatione Scripturae possumus certo scire, quis mensis
+                <lb ed="#D" n="121"/>absolute sit primus in ordine ad creationis initium.
+                <lb ed="#D" n="122"/>Nihilominus sit valde probabilis
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3441">
+                <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="centred"/> CONCLVSIO.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3447">
+                <lb ed="#D" n="124"/><milestone ed="#D" unit="p" rend="indent"/> Mundus productus est in mense Martio, sic
+                <lb ed="#D" n="125"/>quod sol primo die incepit lucere in principio
+                arie<lb ed="#D" n="126" break="no"/>tis, quando est aequinoctium veris. Haec conclusio
+                <lb ed="#D" n="127"/>est expressa D. Augustini tom. 4. in 2. part.
+                quae<lb ed="#D" n="128" break="no"/>stionum ex nouo testamento quaest. 55. &amp; in
+                quae<lb ed="#D" n="129" break="no"/>stionibus noui &amp; veteris testamenti quaest. 106.
+                <lb ed="#D" n="130"/>Eandem docet Ambrosius lib. 1. Examer. cap, 4. &amp;
+                <lb ed="#D" n="131"/>Athanas. in quaestionibus ad Antioch. quaest. 17.
+                <lb ed="#D" n="132"/>Iunilius Genes. i. quod in principio veris conditus
+                <lb ed="#D" n="133"/>est mundus: Strabo &amp; Rabanus quos sequitur glos.
+                <lb ed="#D" n="134"/>ord. Exod. 12. Damascen. de fide. c. 7. Druthmarus
+                <lb ed="#D" n="135"/>super Matth. ait a maioribus accepisse, quod octauo
+                <lb ed="#D" n="136"/>Kalendas Aprilis fuit mundus factus. Docent hanc
+                <lb ed="#D" n="137"/>sententiam alij recentiores. Caieta. Exod. 12.
+                Ca<lb ed="#D" n="138" break="no"/>therinus Gen. 1. &amp; alij. Et probatur. Primo ratione
+                <pb ed="#D" n="70"/>
+                <cb ed="#D" n="a"/>
+                <lb ed="#D" n="1"/>Caietani, Nam annus naturaliter incipit principio
+                <lb ed="#D" n="2"/>motus solis, sed principium motus solis est ab
+                arie<lb ed="#D" n="3" break="no"/>ce, vhi est in lunatione Martij, quia si sol (dicit
+                Phi<lb ed="#D" n="4" break="no"/>losophus) inciperet moueri inciperet ab ariete:
+                er<lb ed="#D" n="5" break="no"/>go Deus qui disponit omnia suauiter, principium
+                <lb ed="#D" n="6"/>temporis ab illo mense debuit inchoare. Secundo
+                <lb ed="#D" n="7"/>probatur rationibus Ambrosij, Cuius verba hic
+                <lb ed="#D" n="8"/>transcribere dibuit. Ait ergo'ille, de mense Martio,
+                <lb ed="#D" n="9"/>In hoc ergo principio mensium coelum &amp; terram
+                <lb ed="#D" n="10"/>fecit, quod inde mundi capi oportebat exordium,
+                <lb ed="#D" n="11"/>vbi erat opportuna omnibus verna temperies. Et
+                <lb ed="#D" n="12"/>haec est prima ratio Ambrosij. Sequiturque statim.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3513">
+                <lb ed="#D" n="13"/><milestone ed="#D" unit="p" rend="indent"/> Secunda ratio: Vnde &amp; annus mundi
+                nascen<lb ed="#D" n="14" break="no"/>tis, imaginem expressit, vt post hybernas glacies,
+                <lb ed="#D" n="15"/>atque hyemales caligines sereniot folito vernus
+                tem<lb ed="#D" n="16" break="no"/>poris splendor eluceat Dedit ergo formam
+                futu<lb ed="#D" n="17" break="no"/>ris annorum curticulis mundi primus cxortus, vt
+                <lb ed="#D" n="18"/>ea lege vices annorum surgerent, atque initio
+                cuius<lb ed="#D" n="19" break="no"/>libet anni produceret terra noua seminum
+                germi<lb ed="#D" n="20" break="no"/>na, quo prinaum Dominus dixerat Germinet terra,
+                <lb ed="#D" n="21"/>&amp;c. Et subdit tertiam Nam etsi quocumque
+                tem<lb ed="#D" n="22" break="no"/>pore, &amp; Deo fubere promptum fuit; &amp; terrae
+                obe<lb ed="#D" n="23" break="no"/>dire, vt inter hybernas glacies &amp; hyemales pruinas
+                <lb ed="#D" n="24"/>coelestis imperij verbo germinans terra foetum
+                pro<lb ed="#D" n="25" break="no"/>duceret; non erat tamen dispositionis aeternae
+                rigi<lb ed="#D" n="26" break="no"/>do stricta gelu in virides subito fructus laxari atua,
+                <lb ed="#D" n="27"/>atque horrentibus pruinis floruenta misceri. Ergo
+                <lb ed="#D" n="28"/>et ostenderet Scriptura Veris tempora in
+                constitu<lb ed="#D" n="29" break="no"/>tione mundi ait, Exod 12. Mensis hic vobis
+                ini<lb ed="#D" n="30" break="no"/>tium mensium, primus est vobis in mensibus
+                an<lb ed="#D" n="31" break="no"/>ni; primum mensem vernum tempus appellans.
+                <lb ed="#D" n="32"/>Docebat enim principium anni principium esse
+                <lb ed="#D" n="33"/>generationis: &amp; ipsam generationem
+                mollioribus<lb ed="#D" n="34" break="no"/>auris foueri. Nec enim possent tenera rerum
+                exor<lb ed="#D" n="35" break="no"/>dia aut ascerioris laborem tolerare frigoris aut
+                tor<lb ed="#D" n="36" break="no"/>rentis aestus iniuriam sustinere. Haec ille. Tertio
+                ar<lb ed="#D" n="37" break="no"/>quitur. Communis doctrina Sanctorum est, quam
+                <lb ed="#D" n="38"/>docet Athanasius &amp; August, vbi supra, &amp;
+                Druth<lb ed="#D" n="39" break="no"/>marus eam refert ex antiquis Patribus, quod
+                co<lb ed="#D" n="40" break="no"/>dem mense &amp; die homo fuit conditus &amp; Christus
+                <lb ed="#D" n="41"/>conceptus atque crucifixus; sed conceptio &amp; mors
+                <lb ed="#D" n="42"/>Christi fuit octauo Kalendas Aprilis, ergo &amp;
+                for<lb ed="#D" n="43" break="no"/>matio hominis conditioque mundi eodem mense
+                <lb ed="#D" n="44"/>perfecta fuit.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3587">
+                <lb ed="#D" n="45"/><milestone ed="#D" unit="p" rend="initial"/> Ad primum respondetur quod forte propter
+                <lb ed="#D" n="46"/>terrae temperiem tunc maturiores fructus
+                <lb ed="#D" n="47"/>terra germinauerat, maxime ex praecepto Dei, qui
+                <lb ed="#D" n="48"/>non tenetur legibus naturae.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3599">
+                <lb ed="#D" n="49"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum dictum est, quomodo Seprember
+                <lb ed="#D" n="50"/>dicatur primus mensis, &amp; quomodo tunc sit
+                prin<lb ed="#D" n="51" break="no"/>cipium anni.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3609">
+                <lb ed="#D" n="52"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur, quod consonum fuit,
+                <lb ed="#D" n="53"/>vt sicut Deus mortem non fecit, etiam non
+                conde<lb ed="#D" n="54" break="no"/>ret arbores statim senescentes &amp; virore amisso: sed
+                <lb ed="#D" n="55"/>quae virere &amp; germinare inciperent, sicut tunc
+                <lb ed="#D" n="56"/>mundus incipiebat.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3623">
+                <lb ed="#D" n="57"/><milestone ed="#D" unit="p" rend="indent"/> Ad quartum. Catherinus Genes. 1. docet,
+                nul<lb ed="#D" n="58" break="no"/>lum esse inconueniens asserere, quod tunc terra
+                vt<lb ed="#D" n="59" break="no"/>pote sertilissima bis fructum emitteret, &amp; in Martio
+                <lb ed="#D" n="60"/>&amp; in Septembri. Nam si hoc accidit in insula
+                Ta<lb ed="#D" n="61" break="no"/>probane, de qua Isidorus 14. Ethimol. &amp; Solinus
+                <lb ed="#D" n="62"/>in Polist cap. de Taprobane, dicunt quod bis in
+                <lb ed="#D" n="63"/>anno fructus emittit; nihil mirum, quod hoc, terrae
+                <lb ed="#D" n="64"/>tunc vberiori contigisset. Secundo dicit idem
+                Ca<lb ed="#D" n="65" break="no"/>therinus, non esse inconueniens terram totum illud
+                <lb ed="#D" n="66"/>tempus expectasse vsque ad secundam
+                maturita<lb ed="#D" n="67" break="no"/>tem, quia primo germinauerat non secundum
+                or<lb ed="#D" n="68" break="no"/>dinem naturae, sed ex diuino praecepto. Vel forte
+                <lb ed="#D" n="69"/>dici potest, quod anno sequenti codem mense
+                ali<lb ed="#D" n="70" break="no"/>quot fructus protulerat terra, alios vero tempore
+                <cb ed="#D" n="b"/>
+                <lb ed="#D" n="71"/>Autumni; Sicut modo aliqui producuntur in vero.
+                <lb ed="#D" n="72"/>aliqui in autumno, &amp; sic non oportet terram sine
+                <lb ed="#D" n="73"/>fructibus totum illud tempus expectasse.
+              </p>
+              <p xml:id="dbzsth-b1u3bo-d1e3666">
+                <lb ed="#D" n="74"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum respondetur, quod licet ille
+                men<lb ed="#D" n="75" break="no"/>sis esset primus simpliciter, quia tamen apud
+                gen<lb ed="#D" n="76" break="no"/>tiles alij habebantur priores, nam apud AEgyptios
+                <lb ed="#D" n="77"/>a principio, quatuor mensibus annus complebatur.
+                <lb ed="#D" n="78"/>Apud Arcades tribus mensibus durabat. Apud
+                Ar<lb ed="#D" n="79" break="no"/>cananos sex mensibus tendebatur. In Italia apud
+                <lb ed="#D" n="80"/>Lauinios tredecim mensibus, apud Romanos
+                de<lb ed="#D" n="81" break="no"/>cem mensibus, vt patet apud Solinum in Pollyhist.
+                <lb ed="#D" n="82"/>capitu. 1. de origine vrbis Romae &amp; temporibus &amp;
+                <lb ed="#D" n="83"/>de diebus intercalaribus. Vt ergo has computatique
+                <lb ed="#D" n="84"/>nes euitarent Israelitae dicitur ad ebs: Vt ille
+                men<lb ed="#D" n="85" break="no"/>sis sit eis principium mensium. Et optima quidem
+                <lb ed="#D" n="86"/>ratione; nam cum (vt dictum est) diuersa Regna &amp;
+                <lb ed="#D" n="87"/>diuersi populi diuersa anni principia constitucrint;
+                <lb ed="#D" n="88"/>fides aptissime quando filij Israel erigebantur m
+                <lb ed="#D" n="89"/>populum liberum, (qui nunquar fuerat populus,
+                <lb ed="#D" n="90"/>quoniam ante descensum in AEgyptum nec
+                popu<lb ed="#D" n="91" break="no"/>lum nec ciuitatem constituerant, ibi autem vel
+                pe<lb ed="#D" n="92" break="no"/>regrini vel serui fuerunt) aptissime Deus eis dat
+                <lb ed="#D" n="93"/>propritim ordinem &amp; initium anni, vt annus
+                co<lb ed="#D" n="94" break="no"/>rumincipiat a principio veris.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pars 1, Quaestio 37</title>
+        <author ref="#DomingoBanez">Domingo Báñez</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Pars 1, Quaestio 37</title>
+          <date when="2026-12-17">Dec 17, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="D" n="cod-b14p01">Douai, 1614, Vol. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-17" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#D" n="383"/>
+        <cb ed="#D" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="dbzsth-a2xdro"><!-- p1q37 -->
+        <head xml:id="dbzsth-a2xdro-Hd1e101">Quaestio 37</head>
+        <head xml:id="dbzsth-a2xdro-Hd1e103" type="question-title">De nomine Spiritus Sancti, quod est amor</head>
+        <p xml:id="dbzsth-a2xdro-d1e106">
+          <pb ed="#D" n="383"/>
+          <cb ed="#D" n="a"/>
+          <lb ed="#D" n="1"/>QVAESTIO XXXVII.
+          <lb ed="#D" n="2"/>De nomine Spiritus sancti,
+          <lb ed="#D" n="3"/>quod est amor.
+        </p>
+        <div xml:id="dbzsth-a2xdro-Dd1e119">
+          <head xml:id="dbzsth-a2xdro-Hd1e121">Articulus 1</head>
+          <head xml:id="dbzsth-a2xdro-Hd1e123" type="question-title">Utrum amor sit proprium nomen Spiritus Sancti</head>
+          <p xml:id="dbzsth-a2xdro-d1e126">
+            <lb ed="#D" n="4"/>ARTICVLVS PRIMVS.
+            <lb ed="#D" n="5"/>Vtrum amor sit proprium nomen Spiritus sancti?
+          </p>
+          <div xml:id="dbzsth-a2xdro-Dd1e133">
+            <head xml:id="dbzsth-a2xdro-Hd1e135">Summa textus</head>
+            <p xml:id="dbzsth-a2xdro-d1e137">
+              <lb ed="#D" n="6"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e142">
+              <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Amor aliquando accipitur
+              essen<lb ed="#D" n="8" break="no"/>tialiter pro actu amandi, aliquando notionaliter
+              <lb ed="#D" n="9"/>pro eo quod procedit per modum amoris.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e152">
+              <lb ed="#D" n="10"/><milestone ed="#D" unit="p" rend="indent"/> Secunda conclusio. Amor notionaliter seu personaliter
+              <lb ed="#D" n="11"/>est nomen proprium Spiritus sancti. Vtraque conclusio
+              proba<lb ed="#D" n="12" break="no"/>tur sumpta pro port ione ex processione diuma per modum
+              in<lb ed="#D" n="13" break="no"/>tellectus, &amp; ex his, quae reperiuntur in ipsa.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2xdro-Dd1e165">
+            <head xml:id="dbzsth-a2xdro-Hd1e167">Commentarium</head>
+            <p xml:id="dbzsth-a2xdro-d1e169">
+              <lb ed="#D" n="14"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e174">
+              <lb ed="#D" n="15"/><milestone ed="#D" unit="p" rend="indent"/> Pro intelligentia huius articuli oportet in
+              me<lb ed="#D" n="16" break="no"/>moriam reuocare ea quae diximus quaestione
+              <lb ed="#D" n="17"/>27. &amp; praeterea oportet adnotare cum Domino
+              <lb ed="#D" n="18"/>Caietano, quod D. Thomas non ponit in hoc
+              ar<lb ed="#D" n="19" break="no"/>ticulo duos amores in Deo, vnum essentialem, &amp;
+              <lb ed="#D" n="20"/>alterum notionalem, vt vane arbitratur Aureolus.
+              <lb ed="#D" n="21"/>Sed ponit amorem essentialem, &amp; notionalem
+              di<lb ed="#D" n="22" break="no"/>stinctos secundum rationem, sicut dicere, &amp;
+              intel<lb ed="#D" n="23" break="no"/>ligere, sicut essentia diuina &amp; Spiritus sanctus.
+            </p>
+          </div>
+        </div>
+        <div xml:id="dbzsth-a2xdro-Dd1e199">
+          <head xml:id="dbzsth-a2xdro-Hd1e201">Articulus 2</head>
+          <head xml:id="dbzsth-a2xdro-Hd1e203" type="question-title">Utrum Pater et Filius diligant se Spiritu Sancto</head>
+          <p xml:id="dbzsth-a2xdro-d1e206">
+            <lb ed="#D" n="24"/>ARTICVLVS SECVNDVS.
+            <lb ed="#D" n="25"/>Ftrum pater &amp; filius diligant se spiritu sancto?
+          </p>
+          <div xml:id="dbzsth-a2xdro-Dd1e213">
+            <head xml:id="dbzsth-a2xdro-Hd1e215">Summa textus</head>
+            <p xml:id="dbzsth-a2xdro-d1e217">
+              <lb ed="#D" n="26"/>SVMMA TEXTVS.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e222">
+              <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="initial"/> Prima conclusio. Si diligere accipiatur essentialiter,
+              <lb ed="#D" n="28"/>Pater &amp; filius non se diligunt spiritu sancto.
+              Proba<lb ed="#D" n="29" break="no"/>tur. Quia se diligunt sua essentia.
+              <lb ed="#D" n="30"/>Secunda conclusio. Si diligere accipiatur notionaliter
+              <lb ed="#D" n="31"/>Pater &amp; Filius diligunt se Spiritu sancto.
+            </p>
+          </div>
+          <div xml:id="dbzsth-a2xdro-Dd1e237">
+            <head xml:id="dbzsth-a2xdro-Hd1e239">Commentarium</head>
+            <p xml:id="dbzsth-a2xdro-d1e241">
+              <lb ed="#D" n="32"/>COMMENTARIVM.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e246">
+              <lb ed="#D" n="33"/><milestone ed="#D" unit="p" rend="initial"/> Magister sententiarum in 1. d. 32. dicit,
+              quae<lb ed="#D" n="34" break="no"/>stionem huius articuli continere
+              altitudi<lb ed="#D" n="35" break="no"/>nem nimiae profunditatis, &amp; ideo roli quit illam
+              in<lb ed="#D" n="36" break="no"/>solutam. Similiter doctores scholastici eadem
+              di<lb ed="#D" n="37" break="no"/>stinctione diuersis vijs procedunt. Nam Durandus
+              <lb ed="#D" n="38"/>dicit, istam propositionem, pater &amp; filius diligunt se
+              <lb ed="#D" n="39"/>Spiritu sancto esse impropriam, &amp; in rigore
+              sermo<lb ed="#D" n="40" break="no"/>nis falsam. Est autem vera (inquit) in isto sensu, quod
+              <lb ed="#D" n="41"/>pater &amp; filius diligunt se amore essentiali, qui
+              ap<lb ed="#D" n="42" break="no"/>propriatur Spiritui sancto. Scotus idem dicit
+              scili<lb ed="#D" n="43" break="no"/>cet esse impropriam locutionem, &amp; esse veram in
+              <lb ed="#D" n="44"/>isto sensu, quod Spiritus sanctus est signum dilectionis
+              <lb ed="#D" n="45"/>diuine. Et pari ratione posset concedere, quod pater
+              <lb ed="#D" n="46"/>&amp; filus diligunt se creaturis, quod est absurdum.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e280">
+              <lb ed="#D" n="47"/><milestone ed="#D" unit="p" rend="indent"/> Sed D. Thomas absolute, &amp; in proprio sensu
+              <lb ed="#D" n="48"/>concedit hanc propositionem. Quam etiam
+              conce<lb ed="#D" n="49" break="no"/>dunt multi ex sanctis specialiter Diuus Augustinus
+              <lb ed="#D" n="50"/>lib. 6. de tri. cap. 5. &amp; lib. 15. cap. 7. Richar. de
+              <lb ed="#D" n="51"/>Sanct. Vict. D. Bernar. Hierony. in commen. super
+              <lb ed="#D" n="52"/>psal. 13. &amp; 17. &amp; alij, quos refert magister in d. 10.
+              <lb ed="#D" n="53"/>&amp; 32. primi libri. Neque obstat id, quod aliqui
+              di<cb ed="#D" n="b"/><lb ed="#D" n="54" break="no"/>cunt, D. August, retractasse in simili, hanc
+              propo<lb ed="#D" n="55" break="no"/>sitionem, pater &amp; filius diligunt se Spiritu sancto
+              <lb ed="#D" n="56"/>Nam retractauit istam: pater est sapiens sapientia
+              <lb ed="#D" n="57"/>genita 1. lib. retra. capit. 26. quam dixerat in lib. 83.
+              <lb ed="#D" n="58"/>quaest. q. 23. Ex quo inferunt, quod virtualiter
+              re<lb ed="#D" n="59" break="no"/>tractauit istam, de qua loquimur cum fit aequalis
+              ra<lb ed="#D" n="60" break="no"/>tio de vtraque. Sed Diuus Augustinus nunquam
+              <lb ed="#D" n="61"/>meminit propositionis, quae pertinet ad praesentem
+              <lb ed="#D" n="62"/>disputationem in suis retractationibus. Et quando
+              <lb ed="#D" n="63"/>retractafset illam, tot sunt sancti patres, qui illam
+              <lb ed="#D" n="64"/>concedunt, vt necesse esset &amp; concedere &amp;
+              defen<lb ed="#D" n="65" break="no"/>dere illam.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e326">
+              <lb ed="#D" n="66"/><milestone ed="#D" unit="p" rend="indent"/> Et ideo pro expositione aduertendum est. Quod
+              <lb ed="#D" n="67"/>secundum rem compertissimum est, patrem &amp;
+              fi<lb ed="#D" n="68" break="no"/>lium se diligere, &amp; ex dilectione illa, vt actus
+              notio<lb ed="#D" n="69" break="no"/>nalis est, procedere Spiritum sanctum. Caeterum
+              <lb ed="#D" n="70"/>quaestio est de proprietate sermonis, vtrum in
+              sen<lb ed="#D" n="71" break="no"/>su proprio concedenda sit praedicta propositio.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e344">
+              <lb ed="#D" n="72"/><milestone ed="#D" unit="p" rend="indent"/> Secundo notandum est, quod amare seu
+              dilige<lb ed="#D" n="73" break="no"/>re in diuinis tripliciter accipitur. Vno modo
+              es<lb ed="#D" n="74" break="no"/>sentialiter pro actu amandi secundum quod dicit
+              <lb ed="#D" n="75"/>habitudinem amantis ad rem, amatam. Secundo
+              <lb ed="#D" n="76"/>modo pure notionaliter, &amp; est idem quod spirare.
+              <lb ed="#D" n="77"/>Et isto pacto spiritus sanctus non diligit, sed tantum
+              <lb ed="#D" n="78"/>pater &amp; Filius. Tertio modo diligere includit
+              ali<lb ed="#D" n="79" break="no"/>quid essentiale, &amp; aliquid notionale, &amp; sic diligere
+              <lb ed="#D" n="80"/>est diligendo producere spiritum sanctum, sicut
+              <lb ed="#D" n="81"/>pater intelligendo producit filium. Ista
+              fundamen<lb ed="#D" n="82" break="no"/>ta simul, &amp; prima conclusio D. Tho. citra
+              contro<lb ed="#D" n="83" break="no"/>uersiam acceptantur ab omnibus catholicis.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e374">
+              <lb ed="#D" n="84"/><milestone ed="#D" unit="p" rend="indent"/> Sed secundam conclusionem D. Th. vehementit
+              <lb ed="#D" n="85"/>fine impugnant Scotus &amp; Durand. in 1. dist. 32.
+              <lb ed="#D" n="86"/>quest. 1.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e384">
+              <lb ed="#D" n="87"/><milestone ed="#D" unit="p" rend="indent"/> Primum argumentum est. Nam D. Aug.
+              retracta<lb ed="#D" n="88" break="no"/>uit istas propositiones, Pater est sapiens sapientia
+              <lb ed="#D" n="89"/>genita, Pater intelligit se Filio, ne compelleretur
+              <lb ed="#D" n="90"/>concedere, Patrem accipere aliquam
+              perfectio<lb ed="#D" n="91" break="no"/>nem a filio, ergo propter eandem rationem
+              debe<lb ed="#D" n="92" break="no"/>ret negare hanc propositionem, pater &amp; filius
+              dili<lb ed="#D" n="93" break="no"/>gunt se spiritu sancto.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e403">
+              <lb ed="#D" n="94"/><milestone ed="#D" unit="p" rend="indent"/> Secundum argumentum est. Nam
+              fundamen<lb ed="#D" n="95" break="no"/>tum probationis D. Tho. quae probat secundam
+              <lb ed="#D" n="96"/>conclusionem, est falsissimum, ergo. Probatur
+              an<lb ed="#D" n="97" break="no"/>tecedens. Etenim fundamentum hoc est.
+              Quoties<lb ed="#D" n="98" break="no"/>cunque datur aliquis effectus immediatus alicuius
+              <lb ed="#D" n="99"/>actionis, quem intrinsece producit talis actio, tunc
+              <lb ed="#D" n="100"/>agens denominatur ab effectu, sicut dicitur,
+              arbo<lb ed="#D" n="101" break="no"/>rem florere floribus. Contra. Sequitur ex
+              funda<lb ed="#D" n="102" break="no"/>mento, has propositiones esse concedendas,
+              aedifi<lb ed="#D" n="103" break="no"/>cator aedificat aedificio, Pater generat Filio, Pater &amp;
+              <lb ed="#D" n="104"/>Filius spirant spiritu sancto, quas tamen
+              proposi<lb ed="#D" n="105" break="no"/>tiones commune theologorum iudicium abhorret.
+              <lb ed="#D" n="106"/>Probatur sequela. Quia in omnibus his
+              propositio<lb ed="#D" n="107" break="no"/>nibus fit denominatio ab effectu immediato
+              actio<lb ed="#D" n="108" break="no"/>nis incluso in eiusdem actionis conceptu.
+              Confir<lb ed="#D" n="109" break="no"/>matur. Nam verbum florere neutrum est, &amp; non
+              <lb ed="#D" n="110"/>dicit transitionem, ergo non adducitur ad
+              propo<lb ed="#D" n="111" break="no"/>situm, cum respectu eius nullus importetur
+              effe<lb ed="#D" n="112" break="no"/>ctus.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e448">
+              <lb ed="#D" n="113"/><milestone ed="#D" unit="p" rend="indent"/> Tertio. Diligere notionaliter est spirare, vt
+              pa<lb ed="#D" n="114" break="no"/>tet ex dictis aD. Thom. in corpore articuli sed
+              fal<lb ed="#D" n="115" break="no"/>sissimum est dicere, quod Pater, &amp; Filius spirant se
+              <lb ed="#D" n="116"/>spiritu sancto, ergo falsum est dicere, quod Pater
+              <lb ed="#D" n="117"/>&amp; Filius diligunt se spiritu sancto.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e462">
+              <lb ed="#D" n="118"/><milestone ed="#D" unit="p" rend="indent"/> Quarto. Nam sequitur, quod pari ratione
+              con<lb ed="#D" n="119" break="no"/>cedendum esset, quod Pater &amp; Filius diligunt
+              spi<lb ed="#D" n="120" break="no"/>ritum sanctum spiritu sancto. Consequens est
+              fal<lb ed="#D" n="121" break="no"/>sum, quia fit sensus, quod Pater &amp; Filius producunt
+              <lb ed="#D" n="122"/>spiritum sanctum spiritu sancto
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e477">
+              <lb ed="#D" n="123"/><milestone ed="#D" unit="p" rend="indent"/> Quinto. Nam actus notionales nunquam
+              refle<pb ed="#D" n="384"/><cb ed="#D" n="a"/><lb ed="#D" n="1" break="no"/>ctuntur supra sua principia. Non enim dicimus,
+              <lb ed="#D" n="2"/>quod Pater generat se, neque quod Spiritus
+              san<lb ed="#D" n="3" break="no"/>ctus spirat se, ergo si diligere sumatur
+              notionali<lb ed="#D" n="4" break="no"/>ter, non possumus dicere, quod Pater &amp; filius
+              di<lb ed="#D" n="5" break="no"/>ligunt se, &amp; ex consequenti, neque quod diligunt
+              <lb ed="#D" n="6"/>se spiritu sancto.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e498">
+              <lb ed="#D" n="7"/><milestone ed="#D" unit="p" rend="indent"/> His argumentis Scotus, &amp; Durandus, &amp; eorum
+              <lb ed="#D" n="8"/>sectatores arbitrantur, omnino labefactare
+              secun<lb ed="#D" n="9" break="no"/>dam conclusionem D. Thomae, quinimo aliqui
+              <lb ed="#D" n="10"/>Thomistarum, inter quos est Torres licet concedat
+              <lb ed="#D" n="11"/>conclusionem, dicit tamen se nescire soluere
+              ar<lb ed="#D" n="12" break="no"/>gumenta facta contra conclusionem. Et ideo
+              res<lb ed="#D" n="13" break="no"/>pondet ipse quod ista propositio, Pater, &amp; Filius
+              <lb ed="#D" n="14"/>diligunt se spiritu sancto, vera est, &amp; propria, illae
+              <lb ed="#D" n="15"/>vero adductae in argumento secundo falsae. Quia
+              <lb ed="#D" n="16"/>proprietas locutionis desumenda est ex communi
+              <lb ed="#D" n="17"/>modo loquendi sanctorum, qui admittunt
+              prio<lb ed="#D" n="18" break="no"/>rem propositionem, &amp; reijciunt reliquas.
+              Nihilo<lb ed="#D" n="19" break="no"/>minus verissima est sententia D. Tho. &amp; quantum
+              <lb ed="#D" n="20"/>ad conclusionem, &amp; quantum ad ra ionem. Et ideo
+              <lb ed="#D" n="21"/>respondetur ad argumenta sigillatim.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e534">
+              <lb ed="#D" n="22"/><milestone ed="#D" unit="p" rend="indent"/> Ad primum argumentum negatur
+              consequen<lb ed="#D" n="23" break="no"/>tia. Quia intelligere in diuinis solum sumitur
+              es<lb ed="#D" n="24" break="no"/>sentialiter, &amp; ideo omnes illae propositiones sine
+              <lb ed="#D" n="25"/>distinctione sunt falsae, at vero diligere sumi
+              po<lb ed="#D" n="26" break="no"/>test, &amp; essentialiter &amp; notionaliter.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e548">
+              <lb ed="#D" n="27"/><milestone ed="#D" unit="p" rend="indent"/> Ad secundum argumentum negatur sequela.
+              <lb ed="#D" n="28"/>Pro quo aduerte, quod actiones sunt in duplici
+              dif<lb ed="#D" n="29" break="no"/>ferensia. Quaedam sunt inter quas &amp; obiectum,
+              <lb ed="#D" n="30"/>quod vltimo attingitur, mediat, vel mediare
+              signifi<lb ed="#D" n="31" break="no"/>catur aliquis effectus immediatus, &amp; proximus
+              ip<lb ed="#D" n="32" break="no"/>sarum, sicut inter ignem &amp; lignum calefactum
+              me<lb ed="#D" n="33" break="no"/>diat calor, qui est effectus immediatus &amp; proximus
+              <lb ed="#D" n="34"/>calefactionis, &amp; in huiusmodi actionibus agens
+              de<lb ed="#D" n="35" break="no"/>nominatur ab actione, &amp; ab effectu. Nam dicimus
+              <lb ed="#D" n="36"/>quod ignis calefacit calefactione &amp; calore, quod
+              <lb ed="#D" n="37"/>Petrus narrat verbo res gestas Romae. Non
+              dissi<lb ed="#D" n="38" break="no"/>militer in diuinis dicimus, quod Pater dicit se
+              ver<lb ed="#D" n="39" break="no"/>bo, diligit se Spiritu sancto. Aliae vero sunt
+              actio<lb ed="#D" n="40" break="no"/>nes, inter quas &amp; obiectum quod vltimo
+              attingi<lb ed="#D" n="41" break="no"/>tur, nullus mediat effectus, neque mediare
+              signifi<lb ed="#D" n="42" break="no"/>catur, &amp; tunc agens non denominatur ab effectu,
+              <lb ed="#D" n="43"/>sed tantum ab actione. Et ita dicimus, quod
+              aedifi<lb ed="#D" n="44" break="no"/>cator aedificatione aedificat, non aedificio. Petrus
+              ge<lb ed="#D" n="45" break="no"/>neratione generat hominem, sed non homine. Et in
+              <lb ed="#D" n="46"/>diuinis Pater, &amp; Filius non spirant se spiritu sancto,
+              <lb ed="#D" n="47"/>licet spirent spiritum sanctum, &amp; Pater aeternus
+              <lb ed="#D" n="48"/>non generat filium filio, licet generet filium. Quod
+              <lb ed="#D" n="49"/>si aliquis inquirat rationem huius differentiae.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e601">
+              Res<lb ed="#D" n="50" break="no"/>pondetur cum domino Caietano, quod diuersus
+              <lb ed="#D" n="51"/>modus significandi terminorum facit, vt diuersis
+              <lb ed="#D" n="52"/>modis sit loquendum. Secundo respondetur, quod
+              <lb ed="#D" n="53"/>cum omne agens denominetur ab actione, &amp; in
+              a<lb ed="#D" n="54" break="no"/>ctionibus primi generis effectus ille immediatus
+              <lb ed="#D" n="55"/>potius se tenet ex parte actionis, quam ex parte
+              ob<lb ed="#D" n="56" break="no"/>iecti vltimi (maxime si actiones immanentes sint)
+              <lb ed="#D" n="57"/>hinc fit, quod sicut agens denominatur a talibus,
+              <lb ed="#D" n="58"/>actionibus, ita denominatur ab earum effectu,
+              <lb ed="#D" n="59"/>quod non contingit in actionibus secundi generis.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e625">
+              <lb ed="#D" n="60"/><milestone ed="#D" unit="p" rend="indent"/> Ad tertium respondetur negando
+              consequen<lb ed="#D" n="61" break="no"/>tiam. Non enim fit sensus adductus in argumento,
+              <lb ed="#D" n="62"/>sed iste. Pater &amp; Filius diligunt se spiritu sancto,
+              <lb ed="#D" n="63"/>tanquam persona procedente per modum amoris,
+              <lb ed="#D" n="64"/>&amp; diligunt se dilectione tanquam actu notionali.
+              <lb ed="#D" n="65"/>Sicut Pater dicit se, &amp; omnia verbo, tanquam
+              per<lb ed="#D" n="66" break="no"/>sona procedente, &amp; dicit se dictione tanquam
+              <lb ed="#D" n="67"/>actu notionali. Neque est modus dicendi
+              inusita<lb ed="#D" n="68" break="no"/>tus. Etenim dicimus, arborem florere floribus, &amp;
+              <lb ed="#D" n="69"/>ignem calefacere calore, seu calefactione.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e651">
+              <lb ed="#D" n="70"/><milestone ed="#D" unit="p" rend="indent"/> Alij respondent aliter huic argumento, scilicet,
+              <cb ed="#D" n="b"/>
+              <lb ed="#D" n="71"/>quod si diligere accipiatur pure notionaliter, falsa
+              <lb ed="#D" n="72"/>est secunda conclusio D. Thomae. sed debet accipi
+              <lb ed="#D" n="73"/>notionaliter simul includendo aliquid essentiale,
+              <lb ed="#D" n="74"/>&amp; tunc fit sensus, Pater &amp; Filius diligunt se spiritu
+              <lb ed="#D" n="75"/>sancto, id est, diligendo se, producunt Spiritum
+              <lb ed="#D" n="76"/>sanctum. Quemadmodum dicimus quod pater
+              di<lb ed="#D" n="77" break="no"/>cit se verbo, id est, intelligendo se producit verbum.
+              <lb ed="#D" n="78"/>Similiter respondetur ad quartum argumentum.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e676">
+              <lb ed="#D" n="79"/><milestone ed="#D" unit="p" rend="indent"/> Ad quintum respondetur primo, quod illud
+              an<lb ed="#D" n="80" break="no"/>tecedens, actus notionales nunquam reflectuntur
+              <lb ed="#D" n="81"/>supra sua principia verum est si sensus sit, quod
+              <lb ed="#D" n="82"/>nunquam producunt sua principia. Caeterum actus
+              <lb ed="#D" n="83"/>notionales bene reflectuntur supra sua principia
+              <lb ed="#D" n="84"/>tanquam supra obiectum cognitionis, vel amoris.
+              <lb ed="#D" n="85"/>Et in hoc sensu conceditur a sanctis, quod Pater &amp;
+              <lb ed="#D" n="86"/>Filius diligunt se spiritu sancto. Itaque illud
+              relati<lb ed="#D" n="87" break="no"/>uum (se) non refert obiectum productum, sed
+              re<lb ed="#D" n="88" break="no"/>fercobiectum ad quod aliqui actus notionales
+              di<lb ed="#D" n="89" break="no"/>cunt habitudinem, tanquam ad principium.
+              Se<lb ed="#D" n="90" break="no"/>cundo respondetur non esse inconueniens quod
+              <lb ed="#D" n="91"/>actus notionales reflectantur supra sua principia,
+              <lb ed="#D" n="92"/>qua parte actus notionales includunt aliquid
+              essen<lb ed="#D" n="93" break="no"/>tiale, &amp; tunc, vt dictum est, in ista propositione sit
+              <lb ed="#D" n="94"/>sensus Pater &amp; Filius diligunt se spiritu sancto, id
+              <lb ed="#D" n="95"/>est, diligendo se producunt spiritum sanctum.
+            </p>
+            <p xml:id="dbzsth-a2xdro-d1e716">
+              <lb ed="#D" n="96"/><milestone ed="#D" unit="p" rend="indent"/> Denique aduerte circa solutionem ad quintum,
+              <lb ed="#D" n="97"/>quod Pater &amp; filius diligunt se, &amp; essentiam
+              diui<lb ed="#D" n="98" break="no"/>nam, &amp; spiritum sanctum spiritu sancto, immo &amp;
+              <lb ed="#D" n="99"/>creaturas. Quemadmodum enim pater dicit se, &amp;
+              <lb ed="#D" n="100"/>omnia verbo, ita pater &amp; filius diligunt se, &amp;
+              om<lb ed="#D" n="101" break="no"/>nia spiritu sancto.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
